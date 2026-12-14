@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_AltarianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_AltarianTechTree_Name</Label>
+    <String>帰還編アルタリアンの ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianTechTree_ShortDec</Label>
+    <String>研究と影響力を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianIndustrialSpecialization3_ShortDec</Label>
+    <String>製造と研究の建物を 安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXeonMysticism_Name</Label>
+    <String>異星神秘主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXeonMysticism_ShortDec</Label>
+    <String>ソーシャル・マトリックスを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory1_Name</Label>
+    <String>アルノールの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory1_ShortDec</Label>
+    <String>研究と影響力を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory2_Name</Label>
+    <String>ドレッドロードの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorHistory2_ShortDec</Label>
+    <String>軍事生産と軍務を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDarkEnergeyReseach_Name</Label>
+    <String>ダークエネルギー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDarkEnergeyReseach_ShortDec</Label>
+    <String>ダークエネルギー研究所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianParadiseWorlds_Name</Label>
+    <String>楽園の惑星</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianParadiseWorlds_ShortDec</Label>
+    <String>究極の テラフォーミングプラントを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianInherentMagic_Name</Label>
+    <String>生来の才能</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianInherentMagic_ShortDec</Label>
+    <String>命中率を高め、 敵の照準を妨害する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianOrbitalSpecialization1_ShortDec</Label>
+    <String>宇宙港の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianLogisticalOptimization3_ShortDec</Label>
+    <String>宇宙港の減衰率を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianWeaponsSpecializationTech2_ShortDec</Label>
+    <String>全兵器システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianWeaponsSpecializationTech3_ShortDec</Label>
+    <String>全兵器システムのコストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDefensiveMeditation_Name</Label>
+    <String>防御瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianDefensiveMeditation_ShortDec</Label>
+    <String>チャンピオンの神殿を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianCommunicationsTech_Name</Label>
+    <String>影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianStarFederationTech_ShortDec</Label>
+    <String>スター・フェデレーションの政府形態を使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianXenoCommerce_ShortDec</Label>
+    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianEnjoymentTech_Name</Label>
+    <String>娯楽</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianMeditationTech_Name</Label>
+    <String>瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianMeditationTech_ShortDec</Label>
+    <String>瞑想センターを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPlanetaryRefection_Name</Label>
+    <String>惑星の休養</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPlanetaryRefection_ShortDec</Label>
+    <String>交感センターを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianSerenityTech_Name</Label>
+    <String>セレニティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianSerenityTech_ShortDec</Label>
+    <String>ドラシアン寺院を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorAntiquities_Name</Label>
+    <String>プリカーサーの古物</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_AltarianPrecursorAntiquities_ShortDec</Label>
+    <String>プリカーサーの聖遺物箱を 建設できる。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

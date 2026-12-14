@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DreadLords_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 憂慮すべき報告が 入りました。 休眠していた ドレッドロードの コロニーが発見され、 それを見つけた 愚か者たちが彼らを 目覚めさせてしまったようです!
+唯一の望みは、 彼らが手に 負えないほど強大になる 前に、 その新たなコロニーを 破壊することです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この災厄を 復活させてはならない! 　ドレッドロードの殲滅を 最優先とする。
+[COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素早く攻撃を仕掛け、 銀河の各勢力に彼らの 殲滅への協力を 取り付けるべきだ。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DreadLords_DreadLords_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ついに相手にとって 不足のない敵が現れたか。 奴らを狩り出し、 絶滅させてやろう。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

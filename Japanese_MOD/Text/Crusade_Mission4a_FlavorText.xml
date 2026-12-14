@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>母星まで 追い詰められてもなお、 ドレンジンは降伏を 拒んだ。 人類を彼らの 脅威から守る他の 手段がない中、 D.L. ブラッドリーは災厄の 全力を彼らに解き放ち、 遥か昔に記された運命を 成就させた......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>その驚異的な 戦力にもかかわらず、 テラン艦隊はドレンジンを 倒せなかった。 人類の前途には暗黒の 日々が迫っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー提督。 人類が災厄に関する私達の 警告を無視したことを 残念に思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのとおりだ。 我々を止めに来たのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_TurnOneMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいえ。 これまでの 全てがあっても、 人類は今なお私達の 従兄弟です。 この銀河の他の誰よりも、 私達はあなた方と多くを 共有しています。 あなた方の悲劇は 私達自身の悲劇です。 最後まであなた方と共に 立ちましょう。
+
+それに正直に言えば? 災厄の物語の結末を、 この目で 見届けたいのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_TurnOneMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは終わりではない、 アルタリアン。 より良い何かの始まりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_TurnOneMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構。 ただ我々の邪魔はするな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>提督、 あの放射線嵐から 出てきたばかりの ドレンジン偵察艦を我が 艦隊が探知しました。 ドレンギに連絡されれば、 ドレンジンに我々の攻撃に 備える十分な時間を 与えてしまいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>交戦できる範囲に 誰かいるか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>近いですが、 十分ではありません。 どのみちもう 手遅れでしょう。 今にもドレンギへ 送信するはずです。
+
+待ってください。 災厄です。 欠片を放射コイルの前に 配置し直せば...... その力を集束させて、 この距離からでも偵察艦を 攻撃できるかもしれません。 ただし、 今すぐ 行動しなければなりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いや、 偵察艦は見逃せ。 まだ手の内を 明かすべきではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>災厄を起動します、 提督。 欠片が予想どおり力を 集束させています。 この配置では当然出力は 大幅に 落ちますが......
+
+ドカン。
+
+さよなら、 偵察艦。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました、 提督。 ですが残念です。 これで奴らに主力艦の 増産を急がせる時間を 与えてしまうかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ScoutUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>辿り着いたら吹き 飛ばすまでだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>提督、 何か...... おぞましいものがある ドレンジンのコロニーを 探知しました。 スキャンによると、 ドレンジンが最近の 胞子研究の大部分を 行っている 惑星のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あれで大勢の人が死んだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では始末するとしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの惑星への侵攻は 困難かもしれません、 提督。 上陸すれば我が軍の 兵士はほぼ確実に 感染するでしょう。 アルタリアンもおそらく 同様です。 胞子の異星心理学的作用が 報告されていることを 考えると、 通常の 軌道爆撃でさえ 危険かもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの汚らわしい ドレンジンどもめ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>無敵というわけではないはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 災厄という手もあります、 提督。 クルセイダーを惑星の 射程内に移動させれば、 研究施設を 破壊できるでしょう...... その惑星の 民間人全員もろともですが。
+
+大きな一歩です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンなら我々に 同じことをするだろう。 だから検討しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyUnhide3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>考えておかなければならないな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>クルセイダーは 配置につきました、 提督。 このコロニーの破壊を 進める 準備はよろしいですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 できている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いや、 気が変わった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解。 災厄を起動します。 欠片は 予想どおり 共鳴しています。 出力を40%に設定。
+
+そして...... 待ってください! アルタリアンから 通信です!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>うっ。 繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうかこのように災厄を 使わないでください、 ブラッドリー提督。 これが 後戻りできない 道へとあなたを導くことは 分かっているはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンが再びこの ウイルスを解き放つ危険は 冒せない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2B_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一度この力を使えば、 その味を 覚えてしまいます、 提督。 あなたはそれに溺れ、 どこを向いてもその機会と 必要性を 見出すようになるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony2B_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もういい。 通信を切れ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>災厄のチャージが 完了しました。 発射します。
+ 
+完了しました。 地表はほぼ完全に 壊滅しています。 ご自分が 何をしているか 分かっていることを 願います、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの忌々しい胞子 ウイルスを永久に 葬り去ったのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やらねばならなかったのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星から無線信号を 受信しています、 提督。 生存者がいます! 今後の攻撃を 一切停止すれば、 我らが帝国に加わると 誓っています。
+
+今のところはそれで 受け入れると 伝えておきます。 彼らの処遇は、 人類の部隊が 到着してから 検討すればよいでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それでいい。 先へ進もう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_CrusaderAttacksColony4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>む。 我々は帝国ではないぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyConquered_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>提督! なぜあの 輸送船にあそこへの着陸を 命じたのですか!? 地表に降り立った 海兵隊員は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
+
+我々は 何ということを......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_ColonyConquered_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんな......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あれがドレンギです、 提督。
+
+なんてことだ。 これまで見た中で最も 堅固な惑星です。 何年侵攻輸送船を投入し 続けても、 びくともしないでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々にはそれよりいいものがある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiUnhide_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>侵攻するつもりはなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうでした。 災厄ですね。
+
+あの惑星にいるドレンジン 全てを相手にするには、 全力を 使う必要があります。 惑星そのものすら 残らないでしょう。 そのためには クルセイダーをドレンギの 真正面に 配置する必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ならば、 まさにそうするまでだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>到着しました、 提督。
+
+待ってください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を根絶しに来たのか、 人間?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうしてほしいのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ついに仮面を 脱ぎ捨てたな! 結構。 銀河全体にお前たちの 本性を見せてやるがいい。 誰もがお前たちがどれほどの怪物か知ることになるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ここにいる 怪物はお前だけだ、 コナ卿。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河は我々に 感謝するだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいだろう。 さっさと終わらせろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrenginBeat3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このクズを画面から消せ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>災厄を起動します、 提督。
+
+この機会に 何か一言ありますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このような事態になって 残念だ。 だが人類は二度と 奴隷にはならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ない。 奴らはその栄誉に 値しない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。
+
+災厄が最大出力に 達します、 提督。 メインスクリーンに......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4a_DrengiAttack3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見せてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

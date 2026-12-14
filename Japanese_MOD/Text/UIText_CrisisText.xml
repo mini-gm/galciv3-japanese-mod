@@ -1,0 +1,2354 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Name</Label>
+    <String>危機:シミュレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Dec</Label>
+    <String>研究者たちが 驚くべき結論に達した。 銀河全体が 単なる シミュレーションにすぎないというのだ。 あらゆる恒星系、 惑星、 市民は 単なるコンピューターの プロセスであり、 我々の存在そのものが 現実ではないという。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice1Dec</Label>
+    <String>このシミュレーションを 制御している存在との 接触を試みる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice2Dec</Label>
+    <String>パニックを避けるため、 この情報を市民に隠す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice3Dec</Label>
+    <String>シミュレーションの限界を 見つけ出し、 それを悪用する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Name</Label>
+    <String>危機:シミュレーション(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Dec</Label>
+    <String>科学者たちが、 量子レベルで宇宙を 振動させようとする巨大な 送信機を開発した。 その振動は外部の観測者に 気づかれるほど大きく、 おそらく現実を 破壊することはないという。 どんなメッセージを 送ろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice1Dec</Label>
+    <String>「我々に新たな世界を、 住むべき 楽園をお与えください」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice2Dec</Label>
+    <String>「我々はなぜここにいるのか?」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice3Dec</Label>
+    <String>「存在するなら 証明してみせろ!」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1a_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1a_Dec</Label>
+    <String>科学者たちがメッセージを 発信した。 「我々に新たな世界を、 住むべき 楽園をお与えください」
+
+すぐには返答がなく、 誰かがメッセージを 聞いたのか、 そもそも 聞く者がいたのかと 思い始めた矢先、 科学者たちが支配下の 恒星系に無人の 惑星があることに 気づいた。 あらゆる記録と 測定値はそれが 昔からそこにあったと 示しているが、 以前に気づいた者は 誰もいない。 どうやらメッセージは 届いたようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1b_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1b_Dec</Label>
+    <String>科学者たちが送信機を 起動し、 {PLANETNAME}からメッセージを 発信した。 一瞬、 無数の次元が重なり合って 見えた。 その大半は 燃え盛っているか、 冷たい虚無だった。 {PLANETNAME}のあらゆる山、 建物、 市民、 そして送信機そのものの 原子までもがずれた。 それが終わると、 多くの 市民がただ消えていた。 奇妙なことに、 新たに現れた者も 少数いた。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口が半減[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1c_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1c_Dec</Label>
+    <String>科学者たちがメッセージを 発信した。 「我々はなぜここにいるのか?」
+
+ほぼ即座に答えが 返ってきた。 別の次元、 世界、 あるいは現実への門が 一瞬開き、 そこから見たこともない 艦船が現れたのだ。 既知宇宙の果て、 あるいはその先まで 航行できる艦だ。 市民はこの艦を 「メッセンジャー」と 呼ぶようになった。
+
+[COLOR=UIDefaultHighlight]無料の 「メッセンジャー」艦[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1d_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1d_Dec</Label>
+    <String>科学者たちが送信機を 起動し、 {PLANETNAME}からメッセージを 発信した。 一瞬、 無数の次元が重なり合って 見えた。 その大半は 燃え盛っているか、 冷たい虚無だった。 {PLANETNAME}のあらゆる山、 建物、 市民、 そして送信機そのものの 原子までもがずれた。 それが終わると、 多くの 市民がただ消えていた。 奇妙なことに、 新たに現れた者も 少数いた。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口が半減[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1e_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1e_Dec</Label>
+    <String>科学者たちがメッセージを 発信した。 「存在するなら 証明してみせろ!」
+
+ほぼ即座に答えが 返ってきた。 別の次元、 世界、 あるいは現実への門が 一瞬開き、 そこから見たこともない 艦船が現れたのだ。 単独で文明を 征服できるほどの 驚異的な戦艦だ。 答えは明らかなようだ。 この現実の彼方から応えた 何者かは、 あなたに明確な意図を 持っている。 征服だ。
+
+[COLOR=UIDefaultHighlight]無料の「報復」艦[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1f_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation1f_Dec</Label>
+    <String>科学者たちがメッセージを 発信した。 「存在するなら 証明してみせろ!」
+
+ほぼ即座に答えが 返ってきた。 どうやら誰かが 聞いていたようだが、 あなたを憎んでいるか、 ブラックユーモアの センスがあるかのどちらかだ。 返答は{PLANETNAME}に降り注ぐ一連の 隕石で、 何百万人もの命を奪った。 少なくとも証拠は 得られた。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口が半減[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Name</Label>
+    <String>危機:シミュレーション(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Dec</Label>
+    <String>市民は自分たちが シミュレーションの 一部であることに 気づかないまま、 生活を続けている。 一方、 科学者たちは独自の世界と 仮想の市民を内包する、 自分たちの シミュレーションを 作り始めた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice1Dec</Label>
+    <String>このシミュレーションを、 そこで 暮らす仮想市民にとっての 楽園にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice2Dec</Label>
+    <String>このシミュレーションを 市民が 楽しめるゲームとして 発売する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice3Dec</Label>
+    <String>このシミュレーションを 軍事技術の訓練に使う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2a_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2a_Dec</Label>
+    <String>最善を尽くしても、 シミュレーションから 苦しみを完全に 取り除くことはできない。 全ての経験が 同じでない限り、 必ず良いものと悪いものが 生まれる。 喜びと痛みは常に 存在するのだ。 哲学者たちはこの 教訓をじっくりと 考察している。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 +20 実用主義、 +20 悪意[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2b_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2b_Dec</Label>
+    <String>どのシミュレーションでも、 どれほど完璧であっても、 仮想市民は落ち込み、 堕落していく。 暴力と 無気力こそがあらゆる 実験の結末であり、 生命の唯一の 究極的結論であるようだ。 科学者たちはこの結果に 深く動揺している。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2c_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2c_Dec</Label>
+    <String>あなたのゲームは成長を 続けて銀河中でファンを 獲得し、 日常生活をそっちのけにしてプレイする者が続出するほどの人気となった。
+
+[COLOR=UIDefaultHighlight]全体効果:50ターンの間、 生産-10%、 影響力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2d_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2d_Dec</Label>
+    <String>熱意あるデザイナー、 開発者、 アーティストたちが 長時間懸命に 働いたにもかかわらず、 あなたのゲームは 期待したような大 ヒットにはならなかった。 代わりに、 開発に 費やしたのとほぼ同じ額を 稼いだだけだった。 ゲーム業界へようこそ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2e_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2e_Dec</Label>
+    <String>軍事シミュレーションにより、 過去10年、 さらにはここ数年の 軍事モデルでさえ、 いかに 嘆かわしいほど 時代遅れであるかが 明らかになった。 軍事戦略と能力の 変化はあまりに速く、 指揮官の訓練は 卒業する頃にはほぼ役に 立たなくなっている。 幸い、 このシミュレーションにより新たな進展があるたびに戦略を適応させ、 戦場でより効果的に 戦えるようになった。
+
+[COLOR=UIDefaultHighlight]全体効果:兵士能力と 抵抗力が恒久的に +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2f_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation2f_Dec</Label>
+    <String>軍事シミュレーションは 順調だったが、 隔離が破綻し、 製造施設の一つを 乗っ取られてしまった。 止めた時には、 すでに非常に 攻撃的な軍艦の艦隊が 作り出されていた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Name</Label>
+    <String>危機:シミュレーション(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Dec</Label>
+    <String>科学者たちは、 時間が一定なのは 我々がそう 体験しているからにすぎないと理論立てている。 シミュレーションの 視点からは、 時間は断続的に 進んでいるという。 もし「実時間」の領域を 隔離できれば、 シミュレーションを出し 抜き、 銀河の他の部分が 停止している瞬間を 利用できるのではないかと 推測している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice1Dec</Label>
+    <String>研究用コンピューターを 隔離し、 局所時間の外で処理を 続けられるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice2Dec</Label>
+    <String>時間に妨げられない、 艦船1隻を丸ごと 収められるほどの フィールドを作り出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3_Choice3Dec</Label>
+    <String>このような取り組みは 銀河そのものを 損なう恐れがある。 中止させよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3a_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3a_Dec</Label>
+    <String>研究用コンピューターを 局所時間から 隔離することに成功し、 何年分もの研究を数秒で 実行できるようになった。 だがある日、 隔離フィールドの中で 暗い影が動いているのが 見えた。 セイランのような 形をしていた。 しかし隔離フィールドを 開くと、 影は消えており、 機材もなくなっていた。 実験を 続けることはできないが、 少なくとも稼働中に得た 研究成果は残っている。
+
+[COLOR=UIDefaultHighlight]現在の研究を完了[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3b_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3b_Dec</Label>
+    <String>科学者たちは コンピューターを 局所時間から 隔離するための部屋を 用意した。 しかし計算が 間違っていた。 フィールドを起動すると、 コンピューターと研究所の 大部分が完全に消え失せ、 どこか別の現実へと 失われた。 いつか未来に 再び現れるかもしれない。 それまでは、 研究の大部分が 失われたままだ。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3c_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3c_Dec</Label>
+    <String>他の文明があなたの 新しい軍艦に気づいた。 物理法則を無視することで 銀河そのものを 損なう危険を冒していると 考えている。
+
+[COLOR=UIDefaultHighlight]全体効果:外交-2。 無料の「タイムレス」艦。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3d_Name</Label>
+    <String>危機:シミュレーション - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3d_Dec</Label>
+    <String>科学者たちは軍艦の周囲に 時間フィールドを 展開することに成功し、 驚異的な速度で 移動できるようにした。 彼らがまだ成功を祝って 乾杯している間に、 軍は艦の速度を 見誤るという無能ぶりを 発揮し、 初飛行で衛星に 突っ込ませて 破壊してしまった。 軍と科学者たちは互いに 悲劇の 責任をなすりつけ合い、 怒鳴り合いになった。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究と軍事生産-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3e_Name</Label>
+    <String>危機:シミュレーション - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheSimulation3e_Dec</Label>
+    <String>閣僚たちは、 あなたが自国の必要よりも 銀河の必要を 優先したことに感銘を 受けた。 これに触発され、 彼らも他勢力との 交渉においてあなたの 模範に倣うようになった。
+
+[COLOR=UIDefaultHighlight]全体効果:外交+2[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Name</Label>
+    <String>危機:革命</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Dec</Label>
+    <String>覆面の革命家たちの 小さいながらも 拡大しつつある集団が、 抗議活動を扇動し、 政府庁舎に放火している。 最新の襲撃では火が 集合住宅に燃え広がり、 2人が死亡した。 革命家たちは、 自分たちが火をつけたと 認めながらも、 この死は国家が延焼を 防ぐことすらできないほど 無能である証拠だと 主張している。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice1Dec</Label>
+    <String>革命家たちを招いて、 政治改革について話し 合う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice2Dec</Label>
+    <String>革命家たちを犯罪者として 非難し、 警察に 裁判にかけるよう命じる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice3Dec</Label>
+    <String>革命家たちを会合に招き、 のこのこ現れた愚か者は 全員処刑する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution_Choice3BonusDec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Name</Label>
+    <String>危機:革命(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Dec</Label>
+    <String>革命家たちとの会合は 実りあるものとなり、 話し合いからいくつかの 新たな施策が生まれた。 残念ながら、 これは他の 過激派グループにも、 交渉の席に着くために 暴力的な行動を 取るよう促してしまった。 そして彼らの 無謀さはさらなる死者を 生んでいる。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 成長-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice1Dec</Label>
+    <String>誰もが指導者と 直接話せるようにし、 その意見を 検討できるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定、 25ターンの間 社会生産力-5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice2Dec</Label>
+    <String>この連鎖を断ち切る。 過激派グループに 厳しく対処し、 これが影響力を 得る手段ではないことを 明確にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1_Choice3Dec</Label>
+    <String>これは間違いだった。 全員投獄しろ。 まずはさっき会った 革命家たちからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1a_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1a_Dec</Label>
+    <String>あなたの政府は、 市民を 大切にする手本となった。 特にある指導者は、 その思いやり、 誠実さ、 洞察力で名を 馳せるようになった。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1b_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1b_Dec</Label>
+    <String>暴力的な過激派グループに 屈したことで、 正当な団体が 無視されるようになった。 多くの良いアイデアが 埋もれ、 一部の平和的な組織は 順番を早めようと暴力に 走った。 かつて市民が請願書を 書いていたところで、 今では火が放たれている。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 支持率-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1c_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1c_Dec</Label>
+    <String>軍が革命家たちに 厳しく対処した。 彼らは速やかに 一網打尽にされて資産を 没収され、 政府の金庫に 結構な ボーナスをもたらした。
+
+[COLOR=UIDefaultHighlight]+350 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1d_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1d_Dec</Label>
+    <String>過激派グループは簡単には 鎮圧されない。 造船所を襲撃して数隻の 軍艦を掌握し、 それを使って民間船への 攻撃を始めた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1e_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution1e_Dec</Label>
+    <String>革命家たちを支持したかと 思えば 投獄するという急な 方針転換に、 市民は混乱している。 帝国中で暴動が 起きている。 だが時が経てば 収まるだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:5ターンの間、 士気-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Name</Label>
+    <String>危機:革命(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Dec</Label>
+    <String>警察の 努力にもかかわらず、 革命家たちの 襲撃はより頻繁かつ 攻撃的になっている。 捕まった数少ない者たちは 組織全体について何も 知らず、 指導者たちは依然として 活動し逃亡を続けている。 警察長官は無能か、 あるいは革命家たちとの 関わりにおいて 共犯ではないかと多くの 者が主張している。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice1Dec</Label>
+    <String>長官の予算を増やす。 成功するにはもっと資源が 必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定、 10ターンの間 収入-10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice2Dec</Label>
+    <String>噂が本当かどうか 確かめるため、 長官をひそかに 監視させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2_Choice3Dec</Label>
+    <String>警察は失敗した。 長官を投獄し、 軍に作戦を引き継がせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2a_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2a_Dec</Label>
+    <String>追加の資源が功を奏した。 警察は革命家たちの襲撃に 終止符を打ち、 追加予算を使って全惑星に 治安対策を展開した。
+
+[COLOR=UIDefaultHighlight]全体効果:抵抗力+10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2b_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2b_Dec</Label>
+    <String>数週間が過ぎても、 革命家たちを止めるための 大きな進展はない。 市民にとって、 これは政府がいかに 無力になったかを 示すさらなる証拠だ。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2c_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2c_Dec</Label>
+    <String>いかがわしいリアリティ 配信を見ていることを 除けば、 警察長官はごく普通の 市民のようだった。 だが1週間近く 経ったころ、 彼は使わない移動 チケットを買い、 代わりに近くの倉庫へ 向かった。 そこで エージェントたちが、 次の襲撃を計画中の彼と 革命指導者全員を 捕らえた。 襲撃が止み、 市民はあなたの成功を 称賛している。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2d_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2d_Dec</Label>
+    <String>エージェントたちは長官を 尾行したが、 いかがわしいリアリティ 配信を見ていることを 除けば、 ごく普通の 市民のようだった。 しかし長官は尾行に 気づいたに違いなく、 姿を消してしまった。 その間にも革命家たちの 襲撃は激化している。 市民にとって、 これは政府がいかに 無力になったかを 示すさらなる証拠だ。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2e_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution2e_Dec</Label>
+    <String>軍事行動によって 革命家たちの襲撃は 終わったが、 市民はその強権的な対応に 疑問を抱いている。 いずれにせよ、 軍を警察活動に 駆り出したことで本来の 任務の時間が奪われ、 外部の脅威に対して惑星の 安全が 損なわれるかもしれないのは間違いない。
+
+[COLOR=UIDefaultHighlight]全体効果:抵抗力-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Name</Label>
+    <String>危機:革命(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Dec</Label>
+    <String>会合に現れた革命家たちは 公開処刑された。 警察も同様に苛烈な措置を 取り、 まもなく友人や 家族までもがあなたの 「正義」から逃れようと 互いに密告し 合うようになった。 容疑者を一斉に 集める異端審問を 始めようとしたその時、 警察長官が名乗り出て、 自分こそが革命家たちの 指導者だと明かし、 革命の仲間たちに慈悲を 示すなら自らの身を差し 出すと申し出た。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice1Dec</Label>
+    <String>長官の取引を受け入れる。 革命は潰えた。 彼の支持者たちには 寛大な措置を取る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice2Dec</Label>
+    <String>取引はしない。 各人は自らの行動に責任を 負い、 その行いに応じて 裁かれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice3Dec</Label>
+    <String>取引はしない。 長官とその支持者、 そして念のため彼に 従っている疑いのある者も 相当数捕らえて処刑する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3a_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3a_Dec</Label>
+    <String>革命家たちの襲撃は 終わった。 だが長官の自己犠牲は、 彼を過激派グループの 殉教者にした。 グラフィティアーティストたちは政府庁舎に彼の肖像を描き、 彼の物語は他の文明にまで 届いた。 場所によっては、 それが我々について 唯一知られていることになるほどの人気だ。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 影響力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3b_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3b_Dec</Label>
+    <String>革命家たちの襲撃は 終わった。 だが長官の自己犠牲は、 彼を過激派グループの 殉教者にした。 彼の生き様は、 必要とあらば 暴力をもってでも 抵抗するよう彼らを 鼓舞している。 襲撃の後にはしばしば彼の 肖像のグラフィティが 残され、 あなたに反対する者たちを 団結させる 象徴となっている。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 支持率-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3c_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3c_Dec</Label>
+    <String>裏切り者の 長官がいなくなり、 警察は革命家たちの 一斉検挙を始めた。 彼らは速やかに 一網打尽にされて資産を 没収され、 政府の金庫に 結構な ボーナスをもたらした。
+
+[COLOR=UIDefaultHighlight]+600 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3d_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3d_Dec</Label>
+    <String>裏切り者の 長官がいなくなり、 警察は革命家たちの 一斉検挙を始めた。 だが革命家たちは簡単には 諦めない。 最後の反撃として工場に 爆弾を仕掛け、 生産を麻痺させた。 しかし警察がついに最後の 一人まで捕らえ、 彼らの抵抗は長くは 続かなかった。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 社会生産力-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3e_Name</Label>
+    <String>危機:革命 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3e_Dec</Label>
+    <String>革命は暴力的に 鎮圧された。 共犯の 疑いがある者でさえ 投獄または処刑された。 市民はこの決着のつけ方に 不満だという噂を 耳にしたが、 面と向かってそう言う者は 一人もいない。
+
+[COLOR=UIDefaultHighlight]+30 悪意[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3f_Name</Label>
+    <String>危機:革命 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_TheRevolution3f_Dec</Label>
+    <String>多くの革命家、 そして革命家と疑われた 者たちを捕らえて 処刑したことで、 さらに多くの市民が彼らの 大義に加わった。 彼らは協力して造船所を 占拠し、 必要とあらば武力で 自衛すると宣言した。 これはもはや 軍事行動である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Name</Label>
+    <String>危機:アポフィス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Dec</Label>
+    <String>直径370メートルの 小惑星が{PLANETNAME}に 向かっている。 科学者たちは、 この小惑星の衝突が 惑星にとって絶滅級の 事象になると 予測している。
+
+アマチュア天文学者たちが 小惑星の追跡を始め、 メディアは迫り来る終末を 報道してパニックを 引き起こしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice1Dec</Label>
+    <String>市民が 惑星から避難できるよう、 コロニー船の建造に生産を 集中させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice1BonusDec</Label>
+    <String>+5 慈悲、 10ターンの間 全生産-50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice2Dec</Label>
+    <String>科学者たちの反対を押し 切り、 小惑星にチームを 着陸させて爆破を試みる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice2BonusDec</Label>
+    <String>-10 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice3Dec</Label>
+    <String>小惑星を迎撃して 破壊できるほど強力で 高速な試作艦を建造する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis_Choice3BonusDec</Label>
+    <String>+5 悪意、 10ターンの間 全生産-50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Name</Label>
+    <String>危機:アポフィス(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Dec</Label>
+    <String>コロニー船を間に 合わせることはできた。 だが全員が 脱出できるほどには 到底足りない。 船に乗せてもらおうと 争う人々の間で暴動が 起きている。 誰が脱出し、 誰が取り残されるのか、 どうやって 決めるべきだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice1Dec</Label>
+    <String>誰の命も他の 誰かより 価値があるわけではない。 無作為の抽選で誰が 行くかを決める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice2Dec</Label>
+    <String>軍を派遣して統制を保ち、 最も優秀な市民を 避難させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1_Choice3Dec</Label>
+    <String>コロニー船は我々で 確保しておく。 小惑星の衝突後、 惑星に再入植するのに 必要になるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1a_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1a_Dec</Label>
+    <String>日ごとに新たな当選者が 発表される。 市民は大半が死ぬことを 理解しながらも、 生き残る少数の者に意識を 向け、 当選者たちを無事に コロニー船まで 送り届けた。 死を前にした彼らの犠牲と 思いやりの記憶は、 宇宙中で 語り継がれる 物語となった。
+
+[COLOR=UIDefaultHighlight]全体効果:50ターンの間 影響力+25%、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1b_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1b_Dec</Label>
+    <String>日ごとに新たな当選者が 発表される。 小惑星が近づき、 誰もが夜空に光る小惑星の 涙のような軌跡を 目にするようになると、 社会は崩壊し始めた。 コロニー船が離陸準備を 整える頃には、 暴動は 全面的なものになっていた。 市民は発射台に押し寄せ、 出発する 船にしがみついた。 コロニー船はひどく 損傷し、 離陸直後に墜落して 乗員全員が死亡した。 結局、 {PLANETNAME}から脱出できた者は 一人もいなかった。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1c_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1c_Dec</Label>
+    <String>選ばれる可能性を 高めようと、 市民が優先されそうな者を 狙ったことで、 {PLANETNAME}を凶悪な殺人の嵐が 襲った。 軍が介入して脱出者に 選ばれた者たちを 隔離するまでに、 何千人もの科学者、 発明家、 起業家が殺された。 コロニー船が離陸した時、 それは我々の最高の 可能性を乗せていた。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間 研究+25%、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1d_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1d_Dec</Label>
+    <String>軍は失敗した。 賄賂を受け取る腐敗した 者もいれば、 恐怖と絶望に駆られた 暴徒に 圧倒される弱い者もいた。 結局、 {PLANETNAME}から脱出できた者は 一人もいなかった。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1e_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis1e_Dec</Label>
+    <String>コロニー船は小惑星が{PLANETNAME}に 衝突するのを見届けた。 脱出手段を 待機させておきながら 使わないというあなたの 決定に、 今や蒸発した{PLANETNAME}の 市民以上に 唖然としているのは、 まだ燃え盛り放射能を 帯びた惑星に 再入植させるためコロニー 船に集められた 哀れな者たちだけだ。
+
+[COLOR=UIDefaultHighlight]全体効果:+20 悪意、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Name</Label>
+    <String>危機:アポフィス(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Dec</Label>
+    <String>相当な危険とほぼ不可能な 確率にもかかわらず、 救助チームは 迫り来る小惑星への着陸に 成功し、 爆薬を起爆させた。 その結果、 今度は5つの 小さな小惑星が{PLANETNAME}に 向かって突進している。 依然として我々は破滅の 運命にある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice1Dec</Label>
+    <String>小惑星を 宗教的な出来事として 崇める教団を立ち上げる。 人々を 落ち着かせる 助けになるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice2Dec</Label>
+    <String>素晴らしい出だしだ。 残りの 小惑星1つにつき1チーム、 計5つの救助チームを 送り出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2_Choice3Dec</Label>
+    <String>これから起こることに 対する救援を他の文明に 求め始める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2a_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2a_Dec</Label>
+    <String>意外にも、 教団は多くの惑星で大量の 信者を獲得した。 銀河中の人々が、 小惑星が{PLANETNAME}に衝突するのを 聖なる 出来事であるかのように 見守った。 {PLANETNAME}の生命にとっては 大惨事だったが、 多くの者がこの荒廃した 惑星を聖地として崇め、 小惑星衝突の物語は 銀河中で伝説となった。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)、{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2b_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2b_Dec</Label>
+    <String>意外にも、 教団は多くの惑星で大量の 信者を獲得した。 残念ながら、 彼らは小惑星がもたらした 大量死に少々熱狂しすぎ、 その例に倣って我々の 惑星で人々を殺し始めた。
+
+[COLOR=UIDefaultHighlight]全体効果:50ターンの間 成長-10%、{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2c_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2c_Dec</Label>
+    <String>救助チームがそれぞれ 小惑星の破片を{PLANETNAME}に大した 被害を 与えないほど小さく 爆破することに成功し、 銀河全体が唖然とした。 あまりにありえない 結果だったため、 他の文明はそれが 宇宙開発計画を 支持するためにあなたが 作った プロパガンダにすぎないと 考えている。 だが{PLANETNAME}の市民はそれが 真実だと知っており、 決してあなたを 忘れないだろう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2d_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2d_Dec</Label>
+    <String>これは史上最悪の 計画だったかもしれない。 救助チームのうち2つは 担当の破片を完全に 外した。 1つは爆薬で自爆し、 残りの2つは小惑星が{PLANETNAME}に 衝突した時、 まだその上で爆薬を 仕掛けようとしていた。 だが少なくとも、 誰もがこのばかげた計画で 忙しくしていたおかげで、 迫り来る破滅を 心配する 暇はあまりなかった。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2e_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis2e_Dec</Label>
+    <String>小惑星が{PLANETNAME}に衝突すると、 他の文明はお悔やみの 言葉を寄せた。 残念ながら、 それ以外にはほとんど何も 寄せてくれなかった。
+
+[COLOR=UIDefaultHighlight]全体効果:外交+2、{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Name</Label>
+    <String>危機:アポフィス(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Dec</Label>
+    <String>最善を尽くしたものの、 小惑星を迎撃するために 設計された試作艦の製造は 予定より遅れている。 全システムの試験を 終えないまま発進させる 必要がある。 どのシステムに 注力すべきだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice1Dec</Label>
+    <String>兵器だ。 小惑星を小さな破片に 砕くだけでなく、 粉砕しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice2Dec</Label>
+    <String>エンジンだ。 小惑星に 追いつけなければ、 他の何も意味がない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3_Choice3Dec</Label>
+    <String>シールドだ。 全速力で小惑星に 体当たりして、 軌道を逸らしてみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3a_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3a_Dec</Label>
+    <String>コードネーム「ゴリアテ」の試作艦が、 迫り来る小惑星を 迎撃すべく発進した。 深宇宙で、 エンジンを括り付けた 巨大な レーザーキャノンにすぎない艦が小惑星に迫るのを、 銀河中が見守った。 科学者たちは、 兵器だけでは不十分でも 艦の衝突が 役立つかもしれないと 考え、 ゴリアテを小惑星に 突入させるよう 設定していた。 ついに十分近づくと ゴリアテは発砲し、 一瞬、 銀河は固唾をのんで結果を 待った。 センサーが更新されると、 小惑星はほとんど塵と 化しており、 ゴリアテはほぼ無傷で 破片の中を 通り抜けていた。 ゴリアテは次の任務の 準備ができている。 {PLANETNAME}は救われた。
+
+[COLOR=UIDefaultHighlight]無料のゴリアテ艦[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3b_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3b_Dec</Label>
+    <String>コードネーム「ゴリアテ」の試作艦が、 迫り来る小惑星を 迎撃すべく発進した。 深宇宙で、 エンジンを括り付けた 巨大な レーザーキャノンにすぎない艦が小惑星に迫るのを、 銀河中が見守った。 科学者たちは、 兵器だけでは不十分でも 艦の衝突が 役立つかもしれないと 考え、 ゴリアテを小惑星に 突入させるよう 設定していた。 ついに十分近づくと ゴリアテは発砲し、 一瞬、 銀河は固唾をのんで結果を 待った。 センサーが更新されると、 小惑星は{PLANETNAME}に 直撃はしないものの、 甚大な被害をもたらすほど 近くを通過することが 分かった。 小惑星が通過すると、 地震、 竜巻、 火山噴火が惑星を襲った。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口が半減[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3c_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3c_Dec</Label>
+    <String>コードネーム「アークエンジェル」の試作艦が、 迫り来る小惑星を 迎撃すべく発進した。 銀河中が見守る中、 艦は兵器の射程まで 接近したが、 兵器が作動しなかった。 科学者たちは 慌てふためいた末、 捨て身の策を考え出した。 アークエンジェルは 小惑星に着陸し、 しっかりと固定した上で 強力なエンジンを 全開にした。 銀河は長く静かな数分間、 結果を待った。 ついにセンサーが 更新され、 小惑星の軌道が変わり、 もはや{PLANETNAME}に 衝突しないことが 示された。 市民が歓声を上げる中、 アークエンジェルは 小惑星から離脱し、 次の任務を待っている。
+
+[COLOR=UIDefaultHighlight]無料の アークエンジェル艦[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3d_Name</Label>
+    <String>危機:アポフィス - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3d_Dec</Label>
+    <String>コードネーム「アークエンジェル」の試作艦が、 迫り来る小惑星を 迎撃すべく発進した。 銀河中が見守る中、 艦は兵器の射程まで 接近したが、 兵器が作動しなかった。 科学者たちは 慌てふためいた末、 捨て身の策を考え出した。 アークエンジェルは 小惑星に着陸し、 しっかりと固定した上で 強力なエンジンを 全開にした。 銀河は長く静かな数分間、 結果を待った。 センサーが更新されると、 真実が明らかになった。 アークエンジェルは 小惑星が{PLANETNAME}に 直撃しない程度には軌道を 変えた。 だがそれでも、 {PLANETNAME}を一時的に地獄絵図に 変えるほど近くを 通過するだろう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口が半減[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3e_Name</Label>
+    <String>危機:アポフィス - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Apophis3e_Dec</Label>
+    <String>計画は成功し、 試作艦が小惑星に激突して 軌道を逸らした。 艦のパイロットたちは{PLANETNAME}を 救うために命を捧げた。 各惑星で市民があなたの 成功に歓声を上げている。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Name</Label>
+    <String>危機:分離独立</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Dec</Label>
+    <String>何百万人もの市民が、 何世代にもわたって住民の 住まいとなるよう 設計された民間所有の 宇宙基地群「アスパイア・コレクティブ」に加わった。 今、 アスパイア・コレクティブは主権を宣言している。 従来の法は土地の所有に 基づいて主権を 認めており、 完全に宇宙空間に 存在する自分たちにはその 法は適用されない、 というのが彼らの主張だ。 顧問たちは、 彼らの 宇宙基地がある宙域は 我々が支配しており、 これほど多くの 優秀な市民を 吸い取られれば我々は 弱体化し、 危険な前例となると 反論している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice1Dec</Label>
+    <String>独立を認める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice1BonusDec</Label>
+    <String>+5 慈悲、 25ターンの間 成長-10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice2Dec</Label>
+    <String>独立は認めるが、 我々の国境内に 存在する代価として 貢納させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice2BonusDec</Label>
+    <String>+5 実用主義、 収入+10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice3Dec</Label>
+    <String>彼らは国家に属している。 兵士を送り込んでそれを 分からせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Name</Label>
+    <String>危機:分離独立(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Dec</Label>
+    <String>アスパイア・コレクティブから暴力的な内紛の報告が届いている。 海賊が基地で 取引をしているという 噂があり、 資源不足から多くの者が 我々の帝国を離れた決断を 疑問視している。 再統合を訴える者もおり、 我々に支援を 求めているが、 アスパイアはこれを 反逆として扱っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice1Dec</Label>
+    <String>我々を支持する者たちに 大使と医療援助を送る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice1BonusDec</Label>
+    <String>+5 慈悲、 -50 クレジット、 {STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice2Dec</Label>
+    <String>この事態が平和的に 解決することはない。 我々を支持する者たちに 武器を提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice2BonusDec</Label>
+    <String>+5 悪意、 {STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1_Choice3Dec</Label>
+    <String>彼らの内政には 関わらない。 もはや我々の 関知するところではない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1a_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1a_Dec</Label>
+    <String>大使は再統合を求めて 抗議する人々と共に 立った。 彼はアスパイアの警察に 殴打され逮捕された。 釈放された際、 我々の惑星に戻らなければ 殺すと警告されたが、 彼はアスパイアの 宇宙基地に留まった。 彼はメディアに語った。 アスパイアが自由を 求めた時、 それは与えられた。 だが自らの民が声を 上げたいと望んだ時、 アスパイアは暴力で 応えたのだと。 彼の話は宇宙基地の住民を 奮い立たせ、 アスパイアの指導部が彼の 殺害を命じた時、 アスパイアの兵士たちは 命令に従うことを 拒否した。
+
+アスパイアの指導部は 打倒され、 宇宙基地は我々の帝国への 復帰を求めた。 我々の大使はその 思いやりと決意で名を 馳せた。
+
+[COLOR=UIDefaultHighlight]無料の宇宙基地、 新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1b_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1b_Dec</Label>
+    <String>我々の 支援にもかかわらず、 復帰を訴える者たちは 反逆罪で逮捕された。 我々は市民がアスパイアに 加わるのを自由に 認めたのに、 アスパイアは復帰を 口にした同じ市民を 投獄した、 と多くの者が 指摘している。 我々の 寛大さにもかかわらず、 アスパイアは 権威主義的な支配に 陥りつつあり、 市民は今なお我々の惑星を 離れて彼らに 加わっている。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1c_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1c_Dec</Label>
+    <String>アスパイアの宇宙基地での 対立は暴力化し、 双方で市民が死亡した。 あなたの武器によって、 再統合の支持者たちは 宇宙基地を奪取した。 だがその前に、 アスパイアの軍は脱出用の 宇宙船を 何隻か奪っていった。
+
+[COLOR=UIDefaultHighlight]海賊艦が出現、 無料の宇宙基地[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1d_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1d_Dec</Label>
+    <String>アスパイアの宇宙基地での 対立は暴力化し、 双方で市民が死亡した。 数で劣りながらも、 再統合の支持者たちは 宇宙船を1隻奪って 脱出することに成功した。 だが宇宙基地は 残っており、 近隣の惑星から市民を 引き寄せ続けている。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 無料のフリゲート艦[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1e_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession1e_Dec</Label>
+    <String>帝国への復帰を 訴える者たちは暴力的に 鎮圧された。 我々は彼らの 好きにさせることを 選んだが、 海賊はそれほど 無関心ではなく、 今やアスパイアの 宇宙基地で公然と取引し、 近隣のコロニーを 襲撃している。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 海賊艦が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Name</Label>
+    <String>危機:分離独立(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Dec</Label>
+    <String>しばらくの間、 アスパイア・コレクティブとの取り決めはうまくいっていた。 彼らは定期的に上納金を 納め、 おとなしくしていた。 だが今、 彼らの住民は資源不足を 訴え、 上納金のせいで住民の 生活を支えられないと 非難している。 そしてついに支払いが 滞り、 近いうちに 支払えそうにもない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice1Dec</Label>
+    <String>上納金が高すぎる。 払える額まで引き下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice2Dec</Label>
+    <String>上納金を廃止し、 代わりにアスパイアに 政府の契約を 請け負わせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice2BonusDec</Label>
+    <String>+5 実用主義、 {STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice3Dec</Label>
+    <String>負債の穴埋めとして、 力ずくで資産を差し 押さえる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2_Choice3BonusDec</Label>
+    <String>+5 悪意、 {STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2a_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2a_Dec</Label>
+    <String>上納金が高いという不満は 続いているものの、 減額によってアスパイアは 収支を均衡させ、 住民へのサービス提供を 始めることができた。 今のところ彼らは 安定しており、 支払いを続けられる。 そして近隣の 惑星から住民を 集め続けている。
+
+[COLOR=UIDefaultHighlight]収入宇宙基地が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2b_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2b_Dec</Label>
+    <String>アスパイアに 小規模な製造業務を回し 始めた。 彼らは我々の国境内に 留まる見返りとして、 喜んで原価で 請け負っている。 これにより近隣の 全造船所と惑星の効率と 生産が向上した。
+
+[COLOR=UIDefaultHighlight]製造宇宙基地が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2c_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2c_Dec</Label>
+    <String>アスパイアに 小規模な製造業務を回し 始めた。 彼らは我々の国境内に 留まる見返りとして、 原価で請け負っている。 これにより製造の生産性は 大幅に向上したが、 多くの者がアスパイアの 提供する粗悪な部品を 疑問視し、 軍艦に使えば 将来問題になるのではと 懸念している。
+
+[COLOR=UIDefaultHighlight]製造宇宙基地が出現、 100ターンの間 艦船耐久値-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2d_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2d_Dec</Label>
+    <String>アスパイアは我が 軍による債権回収を 一時阻止しようとしたが、 すぐに鎮圧された。 兵士たちが負債を 返済するのに十分な積荷を 持ち出していくのを、 彼らはどうすることもできなかった。 今のところ負債は 清算されたが、 彼らは我々の仕打ちを 忘れず、 将来厄介な 存在になるだろう。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 +300 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2e_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession2e_Dec</Label>
+    <String>アスパイアは 自衛のため我々の艦船の 1隻に発砲し、 撃沈した。 彼らは誇大妄想に 取り憑かれており、 鎮圧が必要だ。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Name</Label>
+    <String>危機:分離独立(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Dec</Label>
+    <String>兵士たちは数週間統制を 保っていた。 だが新たに武装した アスパイアの 部隊による突然の蜂起に 不意を突かれた。 兵士たちは 反応する間もなく 投獄された。 今、 アスパイアは主権を 認めるまで彼らを 解放しないと脅している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice1Dec</Label>
+    <String>兵士の解放と引き換えに 独立を認める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice2Dec</Label>
+    <String>アスパイアの指導部を 説得するため大使を 派遣する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice3Dec</Label>
+    <String>チームを送り込んで 宇宙基地に乗り込み、 投獄された兵士を力ずくで 救出する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3a_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3a_Dec</Label>
+    <String>アスパイアは 何事もなく兵士たちを 解放し、 独立を祝った。 報道は、 勝ち誇った様子で我が 帝国に 立ち向かい屈服させたと 語るアスパイア 指導者たちの インタビューで 溢れている。 あなたが赤ん坊や鳩や プリンの器にひれ 伏す風刺漫画が人気を 博している。 これにより、 さらに多くの市民が我々の 惑星を離れアスパイアへ 移住している。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 25ターンの間 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3b_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3b_Dec</Label>
+    <String>大使はアスパイアの 指導部にただ一つの 選択肢を提示した。 拘束した兵士を解放せよ、 さもなくば今後一切の 交渉は行わない。 それが果たされるまで アスパイアは 宣戦布告したものと 見なし、 それに対する唯一の応答は 軍事行動になると 主張した。 アスパイアの指導部が 折れるまで 数日かかったが、 彼らは兵士たちを解放し、 本格的な交渉が始まった。 彼らと緊密に協力し、 大使は近隣の 惑星から物資を 購入する限り 留まってよいという 合意をまとめた。 アスパイアは同意し、 大使はその毅然とした 姿勢と交渉術で 称えられた。
+
+[COLOR=UIDefaultHighlight]収入宇宙基地が出現、 新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3c_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3c_Dec</Label>
+    <String>何日も交渉したが 進展はない。 アスパイアの指導部は、 要求を呑まなければ捕虜の 兵士の一人を エアロックから放り出すと 脅した。 大使は毅然とした態度を 崩さず、 彼らは脅しを実行した。 我々は直ちに大使を 召還した。 兵士の一人が死んだ。 これはもはや外交の 問題ではない。
+
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 25ターンの間 士気-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3d_Name</Label>
+    <String>危機:分離独立 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3d_Dec</Label>
+    <String>将軍は兵士たちが不意を 突かれたことを 恥じていた。 今こそその汚名を 返上する時だ。 艦船が全ての ドッキングポートに 取り付き、 重装甲の兵士たちが 宇宙基地になだれ 込む一方、 重武装の軍艦が造船所の 上空で動きを待ち構えた。 数発の銃声が響いたが、 兵士たちがすばやく 宇宙基地を制圧・占拠し、 死傷者は出なかった。 将軍が宇宙基地に足を 踏み入れると、 アスパイアの指導者たちは 逮捕された。 宇宙基地は完全に我々の 支配下に入った。
+
+[COLOR=UIDefaultHighlight]無料の宇宙基地、 新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3e_Name</Label>
+    <String>危機:分離独立 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Secession3e_Dec</Label>
+    <String>軍は兵士たちが不意を 突かれたことを 恥じていた。 今こそその汚名を 返上する時だ。 艦船がドッキングポートに 取り付き、 重装甲の兵士たちが 宇宙基地になだれ込んだ。 数発の銃声が響き、 若干の死傷者も出たが、 兵士たちは宇宙基地を 制圧・占拠した。 だがその前に、 アスパイアの指導者たちは 艦船で脱出し逃亡した。
+
+[COLOR=UIDefaultHighlight]無料の宇宙基地、 海賊艦が出現[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Name</Label>
+    <String>危機:宇宙怪獣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Dec</Label>
+    <String>これまで 見たどんな艦船よりも 巨大な恐ろしい宇宙の獣が 既知宇宙の辺境に現れ、 こちらへ向かっている。 それが何を 望んでいるのか、 そもそも何かを 望んでいるのか、 誰にも分からない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice1Dec</Label>
+    <String>その生物との接触を 試みる。 平和的に 共存できるか確かめよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice2Dec</Label>
+    <String>艦隊を集結させて 追い払う(あるいは 戦う)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice3Dec</Label>
+    <String>その獣の捕獲を試みる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Name</Label>
+    <String>危機:宇宙怪獣(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Dec</Label>
+    <String>獣は従来の 通信プロトコルには 一切反応しないが、 注意を引くことはできた。 怪獣はまもなく進路を 変え、 我々の 惑星へまっすぐ 向かってきた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice1Dec</Label>
+    <String>意思疎通の努力を 倍増させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice2Dec</Label>
+    <String>戦う計画を立てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1_Choice3Dec</Label>
+    <String>コロニーから避難する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1a_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1a_Dec</Label>
+    <String>まさに最後の瞬間、 科学者の一人が獣が ニュートリノ放射に 反応することを発見した。 それを使って獣を コロニーから引き離し、 深宇宙へと誘導した。 その科学者は惑星を 怪物から救ったことで名を 馳せた。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1b_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1b_Dec</Label>
+    <String>怪獣との意思疎通の 試みはすべて失敗した。 {PLANETNAME}に到達すると、 怪獣はやすやすとそれを 破壊し、 宇宙の深淵へと 帰っていった。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}が壊滅[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1c_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1c_Dec</Label>
+    <String>奇跡的に、 土壇場の防衛が功を 奏した。 獣に損傷は 与えられなかったが、 十分に驚かせて、 より楽な獲物を求めて 他所へ 向かわせることができた。 戦いに関わった全員が 貴重な教訓を得た。
+
+[COLOR=UIDefaultHighlight]全体効果:艦船の 航続距離+3[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1d_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1d_Dec</Label>
+    <String>防衛を 準備する 時間がほとんどなく、 艦隊に勝ち目はなかった。 生物はコロニーの 防衛をやすやすと破壊し、 今や我々の艦船に食欲を 抱くようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1e_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster1e_Dec</Label>
+    <String>{PLANETNAME}から全市民の避難に 成功した。 獣は未知の エネルギー兵器で コロニーをすばやく無残に 破壊した。 それは深宇宙へ帰り、 二度と姿を 見せることはなかった。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}が壊滅、 無料のコロニー船2隻[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Name</Label>
+    <String>危機:宇宙怪獣(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Dec</Label>
+    <String>獣に立ち向かうため艦隊を 集結させたが、 獣はひるむことなく前進を 続けた。 ついに保有する最強の 兵器で獣を撃った。 これが獣の注意を引いた。 獣は進路を変え、 艦隊に接近してきた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice1Dec</Label>
+    <String>その存在との意思疎通を 試みる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice2Dec</Label>
+    <String>もう一度撃て。 もっと強く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2_Choice3Dec</Label>
+    <String>逃げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2a_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2a_Dec</Label>
+    <String>必死に通信を 確立しようとする中、 獣が接近して艦船の1隻を 破壊し、 ニュートリノバーストが 放出された。 これが獣の注意を引いた。 とっさの判断で、 将軍の一人が制御された ニュートリノバーストを 使い、 獣を艦隊の他の 艦から慎重に引き離した。 この将軍の機転は、 全惑星に彼の名を 轟かせた。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2b_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2b_Dec</Label>
+    <String>意思疎通の試みはすべて 失敗した。 獣は防衛艦隊を圧倒し、 より楽な獲物を求めて 去っていった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2c_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2c_Dec</Label>
+    <String>兵器はほとんど損傷を 与えられなかったが、 獣をひるませることはできたようだ。 獣は進路を変え、 より楽な獲物を求めて 我々の 文明から離れていった。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2d_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2d_Dec</Label>
+    <String>獣を追い払う試みはすべて 失敗した。 獣はコロニー艦隊を 圧倒し、 今や我々の艦船の味を 覚えてしまった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2e_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster2e_Dec</Label>
+    <String>全艦に撤退を命じ、 散開させた。 獣はそのうちの1隻を 追おうとしたが、 すぐに諦め、 我々の 文明から離れてさまよい 去った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Name</Label>
+    <String>危機:宇宙怪獣(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Dec</Label>
+    <String>研究船が接近し、 爆薬や電気ショックを 使った多くの実験の末、 獣がニュートリノ 放射装置に 引き寄せられることを 発見した。 捕獲したとはとても 言えないが、 これでパンくずを撒いて 誘導できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice1Dec</Label>
+    <String>生物を制御するための ニュートリノ制御装置を 作る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice2Dec</Label>
+    <String>純粋な武力によって生物を 服従させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3_Choice3Dec</Label>
+    <String>危険すぎる。 生物を誘導して遠ざける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3a_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3a_Dec</Label>
+    <String>ニュートリノの痕跡が、 新たに開発した 制御装置へと生物を 引き寄せた。 装置は無事に生物に 取り付けられ、 文明全体が見守る中、 科学者たちが生物に最初の 命令を下した。 文明全体が見守る中、 生物は命令に従い、 科学者たちが指し 示す場所へ嬉々として 移動し、 あらゆるものを攻撃した。
+
+[COLOR=UIDefaultHighlight]無料の宇宙怪獣[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3b_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3b_Dec</Label>
+    <String>ニュートリノの痕跡が、 新たに開発した 制御装置へと生物を 引き寄せた。 装置は無事に生物に 取り付けられ、 文明全体が見守る中、 科学者たちが生物に最初の 命令を下した。 どうやら制御装置の何かが 故障したらしい。 予想どおりに 誘導されるどころか、 生物は暴れ出し、 目に入るものすべてを 攻撃し始めた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3c_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3c_Dec</Label>
+    <String>艦隊は持てる全てを生物に 叩き込んだ。 宇宙は爆発、 レーザー、 破片が飛び交う極彩色の 悪夢と化した。 生物は砲撃に 耐えたものの、 ついに力尽き、 疲れ果て傷ついた姿で 宇宙を漂った。 もう一斉射撃するぞと 脅すと、 生物は艦隊に 追い立てられて 動き出した。
+
+[COLOR=UIDefaultHighlight]無料の宇宙怪獣[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3d_Name</Label>
+    <String>危機:宇宙怪獣 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3d_Dec</Label>
+    <String>艦隊は持てる全てを生物に 叩き込んだ。 宇宙は爆発、 レーザー、 破片が飛び交う極彩色の 悪夢と化した。 花火が収まっても 生物はまだそこにおり、 怒り狂っていた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3e_Name</Label>
+    <String>危機:宇宙怪獣 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_SpaceMonster3e_Dec</Label>
+    <String>ニュートリノのパンくずを 使い、 獣を既知宇宙の果てまで 誘導した。 獣はさまよい 去っていった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Name</Label>
+    <String>危機:反逆の将軍</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Dec</Label>
+    <String>最も尊敬される将軍の 一人が、 あなたの統治に 反対する陰の工作を 始めた。 異星文明の脅威を考えれば 軍事費が少なすぎると 憤っているのだ。 彼は急速に支持を 集めており、 クーデターが差し 迫っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice1Dec</Label>
+    <String>将軍を説得する。 銀河帝国というあなたの 構想を 支持するよう説き伏せる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice2Dec</Label>
+    <String>放っておく。 臣民があなたを 裏切ることなどない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice3Dec</Label>
+    <String>その愚か者を処刑しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Name</Label>
+    <String>危機:反逆の 将軍(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Dec</Label>
+    <String>反逆の将軍を私室に 呼び出し、 彼に関する噂について 釈明させた。 彼は何も否定せず、 最善を尽くしても 説得できそうにないのは 明らかだった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice1Dec</Label>
+    <String>放っておく。 臣民があなたを 裏切ることなどない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice2Dec</Label>
+    <String>将軍を買収する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定、 -50 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1_Choice3Dec</Label>
+    <String>その愚か者を処刑しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1a_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1a_Dec</Label>
+    <String>まさにあなたの 言うとおりだった。 数日のうちに将軍は姿を 消した。 間違いなく忠実な臣民の 一人が始末したのだろう。 この件を知る者は皆、 あなたの対処の 仕方にひそかに 感心している。
+
+[COLOR=UIDefaultHighlight]50ターンの間、 士気+10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1b_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1b_Dec</Label>
+    <String>あなたの考えは 半分しか 当たっていなかった。 放置された将軍は、 あなたの統治に多くの 疑念を投げかけた。 しばらく後、 彼は配下の者に 暗殺された。 裏切り者は誰にも忠誠を 誓わないものだ。 だが、 損害はすでに出ていた。
+
+[COLOR=UIDefaultHighlight]50ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1c_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1c_Dec</Label>
+    <String>将軍は虚栄心が強く、 現代生活の贅沢に 目がない人物だった。 彼は簡単に買収され、 まもなくあなたの最も 熱心な支持者の 一人となった。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1d_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1d_Dec</Label>
+    <String>将軍は金を受け取ったが、 それを弱さの表れと 受け取り、 扇動をいくらか 控えただけだった。 あなたの支持基盤は日に 日に削られていく。
+
+[COLOR=UIDefaultHighlight]50ターンの間、 士気-10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1e_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral1e_Dec</Label>
+    <String>あなたに 逆らってはならないことを 皆に知らしめるため、 裏切り者の処刑を命じた。 教訓は伝わった。 おまけに、 彼の財産を整理したことで 国庫が少し潤った。
+
+[COLOR=UIDefaultHighlight]+350 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Name</Label>
+    <String>危機:反逆の 将軍(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Dec</Label>
+    <String>将軍がクーデターを 開始した。 予想どおり、 臣下の大多数はあなたの 大義に忠実なままだった。 だが全員ではない。 将軍の言葉に揺さぶられた 者もおり、 彼らは権力を奪取しようと 軍艦の一部を掌握した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice1Dec</Label>
+    <String>放っておけ。 我が民はすぐに道理を 悟るだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice2Dec</Label>
+    <String>部隊を送り込んで反乱を 鎮圧する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice3Dec</Label>
+    <String>将軍の要求を呑み、 軍事費を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2_Choice3BonusDec</Label>
+    <String>収入-10%、 軍事+5%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2a_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2a_Dec</Label>
+    <String>臣民は期待どおり忠実で、 まもなく将軍を帝国の 国境の外へと完全に 追放した。 むしろこの経験によって、 あなたへの支持は 一層強まった。
+
+[COLOR=UIDefaultHighlight]25ターンの間 士気+10%、+20 慈悲[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2b_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2b_Dec</Label>
+    <String>{PLANETNAME}の臣民は裏切り者の 巧みな弁舌の 餌食となった。 コロニーは我々の手に 残るものの、 彼らは永遠に我々への 敵意に 毒されたままだろう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2c_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2c_Dec</Label>
+    <String>部隊は{PLANETNAME}の 反乱軍をやすやすと 鎮圧し、 その過程での損害は取るに 足らないものだった。 帝国中の誰もが、 あなたに逆らう代償を 思い知った。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気と影響力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2d_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2d_Dec</Label>
+    <String>部隊は反乱軍を 鎮圧したが、 民間人に多大な犠牲を 出さずには済まなかった。 報道は破壊された学校や、 患者と死者の対応に 追われる病院の映像で 溢れている。 破壊の光景は帝国中で 不評を買った。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気と影響力-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2e_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral2e_Dec</Label>
+    <String>将軍はあなたの提案を 受け入れ、 支持者たちと成功を祝して 乾杯した。 差し迫った危機は 回避されたものの、 市民は一人の反逆将軍に 政策を強要させるとは 政府は弱体に違いないと 囁き合っている。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気-5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Name</Label>
+    <String>危機:反逆の 将軍(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Dec</Label>
+    <String>反逆の将軍は 何週間にもわたる激しい 軍事裁判にかけられた。 彼は無実を主張し、 証言を翻す証人もいれば、 ただ姿を消す証人もいた。 判決発表の前日、 軍事法廷は有罪とするのに 必要な証拠を 持っていないと 告げられた。 ほとんどの者は、 彼が積極的にクーデターを 企てていたと 信じているにもかかわらず。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice1Dec</Label>
+    <String>軍事法廷と話をさせる者を 送る。 説得できるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice2Dec</Label>
+    <String>科学者たちに将軍の 通信システムを 調べさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3_Choice3Dec</Label>
+    <String>帝政において 証拠など必要ない。 とにかく有罪にして 処刑しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3a_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3a_Dec</Label>
+    <String>顧問は軍事法廷の 各メンバーと面会し、 全ての証拠を共に 検討した。 決定的な証拠は 一つもないとしても、 奇妙な会合、 紛失したメッセージ、 不審な移動の山を 積み重ねれば 説得力のある論拠になると 主張した。
+
+判決が発表されると、 顧問は法廷に有罪判決を 下させるのに 十分な働きをしたことが 分かった。 将軍はこれは不当だと 叫んでいるが、 あなたは正義の天秤を 狂わせたわけではないと 知って安心している。 少しばかり自分に有利に 傾けたかもしれないとしても。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 コロニー毎に影響力+5[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3b_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3b_Dec</Label>
+    <String>顧問は軍事法廷の 各メンバーと面会し、 全ての証拠を共に 検討した。 決定的な証拠は 一つもないとしても、 奇妙な会合、 紛失したメッセージ、 不審な移動の山を 積み重ねれば 説得力のある論拠になると 主張した。
+
+だが結局、 それでは不十分だった。 法廷は将軍を無罪とし、 彼は釈放された。 彼は{PLANETNAME}に隠棲し、 その惑星はたちまちあなたへの敵意に毒された。 もっとも、 そのどれも彼の仕業だと 突き止めることはできないのだが。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3c_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3c_Dec</Label>
+    <String>科学者の一人が、 将軍が製造工場で共謀者と 会っていたことを 突き止めた。 その部屋では炉が金属棒を 製造していた。 設備は非常に精密で、 部屋の中の声だけで 熱い金属に微細な痕跡が 残るほどだった。 その痕跡を 計測することで、 科学者は部屋で交わされた 会話を再生し、 将軍がクーデターを 計画していた証拠を 聞き取ることができた。
+
+その証拠に基づき、 将軍は有罪となった。 市民はあなたの公正さと、 証拠を見つけ出した 科学者の才能を 称賛している。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3d_Name</Label>
+    <String>危機:反逆の将軍 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3d_Dec</Label>
+    <String>科学者たちは収集された 全データを何日もかけて 精査したが、 誤って記録の一部を 削除してしまった。 法廷は遅延と彼らの 無能さに苛立っている。 結局、 法廷は将軍を無罪とし、 彼は釈放された。 彼は{PLANETNAME}に隠棲し、 その惑星はたちまちあなたへの敵意に毒された。 もっとも、 そのどれも彼の仕業だと 突き止めることはできないのだが。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3e_Name</Label>
+    <String>危機:反逆の将軍 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_RogueGeneral3e_Dec</Label>
+    <String>軍事法廷の判決は 発表されず、 証言は機密扱いとなった。 だが反逆の将軍の処刑は、 あなたに対して陰謀を 企てる者への警告として、 メディアで大々的に 報じられた。 市民の大半は裁判が 結審しなかったことにすら 気づかなかったが、 一部の者は法廷があなたの 策略の 操り人形にすぎないと 感じている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Name</Label>
+    <String>危機:脳寄生体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Dec</Label>
+    <String>市民の一部が、 精神機能を乗っ取る現地の 寄生体の餌食となった。 これらの寄生体は、 あなたの民を代弁者として 使い、 あなたと話がしたいと 言っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice1Dec</Label>
+    <String>寄生体と対話する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice1BonusDec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice2Dec</Label>
+    <String>治療法を探す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice3Dec</Label>
+    <String>この生物の兵器化を 試みる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Name</Label>
+    <String>危機:脳寄生体(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Dec</Label>
+    <String>寄生体によれば、 あなたの民は彼らが 何千年も暮らしてきた 世界に 侵入しているという。 彼らは我々に危害を 加えるつもりはなく、 むしろ平和的に 共存したいと望んでいる。 これに同意すれば同盟者を 得られるが、 コロニーの支配権を 失うかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice1Dec</Label>
+    <String>寄生体の条件を 受け入れる。 新たな同盟者はいつでも 歓迎だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice2Dec</Label>
+    <String>治療法を探す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice3Dec</Label>
+    <String>コロニー全体を破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1_Choice3BonusDec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1a_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1a_Dec</Label>
+    <String>寄生体はあなたとの条件に 同意し、 交易協定に署名した。 またたく間に彼らは{PLANETNAME}に 広がり、 その惑星がもたらす研究を 大幅に増加させた。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の研究が恒久的に +50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1b_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1b_Dec</Label>
+    <String>寄生体との交渉は 難航した。 彼らは 礼儀正しくはあるものの、 {PLANETNAME}の市民の支配を 解くことを拒み、 コロニーの目標に 協力しようとしない。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1c_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1c_Dec</Label>
+    <String>寄生体の拡散に 関する疫学データを 研究した結果、 科学者の一人が{PLANETNAME}で 脳寄生体に有毒な植物を 発見し、 それを使って治療薬を 合成した。 これにより入植者たちは 寄生体の 支配から解放されつつ、 彼ら独自の知識の一部を 保持することができた。
+
+市民は科学者の才気を 称賛している。
+
+[COLOR=UIDefaultHighlight]新たな危機管理者を 解放(政府画面で 割り当て)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1d_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1d_Dec</Label>
+    <String>寄生体は研究者たちが 見たこともないもので、 研究は遅々として 進まない。 最終的に寄生体を 治療する化学物質の 混合剤が見つかったが、 それは{PLANETNAME}の多くの入植者の 命も奪った。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1e_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites1e_Dec</Label>
+    <String>艦船がコロニーに兵器を 向け、 寄生体が見つかった既知の 周辺環境もろとも 一掃した。 極端な措置だが、 再び安全に 植民できる惑星が手に 入った。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の人口-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Name</Label>
+    <String>危機:脳寄生体(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Dec</Label>
+    <String>寄生体はあなたの母星では 見たこともないもので、 研究は遅々として 進まない。 だが最終的に研究者たちが 治療法の候補を 考え出した。 唯一の副作用は、 明らかに知性を 持つ意識ある生命体である 脳寄生体を永遠に 絶滅させてしまうことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice1Dec</Label>
+    <String>症状が出た市民に治療薬を 投与する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice2Dec</Label>
+    <String>寄生体を脅す。 従わなければ治療薬を 使うと。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2_Choice3Dec</Label>
+    <String>念のため、 全員を治療する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2a_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2a_Dec</Label>
+    <String>科学者たちは{PLANETNAME}の 脳寄生体の症例をすべて 検出し、 市民を治療できたと 考えている。 副作用に苦しむ者もいるが 軽微であり、 市民はあなたの判断と 手際を称賛している。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の士気が恒久的に +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2b_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2b_Dec</Label>
+    <String>科学者たちは脳寄生体の 症例をすべて検出したと 思っていた。 だがそれは間違いだった。 一部は逃れて身を潜め、 ゆっくりと新たな宿主に 広がりながら、 {PLANETNAME}でのあなたの 取り組みをあらゆる手段で 妨害している。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の生産が恒久的に -30%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2c_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2c_Dec</Label>
+    <String>治療薬は水道にも大気にも 散布できる。 その小規模な 実演によって、 脳寄生体はたちまち 従順になった。 今や{PLANETNAME}へ進んで 旅しようとする 者はほとんどいないが、 脳寄生体は宿主に命じて 我々の研究所で 長時間働かせ、 我々に 利益をもたらしている。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の研究が恒久的に +25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2d_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2d_Dec</Label>
+    <String>脳寄生体は宿主を 支配することには 慣れているが、 支配されることには 慣れていない。 彼らはあなたの脅しに 反発し、 コロニーの破壊を始めた。 科学者たちが対抗して 治療薬を散布し、 彼らは鎮圧された。 だがその前に、 一部が艦船を乗っ取り、 あなたを 攻撃しようとしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2e_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites2e_Dec</Label>
+    <String>念のため、 {PLANETNAME}の全員が治療された。 科学者たちの予測どおり、 一部の者は 何世代にもわたって 続く重い副作用に 苦しむことになった。 だが最終的に脅威は 根絶された。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}の成長が恒久的に -25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Name</Label>
+    <String>危機:脳寄生体(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Dec</Label>
+    <String>寄生体の 標本をいくつか 捕獲することに成功した。 これを満たした 小さな容器一つで、 何千人も簡単に 汚染できるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice1Dec</Label>
+    <String>新兵器を銀河に 知らしめる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice2Dec</Label>
+    <String>敵の一つに対してひそかに 使用する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3_Choice3Dec</Label>
+    <String>もっと弱い寄生体を 作ろう。 感染者を 幸せにする程度のものを。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3a_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3a_Dec</Label>
+    <String>銀河中の文明があなたの 新兵器に大いに 警戒している。 今後、 我々に逆らう前に誰もが 二の足を踏むだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:外交+2[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3b_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3b_Dec</Label>
+    <String>銀河中の文明があなたの 新兵器に大いに 警戒している。 残念ながら、 これは恐怖よりも、 あなたの悪行を 止めようという決意を 呼び起こした。
+
+[COLOR=UIDefaultHighlight]全体効果:外交-2[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3c_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3c_Dec</Label>
+    <String>軍は他文明の者たちを 捕獲した 脳寄生体にゆっくりとさらしていった。 彼らは自らの帝国の 忠実な市民を 装いながら生活を 続けるが、 ひそかにあなたへの忠誠を 植え付ける寄生体を 宿している。 外交官、 商人、 兵士ーー皆、 時が来れば仮面を 捨ててあなたに 仕える準備ができている。 これで敵の惑星への侵攻は 確実に容易になるだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:兵士能力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3d_Name</Label>
+    <String>危機:脳寄生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3d_Dec</Label>
+    <String>科学者たちは異星人の 生理学的な違いを 考慮していなかった。 1か月近く経つと、 脳寄生体は宿主の制御を 失い、 宿主を殺人的な激情に 駆り立てた。 あなたの関与を 証明することは 決してできなかったが、 いくつかの文明は、 被害者が皆、 発狂する 数週間前にあなたの エージェントと 接触していたことに 気づいている。
+
+[COLOR=UIDefaultHighlight]全体効果:外交-2[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3e_Name</Label>
+    <String>危機:脳寄生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainParasites3e_Dec</Label>
+    <String>科学者たちは、 宿主を支配できないが 気分を 和らげることはできる 弱毒株の寄生体を 作り出すことに成功した。 これを観光地に散布して 多幸感を生み出し、 あなたの行楽地を 宇宙最高のものにした。 時折、 殺人的な激情を 誘発する副作用があるが、 科学者たちによれば正常の 範囲内だという。
+
+[COLOR=UIDefaultHighlight]全体効果:観光+1%[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

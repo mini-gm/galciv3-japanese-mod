@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_GREETING</InternalName>
+
+    <FlavorTextOption>
+      <ResponseTag>DEFAULT_COMMONWEALTH_GREETING</ResponseTag>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>今日という日は歴史に 長く刻まれるでしょう。 {PLAYERFACTIONLONG:1}は{PLAYERFACTIONLONG:2}との パートナーシップを 楽しみにしています</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+    
+  </FlavorTextDef>
+  
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_RESPONSE_PEACEFUL</InternalName>
+
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>我らが民の利益のため、 共に力を合わせましょう。</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COMMONWEALTH_RESPONSE_MILITARISTIC</InternalName>
+
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
+      </Requirements>
+      <Text>まさに栄光ある日だ。 共に敵を 打ち砕こうではないか!</Text>
+      <PreferenceWeight>1</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+</FlavorTextDefs>

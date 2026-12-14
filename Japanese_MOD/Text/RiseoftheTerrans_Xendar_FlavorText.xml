@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- RiseoftheTerrans_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Xendar_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>結成されたばかりの テラン同盟は、 最初の大きな脅威を 乗り越えた。 ゼンダーの脅威は 打ち破られ、 ゼンダーという 種族そのものが 根絶された。
+
+銀河の他の種族は今、 テランを 侮ってはならないことを 知った。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Xendar_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>結成されたばかりの テラン同盟は最悪の恐れに 直面し、 それに 対する備えがなかった。 惑星を失い、 地球は廃墟と化し、 彼らは ギャラクタペディアの 脚注にすぎない 存在となった。 見当違いの寛大さで自らを 滅ぼし、 大植民時代の幕を開けた ドライブを銀河に与えた 種族として。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReport_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 ヘイヴンの 虐殺から脱出した偵察船の 聴取を終えました。
+彼女の報告によると、 ヘイヴンの造船所は ゼンダーの接近に 気づいており、 平和的な接触を期待して 交信を試みたそうです。
+ゼンダーがこちらの 呼びかけを無視したか、 あるいは ユニバーサル翻訳機が 彼らの通信システムに 対応していないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReport_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星の 破壊ぶりからすると、 彼らに話し 合う気があったとは 思えない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>顧問たちも同意見です。 ヘイヴンとの交信を 何度か試みましたが、 応答はありません。
+分かる範囲では、 彼らは惑星の守りを 固めています。 近いうちに 立ち去るつもりはないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンの 友人たちから、 このゼンダーについて 何か情報は得られたか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らはいつものように 謎めいた態度です。 分かる範囲では、 彼らもゼンダーについて 我々以上の知識は 持っていません。
+名前は 聞いたことがあるものの、 関わったことは 一度もないそうです。 少なくとも ハイパードライブ 以前には、 銀河で注目に 値する 勢力ではなかったとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何か援助を 提供することには 同意したのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>とても丁寧で 優雅な態度でしたが、 飾り立てた言葉をざっと 訳すと「我々の 問題ではない」ということでした。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarReportCont3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーには我々だけで 対処するしかないが、 まったく残念だ。 新しいコルベットの 状況はどうなっている?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すべての コロニーから報告が 届きました。 新しいコルベット級の 艦船の第一陣が 完成しました。
+
+まもなく、 ゼンダーに戦いを 挑む準備が整います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よろしい。 ヘイヴンそのものについて、 何か新しい情報はあるか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ようやくか。 ゼンダーを 銀河から一掃するには、 こうした艦船がもっと 必要だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念ながら、 ありません。
+攻撃を受けてコロニーまで 撤退して以来、 コロニー自身が 支配している星系を除き、 センサーの データのほとんどが 失われたか、 信頼できなくなっています。
+あいにく、 悪い知らせはほかにもあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>造船所は引き続き軍艦の 建造に意欲を見せており、 多くの研究者が次の艦船を 改良する方法をいくつも 考え出しています。
+
+あいにく、 悪い知らせもあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙基地との連絡が 途絶えました。 ゼンダーはこれ 以上コロニーを 攻撃する 気はないようですが、 インフラを 破壊することはいとわないようです。
+さらに、 火星の統治者が、 何度かの誤報を受けて 惑星からの避難を 命じました。 生態系がもろい火星は ゼンダーの格好の 標的になると考え、 何十億もの人命を 危険にさらしたくないとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼の懸念はもっともだ。 正しいことをした。 どのみち、 彼の民は地球にいたほうが 役に立つだろう。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>賢明な 判断かもしれないが、 太陽系の安全が 確保されしだい、 新たなコロニー船を火星に 送らなければならない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1A_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球に許可を 求めるべきだった。 彼を逮捕しろ。 それから、 ただちに火星へ 出発できるよう新たな コロニー船を用意しろ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙基地との連絡が 途絶えました。 ゼンダーはこれ 以上コロニーを 攻撃する 気はないようですが、 インフラを 破壊することはいとわないようです。
+さらに、 火星の統治者が、 何度かの誤報を受けて 惑星からの避難を 命じました。 生態系がもろい火星は ゼンダーの格好の 標的になると考え、 何十億もの人命を 危険にさらしたくないとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼の懸念はもっともだ。 正しいことをした。 どのみち、 彼の民は地球にいたほうが 役に立つだろう。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>賢明な 判断かもしれないが、 太陽系の安全が 確保されしだい、 新たなコロニー船を火星に 送らなければならない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-2A_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球に許可を 求めるべきだった。 彼を逮捕しろ。 それから、 ただちに火星へ 出発できるよう新たな コロニー船を用意しろ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ようやく良い知らせが 届きました。
+科学者の一人が、 ヘイヴンに残されていた 初期の コロニー調査モジュールの 一つを遠隔で 再起動させることに 成功しました。
+これで、 少なくともヘイヴン周辺の 宙域では、 ゼンダーが 何をしているのか 分かるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よろしい。 もう何か報告はあるか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ようやく良い知らせか。 定期的な報告を 期待している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだあまりありません。 惑星はかなり厳重に 守られているようです。 惑星上にはゼンダーの 生命体が大量にいますが、 彼らの 通信システムはまだ 翻訳できていません。
+
+彼らが何を 望んでいるのか、 何をしているのかすら、 依然として分かりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BeaconActivated-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分かった。 新しいことが 分かりしだい 報告してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンから受信している データをもとに、 研究者たちは入植者の 死因を突き止めたと 考えています。
+
+ゼンダーは大気中に、 人間にとって 致命的な何らかの毒素を 充満させたようです。 彼ら自身は影響を 受けていないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その毒素が入植者を 殺すことを、 彼らが知らなかった 可能性はあるか? [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは非常に気がかりだ。 その毒素への対抗策を 開発できるだけの 情報はあるのか? [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最初の攻撃手段が 惑星全体での 大量虐殺だったのだから、 ヘイヴンを 奪還したときには同じ礼を 返してやろう。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうは思えません。 我々との交信を 拒んでいることからも 分かるように、 彼らは極度の 異文明嫌悪のようです。
+
+分析官たちは、 彼らが自分の行為を 承知していたとほぼ 確信しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この報いは必ず 受けさせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだです。 センサーが 大きく損傷しており、 判明していることの 大半は、 断片的なデータをつなぎ 合わせて得たものです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Toxin-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>引き続き報告してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンでの最近の 動きから、 分析官たちは、 ゼンダーが星系の守りを 固めることに力の大半を 注いでいると見ています。
+
+できる限り多くの資源を 集めることに強い関心を 持っているようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々も 同じことをしなければならない。 我々が残りのコロニーを 固める前にゼンダーが ヘイヴンの守りを 固めれば、 奴らは必ず我々を 狙ってくる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_BuildUp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らがヘイヴンの守りを 固める前に、 素早く 攻撃しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーが複数の輸送艦を 建造したとの報告が 入っています。 分析官たちは、 彼らの要塞化の段階が 終わりに 近づいているのではないかと考えています。
+
+このまま戦力を増強し 続ければ、 我々のコロニーの 一つまたは複数への攻撃が 差し迫っている可能性が 高いでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>防衛艦をすべて 待機させろ。 あの輸送艦を我々の コロニーに 近づけてはならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Transports_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戦力を結集し、 ゼンダーの宙域を 出る前にあの輸送艦を 撃破する必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarLeaveing_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船がヘイヴンに 接近しました。 ゼンダーは反撃を 懸念しているようで、 民間人の 避難とみられる命令を 出しました。
+
+武装していない多数の 小型艦船が惑星を 離れていくようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_XendarLeaveing_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の目的はヘイヴンの 奪還だ。 残りのゼンダーへの 対処はその後だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>侵攻艦隊がヘイヴンを 奪還しました。
+惑星を維持できないと 悟ったゼンダーは、 残りの住民の 大規模な避難を 始めました。
+殿(しんがり)の部隊が 勇敢に戦いましたが、 捕らえられる前に 自害するよう 命じられていたようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大気中の 毒素はどうなった?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いくらか 消散したようです。 ゼンダーの死体はすべて 環境スーツを 着ていました。
+
+研究部門は、 ある程度の作業で大気を 元の状態に戻せると 考えています。 それまでは、 住民は呼吸器を 着用しなければなりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>逃走中の艦船を 発見しましたが、 侵攻艦隊の司令官が、 その艦船をどうすべきかご指示を求めています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>逃がしてやれ。 今日はもう 十分すぎるほどの命が 失われた。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その艦船の鹵獲を試みろ。 あの連中の一人を 尋問する必要がある。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その艦船をプラズマに 変えてやれ。 残りのゼンダーに、 何が待ち受けているかを 思い知らせろ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーの脱出船は ヘイヴンの 宙域から逃げることを 許されました。 近くの小惑星帯に 逃げ込んだようで、 信号を見失いました。
+
+一部の兵士は、 地球がこの殺人者どもを 逃がしたことにひどく 憤っています。 彼らを 見張っておく 必要があるでしょう。 ステラー・ギルドのような 事態は二度とごめんです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は敵よりも 立派であろうと 努めなければならない。 彼らにも 分かってもらうしかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーの脱出船を 拿捕しました。
+あいにく、 乗り込む際に事故が 起きたらしく、 艦船の ハイパードライブシステムがメルトダウンを起こしました。 攻撃部隊の 司令官によれば、 爆発からかろうじて 逃れたとのことです。
+ゼンダーの艦船は丸ごと、 ヘイヴンから逃れた残りの ゼンダーもろとも爆発で 死亡しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念だが、 少なくともこれ以上人命が 失われることはなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーの脱出船は、 ヘイヴン近くの小惑星帯へ 逃げ込もうとしたところを 撃破されました。
+それを撃破した艦船の 乗員全員が、 ほとんどの兵士にとって 英雄になったようです。 もう二度と自腹で酒を 買う必要はないでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_TryingToEscape-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 あとは奴らの本拠地を 見つけ出し、 この脅威を永遠に 取り除くだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_LocatedXenderHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンで見つけた情報を 使い、 ゼンダーの母星を 突き止めることができました。
+分かるかぎりでは、 ゼンダーが 支配しているほかの 惑星はここだけです。
+非常に高クラスの 惑星のようですが、 大気は有毒で、 人間は環境スーツなしでは 呼吸できません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_LocatedXenderHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 これでヘイヴンの借りを 返せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DiscoveredXenderHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船の一隻が、 セクターの外れに ゼンダーの 母星とみられる惑星を 発見しました。
+
+非常に高クラスの 惑星のようですが、 大気は有毒で、 人間は環境スーツなしでは 呼吸できません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DiscoveredXenderHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 これでヘイヴンの借りを 返せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenignMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いくつか離れた セクターから信号を 受信しています。 ヘイヴンのコロニー化の 直後に遭遇した ドレンジンの研究チームと 同じ発信元のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenignMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 人間よ。 私はドレンジンの 調査船インクイジターの コナ司令官だ。
+
+貴殿らがゼンダーに手を 焼いているのを見ていた。 助言程度かもしれんが、 力になれるかもしれん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どんな援助でも歓迎する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンははるか昔に ゼンダーと遭遇した。 あれは恐ろしい種族だ。 我々でさえ居住可能とは 見なさないほど有毒な 惑星に住んでいる。
+
+だがゼンダーは、 ほぼどんな惑星の大気でも 有毒にしてしまう、 ある種の兵器を 持っているようだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その兵器にはすでに 遭遇した。 我々のコロニーの一つで 使われたのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は奴らの兵器を 無効化する技術を 生み出し、 ついに奴らを 打ち破ることができた。 ハイパードライブという 贈り物への返礼として、 この技術を貴殿らに 提供したい。
+
+輸送艦にこの 抗胞子放射器を 装備するだけでいい。 そうすれば、 有毒な大気で部隊を 失う心配なく、 ゼンダーの母星を 奪取できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>公正な取引のようだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>援助には感謝する。 だが、 我々がアルシアン以外の 誰かとハイパードライブを 共有していたとは 知らなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この贈り物をもって、 貴殿らへの借りはすべて 返したものと 考えさせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>支援に感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が ハイパードライブ技術を 受け取ったのは、 貴殿らの暦で 10年以上前のことだ。 それはアルシアンに向けて 公開チャンネルで 送信されていた。 我々は、 貴殿らが一種の 贈り物として銀河全体と 共有しているのだと 思っていた。
+
+実際、 今では銀河の 主要な種族はすべてこの 技術を手にしており、 多くがすでに 活用していると思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もちろん、 そのつもりだった。 言い忘れていたかもしれないが......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この贈り物をもって、 貴殿らへの借りはすべて 返したものと 考えさせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そういう 意図ではなかったが、 少なくともそのおかげで、 窮地にある我々のもとへ 来てくれたわけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_DrenginHelp3-2_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この贈り物をもって、 貴殿らへの借りはすべて 返したものと 考えさせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AntiSporeEquiped_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すべての輸送艦に新型の 抗胞子システムを 装備しました。
+
+機会が来しだい、 ゼンダーの母星を 奪取する 準備ができています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AntiSporeEquiped_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 ドレンジンが 約束したとおりに 機能することを 祈るばかりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーの母星を 奪取しました。 抗胞子システムはうまく 機能しました。 うまく 機能しすぎたのかもしれません。
+わずかな間に、 惑星全体の大気を 変えてしまったようです。 ゼンダーの 住民はほぼ一瞬で 窒息したとみられます。
+どの報告を見ても、 ゼンダーは全滅しました。 ほかに コロニーがなかったのなら、 我々はたった今、 種族の虐殺を 犯したのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自らの行いの結果は、 背負って 生きていくしかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念なことだが、 生き延びるために 必要なことをするしかなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>せいせいした。 地球を脅かす種族への 教訓とするがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
+
+まるでドレンジンは、 我々にゼンダーを 全滅させたかったかのようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今後はドレンジンにもっと 警戒しなければならないな。 我々がこれまで見てきた 以上の 何かがあるのかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
+
+もしかすると、 ドレンジンとゼンダーは、 コナが我々に 信じ込ませたよりも 最近になって技術を 交換していたのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>控えめに言っても 不穏な話だ。 今後はドレンジンにもっと 警戒しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
+
+まるでドレンジンは、 我々にゼンダーを 全滅させたかったかのようです。 そう頼めば済んだものを。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_CaptureXendar-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンには 見せている以上の 何かがあると思っていた。 今後は奴らから目を 離さないようにしなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究者たちが、 残されたゼンダーの インフラの調査を 始めました。 ヘイヴンを失う前に我々が 探知していた信号は、 この惑星から 発信されていたようです。
+暗号はまだ 解読できていません。 ですが、 分かったことは 不穏なものです。 信号の送信先を三角測量で 割り出しました。
+それは、 最近ドレンジンから届いた メッセージの発信元と 同じ場所だったのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>敵同士だというなら、 なぜドレンジンが ゼンダーと 通信していたのだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_Hummm_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それこそ、 皆が抱いている疑問です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ProximaTaken Note - Award survey ship humans-->
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_ProximaTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロキシマ・ウルサエが ゼンダーに奪われました。
+民間の調査船が 一隻脱出したようで、 その報告によると、 ゼンダーは大気に 毒素をまくことから侵攻を 始めたそうです。 住民はたちまち死に 始めました。
+生存者たちは地球を 目指していますが、 救援を求めています。 ゼンダーの武装艦が数隻、 彼らを追っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_ProximaTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ただちに生存者に救援を 送る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AlphaTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルファ・ケンタウリが 失われました。
+またしてもゼンダーは コロニーを完全に 全滅させましたが、 今回はより通常の 手段によるもののようです。
+奴らは捕獲した小惑星を 惑星に落としました。 その惨状は、 これまで 目にしたどんなものをも 超えています。
+どうやら奴らは、 アルファ・ケンタウリに コロニーとしての 価値をあまり 認めていないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_AlphaTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このままでは奴らはすぐに 地球へ到達する。 持てるすべてを 奴らにぶつけなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゼンダーが地球に 到達しました。
+
+大気中にゼンダーの毒素が 蓄積しているという報告が 入っています。
+
+我々の部隊は毒に 対抗できません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全員をシェルターに 避難させろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Xendar_EarthTaken_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>沈黙。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

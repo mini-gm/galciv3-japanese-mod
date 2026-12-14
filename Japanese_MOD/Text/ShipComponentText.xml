@@ -1,0 +1,1266 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>PrototypeHyperDrive_Name</Label>
+    <String>プロトタイプ・ハイパードライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeHyperDrive_Dec</Label>
+    <String>建造には反物質が必要  </String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperDrive_Name</Label>
+    <String>ハイパードライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperDrive_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperdrivePlus_Name</Label>
+    <String>ハイパードライブ・プラス</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperdrivePlus_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonDrive_Name</Label>
+    <String>イオンドライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>IonDrive_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarpDrive_Name</Label>
+    <String>ワープドライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarpDrive_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperwarpDrive_Name</Label>
+    <String>ハイパーワープドライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperwarpDrive_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarFolding_Name</Label>
+    <String>恒星折りたたみ</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarFolding_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thrusters_Name</Label>
+    <String>スラスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thrusters_Dec</Label>
+    <String>艦船の移動速度が上がり、 戦闘で攻撃が 当たりにくくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IonThrusters_Name</Label>
+    <String>イオンスラスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>IonThrusters_Dec</Label>
+    <String>艦船の移動速度が上がり、 戦闘で攻撃が 当たりにくくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldThrusters_Name</Label>
+    <String>フィールドスラスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldThrusters_Dec</Label>
+    <String>艦船の移動速度が上がり、 戦闘で攻撃が 当たりにくくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialAcceleration_Name</Label>
+    <String>慣性加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialAcceleration_Dec</Label>
+    <String>艦船の移動速度が上がり、 戦闘で攻撃が 当たりにくくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravityManipulationField_Name</Label>
+    <String>重力操作フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravityManipulationField_Dec</Label>
+    <String>艦船の移動速度が上がり、 戦闘で攻撃が 当たりにくくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SurveyModule_Name</Label>
+    <String>調査船モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveyModule_Dec</Label>
+    <String>艦船がアノマリーを 調査できるようになる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationalSensors_Name</Label>
+    <String>航法センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>NavigationalSensors_Dec</Label>
+    <String>艦船のセンサー範囲を 広げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellerSensors_Name</Label>
+    <String>星間センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellerSensors_Dec</Label>
+    <String>艦船のセンサー範囲を 広げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SensorArray_Name</Label>
+    <String>センサーアレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SensorArray_Dec</Label>
+    <String>艦船のセンサー範囲を 広げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldDetectors_Name</Label>
+    <String>フィールド探知機</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldDetectors_Dec</Label>
+    <String>艦船のセンサー範囲を 広げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSensor_Name</Label>
+    <String>亜空間センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSensor_Dec</Label>
+    <String>艦船のセンサー範囲を 広げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetingScanners_Name</Label>
+    <String>照準スキャナー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetingScanners_Dec</Label>
+    <String>武器の命中率を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StealthField_Name</Label>
+    <String>回避スラスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>StealthField_Dec</Label>
+    <String>艦船が敵の 攻撃をかわしやすくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JammingArray_Name</Label>
+    <String>回避アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>JammingArray_Dec</Label>
+    <String>艦船が敵の 攻撃をかわしやすくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicLifeSupport_Name</Label>
+    <String>生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>BasicLifeSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalSupport_Name</Label>
+    <String>環境支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnvironmentalSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarSupport_Name</Label>
+    <String>恒星支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeepSpaceSupport_Name</Label>
+    <String>深宇宙支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeepSpaceSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SupportFieldGenerator_Name</Label>
+    <String>支援フィールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupportFieldGenerator_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StasisFieldGenerator_Name</Label>
+    <String>ステイシス・フィールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>StasisFieldGenerator_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrototypeEleriumWeapon_Name</Label>
+    <String>強化レーザー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeEleriumWeapon_Dec</Label>
+    <String>このエレリウム駆動 レーザーはそれほど 強力ではないが、 仕事はこなす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Lasers_Name</Label>
+    <String>レーザー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Lasers_Dec</Label>
+    <String>安価なビーム兵器。 命中率が高く、 発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ParticalBeam_Name</Label>
+    <String>粒子ビーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParticalBeam_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disrupters_Name</Label>
+    <String>ディスラプターバンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disrupters_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Streamer_Name</Label>
+    <String>ストリーマー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Streamer_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plasma_Name</Label>
+    <String>プラズマポッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>Plasma_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhasedCannons_Name</Label>
+    <String>フェーズド・キャノン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhasedCannons_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Phasors_Name</Label>
+    <String>フェーザーポッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>Phasors_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DoomRay_Name</Label>
+    <String>ドゥーム・レイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DoomRay_Dec</Label>
+    <String>ビーム攻撃を高める。 命中率が高く、
+発射速度と射程の バランスが良い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RapidRecharger_Name</Label>
+    <String>急速再充電器</String>
+  </StringTable>
+  <StringTable>
+    <Label>RapidRecharger_Dec</Label>
+    <String>ビーム兵器の 発射速度+30%、 ダメージ-15%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnergyAccelerator_Name</Label>
+    <String>エネルギーアクセラレータ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyAccelerator_Dec</Label>
+    <String>ビームの射程+30%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldLeach_Name</Label>
+    <String>シールド・リーチ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldLeach_Dec</Label>
+    <String>ビーム兵器がシールドの 50%を無視するが、 ダメージが25%減る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldPunch_Name</Label>
+    <String>シールド・パンチ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldPunch_Dec</Label>
+    <String>ビーム兵器がシールドの 66%を無視する。 ダメージは減らない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeAntiMatterMissile_Name</Label>
+    <String>プロトタイプ反物質 ミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProtoTypeAntiMatterMissile_Dec</Label>
+    <String>ミサイル攻撃を高める。 製造に反物質が必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceRocket_Name</Label>
+    <String>宇宙ロケット</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceRocket_Dec</Label>
+    <String>宇宙で使用できる最も 基本的な兵器。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sparrow_Name</Label>
+    <String>スパロー・ミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Sparrow_Dec</Label>
+    <String>原始的だが 効果的なミサイル兵器。 反物質が必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stinger_Name</Label>
+    <String>スティンガー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Stinger_Dec</Label>
+    <String>ミサイル兵器。 反物質を必要としない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Harpoon_Name</Label>
+    <String>ハープーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Harpoon_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Phoenix_Name</Label>
+    <String>フェニックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Phoenix_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonicWarhead_Name</Label>
+    <String>光子弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonicWarhead_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TritonTorpodoes_Name</Label>
+    <String>トリトン魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>TritonTorpodoes_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonTorpedoes_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonTorpedoes_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NightmareTorpedoes_Name</Label>
+    <String>ナイトメア魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>NightmareTorpedoes_Dec</Label>
+    <String>ミサイル攻撃を高める。 ダメージが高く射程が 長く、
+命中率も良いが、 発射速度は遅い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissleAssister_Name</Label>
+    <String>ミサイル・アシスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissleAssister_Dec</Label>
+    <String>ミサイル兵器の 発射速度+25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlingshotBooster_Name</Label>
+    <String>スリングショットブースター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlingshotBooster_Dec</Label>
+    <String>ミサイルの射程+25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ClusterWarheads_Name</Label>
+    <String>クラスター弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>ClusterWarheads_Dec</Label>
+    <String>ミサイル兵器が100%の 効率で ポイントディフェンスを 打ち破る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaunchAssister_Name</Label>
+    <String>発射アシスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>LaunchAssister_Dec</Label>
+    <String>ミサイル兵器の 発射速度+50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeDurantiumDriver_Name</Label>
+    <String>プロトタイプ・デュランティウムドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProtoTypeDurantiumDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 製造にデュランティウムが 必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cannon_Name</Label>
+    <String>基本型レールガン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Cannon_Dec</Label>
+    <String>原始的なレールガン兵器。 ツリウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Railgun_Name</Label>
+    <String>上級レールガン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Railgun_Dec</Label>
+    <String>改良型キネティック兵器。 製造に特殊な資源を 必要としない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PulseCannon_Name</Label>
+    <String>パルスキャノン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PulseCannon_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MassDriver_Name</Label>
+    <String>マスドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MassDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravitonDriver_Name</Label>
+    <String>グラヴィトン・ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravitonDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VulcanicDriver_Name</Label>
+    <String>火山式ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>VulcanicDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumDriver_Name</Label>
+    <String>量子ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>QuantumDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityDriver_Name</Label>
+    <String>シンギュラリティ・ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SingularityDriver_Dec</Label>
+    <String>キネティック攻撃を 高める。 発射速度が非常に高いが、
+射程は短く、 命中率は最低限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RapidReload_Name</Label>
+    <String>急速装填</String>
+  </StringTable>
+  <StringTable>
+    <Label>RapidReload_Dec</Label>
+    <String>キネティック兵器の 発射速度+50%、 キネティックの 命中率-15%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticAccelerator_Name</Label>
+    <String>キネティック加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>KineticAccelerator_Dec</Label>
+    <String>キネティック兵器の 射程+50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArmorPiercing_Name</Label>
+    <String>徹甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArmorPiercing_Dec</Label>
+    <String>キネティック兵器が 100%の効率で装甲を 打ち破る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Deflectors_Name</Label>
+    <String>デフレクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Deflectors_Dec</Label>
+    <String>シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldGenerators_Name</Label>
+    <String>シールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldGenerators_Dec</Label>
+    <String>シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrierFields_Name</Label>
+    <String>バリアフィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierFields_Dec</Label>
+    <String>シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceFields_Name</Label>
+    <String>フォースフィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceFields_Dec</Label>
+    <String>シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InvulnerabilityField_Name</Label>
+    <String>難攻不落フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>InvulnerabilityField_Dec</Label>
+    <String>シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Chaff_Name</Label>
+    <String>チャフ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Chaff_Dec</Label>
+    <String>ポイントディフェンスを 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDefense_Name</Label>
+    <String>ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefense_Dec</Label>
+    <String>ポイントディフェンスを 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ECM_Name</Label>
+    <String>ECM</String>
+  </StringTable>
+  <StringTable>
+    <Label>ECM_Dec</Label>
+    <String>ポイントディフェンスを 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroneSentries_Name</Label>
+    <String>ドローン・セントリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneSentries_Dec</Label>
+    <String>ポイントディフェンスを 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArreonMissileDefense_Name</Label>
+    <String>アレオンミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArreonMissileDefense_Dec</Label>
+    <String>ポイントディフェンスを 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HullPlating_Name</Label>
+    <String>船体メッキ</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullPlating_Dec</Label>
+    <String>装甲値を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TitaniumPlating_Name</Label>
+    <String>チタニウムメッキ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TitaniumPlating_Dec</Label>
+    <String>装甲値を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumComposite_Name</Label>
+    <String>デュランティウム複合材</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumComposite_Dec</Label>
+    <String>装甲値を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KanviumLaminate_Name</Label>
+    <String>カンヴィウム・ラミネート</String>
+  </StringTable>
+  <StringTable>
+    <Label>KanviumLaminate_Dec</Label>
+    <String>装甲値を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZeroPointArmor_Name</Label>
+    <String>ゼロポイント装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroPointArmor_Dec</Label>
+    <String>装甲値を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumHullReinforcement_Name</Label>
+    <String>ツリウム船体補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumHullReinforcement_Dec</Label>
+    <String>艦船のHPを高める。 製造にツリウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hull Integrity Generator_Name</Label>
+    <String>船体保全ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Hull Integrity Generator_Dec</Label>
+    <String>艦船のHPを高め、 修理を速める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceanHullReinforcement_Name</Label>
+    <String>アルシアン船体補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHullReinforcement_Dec</Label>
+    <String>艦船のHPを高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StructuralEnhancement_Name</Label>
+    <String>構造強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>StructuralEnhancement_Dec</Label>
+    <String>艦船が戦闘中に 自己修理できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SelfHealingHulls_Name</Label>
+    <String>自己修復船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>SelfHealingHulls_Dec</Label>
+    <String>艦船が戦闘中に 自己修理できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyModule_Name</Label>
+    <String>コロニーモジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonyModule_Dec</Label>
+    <String>艦船が コロニー 化できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorianColonyModule_Name</Label>
+    <String>コロニーモジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianColonyModule_Dec</Label>
+    <String>艦船が コロニー 化できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConstructorModule_Name</Label>
+    <String>建設船モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConstructorModule_Dec</Label>
+    <String>艦船が宇宙基地を 建造できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoModule_Name</Label>
+    <String>貨物船モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>CargoModule_Dec</Label>
+    <String>艦船が貿易ルートを [BR]作成できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorianCargoModule_Name</Label>
+    <String>貨物船モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCargoModule_Dec</Label>
+    <String>艦船が貿易ルートを [BR]作成できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TransportModule_Name</Label>
+    <String>輸送艦モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>TransportModule_Dec</Label>
+    <String>艦船が惑星に [BR]侵攻できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdvancedTransportModule_Name</Label>
+    <String>高度な輸送艦モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdvancedTransportModule_Dec</Label>
+    <String>艦船が惑星に 侵攻できるように[BR]なる。 2機の迎撃ドローンを 搭載。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssaultCarrier Module_Name</Label>
+    <String>空母モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>AssaultCarrier Module_Dec</Label>
+    <String>高速で強力な突撃戦闘機を 2機搭載する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroneCarrierModule_Name</Label>
+    <String>ドローン・キャリアーモジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneCarrierModule_Dec</Label>
+    <String>小型だが 厄介な迎撃ドローンを 2機搭載する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GuardianCarrierModule_Name</Label>
+    <String>守護ドローン・モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>GuardianCarrierModule_Dec</Label>
+    <String>小型だが 頑丈な ガーディアン・ドローンを 2機搭載する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EscortCarrierModule_Name</Label>
+    <String>大容量空母モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>EscortCarrierModule_Dec</Label>
+    <String>高速で強力な突撃戦闘機を 3機搭載する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldGenerator_Name</Label>
+    <String>フィールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldGenerator_Dec</Label>
+    <String>艦隊内の全艦船に 基本シールドシステムを 展開する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldAugmentationArray_Name</Label>
+    <String>フィールド増強アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationArray_Dec</Label>
+    <String>艦隊内の全艦船の シールド強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeachingField_Name</Label>
+    <String>浸出フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeachingField_Dec</Label>
+    <String>敵艦のシールド強度を 50%下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrierFieldGenerator_Name</Label>
+    <String>バリア・フィールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierFieldGenerator_Dec</Label>
+    <String>艦隊内の全艦船に 強力なシールドシステムを 展開する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileDisruptor_Name</Label>
+    <String>ミサイル・ディスラプター</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileDisruptor_Dec</Label>
+    <String>艦隊全体を 守る基本的な ポイントディフェンスシステムを展開する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointAugmentationArray_Name</Label>
+    <String>ポイント増強アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointAugmentationArray_Dec</Label>
+    <String>艦隊全体の ポイントディフェンスを 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDisruption_Name</Label>
+    <String>ポイント・ディスラプション</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDisruption_Dec</Label>
+    <String>敵艦隊の ポイントディフェンスを 50%下げる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDefenseArray_Name</Label>
+    <String>ポイントディフェンス・アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefenseArray_Dec</Label>
+    <String>艦隊全体を 守る強力な ポイントディフェンス・アレイを展開する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntegrityField_Name</Label>
+    <String>インテグリティ・フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityField_Dec</Label>
+    <String>艦隊内の全艦船の 装甲強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HullEnhancementField_Name</Label>
+    <String>船体強化フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullEnhancementField_Dec</Label>
+    <String>艦隊内の全艦船の 装甲強度を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntegrityDisruptor_Name</Label>
+    <String>インテグリティ・ディスラプター</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityDisruptor_Dec</Label>
+    <String>敵艦隊の装甲の強度を 下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StructuralEnhancementField_Name</Label>
+    <String>構造強化フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>StructuralEnhancementField_Dec</Label>
+    <String>戦闘中、 艦隊内の 全艦船をゆっくりと 修理する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepairDrones_Name</Label>
+    <String>修理ドローン</String>
+  </StringTable>
+  <StringTable>
+    <Label>RepairDrones_Dec</Label>
+    <String>戦闘中、 艦隊内の全艦船を修理する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteProjectionArray_Name</Label>
+    <String>ナノマシン投射アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteProjectionArray_Dec</Label>
+    <String>戦闘中、 艦隊内の 全艦船をすばやく修理する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamAssist_Name</Label>
+    <String>ビーム・アシスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeamAssist_Dec</Label>
+    <String>艦隊内の全ビーム兵器の 発射速度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamMagnificationArray_Name</Label>
+    <String>ビーム増幅アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeamMagnificationArray_Dec</Label>
+    <String>艦隊内の全艦船の ビーム攻撃力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceSystem_Name</Label>
+    <String>ミサイル誘導システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceSystem_Dec</Label>
+    <String>艦隊内の全ミサイル兵器の 命中率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceArray_Name</Label>
+    <String>ミサイル誘導アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceArray_Dec</Label>
+    <String>艦隊内の全ミサイル兵器の ダメージを高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialDampeners_Name</Label>
+    <String>慣性ダンパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialDampeners_Dec</Label>
+    <String>艦隊内の 全キネティック兵器の ダメージを高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialFieldProjector_Name</Label>
+    <String>慣性フィールドプロジェクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialFieldProjector_Dec</Label>
+    <String>艦隊内の 全キネティック兵器の ダメージを高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AccelerationField_Name</Label>
+    <String>加速フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>AccelerationField_Dec</Label>
+    <String>艦隊内の 全キネティック兵器の 射程を延ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetingArray_Name</Label>
+    <String>照準アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetingArray_Dec</Label>
+    <String>艦隊内の全艦船の 武器命中率を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceTargetingGrid_Name</Label>
+    <String>亜空間照準グリッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceTargetingGrid_Dec</Label>
+    <String>艦隊内の全艦船の 武器命中率を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JammingFieldGenerator_Name</Label>
+    <String>回避フィールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>JammingFieldGenerator_Dec</Label>
+    <String>艦隊の連携を助け、 敵の攻撃を 回避しやすくする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldDisruption_Name</Label>
+    <String>フィールド撹乱</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldDisruption_Dec</Label>
+    <String>艦隊の連携を助け、 敵の攻撃を 回避しやすくする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WakeGenerator_Name</Label>
+    <String>航跡ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>WakeGenerator_Dec</Label>
+    <String>艦隊内の全艦船の 戦術速度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlipstreamGenerator_Name</Label>
+    <String>スリップストリーム発生機</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamGenerator_Dec</Label>
+    <String>艦隊内の全艦船の 戦術速度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepulsorField_Name</Label>
+    <String>リパルサー・フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>RepulsorField_Dec</Label>
+    <String>戦闘中、 すべての敵艦の戦術速度を 下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarAccelerator_Name</Label>
+    <String>恒星加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellarAccelerator_Dec</Label>
+    <String>艦隊内の全艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlipstreamAccelerator_Name</Label>
+    <String>スリップストリーム 加速装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamAccelerator_Dec</Label>
+    <String>艦隊内の全艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalShieldModule_Name</Label>
+    <String>環境シールド・モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnvironmentalShieldModule_Dec</Label>
+    <String>艦隊内の全ての艦船が、 [BR]ダメージを与える星雲の [BR]効果を 受けないようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StasisFieldModule_Name</Label>
+    <String>ステイシス・フィールド・モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>StasisFieldModule_Dec</Label>
+    <String>艦隊内の全艦船の 航続距離を延ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DivineTempleSupportModule_Name</Label>
+    <String>神殿モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineTempleSupportModule_Dec</Label>
+    <String>艦隊内の全艦船の全種類の [BR]防御力を大幅に 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProtectionField_Name</Label>
+    <String>プリカーサー保護 フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorProtectionField_Dec</Label>
+    <String>艦隊内の全艦船の全種類の [BR]防御力を大幅に 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZalonDefenseSystem_Name</Label>
+    <String>ザロン防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZalonDefenseSystem_Dec</Label>
+    <String>艦隊内の全艦船の攻撃力を 高め、 戦闘中の全敵艦船の 防御力を下げる。</String>
+  </StringTable>
+ 
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>PrototypeSurveyModule_Name</Label>
+    <String>プロトタイプ調査船 モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeSurveyModule_Dec</Label>
+    <String>艦船がアノマリーを 調査できるようになる。 建造にツリウムが必要。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupport_Name</Label>
+    <String>水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupportSystem_Name</Label>
+    <String>水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>AquaticSupportSystem_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+  <StringTable>
+    <Label>LongRangeAquaticSupport_Name</Label>
+    <String>長距離水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>LongRangeAquaticSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+  <StringTable>
+    <Label>RecyclingAquaticSupport_Name</Label>
+    <String>循環式水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>RecyclingAquaticSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+  <StringTable>
+    <Label>LosslessAquaticSupport_Name</Label>
+    <String>無損失水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>LosslessAquaticSupport_Dec</Label>
+    <String>艦船の航続距離を伸ばす</String>
+  </StringTable>
+
+  </StringTableList>

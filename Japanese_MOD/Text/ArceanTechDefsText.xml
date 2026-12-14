@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ArceanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>ArceanTechTree_Name</Label>
+    <String>アルシアン・テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTechTree_ShortDec</Label>
+    <String>要塞化に特化した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTechTree_Dec</Label>
+    <String>要塞化に特化した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationTech_Name</Label>
+    <String>再コロニー化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationTech_Dec</Label>
+    <String>何世代にもわたる 幽閉の末、 アルシアンの民はついに 自由を得た。 正当に 我々のものである惑星を 取り戻し始めるときだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoIndustrializationTech_Dec</Label>
+    <String>我々はコロニー化について 知っていたことをすべて 学び直さねばならなかった。 異なる惑星で 機能するよう装備を 改良する方法もそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanManufacturingFocus1_Dec</Label>
+    <String>製造拠点を軍事生産に 特化させれば、 こちらに目を 光らせている者には、 かなり友好的でない メッセージとして 伝わるだろう。 だが、 適応迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanIndustrialMastery1_Dec</Label>
+    <String>我々は軍事製造の 工程から最後の効率まで 絞り出している。 我々の文明は、 少しずつそれ自体が 戦争機械へと 変わりつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPracticalFusion_Dec</Label>
+    <String>テランとの 接触のおかげで、 我々は彼らの核融合発電の 秘密を知った。 そして我々の 深い英知のおかげで、 すでにそれを 改良している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanQuantumPower_Dec</Label>
+    <String>アルシアンの 物理学者たちは、 真空の 量子ゼロ点エネルギーを 利用する方法を発見した。 これにより我々は、 この銀河のあらゆる劣った 種族のはるか先を行く、 膨大なエネルギー源を手に 入れた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanIntegratedResearch_Dec</Label>
+    <String>我々は宇宙の理解を 大きく前進させた。 そして今、 そのヴェールをさらにめくるのに必要な学際的研究のため、 より大きな学術機関を 必要としている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanResearchCoordination_Name</Label>
+    <String>強制研究協調</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanResearchCoordination_Dec</Label>
+    <String>アルシアンの民は、 二度と 奴隷になってはならないことを知っている。 我々の種族が他のすべての 上に立つ正当な地位を 取り戻すため、 文明全体での協力は 義務である。 まずは研究者から始める。 彼らは労力の重複を 最小限に抑え、 近隣の施設の研究生産性を 高めなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNeroLinking_Name</Label>
+    <String>定着型ニューロリンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNeroLinking_Dec</Label>
+    <String>アルシアンの 研究者たちは、 研究の協調能力をさらに 高めるため、 自らの脳を直接リンクの ネットワークに 接続するよう命じられた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_Name</Label>
+    <String>異星地質学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_ShortDec</Label>
+    <String>維持費を下げ、 すべてのコロニーの士気を 高めることで、 コロニーの質を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoGeology_Dec</Label>
+    <String>我々は長い年月の中で、 惑星から最大限の恩恵を 得るには、 その強みと弱みを 理解しなければならないことを学んだ。 開発の前に惑星を 調査することで、 そこに住むすべての市民の 生活の質を全体的に 高められると 分かったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_Name</Label>
+    <String>気象制御</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_ShortDec</Label>
+    <String>アルシアン気象制御施設を 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlTech_Dec</Label>
+    <String>気象システムのバランスを 保つことで、 惑星の質を全体的に高め、 ほぼすべての取り組みの 有用性を向上させられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_Name</Label>
+    <String>気象制御ゼニス</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_ShortDec</Label>
+    <String>アルシアン気象制御 ゼニスを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWeatherControlZenithTech_Dec</Label>
+    <String>新たな気象制御ゼニスの システムがあれば、 コロニーの天候を 安定させるだけでなく、 天候を意のままに 曲げることもできる。 これにより、 どの惑星でも全体の 生産性が大きく向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryImprovement_Name</Label>
+    <String>民間施設の事前要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryImprovement_Dec</Label>
+    <String>アルシアンには、 奪った惑星に住む場所が 必要だ。 だが、 異星の惑星に建物を 造るのは難しく、 その知識の多くは 失われてしまった。 我々はいま、 そのための道具と技術を 学び直しているところだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetarySpecialization1_Dec</Label>
+    <String>我々の農業技術は飛躍的に 向上した。 まもなく収穫量が増え、 その結果やせっぽちの アルシアンも減るだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAgriculturalOptimization2_Dec</Label>
+    <String>異星の惑星での食料栽培の 経験を積んだことで、 農業エンジニアは コロニーが 設立される前に、 そこで 必要になる農業設備を 予測できるようになった。 これにより立ち上げの 経費が下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanFarmingFocus1_Dec</Label>
+    <String>異星の土壌の微生物は、 我々の知る栄養素とは 異なる反応を示すため、 作物を育てる施肥技術の 微調整にしばらく 時間がかかった。 だが、 それを成し遂げた今、 食料生産はさらに 増えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAgriculturalMastery1_Dec</Label>
+    <String>我々の食料生産能力はまた 一歩前進した。 アルシアンの戦士と 入植者が飢えを知ることは 二度とない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanFoodDistributionTech_Dec</Label>
+    <String>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと 容赦のない割当制度が、 それを確実にするだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoBiology_Dec</Label>
+    <String>アルシアンが異星の 微生物環境にどう 適応するかを 理解することは、 星々をコロニー化する際の 生存の可能性を左右する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBioReplication_Name</Label>
+    <String>戦士の複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBioReplication_Dec</Label>
+    <String>生殖から楽しい 部分をすべて 取り除いたことで、 我々は成長率を劇的に 高めることができた。 生体複製は、 銀河がもっと 必要としているものを 生み出す。 つまり、 より多くのアルシアンだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnvironmentalEngineering_Name</Label>
+    <String>環境要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanExtremeWorldColonization_Dec</Label>
+    <String>長年の囚われの日々も、 我々の生まれ持った 頑健さを 損なうことはなかった。 我々は他の劣った 種族よりも単純に 頑丈であり、 我々の入植者は、 より過酷な惑星にも常に 手が届くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanColonizationFocus2_Dec</Label>
+    <String>我々は今や 雪玉のような惑星での 暮らしにすっかり慣れ、 何日もマフラーなしで 過ごす入植者も多い。 ほんの数年前なら、 とんでもない無謀と 見なされていたことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAtmosphericCleansing_Dec</Label>
+    <String>最も劣悪で有毒な惑星の 環境さえ、 今や我々は コロニー化できる。 挑む勇敢なアルシアンの 幸運を祈る。 少なくとも、 彼らにも勝ち目はできた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerraformingTech_Dec</Label>
+    <String>我々の帝国は 何千年もの間、 ほんの一握りの惑星だけで 存続してきた。 そのおかげで、 テラフォーミングの秘密を 学ぶ時間は十分にあった。 大地さえも、 我々の意志に従うことを 学んだのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHabitatImprovement_Dec</Label>
+    <String>生物圏を操作する能力は 向上し、 大陸全体を キャンバスのように 扱えるまでになった。 我々は勇敢で 思慮深い文明の肖像を 描くのだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnvironmentalResequencing_Dec</Label>
+    <String>我々は今、 かつてない規模で惑星の 地形を 操作できる強大な力を 扱っている。 この力は賢明に 使わなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEngineeringTech_Dec</Label>
+    <String>何世代にもわたり、 我々は星々を見上げ、 それがいつか 我々のものになると 知っていた。 待たされたーーあまりにも 長く。 だが、 テランが発明した ハイパードライブのおかげで、 星々はまもなく アルシアンの手に 入るだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHyperwarpMastery1_Dec</Label>
+    <String>ドライブを造る手軽さと 効率において、 我々に匹敵する文明は 銀河に存在しない。 それでもなお、 アルシアンの 創意工夫はさらに 安く造る方法を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_Name</Label>
+    <String>星間航行</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_ShortDec</Label>
+    <String>偉業「ナビゲーションセンター」を建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarNavigation_Dec</Label>
+    <String>母星を離れて以来、 アルシアンの民は常に 優れた航海者であり、 ハイパードライブの 発明以前から星々を 渡ってきた。 超光速航行の登場も、 その技能を少しも 衰えさせてはいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_Name</Label>
+    <String>航行ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_ShortDec</Label>
+    <String>銀河航行ネットワークを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavagation Network_Dec</Label>
+    <String>我々の星間航海士たちは、 銀河全体に 広がる[BR]広大な ネットワークを構築した。 [BR]このネットワークを 統率し、 知識を更に[BR]効果的に 統合できる本部があれば、 星間の [BR]スペースにおける彼らの 支配力は高まり、 [BR]我々の艦船は 下等な種族が夢にも [BR]思わなかったほどの 確実性をもって銀河を [BR]航行できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_Name</Label>
+    <String>航行の専門知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_ShortDec</Label>
+    <String>銀河航海士ギルドを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNavigationalExpertise_Dec</Label>
+    <String>銀河最高の ナビゲーターたちも、 我々の航行ネットワークに 完全に依存している。 その利用を管理するために 彼らが結成したギルドを 通じて、 我々は銀河中の 航行ノウハウを 得られるようになった。 これにより、 我らが帝国は銀河最高の 航行技術を手にしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanSensorOptimization2_Dec</Label>
+    <String>我々のセンサーが 使うハイパーフィールド 検出器は、 もとは余ったドライブを 寄せ集めて 作ったものだった。 センサー専用の製造設備を 手にしたいま、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnergyFieldFocus2_Dec</Label>
+    <String>センサーシステムには 冗長な 部品がいくつもあった。 それを取り除いたことで、 より安く効率的な システムを 生産できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTargetingAssistTech_Dec</Label>
+    <String>戦闘における艦船の働きを 研究した結果、 戦術照準 システムにいくつもの 改良を 加えることができた。 同時に、 敵のセンサーを 混乱させるシステムも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を サポートモジュールに 応用した。 これにより、 1隻の艦船が艦隊全体に 命中率と回避のボーナスを 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPrecursorRelicFocus3_Dec</Label>
+    <String>発見したプリカーサーの 遺物のほとんどは 謎のままで、 きれいな光の模様を 作り出す以外にほとんど 何もしない。 ところが、 きれいな光には 巨大な 消費者市場があることが 分かった。 これを 利用しない手はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanLifeSupport_Name</Label>
+    <String>生命強化システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_Name</Label>
+    <String>ステラーフォージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_ShortDec</Label>
+    <String>施設「ステラーフォージ」を建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarForgeTech_Dec</Label>
+    <String>研究者たちは、 艦船の建造を 最適化する画期的な 新手法にいくつも 取り組んでいる。 彼らを一つの施設に 集めれば、 確実にブレイクスルーが 生まれ、 艦船を 建造している全惑星に 広まるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_Name</Label>
+    <String>ステラー強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_ShortDec</Label>
+    <String>全艦船のHPを少し 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization1_Dec</Label>
+    <String>ステラーフォージの チームを耐久性の研究に 集中させたことで、 どこで 建造したかにかかわらず、 全艦船の耐久性を 高める技法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_Name</Label>
+    <String>ステラー補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_ShortDec</Label>
+    <String>全艦船の維持費を大幅に 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization2_Dec</Label>
+    <String>ステラーフォージの チームが、 艦船内のあらゆる 重要部品について、 耐久性・整備性・建造 コストを改善した。 艦隊全体の維持費が大幅に 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_Name</Label>
+    <String>堅牢な船体構造</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_ShortDec</Label>
+    <String>独自の船体強化部品を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanRobustHullConstruction_Dec</Label>
+    <String>ステラーフォージの チームが、 艦船の建造時に 使うインテグリティ・フィールドの携帯版を、 艦船そのものに 組み込む方法を見つけた。 これにより各艦船のHPが 増え、 修理速度も大幅に上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHullMastery1_Dec</Label>
+    <String>針山化技術の分野の 進歩のおかげで、 我々の 艦船はかつてないほど 兵器で 針山のようになった。 兵器以外のもので 針山にすることもできるだろう、 たぶん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanArceanHullRepairSystems_Dec</Label>
+    <String>艦船の強化に 使うフィールド技術は、 部分的な修理にも 使えるようになった。 戦闘で損傷した 構造材をまっすぐにし、 補強する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCarrierFocus2_ShortDec</Label>
+    <String>安価で 軽量な守護ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCarrierFocus2_Dec</Label>
+    <String>この頑丈な小型 ドローンは、 支援艦と主力艦を最後まで 守り抜く。 破壊されても、 失われる命はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHighCapacityCarriers_Dec</Label>
+    <String>よりコンパクトで 積み込みやすく設計された 最新世代の戦闘機と、 それに合わせて改良された 修理・再装填・ 回収設備のおかげで、 大容量の空母を 配備できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarLogistics_Dec</Label>
+    <String>艦船を建造するのと、 運用し 続けるのとはまったく別の 話だ。 もちろん、 どれも 胸躍るような話ではない。 兵站将校は、 アルシアンの 中でもとびきり退屈な 連中だ。 だが、 必要悪である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 ある意味で アルシアンがこれまでに 造った中でもっとも 複雑な構造物だ。 この巨大な代物の管理と 運用を少しでも 改善できれば、 大幅なコスト 削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarMining_Name</Label>
+    <String>防衛採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanHighEfficiencyMining_Dec</Label>
+    <String>我々の採掘作業は、 かつてないほど多くの 資源を生み出し、 失う採掘者も 少なくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWarfareTech_Name</Label>
+    <String>防御機構</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanWarfareTech_Dec</Label>
+    <String>ドレンジンはまだ健在だ。 奴らは 滅ぼさねばならない。 そして、 その先にはさらに 悪い種族がいるかもしれない。 今後、 アルシアンの艦船はすべて 武装しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponOptimization3_Dec</Label>
+    <String>弾薬の貯蔵が 要らないビーム兵器は、 もともと質量の効率が 良い。 そしていま、 アルシアンの研究所での 努力により、 さらに少し効率が 良くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は、 高度な学位をいくつも 持ち、 できれば 脳がもう一つないと 理解するのはほぼ 不可能だ。 要するに、 この粒子は敵を ニュートリノにまで 分解する連鎖反応を 引き起こし、 事実上蒸発させてしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さなシンギュラリティが 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanKineticMastery1_Dec</Label>
+    <String>「キネティック 兵器をもっと 速く作る」は、 おそらく史上もっとも 間抜けなスローガンだ。 だが考えた アルシアンたちは 心底誇らしげで、 誰もそれを 指摘する 気になれなかった。 それに公平に言えば、 いまでは本当に 素早く安く 作れるようになっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInertialMagnification_Dec</Label>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_Name</Label>
+    <String>武勇の神殿</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_ShortDec</Label>
+    <String>施設「武勇の神殿」を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTempleofValorTech_Dec</Label>
+    <String>過去の偉大な戦士たちを 学ぶことで、 子どもたちは武勇の 大切さを知る。 それは彼らに 仰ぎ見る理想を与え、 攻撃的な気質の向け先を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanMilitarizationTech_Name</Label>
+    <String>銀河の奪還</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_Name</Label>
+    <String>武勇の大聖堂</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_ShortDec</Label>
+    <String>武勇の大聖堂を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanUnavailable_Dec</Label>
+    <String>偉大な戦士たちは、 長きにわたり我々の惑星の 文化を形作ってきた。 武勇の大聖堂は、 若いアルシアンの 兵士たちが輝かしい歴史を 学び、 過去の英雄たちから刺激と 教えを受ける場となる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryInvasion_Name</Label>
+    <String>惑星の奪還</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPlanetaryInvasion_Dec</Label>
+    <String>惑星に降下し、 力ずくで奪い取るのに 必要な装備と戦術を 開発した。 銀河はアルシアンの足音を 恐れることを学ぶだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInvasionOptimization1_Dec</Label>
+    <String>質量の性質のおかげで、 何かを 鎮圧するいちばん簡単な 方法は、 その上に何かを 落とすことだと分かった。 うまくやるには少し練習が 要るが、 練習そのものが楽しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInvasionOptimization3_Dec</Label>
+    <String>ドレンジンやその同類を 打ち負かすには、 何が必要かについて幻想を 抱いてはならない。 確かに、 生物兵器を使った結果は 背負っていかねばならない。 だが少なくとも、 生き残るのは我々だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStallerMarines_Dec</Label>
+    <String>効果的な地上戦に 必要な戦術と訓練への 理解が深まり、 敵対的な重力井戸に 橋頭堡を築くことに 特化した新たな軍事部隊が 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGravitationalFocus1_Dec</Label>
+    <String>強力な重力場を敵の 地上防衛に向ければ、 洪水や 地殻変動さえ引き 起こせる。 敵の足元ーーあるいは足に 相当する器官の下ーーで 大地が揺れるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGravitationalFocus2_Dec</Label>
+    <String>惑星全体で突如として 大規模な火山活動を 起こさせるのは、 かなり極端な手段だ。 とはいえ、 敵対勢力は確実に 鎮圧できる。 ついでに溶かしもする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanDroneSoldiers_Dec</Label>
+    <String>部隊が命令に必ず 従うよう プログラムされていれば、 信頼性と連携の面で 大きな利点がある。 それに、 この部隊を失っても、 それほど心を痛めずに 済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAdvancedInvasionTactics_Dec</Label>
+    <String>新世代の侵攻輸送艦と、 薪のように 積み重ねられても 気にしない新世代の 兵士によって、 かつてないほど速く地上に 部隊を送り込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_Name</Label>
+    <String>領域の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_ShortDec</Label>
+    <String>どの宇宙基地にも 建造できる、 特別な軍事宇宙基地 モジュールを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTerritorialReinforcement_Dec</Label>
+    <String>最近の経験から、 惑星を荒らされないための 最善策は、 敵を惑星からはるか遠くに 遠ざけておくことだと 学んだ。 ごく実用本位の 宇宙基地にも軍事能力を 加えれば、 我々の部隊はいつでも 安全に 集結・補給できる場所を 確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_Name</Label>
+    <String>宇宙基地の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_ShortDec</Label>
+    <String>全宇宙基地のHPを増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization1_Dec</Label>
+    <String>帝国が拡大するにつれ、 宇宙基地を十分に守り、 どれほど攻撃的な海賊の 襲撃にも 耐えられるようにすることがますます重要になっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_Name</Label>
+    <String>宇宙基地ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_ShortDec</Label>
+    <String>全宇宙基地が、 既存の防衛を 補うインターセプター・ドローンを2機受け取る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization2_Dec</Label>
+    <String>アルシアンの領域を 守るには、 兵器は一つでも 多いほうがいい。 既存の全宇宙基地に インターセプター・ドローンを配備すれば、 領域と資源をより確実に 守れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_Name</Label>
+    <String>宇宙基地の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_ShortDec</Label>
+    <String>どの宇宙基地にも 星間防衛モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortification_Dec</Label>
+    <String>研究チームが、 軍用レベルの 防衛強化システムを 非軍事の宇宙基地に 搭載する方法を見つけた。 このブレイクスルーにより、 境界をより確実に守り、 惑星と資産を 防衛できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_Name</Label>
+    <String>宇宙基地の戦闘連携</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_ShortDec</Label>
+    <String>宇宙基地の全兵器の威力を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus1_Dec</Label>
+    <String>射界の連携に関する最近の ブレイクスルーを使い、 宇宙基地防衛モジュール 用のファームウェア更新を 設計した。 これにより既存の 兵器システムが 与えるダメージが増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_Name</Label>
+    <String>宇宙基地の防衛連携</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_ShortDec</Label>
+    <String>全宇宙基地の防衛を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus2_Dec</Label>
+    <String>インテグリティ・フィールド強化技術を新たに大型化した版により、 全宇宙基地の防衛を 全体的に高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_Name</Label>
+    <String>ザロン防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_ShortDec</Label>
+    <String>宇宙基地または艦船に ザロン防衛システムを 建造する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanZalonDefenseSystemTech_Dec</Label>
+    <String>宇宙基地の要塞化の研究は 大きな成果を上げた。 ザロン防衛システムは、 既知の銀河でもっとも 高度な「民間」宇宙基地の 防衛装置となるだけでなく、 艦船に 搭載できるほど 小型でもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanDefenseSystemTech_Dec</Label>
+    <String>アルシアンほど頑健な 生物でも、 真空中で活動する艦船の 中で守るのは難しい。 だが、 何か手を 打たねばならない。 再び奴隷にされたくないなら、 こうした艦船が 必要なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCommunicationsTech_Name</Label>
+    <String>指揮</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCommunicationsTech_Dec</Label>
+    <String>この銀河にいるのは 我々だけではない。 怪物が存在することも 分かっている。 そうした怪物と 意思疎通できる技術の 開発に 着手しなければならない。 時間を稼ぎ、 出し抜き、 時には味方に 引き込むために。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTranslatorTech_Name</Label>
+    <String>防衛翻訳機</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTranslatorTech_Dec</Label>
+    <String>汚らわしいドレンジンの 言語や、 手に入れた異星の文字の 例を徹底的に 研究したことで、 ユニバーサル翻訳機を 作れるようになった。 これで、 今後出会うどんな新しい 種族とも意思疎通できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarGovernance_Name</Label>
+    <String>星間指揮</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarGovernance_Dec</Label>
+    <String>これほどの規模の文明を 統治することは、 数千年前に自らの惑星を 探検した経験に 通じるものがある。 単純な帝国の体制が、 アルシアンの力と知恵を 銀河の隅々まで 広めるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanGalacticGovernance_Name</Label>
+    <String>銀河指揮</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPoliticalFocus3_Dec</Label>
+    <String>二つの文明が出会うと、 技術の劣るほうが必ず 痛手を負ってきた。 我々自身もその苦しみを 味わった。 技術主義者は政府の 全資源を注ぎ込み、 自分たちが決してその 劣った 文明にならないようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarDemocracyTech_Name</Label>
+    <String>民主的指揮</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 アルシアン帝国との戦争は 敵にとってはるかに 手ごわいものになる。 その代償として、 望まない戦争に 巻き込まれる危険がある。 友人を持つのは 安上がりだが、 同盟国はとても 高くつくこともある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalInfluence_Name</Label>
+    <String>文化の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalInfluence_Dec</Label>
+    <String>我々の惑星と近隣の惑星に アルシアンの文化を 根付かせる構想には、 見込みがある。 単純な戦闘ほど 分かりやすい 魅力はないが、 長い目で見れば、 帝国の未来を 確かなものにするうえではるかに効果的かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellarEmigration_Dec</Label>
+    <String>アルシアンは銀河中で 称賛されている。 それは我々の文明の成功の 表れだ。 移住の手続きを 簡単にできれば、 我々の影響力をさらに 広げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanCulturalAffinity_Dec</Label>
+    <String>他の宇宙もアルシアンの 知恵と文化の恩恵を 受けるべきだ。 実際、 彼らがまだそれに 気づいていないのは 少々不愉快である。 思想家たちは、 次の惑星、 そしてその先へと我々の 光を届ける計画の準備に 取りかかっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanXenoCommerce_Name</Label>
+    <String>経済の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanInterstellarTrade_Dec</Label>
+    <String>近隣の文明と物資を 交換すれば、 理論上は双方が 豊かになる。 それだけでも 追求する価値がある。 それに、 うまく立ち回れば、 相手よりもずっと 多く儲けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanTradeFocus2_Dec</Label>
+    <String>貿易ルートを増やし、 貿易収入を増やす。 関税や 「贅沢品」などいらない。 基本に忠実なのが 一番という時もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPopulationDiversion_Dec</Label>
+    <String>もっと娯楽を! もっと大きな娯楽を! アルシアンは時に 図体ばかり大きい単純な 愚か者になる。 おかげで 扱いやすいとはいえ、 悩ましいことだ。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>ArceanBiospherePerfection_Dec</Label>
+    <String>入植者たちが 理由もなく死ぬ時代は 終わった。 もっとも 過酷な惑星ですら、 いまや我々は 問題なく生き延びられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_Name</Label>
+    <String>ステラー最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_ShortDec</Label>
+    <String>艦船の建造を改善する</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStellerOptimization_Dec</Label>
+    <String>ステラーフォージで 働くアルシアンの 研究者たちが、 どこに研究の重点を 置くべきか指示を 求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponOptimization_Dec</Label>
+    <String>兵器の研究者が発明の力を 最大限に引き出すには、 ほかの多くの分野の 進歩にも 遅れずについていかなければならない。 今まさに、 材料科学の最近の進歩が、 より効率的な新世代の 兵器への扉を 開きつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBeamWeaponMastery_Dec</Label>
+    <String>我々のビーム兵器は 今やとてつもなく強力で、 愚かにもアルシアン帝国を 敵に回した者にとっては 恐怖そのものだ。 それでもなお、 兵器科学者たちはさらなる 改良の道を 見いだしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_Name</Label>
+    <String>増援の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_ShortDec</Label>
+    <String>宇宙基地の防衛を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanReinforcementOptimization_Dec</Label>
+    <String>宇宙基地の司令官たちは 大きな政治力を 持っており、 防衛能力の向上にもっと 資源を 費やすよう強く 求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_Name</Label>
+    <String>宇宙基地の要塞化の重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_ShortDec</Label>
+    <String>宇宙基地の要塞を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanStarbaseFortificationFocus_Dec</Label>
+    <String>アルシアンの民は銀河の 脅威に不安を 募らせており、 帝国の防備の強化にもっと 資源を 費やすよう強く 求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanBarrierSystemFocus_Dec</Label>
+    <String>バリアフィールド・システムの初期実装について慎重に設計を見直した結果、 さらなる改良の 道がいくつも見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArceanPoliticalFocus_Dec</Label>
+    <String>我々が自らの 政務をこなし、 そしてしばしばしくじり 続けるうちに、 これまで実現不可能だと 考えていたいくつもの 政治理論が、 銀河規模で実践すれば 実はきわめて 現実的かもしれないことが 明らかになってきた。</String>
+  </StringTable>
+ 
+</StringTableList>

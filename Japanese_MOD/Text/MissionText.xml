@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- MissionText.xml -->
+ 
+  <StringTable>
+    <Label>ResearchMission_Name</Label>
+    <String>研究ミッション</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchMission_ShortDec</Label>
+    <String>外縁部への 調査ミッションに [BR]補助金を支給する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchMission_Mission_ShipDisplayName</Label>
+    <String>キュリオシティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchMission_RewardAnomaly_Name</Label>
+    <String>研究ミッション完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchMission_RewardAnomaly_Dec</Label>
+    <String>研究任務が完了し、 進行中の研究活動に 活かせる貴重な新知識が 得られた。 次の研究プロジェクトに 50技術ポイントを 追加した!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TreasureHuntMission_Name</Label>
+    <String>トレジャーハント</String>
+  </StringTable>
+  <StringTable>
+    <Label>TreasureHuntMission_ShortDec</Label>
+    <String>貴重な遺物を発見し 収集するために、 [BR]未知の場所へ 出向く民間事業に [BR]補助金を支給する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TreasureHuntMission_Mission_ShipDisplayName</Label>
+    <String>トレジャーハンター</String>
+  </StringTable>
+  <StringTable>
+    <Label>TreasureHuntMission_RewardAnomaly_Name</Label>
+    <String>トレジャーハント完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>TreasureHuntMission_RewardAnomaly_Dec</Label>
+    <String>トレジャーハンターから 取り組みの成果が 報告されました。 [BR]未知のエイリアンの 遺物がいくつか発見され、 市場で売却されました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GemTrader_Name</Label>
+    <String>宝石トレーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GemTrader_ShortDec</Label>
+    <String>相応の対価で 珍しい ハーモニー・クリスタルを 見つけられると 言う民間仲買人に資金を 援助する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GemTrader_Mission_ShipDisplayName</Label>
+    <String>ディーラー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GemTrader_RewardAnomaly_Name</Label>
+    <String>宝石トレーダーが帰還</String>
+  </StringTable>
+  <StringTable>
+    <Label>GemTrader_RewardAnomaly_Dec</Label>
+    <String>宝石トレーダーは、 デュランティウムと プロメシオンを [BR]ハーモニークリスタルと 交換することに 成功しました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Xylology_Name</Label>
+    <String>木学遠征隊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xylology_ShortDec</Label>
+    <String>希少樹木の進化特性を 研究している[BR]木学者 グループに資金援助する。 [BR]彼らはオーロラスの 苗木を持って [BR]戻ってくることを 約束している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xylology_Mission_ShipDisplayName</Label>
+    <String>ピルグリム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xylology_RewardAnomaly_Name</Label>
+    <String>巡礼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xylology_RewardAnomaly_Dec</Label>
+    <String>木学者たちは、 オーロラス樹木園を 育てるのに 使用できる[BR]種子を持って 戻ってきました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Pilgrims_Name</Label>
+    <String>ピルグリム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Pilgrims_ShortDec</Label>
+    <String>我々の文明がいかに 素晴らしいかを広めて 影響力を 高めたいという巡礼者の 一団に資金を出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Pilgrims_Mission_ShipDisplayName</Label>
+    <String>ピルグリム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Pilgrims_RewardAnomaly_Name</Label>
+    <String>巡礼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Pilgrims_RewardAnomaly_Dec</Label>
+    <String>巡礼者たちは 長旅から戻り、 我々の影響力を広範囲に 広めました。 [BR]惑星はそれぞれ影響力を 大幅に拡大しました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicateMission_Name</Label>
+    <String>ハイパーケイ酸塩商人</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicateMission_ShortDec</Label>
+    <String>ハイパーケイ酸塩を 入手できる人脈を 持つ商人に資金を 援助する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicateMission_Mission_ShipDisplayName</Label>
+    <String>ディーラー</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicateMission_RewardAnomaly_Name</Label>
+    <String>貿易ミッション完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicateMission_RewardAnomaly_Dec</Label>
+    <String>回収任務は成功し、 我々の文明が切実に 必要としていた ハイパーケイ酸塩を 得られた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOreScavengeMission_Name</Label>
+    <String>ヘリオス鉱石捜索</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreScavengeMission_ShortDec</Label>
+    <String>近くの死の惑星で ヘリオス鉱石を 見つけられると 考える採掘団に資金を 援助する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreScavengeMission_Mission_ShipDisplayName</Label>
+    <String>スカベンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreScavengeMission_RewardAnomaly_Name</Label>
+    <String>スカベンジャーミッション完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreScavengeMission_RewardAnomaly_Dec</Label>
+    <String>回収任務は成功し、 我々の文明が切実に 必要としていた ヘリオス鉱石を得られた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArnorSpiceScavangersMission_Name</Label>
+    <String>アルノール・スパイス 回収団</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorSpiceScavangersMission_ShortDec</Label>
+    <String>近くの死の惑星で アルノール・スパイスを 見つけられると 考える採掘団に資金を 援助する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorSpiceScavangersMission_Mission_ShipDisplayName</Label>
+    <String>スカベンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorSpiceScavangersMission_RewardAnomaly_Name</Label>
+    <String>スカベンジャーミッション完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorSpiceScavangersMission_RewardAnomaly_Dec</Label>
+    <String>回収任務は成功し、 我々の文明が切実に 必要としていた アルノール・スパイスを 得られた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeadhunterMission_Name</Label>
+    <String>リクルーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeadhunterMission_ShortDec</Label>
+    <String>やり手のスカウトマンが、 経費を払ってくれれば 銀河へ出向き、 我々の大義に 加わってくれる新たな 市民を見つけてくると 主張している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeadhunterMission_Mission_ShipDisplayName</Label>
+    <String>リクルーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeadhunterMission_RewardAnomaly_Name</Label>
+    <String>採用完了</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeadhunterMission_RewardAnomaly_Dec</Label>
+    <String>リクルーターが、 我々の文明に 加わる新しい市民を連れて 戻ってきました!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SalvageCrewMission_Name</Label>
+    <String>サルベージミッション</String>
+  </StringTable>
+  <StringTable>
+    <Label>SalvageCrewMission_ShortDec</Label>
+    <String>修理可能な放棄艦船を 探しに 出かけることをいとわない、 たくましい探検者の一団に 資金を援助する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SalvageCrewMission_Mission_ShipDisplayName</Label>
+    <String>サルベージャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SalvageCrewMission_RewardAnomaly_Name</Label>
+    <String>サルベージクルーが艦船を 発見しました!</String>
+  </StringTable>
+  <StringTable>
+    <Label>SalvageCrewMission_RewardAnomaly_Dec</Label>
+    <String>派遣したサルベージ隊が 艦船を発見し、 使用可能な状態に 修復することができた。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

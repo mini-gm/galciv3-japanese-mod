@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- IdeologicalGalacticEventsText.xml -->
+ 
+  <StringTable>
+    <Label>RuthlessVisionEvent_Name</Label>
+    <String>無慈悲な視覚</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Dec</Label>
+    <String>深宇宙の調査中、 我々の艦船の1隻が、 照準システムを 強化できる古代の アーティファクトを 発見しました。 しかし残念ながら、 その仕組みは知的生命体を 生きた サイオニック・センサーに 変えるというものです。 その過程は苦痛に満ち、 「志願者」の元の人格は 完全に破壊されます。 このアーティファクトをどうしますか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Benevolent_Bonus_Name</Label>
+    <String>安全な範囲でできるかぎり 研究し、 帝国でもっとも 深い保管庫に封印しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Benevolent_Bonus_Dec</Label>
+    <String>+30 慈悲、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Neutral_Bonus_Name</Label>
+    <String>死刑囚に アーティファクトを使え。 費用のかさむ刑務所の 維持費を節約でき、 危険な銀河で身を守る力も 高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 +10% 照準</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Merciless_Bonus_Name</Label>
+    <String>各艦船でもっとも 嫌われている乗組員を 強制的に「志願」させて 変換させろ。 自分を何か価値あるものに 変える機会を与えてやれ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuthlessVisionEvent_Merciless_Bonus_Dec</Label>
+    <String>+30 悪意、 +25% 照準、 -5% 支持率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeSecretsEvent_Name</Label>
+    <String>企業秘密</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Dec</Label>
+    <String>我々のトレーダーの 一人に、 ブラックマーケットの 商人組合の代表者が 接触してきました。 銀河の他の文明に 関する豊富な内部情報を 提供すると言っています。 それがあれば 驚くほど有利な条件で 交渉でき、 全ルートの貿易収入が 増えるでしょう。 見返りとして、 彼らは我々の進行中の 研究プロジェクトの一部を 見せるよう求めています。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Benevolent_Bonus_Name</Label>
+    <String>貿易交渉で不当な優位を 使うつもりはないし、 研究を 渡すなどもってのほかだ。 追い返して、 近隣の文明に情報漏洩の 可能性を知らせろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲、 +10% 外交</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Neutral_Bonus_Name</Label>
+    <String>取引に応じろ。 ただし、 我々の安全保障に 重要な研究情報は 一切渡すな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 +25% 交易収入、 -5% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Merciless_Bonus_Name</Label>
+    <String>取引を持ちかけてから、 大型兵器を使って 企業秘密を奪い取れ。 怪しげな ブラックマーケットとの 戦争くらい、 どうということはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeSecretsEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 +25% 交易収入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PublicEducationEvent_Name</Label>
+    <String>公教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Dec</Label>
+    <String>我々の文明の人々が、 基礎教育への予算増額を 求めて小規模な抗議を 何度か起こしています。 多少の 費用はかかりますが、 支持率の 上昇につながるはずです。 また、 教育を受けた労働者の 流入は、 特定の産業の役に 立つかもしれません。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Benevolent_Bonus_Name</Label>
+    <String>もちろんだ。 もうやっていたのではなかったか? やっていたとしても、 もっとやろう。 はるかに多くだ。 ただし、 誰の職業選択も 制限する必要はない。 民には自分にとって最善の 生き方を選ばせよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲、 -10% 総収入、 +15% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Neutral_Bonus_Name</Label>
+    <String>もっともな話だ。 製造業と建設業はこの 範囲外の専門訓練が 必要だが、 行政部門と兵站部門は、 基礎教育の行き届いた 新人から恩恵を 受けられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 -5% 総収入、 +5% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Merciless_Bonus_Name</Label>
+    <String>却下だ。 その金は文字どおりそれ 以外のあらゆることに 必要だと伝えろ。 むしろ、 そんな提案をした 罰として、 これからはもっと 働くよう伝えておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PublicEducationEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 -5% 支持率、 +10% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DesignRevolutionEvent_Name</Label>
+    <String>デザイン革命</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Dec</Label>
+    <String>我々の文化は、 効率的で優れたデザインの 製品に 少々執着するようになった。 文明中の住居は整然として 機能的な家具で 埋め尽くされ、 普通の人々までもが活字の 組み方で 口論するようになった。 実利的な恩恵として、 これによりデザイナーの 仕事が新たに 評価されるようになり、 大学は聡明な若者で 溢れている。 適切な政策によって、 このエネルギーをどこに 向けるか 選ぶことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Benevolent_Bonus_Name</Label>
+    <String>新たなデザイナーたちに、 最高で名高い文化施設を 造らせろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲、 +10% 社会の製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Neutral_Bonus_Name</Label>
+    <String>デザイナーたちには自分の 道を選ばせ、 恩恵は成り行きに 任せよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 -5% 製造コスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Merciless_Bonus_Name</Label>
+    <String>暇を持て 余している頭脳を、 実際に役立つことに 使わせろ。 ただし、 何が役立つかは彼らに 選ばせるな。 艦船こそ役立つと伝えろ。 まずはそこからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DesignRevolutionEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 艦船に積める質量 +10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EavesdroppingEvent_Name</Label>
+    <String>盗聴</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Dec</Label>
+    <String>惑星連合に 派遣している外交官から 報告です。 惑星連合本部の 施設管理部門の職員が、 建物中に盗聴器を 仕掛けたと主張しており、 最高値をつけた者にそれを 使わせると 言っているそうです。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Benevolent_Bonus_Name</Label>
+    <String>言語道断だ。 双方がそんな 不誠実なふるまいをしていては、 外交は成り立たない。 この人物を評議会に 突き出せ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲。 全コロニーの 影響力+10%。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Neutral_Bonus_Name</Label>
+    <String>罠かもしれないし、 そうでないとしても、 盗聴器が見つかったときに 関わっていたくはない。 この愚か者を評議会に 告発し、 そのうえで見返りを求めて 働きかけろ。 重要な議席か、 主要な議題での発言力の 強化だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 全コロニーで +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Merciless_Bonus_Name</Label>
+    <String>これは見逃せない好機だ。 盗聴器を 使わせてもらう代わりに、 その悪党の望むものは 何でも与えろ。 口止めにもう少し 上乗せしてやれ。 それから念のため 始末しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EavesdroppingEvent_Merciless_Bonus_Dec</Label>
+    <String>+30 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheScoutEvent_Name</Label>
+    <String>スカウト</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Dec</Label>
+    <String>母星の軌道上に、 謎の一人乗りの小型船が 現れました。 我々の艦船がすぐに 侵入者を取り囲むと、 彼女は銀河の 反対側から来た、 平和的だが秘密主義の 種族の斥候だと 説明しました。 解放と、 センサー装置の修理用の 物資提供と引き換えに、 彼女は同族が 持つ高度なセンサー技術の サンプルを差し出すと申し 出ています。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Benevolent_Bonus_Name</Label>
+    <String>見返りがなくとも喜んで 彼女を助けただろうが、 もちろん 断るつもりもない。 それに、 偵察の技に長けた種族と 友好を結ぶのは 有益なことのように 思える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲、 全艦船で +10% センサーパワー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Neutral_Bonus_Name</Label>
+    <String>彼女の 船にはそれよりはるかに 多くのものが 積まれているはずだ。 もっと価値のあるものを 差し出さなければ、 彼女の種族の存在を 銀河じゅうに暴露すると 脅せ。 たとえば、 あのセンサー装置だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 全艦船に +25% センサーパワー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Merciless_Bonus_Name</Label>
+    <String>我々の 防衛網をくぐり 抜けられるほどの諜報員の 言葉など、 信用するわけにはいかない。 船ごと没収しろ。 たとえ彼女がシステムを 破壊しても、 残骸だけで 十分な価値がある。 それに、 徹底的に尋問すれば、 きっともっと 多くのことがわかるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TheScoutEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 偵察者の船を入手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FlagWavingEvent_Name</Label>
+    <String>国旗を振る人々</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Dec</Label>
+    <String>突如として愛国的な熱狂の 波が文明全体に広がり、 すべての民が我々の偉業を 祝う空気に包まれている。 これほど全会一致の 支持はきわめてまれだ。 民のこの熱意を、 より建設的な行動に 向けさせる絶好の 機会だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Benevolent_Bonus_Name</Label>
+    <String>これは手を 加えるにはあまりにも 大きな贈り物だ。 この支持は、 我々がすでに 行っていることへの民の 感謝から生まれたものだ。 これまでどおり 続けていこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲。 全コロニーで +20% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Neutral_Bonus_Name</Label>
+    <String>熱意はあっても 未熟な労働力の使い道は 限られるが、 皆無ではない。 民の新たな熱意を、 さまざまなボランティア 活動やその他の 市民事業への貢献に 向けさせよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Neutral_Bonus_Dec</Label>
+    <String>+20 実用主義、 全コロニーで +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Merciless_Bonus_Name</Label>
+    <String>熱意あふれる若い 市民たちを軍に送り込め。 そこでなら、 その勇ましい言葉も実際の 役に立つだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FlagWavingEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 +5% 支持率、 +10% 惑星の防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutbreakEvent_Name</Label>
+    <String>大流行</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Dec</Label>
+    <String>{PLANETNAME}で奇妙な異星の ノロウイルスが 蔓延しています。 感染者のおよそ5%が 短期間で死亡しますが、 生き残った者は 著しく知能が 高まるという奇妙な 副作用があります。
+科学者たちは治療法を 見つけましたが、 副作用を活かすため、 あえてこの病気を 広げてはどうかと 考える者もいます。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Benevolent_Bonus_Name</Label>
+    <String>ウイルスを根絶する。 どれほどの 利益があろうと、 失われる命は一つでも 多すぎる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Benevolent_Bonus_Dec</Label>
+    <String>+20 慈悲、 影響を受けた惑星に +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Neutral_Bonus_Name</Label>
+    <String>惑星を隔離し、 出ていく者には全員に 予防接種を行う。 危険を承知のうえで移住を 希望する者は受け入れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 影響を受けた惑星で 研究+25%、 影響を受けた惑星で 成長-80%</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Merciless_Bonus_Name</Label>
+    <String>せっかくのノロウイルスを 無駄にする手はない。 自分と仲間には予防接種を 済ませ、 コロニーじゅうに病気を 広めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutbreakEvent_Merciless_Bonus_Dec</Label>
+    <String>+20 悪意、 文明全体の研究+10%、 成長-10%。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CultureTreeText.xml -->
+ 
+  <StringTable>
+    <Label>BenevolentPyramid_Name</Label>
+    <String>慈悲深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentPyramid_Dec</Label>
+    <String>詳細な説明をここに記入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier1_Name</Label>
+    <String>交流</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier1_Dec</Label>
+    <String>慈悲の文明は、 銀河を平和的に探検し、 コロニー化できると 信じている。 交流は、 そのために必要な手段を 彼らに与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier2_Name</Label>
+    <String>親和</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier2_Dec</Label>
+    <String>自らの民や出会った 種族との 深い親和によって、 慈悲の文明は内部の 争いをほぼすべて 避けることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier3_Name</Label>
+    <String>名声</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier3_Dec</Label>
+    <String>説得は、 慈悲の文明がほかの 文明との対立を解決し、
+銀河全体に影響力を 広げるための主要な手段の 一つである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BenevolentTier4_Name</Label>
+    <String>啓蒙</String>
+  </StringTable>
+  <StringTable>
+    <Label>BenevolentTier4_Dec</Label>
+    <String>市民の啓蒙は、 慈悲の文明にとって 重要な目標である。 それによって、 銀河の寛容さに 欠ける種族の先を 行くことができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralPyramid_Name</Label>
+    <String>実用主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralPyramid_Dec</Label>
+    <String>詳細な説明をここに記入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier1_Name</Label>
+    <String>用心深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier1_Dec</Label>
+    <String>実用主義の文明は、 転ばぬ先の杖が大切だと 知っており、 銀河探検の厳しい現実に 立ち向かう準備をする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier2_Name</Label>
+    <String>ビルダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier2_Dec</Label>
+    <String>強固なインフラの整備は、 実用主義の文明の 防衛戦略と経済戦略の 礎となり得る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier3_Name</Label>
+    <String>トレーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier3_Dec</Label>
+    <String>実用主義の種族は、 ほかの種族に 対する積極的な貿易政策が 利益になるだけでなく、 強い外交関係を 築く助けにもなることを 知っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NeutralTier4_Name</Label>
+    <String>ネゴシエーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeutralTier4_Dec</Label>
+    <String>交渉は、 実用主義の文明が 持つ強力な武器である。 それによって戦争を避け、 必要なときにはほかの 種族の支援を 取りつけることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessPyramid_Name</Label>
+    <String>悪意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessPyramid_Dec</Label>
+    <String>詳細な説明をここに記入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier1_Name</Label>
+    <String>攻撃性</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier1_Dec</Label>
+    <String>攻撃性は、 悪意の文明にとって生まれ 持ったものだ。 奪うことはほとんどの 場合、 築くことより簡単で、 ずっと楽しい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier2_Name</Label>
+    <String>動機付け</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier2_Dec</Label>
+    <String>労働力の動機付けは、 悪意の文明が 早くから習得する技術だ。 高い生産を上げるのは 厳しいかもしれないが、 それだけの価値はある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier3_Name</Label>
+    <String>貪欲</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier3_Dec</Label>
+    <String>悪意の文明は、 財産が思いどおりに事を 運ぶうえで大いに 役立つことを知っており、 クレジットがほかのことに 浪費されないよう気を 配る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercilessTier4_Name</Label>
+    <String>畏怖</String>
+  </StringTable>
+  <StringTable>
+    <Label>MercilessTier4_Dec</Label>
+    <String>悪意の文明は尊敬を 期待し、 要求する。 自らの強さを他の種族に 思い知らせておけば、 交渉で大きな見返りを 得られる。</String>
+  </StringTable>
+ 
+ 
+ 
+ 
+ 
+ 
+</StringTableList>

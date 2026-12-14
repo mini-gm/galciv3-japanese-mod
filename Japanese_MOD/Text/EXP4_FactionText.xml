@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Name</Label>
+    <String>コラス・クラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_ShortName</Label>
+    <String>コラス</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_LeaderName</Label>
+    <String>キンダー・アアゴール</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Dec</Label>
+    <String>コラス・クランは、 かつてのドレンジンの 精鋭戦士たちで 構成されている。 彼らは非ドレンジン種族を 根絶したいという欲望の 激しさと、 実際にそれをやってのける 能力の両方によって、 同胞と一線を画していた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_LeaderDec</Label>
+    <String>コラスの中で最も 怒れる者ーーそれだけでも 大したことだが ーーキンダー・アゴールは、 氏族の ドレンジン帝国からの 離脱とその後の台頭を 先導した。 恐れられると同時に 畏怖されており、 彼の最大の願いは、 いつの 日か悔やまれる 存在にもなることだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_Callsign</Label>
+    <String>K.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupTitle</Label>
+    <String>弱者を粉砕せよ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupDescription</Label>
+    <String>ドレンジン帝国において、 コラス・クランは常に 非ドレンジン種族の殲滅を 最も声高に叫んできた。 だがコラスが独自にこの 目標を 追求できるようになったのは、 汎次元的存在 ドレッドロードの 到来によってだった。 ドレッドロードの 邪悪なエネルギーに 歪められたコラスは、 今やドレンジンからの 独立と、 独特の外見を手に入れた。
+
+極めて 強力な戦士であるコラスは 鋭い軍事的頭脳を持ち、 軍事に 関するあらゆることで 優位に立つ。 外交面では弱いが、 彼らにはほとんど 必要のないものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_KORATH_StartupTraitsDescription</Label>
+    <String>コラスは兵士能力と 艦船戦闘にボーナスを 持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Name</Label>
+    <String>ドラス・レギオン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_ShortName</Label>
+    <String>ドラス</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_LeaderName</Label>
+    <String>エンブリーズ・ドレイクン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Dec</Label>
+    <String>影の中で動くことを 好む謎めいた生物、 ドラスは欺瞞と操作の 達人である。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 その噂を広めているのも 彼ら自身である可能性が 高い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_LeaderDec</Label>
+    <String>ドラス軍団で権力の座に 上り詰めるには、 自らが目くらましの 達人でなければならない。 それゆえ、 エンブレイズ・ドレイケンと彼女の経歴にまつわる数多くの話のうち、 どれが真実かを言うのは 難しい。 彼女自身が巧妙な操作の 達人であることは 間違いなさそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_Callsign</Label>
+    <String>D.L.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupTitle</Label>
+    <String>影の中を征く</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupDescription</Label>
+    <String>謎めいて策謀に長けた ドラスは、 アルタリアンに 対する独特かつ謎めいた 憎悪で知られている。 ドラスは自分たちが アルター星の出身であり、 その真の 所有者だとさえ 主張しているが、 それがどうして 可能なのか分かる 者はほとんどいない。
+
+分かっているのは、 彼らが賢く策謀に 長けていることだ。 生来攻撃的ではなく、 自然な成長速度も 遅いため、 ドラスは広範な拡大を 好まない。 だがそれを補って 余りあるほど、 極めてーー怪しいほどに ーー高い外交と経済の 技能を持っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_FACTION_DRATH_StartupTraitsDescription</Label>
+    <String>ドラスは外交と経済の 技能にボーナスを持つが、 自然出生率が 低いという欠点がある。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

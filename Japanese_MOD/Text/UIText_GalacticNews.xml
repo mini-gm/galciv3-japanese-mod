@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_GalacticNews.xml -->
+ 
+<!-- Galactic News Text Strings -->
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_InternalName</Label>
+    <String>TopFivePlanetApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_NewsTitle</Label>
+    <String>ベル年次生活の質調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetApproval_NewsDescription</Label>
+    <String>ベル研究センターが、 既知の銀河で最も 満ち足りた惑星を 探す大規模調査の結果を 発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_InternalName</Label>
+    <String>TopFivePlanetProduction</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_NewsTitle</Label>
+    <String>フォーチュン・ファイブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetProduction_NewsDescription</Label>
+    <String>経済編集部が、 全市民が栄光ある機械の 歯車となっている、 既知宇宙で最も 生産的なコロニーを 選出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_InternalName</Label>
+    <String>TopFivePlanetPopulation</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_NewsTitle</Label>
+    <String>出会いスポット トップ5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetPopulation_NewsDescription</Label>
+    <String>GNNの ライフスタイル・ 恋愛専門家は、 銀河には 素敵な 相手がたくさんいることを 知っている。 だがこの5つの惑星では、 膨大な人口のおかげで 普段よりさらに多くの 出会いがある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_InternalName</Label>
+    <String>TopFivePlanetResearch</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_NewsTitle</Label>
+    <String>名門大学調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetResearch_NewsDescription</Label>
+    <String>週刊誌『ジントール』が 年次大学ランキングを 発表し、 学術、 研究、 そして飲み文化に基づいて 銀河最高のコロニーを 選出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_InternalName</Label>
+    <String>TopFivePlanetFarming</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_NewsTitle</Label>
+    <String>UPFP穀倉賞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetFarming_NewsDescription</Label>
+    <String>惑星連合食料計画が、 銀河の飢餓との闘いに最も 貢献した惑星のリストを 作成した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_InternalName</Label>
+    <String>TopFivePlanetInfluence</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_NewsTitle</Label>
+    <String>惑星のオピニオンリーダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFivePlanetInfluence_NewsDescription</Label>
+    <String>『ビーイング』誌が、 我々のあらゆる問題を 代わりに処理するのに 最もふさわしい、 銀河で最も 影響力のある オピニオンリーダーの リストを発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_InternalName</Label>
+    <String>BottomFivePlanetApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_NewsTitle</Label>
+    <String>汚職監視 トップ5</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BottomFivePlanetApproval_NewsDescription</Label>
+    <String>ポスト倫理的苦情 ハブ「ヴァイルラント」が、 銀河で最も強圧的で 無能な政府の年次集計を 発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_InternalName</Label>
+    <String>TopFiveMostPowerfulCivs</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_NewsTitle</Label>
+    <String>銀河の五傑</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveMostPowerfulCivs_NewsDescription</Label>
+    <String>民間警備会社 フォースユースが、 銀河の運命に最も影響を 与えうる、 銀河で最も強大な文明を 記録した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_InternalName</Label>
+    <String>TopFiveCivApproval</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_NewsTitle</Label>
+    <String>安定性調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivApproval_NewsDescription</Label>
+    <String>旅行サイト「ギャラクシア」が、 家族向けの休暇に 理想的な、 銀河で最も安定した文明の リストを発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_InternalName</Label>
+    <String>TopFiveCivProduction</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_NewsTitle</Label>
+    <String>ルクレ・リスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivProduction_NewsDescription</Label>
+    <String>ルークレ研究所が銀河で 最も熱い経済の集計を 発表し、 利用者にさらなる 投資機会を提供した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_InternalName</Label>
+    <String>TopFiveCivPopulation</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_NewsTitle</Label>
+    <String>BIA銀河国勢調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivPopulation_NewsDescription</Label>
+    <String>銀河保険数理機関BIAが 銀河国勢調査の集計を 終え、 最も人口の多い勢力を 特定した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_InternalName</Label>
+    <String>TopFiveCivResearch</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_NewsTitle</Label>
+    <String>NTOR知識監査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivResearch_NewsDescription</Label>
+    <String>研究の研究により、 最も多くの研究論文を 発表し、 先端技術の追求において 最も先を行く勢力が 特定された。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_InternalName</Label>
+    <String>TopFiveCivFarming</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_NewsTitle</Label>
+    <String>食糧リスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivFarming_NewsDescription</Label>
+    <String>食品流通業者向け 業界誌『ギャラクティック・ラーダー』が、 銀河で最も食に恵まれた 文明に関する最新調査を 発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_InternalName</Label>
+    <String>TopFiveCivInfluence</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_NewsTitle</Label>
+    <String>ザ・スタイル! トレンドセッター!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivInfluence_NewsDescription</Label>
+    <String>『ザ・スタイル!』誌が、 他のあらゆる知的生命体、 さらには一部の 賢い動物までもがその スタイルを真似る、 銀河で最も 影響力のある文明の集計を 発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_InternalName</Label>
+    <String>TopFiveCivBenevolent</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_NewsTitle</Label>
+    <String>施しの民</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivBenevolent_NewsDescription</Label>
+    <String>普段はこの種のリストを 好まない銀河中の 宗教団体の指導者たちが、 知的生命体の福祉向上に 最も貢献した文明を 称えるのが適当だと 判断した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_InternalName</Label>
+    <String>TopFiveCivNeutral</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_NewsTitle</Label>
+    <String>最も合理的な文明</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivNeutral_NewsDescription</Label>
+    <String>非同盟思想家の 学術誌『レーション』が、 困難な決断を下しそれを 貫く能力に最も長けた、 銀河で最も 実用主義的な文明の リストを再び発表した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_InternalName</Label>
+    <String>TopFiveCivMerciless</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_NewsTitle</Label>
+    <String>恥のリスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TopFiveCivMerciless_NewsDescription</Label>
+    <String>銀河対話機構が、 銀河で最も好戦的で、 重武装で、 とにかく感じの悪い文明の 年次「恥のリスト」を 発表した。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>WarWasDeclared_NewsTitle</Label>
+    <String>これは戦争だ</String>
+  </StringTable>
+  
+</StringTableList>

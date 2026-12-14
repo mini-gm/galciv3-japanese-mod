@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd"> 
+ 
+  <StringTable>
+    <Label>DefaultArtifact_Name</Label>
+    <String>アーティファクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefaultArtifact_Dec</Label>
+    <String>想像を絶する力を秘めた、 謎に満ちたプリカーサーの アーティファクト。 十分な時間があれば、 どんな種族でも木の上で 暮らす哀れな存在から 星々を統べる神へと 変えることができる。</String>
+  </StringTable>
+ 
+</StringTableList>

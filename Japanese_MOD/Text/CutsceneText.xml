@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+ 
+<!-- Event Names and Descriptions -->
+	<StringTable>
+		<Label>FIRST_COLONY_NAME</Label>
+		<String>最初のコロニー</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_COLONY_DESC</Label>
+		<String>長い旅の末、 ついに入植者たちが異星の 大地に降り立った。 ここまで来るだけでも 計り知れない努力と苦闘が 必要だったが、 これはまだ 始まりにすぎない。 銀河には手に 入れられるのを 待つ世界があふれている。</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_MEDIUM_SHIP_NAME</Label>
+		<String>最初の主力艦</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_MEDIUM_SHIP_DESC</Label>
+		<String>穏やかな加速とともに、 艦隊の誇りが 巣立っていく。 同型艦の第一号だが、 まもなく他の艦も 加わるだろう。 それは、 どのような意志であれ、 銀河をその意志に 従わせることのできる 艦隊となる。</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_DURANTIUM_NAME</Label>
+		<String>最初の デュランティウム鉱山</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>FIRST_DURANTIUM_DESC</Label>
+    <String>採掘者たちが最初の デュランティウム鉱石を 持ち帰った。 銀色がかった金色の輝きが 特徴的な岩石片だ。 これまで 目にしたどんな物質よりも 高密度で強靭なこの 鉱石は、 新たな製造技術や船体を 可能にするだろう。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ELERIUM_NAME</Label>
+    <String>最初のエレリウム鉱山</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ELERIUM_DESC</Label>
+    <String>採掘船が謎の 物質エレリウムの最初の 採掘を開始すると、 不自然な輝きが船内を 満たす。 エレリウムは [BR]高エネルギーシステムを 増幅させる物質とみられ、 高エネルギービーム兵器や 特定の機器に 不可欠なものとなるだろう。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_PROMETHION_NAME</Label>
+    <String>最初のプロメシオン鉱山</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_PROMETHION_DESC</Label>
+    <String>探査機の第一陣が、 貴重なプロメシオンを 満載したキャニスターを 持ち帰った。 非常に不安定な物質だが、 研究能力の向上に 欠かせないものとなるだろう。 その驚異的な密度は、 キネティック兵器にも 役立つ可能性がある。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_THULIUM_NAME</Label>
+    <String>最初のツリウム鉱山</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_THULIUM_DESC</Label>
+    <String>採掘者たちが最初の ツリウムの荷下ろしを 始めた。 意外にも地味な見た 目だが、 ツリウムが真の 性質ーー驚異的な密度 ーーを見せるのは 高次元においてのみだ。 中性子物質の 安定形態として多くの 実用的用途がある。 新型キネティック兵器と 数多くの平和的用途の 両方に 欠かせないものとなるだろう。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ANTIMATTER_NAME</Label>
+    <String>最初の反物質鉱山</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_ANTIMATTER_DESC</Label>
+    <String>反物質採掘探査機 ーースクープ付きの エンジンに毛が生えた 程度のものーーの 第一号が、 虚無の淵から貴重な積荷を 持ち帰った。 あらゆる合成の試みを 拒んできた反物質は、 高度な爆発系兵器と発電に 不可欠である。</String>
+  </StringTable>
+
+  <StringTable>
+		<Label>FIRST_TRANSPORT_NAME</Label>
+		<String>最初の輸送艦</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRANSPORT_DESC</Label>
+    <String>来た、 見た...... まあ、 どうでもいいか。 要するに、 この船には 一時的な新しい友人を 大勢作り、 銀河の果てまで復讐を 届けるのに必要な部隊が 積み込まれている。 楽しんでくれ!</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRADE_ROUTE_NAME</Label>
+		<String>最初の貿易ルート</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_TRADE_ROUTE_DESC</Label>
+		<String>ささやかな式典とともに、 最初の交易フリゲートが 船台を離れた。 銀河の富のほんの一部を 持ち帰ることになるだろう。 それは、 我々の民にとって 長く続く利益の多い交易の 始まりとなるはずだ。</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_RAIDED_NAME</Label>
+		<String>最初の襲撃</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_RAIDED_DESC</Label>
+		<String>スカウトが残骸を 見つけるずっと前から、 鳴りやまない遭難信号の 音が事の次第を 物語っていた。 何者かが交易フリゲートを 攻撃し始めたのだ。 命が無意味に奪われ、 資源が手の 中から奪い取られた。 我々の民は 耐え抜けるほど強いが、 背後にいる悪党どもには 何らかの手を 打たねばならない。</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_STARBASE_NAME</Label>
+		<String>最初の宇宙基地</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_STARBASE_DESC</Label>
+		<String>我々の民はこれまでにも 宇宙に恒久的な構造物を 築いてきたが、 これほどのものはなかった。 単なる施設でも、 艦船を 建造する場所でもない。 この宇宙基地は、 文明そのものの延長だ。 我々が成すこと、 誇るもの、 我々と民のすべてが、 ここに 存在することになる。</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_ANOMALY_NAME</Label>
+		<String>最初のアノマリー調査</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>FIRST_ANOMALY_DESC</Label>
+		<String>調査船が、 あらゆるセンサーの感度を 最大にして、 慎重に謎の物体へと 近づいていく。 数多くの宇宙の 秘密のうち、 最初の一つが姿を 現そうとしている。</String>
+	</StringTable>
+ 
+  <!--Crusade events-->
+
+  <StringTable>
+    <Label>FIRST_CITIZEN_NAME</Label>
+    <String>最初の市民</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>FIRST_CITIZEN_DESC</Label>
+    <String>%s(%s出身)が同輩の 中から頭角を現し、 銀河の市民となった。 この市民を訓練して、 文明の運命を 形作るさまざまな専門職に 就かせることができる。</String>
+  </StringTable>
+  
+</StringTableList>

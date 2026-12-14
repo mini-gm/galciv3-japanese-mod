@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Wormholes_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査チームから、 遭遇するワームホールの 数が大幅に増えているとの 報告が入っています。 ワームホールを使って、 我々の境界のはるか先まで 探検した 艦船があるという 報告さえあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ワームホールは割に 合わないことが多いから、 調査船には 用心するよう指示しろ。
+[COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船に建設船を 同行させて、 向こう側で何を手に 入れられるか見てみる 頃合いかもしれない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Wormholes_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>向こう側に 何があるのか確かめて、 搾取できる新しい惑星を 見つけるべきかもしれない。
+[COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

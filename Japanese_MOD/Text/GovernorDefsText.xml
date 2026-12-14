@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- GovernorDefsText.xml -->
+ 
+ 
+  <StringTable>
+    <Label>AIHomeworld_Name</Label>
+    <String>AI母星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIHomeworld_Dec</Label>
+    <String>AI母星統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIManufacturing_Name</Label>
+    <String>AI製造惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIManufacturing_Dec</Label>
+    <String>製造にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIResearch_Name</Label>
+    <String>AI研究惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIResearch_Dec</Label>
+    <String>研究にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIWealth_Name</Label>
+    <String>AI財産惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIWealth_Dec</Label>
+    <String>財産にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BalancedGovernor_Name</Label>
+    <String>バランス型統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BalancedGovernor_Dec</Label>
+    <String>バランスのとれた 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingGovernor_Name</Label>
+    <String>製造統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingGovernor_Dec</Label>
+    <String>製造にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchGovernor_Name</Label>
+    <String>研究統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchGovernor_Dec</Label>
+    <String>研究にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthGovernor_Name</Label>
+    <String>財産統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthGovernor_Dec</Label>
+    <String>財産にフォーカスした 惑星の構築</String>
+  </StringTable>
+ 
+</StringTableList>

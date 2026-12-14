@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupTitle</Label>
+    <String>過酷な宇宙を探検せし者</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupDescription</Label>
+    <String>銀河でもっとも 新しい種族でありながら、 テランはおそらくもっとも 危険な種族だ。 特筆すべきは、 彼らがハイパードライブを 発明し、 それを近隣の文明に 広めると決めたことが、 銀河がいま置かれている 軍拡競争を 招いたという点である。
+
+テランは自らを平和的で 外交的な民として 見せているが、 ひとたび戦争に 巻き込まれると、 暴力に 対する直感的な才能と、 それを 振るうことへのきわめて 強い意欲を発揮する。 テラン自身はこの二面性を 何ら奇妙だとは 思っていないが、 銀河の同輩の多くはそれを 危険視し、 二枚舌とさえ 見なしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>テランは 生まれつき冒険好きで、 高速で航続距離の 長い艦船を持つ。 その生産能力と外交能力は 高く評価されている。 大艦隊を 展開する能力については、 もう少し警戒の目で 見られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupDescription</Label>
+    <String>ドレンジンは銀河でも 古い種族の一つで、 その歴史は征服と流血に 彩られ、 母星の劣った種族を 支配してきた。
+
+残酷だが創意に富む。 犠牲者の多くが 思い知ったように、 ドレンジンは決して 愚かではなく、 悪事を 働くことにかけてはかなり 独創的でさえある。 ドレンジンが 考えついていない奴隷の 食い方はほとんどない。 もっとも、 たいていは単に 殴りつけるほうが経済的に 賢明だと、 ほとんどの者が 認めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Name</Label>
+    <String>アルタリアン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Dec</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 他者には親切に接するが、 やや独善的なところがある。 理由は不明だが、 外見は テランにとてもよく 似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupTitle</Label>
+    <String>開眼せしリーダーシップ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupDescription</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在に 触れられたと 主張する独特の歴史を 持つ。 親切で 寛大すぎるほどだが、 その独特の歴史ゆえに、 ほかの劣った種族と 接する際には少なからず 独善的にふるまいがちだ。
+
+いまだ解明されていない 理由により、 アルタリアンの外見は テランとほとんど 見分けがつかない。 アルタリアンの予言は、 いつの日か同胞と 出会う日が来ると 語っていたが、 その後に何が起こるかまで 予言が語っていたのかを 知る者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ALTARIAN_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_RESISTANCE_Name</Label>
+    <String>テラン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_ShortName</Label>
+    <String>テラン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_Dec</Label>
+    <String>テラン・レジスタンスは、 プリカーサー・シールドによって地球に閉じ込められなかった人類の一派である。 長年の逃亡生活によって 機略に富みながらも 冷徹になり、 人類の他の者たちとの間に 生じた亀裂は、 癒えるまでに 時間がかかるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_LeaderDec</Label>
+    <String>リーダーの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_Callsign</Label>
+    <String>T.R.S</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_StartupTitle</Label>
+    <String>残された者たち</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_StartupDescription</Label>
+    <String>テラン・レジスタンスは、 地球が プリカーサー・シールドの 向こうに閉ざされた際、 自力で 生き延びるしかなかった 人類の一派である。 彼らは長年銀河を放浪し、 ドレンジンとその 同盟者たちを 避け続けた末、 銀河の遥か辺境に 安全な避難所を見つけ、 そこで再建を果たし、 地球への帰還を 夢見るまでになった。
+
+放浪の年月は レジスタンスに多くを 教え、 今や彼らは艦船の リサイクル、 小惑星採掘、 そして隠密行動の エキスパートとなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_RESISTANCE_StartupTraitsDescription</Label>
+    <String>テラン・レジスタンスは 限られた 資源でやりくりすることに 長け、 艦船リサイクルの 達人となった。 長年の逃亡生活により、 身を隠し隠密に 行動する貴重な技能も 身につけている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Name</Label>
+    <String>イリジウム・コーポレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_ShortName</Label>
+    <String>イリジウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_LeaderName</Label>
+    <String>ハロンディン・ゴール</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Dec</Label>
+    <String>イリジウムは、 惑星をまたぐ多数の企業が 支配する超資本主義の 文明だ。 自由市場の力を 固く信じており、 経済と文化の成長を 得意とする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_Callsign</Label>
+    <String>I.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupTitle</Label>
+    <String>新たな市場が待っている</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupDescription</Label>
+    <String>イリジウム・コーポレーションは超資本主義社会の頂点に立つ企業体であり、 イリジウムの民全体を 代表して契約を 結ぶことができる唯一の 組織だ。
+
+イリジウムの 文化はすべて、 自由市場の力に 対する固い、 狂信的とさえ言える信念の 上に成り立っている。 兵器に 無縁というわけではないが、 あらゆる研究はまず 相互協力という観点から 検討される。 戦争がもたらす破壊の 代償は、 イリジウムが本気で 検討するにはあまりに 大きいことが多いのだ。 この哲学が、 より偏狭な種族と 出会ったときにどこまで 通用するかは、 まだわからない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_IRIDIUM_StartupTraitsDescription</Label>
+    <String>イリジウムは研究開発に 優れ、 新たな発見の 経済的な ポテンシャルをすばやく 最大限に引き出す。 艦船の航続距離も長く、 生来の 交易好きな気質をさらに 後押ししている。 ただし、 種族の人口の成長が 平均より遅いため、 成長の ポテンシャルはいくらか 限られる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_KRYNN_Name</Label>
+    <String>クリン・シンジケート</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_ShortName</Label>
+    <String>クリン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_LeaderName</Label>
+    <String>インレド・エイデン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_Dec</Label>
+    <String>クリンは、 共通の宗教で深く結ばれた 種族の連合体だ。 近年、 その信仰の 秘密主義的な一派が政府を 掌握し、 その影の ネットワークはいまや 銀河全体に広がっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_Callsign</Label>
+    <String>K.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupTitle</Label>
+    <String>信仰による統一</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupDescription</Label>
+    <String>クリンは単一の 種族ではなく、 共通の宗教で結ばれた 知的生命体の連合だ。 銀河のすべての知的生命が クリンの道に従うまで 救済は得られない、 と彼らの教義は 明言しているため、 クリンはあらゆる 機会をとらえて隣人を 積極的に 改宗させようとする。
+
+近年、 秘密の犯罪組織が クリン文明の実権を 握った。 シンジケートとして 知られる彼らは、 その宗教の 平和的な言葉から 想像されるよりもはるかに 邪悪な手段で、 クリンの道を 追い求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_KRYNN_StartupTraitsDescription</Label>
+    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事製造も 限られているため、 最も強引な改宗活動は 慎重に 検討しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_Name</Label>
+    <String>オニキス・ハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_ShortName</Label>
+    <String>オニキス・ハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_LeaderName</Label>
+    <String>スリムゥ・プトソー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_Dec</Label>
+    <String>オニキス・ハイヴは 高度な技術を 持つワーム状の種族で、 母星の火山噴出孔の周辺で 誕生した。 彼らの社会は裏切りと 陰謀によって 繁栄している。 生まれながらの 諜報員である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_LeaderDec</Label>
+    <String>リーダーの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_Callsign</Label>
+    <String>O.H.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_StartupTitle</Label>
+    <String>洗練されしワーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_StartupDescription</Label>
+    <String>オニキス・ハイヴは知性を 持つワーム状生命体の 種族で、 その文明は母星の 火山噴出孔の周辺で 発展した。 今ではほぼ完全に宇宙を 拠点とし、 生活の大半を小惑星で 送り、 惑星の地表で過ごす時間は 極力少なくしている。
+
+小惑星上やその周辺での 生活に非常に長けた オニキスは、 優れた採掘者でもある。 さらに、 彼らの艦船や宇宙基地の 設計の多くは、 住処である小惑星の影響を 受けているか、 小惑星そのものを 組み込んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ONXY_HIVE_StartupTraitsDescription</Label>
+    <String>オニキス・ハイヴは 宇宙船の建造に優れ、 設計の多くを 住処である小惑星から取り 入れている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_YOR_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_ShortName</Label>
+    <String>ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_Dec</Label>
+    <String>ヨルは知性を 持つ人工生命体の種族だ。 繁殖や消費といった 原始的な手段を 必要とせず、 代わりに市民を造って 惑星に 住まわせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupTitle</Label>
+    <String>アイコニアンの遺産</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupDescription</Label>
+    <String>ヨルは知覚を 持つ人工生命体であり、 もとは アイコニアンという種族の 従者だった。 ドレッドロードによって 知覚を与えられたヨルは、 創造主である アイコニアンに反旗を 翻し、 どうやら彼らを 銀河から一掃したようだ。 以来ヨルは凶暴なまでの 異文明嫌悪に陥り、 あらゆる生物の生命体を 蔑んでいる。
+
+長期的な計画を 立てる能力と驚くほどの 狡猾さを備えたヨルは、 有機生命体と言葉を 交わし、 交渉することも多い。 だが相手は、 それが 短期的な策略にすぎず、 新たな友人は 自分たちとほかのすべての 有機生命が滅びるまで 決して手を休めないことを 理解しておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_YOR_StartupTraitsDescription</Label>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ICONIAN_Name</Label>
+    <String>アイコニアン・レフュージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_ShortName</Label>
+    <String>アイコニアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_LeaderName</Label>
+    <String>アイソ・ザ・ワイズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_Dec</Label>
+    <String>プリカーサーの 従者であり、 星々に最初に到達した 種族の 一つである アイコニアンは、 いま自らの 被造物であるヨルとの 激しい 闘争のさなかにある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_Callsign</Label>
+    <String>I.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupTitle</Label>
+    <String>失われし種族の残党</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupDescription</Label>
+    <String>アイコニアンは、 若い種族の中でもっとも 古い種族であり、 かつてはプリカーサーの 従者だった。 ヨルの 創造主である彼らは、 その被造物が ドレッドロードによって 知覚を与えられたとき、 ほぼ滅ぼされかけた。 わずかな アイコニアンだけが 生き延び、 遠く離れたコロニーに身を 潜めていた。
+
+きわめて用心深い彼らは、 それも 無理からぬことだが、 強い宿命論を抱いている。 それでも祖先の故郷を 取り戻すことを 諦めたことはなかった。 ただ、 その用心深さゆえに、 この夢を 追い求めることはこれまで 一度もなかった。 おそらく、 今までは。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ICONIAN_StartupTraitsDescription</Label>
+    <String>何世代にもわたって隠れ 住んできた結果、 アイコニアンは過度に 用心深く、 疑心暗鬼でさえある。 とはいえ、 限られた資源で 生きてきたことで、 彼らは優れた農家となり、 修理の名手となり、 そして 驚くほど正確な 射手となった。 その文化全体が、 むだを最小限に 抑えることを中心に 築かれているのだ。 また、 厳しい人口統制のもとで 暮らしてきたことが、 肥沃さについての 理解をいっそう 深めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_SYLNE_Name</Label>
+    <String>スライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_ShortName</Label>
+    <String>スライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_LeaderName</Label>
+    <String>ラズ=スポン・エルグ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_Dec</Label>
+    <String>スラインはゼラチン状の 生命体で、 生来テクノロジーを 理解しており、 さまざまな サイバネティック義肢や 強化パーツを用いて意志を 行使する。 気まぐれで殺すのも 難しいため、 機嫌を損ねないのが 得策だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_LeaderDec</Label>
+    <String>リーダーの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_StartupTitle</Label>
+    <String>ゼラチン状の敵対者</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_StartupDescription</Label>
+    <String>スラインは、 さまざまな サイバネティック・インプラントで自らを強化したゼラチン状の塊からなる、 高度な有機種族である。
+分裂によって繁殖し、 それによって元の親は 事実上「死ぬ」ため、 繁殖するのは スライン社会の 一部のみであり、 知恵と 政治的権威はごく少数の 極めて高齢な者たちに 集中している。
+
+スラインは、 求められる任務に合わせて 必要に応じて 交換できる サイバネティック義肢を 備えており、 生まれながらに熟練した 造船者である。 さらに、 そのゼラチン状の 性質により、 殺すのが非常に 困難である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SYLNE_StartupTraitsDescription</Label>
+    <String>スラインはほぼあらゆる テクノロジーを本能的に 理解し、 新たに発見した 機構もすぐに把握する。 建設と工学において 比類なく、 ほとんど維持管理を 必要としないものを 作り上げることも多い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_THALAN_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupTitle</Label>
+    <String>別の時代から</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupDescription</Label>
+    <String>セイランは、 遠い未来から来たと 主張する昆虫型の種族だ。 彼らがここにいる 目的はほとんど 知られていないが、 わずかな謎めいた 言葉から察するに、 未来のある時点でテランが 宇宙を破壊するのを 止めるために、 時をさかのぼってきたらしい。
+
+技術的には 進んでいるものの、 セイランは技術の多くを 過去に 持ち込めなかったという 事実に足を 引っ張られている。 彼らは慣れ親しんだ道具や 動力源が何一つない中で、 技術を ゼロから 再現しなければならないのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_THALAN_StartupTraitsDescription</Label>
+    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 肥沃さは限られている。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 ひどく好かれにくい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_TORIAN_Name</Label>
+    <String>トリアン・レジーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_ShortName</Label>
+    <String>トリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderName</Label>
+    <String>トラス・クジエンタ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Dec</Label>
+    <String>ドレンジン帝国に 二度奴隷にされた種族。 トリアンは今、 かつての偉大な文明の 再建に尽力している。 今も他の種族を 信用していないが、 未来を守るためなら、 最も好ましくない 勢力とさえ手を組む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderDec</Label>
+    <String>10年近くに 及ぶドレンジンの投獄と 拷問にも 屈しなかったことから、 民からは「不屈の者」と 呼ばれている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTitle</Label>
+    <String>二度と御免だ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupDescription</Label>
+    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンは テランによる対ドレンジン 十字軍に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTraitsDescription</Label>
+    <String>トリアン・レジームは 多くを失ったが、 その精神はいまだ 折れていない。 また、 強力な傭兵部隊の好意を 得て、 それを大いに 活用するすべを 身につけている。
+
+母星の海で最初に知性を 獲得した種族であるため、 水生惑星を コロニー化できるという 強みもあり、 ほとんどの種族を 受け入れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_ARCEAN_Name</Label>
+    <String>アルシアン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_ShortName</Label>
+    <String>アルシアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderName</Label>
+    <String>ロード・ベガ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Dec</Label>
+    <String>アルシアン帝国は、 中立を貫いてきた 豊かな歴史を 持つ高潔な種族である。 テラン同盟によって 解放され、 いま帝国の再建に 努めている。 二度と征服されないと 誓った彼らは、 いまや何よりも戦士を 尊ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderDec</Label>
+    <String>ロード・ベガは、 この10年間地下抵抗組織を率いてきた人物で、 いまやアルシアン史上最も 偉大な戦士の 一人とされている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTitle</Label>
+    <String>決して折れず、 決して油断せず。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupDescription</Label>
+    <String>アルシアンは ドレンジンによって滅亡の 瀬戸際まで 追い詰められた。 しかしテラン同盟の助けを 得て母星を取り戻し、 かつて強大だった帝国を 再建する機会を手にした。
+
+ドレンジンの 占領下にあった年月の 間も、 アルシアンの抵抗組織は 戦いをやめなかった。 そのリーダーである ロード・ベガは 伝説となり、 その名は最も 残忍なドレンジンの 兵士にさえ恐怖を 抱かせた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTraitsDescription</Label>
+    <String>アルシアン帝国に残された 資産は多くない。 母星と、 ドレンジンから 奪還したわずかな貴重な 資源だけだ。 彼らは 瀬戸際から立ち直り、 かつてないほどたくましく、 回復力を増している。
+
+アルシアンの民は高潔さと 中立の長い歴史を持つが、 占領を経て、 侮辱を許したり、 自由への脅威を 容認したりすることはずっと少なくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_DEFAULT_Name</Label>
+    <String>新しい種族名</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_ShortName</Label>
+    <String>略称</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_LeaderName</Label>
+    <String>リーダー名</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_Dec</Label>
+    <String>ここに勢力の説明を 記入してください。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_LeaderDec</Label>
+    <String>ここにリーダーの説明を 記入してください</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_Callsign</Label>
+    <String>S.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupTitle</Label>
+    <String>探検の時</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupDescription</Label>
+    <String>歴史も構成も 不明な異星人。 彼らが誰なのか、 [BR]どこから来たのかは誰も 知らないが、 広大な[BR]銀河では必ず 誰かが見落とされる。 彼らは [BR]攻撃的だったり 礼儀正しかったり、 [BR]知的だったり 愚かだったり鼻が 大きかったり、 [BR]あるいはそれら全てを 組み合わせたもの [BR]だったりするかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DEFAULT_StartupTraitsDescription</Label>
+    <String>この種族には多くの 性質があり、 その中には[BR]良いものも 悪いものもあることは 間違いない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_MARAUDER_Name</Label>
+    <String>マローダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_ShortName</Label>
+    <String>マローダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_LeaderName</Label>
+    <String>モックス・ザ・クルーエル</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_Dec</Label>
+    <String>無政府状態の スカベンジャーの社会で、 力のある者が配下同士を 争わせることで支配を 保っている。 彼らはドレンジンを 崇拝している(主に戦争の プロパガンダや流血の 見世物を見て)が、 ほかの種族は 見下している。 単一の種族ではなく、 宇宙中から集まった戦争の 生存者、 反逆者、 犯罪者、 海賊の寄せ集めである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_HomeworldName</Label>
+    <String>トートゥーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_MARAUDER_StartupTraitsDescription</Label>
+    <String>無政府状態の スカベンジャーの社会で、 力のある者が配下同士を 争わせることで支配を 保っている。 彼らはドレンジンを 崇拝している(主に戦争の プロパガンダや流血の 見世物を見て)が、 ほかの種族は 見下している。 単一の種族ではなく、 宇宙中から集まった戦争の 生存者、 反逆者、 犯罪者、 海賊の寄せ集めである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Name</Label>
+    <String>ダーク・ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_ShortName</Label>
+    <String>ダーク・ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_LeaderName</Label>
+    <String>D-S9</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Dec</Label>
+    <String>ヨルは、 有機生命は 自分たちより劣ると 考えている。 だがダーク・ヨルはさらに 攻撃的で、 有機生命は 宇宙をむしばむ 疫病であり、 唯一の治療法は根絶だと 信じている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_HomeworldName</Label>
+    <String>アセンブリVI</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_Callsign</Label>
+    <String>Y.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_DARK_YOR_StartupTraitsDescription</Label>
+    <String>ヨルは、 有機生命は 自分たちより劣ると 考えている。 だがダーク・ヨルはさらに 攻撃的で、 有機生命は 宇宙をむしばむ 疫病であり、 唯一の治療法は根絶だと 信じている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_BURRAN_Name</Label>
+    <String>ブラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_ShortName</Label>
+    <String>ブラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_LeaderName</Label>
+    <String>ケンポ・アダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_Dec</Label>
+    <String>七つの「厳しさ」の 経験により、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]それぞれの厳しさは 達成に何年も かかり、 最初の三つだけが 故郷の惑星で達成できる。 その後は、 彼らは宇宙を探索し 自らの使命を 遂行するのである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_HomeworldName</Label>
+    <String>ニリウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_Callsign</Label>
+    <String>K.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_BURRAN_StartupTraitsDescription</Label>
+    <String>七つの「厳しさ」の 経験により、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]それぞれの厳しさは 達成に何年も かかり、 最初の三つだけが 故郷の惑星で達成できる。 その後は、 彼らは宇宙を探索し 自らの使命を 遂行するのである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_SNATHI_Name</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_ShortName</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_LeaderName</Label>
+    <String>スナーキー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_Dec</Label>
+    <String>こいつらは 「じゃ・あ・く」だ! 噂によれば、 ドレッドロードは 壮絶なカリス・ユーの 戦いでアルノーランを 滅ぼすための 最後のあがきとして、 その闇のエネルギー、 悪意、 憎しみのすべてを、 戦いに飢えた悪魔の軍勢に 注ぎ込んだという...... それがスナティだ! そして何十億年もの間、 いわば「木の 実」をため込んできた スナティは、 たとえて 言うなら「木から 降りてきて」、「リスのような大きな歯で銀河をかじる」つもりなのだ...... 言ってみれば、 だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_HomeworldName</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_Callsign</Label>
+    <String>S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_SNATHI_StartupTraitsDescription</Label>
+    <String>こいつらは 「じゃ・あ・く」だ! 噂によれば、 ドレッドロードは 壮絶なカリス・ユーの 戦いでアルノーランを 滅ぼすための 最後のあがきとして、 その闇のエネルギー、 悪意、 憎しみのすべてを、 戦いに飢えた悪魔の軍勢に 注ぎ込んだという...... それがスナティだ! そして何十億年もの間、 いわば「木の 実」をため込んできた スナティは、 たとえて 言うなら「木から 降りてきて」、「リスのような大きな歯で銀河をかじる」つもりなのだ...... 言ってみれば、 だが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_GAULOX_Name</Label>
+    <String>ゴーロックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_ShortName</Label>
+    <String>ゴーロックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_LeaderName</Label>
+    <String>偉大なるオークス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_Dec</Label>
+    <String>惑星の放射線によって 生殖能力を失ったこの 種族は、 すべての研究を延命技術に 向けた。 放射線の嵐の前に、 初期の宇宙探査船が 一隻惑星を 飛び立っており、 彼らは今、 その船に生殖能力を 持つ同族、 あるいはその子孫が 残っていることを願って 捜索を続けている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_HomeworldName</Label>
+    <String>ボウリア</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_Callsign</Label>
+    <String>T.A.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GAULOX_StartupTraitsDescription</Label>
+    <String>惑星の放射線によって 生殖能力を失ったこの 種族は、 すべての研究を延命技術に 向けた。 放射線の嵐の前に、 初期の宇宙探査船が 一隻惑星を 飛び立っており、 彼らは今、 その船に生殖能力を 持つ同族、 あるいはその子孫が 残っていることを願って 捜索を続けている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_KAXX_Name</Label>
+    <String>カックス・コレクティブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_ShortName</Label>
+    <String>カックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_LeaderName</Label>
+    <String>キーパー・クイン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_Dec</Label>
+    <String>カックスは自分たちの 母星が眠れる[BR]生物の 繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]派遣されたと 信じている。 彼らは、 [BR]ある日その生き物が 目覚め宇宙に [BR]新たな生命を広げるか、 あるいは[BR]全宇宙を 滅ぼすかのどちらかを 選ぶと[BR]信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_HomeworldName</Label>
+    <String>眠れるユードラオ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_Callsign</Label>
+    <String>T.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KAXX_StartupTraitsDescription</Label>
+    <String>カックスは自分たちの 母星が眠れる[BR]生物の 繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]派遣されたと 信じている。 彼らは、 [BR]ある日その生き物が 目覚め宇宙に [BR]新たな生命を広げるか、 あるいは[BR]全宇宙を 滅ぼすかのどちらかを 選ぶと[BR]信じているのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_ODAIR_Name</Label>
+    <String>オデイル・コンクラーベ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_ShortName</Label>
+    <String>オデイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_LeaderName</Label>
+    <String>ダストマン・コール</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_Dec</Label>
+    <String>オデイルは極度の ニヒリストで[BR]あり、 宇宙がエントロピーの 引力に[BR]屈する瞬間を 数え上げている。 [BR]彼らは特にクリン族を (彼らの 信仰[BR]からして)最も 愚かだと信じているが [BR]どの種族にも 熱狂することは [BR]ほとんどない。 彼らの銀河の端には [BR]「神の口」と 呼ばれる ブラック[BR]ホールがあり、 そこに精巧な[BR]建造物を 送り込むことを喜びと [BR]している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_HomeworldName</Label>
+    <String>オブレロン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_Callsign</Label>
+    <String>T.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ODAIR_StartupTraitsDescription</Label>
+    <String>オデイルは極度の ニヒリストで[BR]あり、 宇宙がエントロピーの 引力に[BR]屈する瞬間を 数え上げている。 [BR]彼らは特にクリン族を (彼らの 信仰[BR]からして)最も 愚かだと信じているが [BR]どの種族にも 熱狂することは [BR]ほとんどない。 彼らの銀河の端には [BR]「神の口」と 呼ばれる ブラック[BR]ホールがあり、 そこに精巧な[BR]建造物を 送り込むことを喜びと [BR]している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_EXIS_Name</Label>
+    <String>エクシス帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_ShortName</Label>
+    <String>エクシス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_LeaderName</Label>
+    <String>高位アーティオダクティラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_Dec</Label>
+    <String>エクシスにとって、 あらゆる営みは「天の 涙」彗星の通過を基準に 測られる。 この彗星は現地の暦で 17年に一度、 彼らの星系に入ってくる。 この年に生まれた子は才に 恵まれ、 この年に死んだ者は 祝福されると 考えられており、 それ以外の年に 生まれたり 死んだりすることはまれなほどだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_HomeworldName</Label>
+    <String>イースルナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_EXIS_StartupTraitsDescription</Label>
+    <String>エクシスにとって、 あらゆる営みは「天の 涙」彗星の通過を基準に 測られる。 この彗星は現地の暦で 17年に一度、 彼らの星系に入ってくる。 この年に生まれた子は才に 恵まれ、 この年に死んだ者は 祝福されると 考えられており、 それ以外の年に 生まれたり 死んだりすることはまれなほどだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_KLEPART_Name</Label>
+    <String>クレパート</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_ShortName</Label>
+    <String>クレパート</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_LeaderName</Label>
+    <String>ゴールデン・ヘレナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_Dec</Label>
+    <String>クレパートの最初の 共同技術[BR]成果は、 宇宙へ呼びかけるための [BR]巨大なビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者たちは彼らの [BR]母星の子供たちを 全員集めるために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_HomeworldName</Label>
+    <String>コトフ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_Callsign</Label>
+    <String>A.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_KLEPART_StartupTraitsDescription</Label>
+    <String>クレパートの最初の 共同技術[BR]成果は、 宇宙へ呼びかけるための [BR]巨大なビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者たちは彼らの [BR]母星の子供たちを 全員集めるために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_LANTERN_Name</Label>
+    <String>ランタン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_ShortName</Label>
+    <String>ランタン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_LeaderName</Label>
+    <String>アイシス・オッドウォーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_Dec</Label>
+    <String>ランタンは 若く有望な種族だが、 [BR]他の種族が好んで 摂取する陶酔感を [BR]もたらすベイパーを 初期の銀河[BR]貿易商が 持ち込んだ。 [BR]このベイパーは ランタンにとって [BR]強い中毒性を持つことが 判明した。 [BR]現在、 ランタン社会はドラッグの [BR]新たな供給源の探索に 支配され、 [BR]全ての市民はそれに 依存している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_HomeworldName</Label>
+    <String>グロミア</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_Callsign</Label>
+    <String>I.C.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_LANTERN_StartupTraitsDescription</Label>
+    <String>ランタンは 若く有望な種族だが、 [BR]他の種族が好んで 摂取する陶酔感を [BR]もたらすベイパーを 初期の銀河[BR]貿易商が 持ち込んだ。 [BR]このベイパーは ランタンにとって [BR]強い中毒性を持つことが 判明した。 [BR]現在、 ランタン社会はドラッグの [BR]新たな供給源の探索に 支配され、 [BR]全ての市民はそれに 依存している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Name</Label>
+    <String>ゴサマー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_ShortName</Label>
+    <String>ゴサマー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_LeaderName</Label>
+    <String>高位アーティオダクティラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Dec</Label>
+    <String>この種族の文化は、 アセンション・クリスタルの研究と噂に根ざしている。 そのあまり、 クリスタルと、 それに 関わろうとするあらゆる 者をめぐって、 極端な(ほとんど 理解不能な)神話を 作り上げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_HomeworldName</Label>
+    <String>聖なるヨリア</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_GOSSAMER_StartupTraitsDescription</Label>
+    <String>この種族の文化は、 アセンション・クリスタルの研究と噂に根ざしている。 そのあまり、 クリスタルと、 それに 関わろうとするあらゆる 者をめぐって、 極端な(ほとんど 理解不能な)神話を 作り上げた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MINOR_ORPHICA_Name</Label>
+    <String>オルフィカ・エンクレイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_ShortName</Label>
+    <String>オルフィカ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_LeaderName</Label>
+    <String>オルフィック・プライム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_Dec</Label>
+    <String>オルフィカ・エンクレイヴは古代の[BR]反逆的なスーパーコンピューターの[BR]パワーを拡大するためだけに[BR]使用される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_LeaderDec</Label>
+    <String>オルフィック・プライムの [BR]ユニットは、 収集された [BR]知覚力のある 脳物質によって [BR]支援された、 神の如き計算能力を [BR]持つ コンピューターである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_HomeworldName</Label>
+    <String>アーケン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_Callsign</Label>
+    <String>OAV</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupTitle</Label>
+    <String>銀河を陥れよ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupDescription</Label>
+    <String>事情に疎い銀河の市民の 一般的な思い込みとは 裏腹に、 いわゆる「オルフィック・エンクレイヴ」を操るオルフィック・プライム・ユニットは、 知覚を 持つ人工知能ではない。 それは 遺伝的 プログラミング・アルゴリズムの古代の実験が地獄のような失敗をした結果である。 オルフェウスのとうに 絶滅した住民たちの 脳組織は、 はるか昔に転用され、 プライム・ユニットの 計算能力を神の 如き規模にまで拡張した。 最近、 オルフィック・プライム・ユニットは銀河の観光産業を利用することを覚えた。 個人を完璧な仮想現実に 接続し、 その心の 使われていない部分を プライム・ユニットの力に 加えているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MINOR_ORPHICA_StartupTraitsDescription</Label>
+    <String>オルフィック・プライム・ユニットが利用できる計算能力が多いほど、 オルフェウスの地勢に 対する支配力も強まる。 その力の伸びは 緩やかだが、 時とともにオルフェウスは 銀河の強国になりうる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_PIRATES_Name</Label>
+    <String>宇宙海賊</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_ShortName</Label>
+    <String>海賊</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_Callsign</Label>
+    <String>海賊</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_PIRATES_StartupTraitsDescription</Label>
+    <String>海賊の勢力は分散し、 かつ残忍である。 [BR]他の種族ほど資源を 持っていないため勢力の [BR]増強は遅いものの、 放置すればやがて 強力な[BR]脅威となり得る。</String>
+  </StringTable>
+ 
+</StringTableList>

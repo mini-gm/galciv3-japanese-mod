@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC3_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Name</Label>
+    <String>スナティ・リベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_ShortName</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_LeaderName</Label>
+    <String>ロード・スナーキー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Dec</Label>
+    <String>邪悪な種族の中でもっとも 邪悪な一派、 スナティ・リベンジは、 過去千年にわたり プリカーサーによって 遠い惑星に 幽閉されていた。 ついに自由の 身となった今、 彼らは銀河に邪悪の真の 姿を見せつけるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_LeaderDec</Label>
+    <String>スナティのリーダー、 ロード・スナーキーは、 その牙と 同じくらい鋭い頭脳の 持ち主として 知られている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_Callsign</Label>
+    <String>S.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupTitle</Label>
+    <String>復讐は我らのものだ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupDescription</Label>
+    <String>もとより邪悪な種族の 中でも、 とびきり「邪・悪」な 一派、 スナティ・リベンジは、 過去千年にわたり プリカーサーによって 遠い惑星に 幽閉されていた。 ドレッドロードの 没落により、 スナティはついに自由の 身となり、 劣った者や敵どもの 住む銀河を 蹂躙できるようになった。
+
+創造主である ドレッドロードの 名のもとに、 スナティは銀河に恐怖の 真の姿を 見せつけるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_SNATHI_StartupTraitsDescription</Label>
+    <String>スナティは究極の スカベンジャー種族だ。 出会ったあらゆる 技術をすばやくつなぎ 合わせる方法を身につけ、 ひどく損傷した艦でさえ、 ほかの種族には 考えられない速さで 修理できる。 また、 ほかの種族の 技術のいいところだけを 取り込み、 自らの邪悪な目的に 使うことでも 知られている。</String>
+  </StringTable>
+ 
+</StringTableList>

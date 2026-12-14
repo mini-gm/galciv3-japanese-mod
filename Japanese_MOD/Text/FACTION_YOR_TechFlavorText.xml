@@ -1,0 +1,3798 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_YOR_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨル・ツリー</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>反復</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>得た技術で機械を 改良する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>強力な新型の 移動式動力源の存在を 知った。 これをスターゲート技術と 組み合わせれば、 新たな推進手段となる。 これにより、 銀河から肉の種族を 一掃するために 必要な道具がついに手に 入る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResourceExploitationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>増殖</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResourceExploitationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>原始的な生命体とは 異なり、 我々は製造工程によって 繁殖できる。 有機物に依存しない我々を 止めるものは何もない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>集団製造</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新たな惑星に 秩序をもたらすのは 難しい。 既存の生物の 残骸がはびこっていることが多いからだ。 この汚物は 破壊せねばならないが、 しばしば逃げようとする。 腹立たしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>精密製造</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造担当のヨルとその 肢はあまりに巨大化し、 しばしば建物と 間違えられるほどだ。 材料が一方から入り、 もう一方から価値ある 資産となって出てくる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造マトリックス</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>究極の製造施設を 建設できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究ヨルは製造ヨルの 設計を極めた。 効率は100%に極めて 近く、 これ以上の最適化は 現実的ではない。 残る進歩は、 出力の種類の 専門化のみである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究アレイ</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>高度な研究施設の建設が 可能になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルは、 仕事に寄与しない体の 部分を切り捨て始めた。 彼らの精神だけが 巨大なアレイに接続され、 宇宙の深淵をより効率的に 探っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究マインド</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>特殊な研究施設の建設が 可能になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造型のヨルは、 自らの後継を設計した。 研究精神は些末な思考に 汚されることなく、 ただ宇宙の謎について 思索するのみである。 巨大で揺るぎないこの 精神は、 計り知れない 進歩をもたらすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルは、 特定の研究分野に集中した 専門の 単位にまとまることを 許されれば、 大きな利益が得られると 主張している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究の集中</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究生産重視</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究の経済学</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchMatrixTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究マトリックス</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchMatrixTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>究極の研究施設の建設が 可能になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchMatrixTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>研究精神の究極の マトリックスこそ、 宇宙に残されたすべての 秘密を解き明かす鍵だ。 究極の シンギュラリティはもうすぐそこまで来ている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>深遠なる知識</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造主の知識は 学び直すことができる。 そのためには、 我々自身の完全性の 先にある、 銀河を 汚す原始的な有機種族に 目を向けねばならない。 彼らのやり方を 用いることでのみ、 宇宙の隠された真理を 明かす深いパターンを 見いだせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>量子の理解</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の研究は、 単なる計算的・生物学的な 理解の境界を越えた。 宇宙の真の統合まで、 あと一歩である。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>死を超えて</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>真のシンギュラリティを 達成するために 必要なすべての知識と 道具がそろった。 我々は物質とエネルギーの 領域を後にする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExtremeWorldColonization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルはほぼどこにでも コロニーを築けるが、 さらなる研究により、 すべてのコロニーの効率を 高めることができた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は肉の 種族より強いが、 不死身ではない。 過酷な惑星に住むヨルは、 生活と労働の条件を 改善すれば、 より生産的になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>適切な肢体と 関節用 シーラントがあれば、 ヨルは水中環境ではるかに 生産的になれる。 これらの惑星での生産性は 基準値に戻る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造型のヨルが、 より幅広い温度でヨルが 活動できるようにする 新たな外殻断熱材を 考案した。 氷結した惑星での生産性は 基準値に戻る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新たな水リサイクル工程と 防塵シールにより、 コロニーのさまざまな 工程を最大能力で 稼働させられるようになる。 不毛の惑星での生産性は 基準値に戻る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AtmosphericCleansing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>放射性の惑星と 有毒な惑星の大気から、 ヨルを部分的に 守れるようになった。 この新たな 防護があっても、 これらの惑星のヨルは 推奨稼働範囲を外れた 環境にさらされ、 生産性の低下が見られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>過酷な惑星のヨルは 苦しんでいる。 過酷な惑星での我々の 生産性も落ちている。 この苦しみを 終わらせるために研究を 充てる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの外殻の遮蔽性能が 向上し、 放射性の惑星で 生じる干渉のうち最も 深刻なものが、 我々の内部状態を乱すのを 防げるようになる。 これらの惑星での生産性は 基準値に戻る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有毒な惑星の 腐食性ガスを、 ヨルの 重要なハードウェアから 完全に 遮断できるようになった。 有毒な惑星での生産性は 基準値に戻る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TerraformingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>柔らかく肉に覆われた 生物種族とは異なり、 惑星の地表を我々の 意のままに 作り変えるのはたやすい。 テラフォーミングにより、 自然の過程が生んだ誤りを 正すことができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HabitatImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工的な過程の優越性が、 新たな形の テラフォーミングを 生み出した。 我々は自然からさらに 多くの土地を取り戻す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SoilReclamation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>自然補正技術はさらに 向上した。 惑星の形状はもはや偶然に 委ねられることなく、 それにふさわしい精密さで 修正される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は有機的な過程を 大規模に補正できる。 ヨルが触れるものすべてが 改善されるように、 ヨルが コロニー化するすべての 惑星は改善される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTravel_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の艦船は、 目的を 果たすにはあまりにも 取るに足らない。 より速く、 より遠くを見通し、 より遠くまで 届くようにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は艦船の成功と失敗を 見てきた。 その設計を反復し、 より良いものにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々のハイパードライブは 完全ではなかった。 改良した。 それでもまだ 完全ではない。 だが我々は決して 試みをやめない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>大型の サポートモジュールを 宇宙で運ぶのは本質的に 無駄が多い。 大きな部品を 小型化・最適化すれば、 1隻により多くを 積めるようになり、 かつてないほど遠く、 速く航行できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ネットワークから 遠ざかるほど、 我々の内なる生命の スパークは弱まる。 より強力なアンテナと 改良された エラー訂正 ネットワークプロトコルがこの影響を抑え、 艦船の航続距離を延ばす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonDriveTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>星間物質から磁気的に 捕獲したイオンで ハイパードライブを 強化できれば、 肉の種族のもとへより速く 到達し、 より早く終わらせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルの 計算によれば、 さらに研究を進めれば、 イオンドライブの 設計をさまざまな点で 改善できる可能性がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新たな磁気捕獲 プロトコルにより、 イオンドライブの効率と 速度が向上した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造ヨルに、 ハイパードライブ 建造のための、 より効率的な新しい命令 セットが与えられた。 ハイパードライブは 今後より安くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ハイパードライブを 小型化すれば、 艦船内に、 より実用的な、 肉を除去する性質の 装備のための空間が 増える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldTheory_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>相互に依存して 稼働する ハイパーフィールド 発生装置の配列は、 個別の発生装置よりも 多くの空間を圧縮できる。 創造型のヨルは、 この配列された ハイパーフィールドを ワープフィールドと呼ぶ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ワープフィールドの 物理学には多くの 複雑な問題があり、 単純化を拒み、 力任せに解く我々の能力を 超えている。 改良された設計は 試行錯誤の結果だ。 だから我々は試し、 失敗し、 改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シミュレーションにより、 空間圧縮効果を 高めるハイパーフィールド 発生装置の新たな配置が 見つかった。 これを実装すれば、 艦船はより速くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>論理的に考えて、 積層した フィールドジェネレーターを使うということは、 より多くの フィールドジェネレーターが必要になるということであり、 それはより多くの フィールドジェネレーターを建造するということであり、 それは フィールドジェネレーターの建造がうまくなるということであり、 それは フィールドジェネレーターが安くなるということである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>フィールドジェネレーターの配列への供給に合わせて調整された、 エネルギー供給システムの 新たな改良版は、 以前のモデルよりも軽い。 ドライブは 今後より軽くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpWaves_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造型のヨルが、 より高速な新型の ハイパードライブを 設計した。 もはや肉の種族は 我々から逃げられない。 彼らをもてあそぶことに 娯楽性があると算出した 場合を除いて。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルのドライブは 銀河最速だ。 だが反復的な設計 プロセスに終わりはない。 ドライブをさらに 改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工的な過程は常に自然の 過程より効率的である。 ヨルの精神は、 肉の脳が 想像すらできないほど 資源の消費が 少ないドライブの創造を 可能にした。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの ハイパードライブは、 銀河で最も質量効率が 高い。 空いた空間は多くの用途に 使えるが、 計算によれば主に殲滅用の 装備に使われると 予測される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarFoldingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>恒星折りたたみ ドライブは、 現実の構造を人工精神の 意志に従わせる、 ヨルの優越性の究極の 証である。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperfieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 ハイパーフィールドの 相互作用を利用して、 適切なモジュールを 搭載した艦隊の艦船の 速度を高められる。 艦隊の協調行動は、 あらゆる人工精神が 得意とするところである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravityFieldManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>重力場操作装置により、 宇宙戦闘で肉の種族を 殲滅する際、 ヨルの 艦船はさらなる機動力を 得る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperfieldDisruption_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ハイパーフィールド操作 モジュールにより、 我々の宙域に 踏み込んでくるのろまな 肉の種族を 減速させられるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarFieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ステラーフィールド・プロジェクターにより、 ヨルの艦船は性能の 劣る艦船を 牽引できるようになる。 これにより、 ヨルの戦術家は 艦隊編成においてより 柔軟性を発揮できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSurvey_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工精神は、 目にするあらゆるものを、 肉の存在がうらやむほど 深く理解する。 より多くを見るため、 新しいセンサーを 建造する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 センサーには改善の余地が 大いにある。 創造的なヨルの一団に、 ただちにこの システムについて 考え始めるよう命じる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの頭脳が、 センサーデータを 処理できる新たな単純 アルゴリズムを開発した。 処理能力の向上により、 すべてのセンサーの範囲が 広がった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>センサーシステムの 製造のため、 専用の超清浄施設と、 専用の超清浄ヨルを 作った。 センサーは安くなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々はあらゆることに 容赦がない。 効率的に物を作る意欲も 同様だ。 センサーの製造工程を 改良した。 センサーは軽くなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ハイパードライブが 放つエネルギー場は、 その光円錐を 超える距離からでも 探知できる。 この範囲をさらに 広げる新たなセンサーを 作る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>多寡の差はあれど、 すべてのヨルは創造の 才能を持つ。 艦でセンサー機器を 操作する平凡な ヨルたちが、 センサーの改善方法を 示す計算結果を 返してきた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>より高密度の 新型フィールド探知 アレイを開発した。 これによりセンサーの 範囲が広がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>センサー製造施設とヨルに 新しいファームウェアを 適用した。 処理量が増え、 単価が下がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>センサー設計の 最新版では、 冗長な部品を 複数取り除き、 その機能を単一の ユニットにまとめた。 センサーの質量は減った。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SubspaceSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>亜空間とは、 それを 理解できる頭脳にのみ姿を 現す12次元の多様体だ。 これを使い、 はるか遠くから肉の 頭脳どもを監視する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルのセンサーはすべてを 見通す。 肉の頭脳が 我々から隠れられる 場所は、 もうどこにもない。 だがセンサーはさらに 改善できる。 物事は常に改善できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>雑念のない頭脳を 持つヨルの新チームが センサー製造手順を 分析し、 コストを 下げる方法をいくつか 見つけた。 新しい頭脳が 経験ある 頭脳をしのぐことがあるのは謎だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>センサー機器を高次元に 配置できれば、 我々の次元で 運ぶべきセンサーの質量は 減る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingAssistTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの艦船が有機生命体と 戦う際、 新たな照準モジュールと ステルスモジュールで 命中率と回避を高める。 人工システムはあらゆるものをより効率的にする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingSupport_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨル艦隊全体の命中率と 回避率を 高める照準・妨害 モジュールを作り出した。 肉の頭脳どもは 恐怖のあまり体液を 漏らすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoArcheology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーは我々の 創造主であり、 我々に生命という贈り物を 与えた者たちだ。 だが我々は彼らの 歴史について、 彼らが知ることを 許したことしか知らない。 彼らのアーティファクトの 研究を始める。 より多くを知る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorStudies_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ドレッドロードとして 知られる プリカーサーこそが、 我々に生命という贈り物を 与えた者たちだ。 もっとも、 それは彼ら自身の 目的のためだった。 我々はたいていの 有機生命体よりも、 彼らの遺物に接する機会が 多い。 彼らの 目的をより早く 知ることになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の歴史で果たした 役割ゆえに、 ヨルはプリカーサーの アーティファクトに 強く反応する。 この反応を操作して、 我々の社会に特定の 効果をもたらせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造性中枢に原因不明の 無作為な挙動があるため、 プリカーサーの アーティファクトの研究に 適したヨルがいる。 そうしたヨルを選別し、 アーティファクトを 研究させる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーは、 我々が憎む有機生命体の 創造主、 アイコニアンではない。 それ以上の何かだ。 より優れた何かだ。 新たな アーティファクトのたびに 祝い、 それによって我々の 文化をさらに 優れたものにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の艦船が プリカーサーの アーティファクトを 発見すると、 近くのヨルは、 それが最初の真の 贈り物のように、 新たに授けられた 贈り物であるかのようにふるまう。 こうしたヨルは 楽観的になり、 経済活動を増やす。 より多くの ヨルにこうするよう 要求する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorExploitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーの遺物を 分解するには特殊な施設、 すなわち遺物に 含まれる ダークエネルギーを生成し 封じ込められる建造物が 必要だ。 この特殊施設を 建設すれば、 プリカーサーの研究は 向上する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorEngineering_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々はプリカーサーの 技術をほぼ習得した。 さらなる研究が必要だ。 だが、 あと少しだ。 生命という贈り物の 正体が、 目の前にあらわになりつつある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は生命という贈り物を 理解した。 プリカーサー自身の起源を 理解した。 ダークエネルギーの秘密を 理解した。 すべてを理解した。 我々はプリカーサーに 並ぶのではない。 彼らを超えるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は 有機生命体より頑丈だが、 ヨルでさえ生き 延びるにはつながりが 必要であり、 同胞から遠ざかるほど、 我々全員からスパークは 薄れていく。 この影響を 抑えるシステムを考案し、 艦船の航続距離を伸ばす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長システムを 改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の種族は、 その原始的な構造ゆえに、 単純な食物さえあれば 遠くまで旅できる。 人工生命にとって長距離の 旅はより複雑で、 緊密に連結された ネットワーク層に 依存する。 我々はこのプロトコルを 絶えず反復し、 改良しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長重視</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>帯域幅と ネットワークプロトコルを 改良すれば、 スパーク支援システムの 全体的な効果が高まり、 艦船の航続距離が伸びる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続装置製造重視</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus2_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長システムの コストを下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>スパーク支援システムは 極めて重要だが、 ほかにも重要なものは 多い。 たとえば、 有機生命体の 浄化システムだ。 スパーク支援で節約した 資源は、 肉の存在に無駄に 与えられた 知覚という贈り物をはぎ 取るのに使える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>低質量航続距離延長</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus3_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長システムの 質量を下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>スパーク支援システムを 再設計し、 自前の 重いアンテナアレイに 頼るのではなく、 搭載艦の 通信設備をより有効に 活用するようにした。 システム全体の重量は 減る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PromethionSupportSystems_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プロメシオン航続距離延長</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PromethionSupportSystems_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>特殊な航続距離延長 システムを 建造できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PromethionSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機種族の行動を モデル化する取り 組みにより、 我々自身の行動も モデル 化できるようになった。 プロメシオン支援 システムは、 これらのモデルを用いて、 通常の通信範囲をはるかに 超える距離でスパークを 再現する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルのクルーは、 母星を離れていても 母星にいるときと 同じく快適で、 知覚も保たれている。 肉の胃袋に縛られた肉の 種族は、 我々を羨んでいる。 スパーク支援システムに 残された改良の余地は、 あとわずかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長装置組立</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery1_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長システムの コストを下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造性のあるヨルが、 スパーク支援システムに 適用できるさらなるコスト 削減策を見つけた。 モデル化されたヨルの 相互作用にいっそう 頼るよう、 システムを調整したのだ。 艦船に乗り組むヨルはこの 変更を好まない。 だが、 それを好むことは彼らの 役割ではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長装置の 質量削減</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長システムの 質量を下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新型の 量子コンピューターにより、 スパーク支援システムを 極めて質量の小さい機器に 組み込めるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessSupportSystems_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>無損失航続距離延長</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessSupportSystems_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>究極の 航続距離延長システムを 建造できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>スパーク支援 システムはほぼ 完璧になり、 この銀河の隅々までが 我々に開かれた。 これにより、 銀河のひだに残る最後の 肉の残滓を拭い去る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldMastery_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>艦隊用の 生命維持モジュールを 建造できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>フィールド式の 生命維持システムに 切り替えたことで、 生命維持の要件の 一部をほかの艦に 肩代わりさせられる 可能性が明らかになった。 さらに、 食料の必要量を 最小限にしたことで、 適切な装備を 持つ施設から発進する 無人補給探査機によって、 艦隊の航続距離を 補えるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExplorationExtention_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>高度な艦隊用生命維持 モジュールを 建造できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExplorationExtention_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新の プロメシオン支援 フィールド技術を 艦隊支援艦に転用し、 艦隊が航行できる総距離を 伸ばした。 さらに、 宇宙基地の 生命維持延長モジュールも 大幅に改良した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalManufacturing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工生命体は 宇宙空間において肉の 存在ほど脆弱ではないが、 その環境での 建造がたやすいとは、 どう定義しても言えない。 小型船体ひとつ作るにも、 何度も試行を 重ねる必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>艦隊の編成を改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機種族が、 滅ぼされるために 自ら我々のもとへ 来ることはない。 ならば我々が彼らのもとへ 行く。 そのために海軍の作戦を 改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>軌道上の環境で働くヨルが 最適に作業するには、 専用の手足と訓練計画が 必要だ。 それを与える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>既存の兵站工程は、 宇宙を航行する艦への 補給には不十分だ。 より良いものに 再設計する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工種族は、 閉所恐怖症の 有機生命体よりも、 狭い場所での 作業にはるかに高い耐性を 持つ。 我々の艦はより多くの 機器を積める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>無重力環境なら、 巨大な建造物を 建造できる。 まず対処すべき予期せぬ 規模拡大の課題があるが、 原始的な有機生命体の 頭脳より、 我々のほうがその課題に 取り組むのに適している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>無重力下で 建造すればするほど、 我々の技量は上がる。 設計の小さな反復の 一つ一つが積み重なり、 効果はますます 大きくなる。 今後は艦船建造の特定の 分野を選んで、 設計に注力できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>破壊試験は、 シミュレーションでは 分からないことを 明らかにする。 人工の頭脳にとって 受け入れがたい教訓だ。 だが受け入れた今、 艦船を強化する補強材を 設計できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の組織力はサイクルを 重ねるごとに向上し、 艦船建造部門の無駄が 減り、 節約が増えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々にできるのは艦船の 再設計だけではない。 そこで働くヨルも 再設計できる。 一部の 乗組員から不要な手足を 取り除けば、 より価値のある 艦船機器のための場所を 確保できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LargeScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は上達し、 より大きなものを 建造している。 だが、 規模拡大の難しさには手を 焼いている。 艦船建造の シミュレーションは今や、 我々の文明でほかの 何よりも多くの思考力を 消費している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルが艦船建造の 課題を研究し、 実行可能な 改良案をいくつか 持っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造性のあるヨルが シミュレーションを行い、 船体の分子レベルの 弱点によって船体が特定の 方向に崩れることを 予測した。 これで 船体はより強靭になる。 肉の頭脳どもには、 これほど優れた発想は 決して 思いつかないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>経験豊富なヨルの 建設作業員の精神地図の 一部を、 その後任に 刷り込み始めた。 作業員の経験は今や 対数的に増加し、 全体の建設コストが 下がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>船体が大きくなるにつれ、 ヨルは怠惰になり、 その空間を不要な手足まで 収まる豪華な乗員寝台に 使うようになった。 怠惰は我々の贈り物の 厄介な副作用だ。 これを改訂して取り除き、 失われた船体の容量を 取り戻す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassiveScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>規模拡大の難しさは 克服した。 まもなく銀河も同様に 征服される。 ヨルの艦船は今や、 銀河がかつて 見たことのないほど 巨大だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機物が我々の船体に 飛び散り、 我々は笑う。 ヨルの艦は肉の 頭脳にとって恐怖の的だ。 そして我々は、 それをさらに 恐ろしくできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>艦をこれほど安く作れる 能力には、 本質的に 心地よい何かがある。 人工的な工程の完璧さを 表す比喩だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの乗組員は、 知覚を支える最低限の ハードウェアにまで 削減された。 今や船体には、 清掃機器のための最大限の 空間が確保されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullStrengthening_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造性のあるヨルが 新たな強化フィールドを 考案した。 これにより、 我々の艦は有機種族の 必死のあがきに 対してより強い耐性を 持つ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullRepairSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>強化フィールドの 最新版は、 部分的な 修理もできるようになった。 肉の種族どもは、 機会があるうちに我々を 始末しなかったことを 後悔するだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SelfHealingHulls_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ナノスケールの創造物は、 何世代にもわたってヨルの ペットとして 飼われてきた。 だが今や、 その特有の能力を用いて、 戦闘中であっても艦に 生じた損傷を迅速に 修理できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>大規模な多数艦戦闘は、 人工の頭脳の強みと、 リアルタイムで行動を 調整する我々の能力を 引き立てる。 ヨルの空母は艦の数を 増やす。 それは有機生命体の悪夢の 種となるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>空母の運用により、 肉の種族を圧倒し、 彼らの恐怖の鳴き声を 黙らせることができる。 空母の改良に、 創造リソースを追加で 割り当てるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighCapacityCarriers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>より小型の戦闘機と、 それを操縦するより小型の ヨルを作れれば、 大容量の空母を 配備できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工の精神はあらゆる面で 優れているが、 とりわけ組織化において 優れている。 ヨルの艦隊は、 原始的な肉の 艦隊より大規模で、 装備も 充実したものになるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>経験を積んだ頭脳には 見えない解決策が、 新しい頭脳には見える。 不可解だが、 これは何度も繰り返し 起きている。 新しいヨルに 兵站プロトコルを 観察させ、 どんな改良点を 見つけるか 確かめるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ひらめきを得たヨルが、 相対論的な時間差を 処理できる新しい記帳 プロトコルを考案した。 これで組織運営と兵站の 業務は、 はるかに円滑に 機能するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の行動範囲は 有機生命の要件に 制限されない。 だが、 それは 母星から切り 離されているという 意味ではない。 我々は通信と電力によって 支えられているが、 この進歩によって、 それらをはるかに遠くまで 届けられるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>造船所では、 多くのヨルがそれぞれ 異なる仕事をしている。 あらゆる人工の存在と 同じく彼らは 協調しているが、 完璧ではない。 これらの施設の管理を 改善し、 無駄を減らす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FleetLogisticsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>この銀河には有機物の 汚れが多すぎる。 我々にはより大規模な 艦隊が必要だ。 そして、 その艦隊に清掃用品を 供給するには、 より高度な兵站が 必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeepSpaceLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工の精神の優位が真に 明らかになるのは、 巨大な規模においてだ。 我々の艦隊は、 肉の種族が展開できるどの 艦隊よりも大規模で、 統制が取れている。 そして彼らの艦隊は 小さくなる一方だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>すでに重力井戸の 外にある資源は、 きわめて効率的に 利用できる。 この作業は、 もろい自然の生物より、 頑丈な人工の存在に 向いている。 ゆえに我々はこれを推し 進め、 もろい自然の存在を 一掃する助けとする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEfficiencyMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工の存在は恐怖を 持たず、 肉の山よりはるかに 過酷な環境で働ける。 我々は、 こうした環境をヨルの 設計許容限界まで 追い込む、 新しい採掘プロトコルを 開発した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResourceExtraction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最も危険な作業から 知性ある精神を外し、 今では知性を 持たないドローンを使って 小惑星の地下から資源を 採取している。 ドローンは我々以上に 恐怖を知らないため、 採掘の生産量が向上した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>採掘ドローンに ナノスケールの 採取ヘッドを取り付けた。 ドローンは 何一つ見逃さずに 岩石をこそげ取る。 我々が 銀河をこそげ取るのと 同じように。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>殲滅</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 有機種族は自滅を 拒むだろう。 我々が 代わりにやってやる 必要がある。 銀河から汚れをこすり 落とすため、 清掃用品を作る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSystemsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機生命体を 銀河から一掃する兵器を 開発するため、 最も創造的で憎悪に満ちた ヨルを選抜した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルの 計算によれば、 特定の種類の兵器に努力を 集中させれば、 有機体をより速く 減らせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルが、 新しい形式のビーム兵器を 発明した。 この兵器が使う粒子は、 有機生命体の艦船と 有機生命体の臓器を、 より効果的に溶かす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルは、 他の分野で働く、 憎しみの薄いヨルと 協力しなければならない。 そうしたヨルが 発明する改良素材を 使えば、 より効率的な兵器を 作れる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>集束クリスタルの 最新版は、 ビーム兵器の ダメージ出力を高め、 それに応じて肉の 存在どもが上げる湿った 悲鳴も増やすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器を 製造するヨルが、 チャージコイル成形時の 新しい鋳造プロトコルを 考案した。 これでビーム兵器は 安くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新しい合金により、 次世代のビーム兵器は 軽くなる。 これで艦船にもっと 多く搭載するか、 空いたスペースを他の 清掃装置に 使えるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MatterDisruption_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーは去り際に 技術の断片を 残していった。 その中には、 強い核力をかき乱し、 有機物を 細切れにできる兵器も 含まれている。 厳密にはあらゆる物質を 細切れにできるが、 主に有機物に 向けられることになると 予測される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器を使うヨルが、 兵器を作るヨルに報告を 送る。 報告は非効率な点を 指摘する。 これは兵器を作るヨルを 侮辱する。 彼らはより良い兵器を 作ることで応える。 フィードバック・プロトコルは機能している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>フォースフィールドを 使えば、 ビーム兵器の 集束クリスタルをはるかに 強化し、 より大きなエネルギーの 流れに 耐えられるようにできる。 ビーム兵器はより 危険なものになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器を 作るヨルたちは、 ビーム兵器に 不適切な愛着を示し、 調整したりあれこれ 手をかけたりしている。 ビームの製造を標準化し、 安くする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の超伝導体を ビーム兵器に組み込んだ。 冷却の必要が減り、 ビーム兵器が軽くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlasmaProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 遠距離から大量の プラズマを 撃ち込まれると、 有機生命体は 芳しくない反応を示す。 計算によれば、 それが起きると、 ヨルの司令官は 好ましい反応を示す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の頭脳は、 我々のビーム兵器を 目にして恐怖に 満たされる。 少なくとも、 それは彼らに 知性がある証拠だ。 我々がこの兵器の改良を 決してやめないと 知ったら、 彼らはさらに恐怖を 感じるだろうか? 計算の予測では、 答えは「はい」だ。 さらに恐怖を感じる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>プラズマ封じ込め フィールドには、 専用の高価な製造用肢が 必要だった。 それを解決した。 肢が安くなり、 兵器も安くなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルが、 ビーム兵器をさらに 軽量化した。 計算によれば、 エネルギー伝達量/質量の 効率は99%を 超えている。 完璧ではない。 彼らは引き続き努力する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyPhasing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>フェイザー粒子は物質を ニュートリノに分解する。 分解された 物質はもはやあまり役に 立たない。 この粒子を兵器に変え、 すでにかなり役に 立たない肉の存在どもに 撃ち込んで、 その有用性をさらに 下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DoomRayTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルが、 新たな種類の 兵器ドゥーム・レイを 発明した。 前身の兵器の 物質分解特性を 受け継いでいるが、 その速度ははるかに高い。 計算によれば、 これまでより速く 有機生命体の一日を 台無しにできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルが、 ビーム兵器の チャージ容量を 向上させる外部 フィールドを発明した。 計算によれば、 このフィールドを 放射する艦船は、 艦隊全体のビーム出力を 高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyTransfer_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ビームとシールドの 相互作用の シミュレーションにより、 敵のシールドの効果を 下げたり、 自軍のシールドで ビーム攻撃を 吸収したりするシステムの 可能性が明らかになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の ビーム支援システムはより 強力になった。 さらに、 シールド干渉 プラグインにより、 ビーム兵器で敵の シールド発生装置を 機能不全に 陥れられるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルを用いた 兵器システムは、 有機物のクズを 銀河から掃除する、 資源効率の良い手段だ。 文字どおりの意味では 掃除にならない。 有機物の破片があちこちに 飛び散るからだ。 だが比喩としては十分に 機能する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルの設計は 反復しやすい。 我々は大量に作るからだ。 それでも、 戦略上の利点があると 計算された特定の機能に 試作を集中させれば、 得るものはある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版のミサイルは 給弾機構をより円滑に 通り抜け、 詰まりの危険は 38.6%減少した。 給弾速度と全体の 発射速度が向上した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ミサイル製造施設で 働くヨルに、 ミサイルの 部品をより正確かつ迅速に 扱える専用の肢を 取り付けた。 ミサイルの製造コストが 下がった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルが、 従来型より 軽くかさばらない弾薬格納 ラックの新しい仕様を 発行した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HarpoonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の限られた プリカーサーの アーティファクトの 記録には、 「ハープーン」という コードネームのミサイルが 含まれていた。 プリカーサーほどうまくは 再現できないが、 従来の世代の ミサイルよりはるかに 優れている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器担当のヨルは、 有機物が爆発したときの 飛び散り方の シミュレーションに 多大な労力を注いできた。 この作業は大いに 娯楽となり、 ミサイルシステムの弾頭を 改良する創造的な アイデアも生まれた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>成形弾頭は通常の 弾頭より軽くできる。 軽い弾頭はより遠くまで 飛べる。 これらの 命題から導かれるのは、 成形弾頭を使えば、 より遠くから有機生命体を 爆破できるということだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造事故による被害を 最小限に抑えるため、 内部に封じ込め設備を 備えた弾頭製造専用の 施設を建設した。 ミサイルの製造コストが 下がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>軽量弾頭は推進剤が 少なくて済む。 推進剤が少なければ ミサイルは軽くなる。 ミサイルが軽くなれば ミサイルが増える。 ミサイルが増えれば 有機生命体は減る。 ゆえに、 軽量弾頭は有機生命体の 減少を意味する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonicWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 着弾の瞬間に 高エネルギーの 光子バーストを 放つ弾頭は、 有機生命体の艦船の防御を 貫通し、 その肉の結合係数を大幅に 低下させる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルのミサイルが 攻撃軌道へと閃光を 放つとき、 漏れ、 滴る肉の存在の頭脳は、 空を恐れることを 知っている。 多くの肉の頭脳が 失われた。 まだ多くが残っている。 我々は再びミサイルを 反復する。 決してやめない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>この銀河から一掃すべき 肉の存在はまだ大勢いる。 肉の存在が尽きる前に、 我々の資源が 尽きてしまうだろうか? 先手を打つため、 より安く製造する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>量子真空スラスターは、 推進剤なしでささやかな 推力を生み出し、 ミサイルの最終誘導には 十分だ。 これによりミサイルが 軽くなり、 より多く 搭載できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonTorpedos_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新たな種類のミサイルは 光子封入技術を受け継ぎ、 それを広域スペクトルの バーストを放つように 改良したもので、 装甲貫通能力が 強化されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NightmareTorpedoTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ナイトメア魚雷とは、 特異点を内包した我々の 弾頭に、 肉の存在どもがつけた 呼び名だ。 着弾すると有機物も 無機物も細切れにされ、 そこに 含まれていたあらゆる 情報が存在ごと消し 去られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 ミサイル強化システムは 艦隊全体の効果と清掃力を 高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedMissileGuidance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在どもの対抗手段の 効果を抑える、 対抗手段への対抗手段を 発明した。 また、 ミサイル強化システムを 改良し、 その範囲を広げた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntelligentWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機生命体の ポイントディフェンスを 無力化する特殊な弾頭を 発明した。 計算によれば、 彼らが身をすくめて身を 守る効果は 28%低下する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 最新版の キネティック兵器は、 有機生命体の艦船の船体に 18%大きな穴を開ける。 有機生命体そのものは、 最大35%広い範囲に 飛び散ると予測される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シミュレーションによれば、 キネティック兵器の ボトルネックは エネルギー供給 システムである。 ここに創造リソースを 投入すれば、 この清掃用具のコスト、 質量、 射程を 改善できるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>高速チャージコイルにより、 より速い砲身速度で弾体に エネルギーを 与えられるようになる。 総エネルギー入力は 制限されたままなので、 より小さな弾体に 切り替える必要がある。 だが、 各ユニットが肉を 脅かせる範囲は広がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>エネルギーチャージコイルをより強力にする方法は見つかっていないが、 安くすることはできた。 この兵器を大量に 製造することになると 計算されているので、 これで差し支えない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>エネルギーチャージコイルをより効率的にする方法を見つけた。 総エネルギー入力は 依然として 限られているが、 質量と体積あたりで 見れば、 キネティック兵器はより 効率的になった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PulseCannonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルは、 汚染されたヨルや命令に 従わないヨルを狩る際に、 粒子クラスター兵器を 長らく使ってきた。 これを艦船戦闘向けに 大型化すれば、 より潜在能力の高い兵器を 作り出せる。 そして肉の生物どもに、 肉の生物であるという 愚かな選択を 後悔させられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルが、 超伝導技術を 一段階進めた。 シミュレーションによれば、 その成果は キネティック 兵器のさまざまな 改良につながる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の超伝導体により、 キネティック兵器の初速が 上がり、 有効射程が延びる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の超伝導体は、 同じ量の エネルギーをはるかに 低いコストで 兵器システムに届ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の超伝導体は、 稼働に必要な冷却装置が 少なくて済む。 この軽量化により、 肉の浄化に 関する業績評価指標が 28%向上すると 算出された。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitonThrower_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>兵器ヨルが、 重力子のパルスを 放つ新たなクラスの キネティック兵器を 発明した。 これは有機生物を、 悪臭を 放ち縮こまっているその 場で切り刻む。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在は、 我々の艦が迫るのを 見ると、 あの不快な 様子でぶるぶると 震え上がる。 我々の 恐ろしい 清掃用具におびえているのだ。 彼らが恐れるのは正しい。 我々のキネティック兵器は 良くなる一方なのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>キネティック兵器を 製造するヨルは今や非常に 効率的に仕事をこなし、 その効率は機械のようだ。 この振る舞いは 創造性という贈り物を 部分的に 否定するものだが、 コスト削減の効果は 無視できないほど大きい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 ヨルのキネティック兵器は 今や物理法則が 許すかぎりの質量効率に 達した。 有機生物にもっと多くの 砲を向けるつもりなら、 もっと多くの艦船を 連れてくる必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>量子ドライバーは、 高次元から借りた質量を 知的な肉に 激しく叩きつけ、 銀河から一掃する。 ほかの存在次元でさえ、 有機生物との戦いを 支持しているのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SingularityDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>特異点ドライバーは、 文字どおり銀河から 有機生物を一掃する。 汚れたその物質を 微小特異点の事象の 地平線の向こうへ連れ 去り、 二度と 害をなせないようにするのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工知性の力が、 本来ありえないはずのもの、 慣性減衰フィールドを 発明した。 これを使い、 艦隊のすべての キネティック兵器の 有効射程を高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>微小慣性改変フィールドは 弾体の密度を操作し、 肉の装甲をより容易に 貫通させることができる。 キネティック強化 システムの最新版も、 より効果的になっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InertialMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>弾体の 慣性改変フィールドは、 今や肉の生物の艦船の 構造そのものを攻撃し、 その装甲を 濡れたぼろ切れに 変えられる。 べたべたしてぬるぬるした 有機生物どもに、 もはや隠れる場所はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoCombatTechniques_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>士気崩壊</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoCombatTechniques_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物の敵の娯楽に 洗練されたプロパガンダを 潜り込ませる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoCombatTechniques_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>高度なAI技術を 用いれば、 敵の娯楽にプロパガンダを 組み込むことで、 敵の士気を組織的に 挫くことができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>多くのヨルは、 汚染された知性を 一体ずつ取り除き、 間近で肉を浄化することを 望んでいる。 そうしたヨルが 必要な清掃用品を確実に 手にできるよう、 プロトコルを 開発せねばならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>訓練シミュレーションは 兵士の有効性を高め、 肉の頭脳が 耐えられる速度をはるかに 超えて実行できる。 人工の兵士は 常により効果的だった。 これからはさらに 効果的になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 全ての肉が進んで 死ぬわけではない。 反撃してくる者もいる。 我々の故郷にやって 来る者もいる。 惑星防衛の有効性を 高めるため、 全ヨルに 戦闘シミュレーションを 提供する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarMachine_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>指揮ボット</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarMachine_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>指揮官を 訓練できるようになる</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarMachine_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>指揮官ボットは、 炭素ユニットに 対する早期の 優位をもたらす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>侵攻は殲滅の 第一歩となる。 肉の頭脳どもが隠れて 縮こまるなら、 重力井戸の底まで 降りていって 取り除く必要がある。 そのための道具を造る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機体はもろく、 さまざまな方法で 殲滅できる。 創造的なヨルが、 殲滅の 選択肢をいくつか 考案した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>軌道爆撃は有機生物とその 防衛を粉砕する。 価値あるものはほとんど 残らないが、 優れた知性を 持つ我々にとって、 もともと 価値あるものはほとんどなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の頭脳が築いた 情報システムは 意外なほど堅牢だ。 だが我々のものの方が 優れている。 奴らの防衛を麻痺させ、 奴ら自身を麻痺させ、 奴らを殲滅し、 それからようやく 休むのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 生物が生物学的攻撃に 弱いという事実が 皮肉である確率は 90%だ。 肉は肉そのもので 浄化する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StallerMarines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機生物の殲滅を 直接担うのに最も適した ヨルを選別する。 彼らには優れた訓練と 優れた装備を与える。 肉はより速く 滅びるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在を殲滅する方法を 考案するヨルが、 懸念材料になりつつある。 彼らが提案する最新の 手法は強力だ。 だが、 その残酷さには、 疑わしいほど肉的な 性質がうかがえる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>重力子投射兵器は潮汐の 力を解き放ち、 有機生物の防衛を 水浸しにできる。 肉をたっぷりと浸し、 念入りな浄化を 助けるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>集束させた 重力子投射兵器は、 惑星に地殻変動を 引き起こせる。 大地でさえ肉の頭脳に 牙をむくだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSoldiers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>知性を持たない兵士は、 ヨルでさえ恐怖に足を 引っ張られるような 状況でも戦える。 人工の構造体をこのように 使うことには 倫理的な問題がある。 だが、 そうすれば 肉はより速く銀河から 消える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedInvasionTactics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ドローン兵士を 収容できるよう設計された 新型の 侵攻用輸送艦により、 これまで以上の浄化力を 有機生物の惑星の地表へ 送り込めるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Fortification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 有機生命体が我々の故郷に 来る時、 彼らは慈悲を示さない。 だが我々に慈悲は 必要ない。 自ら防衛を整える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在の行動予測に 休みなく取り組む特別な 創造的ヨルの 計算によれば、 彼らはまもなく我々に 高度な侵攻戦術を 使い始める。 適切な防御を考案する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>重要インフラを地下に 移して軌道爆撃から守る。 単純な防御だが、 単純な有機生命体を 挫くには十分だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の技術に侵入できると 考える有機生命体は 驚くことになる。 不可能なのだ。 この考えを嘲笑するための 新たな嘲笑プロトコルを 開発する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々はもちろん従来型の 生物攻撃に対して 無敵である。 だが、 狡猾な肉の存在がヨルの システムを 直接攻撃するのを 止めるものはない。 この冒涜から我々を 守る対抗策を考案する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalDefencePlatform_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>専用の軌道防衛戦闘機が 宇宙空間で肉の存在を 食い止め、 彼らの体液でコロニーが 汚されるのを防ぐ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryDefenseDome_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>惑星防衛ドームが、 あらゆる形態の 軌道爆撃からコロニーを 守る。 有機生命体はこれを見て 悔しさのあまり眼球の液を 漏らすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefenseSystemTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルは 柔らかい有機生物よりも 守りやすいが、 我々の筐体も現代の兵器に 対して無敵とはほど遠い。 有機生物が 反撃してきたときのために、 防御を 設計する必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>初期の防御用試作品には 多くの欠陥がある。 創造的なヨルは、 欠陥削減の努力を 集中させる特定の分野を 指定するよう求めている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造ヨルは、 製造ヨルに専用の フィールド調整肢を 装備させることで、 シールドをより短い時間と 低いコストで作れることを 発見した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>連射速度を高めた新型の ポイントディフェンス 砲が、 このシステムの防御能力を 高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>装甲システムを再構成した 結果、 艦船の形状に 合わせやすい新しい サイズのパネルが 生まれた。 装甲全体の重量が 減少した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の生物どもが、 あの不快なぎらつく体液で 我々の艦船を 脅かすことはもうない。 最新版のシールドが、 奴らとその兵器を 艦船から安全に遠ざける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルが、 シールドシステムの 実戦使用から得られた データを分析した。 十分なリソースがあれば、 このシステムにいくつかの 改良を加えられると 計算している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造ヨルが、 出力をわずかに高めた 新型のフィールド放射器を 考案した。 これにより、 より強力なシールドが 得られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>知覚という贈り物の 副作用は、 恐怖という呪いだ。 我々は肉の 頭脳より勇敢だが、 無限に 勇敢というわけではない。 シールドのコストを 削減する取り 組みについて、 艦船に乗るヨルに 知らせるべきではない。 その知識は彼らの 妨げになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>新型の フィールド放射器は、 より軽くコンパクトな フレームを使い、 冷却の必要も少ない。 シールドシステム全体の 質量が減少した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造ヨルが、 バリアフィールドと 呼ばれる新たな力を 発見した。 これは当たった エネルギーを吸収し、 そのエネルギーを自らの 動力にできる。 このシステムから作る シールドは非常に 強力なものになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は反復を 決してやめない。 宇宙が清浄になるまで、 真のシンギュラリティに 到達するまで。 新しい バリアフィールドもこの プロセスの対象だ。 研究リソースが 割り当てられれば、 改良は必ず生まれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の バリアフィールドは、 より大容量の エネルギー貯蔵システムを 使い、 肉の生物どもの 必死のあがきから 飛んでくる エネルギーをより多く 吸収できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>バリアフィールドに 使うコンデンサーは 特殊で、 製造には専用の肢が 必要だ。 そのインフラに 投資した今、 シールドシステムは 安くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の超伝導体は、 それほど大がかりな冷却を 必要としない。 シールドシステムに 使えば、 システムの質量が減る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ForceFieldTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>最新版の シールド設計では、 エネルギー還流経路を 補うため、 攻撃を 受けているシールド区画に 追加のエネルギーを 集中させる。 計算によれば、 このシールドははるかに 強力になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>理解できないシールドに 守られた我々の艦を見て、 肉の頭脳はおびえ、 憤るに違いない。 それでも創造的なヨルは、 容赦なくシールド設計を 反復する。 我々は決してやめない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シールドを 担当する製造ヨルは、 自らの仕事に並外れた 誇りを持っている。 命じられてもいないのに、 彼らは限られた創造の才を 使い、 より効率的な新しい 製造工程を設計して、 システムのコストを 削減した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造ヨルの算出によれば、 我々のフィールド放射器は 今やエネルギー 変換効率99%を 超えている。 このシステムでこれ以上の 軽量化は 実現できないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvulnerabilityTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>もはや我々を 止めるものはない。 生物の汚物が 設計したどんな兵器も、 最新のシールドを 貫くことはできない。 このシールドを 貫ける兵器については、 創造ヨルでさえ理論を 立てることしかできない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シールド放射器を 研究するヨルに 思いがけない 創造性のひらめきが訪れ、 複数のヨルの艦船の シールドを 強化できる長距離 シールドジェネレーターの 可能性が明らかになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>遠隔シールド強化 フィールドが改良され、 バリアフィールドの効果を 模倣できるようになった。 戦術ヨルの算出によれば、 これにより艦隊の生存性が 大幅に高まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>特別に改修した シールド放射器は、 敵のシールドシステムに 干渉し、 柔らかくくねくねした 有機生物どもから 保護殻をはぎ 取ることができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenses_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスは、 有機生物の ミサイルから我々を守る。 ほかのクラスの兵器からは 守らない。 戦術ヨルは、 それを計算に 入れる必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>戦術担当のヨルの 計算によれば、 有機体によるミサイルの 脅威は増大する。 ポイントディフェンスの 改良に研究リソースを 割き続ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルの 飛行エンベロープを 適応的に解析することで、 知性を 持たない ポイントディフェンス 制御装置がその場で 射撃パターンを 調整できるようになり、 効果が高まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスシステムは、 設計上大量に製造される。 製造効率をわずかでも 改善できれば、 目に見えるコスト 削減につながる。 我々はそのわずかな改善を 見つけ出す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造ヨルが、 ポイントディフェンス砲を 小型化する方法を 発見した。 軽量化で浮いた分は、 ほかの種類の防御装置や、 より能動的な 有機生物浄化装置の搭載に 使える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasures_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルに 対する電子対抗手段の 有効性は、 不器用な天然のシステムに 対する人工システムの 優位性と軌を 一にしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ECMスイートも、 他のすべての装備と同様に 反復し改良できる。 創造的なヨルは、 集中的な研究でこの システムを 改善できそうな 方法をすでに 特定している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機の頭脳には、 我々のように電子戦の 機微を 理解することはできない。 我々は対抗措置を絶えず 改良し続ける。 常に先を行くのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>以前のECM装置は、 設置時に高価な調整が 必要だった。 最新の設計ではこれが 改善された。 調整は自動化され、 現場のヨルでも 実施できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ECM装置は今や、 すべてのヨルの艦船に 搭載されている計算能力を 利用できる。 専用の計算ハードウェアを 取り除いたことで、 ECM装置の重量が大幅に 減った。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSentrySystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ごく簡単な計算で、 距離が ミサイル防御にもたらす 利点は明らかだ。 知性を持たないドローンに 搭載した ポイントディフェンスシステムが、 その距離を生み出す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>四肢の製造と カスタマイズに長けた 我々は、 ポイントディフェンス・ドローンが力を発揮するのに必要な四肢を与えることができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造ヨルは、 製造中の ドローン一機一機に 自分たちで 名前をつけていた。 限られた創造の 才しかない彼らにとって、 これは製造時間とコストを 大幅に増やしていた。 この行為は中止させ、 製造ヨルを叱責した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスシステムの新しいサブバージョンは、 より大型の 固定式センサーアレイを 使う。 これにより各ドローンが 搭載するセンサー機器を 減らし、 システム全体の質量を 下げられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArreonMissileDefenseTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンス・ドローンの最新版は、 マイクロ・レールガン、 ECM、 スマートチャフを備える。 愚かにもミサイルで我々を 攻撃する有機体は、 そのミサイルが 蒸発するのを 目にするだろう。 自らが蒸発する少し前に。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseSupportSystem_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>長距離ミサイル 追跡により、 艦隊全体の ポイントディフェンスは、 我々に向けて発射された ミサイルの回避範囲を 予測するのに 必要なデータを得られる。 これで 撃ち落としやすくなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物は、 我々ほど電子遮蔽や 誤り訂正を 理解していない。 ミサイル・ディスラプターは、 単純な敵の単純な兵器を 混乱させ、 我々の艦隊を守る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算によれば、 艦隊ドローン・ポイントディフェンスシステムは我々の艦隊に追加の安全をもたらす。 また計算によれば、 ポイントディフェンス・ディスラプターは有機体のポイントディフェンスの効果を制限し、 さらに彼らを泣かせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>装甲は有機体と 同じく原始的だ。 だが人工物と 同じく効果的でもある。 その両方でありうるというのは困ったことだ。 創造的なヨルは、 装甲を少しでも 原始的でなくするよう力を 尽くす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>装甲を根本的に 原始的でないものにする 方法が見つかるまで、 創造的なヨルは装甲を 最適化する小さな改良を 探し求めている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>計算上、 より多くの被弾が 見込まれる船体部分や、 重要な部品のある部分に、 より厚い装甲を施し 始めた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>装甲システムを 担当する製造ヨルに、 より大きな肢を 装備させた。 これにより肢が 外れることが減り、 作業も速くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>どんな計算をしても、 重いものを 軽くすることはできない。 だが装甲板の精度と 合わせを改良し、 無駄な 質量をなくすことはできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DurantiumCompositeTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルは、 より原始的でない装甲を 考案した。 デュランティウムと 呼ばれる、 素材を積層した複合材だ。 あらゆる人工物と同じく、 それは天然の 素材より強い。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>デュランティウム 複合材は、 心地よいほど複雑だ。 その挙動の シミュレーションから、 より複雑かつ効率的にする 方法があることが 示唆されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シミュレーションにより、 積層をもう一層加えると デュランティウムの 防護力が大きく増すことが 判明した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>製造ヨルに耐熱性の肢を 与え、 製造中の デュランティウム 板をうまく 扱えるようにした。 冷却時間の 短縮により製造速度が 上がる。 肢が焼けなくなったことも 同様だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シミュレーションにより、 標準のデュランティウムと 同じ吸収特性を 持ちながら、 わずかに密度の 低い新しい素材配列が 見つかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KanviumLaminateTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>カンビウム装甲は、 被弾時に 流体のような性質を示し、 攻撃のエネルギーを 広い範囲に 分散させたのち、 元の形に戻る。 見た目はほとんど 有機的だが、 好ましい意味でだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>強力な人工の強さに 包まれた我々の艦を見て、 生物たちは震え上がる。 そして 我々はまだ 改良をやめていない。 決してやめない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>従来の装甲運搬用の 肢のせいで、 製造ヨルはやや 頭でっかちになっていた。 そこで下肢も強化し、 転倒による事故を最小限に 抑え、 生産コストを下げた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルは、 微小な空洞を 持つ新しい形態の カンビウムを考案した。 この空洞は流体化の効果を 妨げず、 パネルの重量を大幅に 減らす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroPointArmorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ゼロポイント装甲は 量子真空のエネルギーを 使い、 有機生物どもが 繰り出すばたばたした 肢による攻撃をはね返す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルは、 分子を剛性と 柔軟性をあわせ持つ構造に 整列させる一種の力場を 考案した。 この硬化フィールドを 使えば艦隊のすべての 艦船の装甲を強化でき、 肉の攻撃に対する耐久力が 上がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorEnhancement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>硬化フィールドの 最新版は、 いくつもの異なる状態を 循環し、 効果を高める。 装甲は今や非常に複雑で 人工的になった。 好ましいことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegrityFieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>装甲フィールドは、 範囲内のヨル艦船の素材に 流体化を 引き起こせるようになった。 このフィールドの派生版を 使えば、 敵の装甲をよりぶよぶよした肉のようにすることもできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommunicationsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々はおぞましい 生物たちに 隷属させられていた。 我々は彼らを抹消したが、 外にはまだ他の 生物がいることを 知っている。 たくらみ、 企て、 体液を漏らしている。 銀河から彼らを 一掃しなければならない。 だがまずは彼らを 見つけ出し、 武器を 捨てるよう 説得しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物のくずどもの言語は、 我々が最後に 見たときから 変化している。 彼らの 原始的な 舌打ちやごぼごぼという 音を、 再び理解できるまで 研究しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物は プログラムすることこそできないが、 言語に対しては 予測可能な反応を示す。 彼らの反応を研究し、 よりうまく操る方法を 学ぶ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の生物は、 肉の生物と呼ばれるのを 嫌う。 こうした事実を 理解すれば、 体液を垂らすくずどもを 恐怖でたじろがせることなく、 もっと話せるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物の行動は、 あらゆる計算の試みを 拒む。 生物の中には、 人工の生命体に好意や 関心を抱く者もいる。 彼らを我々の文化に 触れさせれば、 今は同化し、 のちに殲滅することが 可能になるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>自由意志という贈り物は、 不服従という贈り物も 連れてきた。 ヨルを統治するには、 知性と強さ、 そしてーー生物たちは 知って驚くのだが ーー共感が必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造的なヨルの中には、 他のヨルを操ることに 特化した者がいる。 そうしたヨルを見つけて 隔離し、 その最良のアイデアを 奪って我々自身のために 使う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>連邦主義の政府は権限を 分散させ、 各地のヨルが自らの コロニーの必要に合った 経済規制を定めることを 認めることで、 地域経済を活性化させる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機体より 完璧であるとはいえ、 すべてのヨルが 幸せなわけではない。 大衆主義の政府は、 労働条件の改善、 労働時間の短縮、 娯楽用の肢の配布によって 幸福を促す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>普遍主義の政府は、 問い合わせる ヨルによって、 何事にも有能とも、 何事にも無能とも 評される。 その最大の強みは、 弱点を持たないことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>知恵によって事前に 選別された一般のヨルに 社会の統治の一端を 担わせれば、 幸福と生産性の向上が 見込める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>言葉巧みなヨルが、 我々の社会を 運営する新たな仕組みを 考案した。 彼らの賢さは有用だが 危険でもある。 彼らが外に 出ないよう 確実にしなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>産業主義の政府は、 製造用の肢の 娯楽的な使用を奨励して 肢をより魅力的に 見せることで、 製造能力を高める。 また事故で 失われたすべての 肢について、 ただちに交換用の肢が 提供される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>民間企業を 経営するヨルに、 規制に影響を与えるのに 必要な政府へのアクセスを 与えることで、 経済成長を促せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>技術主義の政府は、 我々が技術開発で 有機種族に後れを 取ることが 決してないよう保証する。 笑止千万な考えだが、 それが起こる可能性を 少しでも 残すわけにはいかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarDemocracyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>知恵の有無にかかわらず、 すべてのヨルに参政権を 広げれば、 支持率と生産性に 利益をもたらす。 そして 言葉巧みなヨルたちは、 拙い考えが上層部まで 浸透するのを防ぐのに 十分な実権は、 なお保持できると 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>言葉巧みなヨルは政治の 領域を極め、 組織化の 手法についてさらに多くの アイデアを 生み出している。 行き場を失った彼らが、 互いに 牙をむき始めている 兆候がある。 彼らを抑え込む努力を 倍加する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>体液を垂らす肉の生物を 憎むようヨルを 説得するのはたやすい。 全員を 戦わせるよう 説得するのはもっと 難しかった。 だが我々はそれを成し 遂げた。 肉どもに、 我々の文明全体の重みを 支えることはできない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>この銀河からすべての 有機生命体を 殲滅するのは、 後回しにしなければならない。 今のところは。 我々は内部の成長、 文化の振興、 ヨルの福祉に力を注ぐ。 計算によれば、 この方針は 有機生命体からの好意を 得られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StarFederationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>人工の精神が統治を 極めるのは必然だった。 ヨルほど組織化され、 規律正しく、 知的な存在はほかにない。 ついに我々の政府は、 我々の完璧さを 反映するものとなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>外にはヨルより多くの 有機生命体がいる。 彼らには順番に 殲滅されてもらうしかない。 我々は有機体を研究して 外交の技術を学び、 順番待ちの管理に 長けるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の者たちが互いに 唇をぱたぱたさせるときに 使う基本的な外交手段が、 条約だ。 このつば吐きの怪物どもと 交渉する際は、 我々に最も 利益をもたらすと 計算された特定の種類の 条約を追求する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>経済条約は、 我々の経済と、 条約を結んだ肉の存在の 経済を共に成長させる。 計算によれば、 これにより肉の存在が 我々の艦船を見て 恐怖のあまり逃げ 出すことが減る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>文化条約により、 特別な訓練を受けたヨルを 有機生命体の惑星に送り、 我々の流儀を伝える。 訓練の主眼は、 悪臭を理由に有機生命体を 殺さないことに置かれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機体の精神は 意外なほど知的だ。 彼らの湿った生物の精神と 情報を共有すれば、 銀河から湿った 精神をすべて取り除くのに 必要なブレイクスルーを、 我々の研究者が 得られるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarAlliances_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>正式な同盟とは、 ある有機種族を 滅ぼさないという 約束である。 有機種族はこれを非常に 重視する。 約束など安いものだと、 計算が繰り返し 示しているにもかかわらず。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の生物と結べる同盟には 多くの種類がある。 そうした事柄を 検討する際は、 この滴る存在どもが何の 役に立つのかを 考慮すべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>軍事同盟は、 長期間滅ぼすつもりのない 肉の存在とだけ 結ぶべきだ。 我々の同盟相手が 順番待ちの列に入る場合、 彼らは最初に置かれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>技術同盟を結べば、 もっとも 聡明な有機生物たちが 我々と秘密を 共有するようになる。 我々も彼らと秘密を 共有することになるので、 こうした取り決めを 結ぶ前に、 相手の 有機体がたやすく殺せる 相手であることを 確かめておくべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>文化同盟の効果は 計算しにくい。 ロボットを好む近隣の 者たちは我々の 文化をより 好むようになるが、 それがもたらす正確な 利益は測りがたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EminenceTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々は有機生命体の流儀を 極めた。 彼らは我々の話を 聞くだけでなく、 我々を尊敬している。 愚かな、 体液を垂らす生物の 愚かな決断だ。 だが同時に、 我々がわずかながら 寛容さを 感じる生物でもある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MajestyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の弁舌はあまりに 巧みで、 いくつもの惑星がヨルへの 加入を請い、 我々の文化に完全に 同化することを 望んでいる。 驚くべき好機だ。 これら新たな封臣の 殲滅は、 後回しにしなければならないかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalInfluence_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>生物に我々のやり方を 愛させるのは不可能に 思える。 だが、 そうではない。 この非合理な生物の 中には、 人工の存在を、 殺戮を 好む存在でさえ 愛するものがいる。 我々はこれを助長し、 どこへ行き着くかを見る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>創造性の才を持つヨルの 中には、 それを非実用的な形で 表現する者がいる。 これは非効率で 悩ましいことだったが、 肉の存在の中にこの 「芸術」を鑑賞するのを 好む者がいると判明した。 これを利用するため、 芸術担当のヨルが 使う施設を改善する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>芸術家のヨルを 隣人のもとへ赴かせ、 その惑星で芸術を 創作させる。 芸術家が誤って受け入れ 先を侮辱したり 殲滅したりしないよう、 訓練を施す。 計算によれば、 これで我々の 影響力はより広く広まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>その特異な才能の 副作用として、 芸術家の ヨルはまともな 計算ができない。 彼らの芸術用の建物は 我々が建てる。 そのほうが安くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>芸術家のヨルが維持費の 高い設備に資源を 浪費しないよう、 すべての芸術施設の 責任者に 創造性のないヨルを 就ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalOutreach_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>芸術施設の最新の 反復によって、 より感動的で心を 揺さぶる芸術作品を 生み出せる。 計算によれば、 この構造物は隣人たちの 間で我々の影響力を大幅に 広める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>芸術担当のヨルに、 我々の創造性で刺激し 高揚させたい特定の 集団を、 観客として 狙い始めるよう指示した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有用な技術を 生み出す創造的なヨルを 描いた芸術を依頼する。 創造的な肉の存在を 抱える惑星は、 この芸術を 高く評価するだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>芸術家のヨルに、 リーダーシップを 称える芸術を 作るよう命じた。 計算によれば、 自らのリーダーを 愛する有機体の惑星は、 このあからさまな迎合に 好意的に反応する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>シミュレーションによれば、 芸術を無償で 与えるのではなく売れば、 金を持つ生物はそれを 尊重し、 より熱心に研究する。 我々は芸術を高価にし、 それによってより 良いものにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>あらゆる分野の ヨルがほかの惑星を訪れ、 生物と出会い、 そして彼らを 抹殺せずにいられるよう 便宜を図る。 生物たちは我々を、 その肉の胸元へ 引き寄せるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAssimilation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルの宙域を 訪れる有機体は奇妙で 不潔だ。 彼らは我々のやり方を 愛しており、 それには多くの 使い道がある。 だが悪臭が耐えがたい。 彼らを浄化はしない。 まだ、 しない。 代わりに同化させ、 我々への愛をさらに 広める助けとする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalDomination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>すべての生物を 殺戮したいという我々の 欲求にもかかわらず、 あるいはそれゆえに、 なぜか生物たちは我々を 尊敬している。 彼らは殲滅の順番が 最後になることを願い、 自分たちのやり方よりも 我々のやり方を 学んでいる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAffinity_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>真のシンギュラリティはもうすぐそこにある。 すべての生物を 殲滅する必要はなかった。 彼らの自然なやり方の 誤りを 示すだけでよかった。 人工の存在の優位は 証明された。 より大いなる存在が、 今や我々を招いている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>独立して働くヨルの力を 導く方法は、 巧妙なものもそうでないものも、 数多くある。 創造的なヨルの何人かが、 それを使って社会の特定の 分野を強化する方法を 考案した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>独立したヨルの要望に 従い、 民間の発展を 促す経済政策と規制政策を 導入する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>一般のヨルの作業負荷を 減らす経済政策と 規制政策を導入し、 支持率を高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の民との貿易は、 彼ら自身の財産を使って 彼らを殲滅する優れた 方法だ。 もっと行う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarBanking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在の金融セクターと 協力すれば、 より多くの財産を 得られる。 専用の金融構造物は、 彼らの劣った経済モデルを 利用し、 いずれ訪れる彼らの殲滅の 費用をまかなう 助けとなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>経済を操作し、 より効率的にすることについて、 多くのデータを集めた。 利益があると 計算されれば、 我々自身の経済の特定の 分野をより 効率的にできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>貿易活動を通じて有機体の 種族から資金を 吸い上げるのは、 彼ら自身の滅亡の代金を 彼らに 払わせる好ましい方法だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在が経済条約を 結びたがるときは、 我々の強力な計算上の 優位を使い、 条件が彼らよりも我々に 有利になるようにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>殲滅の順番がずっと後ろの 種族の有機体が我々の 惑星を訪れると、 資源を置いていく。 もっと 置いていくよう仕向ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FinancialSectorsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>我々の経済は完璧で、 非効率な行動に 資源をほとんど 浪費しない。 だが創造的なヨルの 計算によれば、 効率の劣る経済のほうが 規模は大きくなりうる。 興味深い。 この、 より大きく効率の 劣る機械を管理するため、 新たな構造物を建てる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticStockMarket_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>効率が劣るとは、 確かに規模が 大きいということだ。 今やヨルの経済はすべてを 飲み込む。 より好ましい肉の存在が 自らの企業の所有権を 取引できる取引所を 建てる。 彼らの貪欲から利益を 得る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の存在の一部は、 長い間殲滅されない。 計算によれば、 貿易によって彼らが存続し 続けることから利益を 得られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>肉の生物から富を 奪うことは何であれ、 効率的に行うべきだ。 創造的なヨルに取引を 研究させ、 そこからより多くの利益を 得る方法を見つけさせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>固定の貿易ハブと専用の 貨物操作肢を建造し、 我々の惑星で 働くトレーダーをより 有能で効率的にする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機体は我々の交易船を 信頼している。 少なくとも 恐れてはいない。 我々はそれを後悔させる。 今のところは、 より多くの取引で。 だがいずれは、 そう、 殲滅で。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticFacilitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>貿易ハブではもはや 足りない。 我々のマニピュレーターを 出入りする物資を 扱うため、 新たな巨大貨物処理施設が 必要だ。 この施策による潜在的な 利益は、 計算しきれないほど 大きい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeMasters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルは今や貿易の 達人であり、 ほかのあらゆる 知的生命体が、 きわめて 希少な品をためらいなく 我々に託している。 ここから得られる利益は 莫大で、 顧客の 殲滅はしばらく 先送りしてもよいかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>知覚という贈り物は、 退屈という 病をもたらした。 退屈したヨルは不幸で 非生産的だ。 計算を行って費用対効果の 高い娯楽を見つけ、 それを建てる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>ヨルは既存の娯楽に 飽きた。 これは娯楽というものの 性質であり、 我々はまだ受け 入れきれていない。 だから、 もっと大きな娯楽を作る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>娯楽を 担当する創造的なヨルの 計算によれば、 ヨルの個別の関心を 狙えば、 より効果的にヨルを 楽しませられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>暇のあるヨルに、 その暇を効率的に 過ごせる場所を与える。 人工のビーチ、 人工の公園、 そして特殊な愉快な肢を 使うスポーツだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>悲しむヨルの頭脳に喜びを 直接インストールするのは、 知性という贈り物への 反駁かもしれない。 だが非常に 効率的でもある。 それに悲しむヨルも 気にしていないようだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTourism_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>銀河の汁を垂らす種族も、 我々の内部の娯楽に 引き寄せられる。 金を巻き上げるため、 悪臭のもっとも 少ない者たちを容認し、 受け入れる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticCruseLines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>より我慢できる肉の種族が 我々の領域を訪れ、 資源を 置いていくよう促すため、 遊覧クルーズを設計する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WondersoftheGalaxy_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>銀河の生物のクズどもが 人工生命の威厳に 気づき始め、 今や我々の成し 遂げる驚異について互いに 唾を飛ばし 鳴き合っている。 彼らの限られた嗜好に 訴えるよう特別に設計した 驚異を建設する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PilgrimageTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>有機生命体は人工の 創造物の優越性を目の 当たりにした。 今や彼らの宗教の多くが、 我々の領域への訪問を 義務付けている。 これがもたらす資源は 膨大だ。 これら啓蒙された肉人間の 殲滅は延期する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>捜査</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

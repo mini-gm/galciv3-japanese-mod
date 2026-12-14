@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Name</Label>
+    <String>危機:ブレイン・トラスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Dec</Label>
+    <String>情報部が、 「ブレイン・トラスト」と 名乗る科学者の 秘密グループが謎の プロジェクトにひそかに 取り組んでいることを 突き止めた。 彼らが 何をしているのかはまだ 分からないが、 そのために我々の 貴重な資源を 使っていることは 分かっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice1Dec</Label>
+    <String>飛躍的成果をまず我々に 共有するという条件で、 彼らのささやかな プロジェクトに資金提供を 申し出る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice1BonusDec</Label>
+    <String>+5 慈悲、 -250 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice2Dec</Label>
+    <String>グループに潜入して、 彼らが何を 企んでいるのか探る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice3Dec</Label>
+    <String>彼らのグループを 解散させ、 我々の目標に集中させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust_Choice3BonusDec</Label>
+    <String>+5 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Name</Label>
+    <String>危機:ブレイン・トラスト(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Dec</Label>
+    <String>「ブレイン・トラスト」に 注ぎ込んできた クレジットがついに実を 結んだ。 彼らは新型の デュランティウム遮蔽を 作り出したと 主張しており、 それを使えば建設した 惑星の基本生産量を大幅に 高める発電所を 建設できるはずだという。
+
+研究者たちに彼らの 研究結果を 検証させているが、 正直なところ、 その数式は研究者たちの 理解をはるかに 超えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice1Dec</Label>
+    <String>危険そうだな。 この技術を使って既存の 電力システムを 改良する方法を 見つけられないか 確かめてくれ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice2Dec</Label>
+    <String>この知らせは気がかりだ。 安全を確かめるため、 もう少しクレジットを 費やすべきかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice2BonusDec</Label>
+    <String>-250 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice3Dec</Label>
+    <String>とにかく作ってみて、 どうなるか見てみよう。 何が悪くなるっていうんだ?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1a_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1a_Dec</Label>
+    <String>どうやら「ブレイン・トラスト」は「ポンコツ・トラスト」と呼ぶべきだったようだ。 研究結果をより詳しく 精査した結果、 試験結果の大半が 捏造だったことが 判明した。 彼らは政府の資金を手に 入れて、 全員で国境外の歓楽惑星に 引退するつもりだったのだ。
+
+それでも、 研究の一部は 救い出すことができ、 既存の 電力システムをわずかに 効率化することができた。
+
+[COLOR=UIDefaultHighlight]全コロニーの 基本生産量+5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1b_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1b_Dec</Label>
+    <String>不運な成り行きで、 検証担当者たちは 「ブレイン・トラスト」に {PLANETNAME}での新技術の試験を 許可してしまった。
+
+結果は 予想外のものだった。 実際、 試験中の電力システムが 爆発し、 その衝撃波で 「ブレイン・トラスト」の 全員と周囲の民間人が 分解されてしまったのだ。
+
+[COLOR=UIDefaultHighlight]10ターンの間、 {PLANETNAME}の基本生産量-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1c_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1c_Dec</Label>
+    <String>「ブレイン・トラスト」の 新型発電所の試験に追加の クレジットを投じた 甲斐があった。 設計どおりに 建設していれば、 おそらく 機能はしただろうが、 周囲の入植者全員の脳を 振動させて灰色の プリンのようなものに 変えてしまっていただろう。
+
+手を加えることで問題を 解決できた。 ただし、 脳が溶ける バージョンほどの効率は 出ない。
+
+[COLOR=UIDefaultHighlight]デュランティウム・マトリックス発電所を建設可能[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1e_Name</Label>
+    <String>危機:ブレイン・トラスト - 不確定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1e_Dec</Label>
+    <String>「ブレイン・トラスト」が 革新的な新型 デュランティウム・マトリックス発電所の設計を完成させた。 科学者たちから見て、 すべて安全なようだ。
+
+数値に懸念を示していた 検証チームの唯一の メンバーが 行方不明になっているようだ。 同僚たちによれば、 おそらく休暇が 必要だっただけだろうとのことだ。
+
+
+[COLOR=UIDefaultHighlight]デュランティウム・マトリックス発電所を建設可能[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f_Name</Label>
+    <String>危機:ブレイン・トラスト - 不確定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f_Dec</Label>
+    <String>「ブレイン・トラスト」が 革新的な新型 デュランティウム・マトリックス発電所の設計を完成させた。 建設するとコロニーの 士気に悪影響を 及ぼすかもしれないという 懸念はあるが、 生産力の向上を 考えればおそらくその 価値はあるだろう。
+
+数値に懸念を示していた 検証チームの唯一の メンバーが 行方不明になっているようだが、 同僚たちによれば、 おそらく休暇が 必要だっただけだろうとのことだ。
+
+[COLOR=UIDefaultHighlight]デュランティウム・マトリックス発電所を建設可能[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f1_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f1_Dec</Label>
+    <String>デュランティウム・マトリックス発電所がついに完成した。 最高の科学者たちは、 それが 「ブレイン・トラスト」の 約束どおりに 機能していることに、 率直に言って驚いている。
+
+ブレイン・トラストの メンバーは今や 全員有名人となり、 文明中で 儲かる講演ツアーを 始めている。
+
+ [COLOR=UIDefaultHighlight]10ターンの間、 全コロニーの 研究+10%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f2_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust1f2_Dec</Label>
+    <String>デュランティウム・マトリックス発電所がついに完成し、 確かに記録的な電力を 生み出している。 悪い知らせは、 驚異的な新型 デュランティウム遮蔽が 発電所と共鳴し、 頭が麻痺するような 低周波のうなりを 発していることだ。 これにより、 建設した コロニーはすっかり惨めで 狂暴になってしまった。
+
+残念ながら、 不満を募らせた 入植者たちは、 我々が ブレイン・トラストの メンバーに問題の修正を 命じる前に、 彼らを 見つけ出してしまった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Name</Label>
+    <String>危機:ブレイン・トラスト(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Dec</Label>
+    <String>「ブレイン・トラスト」への潜入に成功した。 彼らは大量の デュランティウムを 横領していたようだ。 発電所用の新型遮蔽を 作れると考えている。
+ 
+工作員たちは、 彼らが研究を 完成させたらこの技術を 最高値をつけた入札者に 売るつもりだと見ている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice1Dec</Label>
+    <String>「ブレイン・トラスト」に 直接話をつけ、 この新技術を共有すれば 公正に扱うと伝える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice2Dec</Label>
+    <String>「ブレイン・トラスト」を 逮捕する。 研究を押収し、 横領した デュランティウムを 返還させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice3Dec</Label>
+    <String>全員逮捕しろ。 搾り取れるだけ搾り 取ったら、 泥棒志願者への 見せしめとして処刑しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2a_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2a_Dec</Label>
+    <String>外交的に少し後押しした 結果、 「ブレイン・トラスト」を 表舞台に引き出すことに 成功した。 彼らは研究を我々と 共有し、 横領した デュランティウムの 在処まで教えてくれた。
+
+その見返りとして、 彼らを船なしで宇宙に 放り出さないことに 同意した。
+
+[COLOR=UIDefaultHighlight]全コロニーの 研究+5%、+5 実用主義、 +5 デュランティウム[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2b_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2b_Dec</Label>
+    <String>「ブレイン・トラスト」との外交的対決の試みはあまりうまくいかなかった。 我々の「交渉人」の一人が 彼らの実験装置の スイッチを入れてしまい、 彼らが潜伏していた建物が 誤って 分解されてしまったのだ。
+`
+明るい面としては、 地下2階に埋められていた 行方不明の デュランティウムが 見つかった。
+
+[COLOR=UIDefaultHighlight]+5 デュランティウム[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2c_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2c_Dec</Label>
+    <String>「ブレイン・トラスト」の 一斉検挙に成功し、 研究の大部分を 押収できた。 科学者たちによれば、 それは非常に有用で、 既存の電力システムの 出力を大幅に 高められるという。 ただし、 横領した デュランティウムは 売り払われてしまったようだ。
+
+[COLOR=UIDefaultHighlight]全コロニーの 基本生産量+3%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2d_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2d_Dec</Label>
+    <String>「ブレイン・トラスト」の メンバー数人を 逮捕できた。 残念ながら、 大半は行方不明の デュランティウムと共に 逃亡した。
+
+研究の一部は押収できた。 だが残りのメンバーを 尋問できなければ、 彼らのプロジェクトを 完成させることはできない。
+
+
+[COLOR=UIDefaultHighlight]全コロニーの 研究+1%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2e_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2e_Dec</Label>
+    <String>「ブレイン・トラスト」本部への強襲は成功した。 行方不明の デュランティウムも 見つかり、 「創造的な」面談の末、 各メンバーが話す能力を 失う前に有用な情報を 引き出すことができた。
+
+研究者たちはその成果に 大いに興奮しており、 すでに 新型デュランティウム 遮蔽技術を 実装する方法をいくつも 見つけている。
+
+[COLOR=UIDefaultHighlight]全コロニーの 研究+5%、+10 悪意、 +5 デュランティウム[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2f_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust2f_Dec</Label>
+    <String>残念ながら、 「ブレイン・トラスト」本部への強襲は予想どおりには進まなかった。 彼らが取り組んでいた 実験装置の一つが起動し、 奇妙な衝撃波が建物とその 周辺を 分解してしまったのだ。 我が兵士と 「ブレイン・トラスト」の メンバー全員が即死した。
+
+幸い、 行方不明の デュランティウムは 見つかった。
+
+[COLOR=UIDefaultHighlight]+5 デュランティウム、 +5 悪意[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Name</Label>
+    <String>危機:ブレイン・トラスト(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Dec</Label>
+    <String>「ブレイン・トラスト」と 名乗るグループは、 リモートで協力を 続けていたようだ。 彼らは我々の解散工作を 個人的な攻撃と受け取り、 積極的に 敵対するようになった。
+
+情報部は、 彼らが何らかの兵器に 取り組んでいるのではないかと見ている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice1Dec</Label>
+    <String>事態が手に 負えなくなる前に、 最高の交渉人を送り込んで 沈静化させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 外交判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice2Dec</Label>
+    <String>彼らの通信を監視する。 何に取り組んでいるのか 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice3Dec</Label>
+    <String>直ちに全員逮捕し、 手段を問わず 兵器プロジェクトについて 可能な限り聞き出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3a_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3a_Dec</Label>
+    <String>交渉人たちは、 違反したかもしれない 諜報関連法の免責を 提示し、 「ブレイン・トラスト」に 研究成果を 明かすよう説得した。
+
+さらに驚いたことに、 彼らはより頑丈な船体を 作れる新型の デュランティウム遮蔽を 提供してくれた。
+
+[COLOR=UIDefaultHighlight]全艦船の耐久値+20% [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3b_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3b_Dec</Label>
+    <String>交渉人たちは 「ブレイン・トラスト」に 研究成果を 一切引き 渡させることができなかった。
+
+残念ながら、 グループは接触を試みた 直後に姿を 消してしまった。 彼らが何をしていたのかは 見当もつかない。 敵の手に渡らないことを 祈るしかない。
+
+[COLOR=UIDefaultHighlight]+10 慈悲[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3c_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3c_Dec</Label>
+    <String>「ブレイン・トラスト」の 監視は非常に 実りあるものとなった。 横領された デュランティウムの一部の 在処を 突き止められただけでなく、 彼らがより強力な マスドライバー技術に 使うつもりの 新型デュランティウム 遮蔽を開発していたことも 判明した。
+
+[COLOR=UIDefaultHighlight]全艦船の マスドライバーダメージ+1、+3 デュランティウム[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3d_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3d_Dec</Label>
+    <String>「ブレイン・トラスト」の 監視は実を結ばなかった。 彼らは我々の ネットワークから完全に 姿を消してしまった。 残念ながら、 彼らが何をしていたのかは 見当もつかない。 敵の手に渡らないことを 祈るしかない。
+
+唯一の良い知らせは、 彼らが逃亡する前に物資の 隠し場所を 突き止められたことだ。
+
+[COLOR=UIDefaultHighlight]+2 デュランティウム、 +500 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3e_Name</Label>
+    <String>危機:ブレイン・トラスト - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3e_Dec</Label>
+    <String>軍は「ブレイン・トラスト」が逃亡する前に全員を一斉検挙することに成功した。
+
+あまり友好的とは 言えない尋問の末、 彼らが新型の デュランティウム遮蔽を 最高値の入札者に 売るつもりだったことが 判明した。
+
+[COLOR=UIDefaultHighlight]+10 悪意、 全艦船の耐久値+5% [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3f_Name</Label>
+    <String>危機:ブレイン・トラスト - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_BrainTrust3f_Dec</Label>
+    <String>軍から「ブレイン・トラスト」の一斉検挙がうまくいかなかったとの報告を受けた。 彼らは監視から姿を 消しただけでなく、 我々のネットワークに 悪質なウイルスを 感染させ、 進行中の 研究プロジェクトを 大混乱に陥れている。
+
+残念ながら、 彼らが 何をしていたのかはいまだに見当もつかない。 敵の手に渡らないことを 祈るしかない。
+
+[COLOR=UIDefaultHighlight]10ターンの間、 研究-25%[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

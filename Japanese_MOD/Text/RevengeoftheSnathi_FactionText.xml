@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RevengeoftheSnathi_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>第1艦隊を率いるのは、 人類がこれまでに造った 最も強力な艦船、 T.A.S. クルセイダーだ。 計り知れない力を秘めた プリカーサーの アーティファクトを 動力とするこの艦こそが、 地球解放の鍵となる。 第1艦隊は 大規模ではないが、 恐るべき力を持っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Name</Label>
+    <String>スナティ・リベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_ShortName</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_LeaderName</Label>
+    <String>ロード・スナーキー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Dec</Label>
+    <String>邪悪な種族の中でもっとも 邪悪な一派、 スナティ・リベンジは、 過去千年にわたり プリカーサーによって 遠い惑星に 幽閉されていた。 ついに自由の 身となった今、 彼らは銀河に邪悪の真の 姿を教えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_LeaderDec</Label>
+    <String>スナティのリーダー、 ロード・スナーキーは、 その牙と 同じくらい鋭い頭脳の 持ち主として 知られている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_HomeworldName</Label>
+    <String>スナティ・プライム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_Callsign</Label>
+    <String>S.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupTitle</Label>
+    <String>スナティの復讐!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupDescription</Label>
+    <String>偉大なるプリカーサー 戦争の末期に、 我々は創造された。 壮麗なる創造主 ドレッドロードは、 純粋な憎しみから我々を 作り上げ、 究極の生物兵器とした。 我々スナティは 単なるウイルスや 毒素ではない。 銀河から劣等種族を 一掃するために 生み出されたのだ。
+
+だが、 我々が真の力を 授かる前に、 我らが神々は姿を消した。 アルノーランの 悪魔どもは、 我々を銀河の果ての 監獄惑星へと追放した。 我々の周囲には、 創造主たちが滅ぼした 世界の残骸が 広がっている。 巨大なロボット艦が、 我々が二度と 監獄から出られないよう 見張っている。
+
+何千年もの間、 我々は看守の目を逃れ、 憎むべく生み出された 者たちを探し出す機会を 待ち続けてきた。 復讐の時を 待ち続けてきたのだ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi_DLC_SNATHI_StartupTraitsDescription</Label>
+    <String>我々にあるのは、 憎しみと、 何であろうと武器に 変える意志だけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Name</Label>
+    <String>アルノラン・ウォーデンズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_ShortName</Label>
+    <String>ウォーデンズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_LeaderName</Label>
+    <String>アー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_Callsign</Label>
+    <String>ウォーデン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_SNATHI_WARDENS_StartupTraitsDescription</Label>
+    <String>スナティを 監獄惑星から 逃がさないために、 アルノールが残していった 巨大なロボット艦。</String>
+  </StringTable>
+ 
+</StringTableList>

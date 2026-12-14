@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- APMission1_AltarianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>APMission1_AltarianTechTree_Name</Label>
+    <String>APMission1 アルタリアン・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianIndustrialSpecialization3_ShortDec</Label>
+    <String>製造と研究の建物を 安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianXeonMysticism_Name</Label>
+    <String>異星神秘主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianXeonMysticism_ShortDec</Label>
+    <String>ソーシャル・マトリックスを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorHistory1_Name</Label>
+    <String>アルノールの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorHistory1_ShortDec</Label>
+    <String>研究と影響力を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorHistory2_Name</Label>
+    <String>ドレッドロードの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorHistory2_ShortDec</Label>
+    <String>軍事生産と軍務を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianDarkEnergeyReseach_Name</Label>
+    <String>ダークエネルギー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianDarkEnergeyReseach_ShortDec</Label>
+    <String>ダークエネルギー研究所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianParadiseWorlds_Name</Label>
+    <String>楽園の惑星</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianParadiseWorlds_ShortDec</Label>
+    <String>究極の テラフォーミングプラントを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianInherentMagic_Name</Label>
+    <String>生来の才能</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianInherentMagic_ShortDec</Label>
+    <String>命中率を高め、 敵の照準を妨害する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianOrbitalSpecialization1_ShortDec</Label>
+    <String>宇宙港の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianLogisticalOptimization3_ShortDec</Label>
+    <String>宇宙港の減衰率を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianWeaponsSpecializationTech2_ShortDec</Label>
+    <String>全兵器システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianWeaponsSpecializationTech3_ShortDec</Label>
+    <String>全兵器システムのコストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianDefensiveMeditation_Name</Label>
+    <String>防御瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianDefensiveMeditation_ShortDec</Label>
+    <String>チャンピオンの神殿を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianCommunicationsTech_Name</Label>
+    <String>影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianStarFederationTech_ShortDec</Label>
+    <String>スター・フェデレーションの政府形態を使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianTradeFocus1_Name</Label>
+    <String>貿易関税</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianTradeFocus1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianEnjoymentTech_Name</Label>
+    <String>娯楽</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianMeditationTech_Name</Label>
+    <String>瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianMeditationTech_ShortDec</Label>
+    <String>瞑想センターを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPlanetaryRefection_Name</Label>
+    <String>惑星の休養</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPlanetaryRefection_ShortDec</Label>
+    <String>交感センターを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianSerenityTech_Name</Label>
+    <String>セレニティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianSerenityTech_ShortDec</Label>
+    <String>ドラシアン寺院を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorAntiquities_Name</Label>
+    <String>プリカーサーの古物</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_AltarianPrecursorAntiquities_ShortDec</Label>
+    <String>プリカーサーの聖遺物箱を 建設できる。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

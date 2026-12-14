@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Return_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テラン第1艦隊が故郷に 帰還した。 D.L. ブラッドリーは、 T.A.S. クルセイダーの 動力となっていた 強力なプリカーサーの アーティファクトを使い、 地球を閉じ込めていた プリカーサー・シールドを 解除した。
+
+長い幽閉の間、 地球も 手をこまねいていたわけではない。
+
+十字軍の戦いが始まった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Return_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>奇跡とも 言えるテラン 第1艦隊のこの宇宙への 帰還は、 悲劇に終わった。 T.A.S. クルセイダーの 圧倒的な 力をもってしても、 艦隊は拡大を 続けるドレンジン帝国に 踏みにじられた。
+
+今や人類に残されたのは 地球だけだ。 プリカーサー・シールドの 内側に 閉じ込められたまま、 おそらくは永遠に。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球奪還に打って 出るときが来た。
+
+命令は単純だ。 地球付近のドレンジン軍を 撃破しろ。 その宙域を確保したら、 T.A.S. クルセイダーを地球まで 運べ。 私がシールドを解除する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この宙域に 残っているほかの 種族については、 どのような 命令でしょうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の大義の正しさを 彼らに 納得させるよう 努めるべきだ。 彼らもまたドレンジンの 支配に苦しんできた。 できる限り、 協力するよう 説得してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自由のために 戦うよう彼らを説得し、 共にドレンジンに正義の 裁きを下します。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その寛容さには感心する。 君と同じ経験をした者で、 常に味方してくれたわけではない種族と進んで交渉しようとする者は多くない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>説得は試みますが、 邪魔をするなら 後悔させてやります。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>必要なことをしたまえ。 本当に重要なのは、 ドレンジンの大艦隊を 排除し、 地球を解放することだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河のくずどもの 助けなど必要ありません。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_GetToEarth_Counter3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>長い目で見れば、 彼らもドレンジンと 同じように 始末する 必要があるかもしれない。 だが今は慎重にな。 第1艦隊は万能ではない。 あらゆる戦線で 戦わねばならなくなれば、 我々は負ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CreysFlolly Note - Go get creys folly-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よし、 司令官、 いよいよだ。 地球への進路上に、 ドレンジンの コロニーがいくつも 並んでいる。 前進しながら 確保していくことを 勧める。
+
+格好の足がかりになるし、 すべて確保すれば、 このセクターの ドレンジン軍を二つに 分断できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はい。 それは大いに 役立ちますし、 補給線を断たれずに 済みます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CreysFlolly_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだ戦力が万全なうちに、 艦隊をまっすぐ地球へ 向かわせるのが最善だと 考えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- SteppingStones Note - Steping stones-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった、 司令官。 残念ながら、 クレイズ・フォリーはこの 宙域でもっとも 弱いドレンジンの コロニーだった。 奴らは10年近くも陣地を 固めている。 この先の惑星は、 どれも 前よりいっそう守りが 堅くなるだろう。
+
+新しいコロニーで、 できるだけ早く増援を 生産させるといい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 正直なところ、 ついに故郷へ 向かえるのはうれしいものです。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>進路上にあるドレンジンの コロニーの座標を、 顧問たちが送っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 ドレンジンに同じ目を 味わわせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_SteppingStones_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 ドレンジンに同じ目を 味わわせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- AltarianGreeting Note - Hello form Altarians-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ようこそ、 同胞たちよ。 あなた方の 帰還はもう望めないものと 諦めていた。 我々とドレンジンの戦いは 思わしくない。
+
+だが今、 奴らの心に恐怖が 宿っているのを感じる。 あなた方が奴らを討ちに 来たことを 知っているのだ。 力を合わせれば、 ドレンジンという 災厄にきっぱりと終止符を 打てるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>共に宇宙に平和を 取り戻そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_AltarianGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そちらの 助けなど要らない。 賢明ならば、 我々の道を空けることだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- IridiumGreeting Note - Hellow from Iridium-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう。 あなた方が故郷へ 戻ってこられたことをうれしく思う。 貴重な品を 数多く持ち帰ったとも 聞いている。
+
+お互いに 利のある取り決めを 結べないだろうか? ドレンジンとの戦争に手を 貸す用意さえあるのだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰とも 分かち 合わないものもあるが、 取引をまとめられる 余地はあるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_IridiumGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そちらのけちな駆け引きや 金儲けに 付き合っている暇はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- KrynnGreeting Note - Hello from Krynn-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>さて、 あなた方の帰還が 歓迎できないとは 言わない。 あなた方の不在の間、 ドレンジン帝国はことさら 手に負えなくなっていた。 だが、 ある圧政的な帝国を別の 帝国と取り替えることに 興味はない。
+
+当面は、 あなた方に手を 出さないことを 検討しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の目的は地球を 解放することだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_KrynnGreeting_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を脅さないほうが 身のためだ。 いじめられるのにはもううんざりしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YouTookCreysFolly Note - You took our world-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_YouTookCreysFolly_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ほう、 ほう。 我らのもっとも 弱いコロニーの一つを 奪ったようだな。 さぞ得意になっていることだろう。
+
+このまま進むなら、 貴様らのみじめな 第1艦隊は 1隻ずつ 沈められることになる。
+楽しみにしているぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_YouTookCreysFolly_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今からそちらへ向かう! 賢明なら、 今のうちにドレンジへ 逃げ帰ることだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CaptureBond Note - You captured Bond-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンはこの惑星を、 資源採掘の大部分を 担う拠点として 使っていたようです。
+
+近くのブラックホールの 向こう側に特に 豊かな領域があり、 調査すべきでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いい助言だ。 これらの資源は確実に 役立てられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_CaptureBond_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>「採掘」などしている 時間はない。 地球を取り戻したら、 この星系に戻ってくる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookGateway Note - You captured Gateway-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>肉袋どもよ、 貴様らの破滅は 近づいている。
+
+貴様らの旗艦を 見くびっていたかもしれんが、 同じ過ちは二度と犯さん。 我らの最強の艦隊が 集結しつつあり、 まもなく貴様らを 狩り立てるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>T.A.S. クルセイダーは、 貴様らが 見たこともない艦だ。 かかってこい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookGateway_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>貴様らが相手にするのは T.A.S. クルセイダーだけではない。 我々の惑星は、 毎日新たな艦隊を前線へ 送り出している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookProximaAquarii Note - You captured Proxima Aquarii, now go kill Andromedae-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 ドレンジンが地球近辺の 作戦拠点として 使っている星系を 見つけました。 奴らは プロキシマ・アンドロメダエを奪い、 部隊の 集結地点にしています。
+
+アンドロメダエを 素早く奪取し、 この宙域における敵の 指揮系統を断てば、 有利になるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事な計画だ。 ドレンジンという獣の首を 落としてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookProximaAquarii_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このセクターの ドレンジンの惑星をすべて 奪ってからでなければ、 地球には戻れない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookMars Note - You captured Mars, even now the rest of the drengin empire is perparing to hunt you down-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ちっぽけな泥玉のような 惑星を 取り戻したかもしれんが、 貴様らの故郷はまだ手の 届かぬところにある。 そして今もドレンジが 軍勢を集めている。
+
+たとえシールドを 解除しようと、 貴様らに先はない。 ドレンジン帝国の総力が 貴様らに 向かっているのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>迎え撃つ 準備はできている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookMars_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>向かっていくのは 我々のほうだ。 我々が片をつけたとき、 ドレンジン帝国は塵と 化しているだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Keyhole Note - Took mars go to key hole-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ、 司令官。 さあ、 T.A.S. クルセイダーを地球に 十分近づけてくれ。 あの忌まわしい シールドをきっぱりと 解除してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました! 向かいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_Keyhole_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まずはこのセクターに 残るドレンジンを 一掃するのが最善だと 考えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TookAndromedae Note - You took Andromedae Drengin on the run-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookAndromedae_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった、 司令官。 ドレンジンは 敗走している。 だが、 ドレンジン軍をすべて 排除するまでは、 シールドを解除するのは 危険だ。
+
+奴らを狩り出せ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_TookAndromedae_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>喜んで。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_DrenginDestroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おめでとう、 司令官! ドレンジンを打ち破った!
+
+さあ、 T.A.S. クルセイダーを地球に 十分近づけてくれ。 あの忌まわしい シールドをきっぱりと 解除してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Return_DrenginDestroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました! 向かいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

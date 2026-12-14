@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- LandRush_FlavorText.xml -->
+ 
+  <!-- Message Note - 1) Hello we are the Iconians-->
+  <FlavorTextDef>
+    <InternalName>LandRush_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奇妙な知らせです。 銀河の 反対側にある 独立研究施設が、 新しいテラフォーミング 技術の実験を 行っていました。 何らかの事故で、 施設は完全に 破壊されました。 その衝撃波は銀河中に 広がり、 それまで死の 惑星だったいくつもの 惑星を、 居住可能な惑星に 変えました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LandRush_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>偉大な頭脳を失ったのは 惜しまれる。 だが、 新たな惑星には必ず彼らの 名を刻もう。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LandRush_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな惑星はいつでも 歓迎だ。 有効に活用しよう。 [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LandRush_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者どもが死んでこの 惑星を残してくれるとは、 好都合だ。 [COLOR=WarRed](+10 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

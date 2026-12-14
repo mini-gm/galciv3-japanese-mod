@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Campaign_Name</Label>
+    <String>帰還</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_Name</Label>
+    <String>アルシア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_Dec</Label>
+    <String>ドレッドロードとの戦争の 終わりに謎の ポケット宇宙へ逃れていた テラン第1艦隊が 帰還した。 彼らは銀河を切り開いて 進み、 この10年間、 地球の救いであると同時に 牢獄でもあった プリカーサー・シールドから地球を解放することを誓っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Arcea_ShortDec</Label>
+    <String>ドレッドロードとの戦争の 終わりに謎の ポケット宇宙へ逃れていた テラン第1艦隊が 帰還した。 彼らは銀河を切り開いて 進み、 この10年間、 地球の救いであると同時に 牢獄でもあった プリカーサー・シールドから地球を解放することを誓っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Arcea_Arcea_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Arcea_Arcea_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <!-- DestoyFlagShip Note - 4) You beat the armada, and killed the drengin flag ship.-->
+  <StringTable>
+    <Label>Campaign_Arcea_DestoyFlagShip_Message</Label>
+    <String>ドレンジン大艦隊を 撃破する</String>
+  </StringTable>
+ 
+  <!-- CaptureArcea Note - 5) On taking Arcea, Advisor explains that we will have a lot of work to .-->
+  <StringTable>
+    <Label>Campaign_Arcea_CaptureArcea_Message</Label>
+    <String>アルシアを解放する</String>
+  </StringTable>
+ 
+  <!-- ColonizeHammer Note - 9a) You colonized Hammer-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeHammer_Message</Label>
+    <String>ハンマーに 再入植する(任意)</String>
+  </StringTable>
+ 
+  <!-- ColonizeFarsight Note - 9b) You colonized Farsight-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeFarsight_Message</Label>
+    <String>ファーサイトに 再入植する(任意)</String>
+  </StringTable>
+ 
+  <!-- ColonizeVega Note - 9c) You colonized Vega Prime-->
+  <StringTable>
+    <Label>Campaign_Arcea_ColonizeVega_Message</Label>
+    <String>ベガ・プライムに 再入植する(任意)</String>
+  </StringTable>
+ 
+  <!-- CrusaderLost Note - 10) Failure, T.A.S. Crusader Lost-->
+  <StringTable>
+    <Label>Campaign_Arcea_CrusaderLost_Message</Label>
+    <String>T.A.S. クルセイダーを守る</String>
+  </StringTable>
+ 
+  <!-- WipeOutDrengin Note - 11) Victory, Wipe the Drengin off the map-->
+  <StringTable>
+    <Label>Campaign_Arcea_WipeOutDrengin_Message</Label>
+    <String>アルシア・セクターを 確保する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_Name</Label>
+    <String>コンティンジェンシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 いずれにせよ、 彼らと決着をつけるときが 来た。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Contingency_ShortDec</Label>
+    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 いずれにせよ、 彼らと決着をつけるときが 来た。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Contingency_Contingency_FACTION_THALAN_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+ 
+  <!-- DealWithTheThalan Note - Take care of the Thalan-->
+  <StringTable>
+    <Label>Campaign_Contingency_DealWithTheThalan_Message</Label>
+    <String>セイラン・コンティンジェンシーに対処する</String>
+  </StringTable>
+ 
+  <!-- WipeOutDrengin Note - Victory, Wipe the Drengin off the map-->
+  <StringTable>
+    <Label>Campaign_Contingency_WipeOutDrengin_Message</Label>
+    <String>タリス・セクターから ドレンジンを一掃する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_Name</Label>
+    <String>帰還</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_Dec</Label>
+    <String>テラン第1艦隊は帰還し、 ドレンジン帝国の中心部を 突き抜けて地球を 目指す最後の進撃を 開始した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_ShortDec</Label>
+    <String>テラン第1艦隊は帰還し、 ドレンジン帝国の中心部を 突き抜けて地球を 目指す最後の進撃を 開始した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_ALTARIAN_Name</Label>
+    <String>アルタリアン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_IRIDIUM_Name</Label>
+    <String>イリジウム・コーポレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_KRYNN_Name</Label>
+    <String>クリン・シンジケート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign_Return_Return_FACTION_YOR_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_TakeBackMars_Message</Label>
+    <String>太陽系を解放する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_GetToEarth_Message</Label>
+    <String>プリカーサー・シールドを 解除する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_CrusaderLost_Message</Label>
+    <String>T.A.S. クルセイダーを守る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_DestroyArmada_Message</Label>
+    <String>ドレンジンを 撃破する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Campaign_Return_WipOutYor_Message</Label>
+    <String>ヨルを撃破する(任意)</String>
+  </StringTable>
+ 
+  <!-- CreysFlolly Note - Go get creys folly-->
+  <StringTable>
+    <Label>Campaign_Return_CreysFlolly_Message</Label>
+    <String>クレイズ・フォリーを 奪取する(任意)</String>
+  </StringTable>
+ 
+  <!-- SteppingStones Note - Steping stones-->
+  <StringTable>
+    <Label>Campaign_Return_SteppingStones_Message</Label>
+    <String>ステッピング・ストーンズを奪取する(任意)</String>
+  </StringTable>
+ 
+</StringTableList>

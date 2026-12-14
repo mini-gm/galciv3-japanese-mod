@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- WishuponaRelic_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船の一隻が、 近くの星系で恒星を 周回する驚くべき プリカーサーの遺物を 発見しました。 遺物の奇妙なエネルギーは 弱まりつつありますが、 クルーはそれが続くうちに 有効活用できると 考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 そのエネルギーをすべて 研究に割り当てよう。 [COLOR=BenevolentBlue](+30 慈悲、 25ターンの間 +100% 研究)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このエネルギーは 研究施設と製造施設に 公平に分けるのが 最善だろう。 [COLOR=PragmaticGold](+30 実用主義、 25ターンの間 +50% 製造、 +50% 研究)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>WishuponaRelic_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このエネルギーを使って、 軍事とインフラを 増強しよう。 [COLOR=WarRed](+30 悪意、 25ターンの間 +100% 製造)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

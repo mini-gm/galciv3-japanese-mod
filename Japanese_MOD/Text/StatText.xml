@@ -1,0 +1,1944 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+
+	<StringTable>
+		<Label>STATNAME_FactionPower</Label>
+		<String>[ICON=Stat_Faction_Power_Icon] 勢力のパワー</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_EconomicPower</Label>
+		<String>[ICON=Stat_Economic_Power_Icon] 経済力</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_MilitaryPower</Label>
+		<String>[ICON=Stat_Military_Power_Icon] 軍事力</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_TechPower</Label>
+		<String>[ICON=Stat_Research_Icon] テクノロジーパワー</String>
+	</StringTable>
+	
+	<StringTable>
+    <Label>STATNAME_PlanetClass</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 惑星クラス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UsablePlanetClass</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 惑星クラス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsHomeworld</Label>
+    <String>[ICON=Stat_Temp_Icon] 母星</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsCapital</Label>
+    <String>[ICON=CivilizationCapital_Stat_Icon] 首都</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Credits</Label>
+    <String>[ICON=Stat_Credits_Icon] 国庫</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Approval</Label>
+    <String>[ICON=ApprovalStatIcon] 支持率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Approval</Label>
+    <String>支持率を上げるには、 士気を高める施設を 建設しましょう。 支持率が高いと、 影響力、 成長、 抵抗力が上がります。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_GoodsAndServices</Label>
+    <String>[ICON=Stat_Morale_Icon] 士気</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_FundedProduction</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 生産能力</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATDESCRIPTION_FundedProduction</Label>
+    <String>資金を最大限に 投入したときに 得られる最大の生産。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_FundedResearch</Label>
+    <String>[ICON=Stat_Research_Icon] 研究能力</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATDESCRIPTION_FundedResearch</Label>
+    <String>資金を最大限に 投入したときに 得られる最大の生産。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Military</Label>
+    <String>[ICON=MilitaryManufacturingStatIcon] 艦船建造</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Research</Label>
+    <String>[ICON=Stat_Research_Icon] 研究</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Research</Label>
+    <String>研究とは、 いろんなことをもっと 知って、 賢くなったりするための 方法です。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 慈悲</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 実用主義</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CultureMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 悪意</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditsPerTurn</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 週間純収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GrossCreditsPerTurn</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 週間総収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InfluencePerTurn</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 影響力の増大</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 慈悲の文化の生産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 実用的イデオロギーの生産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CulturePerTurnMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 無慈悲な文化の生産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ProductionPoints</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 原料生産量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_ProductionPoints</Label>
+    <String>コロニーの原料生産量は、 製造・研究・財産の 原動力として使われます。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_PreviousTurnProductionPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 前のターンの生産ポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ColonyGrossIncome</Label>
+    <String>[ICON=Stat_Credits_Icon] 総収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Influence</Label>
+    <String>[ICON=Stat_Influence_Icon] 影響力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InfluenceTally</Label>
+    <String>[ICON=Stat_Influence_Icon] 影響力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Growth</Label>
+    <String>[ICON=Stat_Growth_Icon] 成長</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Tourism</Label>
+    <String>[ICON=Stat_Tourism_Income_Icon] 観光収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Tourism</Label>
+    <String>観光名所を建設すると、 所有するパーセクから 資金を集められます。 特に首都へ 通じるパーセクから多く 得られます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Food</Label>
+    <String>[ICON=Stat_Food_Icon] 食料</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Food</Label>
+    <String>農場が生産した食料は 都市で消費され、 人口の上限を 引き上げます。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_ColonyNetIncome</Label>
+    <String>[ICON=Stat_Credits_Net_Icon] 純収入</String>
+  </StringTable>
+	
+  <StringTable>
+    <Label>STATNAME_ColonySpending</Label>
+    <String>[ICON=Stat_Credits_Icon] コロニーの支出</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditSpending</Label>
+    <String>[ICON=Stat_Credits_Icon] 支出</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Population</Label>
+    <String>[ICON=Stat_Population_Icon] 人口</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PopulationCap</Label>
+    <String>[ICON=Stat_Population_Cap_Icon] 人口上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PopulationCapYor</Label>
+    <String>[ICON=Stat_Population_Cap_Icon] 合成生物人口上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GrowthYor</Label>
+    <String>[ICON=Stat_Growth_Icon] 合成生物の成長</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SyntheticLife</Label>
+    <String>合成生物</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EngineersAbility</Label>
+    <String>エンジニア</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_UnrelentingAbility</Label>
+    <String>容赦なし</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AncientAbility</Label>
+    <String>[ICON=Ancient_Icon] 古代アビリティ</String>
+  </StringTable>
+
+    <StringTable>
+    <Label>STATNAME_EntrepreneursAbility</Label>
+    <String>起業家アビリティ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PatrioticAbility</Label>
+    <String>愛国的アビリティ</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_CanColonizeExtremeWorld</Label>
+		<String>極限惑星を コロニー化できます。</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_OperationsPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] オペレーションポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PlanetaryBombardment</Label>
+    <String>[ICON=Stat_Temp_Icon] 惑星爆撃</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PlanetaryDefense</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 惑星の防衛</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_PlanetaryDefense</Label>
+    <String>惑星防衛施設は、 侵攻部隊がコロニーの 地表に到達する前に 食い止める 助けとなります。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ResistanceBonus</Label>
+    <String>[ICON=Planetary_Resistance_Icon] 抵抗力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_ResistanceBonus</Label>
+    <String>抵抗力は、 侵攻されたときに住民が 自らを守る助けとなり、 異文明の影響を 受けにくくします。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanBeSurveyed</Label>
+    <String>[ICON=Stat_Temp_Icon] 調査可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AssaultFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 突撃戦闘機の上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AssaultFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 突撃戦闘機</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InterceptorFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 迎撃戦闘機</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_InterceptorFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 迎撃戦闘機の上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EscortFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 護衛戦闘機</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EscortFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 護衛戦闘機の上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GaurdianFighters</Label>
+    <String>[ICON=Stat_Temp_Icon] 守護戦闘機</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_GaurdianFightersCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 守護戦闘機の上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeLicensesMax</Label>
+    <String>[ICON=Stat_Trade_Icon] 貿易ライセンス上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeLicensesUsed</Label>
+    <String>[ICON=Stat_Trade_Icon] 使用中の貿易ライセンス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanTourism</Label>
+    <String>[ICON=Stat_Temp_Icon] 観光可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TradeRouteIncome</Label>
+    <String>[ICON=Stat_Trade_Icon] 貿易ルート収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_RaidIncome</Label>
+    <String>[ICON=Stat_Raid_Icon] 取引襲撃収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UseLocalSliders</Label>
+    <String>[ICON=Stat_Temp_Icon] 文明生産レベルの使用</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Diplomacy</Label>
+    <String>[ICON=Stat_Temp_Icon] 外交ボーナス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyBenevolent</Label>
+    <String>[ICON=Stat_Temp_Icon] 慈悲の外交</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyNeutral</Label>
+    <String>[ICON=Stat_Temp_Icon] 実用主義外交</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyMerciless</Label>
+    <String>[ICON=Stat_Temp_Icon] 悪意の外交</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacyTradeRouteWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 貿易ルート外交</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomacySharedBordersWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 境界共有ペナルティ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ImmuneToWar</Label>
+    <String>[ICON=Stat_Temp_Icon] 戦争耐性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ImmuneToCultureFlip</Label>
+    <String>[ICON=Stat_Temp_Icon] 文化転向耐性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AngersOthersWhenWarVictimWeight</Label>
+    <String>[ICON=Stat_Temp_Icon] 戦争中の他者への怒り</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AlliesNeutralRaces</Label>
+    <String>[ICON=Stat_Temp_Icon] 母星が侵攻された怒り</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomaticTradeOfferValueMult</Label>
+    <String>[ICON=Stat_Temp_Icon] 外交貿易価値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DiplomaticTradeOfferValueMultMinors</Label>
+    <String>[ICON=Stat_Temp_Icon] 対小規模外交貿易価値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Favored</Label>
+    <String>[ICON=Stat_Temp_Icon] 好意</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UnlimitedRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 航続距離無制限</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Elerium</Label>
+    <String>[ICON=Stat_Elerium_Icon] エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Asteroid</Label>
+    <String>[ICON=Stat_Asteroid_Icon] 小惑星</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>STATNAME_Durantium</Label>
+    <String>[ICON=Stat_Durantium_Icon] デュランティウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Antimatter</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 反物質</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Promethion</Label>
+    <String>[ICON=Stat_Promethion_Icon] プロメシオン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Thulium</Label>
+    <String>[ICON=Stat_Thulium_Icon] ツリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EleriumCost</Label>
+    <String>[ICON=Stat_Elerium_Icon] エレリウムコスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumCost</Label>
+    <String>[ICON=Stat_Durantium_Icon] デュランティウムコスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterCost</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 反物質コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionCost</Label>
+    <String>[ICON=Stat_Promethion_Icon] プロメシオンコスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCost</Label>
+    <String>[ICON=Stat_Thulium_Icon] ツリウムコスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EleriumNet</Label>
+    <String>[ICON=Stat_Elerium_Icon] エレリウム正価</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumNet</Label>
+    <String>[ICON=Stat_Durantium_Icon] デュランティウム正価</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterNet</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 反物質正価</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionNet</Label>
+    <String>[ICON=Stat_Promethion_Icon] プロメシオン正価</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumNet</Label>
+    <String>[ICON=Stat_Thulium_Icon] ツリウム正価</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_AscensionPoints</Label>
+		<String>[ICON=AscensionPointsStatIcon] アセンションポイント</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_AscensionPointsPerTurn</Label>
+		<String>[ICON=AscensionPointsStatIcon] アセンションポイント(毎 ターン)</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechVictoryPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] テクノロジー勝利ポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HitPoints</Label>
+    <String>[ICON=Hitpoints_Icon] HP</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HitPointsCap</Label>
+    <String>[ICON=Hitpoints_Icon] HP</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StrategicRepair</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 戦略的修理</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ExpPoints</Label>
+    <String>[ICON=Stat_Temp_Icon] 経験値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ExpPointsCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 経験値上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TacticalRepair</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 戦術修理</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 装甲の質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldMass</Label>
+    <String>[ICON=Stat_Temp_Icon] シールド・システムの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointMass</Label>
+    <String>[ICON=Stat_Temp_Icon] ポイントディフェンスの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamMass</Label>
+    <String>[ICON=Stat_Temp_Icon] ビーム兵器の質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileMass</Label>
+    <String>[ICON=Stat_Temp_Icon] ミサイルの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticMass</Label>
+    <String>[ICON=Stat_Temp_Icon] キネティック兵器の質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeMass</Label>
+    <String>[ICON=Stat_Temp_Icon] 生命維持装置の質量</String>
+  </StringTable>
+	
+	<StringTable>
+    <Label>STATNAME_SupportMass</Label>
+    <String>[ICON=Stat_Temp_Icon] サポートモジュールの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapMass</Label>
+    <String>[ICON=Moves_Icon] ドライブの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MassCap</Label>
+    <String>[ICON=Moves_Icon] 容量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRangeMass</Label>
+    <String>[ICON=Stat_Temp_Icon] センサーの質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRange</Label>
+    <String>[ICON=Sensorrange_Icon] センサー範囲</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_SensorPower</Label>
+    <String>[ICON=Sensorrange_Icon] センサーパワー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Mass</Label>
+    <String>[ICON=Stat_Temp_Icon] 質量</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Logistics</Label>
+    <String>[ICON=ShipLogistics_Icon] 兵站</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_LogisticsCap</Label>
+    <String>[ICON=Stat_Temp_Icon] 兵站</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Administration</Label>
+    <String>[ICON=Stat_Admin_Icon] 行政官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Administration</Label>
+    <String>行政官</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Moves</Label>
+    <String>[ICON=Moves_Icon] 移動力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCap</Label>
+    <String>[ICON=Moves_Icon] 移動力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TacticalSpeed</Label>
+    <String>[ICON=TacticalSpeed_Icon] 戦術速度</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Acceleration</Label>
+    <String>[ICON=Stat_Temp_Icon] アクセラレーション</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DefenseRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 防衛範囲</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Level</Label>
+    <String>施設レベル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AdjacencyOnlyLevel</Label>
+    <String>隣接レベル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Crew</Label>
+    <String>[ICON=Stat_Temp_Icon] クルー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CreditValue</Label>
+    <String>[ICON=Stat_Credits_Icon] 価値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] シールドの製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] ポイントディフェンスの 製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] ビーム兵器の製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] ミサイルの製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] キネティック兵器の 製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 生命維持装置の製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] ドライブ・システムの 製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SensorRangeManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] センサーの製造コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Maintenance</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 維持費</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Maintenance</Label>
+    <String>テクノロジーツリーでさまざまな維持費ボーナスを研究すると、 この経費を下げられます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipMaintenance</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 艦船維持費</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StarbaseMaintenance</Label>
+    <String>[ICON=Stat_Starbase_Maintenance_Icon] 宇宙基地維持費</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SalvageRatio</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] サルベージ率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 建設コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MaxManufacturing</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 全製造</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Manufacturing</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 社会生産</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_ManufacturingOverflow</Label>
+        <String>[ICON=Stat_Manufacturing_Icon] 貯蔵品</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>STATDEC_ManufacturingOverflow</Label>
+        <String>余剰の生産力として、 [BR]次のプロジェクトの [BR]進行に使用されます。</String>
+    </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorManufacturingCost</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 装甲コスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModuleConstructionPoints</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 建設ポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModuleConstructionPointsCap</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 建設ポイントの上限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanDetectCloak</Label>
+    <String>[ICON=Stat_Temp_Icon] クローク検出</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanCloak</Label>
+    <String>[ICON=Stat_Temp_Icon] クローキング</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSurvey</Label>
+    <String>[ICON=Stat_Temp_Icon] アノマリー調査</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonize</Label>
+    <String>[ICON=Stat_Temp_Icon] 惑星のコロニー化</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanConstruct</Label>
+    <String>[ICON=Stat_Temp_Icon] 宇宙基地と造船所の建造</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanCreateTradeRoute</Label>
+    <String>[ICON=Stat_Trade_Icon] 貿易ルート作成</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanInvade</Label>
+    <String>[ICON=Stat_Temp_Icon] 惑星侵攻</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSalvage</Label>
+    <String>[ICON=Stat_Temp_Icon] 艦船のサルベージ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanGenocidePlanet</Label>
+    <String>[ICON=Stat_Temp_Icon] 惑星ジェノサイド可能</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_IsImmuneToNebula</Label>
+    <String>[ICON=Stat_Temp_Icon] 星雲の影響を受けない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRange</Label>
+    <String>[ICON=Shiprange_Icon] 航続距離</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Accuracy</Label>
+    <String>[ICON=Stat_Temp_Icon] 命中率</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Jamming</Label>
+    <String>[ICON=Intuitive_Icon] 回避</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamWeapon</Label>
+    <String>[ICON=BeamAttackIcon] ビーム兵器</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticWeapon</Label>
+    <String>[ICON=KineticAttackIcon] キネティック兵器</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileWeapon</Label>
+    <String>[ICON=MissileAttackIcon] ミサイル兵器</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShieldDamageWeapon</Label>
+    <String>[ICON=ShieldDamageIcon] シールドダメージ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArmorDamageWeapon</Label>
+    <String>[ICON=ArmorDamageIcon] 装甲ダメージ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointDamageWeapon</Label>
+    <String>[ICON=PointDamageIcon] ポイントダメージ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamRange</Label>
+    <String>[ICON=BeamRangeIcon] ビームの射程</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamCooldown</Label>
+    <String>[ICON=BeamCooldownIcon] ビームのクールダウン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticRange</Label>
+    <String>[ICON=KineticRangeIcon] キネティックの射程</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileRange</Label>
+    <String>[ICON=MissileRangeIcon] ミサイルの射程</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileCooldown</Label>
+    <String>[ICON=MissileCooldownIcon] ミサイルのクールダウン</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_BeamAccuracy</Label>
+		<String>[ICON=BeamAccuracyIcon] ビームの精度</String>
+	</StringTable>
+	
+  <StringTable>
+    <Label>STATNAME_KineticAccuracy</Label>
+    <String>[ICON=KineticAccuracyIcon] キネティックの精度</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileAccuracy</Label>
+    <String>[ICON=MissileAccuracyIcon] ミサイルの精度</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_BeamAttack</Label>
+    <String>[ICON=BeamAttackIcon] ビーム攻撃</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_KineticAttack</Label>
+    <String>[ICON=KineticAttackIcon] キネティック攻撃</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MissileAttack</Label>
+    <String>[ICON=MissileAttackIcon] ミサイル攻撃</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnoreShield</Label>
+    <String>[ICON=ShieldDamageIcon] シールドを無視</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnoreArmor</Label>
+    <String>[ICON=ArmorDamageIcon] 装甲を無視</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_IgnorePoint</Label>
+    <String>[ICON=PointDamageIcon] ポイントを無視</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_ShieldStrength</Label>
+    <String>[ICON=ShieldStrengthIcon] シールド強度</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_ArmorRating</Label>
+    <String>[ICON=ArmorRateingIcon] 装甲値</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_PointDefense</Label>
+    <String>[ICON=PointDefenseIcon] ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Threat</Label>
+    <String>[ICON=ThreatStatIcon] 脅威</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Fortitude</Label>
+    <String>[ICON=FortitudeStatIcon] 堅忍不抜</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Value</Label>
+    <String>[ICON=ValueStatIcon] 価値</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_StarbaseRange</Label>
+    <String>[ICON=Stat_Temp_Icon] 宇宙基地の範囲</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_MoveCost</Label>
+    <String>[ICON=Stat_Temp_Icon] 移動コスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Mining</Label>
+    <String>[ICON=Stat_Temp_Icon] 採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_Soldiering</Label>
+    <String>[ICON=Stat_Temp_Icon] 軍務</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_TradeRouteValueRaw</Label>
+    <String>[ICON=Stat_Temp_Icon] 貿易ルートの価値</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_TradeRouteValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 貿易ルートの価値</String>
+  </StringTable>
+  <StringTable>
+    <Label>STATNAME_RaidBonus</Label>
+    <String>[ICON=Stat_Temp_Icon] 襲撃ボーナス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_RaidValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 襲撃価値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_IsInitiator</Label>
+    <String>[ICON=Stat_Temp_Icon] 創始者</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ModifierValue</Label>
+    <String>[ICON=Stat_Temp_Icon] 修正値</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticCooldown</Label>
+    <String>[ICON=KineticCooldownIcon] キネティックの クールダウン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Productive</Label>
+    <String>[ICON=Stat_Productive_Icon] 生産性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Brutal</Label>
+    <String>[ICON=Stat_Brutal_Icon] 残忍</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Influential</Label>
+    <String>[ICON=Stat_Influential_Icon] 有力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Organized</Label>
+    <String>[ICON=Stat_Organized_Icon] 組織化</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Resilient</Label>
+    <String>[ICON=Stat_Resilient_Icon] 回復力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Tough</Label>
+    <String>[ICON=Stat_Tough_Icon] タフ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Trader</Label>
+    <String>[ICON=Stat_Trader_Icon] トレーダー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Adventure</Label>
+    <String>[ICON=Stat_Adventure_Icon] アドベンチャー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Fast</Label>
+    <String>[ICON=Stat_Fast_Icon] 高速</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Wealth</Label>
+    <String>[ICON=Stat_Wealth_Icon] 財産</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATNAME_Courageous</Label>
+    <String>[ICON=Stat_Courageous_Icon] 勇敢</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Clever</Label>
+    <String>[ICON=Stat_Clever_Icon] 聡明</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Lease</Label>
+    <String>[ICON=Stat_Lease_Icon] リース</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_United_Planets_Tax</Label>
+    <String>[ICON=Stat_United_Planets_Tax_Icon] 惑星連合税</String>
+  </StringTable>
+
+	<StringTable>
+		<Label>STATNAME_SponsorDecay</Label>
+		<String>[ICON=Stat_Temp_Icon] 造船所の減衰率</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Faction</Label>
+		<String>派閥</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Planet</Label>
+		<String>惑星</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Colony</Label>
+		<String>コロニー船</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Starbase</Label>
+		<String>宇宙基地</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Shipyard</Label>
+		<String>造船所</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Ship</Label>
+		<String>艦船</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Fleet</Label>
+		<String>艦隊</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_AllShipsInFleet</Label>
+		<String>艦隊の全艦船</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Improvement</Label>
+		<String>施設</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_Tile</Label>
+		<String>タイル</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_StrategicResource</Label>
+		<String>戦略資源</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_StarbaseModule</Label>
+		<String>宇宙基地モジュール</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_TradeRoute</Label>
+		<String>貿易ルート</String>
+	</StringTable>
+	
+	<StringTable>
+		<Label>MODIFIERTARGETNAME_TradeRoutePath</Label>
+		<String>貿易ルートの経路</String>
+	</StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DroneCount</Label>
+    <String>ドローンの数</String>
+  </StringTable>
+	
+	  <StringTable>
+    <Label>STATNAME_RebellionPointsMax</Label>
+    <String>反乱ポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_BeamDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] ビームダメージ耐性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MissileDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] ミサイルダメージ耐性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_KineticDamageReduction</Label>
+    <String>[ICON=Stat_Temp_Icon] キネティックダメージ耐性</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_IsImmuneToPirates</Label>
+    <String>[ICON=Stat_Temp_Icon] 海賊の攻撃を受けない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanRespawnOnTradeRouteDeath</Label>
+    <String>[ICON=Stat_Temp_Icon] ルートが 切断されたとき復活</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonizeDeadWorld</Label>
+    <String>[ICON=Stat_Temp_Icon] 死の惑星をコロニー化可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MovesCapOverride</Label>
+    <String>[ICON=Stat_Temp_Icon] 艦隊と移動力を共有</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ShipRangeOverride</Label>
+    <String>[ICON=Stat_Temp_Icon] 艦隊と航続距離を共有</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanColonizeAquaticWorld</Label>
+    <String>[ICON=Stat_Temp_Icon] 海洋型惑星を コロニー化可能</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_ExpValue</Label>
+        <String>[ICON=Stat_Temp_Icon] XP値</String>
+    </StringTable>
+
+	<!--Invasion Immunity-->
+
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion1</Label>
+		<String>[ICON=Military_Priority_Icon] 情報戦の影響を受けない</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion2</Label>
+		<String>[ICON=Military_Priority_Icon] 生物兵器耐性</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion3</Label>
+		<String>[ICON=Military_Priority_Icon] 砲撃耐性</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion4</Label>
+		<String>[ICON=Military_Priority_Icon] 潮汐破壊の影響を受けない</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>STATNAME_IsImmuneToInvasion5</Label>
+		<String>[ICON=Military_Priority_Icon] コア爆発に対する耐性</String>
+	</StringTable>
+
+  <!-- Scavengers Ability -->
+  <StringTable>
+    <Label>STATNAME_ScavengersAbility</Label>
+    <String>[ICON=Ancient_Icon] スカベンジャーアビリティ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ScavengersChance</Label>
+    <String>[ICON=Ancient_Icon] スカベンジャーチャンス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Coercion</Label>
+    <String>弾圧</String>
+  </StringTable>
+
+  <!--Crusade stats-->
+
+  <StringTable>
+    <Label>STATNAME_ResistanceToPlanetCapture</Label>
+    <String>占領耐性</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CitizenRate</Label>
+    <String>市民生成率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TrainingRate</Label>
+    <String>市民訓練率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PointsPerAgent</Label>
+    <String>[ICON=Stat_Legion_Icon] 諜報ポイント</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SecurityLevel</Label>
+    <String>[ICON=Stat_Legion_Icon] セキュリティ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_SecurityLevel</Label>
+    <String>防諜諜報員は、 我々の技術を 盗もうとする国内外の 脅威から我々を守ることに 専念する。 統治画面でリーダーを 一時的に割り当てて警戒を 強化することもできる。
+
+      防諜により多くの市民を 割り当てると、 他国の 諜報員による技術窃盗を 遅らせたり 防いだりできる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_LegionsAvailable</Label>
+    <String>[ICON=Stat_Legion_Icon] 軍隊</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_LegionsAvailable</Label>
+    <String>軍隊</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_StartingSoldierAmount</Label>
+    <String>[ICON=Stat_Legion_Icon] 開始時の兵士</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Resource_Commanders</Label>
+    <String>[ICON=Stat_Commander_Icon] 司令官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Resource_Agents</Label>
+    <String>[ICON=Stat_Agent_Icon] 諜報員</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_Population</Label>
+    <String>毎ターンの人口の増加量。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_ColonyNetIncome</Label>
+    <String>コロニーが 毎ターンもたらす銀河 クレジットの額。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_ShipRangeUnderride</Label>
+    <String>所属艦隊の航続距離と 一致します。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_MovesCapUnderride</Label>
+    <String>所属艦隊の速度と 一致します。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_TriggerAndNoShipBattle</Label>
+    <String>攻撃時、 戦闘の代わりに何らかの 効果を発動する。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDESCRIPTION_Administration</Label>
+    <String>建設船、 コロニー船、 調査船の建造には行政官が 必要。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AirSuperiority</Label>
+    <String>[ICON=Stat_Legion_Icon] 制空権</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Garrisons</Label>
+    <String>[ICON=Stat_Defending_Legion_Icon] 駐屯地</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_Garrisions</Label>
+    <String>侵攻から防衛します。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATDEC_LegionsAvailable</Label>
+    <String>惑星への侵攻、 または将軍と共に 自国惑星の防衛に 使用できる軍団</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_Food_Cost</Label>
+    <String>[ICON=Stat_Food_Icon] 食料の支出</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Food</Label>
+    <String>食料</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_EleriumIncome</Label>
+    <String>[ICON=Stat_Elerium_Icon] エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_DurantiumIncome</Label>
+    <String>[ICON=Stat_Durantium_Icon] デュランティウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AntimatterIncome</Label>
+    <String>[ICON=Stat_Antimatter_Icon] 反物質</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PromethionIncome</Label>
+    <String>[ICON=Stat_Promethion_Icon] プロメシオン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumIncome</Label>
+    <String>[ICON=Stat_Thulium_Icon] ツリウム</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>STATNAME_UltraSpice</Label>
+    <String>[ICON=Icon_Res_UltraSpice] アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UltraSpiceCost</Label>
+    <String>[ICON=Icon_Res_UltraSpice] アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_UltraSpiceIncome</Label>
+    <String>[ICON=Icon_Res_UltraSpice] アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpice</Label>
+    <String>アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpiceCost</Label>
+    <String>アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_UltraSpiceIncome</Label>
+    <String>アルノール・スパイス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollen</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollenCost</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_EpimetheusPollenIncome</Label>
+    <String>[ICON=Icon_Res_EpimetheusPollen] エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollen</Label>
+    <String>エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollenCost</Label>
+    <String>エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_EpimetheusPollenIncome</Label>
+    <String>エピメテウス花粉</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOre</Label>
+    <String>[ICON=Icon_Res_HeliosOre] ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOreCost</Label>
+    <String>[ICON=Icon_Res_HeliosOre] ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HeliosOreIncome</Label>
+    <String>[ICON=Icon_Res_HeliosOre] ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOre</Label>
+    <String>ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOreCost</Label>
+    <String>ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HeliosOreIncome</Label>
+    <String>ヘリオス鉱石</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalyst</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalystCost</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ThuliumCatalystIncome</Label>
+    <String>[ICON=Icon_Res_ThuliumCatalyst] ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalyst</Label>
+    <String>ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalystCost</Label>
+    <String>ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ThuliumCatalystIncome</Label>
+    <String>ツリウム触媒</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHive</Label>
+    <String>[ICON=Icon_Res_TechapodHive] テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHiveCost</Label>
+    <String>[ICON=Icon_Res_TechapodHive] テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TechapodHiveIncome</Label>
+    <String>[ICON=Icon_Res_TechapodHive] テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHive</Label>
+    <String>テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHiveCost</Label>
+    <String>テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_TechapodHiveIncome</Label>
+    <String>テッカポッド・ハイヴ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusViriles</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusVirilesCost</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_ArtocarpusVirilesIncome</Label>
+    <String>[ICON=Icon_Res_ArtocarpusViriles] アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusViriles</Label>
+    <String>アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusVirilesCost</Label>
+    <String>アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_ArtocarpusVirilesIncome</Label>
+    <String>アルトカルプス・ヴィリルス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDeposit</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDepositCost</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_MonsatiumDepositIncome</Label>
+    <String>[ICON=Icon_Res_MonsatiumDeposit] モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDeposit</Label>
+    <String>モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDepositCost</Label>
+    <String>モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_MonsatiumDepositIncome</Label>
+    <String>モンサチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedElerium</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedEleriumCost</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CrystallizedEleriumIncome</Label>
+    <String>[ICON=Icon_Res_CrystallizedElerium] 結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedElerium</Label>
+    <String>結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedEleriumCost</Label>
+    <String>結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_CrystallizedEleriumIncome</Label>
+    <String>結晶化エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDeposit</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDepositCost</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_XanthiumDepositIncome</Label>
+    <String>[ICON=Icon_Res_XanthiumDeposit] キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDeposit</Label>
+    <String>キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDepositCost</Label>
+    <String>キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_XanthiumDepositIncome</Label>
+    <String>キサンチウム鉱床</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretum</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretumCost</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_AurorusArboretumIncome</Label>
+    <String>[ICON=Icon_Res_AurorusArboretum] オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretum</Label>
+    <String>オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretumCost</Label>
+    <String>オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_AurorusArboretumIncome</Label>
+    <String>オーロラス樹木園</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStone</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStoneCost</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrometheusStoneIncome</Label>
+    <String>[ICON=Icon_Res_PrometheusStone] プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStone</Label>
+    <String>プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStoneCost</Label>
+    <String>プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrometheusStoneIncome</Label>
+    <String>プロメテウス・ストーン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicates</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicatesCost</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HyperSilicatesIncome</Label>
+    <String>[ICON=Icon_Res_HyperSilicates] ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicates</Label>
+    <String>ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicatesCost</Label>
+    <String>ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HyperSilicatesIncome</Label>
+    <String>ハイパーシリケート</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanites</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanitesCost</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_PrecursorNanitesIncome</Label>
+    <String>[ICON=Icon_Res_PrecursorNanites] プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanites</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanitesCost</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_PrecursorNanitesIncome</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystals</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystalsCost</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_HarmonyCrystalsIncome</Label>
+    <String>[ICON=Icon_Res_HarmonyCrystals] ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystals</Label>
+    <String>ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystalsCost</Label>
+    <String>ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_HarmonyCrystalsIncome</Label>
+    <String>ハーモニークリスタル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColony</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColonyCost</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_SnugglerColonyIncome</Label>
+    <String>[ICON=Icon_Res_SnugglerColony] スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColony</Label>
+    <String>スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColonyCost</Label>
+    <String>スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_SnugglerColonyIncome</Label>
+    <String>スナッグラーコロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Elerium</Label>
+    <String>エレリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Durantium</Label>
+    <String>デュランティウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Antimatter</Label>
+    <String>反物質</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Promethion</Label>
+    <String>プロメシオン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ICONLESS_STATNAME_Thulium</Label>
+    <String>ツリウム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_TaxationRate</Label>
+    <String>[ICON=Stat_Credits_Icon] 税金</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CommonwealthIncome</Label>
+    <String>[ICON=Stat_Credits_Icon] 連邦からの収入</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>STATDEC_CommonewalthIncome</Label>
+    <String>連邦から得る貢納収入。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSupplySocial</Label>
+    <String>[ICON=CanSupplySocial_Icon] 過剰社交生産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanSupplyMilitary</Label>
+    <String>[ICON=CanSupplyMilitary_Icon] 過剰軍事生産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATNAME_CanBuildHypergate</Label>
+    <String>[ICON=Stat_Temp_Icon] ハイパーゲート構築</String>
+  </StringTable>
+
+    <StringTable>
+        <Label>STATNAME_MoveCost_Hyperlane</Label>
+        <String>[ICON=Stat_Temp_Icon] ハイパーレーン速度</String>
+    </StringTable>
+    
+</StringTableList>

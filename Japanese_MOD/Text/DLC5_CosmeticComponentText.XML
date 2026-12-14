@@ -1,0 +1,1419 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CosmeticComponentText.XML -->
+
+ 
+  <StringTable>
+    <Label>MercModel_37_Name</Label>
+    <String>シップビルダー 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_37_Dec</Label>
+    <String>シップビルダー 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_38_Name</Label>
+    <String>シップビルダー 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_38_Dec</Label>
+    <String>シップビルダー 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_39_Name</Label>
+    <String>シップビルダー 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_39_Dec</Label>
+    <String>シップビルダー 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_40_Name</Label>
+    <String>シップビルダー 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_40_Dec</Label>
+    <String>シップビルダー 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_41_Name</Label>
+    <String>シップビルダー 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_41_Dec</Label>
+    <String>シップビルダー 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_42_Name</Label>
+    <String>シップビルダー 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_42_Dec</Label>
+    <String>シップビルダー 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_43_Name</Label>
+    <String>シップビルダー 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_43_Dec</Label>
+    <String>シップビルダー 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_44_Name</Label>
+    <String>シップビルダー 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_44_Dec</Label>
+    <String>シップビルダー 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_45_Name</Label>
+    <String>シップビルダー 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_45_Dec</Label>
+    <String>シップビルダー 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_46_Name</Label>
+    <String>シップビルダー 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_46_Dec</Label>
+    <String>シップビルダー 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_47_Name</Label>
+    <String>シップビルダー 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_47_Dec</Label>
+    <String>シップビルダー 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_48_Name</Label>
+    <String>シップビルダー 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_48_Dec</Label>
+    <String>シップビルダー 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_49_Name</Label>
+    <String>シップビルダー 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_49_Dec</Label>
+    <String>シップビルダー 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_50_Name</Label>
+    <String>シップビルダー 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_50_Dec</Label>
+    <String>シップビルダー 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_51_Name</Label>
+    <String>シップビルダー 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_51_Dec</Label>
+    <String>シップビルダー 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_53_Name</Label>
+    <String>シップビルダー 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_53_Dec</Label>
+    <String>シップビルダー 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_54_Name</Label>
+    <String>シップビルダー 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_54_Dec</Label>
+    <String>シップビルダー 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_55_Name</Label>
+    <String>シップビルダー 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_55_Dec</Label>
+    <String>シップビルダー 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_56_Name</Label>
+    <String>シップビルダー 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_56_Dec</Label>
+    <String>シップビルダー 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_57_Name</Label>
+    <String>シップビルダー 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_57_Dec</Label>
+    <String>シップビルダー 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_58_Name</Label>
+    <String>シップビルダー 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_58_Dec</Label>
+    <String>シップビルダー 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_59_Name</Label>
+    <String>シップビルダー 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_59_Dec</Label>
+    <String>シップビルダー 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_60_Name</Label>
+    <String>シップビルダー 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_60_Dec</Label>
+    <String>シップビルダー 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_61_Name</Label>
+    <String>シップビルダー 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_61_Dec</Label>
+    <String>シップビルダー 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_62_Name</Label>
+    <String>シップビルダー 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_62_Dec</Label>
+    <String>シップビルダー 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_63_Name</Label>
+    <String>シップビルダー 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_63_Dec</Label>
+    <String>シップビルダー 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_64_Name</Label>
+    <String>シップビルダー 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_64_Dec</Label>
+    <String>シップビルダー 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_65_Name</Label>
+    <String>シップビルダー 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_65_Dec</Label>
+    <String>シップビルダー 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_66_Name</Label>
+    <String>シップビルダー 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_66_Dec</Label>
+    <String>シップビルダー 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_67_Name</Label>
+    <String>シップビルダー 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_67_Dec</Label>
+    <String>シップビルダー 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_68_Name</Label>
+    <String>シップビルダー 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_68_Dec</Label>
+    <String>シップビルダー 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_69_Name</Label>
+    <String>シップビルダー 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_69_Dec</Label>
+    <String>シップビルダー 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_70_Name</Label>
+    <String>シップビルダー 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_70_Dec</Label>
+    <String>シップビルダー 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_71_Name</Label>
+    <String>シップビルダー 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_71_Dec</Label>
+    <String>シップビルダー 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_72_Name</Label>
+    <String>シップビルダー 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_72_Dec</Label>
+    <String>シップビルダー 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_73_Name</Label>
+    <String>シップビルダー 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_73_Dec</Label>
+    <String>シップビルダー 37</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_74_Name</Label>
+    <String>シップビルダー 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_74_Dec</Label>
+    <String>シップビルダー 38</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_75_Name</Label>
+    <String>シップビルダー 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_75_Dec</Label>
+    <String>シップビルダー 39</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_76_Name</Label>
+    <String>シップビルダー 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_76_Dec</Label>
+    <String>シップビルダー 40</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_77_Name</Label>
+    <String>シップビルダー 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_77_Dec</Label>
+    <String>シップビルダー 41</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_78_Name</Label>
+    <String>シップビルダー 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_78_Dec</Label>
+    <String>シップビルダー 42</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_79_Name</Label>
+    <String>シップビルダー 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_79_Dec</Label>
+    <String>シップビルダー 43</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_80_Name</Label>
+    <String>シップビルダー 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_80_Dec</Label>
+    <String>シップビルダー 44</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_81_Name</Label>
+    <String>シップビルダー 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_81_Dec</Label>
+    <String>シップビルダー 45</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_82_Name</Label>
+    <String>シップビルダー 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_82_Dec</Label>
+    <String>シップビルダー 46</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_119_Name</Label>
+    <String>シップビルダー 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_119_Dec</Label>
+    <String>シップビルダー 47</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_120_Name</Label>
+    <String>シップビルダー 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_120_Dec</Label>
+    <String>シップビルダー 48</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_121_Name</Label>
+    <String>シップビルダー 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_121_Dec</Label>
+    <String>シップビルダー 49</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_122_Name</Label>
+    <String>シップビルダー 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_122_Dec</Label>
+    <String>シップビルダー 50</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_123_Name</Label>
+    <String>シップビルダー 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_123_Dec</Label>
+    <String>シップビルダー 51</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_124_Name</Label>
+    <String>シップビルダー 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_124_Dec</Label>
+    <String>シップビルダー 52</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_125_Name</Label>
+    <String>シップビルダー 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_125_Dec</Label>
+    <String>シップビルダー 53</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_126_Name</Label>
+    <String>シップビルダー 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_126_Dec</Label>
+    <String>シップビルダー 54</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_127_Name</Label>
+    <String>シップビルダー 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_127_Dec</Label>
+    <String>シップビルダー 55</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_128_Name</Label>
+    <String>シップビルダー 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_128_Dec</Label>
+    <String>シップビルダー 56</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_129_Name</Label>
+    <String>シップビルダー 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_129_Dec</Label>
+    <String>シップビルダー 57</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_130_Name</Label>
+    <String>シップビルダー 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_130_Dec</Label>
+    <String>シップビルダー 58</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_131_Name</Label>
+    <String>シップビルダー 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_131_Dec</Label>
+    <String>シップビルダー 59</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_132_Name</Label>
+    <String>シップビルダー 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_132_Dec</Label>
+    <String>シップビルダー 60</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_133_Name</Label>
+    <String>シップビルダー 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_133_Dec</Label>
+    <String>シップビルダー 61</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_134_Name</Label>
+    <String>シップビルダー 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_134_Dec</Label>
+    <String>シップビルダー 62</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_135_Name</Label>
+    <String>シップビルダー 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_135_Dec</Label>
+    <String>シップビルダー 63</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_136_Name</Label>
+    <String>シップビルダー 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_136_Dec</Label>
+    <String>シップビルダー 64</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_137_Name</Label>
+    <String>シップビルダー 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_137_Dec</Label>
+    <String>シップビルダー 65</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_138_Name</Label>
+    <String>シップビルダー 66</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_138_Dec</Label>
+    <String>シップビルダー 66</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_139_Name</Label>
+    <String>シップビルダー 67</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_139_Dec</Label>
+    <String>シップビルダー 67</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_140_Name</Label>
+    <String>シップビルダー 68</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_140_Dec</Label>
+    <String>シップビルダー 68</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_141_Name</Label>
+    <String>シップビルダー 70</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_141_Dec</Label>
+    <String>シップビルダー 70</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_142_Name</Label>
+    <String>シップビルダー 71</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_142_Dec</Label>
+    <String>シップビルダー 71</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_143_Name</Label>
+    <String>シップビルダー 72</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_143_Dec</Label>
+    <String>シップビルダー 72</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_144_Name</Label>
+    <String>シップビルダー 73</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_144_Dec</Label>
+    <String>シップビルダー 73</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_145_Name</Label>
+    <String>シップビルダー 74</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_145_Dec</Label>
+    <String>シップビルダー 74</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_146_Name</Label>
+    <String>シップビルダー 75</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_146_Dec</Label>
+    <String>シップビルダー 75</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_147_Name</Label>
+    <String>シップビルダー 76</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_147_Dec</Label>
+    <String>シップビルダー 76</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_148_Name</Label>
+    <String>シップビルダー 77</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_148_Dec</Label>
+    <String>シップビルダー 77</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_149_Name</Label>
+    <String>シップビルダー 78</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_149_Dec</Label>
+    <String>シップビルダー 78</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_150_Name</Label>
+    <String>シップビルダー 79</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_150_Dec</Label>
+    <String>シップビルダー 79</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_151_Name</Label>
+    <String>シップビルダー 80</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_151_Dec</Label>
+    <String>シップビルダー 80</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_152_Name</Label>
+    <String>シップビルダー 81</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_152_Dec</Label>
+    <String>シップビルダー 81</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_153_Name</Label>
+    <String>シップビルダー 82</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_153_Dec</Label>
+    <String>シップビルダー 82</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_154_Name</Label>
+    <String>シップビルダー 83</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_154_Dec</Label>
+    <String>シップビルダー 83</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_155_Name</Label>
+    <String>シップビルダー 84</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_155_Dec</Label>
+    <String>シップビルダー 84</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_156_Name</Label>
+    <String>シップビルダー 85</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_156_Dec</Label>
+    <String>シップビルダー 85</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_157_Name</Label>
+    <String>シップビルダー 86</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_157_Dec</Label>
+    <String>シップビルダー 86</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_158_Name</Label>
+    <String>シップビルダー 87</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_158_Dec</Label>
+    <String>シップビルダー 87</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_159_Name</Label>
+    <String>シップビルダー 88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_159_Dec</Label>
+    <String>シップビルダー 88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_160_Name</Label>
+    <String>シップビルダー 89</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_160_Dec</Label>
+    <String>シップビルダー 89</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_161_Name</Label>
+    <String>シップビルダー 90</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_161_Dec</Label>
+    <String>シップビルダー 90</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_162_Name</Label>
+    <String>シップビルダー 91</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_162_Dec</Label>
+    <String>シップビルダー 91</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_163_Name</Label>
+    <String>シップビルダー 92</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_163_Dec</Label>
+    <String>シップビルダー 92</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_164_Name</Label>
+    <String>シップビルダー 93</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_164_Dec</Label>
+    <String>シップビルダー 93</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_165_Name</Label>
+    <String>シップビルダー 94</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_165_Dec</Label>
+    <String>シップビルダー 94</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_166_Name</Label>
+    <String>シップビルダー 95</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_166_Dec</Label>
+    <String>シップビルダー 95</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_167_Name</Label>
+    <String>シップビルダー 96</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_167_Dec</Label>
+    <String>シップビルダー 96</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_168_Name</Label>
+    <String>シップビルダー 97</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_168_Dec</Label>
+    <String>シップビルダー 97</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_169_Name</Label>
+    <String>シップビルダー 98</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_169_Dec</Label>
+    <String>シップビルダー 98</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_170_Name</Label>
+    <String>シップビルダー 99</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_170_Dec</Label>
+    <String>シップビルダー 99</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_171_Name</Label>
+    <String>シップビルダー 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_171_Dec</Label>
+    <String>シップビルダー 100</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_172_Name</Label>
+    <String>シップビルダー 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_172_Dec</Label>
+    <String>シップビルダー 101</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_173_Name</Label>
+    <String>シップビルダー 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_173_Dec</Label>
+    <String>シップビルダー 102</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_175_Name</Label>
+    <String>シップビルダー 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_175_Dec</Label>
+    <String>シップビルダー 104</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_176_Name</Label>
+    <String>シップビルダー 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_176_Dec</Label>
+    <String>シップビルダー 105</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_177_Name</Label>
+    <String>シップビルダー 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_177_Dec</Label>
+    <String>シップビルダー 106</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_178_Name</Label>
+    <String>シップビルダー 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_178_Dec</Label>
+    <String>シップビルダー 107</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_179_Name</Label>
+    <String>シップビルダー 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_179_Dec</Label>
+    <String>シップビルダー 108</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_83_Name</Label>
+    <String>シップビルダーデカール 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_83_Dec</Label>
+    <String>シップビルダーデカール 01</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_84_Name</Label>
+    <String>シップビルダーデカール 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_84_Dec</Label>
+    <String>シップビルダーデカール 02</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_85_Name</Label>
+    <String>シップビルダーデカール 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_85_Dec</Label>
+    <String>シップビルダーデカール 03</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_86_Name</Label>
+    <String>シップビルダーデカール 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_86_Dec</Label>
+    <String>シップビルダーデカール 04</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_87_Name</Label>
+    <String>シップビルダーデカール 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_87_Dec</Label>
+    <String>シップビルダーデカール 05</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_88_Name</Label>
+    <String>シップビルダーデカール 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_88_Dec</Label>
+    <String>シップビルダーデカール 06</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_89_Name</Label>
+    <String>シップビルダーデカール 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_89_Dec</Label>
+    <String>シップビルダーデカール 07</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_90_Name</Label>
+    <String>シップビルダーデカール 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_90_Dec</Label>
+    <String>シップビルダーデカール 08</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_91_Name</Label>
+    <String>シップビルダーデカール 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_91_Dec</Label>
+    <String>シップビルダーデカール 09</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_92_Name</Label>
+    <String>シップビルダーデカール 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_92_Dec</Label>
+    <String>シップビルダーデカール 10</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_93_Name</Label>
+    <String>シップビルダーデカール 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_93_Dec</Label>
+    <String>シップビルダーデカール 11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_94_Name</Label>
+    <String>シップビルダーデカール 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_94_Dec</Label>
+    <String>シップビルダーデカール 12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_95_Name</Label>
+    <String>シップビルダーデカール 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_95_Dec</Label>
+    <String>シップビルダーデカール 13</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_96_Name</Label>
+    <String>シップビルダーデカール 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_96_Dec</Label>
+    <String>シップビルダーデカール 14</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_97_Name</Label>
+    <String>シップビルダーデカール 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_97_Dec</Label>
+    <String>シップビルダーデカール 15</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_98_Name</Label>
+    <String>シップビルダーデカール 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_98_Dec</Label>
+    <String>シップビルダーデカール 16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_99_Name</Label>
+    <String>シップビルダーデカール 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_99_Dec</Label>
+    <String>シップビルダーデカール 17</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_100_Name</Label>
+    <String>シップビルダーデカール 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_100_Dec</Label>
+    <String>シップビルダーデカール 18</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_101_Name</Label>
+    <String>シップビルダーデカール 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_101_Dec</Label>
+    <String>シップビルダーデカール 19</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_102_Name</Label>
+    <String>シップビルダーデカール 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_102_Dec</Label>
+    <String>シップビルダーデカール 20</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_103_Name</Label>
+    <String>シップビルダーデカール 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_103_Dec</Label>
+    <String>シップビルダーデカール 21</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_104_Name</Label>
+    <String>シップビルダーデカール 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_104_Dec</Label>
+    <String>シップビルダーデカール 22</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_105_Name</Label>
+    <String>シップビルダーデカール 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_105_Dec</Label>
+    <String>シップビルダーデカール 23</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_106_Name</Label>
+    <String>シップビルダーデカール 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_106_Dec</Label>
+    <String>シップビルダーデカール 24</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_107_Name</Label>
+    <String>シップビルダーデカール 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_107_Dec</Label>
+    <String>シップビルダーデカール 25</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_108_Name</Label>
+    <String>シップビルダーデカール 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_108_Dec</Label>
+    <String>シップビルダーデカール 26</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_109_Name</Label>
+    <String>シップビルダーデカール 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_109_Dec</Label>
+    <String>シップビルダーデカール 27</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_110_Name</Label>
+    <String>シップビルダーデカール 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_110_Dec</Label>
+    <String>シップビルダーデカール 28</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_111_Name</Label>
+    <String>シップビルダーデカール 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_111_Dec</Label>
+    <String>シップビルダーデカール 29</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_112_Name</Label>
+    <String>シップビルダーデカール 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_112_Dec</Label>
+    <String>シップビルダーデカール 30</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_113_Name</Label>
+    <String>シップビルダーデカール 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_113_Dec</Label>
+    <String>シップビルダーデカール 31</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_114_Name</Label>
+    <String>シップビルダーデカール 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_114_Dec</Label>
+    <String>シップビルダーデカール 32</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_115_Name</Label>
+    <String>シップビルダーデカール 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_115_Dec</Label>
+    <String>シップビルダーデカール 33</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_116_Name</Label>
+    <String>シップビルダーデカール 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_116_Dec</Label>
+    <String>シップビルダーデカール 34</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_117_Name</Label>
+    <String>シップビルダーデカール 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_117_Dec</Label>
+    <String>シップビルダーデカール 35</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_118_Name</Label>
+    <String>シップビルダーデカール 36</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MercModel_118_Dec</Label>
+    <String>シップビルダーデカール 36</String>
+  </StringTable>
+ 
+</StringTableList>

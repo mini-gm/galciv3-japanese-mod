@@ -1,0 +1,2697 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+
+<StringTable>
+    <Label>MasterIndustrialSpecialization1_Name</Label>
+    <String>労働者専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization1_ShortDec</Label>
+    <String>全労働者のレベルを上げる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization1_Dec</Label>
+    <String>未知の 新しい製造技術には、 新たな訓練と、 はるかに優れた安全装備が 必要だ。 これを実施すれば、 全労働者の有効性を 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_Name</Label>
+    <String>労働者専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_ShortDec</Label>
+    <String>全労働者のレベルを上げる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization_Dec</Label>
+    <String>未知の 新しい製造技術には、 新たな訓練と、 はるかに優れた安全装備が 必要だ。 これを実施すれば、 全労働者の有効性を 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_Name</Label>
+    <String>技術者専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_ShortDec</Label>
+    <String>全エンジニアのレベルを 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIndustrialSpecialization2_Dec</Label>
+    <String>微小重力下での計算に 抵抗のない候補者を 見つけるよう採用活動を 改めれば、 より速く、 より有能なエンジニアが 得られるはずだ。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterConstructionOptimization1_Name</Label>
+    <String>効率的な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization1_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization1_Dec</Label>
+    <String>会計士を製造センターに 入れることには 長らく抵抗してきた。 作業が危険だからであり、 誰も彼らを 好きではないからでもある。 だが、 こっそり入り込む方法を 見つけた彼らは、 確かに製造コストを 削減する方法をいくつも 見つけてくれた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterConstructionOptimization_Name</Label>
+    <String>建設の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization_ShortDec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization_Dec</Label>
+    <String>一見小さな改良でも、 大規模なプロジェクトに 適用すれば大きな効果を 生む。 そして我々はいま、 まさに非常に 大規模なプロジェクトに 取り組んでいる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterConstructionOptimization2_Name</Label>
+    <String>持続可能な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization2_ShortDec</Label>
+    <String>製造工場の維持費を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterConstructionOptimization2_Dec</Label>
+    <String>工場や製造プラントは、 処分に 費用のかかる有毒な 副産物を大量に出す。 製造工程の無駄を少しでも 減らせば、 プラントの稼働期間を 通じて幅広いコスト削減が 見込める。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterResearchOptimization1_Name</Label>
+    <String>研究の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization1_Dec</Label>
+    <String>多くの研究手法を改良し 効率化した。 研究が速くなるか、 少なくとも 官僚的な手続きに不満を 言う研究者は減るはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization_Name</Label>
+    <String>研究の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization_ShortDec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization_Dec</Label>
+    <String>研究者は物を発明するのは 得意だが、 驚くほど発明を 「仕事」として進めるのは 苦手だ。 非効率な 研究慣行がいくつも 根付いてしまっており、 ぜひとも 改善しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization2_Name</Label>
+    <String>研究コスト削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization2_ShortDec</Label>
+    <String>研究施設の製造コストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization2_Dec</Label>
+    <String>急速な拡大がもたらした 膨大な新データの処理と 分析を急ぐあまり、 ひどく無駄の 多い研究のやり方が 当たり前になっていた。 それを排除すれば、 研究の コストをかなり 下げられるはずだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterResearchOptimization3_Name</Label>
+    <String>持続可能な研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterResearchOptimization3_Dec</Label>
+    <String>研究所は 高価なおもちゃであふれており、 それらはほぼ常に 壊れかけている。 もう少し 持続可能なやり方を 考えれば、 研究所の寿命全体で 幅広いコスト削減が 見込める。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterXenoResearchSpecialization2_Name</Label>
+    <String>研究秘密会議</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearchSpecialization2_ShortDec</Label>
+    <String>研究施設の製造コストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoResearchSpecialization2_Dec</Label>
+    <String>急速な拡大がもたらした 膨大な新データの処理と 分析を急ぐあまり、 ひどく無駄の 多い研究のやり方が 当たり前になっていた。 それを排除すれば、 研究の コストをかなり 下げられるはずだ。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_Name</Label>
+    <String>研究の集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus1_Dec</Label>
+    <String>純粋研究に注力した結果、 新発見の速度を大幅に 向上させることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus_Name</Label>
+    <String>技術への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus_ShortDec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus_Dec</Label>
+    <String>新しい分野の研究に 必要な研究設備の中には、 とてつもなく高価で 特殊なものがある。 最も速く 進歩するためには、 研究の取り組みを 専門化する 必要があるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_Name</Label>
+    <String>研究生産重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_ShortDec</Label>
+    <String>研究施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus2_Dec</Label>
+    <String>研究インフラに注力した 結果、 新施設の建設コストを 削減することができた。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_Name</Label>
+    <String>研究の経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTechnologicalFocus3_Dec</Label>
+    <String>研究者の働き方を見直し、 無駄の 多い実験をいくつか 取りやめた結果、 研究施設の維持費を 大きく削減できた。</String>
+  </StringTable>
+ 
+   <StringTable>
+    <Label>MasterPlanetarySpecialization1_Name</Label>
+    <String>土壌改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization1_Dec</Label>
+    <String>農業技術は劇的に進歩し、 その結果として作物の 収穫量が 増えはじめている。 ニンジンにはまだ妙な味が 残っているが、 改善に 取り組んでいるところだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_Name</Label>
+    <String>惑星の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization_Dec</Label>
+    <String>我々はここ数年で コロニー化の技術を 大きく進歩させた。 今後は、 改良したい特定の分野を 検討し 始めることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_Name</Label>
+    <String>成長の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_ShortDec</Label>
+    <String>人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization2_Dec</Label>
+    <String>異星の環境が出生率に 及ぼす影響を 調整できるようになり、 人口の成長率は 上向きはじめている。 今は赤ん坊が 増えるだけだが、 すぐに労働者が 増えることになる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_ShortDec</Label>
+    <String>生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPlanetarySpecialization3_Dec</Label>
+    <String>我々はもはや 新世界でただ生き 延びているのではなく、 繁栄している。 栄養の摂取量と保存技術が 向上したおかげで、 労働者はより長く、 より懸命に 働けるようになり、 文明全体の生産能力が 高まった。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterFarmingFocus1_Name</Label>
+    <String>栄養の重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus1_Dec</Label>
+    <String>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus_Name</Label>
+    <String>農業への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus_Dec</Label>
+    <String>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus2_Name</Label>
+    <String>農場適応性重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus2_ShortDec</Label>
+    <String>農場のコストを削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus2_Dec</Label>
+    <String>我々はついに、 最も幅広い環境に 適応できる植物の種と 品種を突き止めた。 これらの作物に生産を 集中させれば、 どの農場でも立ち上げの コストがずっと 手頃になるはずだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterFarmingFocus3_Name</Label>
+    <String>農場管理重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus3_ShortDec</Label>
+    <String>農場の維持費を削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterFarmingFocus3_Dec</Label>
+    <String>文明じゅうの農家が、 日々それぞれ独自の農業の 課題に取り組んでいる。 文明全体で情報を 共有する仕組みを 導入すれば、 最良の手法をさらに広め、 あらゆる場所で農業の 運営コストを下げられる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterAgriculturalMastery1_Name</Label>
+    <String>熟練の農家</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery1_Dec</Label>
+    <String>食料の生産能力がさらに 一歩前進した。 それと、 ついに ニンジンから妙な味を 取り除くことができたのだが、 今では誰もがあの味を 好んでいたことがわかり、 元に戻すはめになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAgriculturalMastery_Name</Label>
+    <String>農業の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery_Dec</Label>
+    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_Name</Label>
+    <String>豊年</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_ShortDec</Label>
+    <String>農場が人口の成長を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAgriculturalMastery2_Dec</Label>
+    <String>今や食料があまりにも 過剰なため、 多くの人々はそれをすべて 食べきれるほどの大家族を 作ることを、 ほとんど挑戦のように 受け止めている。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_Name</Label>
+    <String>ハイパードライブ特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization1_Dec</Label>
+    <String>第一世代の ハイパードライブがどう 機能したか(そしてどう 機能しなかったか)を 分析し、 艦船の速度を 上げる方法をいくつも 考え出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_Name</Label>
+    <String>星間の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_ShortDec</Label>
+    <String>艦船のシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization_Dec</Label>
+    <String>艦船を暗闇の中へ 送り出し、 そのほとんどを 帰還させる経験を 多少なりとも積んだいま、 装備と航法技術を 改良する方法がいくつも 見つかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_Name</Label>
+    <String>輸送特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_ShortDec</Label>
+    <String>植民モジュールと 建設船モジュールの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization2_Dec</Label>
+    <String>大型の サポートモジュールを 宇宙で運ぶのは本質的に 無駄が多い。 大きな部品を 小型化・最適化すれば、 1隻により多くを 積めるようになり、 かつてないほど遠く、 速く航行できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Master_ShortDec</Label>
+    <String>0</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_Name</Label>
+    <String>高度再循環</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_ShortDec</Label>
+    <String>すべての艦船の航続距離を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSpecialization3_Dec</Label>
+    <String>帰還した乗組員たちの 不満と咳に耳を傾け、 艦船の 生命維持用再循環 システムを改良した。 これで 実質的な 航続距離がわずかに 伸びるはずだ。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterIonOptimization1_Name</Label>
+    <String>高出力推進装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization1_Dec</Label>
+    <String>イオンドライブの イオン捕捉技術には 途方もない量の調整が 必要で、 艦のエンジニアたちはその 自動化をようやく学び 始めたところだ。 この作業が終われば、 艦隊全体の速度がわずかに 上がるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIonOptimization_Name</Label>
+    <String>イオンの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization_Dec</Label>
+    <String>新しい イオンドライブ・システムが広く使われるのを見てきたいま、 その効率を 高める方法がいくつも 見つかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterIonOptimization2_Name</Label>
+    <String>ドライブ製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization2_Dec</Label>
+    <String>ハイパーフィールド 発生装置は、 もはやかつてのような 希少な機器ではない。 規模の経済が働き始め、 1基あたりのコストが 下がっている。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterIonOptimization3_Name</Label>
+    <String>ドライブ小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterIonOptimization3_Dec</Label>
+    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterWarpFieldFocus1_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus1_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 配置をさまざまな次元で 調整することで、 ワープドライブの速度を 上げる意外なほど安価な 方法をいくつか見つけた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus_Dec</Label>
+    <String>ワープフィールド技術は 信じられないほど複雑で、 研究者の脳を 少々溶かしてしまったことも一度や二度ではない。 だが扱いに 慣れてきたいま、 その設計を 改良する方法がいくつも 見つかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_Name</Label>
+    <String>フィールド発生装置重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus2_Dec</Label>
+    <String>積み重ねたフィールドと 多重フィールド発生装置を 使っている今、 コスト効率をほんのわずか 改善するだけでも、 大きな節約につながる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_Name</Label>
+    <String>フィールド発生装置の 小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarpFieldFocus3_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_Name</Label>
+    <String>推進装置製造の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery1_Dec</Label>
+    <String>ドライブを 建造する手軽さと 効率において、 我々に並ぶ文明は銀河に 存在しない。 それでも人間の 創意工夫は、 さらにコストを 下げる方法を見つけ出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery_Name</Label>
+    <String>ハイパーワープの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery_Dec</Label>
+    <String>我々の艦船はすでに 銀河最速であり、 エンジニアはどこへ 行っても英雄として 称えられる。 幸いなことに、 彼らはあまり外出を 好まず、 大切なエンジンにさらなる 改良を加える方法を探し 続けるほうを選ぶ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_Name</Label>
+    <String>推進装置の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHyperwarpMastery2_Dec</Label>
+    <String>我々は ハイパーフィールド 技術をほぼ完全に習得し、 最も小さな エンジンからでも 可能な限りの速度を 引き出せるようになった。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterSensorOptimization1_Name</Label>
+    <String>センサー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization1_Dec</Label>
+    <String>最新世代の ナノプロセッサーにより、 センサーが 返す膨大な情報をより速く 処理できるようになり、 センサーシステム全体の 効果が向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization_Name</Label>
+    <String>センサーの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization_Dec</Label>
+    <String>センサー・システムの 最適化に力を集中すれば、 さまざまな改良や 効率化につながる 可能性がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization2_Name</Label>
+    <String>センサー製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization2_Dec</Label>
+    <String>我々のセンサーが 使うハイパーフィールド 探知機は、 もともと余ったドライブの 部品を寄せ集めて 作られていた。 センサー専用の製造設備を 手に入れた今、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSensorOptimization3_Name</Label>
+    <String>センサーの小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorOptimization3_Dec</Label>
+    <String>初期のセンサーは 粗雑な間に合わせの 代物だった。 その部品をセンサー専用の 装置に置き換えていけば、 大幅な軽量化が 見込めるはずだ。</String>
+  </StringTable>
+ 
+ 
+ <StringTable>
+    <Label>MasterEnergyFieldFocus1_Name</Label>
+    <String>センサーフィールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus1_Dec</Label>
+    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_Name</Label>
+    <String>エネルギー場重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus_Dec</Label>
+    <String>装備を現場に 送り出したときにはよくあることだが、 実際にセンサーを 使う技術者たちが、 その効率と効果を 高めるさまざまな 方法をすぐに考え出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_Name</Label>
+    <String>センサー効率重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus2_Dec</Label>
+    <String>センサーシステムには 冗長な 部品がいくつもあった。 それらを 取り除いたことで、 より安く効率的な システムを 生産できるようになった。 経理担当者たちは 大喜びだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_Name</Label>
+    <String>高密度センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEnergyFieldFocus3_Dec</Label>
+    <String>高密度の フィールド探知部品を 作れるようになれば、 センサーはより 小型になり、 艦船設計者は砲を 積む余裕が増える。 誰もが得をする。 砲を向けられる者を 除けば。</String>
+  </StringTable>
+ 
+ 
+  <!--<StringTable>
+    <Label>MasterSubspaceSensors_Name</Label>
+    <String>亜空間センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_ShortDec</Label>
+    <String>特殊なセンサーを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 我々の宇宙と直角に 交わり、 少しだけ後ろにずれて 存在する12次元の 空間である。 それを観測する方法を 突き止めるには、 非常に 長い時間がかかった。 その結果、 非常に強力な新世代の センサーを 作れるようになった。</String>
+  </StringTable>-->
+ 
+ 
+  <StringTable>
+    <Label>MasterSensorMastery1_Name</Label>
+    <String>センサーの簡素化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery1_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery1_Dec</Label>
+    <String>寄せ集めの 科学者兼会計士たちが、 最先端の センサーシステムの コスト削減策を 見つけようと手を 組んだとき、 成功すると信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑い、 つばを 吐きかける者さえいた。 だが、 彼らはどうにかやり 遂げた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorMastery_Name</Label>
+    <String>センサーの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery_Dec</Label>
+    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterSensorMastery2_Name</Label>
+    <String>センサーの質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery2_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSensorMastery2_Dec</Label>
+    <String>最新のセンサーシステムを 入念に分析した結果、 その部品のいくつかは、 厳密にはこの宇宙に 存在する必要がないことが 分かった。 その処理を別の次元に 移せば、 こちらで持ち運ぶ質量を 減らせる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTargetingAssistTech_Name</Label>
+    <String>照準補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingAssistTech_ShortDec</Label>
+    <String>照準モジュールと ステルスモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingAssistTech_Dec</Label>
+    <String>戦闘における艦船の働きを 研究した結果、 戦術照準 システムにいくつもの 改良を 加えることができた。 同時に、 敵のセンサーを 混乱させるシステムも 考案した。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterTargetingSupport_Name</Label>
+    <String>照準支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingSupport_ShortDec</Label>
+    <String>照準モジュールと 妨害モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を 支援モジュールに 応用した。 これにより、 1隻の艦船で艦隊全体に 命中率と妨害の恩恵を 与えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_Name</Label>
+    <String>改良型生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization1_Dec</Label>
+    <String>過酷な宇宙旅行の経験と、 それに倒れた少数の者が 発した悲鳴まじりの 無線通信から、 既存の生命維持装置に 加えられる小さな 改良点がいくつも 明らかになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_Name</Label>
+    <String>生命維持の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_ShortDec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization_Dec</Label>
+    <String>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_Name</Label>
+    <String>生命維持装置製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_Name</Label>
+    <String>生命維持装置の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLifeSupportOptimization3_Dec</Label>
+    <String>生命維持装置の重量と 体積を最小限に抑えれば、 生命削減装置を積む余裕が 増える。 生命削減装置とは、 我々が 今そう呼んでいる 砲のことだ。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPromethionSupportSystems_Name</Label>
+    <String>プロメシオン支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン生命維持 システムは、 フィールド式の 生命維持をさらに 発展させたものだ。 酸素、 水、 食料といった生物に 必要なものはすべて、 周囲を漂って機器に 付着することなく、 その生物に 直接送り込まれる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterExplorationExtention_Name</Label>
+    <String>探索範囲の拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExplorationExtention_ShortDec</Label>
+    <String>高度な艦隊用生命維持 モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterExplorationExtention_Dec</Label>
+    <String>最新の プロメシオン生命維持 フィールド技術を 艦隊支援艦に転用し、 艦隊全体の航続距離を 延ばした。 さらに、 宇宙基地の 生命維持拡張モジュールも 大幅に改良した。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_Name</Label>
+    <String>熟練宇宙船建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_ShortDec</Label>
+    <String>造船所の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization1_Dec</Label>
+    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではない。 どうやら、 ほとんどの人は軌道とは 何かを 理解していないらしい。 訓練プログラムを 改善すれば、 軌道上での製造能力は 劇的に向上するだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_Name</Label>
+    <String>軌道の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_ShortDec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization_Dec</Label>
+    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_Name</Label>
+    <String>兵站の改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization3_Dec</Label>
+    <String>適切な時に適切な軌道へ 資材を届けることに、 我々はようやく慣れ 始めたところだ。 軌道面を変える機動には 莫大な コストがかかることが 分かった。 だが規模を拡大すれば、 兵站能力は 大きく向上するだろう。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_Name</Label>
+    <String>格納の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalSpecialization2_Dec</Label>
+    <String>皮肉なことに、 宇宙では空間が貴重だ。 少なくとも船体の中では。 積載効率のわずかな 改善でも、 探し出す価値はある。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterZeroGravityOptimization1_Name</Label>
+    <String>船体補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization1_Dec</Label>
+    <String>数隻の船体を射撃訓練の 標的に差し出し、 受けた構造的損傷を 調べた。 その結果、 各艦船を大幅に 頑丈にする構造補強を 突き止めることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_Name</Label>
+    <String>無重力の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization_Dec</Label>
+    <String>真の無重力建造手法を 最近取り入れたことで、 我々は大きな一歩を 踏み出した。 そしていま、 何度かの試運転と、 ほんのちょっとした事故を 一つ経て、 エンジニアはさらなる 改良点を見いだした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_Name</Label>
+    <String>造船所の効率化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization3_Dec</Label>
+    <String>軌道上での作業現場の 計画は実に複雑な仕事だ。 だがコツをつかんだいま、 建造する船体ごとに 大きなコスト削減が 見込める。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_Name</Label>
+    <String>大容量船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterZeroGravityOptimization2_Dec</Label>
+    <String>非常に高い圧縮荷重にも 耐えられる中空の構造材を 作れるようになった。 これを最大限に活用し、 さまざまな補助システムを 空洞に通せば、 任務に 不可欠な装備のための 空間を確保できる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_Name</Label>
+    <String>強化船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus1_Dec</Label>
+    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を設けることで、 制御された形で 変形させることができ、 船体の 耐久性がかなり高まる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_Name</Label>
+    <String>軌道建造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus_Dec</Label>
+    <String>我々は日を追うごとに 大規模建造の腕を 上げており、 エンジニアの 製図台にはより効率的な 設計手法がいくつも現れ 始めている。 昔からそこにある下品な 落書きとともに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_Name</Label>
+    <String>宇宙船製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus3_Dec</Label>
+    <String>最新世代の 自走式製造設備により、 作業員は船体の 内部をはるかに楽に 動き回れるようになる。 建造の難しさとコストが 軽減されるだろう。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_Name</Label>
+    <String>船体容量重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterOrbitalConstructionFocus2_Dec</Label>
+    <String>船体が 大きくなり続けるにつれ、 先人たちが持っていた 積み込みの 技をいくらか 失ってしまった。 だがいまや艦船の 規模のおかげで、 積み込みのごくわずかな 改善でも、 ほかのすべてのための 空間が広がる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterHullMastery2_Name</Label>
+    <String>熟練の造船工</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery2_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery2_Dec</Label>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHullMastery_Name</Label>
+    <String>船体の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery_Dec</Label>
+    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHullMastery1_Name</Label>
+    <String>船体の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery1_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHullMastery1_Dec</Label>
+    <String>針山化技術の分野の 進歩のおかげで、 我々の 艦船はかつてないほど 兵器で 針山のようになった。 兵器以外のもので 針山にすることもできるだろう、 たぶん。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCarrierFocus_Name</Label>
+    <String>空母への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus_ShortDec</Label>
+    <String>空母を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCarrierFocus_Dec</Label>
+    <String>何事も 何度かやってみれば、 自分がいかに 下手かがよくわかる。 何度か笑える失敗を経て、 空母の運用を 改良する方法がいくつか 見つかった。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterLogisticalOptimization1_Name</Label>
+    <String>高度な兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization1_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization1_Dec</Label>
+    <String>相対論的な航行が 時間管理や事務に 生じさせる 問題のいくつかを 解決したことで、 兵站能力を大幅に 向上させることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization_Name</Label>
+    <String>兵站の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization_ShortDec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization_Dec</Label>
+    <String>新世代の 宇宙会計士たちが、 まさにいま訓練を 受けている。 彼らは、 普通の人なら退屈すぎて 気づきもしない兵站の 効率を改善できるのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_Name</Label>
+    <String>高出力採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_ShortDec</Label>
+    <String>採掘の生産量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization2_Dec</Label>
+    <String>小惑星の採掘作業は、 掘削機、 鉱石運搬船、 修理ドローンが 小惑星のまわりを群れ 飛ぶ、 活動のバレエだ。 これらを動かし続けるのは 難しく、 組織化を改善すれば確実に 産出量が上がる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_Name</Label>
+    <String>持続可能な造船所</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_ShortDec</Label>
+    <String>造船所の減衰率が 低下する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 見方によっては 人類がこれまでに 造ったもっとも 複雑な建造物だ。 この巨獣の管理と運用を 少しでも改善できれば、 大きなコスト 削減につながる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_Name</Label>
+    <String>照準の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_ShortDec</Label>
+    <String>すべての兵器システムの 命中率が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech1_Dec</Label>
+    <String>既存の兵器の 照準システムを大幅に 向上させた。 ここで得た知見は、 将来の兵器システムにも 応用できるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_Name</Label>
+    <String>兵器の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_ShortDec</Label>
+    <String>兵器システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecialization_Dec</Label>
+    <String>研究者たちは、 兵器技術の特定の分野に 力を注ぐことで、 より効率的な兵器 システムをいくつも 実現できると考えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_Name</Label>
+    <String>小型化の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_ShortDec</Label>
+    <String>すべての兵器システムの 質量が減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech2_Dec</Label>
+    <String>既存の兵器システムの 質量を減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_Name</Label>
+    <String>生産の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_ShortDec</Label>
+    <String>すべての兵器システムの コストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWeaponsSpecializationTech3_Dec</Label>
+    <String>既存の兵器システムの コストを減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_Name</Label>
+    <String>ビーム増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_ShortDec</Label>
+    <String>ビーム兵器のダメージが 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus1_Dec</Label>
+    <String>結晶学の進歩により、 はるかに大量の エネルギーを扱っても 割れない新世代の 集束クリスタルが 生まれた。 我々のビーム兵器は、 どれも 少しだけ凶悪になった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus_Name</Label>
+    <String>高エネルギー重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus_ShortDec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus_Dec</Label>
+    <String>現場から送られてきた データを慎重に分析した 結果、 次世代の ビーム・システムで 対処できる 非効率がいくつも 明らかになった。 あの変なにおいも、 ようやく 消せるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_Name</Label>
+    <String>ビーム製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus2_Dec</Label>
+    <String>ビーム兵器の製造は 科学であると同時に 芸術でもあり、 高度な訓練を受けた 技術者が 一基ずつ調整する 必要がある。 だがこの 工程をある程度標準化し、 一部を自動化できれば、 一基あたりのコストを 下げられるはずだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_Name</Label>
+    <String>低質量ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterHighEnergyFocus3_Dec</Label>
+    <String>ビーム兵器でもっとも 重い部分は、 昔から チャージコイルとその 冷却装置だった。 だが最新世代の超伝導体を 使えば、 これまでになく小型で コンパクトに作れる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterBeamWeaponMastery1_Name</Label>
+    <String>ビーム組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery1_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め場を 作るための サプライチェーンには 解決すべき 問題がいくつかあったが、 それも片づいた。 これで ビーム兵器をはるかに 安く作れるようになるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_Name</Label>
+    <String>ビーム兵器の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_ShortDec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery_Dec</Label>
+    <String>我々の ビーム 兵器はいまやばかげたほど 強力で、 愚かにも人類を敵に 回す者にとっては恐怖の 的だ。 それでもなお、 兵器科学者たちはさらに 改良する方法を 見つけ出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_Name</Label>
+    <String>高密度ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBeamWeaponMastery2_Dec</Label>
+    <String>ビーム兵器を、 物理法則が 許すエネルギー密度の 限界まで 高められるようになった。 質量あたりの威力をこれ 以上求めるなら、 別の宇宙に 引っ越すしかないだろう。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterWarheadFocus1_Name</Label>
+    <String>弾頭加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus1_ShortDec</Label>
+    <String>ミサイル兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus1_Dec</Label>
+    <String>我々の栄光のために、 さらに多くの 標的ドローンが命を 捧げた。 その最期を入念に 分析したところ、 成形炸薬の分野で 興味深い可能性が 見つかった。 弾頭の破壊力が 向上するはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus_Name</Label>
+    <String>弾頭への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus_ShortDec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus_Dec</Label>
+    <String>我々はこれまで、 ミサイルシステムの 弾頭部品の 研究にはさほど時間を 割いてこなかった。 だが、 この問題に目を向けた今、 少しの努力でいくつもの 効率化が 実現できるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus2_Name</Label>
+    <String>弾頭製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus2_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus2_Dec</Label>
+    <String>ミサイル製造でもっとも 繊細な部品は、 言うまでもなく 弾頭だった。 だが最新世代の 超安定爆薬を使えば、 製造コストも作業中の 事故も大幅に 減らせるはずだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterWarheadFocus3_Name</Label>
+    <String>低質量弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus3_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterWarheadFocus3_Dec</Label>
+    <String>最新世代の成形炸薬弾頭を 使えば、 破壊力を落とさずに ミサイル一発ごとの重量を 減らせる。 これにより、 ミサイルランチャーを 全体としてより多く 搭載できる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPayloadMastery1_Name</Label>
+    <String>ミサイル組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery1_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery1_Dec</Label>
+    <String>ミサイル製造施設はほぼ 完璧な効率に達し、 材料をまったく 無駄にしなくなった。 破壊がこれほど安く手に 入っていいはずはないのだが、 現にそうなっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPayloadMastery_Name</Label>
+    <String>ペイロード熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery_ShortDec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery_Dec</Label>
+    <String>この宇宙の 物理的な限界により、 この世代の弾頭からこれ 以上の破壊力を 引き出すことはできない。 だが、 より安く、 より軽くすることは 間違いなくできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPayloadMastery2_Name</Label>
+    <String>高密度弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery2_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPayloadMastery2_Dec</Label>
+    <String>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_Name</Label>
+    <String>無摩擦加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_ShortDec</Label>
+    <String>キネティック兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus1_Dec</Label>
+    <String>最新の超伝導体と、 それが 可能にする急峻な エネルギー 供給曲線により、 弾体を小型化する代わりに 砲口初速を 高められるはずだ。 これらの兵器は、 ダメージ能力を 落とすことなく有効射程が 伸びるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_Name</Label>
+    <String>キネティック加速重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_ShortDec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus_Dec</Label>
+    <String>超伝導技術の近年の 進歩により、 キネティック兵器の 要であるエネルギー伝達 システムが 改良されるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_Name</Label>
+    <String>低コスト加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus2_Dec</Label>
+    <String>最新世代の 超伝導電磁コイルは冷却の 要求が緩く、 取り扱い時に 壊れにくくなった。 製造中に壊す数が 減るので、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_Name</Label>
+    <String>低質量加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticAccelerationFocus3_Dec</Label>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery1_Name</Label>
+    <String>加速器組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery1_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery1_Dec</Label>
+    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery_Name</Label>
+    <String>キネティック熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery_ShortDec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery_Dec</Label>
+    <String>物体をほかの物体に向けて 全力で投げつけることを 何世代も続けた結果、 我々の 科学者はすっかりその道の 達人になった。 この分野で 絞り出せる効率化は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterKineticMastery2_Name</Label>
+    <String>高密度加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery2_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterKineticMastery2_Dec</Label>
+    <String>科学者たちは キネティック兵器をほぼ 極め、 理論上可能な限り 質量効率を高めた。 これで最小の艦でさえ、 とてつもない一撃を 放てる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterXenoCombatTechniques_Name</Label>
+    <String>異星戦闘技術</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCombatTechniques_ShortDec</Label>
+    <String>防衛または他惑星への 侵攻のために軍団を 訓練できる将軍の専門職を 解放する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterXenoCombatTechniques_Dec</Label>
+    <String>惑星にはさまざまな形や 大きさがある。 そして匂いも。 この技術により、 異星の環境への対処法を 兵士に教える取り組みが 始まる。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterDefensiveFocus1_Name</Label>
+    <String>爆撃シェルター</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus1_ShortDec</Label>
+    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus1_Dec</Label>
+    <String>もっとも重要な構造物を 地下に移し、 民間人と部隊にも同様の シェルターを用意すれば、 ほとんどの軌道爆撃の 効果を大幅に抑えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus_Name</Label>
+    <String>防御重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus_ShortDec</Label>
+    <String>高度な侵攻防御を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus_Dec</Label>
+    <String>我が軍の理論家たちは、 銀河で使われている最新の 侵攻戦術の報告を分析し、 それに対抗する洗練された 方法をいくつも 考え出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus2_Name</Label>
+    <String>情報システムの強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus2_ShortDec</Label>
+    <String>すべてのコロニーが 情報戦の影響を 受けなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus2_Dec</Label>
+    <String>防衛専門家たちが、 地上の 指揮統制 システムにいくつかの 脆弱性を特定し、 早急に 強化するよう 勧告している。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveFocus3_Name</Label>
+    <String>適応型ワクチン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus3_ShortDec</Label>
+    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveFocus3_Dec</Label>
+    <String>未知の生物攻撃に対して 従来の方法でワクチンを 作ることはできない。 適応型ワクチンは 休眠状態で 待機する人工生命体で、 新たな感染が現れた瞬間に 免疫系を素早く助ける。</String>
+  </StringTable>
+ 
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_Name</Label>
+    <String>シールド専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization1_Dec</Label>
+    <String>飛来する攻撃をそらしたり 拡散させたりするのは 非常に難しく、 十分に 理解するにはほど遠い。 最新の研究でも、 既存のシールドシステムを 少し安く 作れるようになっただけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_Name</Label>
+    <String>防御専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_ShortDec</Label>
+    <String>防御システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization_Dec</Label>
+    <String>戦闘で失った数隻の艦の 残骸を調べた結果、 我々のエンジニアは 防御技術に 加えられる 改良案をいくつも 考え出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_Name</Label>
+    <String>ポイントディフェンス 専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスに 艦の周囲へもっと ガラクタをばらまかせるのは、 複雑な問題への 単純な答えだ。 それでも 意外なほど効果がある。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_Name</Label>
+    <String>装甲専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_ShortDec</Label>
+    <String>装甲の質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDefensiveSpecialization3_Dec</Label>
+    <String>装甲板の大きさと配置を 調整して重なりなどの 無駄を最小限にした。 これで艦に同じ防御力を、 より軽い総重量で 与えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_Name</Label>
+    <String>高出力シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_ShortDec</Label>
+    <String>シールド強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus1_Dec</Label>
+    <String>バリアフィールドシステムの初代エネルギー吸収装置には、 ときおり激しく爆発する コンデンサーが 使われていた。 クルーの受け止め方は実に 複雑だったため、 もう少し頑丈な型に 交換した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_Name</Label>
+    <String>障壁システム重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_ShortDec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus_Dec</Label>
+    <String>バリアフィールド・システムの初期実装を設計面から入念に見直したところ、 さらなる改良の 道筋がいくつも 見つかった。 設計の見直しが 退屈だなどと、 誰が言ったのか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_Name</Label>
+    <String>低コストシールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus2_Dec</Label>
+    <String>最初のシールド放射器が 出荷されて以来、 我々はこのシステムの 製造で少しずつ規模の 経済を実現してきた。 今後の設置コストはすべて 下がるだろう。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_Name</Label>
+    <String>低質量シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterBarrierSystemFocus3_Dec</Label>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterShieldMastery1_Name</Label>
+    <String>シールド組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery1_Dec</Label>
+    <String>安いシールドが性能の 低いシールドを 意味したことは 一度もない。 クルーがようやくそれを 理解するのに 数十年しかかからなかった。 ありがたいことだ。 我々のシールドは今や 驚くほど安いのだから。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldMastery_Name</Label>
+    <String>シールド熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery_ShortDec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery_Dec</Label>
+    <String>我々のシールド技術は 完成の域に近づいており、 エンジニアは シールドシステムの能力を 理論上の限界まで押し 上げている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterShieldMastery2_Name</Label>
+    <String>高密度シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery2_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterShieldMastery2_Dec</Label>
+    <String>エンジニアによれば、 シールドの エネルギー放射器をこれ 以上高密度にするのは 不可能だという。 彼らはこの手の 主張をよくしては後で 撤回するのだが、 今回はかなり 自信があるようだ。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCounterMeasureFocus1_Name</Label>
+    <String>適応型対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus1_ShortDec</Label>
+    <String>ポイントディフェンスの 強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus1_Dec</Label>
+    <String>ミサイルの設計者と ECMの設計者の間では、 世代ごとに 抜きつ抜かれつの争いが 続いている。 だが最新の アルゴリズムで、 今回は我々が敵の一歩先を 行ったと考えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_Name</Label>
+    <String>対抗手段重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_ShortDec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus_Dec</Label>
+    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_Name</Label>
+    <String>対抗手段製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus2_Dec</Label>
+    <String>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_Name</Label>
+    <String>低質量対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCounterMeasureFocus3_Dec</Label>
+    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterDroneSystemMastery1_Name</Label>
+    <String>ポイントディフェンス 組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery1_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery1_Dec</Label>
+    <String>公平を期して言えば、 戦闘中にドローン同士が 実際に撃ち合ったことは 数えるほどしかない。 だがそれをもう少し 減らせば、 ポイントディフェンスの 費用対効果を少し 高められるはずだ。 少し面白みは減るが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDroneSystemMastery_Name</Label>
+    <String>ドローンシステムの熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery_ShortDec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_Name</Label>
+    <String>高密度 ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDroneSystemMastery2_Dec</Label>
+    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus1_Name</Label>
+    <String>装甲積層</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus1_ShortDec</Label>
+    <String>装甲の強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus1_Dec</Label>
+    <String>戦闘で損傷した艦船を 入念に調べた結果、 装甲システムにこれまで 知られていなかった弱点が 見つかった。 要するに、 一部の艦が真っ二つに 割れていた理由が 分かったのだ。 すぐに対策を講じる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus_Name</Label>
+    <String>装甲重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus_ShortDec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus_Dec</Label>
+    <String>我々の装甲システムは 格段に複雑になったが、 着弾時のふるまいを 再現するモデルの 研究がようやく 追いついてきた。 この研究は、 より効果的で 効率的な 設計につながるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorFocus2_Name</Label>
+    <String>装甲製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus2_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus2_Dec</Label>
+    <String>クルーに聞かれたら、 装甲が安物なのではなく、 より効率的な製造方法を 見つけたのだと答えよう。 とはいえ、 確かにかなり安い。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterArmorFocus3_Name</Label>
+    <String>装甲の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus3_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorFocus3_Dec</Label>
+    <String>デュランティウム複合材の 配置を実験した結果、 特定の層では装甲の効果を 損なわずに、 やや低密度の素材で 済ませられることが 分かった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery1_Name</Label>
+    <String>熟練装甲工</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery1_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery1_Dec</Label>
+    <String>現代の装甲システムでは、 艦船の形状が装甲の設計を 決めるのと同じくらい、 装甲の設計が艦船の形状を 決める。 艦船に適切な装甲を 施すには複雑な一連の トレードオフが伴うが、 それをうまくこなせば、 はるかに安価に艦船を 守れるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery_Name</Label>
+    <String>装甲熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery_ShortDec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery_Dec</Label>
+    <String>我々の 硬化技術はほぼ完成に 達し、 銀河は我が艦の分厚さに 震え上がっている。 だが、 完璧であってもまだ改良の 余地はあるようだ。 もう少し努力すれば、 より安価で 効率的な装甲システムが 得られるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterArmorMastery2_Name</Label>
+    <String>高密度装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery2_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterArmorMastery2_Dec</Label>
+    <String>重量あたりで見れば、 我々の装甲システムは 考えうる限界まで 効率化された。 搭載質量の99.3%が、 攻撃エネルギーの 吸収または分散に 充てられている。 研究者いわく「本当に、 本当にすごい」とのことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_Name</Label>
+    <String>外交的推論</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_ShortDec</Label>
+    <String>他文明との外交能力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization1_Dec</Label>
+    <String>異星人と 交渉する際のさまざまな 話術や外交手法の シミュレーションを 始めた。 その結果、 相手の我々への態度を 改善する方法がいくつも 見つかった。 要するに、 ロールプレイのおかげで 口がうまくなったのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_Name</Label>
+    <String>外交専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_ShortDec</Label>
+    <String>外交効果を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization_Dec</Label>
+    <String>我々が使う言葉は、 我々の考え方にある程度の 影響を与える。 近隣の文明が使う語彙を 研究すれば、 彼らの考え方について 貴重な洞察が 得られるかもしれない。 そして、 彼らを 操る方法さえ 見つかるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_Name</Label>
+    <String>有力な声</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_ShortDec</Label>
+    <String>全コロニーの影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization2_Dec</Label>
+    <String>我々の文化には、 外交官にも 伝えられないことを 伝える力がある。 他文明が我々の文化に 触れやすくすれば、 交渉の 席につく前から人々の 心をつかめる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_Name</Label>
+    <String>効率的な行政官</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_ShortDec</Label>
+    <String>文明が抱えられる行政官の 数を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticSpecialization3_Dec</Label>
+    <String>文明が成長するにつれ、 遠く散らばった宇宙基地を 監督するために、 ますます多くの行政官が 必要になっている。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_Name</Label>
+    <String>フェデラリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_ShortDec</Label>
+    <String>フェデラリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization1_Dec</Label>
+    <String>フェデラリスト党は 比較的弱い中央政府を 支持し、 その責任の多くを下位の 地方行政組織に委ねる。 地方による規制を 重んじるこの傾向は、 経済発展を促すようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_Name</Label>
+    <String>政治専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization_Dec</Label>
+    <String>宇宙を航行する文明の 政府を組織するには、 大まかにいくつかの 方法があり、 どれにもはっきりとした 長所と短所がある。 安心してほしい。 ここに正解はない。 何を選んでも、 誰もが間違った 選択だったと言うだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_Name</Label>
+    <String>ポピュリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_ShortDec</Label>
+    <String>ポピュリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization2_Dec</Label>
+    <String>ポピュリスト型の政府は、 経済力を犠牲にしてでも 人々を 満足させるよう 設計されている。 他者を喜ばせることへの 飽くなき関心の 副作用として、 ポピュリスト 政府はたいてい外交が 非常に得意だ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_Name</Label>
+    <String>ユニバーサリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_ShortDec</Label>
+    <String>ユニバーサリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalSpecialization3_Dec</Label>
+    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus1_Name</Label>
+    <String>インダストリアリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus1_ShortDec</Label>
+    <String>インダストリアリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus1_Dec</Label>
+    <String>インダストリアリスト 政府は、 市民を生産性だけに 基づいて報いることで、 産業能力を 最大化しようとする。 社会は上から下まで、 勤勉を奨励し、 楽しまないように 組織されている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus_Name</Label>
+    <String>政治重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus_Dec</Label>
+    <String>我々が国事を運営し、 そしてしばしば誤った 運営をするうちに、 これまで実現性がないと 考えていた 政治理論のいくつかが、 銀河規模で実践すれば 実はきわめて 実用的かもしれないことが 明らかになってきた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus2_Name</Label>
+    <String>マーカンタイル党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus2_ShortDec</Label>
+    <String>マーカンタイル党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus2_Dec</Label>
+    <String>重商主義者は、 慎重な交渉、 容赦なく不公平な関税、 そしてあからさまな 諜報活動を駆使し、 貿易を通じて自らの文明の 繁栄を確保しようとする。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPoliticalFocus3_Name</Label>
+    <String>テクノロジスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus3_ShortDec</Label>
+    <String>テクノロジスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalFocus3_Dec</Label>
+    <String>2つの文明が出会うと、 技術的に劣る側が必ず 痛い目を見てきた。 テクノロジストは、 自分たちが決してその 劣った 文明にならないよう、 政府のあらゆる資源を 注ぎ込む。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterPoliticalMastery1_Name</Label>
+    <String>主戦党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery1_ShortDec</Label>
+    <String>主戦党を選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery1_Dec</Label>
+    <String>他のあらゆる文明を 劣ったものと 見なすにせよ、 単に恐ろしいと 見なすにせよ、 主戦党の党員は、 それに 対処するためなら 文明全体を戦時体制に 置くこともいとわない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalMastery_Name</Label>
+    <String>政治熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery_Dec</Label>
+    <String>銀河文明全体の 方向性をまとめ 上げるのは、 とてつもなく難しい。 だが、 欺瞞と脳内注入技術の 進歩のおかげで、 この一大興行全体を 戦時体制に移すことも、 望むならその 正反対にすることも、 今では可能になった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPoliticalMastery2_Name</Label>
+    <String>平和主義党</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery2_ShortDec</Label>
+    <String>平和主義党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPoliticalMastery2_Dec</Label>
+    <String>平和主義の政府は、 攻撃と軍事化の言葉を 捨て、 文化と社会福祉の振興に 全力を注ぐ。 そのため銀河社会で 好かれ、 その言葉は遠くまで届く。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterDiplomaticOptimization1_Name</Label>
+    <String>経済条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization1_ShortDec</Label>
+    <String>経済条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_Name</Label>
+    <String>外交最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_ShortDec</Label>
+    <String>高度な条約を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization_Dec</Label>
+    <String>文明の現状によって、 ある種の条約からはほかの 条約よりも大きな利益が 得られる。 我々はただちに、 外交姿勢をそちらの方向へ 傾けはじめるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_Name</Label>
+    <String>文化条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_ShortDec</Label>
+    <String>文化条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization2_Dec</Label>
+    <String>文化的な産物の交流を 増やし、 民間人が境界を 越えやすくすることで、 近隣文明への影響力を 高められると期待できる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_Name</Label>
+    <String>研究条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_ShortDec</Label>
+    <String>研究条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDiplomaticOptimization3_Dec</Label>
+    <String>他文明と 正式な情報共有協定を 結べば、 現代の研究にしばしば 必要となる膨大な データを、 研究者たちがより簡単に 集められるようになる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterAllianceFocus1_Name</Label>
+    <String>軍事同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus1_ShortDec</Label>
+    <String>軍事同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 敵にとって人類との 戦争はいっそう 手ごわいものになる。 その代償として、 望まない戦争に 引きずり込まれる 危険もある。 味方を持つのは 安上がりだが、 同盟相手は実に 高くつくこともある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus_Name</Label>
+    <String>同盟重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus_ShortDec</Label>
+    <String>高度な同盟を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus_Dec</Label>
+    <String>同盟にはさまざまな 種類があり、 我々にとってより 有利なものもある。 そうした交渉に入る前に、 我が文明の優先事項と、 新しい同盟相手が実際に 何の役に立つのかを 検討すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus2_Name</Label>
+    <String>技術同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus2_ShortDec</Label>
+    <String>技術同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus2_Dec</Label>
+    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterAllianceFocus3_Name</Label>
+    <String>文化同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus3_ShortDec</Label>
+    <String>文化同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterAllianceFocus3_Dec</Label>
+    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_Name</Label>
+    <String>諜報専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_ShortDec</Label>
+    <String>全諜報員のレベルが 1上がる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization1_Dec</Label>
+    <String>より賢い諜報員は、 敵の不安定化工作においてより効果的である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageSpecialization_Name</Label>
+    <String>諜報専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization_ShortDec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization_Dec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_Name</Label>
+    <String>監視専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_ShortDec</Label>
+    <String>全惑星の索敵範囲を 広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageSpecialization2_Dec</Label>
+    <String>諜報の重要な役割の 一つは、 敵の艦隊が戸口に 現れる前に、 その動向を 把握しておくことだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterDestabilizationTech_Name</Label>
+    <String>高度な不安定化工作</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDestabilizationTech_ShortDec</Label>
+    <String>エージェントを1人無料で 獲得する</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterDestabilizationTech_Dec</Label>
+    <String>諜報活動が実を結び始め、 我々の活動に 加わりたいという 志願者まで現れ始めた。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization1_Name</Label>
+    <String>最適化された訓練</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization1_ShortDec</Label>
+    <String>全諜報員のレベルが 1上がる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization1_Dec</Label>
+    <String>十分な数のエージェントが 任務を生き延び、 次の世代のためのコツや 秘訣を携えて故郷に 戻ってきた。 これらの新たな教官は、 新人エージェントをはるかに効率よく任務に備えさせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization_Name</Label>
+    <String>諜報最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization_ShortDec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization_Dec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageOptimization2_Name</Label>
+    <String>最適化されたエージェント</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization2_ShortDec</Label>
+    <String>全宇宙基地の索敵範囲を 広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageOptimization2_Dec</Label>
+    <String>宇宙基地の監視拠点は、 近隣諸国の不審な動きを 見張る際にさらに 大きな優位をもたらす。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_Name</Label>
+    <String>星間監視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_ShortDec</Label>
+    <String>コロニーで諜報員を 採用できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterInterstellarSurveillance_Dec</Label>
+    <String>コロニーが 成長するにつれ、 諜報に適した気質を 持つ市民が集まり始める。 少し手をかければ、 彼らを 優秀な エージェントにできる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus1_Name</Label>
+    <String>エージェント訓練重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus1_ShortDec</Label>
+    <String>全諜報員のレベルが 1上がる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus1_Dec</Label>
+    <String>我々の諜報網は非常に 効率的になり、 現場で何年も過ごした エージェントとほぼ同等の 有能な諜報員を 訓練できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus_Name</Label>
+    <String>諜報重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus_ShortDec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus_Dec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEspionageFocus2_Name</Label>
+    <String>高度な監視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus2_ShortDec</Label>
+    <String>全コロニーと宇宙基地の 索敵範囲をさらに広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageFocus2_Dec</Label>
+    <String>我々の監視能力は、 最も辺境のコロニーや 宇宙基地でさえ不意を 突かれることがない水準に 達した。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEspionageMasters_Name</Label>
+    <String>諜報の達人</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageMasters_ShortDec</Label>
+    <String>全諜報員のレベルを 2上げる</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEspionageMasters_Dec</Label>
+    <String>我々の諜報員は今や 宇宙最高であり、 最も繁栄した 惑星でさえ機能不全に 陥らせることができる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterCommerceSpecialization1_Name</Label>
+    <String>裕福な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization1_ShortDec</Label>
+    <String>財産が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization1_Dec</Label>
+    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization_Name</Label>
+    <String>商業専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization_ShortDec</Label>
+    <String>経済的な利益を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization_Dec</Label>
+    <String>大規模な市場を 管理・規制する経験をある 程度積んだ今、 我々は望む経済的な改善を 狙って 実現できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_Name</Label>
+    <String>協力的な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_ShortDec</Label>
+    <String>支持率が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization2_Dec</Label>
+    <String>経済政策を労働者や 民間人全般の支援に 向ければ、 文明を築くための、 はるかに幅広い支持の 基盤を確保できる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_Name</Label>
+    <String>指定交易相手</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_ShortDec</Label>
+    <String>貿易ルート+1。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCommerceSpecialization3_Dec</Label>
+    <String>貿易を奨励し 支援することは、 追加の収入をもたらすと 同時に、 近隣の文明との絆を 深めるすばらしい方法だ。 お金を稼いでいるときは 誰もが幸せなのだから。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterCulturalOptimization1_Name</Label>
+    <String>熱心な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization1_ShortDec</Label>
+    <String>影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization1_Dec</Label>
+    <String>我々の文化が近隣の惑星に 浸透し始めた今、 人気スターたちに 定期的にそこを訪れて 休暇を過ごしてもらい、 我々の生き方を 伝える 大使になってもらえば、 この影響力を 確かなものにできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization_Name</Label>
+    <String>文化最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization_ShortDec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization_Dec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization2_Name</Label>
+    <String>効率的な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization2_ShortDec</Label>
+    <String>文化施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization2_Dec</Label>
+    <String>芸術家や デザイナーはもともとお金のことを考えるのが得意ではない。 だが、 何人かを会計士と 一緒にしばらく部屋に 閉じ込めてみたところ、 仕事をもっと 効率よく進める 方法をいくつも 見つけ出してくれた。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalOptimization3_Name</Label>
+    <String>自立した代表権</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization3_ShortDec</Label>
+    <String>文化施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalOptimization3_Dec</Label>
+    <String>文化施設の維持には 相当な費用がかかる。 芸術家や監督たちに、 素材や小道具、 オチまで、 できるかぎり使い回すよう 促せば、 こうした事業の運営費を 減らせる。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterCulturalFocus1_Name</Label>
+    <String>研究重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus1_ShortDec</Label>
+    <String>研究惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus1_Dec</Label>
+    <String>我々の文化作品で科学者や 研究者を好意的に 描くようにすれば、 研究者のコミュニティで 評価してくれる観客が 見つかるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus_Name</Label>
+    <String>文化のフォーカス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus_ShortDec</Label>
+    <String>特定の惑星の影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus_Dec</Label>
+    <String>幅広い層に 受け入れられる芸術作品や 文化的な 品はほとんどなく、 ある程度は対象を 絞ることが 必要になることが多い。 文化的な産物の作風と 内容を微調整すれば、 我々にとって特に 価値のある層に 訴えかけられるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus2_Name</Label>
+    <String>支持率重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus2_ShortDec</Label>
+    <String>支持率の高い惑星の 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus2_Dec</Label>
+    <String>リーダーに焦点を当てた 文化は、 リーダーがよい 仕事をしているときにはすばらしいものだ。 だがリーダーがよい 仕事をしていないときには、 辛辣な風刺や 手厳しい モノマネであふれかえる。 そこは 気をつけたほうがいい。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterCulturalFocus3_Name</Label>
+    <String>富重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus3_ShortDec</Label>
+    <String>裕福な惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterCulturalFocus3_Dec</Label>
+    <String>お金を持っている人々に、 それを 恥じさせるのはやめよう。 これ見よがしの消費や富を 称える文化を奨励すれば、 豊かな暮らしを送る人々に 対して大きな影響力を 得られる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_Name</Label>
+    <String>プリカーサー技術者</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る研究の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus1_Dec</Label>
+    <String>プリカーサーの アーティファクトを 理解するには、 技術に関する先入観の 多くを捨て 去る必要がある。 そのインターフェイスは、 我々と体のつくりが 違うことを 前提にしているだけではない。 考え方そのものがまったく 違うことを 前提にしているのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_Name</Label>
+    <String>プリカーサー遺物重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_ShortDec</Label>
+    <String>プリカーサーの遺物の 恩恵を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus_Dec</Label>
+    <String>プリカーサーの 遺物をいくつか確保し、 それが我々の研究と文化に 与える影響を 観察してきた。 今後はプリカーサー研究を 調整し、 文明の特定の分野に 恩恵をもたらすよう 試みることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_Name</Label>
+    <String>プリカーサー文化研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る文化の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus2_Dec</Label>
+    <String>人々はプリカーサーに 夢中になっているようで、 発見した遺物は社会に 驚くほどの影響を 与えている。 この文化的な恩恵を 活用してみよう。 土産物、 おかしな流行語、 そういったものだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_Name</Label>
+    <String>プリカーサーの商業化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る経済の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPrecursorRelicFocus3_Dec</Label>
+    <String>発見したプリカーサーの 遺物のほとんどは 謎のままで、 きれいな光の模様を 作り出す以外にほとんど 何もしない。 ところが、 きれいな光には 巨大な 消費者市場があることが 分かった。 これを 利用しない手はない。</String>
+  </StringTable>
+ 
+ 
+ <StringTable>
+    <Label>MasterEconomicFocus1_Name</Label>
+    <String>貿易経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus1_ShortDec</Label>
+    <String>貿易ルート収入が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus1_Dec</Label>
+    <String>対外貿易を 優先する経済は、 広く銀河社会の富を 利用するのに向いている。 あるいは、 単に銀河社会そのものを 利用するのにも。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus_Name</Label>
+    <String>経済重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus_ShortDec</Label>
+    <String>収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus_Dec</Label>
+    <String>銀河規模の経済の 癖をよりよく理解した今、 特定の産業や地域で 非効率の 原因となっているらしい 規制や政策を 削りはじめることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus2_Name</Label>
+    <String>巧みな条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus2_ShortDec</Label>
+    <String>外交による貿易収入が 増加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus2_Dec</Label>
+    <String>条約の 文面づくりにはある種の 技術がある。 対等な者どうしの 合意であっても、 一方がもう一方より「より 対等」になれるのだ。 我々がその 「より対等」な 側になろう。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterEconomicFocus3_Name</Label>
+    <String>観光局</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus3_ShortDec</Label>
+    <String>観光収入が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterEconomicFocus3_Dec</Label>
+    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>MasterTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization1_Dec</Label>
+    <String>貿易ルートの送り手側と 受け手側の両方を 最適化したことで、 関係者全員にささやかながら利益をもたらすことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTradeOptimization_Name</Label>
+    <String>取引最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization_ShortDec</Label>
+    <String>貿易収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization_Dec</Label>
+    <String>取引は科学であると同時に 芸術でもある。 だが、 トレーダーたちにほんの 少しだけ科学を多めに 使わせれば、 特定の取引相手との取引で 利益を 最大化できるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterTradeOptimization2_Name</Label>
+    <String>貿易拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterTradeOptimization2_Dec</Label>
+    <String>交易収入を増やす最善の 方法は、 交易ルートを 増やすことだと我々は 考えている。 少し努力して 資源をやりくりした結果、 もう1本確立できるようになった。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>MasterPopulationDiversion_Name</Label>
+    <String>人口の気晴らし</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationDiversion_ShortDec</Label>
+    <String>高度な娯楽施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterPopulationDiversion_Dec</Label>
+    <String>もっと娯楽を! もっと大きな娯楽を! 人間というのは 時にひどく単純だ。 ある意味では悩ましいが、 おかげでずいぶん 管理しやすくもある。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus1_Name</Label>
+    <String>満足しやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus1_ShortDec</Label>
+    <String>コロニーの士気を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus1_Dec</Label>
+    <String>人々をより自信に満ちた 幸せな 気分にできることがわかった。 適切なメッセージを 発信すれば、 高価なインフラがなくても 市民を幸せにしておける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus_Name</Label>
+    <String>支持率重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus_ShortDec</Label>
+    <String>特定の惑星の支持率を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus_Dec</Label>
+    <String>我々の 文化エンジニアによれば、 文化的な素材をよく 計画して操作すれば、 我々の民がすでに 持っているものにもっと 満足するようになるという。 見逃すにはあまりに 惜しい好機に思える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus2_Name</Label>
+    <String>気が散りやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus2_ShortDec</Label>
+    <String>娯楽施設の建設コストを 大幅に下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus2_Dec</Label>
+    <String>我々の民の 気をそらしておく努力が 実を結んだことがわかった。 いまや何を建てても、 民はそれを楽しいものだと 思ってくれる。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterApprovalFocus3_Name</Label>
+    <String>喜ばせ上手</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus3_ShortDec</Label>
+    <String>娯楽施設の維持費を 大きく減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterApprovalFocus3_Dec</Label>
+    <String>我々の民は 満足しやすくなっただけでなく、 自分たちの気晴らしに 必要な作業の大半を、 無償で 自ら行うようになった。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterSuperiorRecreation_Name</Label>
+    <String>優れた娯楽</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSuperiorRecreation_ShortDec</Label>
+    <String>エキゾチックな娯楽施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterSuperiorRecreation_Dec</Label>
+    <String>無重力ビーチは頭で 理解するのが 難しい概念で、 建設するのはもっと 難しい。 それでも爆発的な人気を 得るのを 止めることはできなかった。 普通のビーチよりも、 砂が髪や歯にずっと 入り込みやすいとしてもだ。</String>
+  </StringTable>
+ 
+ 
+  <StringTable>
+    <Label>MasterContentmentTech_Name</Label>
+    <String>満足</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterContentmentTech_ShortDec</Label>
+    <String>究極の娯楽施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterContentmentTech_Dec</Label>
+    <String>我々がずっと探していた 答えは、 単に頭蓋の付け根に幸福を 注入することだったと 判明した。 バーチャルワールドは、 人が望むあらゆるものを、 実際に 与える場合のごく一部の コストで提供してくれる。</String>
+  </StringTable>
+ 
+ <StringTable>
+    <Label>MasterGalacticCruseLines_Name</Label>
+    <String>銀河クルーズライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticCruseLines_ShortDec</Label>
+    <String>観光施設の建設が 可能になる。 観光収入が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MasterGalacticCruseLines_Dec</Label>
+    <String>日々の文明建設に 関わっていない 者にとって、 宇宙は 恐ろしく退屈な場所だ。 しかも、 まだ少々危険でもある。 だが少し手を加えて 見栄えを良くすれば、 観光客を送り込んで利益を 得られるかもしれない。</String>
+  </StringTable>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  </StringTableList>

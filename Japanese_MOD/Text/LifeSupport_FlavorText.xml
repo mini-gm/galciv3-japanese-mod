@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- LifeSupport_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の貨物船の一隻で、 技術班が生命維持装置を 大幅に強化する方法を 発見しました。 残念ながら、 この知らせはすでに他の 種族に漏れています。 我々が介入しなければ、 船の司令官はこの ブレイクスルーを彼らと 共有するつもりのようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>技術を共有させればいい。 いくらか好意を 得られるかもしれない。
+[COLOR=BenevolentBlue](+25 慈悲、 +9 外交、 全文明の艦船に +100% 航続距離) [/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すでに秘密が 漏れている以上、 知識を 共有するなら正当な対価を 受け取るよう司令官に 言え。
+[COLOR=PragmaticGold](+25 実用主義、 +2500 クレジット、 全文明の艦船に +100% 航続距離)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LifeSupport_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>クルーを拘束しろ。 このブレイクスルーの 詳細は、 我々の 研究者にだけ 伝わるようにするのだ。
+[COLOR=WarRed](+25 悪意、 自文明の艦船に +100% 航続距離)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC12_AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>ImperialAbility_Name</Label>
+    <String>帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>ImperialAbility_ShortName</Label>
+    <String>帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>ImperialAbility_Dec</Label>
+    <String>自領域内の艦船は、 支配する コロニー1つにつきHPが 増加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RavenousAbility_Name</Label>
+    <String>貪欲</String>
+  </StringTable>
+  <StringTable>
+    <Label>RavenousAbility_ShortName</Label>
+    <String>貪欲</String>
+  </StringTable>
+  <StringTable>
+    <Label>RavenousAbility_Dec</Label>
+    <String>戦闘に勝利するたびに 新鮮な食料を得る。 (25ターン使わないと 腐る)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChaoticAbility_Name</Label>
+    <String>混沌</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticAbility_ShortName</Label>
+    <String>混沌</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticAbility_Dec</Label>
+    <String>戦争の時代以降、 各テクノロジー時代の 開始時に、 ランダムなテクノロジーを 2つ無料で獲得する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MitoticAbility_Name</Label>
+    <String>有糸分裂</String>
+  </StringTable>
+  <StringTable>
+    <Label>MitoticAbility_ShortName</Label>
+    <String>有糸分裂</String>
+  </StringTable>
+  <StringTable>
+    <Label>MitoticAbility_Dec</Label>
+    <String>新しい惑星を コロニー化すると、 近くにある既存の コロニー1つにつき 行政官を1人無料で得る。</String>
+  </StringTable>
+ 
+</StringTableList>

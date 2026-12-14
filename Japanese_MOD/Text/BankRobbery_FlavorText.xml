@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BankRobbery_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>憂慮すべき知らせが 入りました。 我々の艦船の一隻が、 乗員の死に絶えた船を 偶然発見したようです。 船倉に見つかった 莫大な クレジットをめぐって、 乗員同士が殺し 合ったようです。 今のところ盗難について 口にする者はおらず、 このクレジットをどうすべきか判断しかねています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この犯罪の被害者を 突き止め、 奪われたものを 返さなければならない。
+[COLOR=BenevolentBlue](+50 慈悲、 +5 外交)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>被害者にクレジットを 返す努力はしよう。 もちろん、 たっぷりとサルベージ料を 差し引いてな。
+[COLOR=PragmaticGold](+50 実用主義、 +2500 クレジット)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BankRobbery_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>被害者には、 見つけたときにはもう船は 空だったと伝えておけ。 実に残念だ。
+[COLOR=WarRed](+50 悪意、 -5 外交、 +5000 クレジット)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

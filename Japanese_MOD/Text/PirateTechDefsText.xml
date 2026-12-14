@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PirateTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>PirateTechTree_Name</Label>
+    <String>基本テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTechTree_ShortDec</Label>
+    <String>基本の テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTechTree_Dec</Label>
+    <String>基本の テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_Name</Label>
+    <String>海賊基地</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_ShortDec</Label>
+    <String>海賊が惑星なしで 生き延びるために 必要なものを与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PiratePirateBasesTech_Dec</Label>
+    <String>海賊が惑星なしで 生き延びるために 必要なものを与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_Name</Label>
+    <String>人工重力</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_ShortDec</Label>
+    <String>重力の操作を可能にする。 その応用範囲は 無限である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArtificialGravity_Dec</Label>
+    <String>我々は重力を 生み出せるわけではなく、 その流れを 操っているのだ。 これにより、 惑星外での生活の生産性を 大きく高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 我々の宇宙と直角に 交わり、 少しだけその 背後にある12次元の 領域を指す言葉である。 それは常に視界の 片隅にある場所で、 非常に賢い人々が 長い時間をかけて、 ようやくそれを見る方法を 見つけ出した。 その結果、 これまでよりもはるかに 遠くまで 見通せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSensorMastery1_Dec</Label>
+    <String>寄せ集めの 科学会計士たちが、 最先端の センサー・システムで 経費を削減しようと手を 組んだとき、 彼らに勝算があると信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑った。 つばを 吐きかける者もいた。 だが、 彼らはあらゆる予想を 覆し、 なんとかそれをやってのけた。 そして我々は皆、 その恩恵にあずかることになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を サポートモジュールに 応用した。 これにより、 1隻の艦船で艦隊全体に 同じセンサー命中率と 回避のボーナスを 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSupportFieldGeneration_Dec</Label>
+    <String>さまざまな フォースフィールド技術に 慣れてきたことで、 原始的な機械式の 生命維持装置を、 より洗練された フィールド式の プロセッサーに 置き換えられるようになった。 食料はいまや 栄養たっぷりのヘドロの 塊一つにまとめて 保存されている。 これで腐敗は大幅に 減るはずだ。 フィールドが利用者の口に 直接送り 込んでくれるので、 食器もほとんど 不要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateCarrierTech_Dec</Label>
+    <String>空母を中心とした 戦闘では、 大型の主力艦を 危険から遠ざけたまま、 多数の兵器を複数の 方向から敵に 向けることができる。 戦闘機は 主力艦よりはるかに 替えがきくし、 操縦を志願する者にも 事欠かない。 どうやら、 ごく小さな船に乗って 蒸発させられることには、 何か華やかなものがあるらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateInterstellarLogistics_Dec</Label>
+    <String>艦船を建造することと、 それを動かし 続けることはまったく別の 話だ。 燃料、 弾薬、 人員のいずれを補給し 続けるにしても、 深宇宙を航行する艦を 稼働させ続けるために、 舞台裏では膨大な作業が 行われている。 もちろん、 どれも 面白いものではない。 兵站将校は、 まず出会うことのないほど 退屈な人々だ。 だが、 必要悪である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateWeaponsSystemsTech_Dec</Label>
+    <String>最大の防御は攻撃である。 興味深いことに、 最大の攻撃も攻撃である。 それを踏まえ、 我々は宇宙での防衛に 非常に適した 兵器システムをいくつも 開発した。 そして 先ほど述べたとおり、 攻撃にも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子の合成は、 高度な学位をいくつか 持ち、 できれば 脳がもう一つないと、 ほぼ理解不能だ。 要するに、 この粒子を適量だけ敵に 送り込めば、 物質を 幽霊のような ニュートリノに 分解する連鎖反応を 引き起こし、 事実上蒸発させることができる。 我々がいま扱っているのは 凶悪でえげつない 代物なので、 くれぐれも 行儀よく使ってほしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateAdvancedMissileGuidance_Dec</Label>
+    <String>おとりと適応迷彩の システムが改良され、 ポイントディフェンス・システムに直面した際のミサイルの生存率が大きく高まった。 さらに、 艦船や宇宙基地の 誘導システムには 予測システムがいくつも 搭載され、 より効率的なミサイルの 飛行経路を 取れるようになった。 これで射程も 伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateMassManipulation_Dec</Label>
+    <String>慣性改変技術を改良し、 弾体の内部に 収まるようにした。 弾体は 短時間だけ超高密度の 外殻を 生成できるようになり、 絶大な装甲貫通力を得た。 さらに、 艦隊全体の 慣性改変システムにも 改良を加えた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateInertialMagnification_Dec</Label>
+    <String>慣性改変弾は、 敵の装甲を直接攻撃し、 その全体に低密度の亀裂を 作り出せるようになった。 うまく命中すれば、 構造全体が粉々に 砕け散る。 さらに、 艦隊全体の 慣性改変システムもほぼ 完成の域に達した。 我々の艦隊を脅かす者は、 致命的な雨あられに 見舞われることになる。 死の雨あられに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は、 存在を 証明することすら難しい 物質の薄い層であり、 その効果によってのみ 存在が知られている。 衝撃を受けると、 本質的には周囲の 量子真空の ゼロ点エネルギーを 引き出し、 そのすべてを 飛来する弾体の撥ね返しに 向けるようだ。 ほとんどありえないほど 頑丈だ。 少なくとも、 それだけは証明できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateArmorSupportSystems_Dec</Label>
+    <String>工場では、 さまざまな フォースフィールド技術を 用いた装甲板の生産を 始めている。 その一部を艦載の 長距離発生装置に 応用すれば、 かなり離れた 場所にある物質に 硬化作用を生み出せる。 この技術を使えば、 艦隊のすべての艦船の 耐久力を大幅に 高められるだろう。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitSpecializationText.xml -->
+ 
+  <StringTable>
+    <Label>Unit_Citizen_Name</Label>
+    <String>市民</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Citizen_Dec</Label>
+    <String>市民の説明</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Leader_Name</Label>
+    <String>リーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Leader_Dec</Label>
+    <String>リーダーは統治画面で 割り当てることで、 文明のあらゆる能力を 6%以上高められ、 ペナルティなしで 再割り当てできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_General_Name</Label>
+    <String>将軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_General_Dec</Label>
+    <String>将軍は文明に5個軍団の 戦力を提供する。 また、 文明全体の惑星抵抗力を 3%高めるか、 特定のコロニーに 定住してその惑星の 抵抗力を 30%高めることもできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Administrator_Name</Label>
+    <String>行政官</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Administrator_Dec</Label>
+    <String>行政官は5の 行政官ポイントを提供し、 それは調査船、 コロニー、 宇宙基地によって 消費される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Commander_Name</Label>
+    <String>コマンダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Commander_Dec</Label>
+    <String>指揮官は宇宙艦に 割り当てることができ、 指揮官のレベルが 上がるにつれて艦船の 能力値が向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Spy_Name</Label>
+    <String>諜報員</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Spy_Dec</Label>
+    <String>諜報員は他文明に対して 使用できる。 惑星の妨害、 重要情報の押収、 自国惑星にいるかもしれない敵諜報員への対抗などを行う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Worker_Name</Label>
+    <String>労働者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Worker_Dec</Label>
+    <String>労働者は文明の 社会生産力を 3%高めるか、 代わりにコロニーに 定住させて社会生産力を 30%高めることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Defender_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Defender_Dec</Label>
+    <String>惑星に守備隊を提供する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_SlaveMaster_Name</Label>
+    <String>奴隷監督</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_SlaveMaster_Dec</Label>
+    <String>惑星上でのみ有効だが、 艦船生産力と社会生産力の 両方を25%高められる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Mechanic_Name</Label>
+    <String>整備士</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Mechanic_Dec</Label>
+    <String>このサイバネティック 生命体は艦船の速度を 1高め、 レベル毎に研究を +1%高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Scientist_Name</Label>
+    <String>科学者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Scientist_Dec</Label>
+    <String>科学者は文明の研究を 3%高めるか、 代わりにコロニーに 定住させて研究を 30%高めることができる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Engineer_Name</Label>
+    <String>エンジニア</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Engineer_Dec</Label>
+    <String>エンジニアは文明の 艦船生産力を 3%高めるか、 代わりにコロニーに 定住させて艦船生産を 30%高めることができる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Entrepreneur_Name</Label>
+    <String>起業家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Entrepreneur_Dec</Label>
+    <String>起業家は文明の経済を 3%高めるか、 代わりにコロニーに 定住させてその経済を 30%高めることができる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Spider_Name</Label>
+    <String>スパイダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Spider_Dec</Label>
+    <String>配置した惑星の視界を 大幅に広げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Celebrity_Name</Label>
+    <String>セレブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Celebrity_Dec</Label>
+    <String>セレブリティは文明の 士気を3%高めるか、 代わりにコロニーに 定住させてその士気を 30%高めることができる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Farmer_Name</Label>
+    <String>農家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Farmer_Dec</Label>
+    <String>農家は文明の食料生産を 3%高めるか、 代わりに特定のコロニーに 定住してそこの食料生産を 30%高めることができる。 (レベル毎に+1%)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Cleric_Name</Label>
+    <String>聖職者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Cleric_Dec</Label>
+    <String>聖職者は 既知宇宙全体にあなたの 影響力を広める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unit_Diplomat_Name</Label>
+    <String>外交官</String>
+  </StringTable>
+  <StringTable>
+    <Label>Unit_Diplomat_Dec</Label>
+    <String>外交官は 外交画面から他文明へ 派遣したり、 全体の影響力生産を 高めるのに使ったり、 特定の惑星へ送って地域の 影響力を劇的に 高めたりできる。</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

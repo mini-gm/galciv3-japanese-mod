@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PirateOutbreak_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>海賊の活動が 急増しているという報告が 届いています。 どうやら何者かが、 彼らに 高度なテクノロジー、 ひょっとすると艦船まで 提供しているようです。
+彼らに対処するには、 通常の備えではもはや 足りないかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この哀れな者たちから身を 守らなければならない。 我々から遠く 離れているかぎり、 彼らのことは我々の 関知するところではない。 [COLOR=BenevolentBlue](+40 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船と境界を 守らなければならない。 同盟国と協力して、 この脅威を排除する。 [COLOR=PragmaticGold](+40 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateOutbreak_MegaEvent_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この寄生虫どもを 一匹残らず狩り出し、 海賊行為の愚かさを 思い知らせてやる。 [COLOR=WarRed](+40 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

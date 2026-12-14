@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ResourceGlut_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>採掘技術に ブレイクスルーがありました。 採掘基地は、 これまで役に立たなかった 物質からも資源を 抽出できるようになり、 その結果、 手に入れられる デュランティウム、 ツリウム、 プロメシオンの 量がおよそ2倍になりました。 ほかの者が 同じ発見をする前に 確保することを 提案します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 これらの資源は、 民を守り、 コロニーを強化するのに 大いに役立つ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい鉱床をできるだけ 多く確保しなければならない。 すばやく動けば、 市場を独占できる。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ResourceGlut_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これらの 鉱床をすばやく確保し、 それを有効に使うための 兵器技術も確実に手に 入れなければならない。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

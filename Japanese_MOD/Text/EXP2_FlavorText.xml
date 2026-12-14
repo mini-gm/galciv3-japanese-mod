@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+		  </Requirements>
+		  <Text>直ちに意図を述べよ、 {PLAYERFACTION:2}。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+				<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>誰かと思えば。 まだ我々を 狩り足りないのか、 ドレンジンのクズめ?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+		
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_TERRAN</ListenerFaction>
+		  </Requirements>
+		  <Text>長らく隠れていた 従兄弟たちじゃないか。 銀河は 記憶にあるより 少々荒れているだろう?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
+			<ListenerFaction>FACTION_YOR</ListenerFaction>
+		  </Requirements>
+		  <Text>誰かと思えば。 まだ我々を 狩り足りないのか、 汚らわしいロボットの クズめ?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+	</FlavorTextDef>
+	
+	  <FlavorTextDef>
+	  <InternalName>FIRST_CONTACT_MAIN</InternalName>
+	   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_ONXY_HIVE</SpeakerFaction>
+		  </Requirements>
+		  <Text>我々に何の用だ、 地表を歩く者どもよ?</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   </FlavorTextDef>
+   
+   	  <FlavorTextDef>
+	  <InternalName>FIRST_CONTACT_MAIN</InternalName>
+   	   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_SYLNE</SpeakerFaction>
+		  </Requirements>
+		  <Text>見てください、 この銀河が 好むらしい奇妙な 多細胞生命体がまた一つ。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+	</FlavorTextDef>
+	
+</FlavorTextDefs>

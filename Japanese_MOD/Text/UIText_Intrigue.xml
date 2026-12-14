@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>BAZAAR_BUY_RESOURCES</Label>
+    <String>資源を購入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SELL_LABEL</Label>
+    <String>売却</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BUY_LABEL</Label>
+    <String>買う</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STOCK_LABEL</Label>
+    <String>利用可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_VALUE_LABEL</Label>
+    <String>価格</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_TOTAL_VALUE_LABEL</Label>
+    <String>合計金額:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_BUY_VALUE</Label>
+    <String>購入価格</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_SELL_VALUE</Label>
+    <String>売却価格</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MINUS_TEN</Label>
+    <String>-10</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MINUS_FIVE</Label>
+    <String>-5</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PLUS_TEN</Label>
+    <String>+10</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PLUS_FIVE</Label>
+    <String>+5</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BuyResourceFormat</Label>
+    <String>{OBJECTNAME}を購入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SellResourceFormat</Label>
+    <String>{OBJECTNAME}を売却</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_TRANSACTION_VALUE</Label>
+    <String>取引額:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_GAIN_FORMAT</Label>
+    <String>{AMOUNT} 獲得</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_SPEND_FORMAT</Label>
+    <String>{AMOUNT} 支払い</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NO_CHANGE</Label>
+    <String>同等</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NO_RESOURCES_TOOLTIP</Label>
+    <String>市場に 購入できる資源がなく、 あなたにも 売却できる 資源がありません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_BLOCKEDBYGOVERNMENT_TOOLTIP</Label>
+    <String>我々の政府は、 銀河市場との取引を 認めていません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_NOT_YOUR_TURN_TOOLTIP</Label>
+    <String>資源の取引ができるのは [BR]自分のターンのみです。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MARKET_CANT_AFFORD_TOOLTIP</Label>
+    <String>取引を 行う余裕がありません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>WORKSHOP_UPLOAD_DISABLED_COMMONWEALTH_FACTION</Label>
+    <String>連邦はワークショップに アップロードできません。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Setup_Label</Label>
+    <String>連邦の設定</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Choose_Civ_Label</Label>
+    <String>文明を選択</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Commonwealth_Change_Civ_Label</Label>
+    <String>文明を変更</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_LABEL</Label>
+    <String>連邦を作成</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_PROMPT_MESSAGE</Label>
+    <String>この惑星を首都として、 新しい連邦を 作成しますか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_REMOVE_PLANET_TTILE</Label>
+    <String>惑星を除外</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>COMMONWEALTH_REMOVE_MULTIPLE_PLANETS_MESSAGE</Label>
+    <String>この惑星を除外すると、 ほかの惑星が連邦の残りの 部分から 離れすぎてしまいます。 すべての惑星を 除外しますか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DEFAULT_COMMONWEALTH_NAME</Label>
+    <String>新{PLAYERFACTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DEFAULT_COMMONWEALTH_DESCRIPTION</Label>
+    <String>かつて{PLAYERFACTIONLONG}の一部だった 連邦国家</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_CantUseCapitalForCommonwealth</Label>
+    <String>首都を連邦に 譲ることはできません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_TooCloseToCapital</Label>
+    <String>この惑星は首都に 近すぎるため、 連邦に加えられません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_AlreadyAdded</Label>
+    <String>すでに連邦に 加えられています。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_TooFarFromOtherWorlds</Label>
+    <String>連邦の 惑星から遠すぎます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_CannotGiveYourLastWorld</Label>
+    <String>最後の惑星を連邦に 譲ることはできません!</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NoSuitablePlanetsFound</Label>
+    <String>連邦に加えるのに適した 惑星が 見つかりませんでした。 [BR][BR]要件:[BR]首都は 譲れません。 [BR]惑星を 3つ以上所有している 必要があります。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealth_Planet_Requirements_MinDistanceFromCapital</Label>
+    <String>[BR]首都から{AMOUNT}パーセクより 離れている 必要があります。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NoSuitableObjectsFound</Label>
+    <String>連邦に加えるのに適した 対象が見つかりません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_AlreadyCreatingACommonwealth</Label>
+    <String>すでに連邦を作成中です。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_NotEnoughPlanetsAdded</Label>
+    <String>連邦を作成するには惑星が 足りません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_MustSetACapital</Label>
+    <String>首都を 設定する必要があります。</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateLogo</Label>
+    <String>この連邦のロゴが、 ほかの文明のロゴと 同じです。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateLeaderName</Label>
+    <String>この連邦のリーダー名が、 ほかの文明のリーダー名と 同じです。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateDisplayName</Label>
+    <String>この連邦の表示名が、 ほかの文明の表示名と 同じです。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Commonwealth_HasDuplicateShortName</Label>
+    <String>この連邦の略称が、 ほかの文明の略称と 同じです。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_AtMaxNumPlayers</Label>
+    <String>既に最大数のプレイヤーが [BR]作成されています。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Error_Government_Cannot_Speak</Label>
+    <String>文明に外交を 行えない政府があります。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Init</Label>
+    <String>連邦の作成を初期化中に エラーが発生しました: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Cancel</Label>
+    <String>連邦の作成を 取り消しました。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_Commit</Label>
+    <String>連邦プレイヤーの作成中に エラーが発生しました: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_SetCapital</Label>
+    <String>この惑星を首都に 設定できません: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_AddObject</Label>
+    <String>{OBJECTNAME}を連邦に 加えられません: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_Message_Commonwealth_RemoveObject</Label>
+    <String>{OBJECTNAME}を連邦から除外中に エラーが発生しました: {DESCRIPTION}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ERROR_OBJECT_NOT_OWNED_COMMONWEALTH</Label>
+    <String>所有していない対象は 加えられません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_ActionDisabledWhileCreatingCommonwealthPlayer</Label>
+    <String>連邦プレイヤーの 作成中は、 この操作を行えません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Error_ActionDisabledWhileSavingFactionData</Label>
+    <String>勢力データの保存中は アクションが [BR]無効になります。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>View_Government_Title</Label>
+    <String>政府と連邦の管理</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Select_Government_Title</Label>
+    <String>政府の形態を選択</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Setup_Government_Available_Title</Label>
+    <String>利用可能な政府形態</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Setup_Government_Text</Label>
+    <String>文明の初期政府を 選択してください。 政府によって、 任命可能な内閣職が 決まります。 新しい政府は、 テクノロジーツリーの 「統治」ブランチで 研究できます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Description_Text</Label>
+    <String>民主主義は、 より小規模で 社会的な[BR]意識を 持つ文明の効率的な統治を [BR]可能にします。 しかし文明が 拡大[BR]したり、 戦争が勃発したりすると [BR]厄介なことになるかもしれません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Slots_Title</Label>
+    <String>内閣の役職:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Title</Label>
+    <String>管理者を役職に任命可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Assign_Title</Label>
+    <String>割り当てる</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Name_Title</Label>
+    <String>商務長官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Name</Label>
+    <String>大臣の名称</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Ministers_Slot_Bonuses</Label>
+    <String>ボーナス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Government_Name</Label>
+    <String>政府の名称</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Domestic_Government_Name</Label>
+    <String>政府</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMT_CHANGE_TURNS_COUNTDOWN</Label>
+    <String>政府の形態を 変更できるまで、 あと{AMOUNT}ターンです。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GOVERNMT_CHANGE_TURN_COUNTDOWN</Label>
+    <String>政府タイプを 変更できるように [BR]なるまで、 あと{AMOUNT}ターンです。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GOVERNMENT_CHANGE_BTN</Label>
+    <String>政府を変更</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMENT_CHANGE_APPROVAL_NEEDED</Label>
+    <String>支持率が低すぎます。 [BR]この政府形態に 変更するには[BR]少なくとも {AMOUNT}必要です。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>NEED_MORE_APPROVAL</Label>
+    <String>より高い支持率が 必要です。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CANNOT_UPGRADE_GOVERNMENT_SHIP</Label>
+    <String>政府を アップグレードできません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ERROR_OUT_OF_FACTION_DATA_STORAGE</Label>
+    <String>勢力データの 保存容量不足のため、 新しい勢力を 追加できません。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNKNOWN_PLANET_LABEL</Label>
+    <String>未知の惑星</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MyGovernmentLabel</Label>
+    <String>自分の政府</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ChangeGovernmentLabel</Label>
+    <String>政府を変更</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVAILABLE_RESOURCES_LABEL</Label>
+    <String>利用可能な資源</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TAX_RATE_LABEL</Label>
+    <String>税率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TAX_UNREST_LABEL</Label>
+    <String>不安</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COLONYLIMIT_LABEL</Label>
+    <String>コロニーが多すぎます</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MainUI_Market_Title</Label>
+    <String>市場</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Screen_Title</Label>
+    <String>銀河元老院を召集</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Screen_Pre_Title</Label>
+    <String>銀河元老院が集結</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Pre_Title</Label>
+    <String>元老院議員たちは投票の 準備ができている。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Election_Dialog_Title_Win</Label>
+    <String>{PLAYERFACTIONLONG}は {GOVERNMENTNAME:2} 政府に 投票します。</String>
+  </StringTable>
+  <StringTable>
+    
+    <Label>Election_Dialog_Title_Lose</Label>
+    <String>{PLAYERFACTIONLONG}は {GOVERNMENTNAME:1} 政府の 不信任に投票します。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Description_Win</Label>
+    <String>{PLAYERFACTIONLONG}は、 一般投票の{AMOUNT:1}%で 現政府に賛成票を 投じました。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Election_Dialog_Description_Lose</Label>
+    <String>{LEADERNAME}は本日、 {GOVERNMENTNAME:1}政府に 対する市民の支持を失い、 残念ながら {AMOUNT:1}%しか得票できず、 元老院は {GOVERNMENTNAME:2} 政府を樹立しました。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TopApprovingTitle</Label>
+    <String>最も賛成意見が多い惑星</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TopDissentingTitle</Label>
+    <String>最も反対意見が多い惑星</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>PartyBreakdownTitle</Label>
+    <String>政府別の内訳</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalSummaryTitle</Label>
+    <String>政府の概要</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentalBonusesTitle</Label>
+    <String>ボーナス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalNameTitle</Label>
+    <String>政府の名称</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalNameDec</Label>
+    <String>星間共和国は、 社会志向の 強い[BR]中小規模の文明の 効率的な統治を [BR]可能にします。 コロニーを 分散化[BR]することで、 通常よりも迅速に [BR]意思決定を行えます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalPartyName</Label>
+    <String>政党の名称</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentalPercent</Label>
+    <String>33%</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Title</Label>
+    <String>政府</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SelectGovernmentLabel</Label>
+    <String>政府を変更</String>
+  </StringTable>
+  
+<StringTable>
+  <Label>ElectionsHeldLabel</Label>
+  <String>[ICON=Hold_Election_Icon] 投票を行う</String>
+</StringTable>
+
+  <StringTable>
+    <Label>NoElectionsLabel</Label>
+    <String>[ICON=No_Election_Icon] 投票を行わない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ColonyLimitLabel</Label>
+    <String>[ICON=Colony_Limit_Icon] コロニー制限</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>MilitaryShipsOnlyLabel</Label>
+    <String>[ICON=Crisis_Icon] 危機:軍艦しか 建造できない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GalacticCurrencyLabel</Label>
+    <String>[ICON=Cyrptocurrency_Icon] 暗号通貨:銀河 マーケットが有効</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoDeclareWarLabel</Label>
+    <String>[ICON=Buraucracy_Icon] 官僚主義:宣戦布告できない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CanSendMissionsLabel</Label>
+    <String>[ICON=Controlling_Icon] 契約:ミッションを 送信可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoColonyLimitLabel</Label>
+    <String>[ICON=Galactic_Government_Icon] 銀河:コロニー制限なし</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoRushingLabel</Label>
+    <String>[ICON=Workers_Rights_Icon] 労働者の 権利:ラッシュ禁止</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ActiveGovernmentLabel</Label>
+    <String>有効な政府</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentSurveyLabel</Label>
+    <String>政府の調査</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentApprovalPastTurnsLabelFormat</Label>
+    <String>(過去{AMOUNT}週)</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentColoniesLabel</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] コロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPopulationLabel</Label>
+    <String>[ICON=Stat_Population_Icon] 総人口</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentUntilChangeLabel</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] 変更可能までのターン数</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentNextElectionLabel</Label>
+    <String>[ICON=Stat_Population_Icon] 投票までのターン数</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentApprovalLabel</Label>
+    <String>{AMOUNT} 平均支持率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Notification_selectGovernment_short</Label>
+    <String>政府を選択</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SpecialModifierStationedAtColony</Label>
+    <String>駐留時のコロニー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierSeparated</Label>
+    <String>{TARGET}、{TARGET:1}</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierLastStatFormat</Label>
+    <String>{TARGET} と {TARGET:1}</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SpecialModifierLastStatFormatOR</Label>
+    <String>{TARGET} または {TARGET:1}</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SpecialModifierFormat</Label>
+    <String>ボーナス {VALUE} から {TARGET}、{CONDITION}。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_HAPPY_TITLE</Label>
+    <String>[ICON=APPROVAL_HAPPY_ICON] 平均支持率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_CONTENT_TITLE</Label>
+    <String>[ICON=APPROVAL_CONTENT_ICON] 平均支持率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>AVERAGEAPPROVAL_SAD_TITLE</Label>
+    <String>[ICON=APPROVAL_SAD_ICON] 平均支持率</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_Name</Label>
+    <String>違法な輸送</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_ShortDec</Label>
+    <String>全ての貿易ルートで クレジットに[BR]加えて 密輸品も 持ち帰るようになる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GreedTrait4b_Dec</Label>
+    <String>少しの 創造的な管理により、 我々の[BR]トレーダーは 貿易相手にほぼ[BR]気づかれずに、 異文明から 貴重な[BR]禁制品を 輸入可能になりました。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPrerequsTooltipHeader</Label>
+    <String>アンロック</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPrerequsTooltipLockedHeader</Label>
+    <String>無いと利用不可</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Ship_Color_Government</Label>
+    <String>政府</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commonwealths_Tab_Label</Label>
+    <String>連邦</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CHANGE_GOVERNMENT_CONFIRM_TITLE</Label>
+    <String>政府の形態を 変更しますか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CHANGE_GOVERNMENT_CONFIRM_MSG</Label>
+    <String>一度変更すると、 再び変更できるまで {VALUE}週待つ必要があります。 よろしいですか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NotEnoughColoniesFormat</Label>
+    <String>政府の変更を 開始するには、 少なくとも{VALUE}個の コロニーを [BR]所有する 必要があります。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ProductionSubWnd_Taxes_Entry</Label>
+    <String>[ICON=Stat_Wealth_Icon] 税金</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ProductionSubwnd_Colony_Net_income</Label>
+    <String>[ICON=Stat_Wealth_Icon] コロニーの収入</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TargetTypeHeaderFormat</Label>
+    <String>{TARGET}を対象:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GOVERNMENT_UNLOCKED_LABEL</Label>
+    <String>%s政府</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_ship_postfix</Label>
+    <String>[ICON=Guardian_Fighters_Icon] {OBJECTNAME} [COLOR=UIDefaultHighlight](ユニーク艦船)[/COLOR]</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UniqueShip</Label>
+    <String>ユニーク艦船</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ToStationedColony</Label>
+    <String>駐留コロニーへ:</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealth_Title</Label>
+    <String>連邦の管理と作成</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealth_Create</Label>
+    <String>新しい連邦を作成</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Planet_Context_Commonwealth</Label>
+    <String>新しい連邦</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_List_Header</Label>
+    <String>{PLAYERFACTION}の連邦</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Colonies</Label>
+    <String>[ICON=Stat_Planet_Class_Icon] コロニー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Power</Label>
+    <String>[ICON=Stat_Faction_Power_Icon] パワー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_Wealth</Label>
+    <String>[ICON=Stat_Credits_Icon] 財産</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Government_Commonwealths_TradeRoutes</Label>
+    <String>[ICON=Stat_Trade_Icon] 貿易ルート</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>SelectGovernmentBeforeLeavingTitle</Label>
+    <String>政府を選択</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SelectGovernmentBeforeLeaving</Label>
+    <String>政府を選択し「政府の 変更」を押して[BR]開始時の 政府を選択してください。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NoGovernmentLabel</Label>
+    <String>政府の形態を 選択していません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentRequirementsLabel</Label>
+    <String>要件</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentBonusesLabel</Label>
+    <String>効果</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipFighterDesc</Label>
+    <String>強力な戦闘艦</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentRequiresFormat</Label>
+    <String>{OBJECTNAME} の要件:</String>
+  </StringTable>
+
+    <StringTable>
+    <Label>Customize_Commonwealth_Edit_Label</Label>
+    <String>連邦をカスタマイズ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_CAPITAL</Label>
+    <String>首都</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_ADDED</Label>
+    <String>追加済み</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_AVAILABLE</Label>
+    <String>利用可能</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>COMMONWEALTH_PLANETLIST_UNAVAILABLE</Label>
+    <String>利用不可</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_ADD_BUTTON_TOOLTIP</Label>
+    <String>惑星を連邦に加えます</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_REMOVE_BUTTON_TOOLTIP</Label>
+    <String>惑星を連邦から除外します</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SET_CAPITAL_BUTTON_TOOLTIP</Label>
+    <String>この惑星を連邦の首都に 設定します。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SHIPYARD_BUTTON_TOOLTIP</Label>
+    <String>この惑星は造船所を 支援しています。 割り当て直さない限り、 造船所は 連邦のものになります。</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>CREATE_COMMONWEALTH_SHIPS_BUTTON_TOOLTIP</Label>
+    <String>排出しない限り、 この惑星の 軌道上にある艦船は 連邦のものになります。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALERT_OtherChangedGovernment</Label>
+    <String>%sを %s 政府に変更</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ILLEGAL_TRADEROUTE</Label>
+    <String>奴隷貿易ルート</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentExtrasTooltip_ColonyLimit</Label>
+    <String>全体的な支持率 ペナルティを [BR]受けはじめる前に、 この政府が [BR]サポートできる コロニーの数です。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CommonwealthParsecs</Label>
+    <String>連邦のパーセク</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultPlayerPartyName</Label>
+    <String>ロイヤリスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultOpponentPartyAName</Label>
+    <String>アナーキスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DefaultOpponentPartyBName</Label>
+    <String>廃止派</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Creating_Commonweath_Title</Label>
+    <String>連邦を作成中</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>RunElectionButton</Label>
+    <String>投票を実行</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ElectionResultsUnknownPartyLabel</Label>
+    <String>???</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Market_No_Resources</Label>
+    <String>現在、 銀河マーケットプレイスで [BR]利用できる 資源はありません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Market_No_Resources_To_Sell</Label>
+    <String>あなたの文明には [BR]銀河 マーケットプレイスで [BR]販売できる 資源がありません。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesScreenHeader</Label>
+    <String>銀河は危機に瀕している</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesHeader</Label>
+    <String>危機ヘッダー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesText</Label>
+    <String>危機テキスト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisesOrders</Label>
+    <String>いかがいたしましょう?</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisesOptionTitle</Label>
+    <String>危機オプション</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisManagerUnlockTooltip</Label>
+    <String>危機を正常に完了すると、 [BR]危機管理者の割り当てが [BR]アンロックされます。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisManagerClickToChange</Label>
+    <String>クリックして変更</String>
+  </StringTable>
+  
+</StringTableList>

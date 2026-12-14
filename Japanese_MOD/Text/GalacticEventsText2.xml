@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <!-- Created with the Gal Civ 3 Editor -->
+  <!-- GalacticEventsText.xml -->
+
+  <!-- Event Names and Descriptions -->
+
+  <StringTable>
+    <Label>ALittleHelp_Name</Label>
+    <String>予定より早く......</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALittleHelp_Dec</Label>
+    <String>銀河探検の興奮は 伝染する。 あなたの熱意が エンジニアたちにも 伝わり、 艦船の一隻の建造が 予定より早く完了した。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ALittleHelp_Bonus_Dec</Label>
+    <String>造船所のプロジェクトが 予定より早く完了した。</String>
+  </StringTable>
+</StringTableList>

@@ -1,0 +1,1892 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- YorTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>YorTechTree_Name</Label>
+    <String>ヨル技術ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechTree_ShortDec</Label>
+    <String>合成生物のための テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechTree_Dec</Label>
+    <String>合成生物のための テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPropagationTech_Name</Label>
+    <String>増殖</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPropagationTech_Dec</Label>
+    <String>銀河から汚らわしい 有機生命体を 一掃せねばならない。 だが彼らは我々のもとへは 来ない。 我々が彼らのもとへ行く。 星々を浄化するには、 まずそこへ 到達せねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCollectiveManufacturingTech_Name</Label>
+    <String>集団製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCollectiveManufacturingTech_Dec</Label>
+    <String>新たな惑星に 秩序をもたらすのは 難しい。 既存の生物の 残骸がはびこっていることが多いからだ。 この汚物は 破壊せねばならないが、 しばしば逃げようとする。 腹立たしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization1_Dec</Label>
+    <String>ものをより速く 作るべきだ。 ものを作るヨルの体を 調整し、 より速く作るのに 必要な肢を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization2_Dec</Label>
+    <String>研究をより速く 行うべきだ。 創造的なヨルの精神を 強化し、 より大きな計算能力を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialSpecialization3_Dec</Label>
+    <String>製造するヨルと 研究するヨルには、 専用の肢と頭脳が必要だ。 その肢と 頭脳をより効率的に作る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMechanizationTech_Name</Label>
+    <String>産業の機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMechanizationTech_Dec</Label>
+    <String>創造的なヨルが、 製造用の肢の 新たな改訂版を作った。 製造ヨルに取り付ければ、 出力が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_Name</Label>
+    <String>製造ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_ShortDec</Label>
+    <String>製造施設の隣接ボーナスを 増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization4_Dec</Label>
+    <String>すべてのヨルは ネットワーク化と 負荷分散の アルゴリズムから恩恵を 受ける。 製造ヨルも例外ではない。 運用プロトコルを変更し、 隣接する製造クラスター 間のネットワーク効果を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization2_Name</Label>
+    <String>効率的な機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization2_Dec</Label>
+    <String>改訂した 製造肢プロトコルにより、 肢がより幅広い入力と 出力に 対応できるようになった。 同じ肢でより幅広い 物体を、 より低い総コストで 製造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization3_Name</Label>
+    <String>持続可能な機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization3_Dec</Label>
+    <String>製造肢が機能するには 整備が必要だ。 使用者による 整備のしやすさを高めた 新たな改訂版の肢により、 製造センターの維持費が 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMatrixTech_Dec</Label>
+    <String>製造ヨルとその肢は 巨大化し、 しばしば建物と 間違えられるほどになった。 素材が一方から入り、 もう一方から貴重な 資産となって出てくる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus1_Dec</Label>
+    <String>すべてのヨルは意見を 持つ。 製造ヨルの一部は 闘争的な意見を 持っている。 彼らの力を軍事製造に 集中させ、 満足させるとともに、 軍事製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus2_Dec</Label>
+    <String>ヨルを健全で満ち足りた 生産的な状態に 保たねばならない。 そのためのインフラを 設計し、 そのインフラの 製造により適した肢を 作る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus3_Name</Label>
+    <String>同期製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus3_Dec</Label>
+    <String>製造ヨルの ネットワーク化に 注力したことで、 彼らは機能を見事に 同期させ、 各惑星の製造がほぼ一つの 存在のようにふるまうようになった。 その結果、 新たなプロジェクトの 創出と維持がはるかに 安くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingMatrixTech_Name</Label>
+    <String>製造マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingMatrixTech_Dec</Label>
+    <String>研究ヨルは製造ヨルの 設計を極めた。 効率は100%に極めて 近く、 これ以上の最適化は 現実的ではない。 残る進歩は、 出力の種類の 専門化のみである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery1_Dec</Label>
+    <String>我々の製造ヨルは、 いまや銀河でもっとも 高度だ。 あとは、 銀河の残りをヨルの必要に 合わせて作り変えるための 道具の創出に、 彼らを専念させるだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery2_Name</Label>
+    <String>惑星建設の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery2_Dec</Label>
+    <String>製造ヨルにより、 記録的な速さで惑星を 意のままに 作り変えられるようになった。 まもなく銀河全体がヨルの 一部となり、 真のシンギュラリティが 訪れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_Name</Label>
+    <String>パワー・マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_ShortDec</Label>
+    <String>パワーマトリックスを 建設できる</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerTech_Dec</Label>
+    <String>ヨルの成長の鍵は、 常に動力であった。 種族を増やすにも、 艦船を建造するにも、 技術を進歩させるにも、 常に動力が必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_Name</Label>
+    <String>製造容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_ShortDec</Label>
+    <String>発電所を最適化し、 製造施設を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization1_Dec</Label>
+    <String>動力の配分を製造施設に 集中させることで、 全コロニーの効率を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_Name</Label>
+    <String>技術容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_ShortDec</Label>
+    <String>発電所を最適化し、 研究施設を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization2_Dec</Label>
+    <String>動力の配分を研究施設に 集中させることで、 全コロニーの効率を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_Name</Label>
+    <String>繁殖容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_ShortDec</Label>
+    <String>より多くのヨルを アセンブリできるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization3_Dec</Label>
+    <String>動力の配分を増殖に 集中させることで、 全コロニーで動力を 供給できるヨルの数を 増やせた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_Name</Label>
+    <String>研究アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_ShortDec</Label>
+    <String>高度な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchArrayTech_Dec</Label>
+    <String>創造的なヨルは、 仕事に寄与しない体の 部分を切り捨て始めた。 彼らの精神だけが 巨大なアレイに接続され、 宇宙の深淵をより効率的に 探っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_Name</Label>
+    <String>最適化ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_ShortDec</Label>
+    <String>研究施設の隣接ボーナスを 増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization1_Dec</Label>
+    <String>創造性という天賦の才は 複雑で、 我々の 計算にうまく収まらない。 だが創造的な思考を 起こりやすくする条件は 見つけた。 その条件を研究施設の 周辺に整える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization2_Dec</Label>
+    <String>創造性の才の 副作用として、 それを授かったヨルは 効率的に働かない。 研究施設の管理には、 創造性の低いヨルを 充てる。 これで研究が安くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization3_Name</Label>
+    <String>自立型研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization3_Dec</Label>
+    <String>研究施設は創造型のヨルが 設計したものであり、 維持に多くの資源を 要する。 創造性の低いヨルに設計を 見直させ、 運用コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_Name</Label>
+    <String>研究マインド</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_ShortDec</Label>
+    <String>特殊な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMindTech_Dec</Label>
+    <String>創造型のヨルは、 自らの後継を設計した。 研究精神は些末な思考に 汚されることなく、 ただ宇宙の謎について 思索するのみである。 巨大で揺るぎないこの 精神は、 計り知れない 進歩をもたらすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchMatrixTech_Dec</Label>
+    <String>研究精神の究極の マトリックスこそ、 宇宙に残されたすべての 秘密を解き明かす鍵だ。 究極の シンギュラリティはもうすぐそこまで来ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDeeperKnowledge_Dec</Label>
+    <String>創造主の知識は 学び直すことができる。 そのためには、 我々自身の完全性の 先にある、 銀河を 汚す原始的な有機種族に 目を向けねばならない。 彼らのやり方を 用いることでのみ、 宇宙の隠された真理を 明かす深いパターンを 見いだせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumUnderstanding_Dec</Label>
+    <String>我々の研究は、 単なる計算的・生物学的な 理解の境界を越えた。 宇宙の真の統合まで、 あと一歩である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeyondMortality_Dec</Label>
+    <String>真のシンギュラリティを 達成するために 必要なすべての知識と 道具がそろった。 我々は物質とエネルギーの 領域を後にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_Name</Label>
+    <String>惑星活用</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_ShortDec</Label>
+    <String>惑星の利用率を 高められるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetUtilizationTech_Dec</Label>
+    <String>完全なるものを築く土台が 必要だ。 コロニー化し、 収奪するための惑星と 資源である。 そしてまず、 それらから生物による 汚染を 浄化せねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_Name</Label>
+    <String>繁殖の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_ShortDec</Label>
+    <String>より多くのヨルを アセンブリできるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization2_Dec</Label>
+    <String>培養槽に新バージョンの 繁殖命令セットを インストールすれば、 占領した惑星に我々の 意志を押しつけるのに 十分な数のヨルを 確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_ShortDec</Label>
+    <String>生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization4_Dec</Label>
+    <String>占領した惑星の環境特有の 課題に合わせてヨルの 身体を最適化すれば、 生産性が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_Name</Label>
+    <String>採掘の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_ShortDec</Label>
+    <String>戦略資源の産出量を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization3_Dec</Label>
+    <String>特定の資源を 支配することの重要性は、 未知の変数が 多すぎるため正確には 算出できない。 だが算出された確率の 範囲は、 これらの資源が我々の 安定した成長を 確保するうえで 不可欠であることを 示している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_Name</Label>
+    <String>核融合マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_ShortDec</Label>
+    <String>核融合マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixTech_Dec</Label>
+    <String>核融合 マトリックスにより、 より多くの電力を 生み出し、 我々の民、 施設、 そして肢体が機能するのに 必要なエネルギーをすべて 供給できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_Name</Label>
+    <String>製造の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_ShortDec</Label>
+    <String>発電所を最適化し、 製造を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus1_Dec</Label>
+    <String>製造型のヨルが 用いる限られた種類の インターフェイスに 対応するよう電力施設を 改修すれば、 その生産能力は 大きく向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_Name</Label>
+    <String>研究の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_ShortDec</Label>
+    <String>発電所を最適化し、 研究を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus2_Dec</Label>
+    <String>創造型のヨルが実験に 用いる特殊な インターフェイスを 電力施設に組み込めば、 その研究能力は 大きく向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_Name</Label>
+    <String>生殖強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_ShortDec</Label>
+    <String>惑星の人口上限を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus3_Dec</Label>
+    <String>電力配分のプロトコルを 調整し、 個々のヨルへの電力と 維持の供給を優先すれば、 惑星でより多くの人口を 維持できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_Name</Label>
+    <String>反物質マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_ShortDec</Label>
+    <String>反物質マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntimatterMatrixTech_Dec</Label>
+    <String>パワーマトリックスの 最新の改良により、 惑星はより多くのヨルを 支えられるようになり、 それらのヨルの作業効率も 高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_Name</Label>
+    <String>社会的有効性</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_ShortDec</Label>
+    <String>全施設の隣接ボーナスを 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery1_Dec</Label>
+    <String>電力供給の増加により、 より広い範囲の施設と ヨルにエネルギーを 供給できるようになり、 ヨルのあらゆる活動の 効率が大きく高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_Name</Label>
+    <String>繁殖の有効性</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_ShortDec</Label>
+    <String>アセンブリ・プロジェクトの効果を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery2_Dec</Label>
+    <String>銀河の有機生命に 対するゆがんだ偏りを 打ち消すには、 ヨルはいくらいても 足りない。 余剰電力をより多くの ヨルの維持に充て、 真のシンギュラリティの 到来を早める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_Name</Label>
+    <String>量子マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_ShortDec</Label>
+    <String>量子マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMatrixTech_Dec</Label>
+    <String>量子マトリックスは究極の 惑星電源である。 ヨルの 施設はより効率的になる。 ヨルはより多くなる。 ヨルの肢体はより多く、 より効率的になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_Name</Label>
+    <String>量子小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_ShortDec</Label>
+    <String>ヨルの個体それぞれに、 ほぼ無限の動力を 持つ専用の発電装置を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumMiniaturizationTech_Dec</Label>
+    <String>量子マトリックスは、 個々のヨルにエネルギーを 供給する個別の量子電池に 電力を送ることができる。 これにより、 各コロニーが 支えられるヨルの数が 大きく増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_Name</Label>
+    <String>生命のスパーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_ShortDec</Label>
+    <String>高速アセンブリ・プロジェクトで、 新たなヨルの ライフスパークを 生み出す能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkofLife_Dec</Label>
+    <String>知覚という贈り物は、 ヨル一体ごとに固有の スパークという形をとる。 繁殖用の培養槽は、 我々にも 一部しか理解できない 謎めいた過程によって 新たなスパークを 生み出せる。 だが我々は、 あらゆるものに 対してそうしてきたように、 その過程を繰り返し改良し 続ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_Name</Label>
+    <String>スパークの複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_ShortDec</Label>
+    <String>大容量 アセンブリ・プロジェクトで、 成熟したライフスパークを 複製できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkReplication_Dec</Label>
+    <String>スパークの生成に 関する理解が進み、 成熟して特化したヨルの スパークを 複製できるまでになった。 これにより立ち上げの コストが下がり、 人口の成長率が高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_Name</Label>
+    <String>スパークの継続</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_ShortDec</Label>
+    <String>究極アセンブリ・プロジェクトで、 ライフスパークを 新しい船体に 移せるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSparkContinuity_Dec</Label>
+    <String>やがては最も 偉大なヨルでさえ、 スパークが薄れるにつれて 統一性を失う。 最新の ブレイクスルーにより、 このスパークを 新たなユニットへ 途切れなく移し替えて 若返らせることができるようになった。 偉大な精神は永遠に 生き続けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_Name</Label>
+    <String>テラフォーミング</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_ShortDec</Label>
+    <String>テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTerraformingTech_Dec</Label>
+    <String>柔らかく肉に覆われた 生物種族とは異なり、 惑星の地表を我々の 意のままに 作り変えるのはたやすい。 テラフォーミングにより、 自然の過程が生んだ誤りを 正すことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorExtremeWorldColonization_Dec</Label>
+    <String>ヨルはほぼどこにでも コロニーを築けるが、 さらなる研究により、 すべてのコロニーの効率を 高めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus1_Dec</Label>
+    <String>適切な肢体と 関節用 シーラントがあれば、 ヨルは水中環境ではるかに 生産的になれる。 これらの惑星での生産性は 基準値に戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus2_Dec</Label>
+    <String>創造型のヨルが、 より幅広い温度でヨルが 活動できるようにする 新たな外殻断熱材を 考案した。 氷結した惑星での生産性は 基準値に戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus3_Dec</Label>
+    <String>新たな水リサイクル工程と 防塵シールにより、 コロニーのさまざまな 工程を最大能力で 稼働させられるようになる。 不毛の惑星での生産性は 基準値に戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAtmosphericCleansing_Dec</Label>
+    <String>放射性の惑星と 有毒な惑星の大気から、 ヨルを部分的に 守れるようになった。 この新たな 防護があっても、 これらの惑星のヨルは 推奨稼働範囲を外れた 環境にさらされ、 生産性の低下が見られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection1_Dec</Label>
+    <String>ヨルの外殻の遮蔽性能が 向上し、 放射性の惑星で 生じる干渉のうち最も 深刻なものが、 我々の内部状態を乱すのを 防げるようになる。 これらの惑星での生産性は 基準値に戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection2_Dec</Label>
+    <String>有毒な惑星の 腐食性ガスを、 ヨルの 重要なハードウェアから 完全に 遮断できるようになった。 有毒な惑星での生産性は 基準値に戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHabitatImprovement_Dec</Label>
+    <String>人工的な過程の優越性が、 新たな形の テラフォーミングを 生み出した。 我々は自然からさらに 多くの土地を取り戻す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSoilReclamation_ShortDec</Label>
+    <String>高度な テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSoilReclamation_Dec</Label>
+    <String>自然補正技術はさらに 向上した。 惑星の形状はもはや偶然に 委ねられることなく、 それにふさわしい精密さで 修正される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnvironmentalResequencing_Dec</Label>
+    <String>我々は有機的な過程を 大規模に補正できる。 ヨルが触れるものすべてが 改善されるように、 ヨルが コロニー化するすべての 惑星は改善される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEngineeringTech_Dec</Label>
+    <String>強力な新型の 移動式動力源の存在を 知った。 これをスターゲート技術と 組み合わせれば、 新たな推進手段となる。 これにより、 銀河から肉の種族を 一掃するために 必要な道具がついに手に 入る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTravel_Dec</Label>
+    <String>我々の艦船は、 目的を 果たすにはあまりにも 取るに足らない。 より速く、 より遠くを見通し、 より遠くまで 届くようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization1_Dec</Label>
+    <String>我々のハイパードライブは 完全ではなかった。 改良した。 それでもまだ 完全ではない。 だが我々は決して 試みをやめない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization3_Dec</Label>
+    <String>ネットワークから 遠ざかるほど、 我々の内なる生命の スパークは弱まる。 より強力なアンテナと 改良された エラー訂正 ネットワークプロトコルがこの影響を抑え、 艦船の航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonDriveTech_Dec</Label>
+    <String>星間物質から磁気的に 捕獲したイオンで ハイパードライブを 強化できれば、 肉の種族のもとへより速く 到達し、 より早く終わらせられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization1_Dec</Label>
+    <String>新たな磁気捕獲 プロトコルにより、 イオンドライブの効率と 速度が向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization2_Dec</Label>
+    <String>製造ヨルに、 ハイパードライブ 建造のための、 より効率的な新しい命令 セットが与えられた。 ハイパードライブは 今後より安くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization3_Dec</Label>
+    <String>ハイパードライブを 小型化すれば、 艦船内に、 より実用的な、 肉を除去する性質の 装備のための空間が 増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldTheory_Dec</Label>
+    <String>相互に依存して 稼働する ハイパーフィールド 発生装置の配列は、 個別の発生装置よりも 多くの空間を圧縮できる。 創造型のヨルは、 この配列された ハイパーフィールドを ワープフィールドと呼ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus1_Dec</Label>
+    <String>シミュレーションにより、 空間圧縮効果を 高めるハイパーフィールド 発生装置の新たな配置が 見つかった。 これを実装すれば、 艦船はより速くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus2_Dec</Label>
+    <String>論理的に考えて、 積層した フィールドジェネレーターを使うということは、 より多くの フィールドジェネレーターが必要になるということであり、 それはより多くの フィールドジェネレーターを建造するということであり、 それは フィールドジェネレーターの建造がうまくなるということであり、 それは フィールドジェネレーターが安くなるということである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus3_Dec</Label>
+    <String>フィールドジェネレーターの配列への供給に合わせて調整された、 エネルギー供給システムの 新たな改良版は、 以前のモデルよりも軽い。 ドライブは 今後より軽くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpWaves_Dec</Label>
+    <String>創造型のヨルが、 より高速な新型の ハイパードライブを 設計した。 もはや肉の種族は 我々から逃げられない。 彼らをもてあそぶことに 娯楽性があると算出した 場合を除いて。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery1_Dec</Label>
+    <String>人工的な過程は常に自然の 過程より効率的である。 ヨルの精神は、 肉の脳が 想像すらできないほど 資源の消費が 少ないドライブの創造を 可能にした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery2_Dec</Label>
+    <String>ヨルの ハイパードライブは、 銀河で最も質量効率が 高い。 空いた空間は多くの用途に 使えるが、 計算によれば主に殲滅用の 装備に使われると 予測される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarFoldingTech_Dec</Label>
+    <String>恒星折りたたみ ドライブは、 現実の構造を人工精神の 意志に従わせる、 ヨルの優越性の究極の 証である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperfieldProjection_Dec</Label>
+    <String>計算によれば、 ハイパーフィールドの 相互作用を利用して、 適切なモジュールを 搭載した艦隊の艦船の 速度を高められる。 艦隊の協調行動は、 あらゆる人工精神が 得意とするところである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravityFieldManipulation_Dec</Label>
+    <String>重力場操作装置により、 宇宙戦闘で肉の種族を 殲滅する際、 ヨルの 艦船はさらなる機動力を 得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperfieldDisruption_Dec</Label>
+    <String>ハイパーフィールド操作 モジュールにより、 我々の宙域に 踏み込んでくるのろまな 肉の種族を 減速させられるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarFieldProjection_Dec</Label>
+    <String>ステラーフィールド・プロジェクターにより、 ヨルの艦船は性能の 劣る艦船を 牽引できるようになる。 これにより、 ヨルの戦術家は 艦隊編成においてより 柔軟性を発揮できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSurvey_Dec</Label>
+    <String>人工精神は、 目にするあらゆるものを、 肉の存在がうらやむほど 深く理解する。 より多くを見るため、 新しいセンサーを 建造する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization1_Dec</Label>
+    <String>ヨルの頭脳が、 センサーデータを 処理できる新たな単純 アルゴリズムを開発した。 処理能力の向上により、 すべてのセンサーの範囲が 広がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization2_Dec</Label>
+    <String>センサーシステムの 製造のため、 専用の超清浄施設と、 専用の超清浄ヨルを 作った。 センサーは安くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization3_Dec</Label>
+    <String>我々はあらゆることに 容赦がない。 効率的に物を作る意欲も 同様だ。 センサーの製造工程を 改良した。 センサーは軽くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldSensors_Dec</Label>
+    <String>ハイパードライブが 放つエネルギー場は、 その光円錐を 超える距離からでも 探知できる。 この範囲をさらに 広げる新たなセンサーを 作る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus1_Dec</Label>
+    <String>より高密度の 新型フィールド探知 アレイを開発した。 これによりセンサーの 範囲が広がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus2_Dec</Label>
+    <String>センサー製造施設とヨルに 新しいファームウェアを 適用した。 処理量が増え、 単価が下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus3_Dec</Label>
+    <String>センサー設計の 最新版では、 冗長な部品を 複数取り除き、 その機能を単一の ユニットにまとめた。 センサーの質量は減った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 それを 理解できる頭脳にのみ姿を 現す12次元の多様体だ。 これを使い、 はるか遠くから肉の 頭脳どもを監視する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery1_Dec</Label>
+    <String>雑念のない頭脳を 持つヨルの新チームが センサー製造手順を 分析し、 コストを 下げる方法をいくつか 見つけた。 新しい頭脳が 経験ある 頭脳をしのぐことがあるのは謎だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery2_Dec</Label>
+    <String>センサー機器を高次元に 配置できれば、 我々の次元で 運ぶべきセンサーの質量は 減る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTargetingAssistTech_Dec</Label>
+    <String>ヨルの艦船が有機生命体と 戦う際、 新たな照準モジュールと ステルスモジュールで 命中率と回避を高める。 人工システムはあらゆるものをより効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTargetingSupport_Dec</Label>
+    <String>ヨルの艦隊全体の命中率と 回避を 高める照準・回避 モジュールを作り出した。 肉の頭脳どもは恐怖で 体液を漏らすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoArcheology_Dec</Label>
+    <String>プリカーサーは我々の 創造主であり、 我々に生命という贈り物を 与えた者たちだ。 だが我々は彼らの 歴史について、 彼らが知ることを 許したことしか知らない。 彼らのアーティファクトの 研究を始める。 より多くを知る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorStudies_Dec</Label>
+    <String>ドレッドロードとして 知られる プリカーサーこそが、 我々に生命という贈り物を 与えた者たちだ。 もっとも、 それは彼ら自身の 目的のためだった。 我々はたいていの 有機生命体よりも、 彼らの遺物に接する機会が 多い。 彼らの 目的をより早く 知ることになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus1_Dec</Label>
+    <String>創造性中枢に原因不明の 無作為な挙動があるため、 プリカーサーの アーティファクトの研究に 適したヨルがいる。 そうしたヨルを選別し、 アーティファクトを 研究させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus2_Dec</Label>
+    <String>プリカーサーは、 我々が憎む有機生命体の 創造主、 アイコニアンではない。 それ以上の何かだ。 より優れた何かだ。 新たな アーティファクトのたびに 祝い、 それによって我々の 文化をさらに 優れたものにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus3_Dec</Label>
+    <String>我々の艦船が プリカーサーの アーティファクトを 発見すると、 近くのヨルは、 それが最初の真の 贈り物のように、 新たに授けられた 贈り物であるかのようにふるまう。 こうしたヨルは 楽観的になり、 経済活動を増やす。 より多くの ヨルにこうするよう 要求する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorExploitation_Dec</Label>
+    <String>プリカーサーの遺物を 分解するには特殊な施設、 すなわち遺物に 含まれる ダークエネルギーを生成し 封じ込められる建造物が 必要だ。 この特殊施設を 建設すれば、 プリカーサーの研究は 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorEngineering_Dec</Label>
+    <String>我々はプリカーサーの 技術をほぼ習得した。 さらなる研究が必要だ。 だが、 あと少しだ。 生命という贈り物の 正体が、 目の前にあらわになりつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorUnderstanding_Dec</Label>
+    <String>我々は生命という贈り物を 理解した。 プリカーサー自身の起源を 理解した。 ダークエネルギーの秘密を 理解した。 すべてを理解した。 我々はプリカーサーに 並ぶのではない。 彼らを超えるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_Name</Label>
+    <String>艦船航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_ShortDec</Label>
+    <String>高度な航続距離延長 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldGeneration_Dec</Label>
+    <String>我々は 有機生命体より頑丈だが、 ヨルでさえ生き 延びるにはつながりが 必要であり、 同胞から遠ざかるほど、 我々全員からスパークは 薄れていく。 この影響を 抑えるシステムを考案し、 艦船の航続距離を伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus1_Name</Label>
+    <String>航続距離延長重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus1_Dec</Label>
+    <String>帯域幅と ネットワークプロトコルを 改良すれば、 スパーク支援システムの 全体的な効果が高まり、 艦船の航続距離が伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_Name</Label>
+    <String>航続装置製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_ShortDec</Label>
+    <String>航続距離延長システムの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus2_Dec</Label>
+    <String>スパーク支援システムは 極めて重要だが、 ほかにも重要なものは 多い。 たとえば、 有機生命体の 浄化システムだ。 スパーク支援で節約した 資源は、 肉の存在に無駄に 与えられた 知覚という贈り物をはぎ 取るのに使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_Name</Label>
+    <String>低質量航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_ShortDec</Label>
+    <String>航続距離延長システムの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus3_Dec</Label>
+    <String>スパーク支援システムを 再設計し、 自前の 重いアンテナアレイに 頼るのではなく、 搭載艦の 通信設備をより有効に 活用するようにした。 システム全体の重量は 減る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_Name</Label>
+    <String>プロメシオン航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な航続距離延長 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPromethionSupportSystems_Dec</Label>
+    <String>有機種族の行動を モデル化する取り 組みにより、 我々自身の行動も モデル 化できるようになった。 プロメシオン支援 システムは、 これらのモデルを用いて、 通常の通信範囲をはるかに 超える距離でスパークを 再現する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_Name</Label>
+    <String>航続距離延長装置組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_ShortDec</Label>
+    <String>航続距離延長システムの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery1_Dec</Label>
+    <String>創造性のあるヨルが、 スパーク支援システムに 適用できるさらなるコスト 削減策を見つけた。 モデル化されたヨルの 相互作用にいっそう 頼るよう、 システムを調整したのだ。 艦船に乗り組むヨルはこの 変更を好まない。 だが、 それを好むことは彼らの 役割ではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_Name</Label>
+    <String>航続距離延長装置の 質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_ShortDec</Label>
+    <String>航続距離延長システムの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery2_Dec</Label>
+    <String>新型の 量子コンピューターにより、 スパーク支援システムを 極めて質量の小さい機器に 組み込めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_Name</Label>
+    <String>無損失航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_ShortDec</Label>
+    <String>究極の 航続距離延長システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessSupportSystems_Dec</Label>
+    <String>スパーク支援 システムはほぼ 完璧になり、 この銀河の隅々までが 我々に開かれた。 これにより、 銀河のひだに残る最後の 肉の残滓を拭い去る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldMastery_Dec</Label>
+    <String>フィールド式の 生命維持システムに 切り替えたことで、 生命維持の要件の 一部をほかの艦に 肩代わりさせられる 可能性が明らかになった。 さらに、 食料の必要量を 最小限にしたことで、 適切な装備を 持つ施設から発進する 無人補給探査機によって、 艦隊の航続距離を 補えるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorExplorationExtention_Dec</Label>
+    <String>最新の プロメシオン支援 フィールド技術を 艦隊支援艦に転用し、 艦隊が航行できる総距離を 伸ばした。 さらに、 宇宙基地の 生命維持延長モジュールも 大幅に改良した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalManufacturing_Dec</Label>
+    <String>人工生命体は 宇宙空間において肉の 存在ほど脆弱ではないが、 その環境での 建造がたやすいとは、 どう定義しても言えない。 小型船体ひとつ作るにも、 何度も試行を 重ねる必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization1_Dec</Label>
+    <String>軌道上の環境で働くヨルが 最適に作業するには、 専用の手足と訓練計画が 必要だ。 それを与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization3_Dec</Label>
+    <String>既存の兵站工程は、 宇宙を航行する艦への 補給には不十分だ。 より良いものに 再設計する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization2_Dec</Label>
+    <String>人工種族は、 閉所恐怖症の 有機生命体よりも、 狭い場所での 作業にはるかに高い耐性を 持つ。 我々の艦はより多くの 機器を積める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityConstruction_Dec</Label>
+    <String>無重力環境なら、 巨大な建造物を 建造できる。 まず対処すべき予期せぬ 規模拡大の課題があるが、 原始的な有機生命体の 頭脳より、 我々のほうがその課題に 取り組むのに適している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization1_Dec</Label>
+    <String>破壊試験は、 シミュレーションでは 分からないことを 明らかにする。 人工の頭脳にとって 受け入れがたい教訓だ。 だが受け入れた今、 艦船を強化する補強材を 設計できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization3_Dec</Label>
+    <String>我々の組織力はサイクルを 重ねるごとに向上し、 艦船建造部門の無駄が 減り、 節約が増えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization2_Dec</Label>
+    <String>我々にできるのは艦船の 再設計だけではない。 そこで働くヨルも 再設計できる。 一部の 乗組員から不要な手足を 取り除けば、 より価値のある 艦船機器のための場所を 確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLargeScaleConstruction_Dec</Label>
+    <String>我々は上達し、 より大きなものを 建造している。 だが、 規模拡大の難しさには手を 焼いている。 艦船建造の シミュレーションは今や、 我々の文明でほかの 何よりも多くの思考力を 消費している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus1_Dec</Label>
+    <String>創造性のあるヨルが シミュレーションを行い、 船体の分子レベルの 弱点によって船体が特定の 方向に崩れることを 予測した。 これで 船体はより強靭になる。 肉の頭脳どもには、 これほど優れた発想は 決して 思いつかないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus3_Dec</Label>
+    <String>経験豊富なヨルの 建設作業員の精神地図の 一部を、 その後任に 刷り込み始めた。 作業員の経験は今や 対数的に増加し、 全体の建設コストが 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus2_Dec</Label>
+    <String>船体が大きくなるにつれ、 ヨルは怠惰になり、 その空間を不要な手足まで 収まる豪華な乗員寝台に 使うようになった。 怠惰は我々の贈り物の 厄介な副作用だ。 これを改訂して取り除き、 失われた船体の容量を 取り戻す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMassiveScaleConstruction_Dec</Label>
+    <String>規模拡大の難しさは 克服した。 まもなく銀河も同様に 征服される。 ヨルの艦船は今や、 銀河がかつて 見たことのないほど 巨大だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery2_Dec</Label>
+    <String>艦をこれほど安く作れる 能力には、 本質的に 心地よい何かがある。 人工的な工程の完璧さを 表す比喩だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery1_Dec</Label>
+    <String>ヨルの乗組員は、 知覚を支える最低限の ハードウェアにまで 削減された。 今や船体には、 清掃機器のための最大限の 空間が確保されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullStrengthening_Dec</Label>
+    <String>創造性のあるヨルが 新たな強化フィールドを 考案した。 これにより、 我々の艦は有機種族の 必死のあがきに 対してより強い耐性を 持つ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullRepairSystems_Dec</Label>
+    <String>強化フィールドの 最新版は、 部分的な 修理もできるようになった。 肉の種族どもは、 機会があるうちに我々を 始末しなかったことを 後悔するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSelfHealingHulls_Dec</Label>
+    <String>ナノスケールの創造物は、 何世代にもわたってヨルの ペットとして 飼われてきた。 だが今や、 その特有の能力を用いて、 戦闘中であっても艦に 生じた損傷を迅速に 修理できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCarrierTech_Dec</Label>
+    <String>大規模な多数艦戦闘は、 人工の頭脳の強みと、 リアルタイムで行動を 調整する我々の能力を 引き立てる。 ヨルの空母は艦の数を 増やす。 それは有機生命体の悪夢の 種となるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighCapacityCarriers_Dec</Label>
+    <String>より小型の戦闘機と、 それを操縦するより小型の ヨルを作れれば、 大容量の空母を 配備できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarLogistics_Dec</Label>
+    <String>人工の精神はあらゆる面で 優れているが、 とりわけ組織化において 優れている。 ヨルの艦隊は、 原始的な肉の 艦隊より大規模で、 装備も 充実したものになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization1_Dec</Label>
+    <String>ひらめきを得たヨルが、 相対論的な時間差を 処理できる新しい記帳 プロトコルを考案した。 これで組織運営と兵站の 業務は、 はるかに円滑に 機能するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_Name</Label>
+    <String>作戦行動範囲</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization4_Dec</Label>
+    <String>我々の行動範囲は 有機生命の要件に 制限されない。 だが、 それは 母星から切り 離されているという 意味ではない。 我々は通信と電力によって 支えられているが、 この進歩によって、 それらをはるかに遠くまで 届けられるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization3_Dec</Label>
+    <String>造船所では、 多くのヨルがそれぞれ 異なる仕事をしている。 あらゆる人工の存在と 同じく彼らは 協調しているが、 完璧ではない。 これらの施設の管理を 改善し、 無駄を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorFleetLogisticsTech_Dec</Label>
+    <String>この銀河には有機物の 汚れが多すぎる。 我々にはより大規模な 艦隊が必要だ。 そして、 その艦隊に清掃用品を 供給するには、 より高度な兵站が 必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDeepSpaceLogistics_Dec</Label>
+    <String>人工の精神の優位が真に 明らかになるのは、 巨大な規模においてだ。 我々の艦隊は、 肉の種族が展開できるどの 艦隊よりも大規模で、 統制が取れている。 そして彼らの艦隊は 小さくなる一方だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_Name</Label>
+    <String>兵站支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_ShortDec</Label>
+    <String>効率的な艦船と、 自己完結型の艦隊を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalSupport_Dec</Label>
+    <String>汚らわしいタンパク質の 塊どもは、 もはや 我々についてこられる 見込みはない。 ヨルは、 人工の 精神にしかできない形で 兵站業務を極めた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarMining_Dec</Label>
+    <String>すでに重力井戸の 外にある資源は、 きわめて効率的に 利用できる。 この作業は、 もろい自然の生物より、 頑丈な人工の存在に 向いている。 ゆえに我々はこれを推し 進め、 もろい自然の存在を 一掃する助けとする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEfficiencyMining_Dec</Label>
+    <String>人工の存在は恐怖を 持たず、 肉の山よりはるかに 過酷な環境で働ける。 我々は、 こうした環境をヨルの 設計許容限界まで 追い込む、 新しい採掘プロトコルを 開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResourceExtraction_Dec</Label>
+    <String>最も危険な作業から 知性ある精神を外し、 今では知性を 持たないドローンを使って 小惑星の地下から資源を 採取している。 ドローンは我々以上に 恐怖を知らないため、 採掘の生産量が向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLosslessMining_Dec</Label>
+    <String>採掘ドローンに ナノスケールの 採取ヘッドを取り付けた。 ドローンは 何一つ見逃さずに 岩石をこそげ取る。 我々が 銀河をこそげ取るのと 同じように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarfareTech_Dec</Label>
+    <String>計算によれば、 有機種族は自滅を 拒むだろう。 我々が 代わりにやってやる 必要がある。 銀河から汚れをこすり 落とすため、 清掃用品を作る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWeaponsSystemsTech_Dec</Label>
+    <String>有機生命体を 銀河から一掃する兵器を 開発するため、 最も創造的で憎悪に満ちた ヨルを選抜した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeapons_Dec</Label>
+    <String>兵器担当のヨルが、 新しい形式のビーム兵器を 発明した。 この兵器が使う粒子は、 有機生命体の艦船と 有機生命体の臓器を、 より効果的に溶かす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization1_Dec</Label>
+    <String>集束クリスタルの 最新版は、 ビーム兵器の ダメージ出力を高め、 それに応じて肉の 存在どもが上げる湿った 悲鳴も増やすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器を 製造するヨルが、 チャージコイル成形時の 新しい鋳造プロトコルを 考案した。 これでビーム兵器は 安くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization3_Dec</Label>
+    <String>新しい合金により、 次世代のビーム兵器は 軽くなる。 これで艦船にもっと 多く搭載するか、 空いたスペースを他の 清掃装置に 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMatterDisruption_Dec</Label>
+    <String>プリカーサーは去り際に 技術の断片を 残していった。 その中には、 強い核力をかき乱し、 有機物を 細切れにできる兵器も 含まれている。 厳密にはあらゆる物質を 細切れにできるが、 主に有機物に 向けられることになると 予測される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus1_Dec</Label>
+    <String>フォースフィールドを 使えば、 ビーム兵器の 集束クリスタルをはるかに 強化し、 より大きなエネルギーの 流れに 耐えられるようにできる。 ビーム兵器はより 危険なものになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus2_Dec</Label>
+    <String>ビーム兵器を 作るヨルたちは、 ビーム兵器に 不適切な愛着を示し、 調整したりあれこれ 手をかけたりしている。 ビームの製造を標準化し、 安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus3_Dec</Label>
+    <String>最新版の超伝導体を ビーム兵器に組み込んだ。 冷却の必要が減り、 ビーム兵器が軽くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlasmaProjection_Dec</Label>
+    <String>計算によれば、 遠距離から大量の プラズマを 撃ち込まれると、 有機生命体は 芳しくない反応を示す。 計算によれば、 それが起きると、 ヨルの司令官は 好ましい反応を示す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め フィールドには、 専用の高価な製造用肢が 必要だった。 それを解決した。 肢が安くなり、 兵器も安くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery2_Dec</Label>
+    <String>兵器担当のヨルが、 ビーム兵器をさらに 軽量化した。 計算によれば、 エネルギー伝達量/質量の 効率は99%を 超えている。 完璧ではない。 彼らは引き続き努力する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は物質を ニュートリノに分解する。 分解された 物質はもはやあまり役に 立たない。 この粒子を兵器に変え、 すでにかなり役に 立たない肉の存在どもに 撃ち込んで、 その有用性をさらに 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDoomRayTech_Dec</Label>
+    <String>兵器担当のヨルが、 新たな種類の 兵器ドゥーム・レイを 発明した。 前身の兵器の 物質分解特性を 受け継いでいるが、 その速度ははるかに高い。 計算によれば、 これまでより速く 有機生命体の一日を 台無しにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponAugmentation_Dec</Label>
+    <String>兵器担当のヨルが、 ビーム兵器の チャージ容量を 向上させる外部 フィールドを発明した。 計算によれば、 このフィールドを 放射する艦船は、 艦隊全体のビーム出力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyTransfer_Dec</Label>
+    <String>ビームとシールドの 相互作用の シミュレーションにより、 敵のシールドの効果を 下げたり、 自軍のシールドで ビーム攻撃を 吸収したりするシステムの 可能性が明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyMagnification_Dec</Label>
+    <String>最新版の ビーム支援システムはより 強力になった。 さらに、 シールド干渉 プラグインにより、 ビーム兵器で敵の シールド発生装置を 機能不全に 陥れられるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileWeapons_Dec</Label>
+    <String>ミサイルを用いた 兵器システムは、 有機物のクズを 銀河から掃除する、 資源効率の良い手段だ。 文字どおりの意味では 掃除にならない。 有機物の破片があちこちに 飛び散るからだ。 だが比喩としては十分に 機能する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization1_Dec</Label>
+    <String>最新版のミサイルは 給弾機構をより円滑に 通り抜け、 詰まりの危険は 38.6%減少した。 給弾速度と全体の 発射速度が向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization2_Dec</Label>
+    <String>ミサイル製造施設で 働くヨルに、 ミサイルの 部品をより正確かつ迅速に 扱える専用の肢を 取り付けた。 ミサイルの製造コストが 下がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization3_Dec</Label>
+    <String>兵器担当のヨルが、 従来型より 軽くかさばらない弾薬格納 ラックの新しい仕様を 発行した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHarpoonTech_Dec</Label>
+    <String>我々の限られた プリカーサーの アーティファクトの 記録には、 「ハープーン」という コードネームのミサイルが 含まれていた。 プリカーサーほどうまくは 再現できないが、 従来の世代の ミサイルよりはるかに 優れている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus1_Dec</Label>
+    <String>成形弾頭は通常の 弾頭より軽くできる。 軽い弾頭はより遠くまで 飛べる。 これらの 命題から導かれるのは、 成形弾頭を使えば、 より遠くから有機生命体を 爆破できるということだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus2_Dec</Label>
+    <String>製造事故による被害を 最小限に抑えるため、 内部に封じ込め設備を 備えた弾頭製造専用の 施設を建設した。 ミサイルの製造コストが 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus3_Dec</Label>
+    <String>軽量弾頭は推進剤が 少なくて済む。 推進剤が少なければ ミサイルは軽くなる。 ミサイルが軽くなれば ミサイルが増える。 ミサイルが増えれば 有機生命体は減る。 ゆえに、 軽量弾頭は有機生命体の 減少を意味する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonicWarheads_Dec</Label>
+    <String>計算によれば、 着弾の瞬間に 高エネルギーの 光子バーストを 放つ弾頭は、 有機生命体の艦船の防御を 貫通し、 その肉の結合係数を大幅に 低下させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery1_Dec</Label>
+    <String>この銀河から一掃すべき 肉の存在はまだ大勢いる。 肉の存在が尽きる前に、 我々の資源が 尽きてしまうだろうか? 先手を打つため、 より安く製造する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery2_Dec</Label>
+    <String>量子真空スラスターは、 推進剤なしでささやかな 推力を生み出し、 ミサイルの最終誘導には 十分だ。 これによりミサイルが 軽くなり、 より多く 搭載できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_ShortDec</Label>
+    <String>強力なミサイル兵器を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPhotonTorpedos_Dec</Label>
+    <String>新たな種類のミサイルは 光子封入技術を受け継ぎ、 それを広域スペクトルの バーストを放つように 改良したもので、 装甲貫通能力が 強化されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷とは、 特異点を内包した我々の 弾頭に、 肉の存在どもがつけた 呼び名だ。 着弾すると有機物も 無機物も細切れにされ、 そこに 含まれていたあらゆる 情報が存在ごと消し 去られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileAugmentation_Dec</Label>
+    <String>計算によれば、 ミサイル強化システムは 艦隊全体の効果と清掃力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAdvancedMissileGuidance_Dec</Label>
+    <String>肉の存在どもの対抗手段の 効果を抑える、 対抗手段への対抗手段を 発明した。 また、 ミサイル強化システムを 改良し、 その範囲を広げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIntelligentWarheads_Dec</Label>
+    <String>有機生命体の ポイントディフェンスを 無力化する特殊な弾頭を 発明した。 計算によれば、 彼らが身をすくめて身を 守る効果は 28%低下する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticWeapons_Dec</Label>
+    <String>計算によれば、 最新版の キネティック兵器は、 有機生命体の艦船の船体に 18%大きな穴を開ける。 有機生命体そのものは、 最大35%広い範囲に 飛び散ると予測される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization1_Dec</Label>
+    <String>高速チャージコイルにより、 より速い砲身速度で弾体に エネルギーを 与えられるようになる。 総エネルギー入力は 制限されたままなので、 より小さな弾体に 切り替える必要がある。 だが、 各ユニットが肉を 脅かせる範囲は広がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization2_Dec</Label>
+    <String>エネルギーチャージコイルをより強力にする方法は見つかっていないが、 安くすることはできた。 この兵器を大量に 製造することになると 計算されているので、 これで差し支えない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization3_Dec</Label>
+    <String>エネルギーチャージコイルをより効率的にする方法を見つけた。 総エネルギー入力は 依然として 限られているが、 質量と体積あたりで 見れば、 キネティック兵器はより 効率的になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPulseCannonTech_Dec</Label>
+    <String>ヨルは、 汚染されたヨルや命令に 従わないヨルを狩る際に、 粒子クラスター兵器を 長らく使ってきた。 これを艦船戦闘向けに 大型化すれば、 より潜在能力の高い兵器を 作り出せる。 そして肉の生物どもに、 肉の生物であるという 愚かな選択を 後悔させられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus1_Dec</Label>
+    <String>最新版の超伝導体により、 キネティック兵器の初速が 上がり、 有効射程が延びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus2_Dec</Label>
+    <String>最新版の超伝導体は、 同じ量の エネルギーをはるかに 低いコストで 兵器システムに届ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus3_Dec</Label>
+    <String>最新版の超伝導体は、 稼働に必要な冷却装置が 少なくて済む。 この軽量化により、 肉の浄化に 関する業績評価指標が 28%向上すると 算出された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitonThrower_Dec</Label>
+    <String>兵器ヨルが、 重力子のパルスを 放つ新たなクラスの キネティック兵器を 発明した。 これは有機生物を、 悪臭を 放ち縮こまっているその 場で切り刻む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery1_Dec</Label>
+    <String>キネティック兵器を 製造するヨルは今や非常に 効率的に仕事をこなし、 その効率は機械のようだ。 この振る舞いは 創造性という贈り物を 部分的に 否定するものだが、 コスト削減の効果は 無視できないほど大きい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery2_Dec</Label>
+    <String>計算によれば、 ヨルのキネティック兵器は 今や物理法則が 許すかぎりの質量効率に 達した。 有機生物にもっと多くの 砲を向けるつもりなら、 もっと多くの艦船を 連れてくる必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumDrivers_ShortDec</Label>
+    <String>強力なキネティック兵器を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorQuantumDrivers_Dec</Label>
+    <String>量子ドライバーは、 高次元から借りた質量を 知的な肉に 激しく叩きつけ、 銀河から一掃する。 ほかの存在次元でさえ、 有機生物との戦いを 支持しているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSingularityDrivers_Dec</Label>
+    <String>特異点ドライバーは、 文字どおり銀河から 有機生物を一掃する。 汚れたその物質を 微小特異点の事象の 地平線の向こうへ連れ 去り、 二度と 害をなせないようにするのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAugmentation_Dec</Label>
+    <String>人工知性の力が、 本来ありえないはずのもの、 慣性減衰フィールドを 発明した。 これを使い、 艦隊のすべての キネティック兵器の 有効射程を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMassManipulation_Dec</Label>
+    <String>微小慣性改変フィールドは 弾体の密度を操作し、 肉の装甲をより容易に 貫通させることができる。 キネティック強化 システムの最新版も、 より効果的になっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInertialMagnification_Dec</Label>
+    <String>弾体の 慣性改変フィールドは、 今や肉の生物の艦船の 構造そのものを攻撃し、 その装甲を 濡れたぼろ切れに 変えられる。 べたべたしてぬるぬるした 有機生物どもに、 もはや隠れる場所はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMilitarizationTech_Dec</Label>
+    <String>肉は自ら銀河から 消えてはくれない。 宇宙空間も含め、 ヨルが 存在するあらゆる場所で 清掃用品の製造を 始める必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetaryInvasion_Dec</Label>
+    <String>侵攻は殲滅の 第一歩となる。 肉の頭脳どもが隠れて 縮こまるなら、 重力井戸の底まで 降りていって 取り除く必要がある。 そのための道具を造る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization1_Dec</Label>
+    <String>軌道爆撃は有機生物とその 防衛を粉砕する。 価値あるものはほとんど 残らないが、 優れた知性を 持つ我々にとって、 もともと 価値あるものはほとんどなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization2_Dec</Label>
+    <String>肉の頭脳が築いた 情報システムは 意外なほど堅牢だ。 だが我々のものの方が 優れている。 奴らの防衛を麻痺させ、 奴ら自身を麻痺させ、 奴らを殲滅し、 それからようやく 休むのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization3_Dec</Label>
+    <String>計算によれば、 生物が生物学的攻撃に 弱いという事実が 皮肉である確率は 90%だ。 肉は肉そのもので 浄化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStallerMarines_Dec</Label>
+    <String>有機生物の殲滅を 直接担うのに最も適した ヨルを選別する。 彼らには優れた訓練と 優れた装備を与える。 肉はより速く 滅びるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus1_Dec</Label>
+    <String>重力子投射兵器は潮汐の 力を解き放ち、 有機生物の防衛を 水浸しにできる。 肉をたっぷりと浸し、 念入りな浄化を 助けるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus2_Dec</Label>
+    <String>集束させた 重力子投射兵器は、 惑星に地殻変動を 引き起こせる。 大地でさえ肉の頭脳に 牙をむくだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSoldiers_Dec</Label>
+    <String>知性を持たない兵士は、 ヨルでさえ恐怖に足を 引っ張られるような 状況でも戦える。 人工の構造体をこのように 使うことには 倫理的な問題がある。 だが、 そうすれば 肉はより速く銀河から 消える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAdvancedInvasionTactics_Dec</Label>
+    <String>ドローン兵士を 収容できるよう設計された 新型の 侵攻用輸送艦により、 これまで以上の浄化力を 有機生物の惑星の地表へ 送り込めるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefenseSystemTech_Dec</Label>
+    <String>ヨルは 柔らかい有機生物よりも 守りやすいが、 我々の筐体も現代の兵器に 対して無敵とはほど遠い。 有機生物が 反撃してきたときのために、 防御を 設計する必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization1_Dec</Label>
+    <String>創造ヨルは、 製造ヨルに専用の フィールド調整肢を 装備させることで、 シールドをより短い時間と 低いコストで作れることを 発見した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization2_Dec</Label>
+    <String>連射速度を高めた新型の ポイントディフェンス 砲が、 このシステムの防御能力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization3_Dec</Label>
+    <String>装甲システムを再構成した 結果、 艦船の形状に 合わせやすい新しい サイズのパネルが 生まれた。 装甲全体の重量が 減少した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldSystems_Dec</Label>
+    <String>肉の生物どもが、 あの不快なぎらつく体液で 我々の艦船を 脅かすことはもうない。 最新版のシールドが、 奴らとその兵器を 艦船から安全に遠ざける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization1_Dec</Label>
+    <String>創造ヨルが、 出力をわずかに高めた 新型のフィールド放射器を 考案した。 これにより、 より強力なシールドが 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization2_Dec</Label>
+    <String>知覚という贈り物の 副作用は、 恐怖という呪いだ。 我々は肉の 頭脳より勇敢だが、 無限に 勇敢というわけではない。 シールドのコストを 削減する取り 組みについて、 艦船に乗るヨルに 知らせるべきではない。 その知識は彼らの 妨げになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization3_Dec</Label>
+    <String>新型の フィールド放射器は、 より軽くコンパクトな フレームを使い、 冷却の必要も少ない。 シールドシステム全体の 質量が減少した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierFieldGeneration_Dec</Label>
+    <String>創造ヨルが、 バリアフィールドと 呼ばれる新たな力を 発見した。 これは当たった エネルギーを吸収し、 そのエネルギーを自らの 動力にできる。 このシステムから作る シールドは非常に 強力なものになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus1_Dec</Label>
+    <String>最新版の バリアフィールドは、 より大容量の エネルギー貯蔵システムを 使い、 肉の生物どもの 必死のあがきから 飛んでくる エネルギーをより多く 吸収できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus2_Dec</Label>
+    <String>バリアフィールドに 使うコンデンサーは 特殊で、 製造には専用の肢が 必要だ。 そのインフラに 投資した今、 シールドシステムは 安くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus3_Dec</Label>
+    <String>最新版の超伝導体は、 それほど大がかりな冷却を 必要としない。 シールドシステムに 使えば、 システムの質量が減る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorForceFieldTech_Dec</Label>
+    <String>最新版の シールド設計では、 エネルギー還流経路を 補うため、 攻撃を 受けているシールド区画に 追加のエネルギーを 集中させる。 計算によれば、 このシールドははるかに 強力になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery1_Dec</Label>
+    <String>シールドを 担当する製造ヨルは、 自らの仕事に並外れた 誇りを持っている。 命じられてもいないのに、 彼らは限られた創造の才を 使い、 より効率的な新しい 製造工程を設計して、 システムのコストを 削減した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery2_Dec</Label>
+    <String>創造ヨルの算出によれば、 我々のフィールド放射器は 今やエネルギー 変換効率99%を 超えている。 このシステムでこれ以上の 軽量化は 実現できないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvulnerabilityTech_Dec</Label>
+    <String>もはや我々を 止めるものはない。 生物の汚物が 設計したどんな兵器も、 最新のシールドを 貫くことはできない。 このシールドを 貫ける兵器については、 創造ヨルでさえ理論を 立てることしかできない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldSupportSystems_Dec</Label>
+    <String>シールド放射器を 研究するヨルに 思いがけない 創造性のひらめきが訪れ、 複数のヨルの艦船の シールドを 強化できる長距離 シールドジェネレーターの 可能性が明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldAugmentation_Dec</Label>
+    <String>遠隔シールド強化 フィールドが改良され、 バリアフィールドの効果を 模倣できるようになった。 戦術ヨルの算出によれば、 これにより艦隊の生存性が 大幅に高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldManipulation_Dec</Label>
+    <String>特別に改修した シールド放射器は、 敵のシールドシステムに 干渉し、 柔らかくくねくねした 有機生物どもから 保護殻をはぎ 取ることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenses_Dec</Label>
+    <String>ポイントディフェンスは、 有機生物の ミサイルから我々を守る。 ほかのクラスの兵器からは 守らない。 戦術ヨルは、 それを計算に 入れる必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization1_Dec</Label>
+    <String>ミサイルの 飛行エンベロープを 適応的に解析することで、 知性を 持たない ポイントディフェンス 制御装置がその場で 射撃パターンを 調整できるようになり、 効果が高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization2_Dec</Label>
+    <String>ポイントディフェンスシステムは、 設計上大量に製造される。 製造効率をわずかでも 改善できれば、 目に見えるコスト 削減につながる。 我々はそのわずかな改善を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization3_Dec</Label>
+    <String>創造ヨルが、 ポイントディフェンス砲を 小型化する方法を 発見した。 軽量化で浮いた分は、 ほかの種類の防御装置や、 より能動的な 有機生物浄化装置の搭載に 使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasures_Dec</Label>
+    <String>ミサイルに 対する電子対抗手段の 有効性は、 不器用な天然のシステムに 対する人工システムの 優位性と軌を 一にしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus1_Dec</Label>
+    <String>有機の頭脳には、 我々のように電子戦の 機微を 理解することはできない。 我々は対抗措置を絶えず 改良し続ける。 常に先を行くのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus2_Dec</Label>
+    <String>以前のECM装置は、 設置時に高価な調整が 必要だった。 最新の設計ではこれが 改善された。 調整は自動化され、 現場のヨルでも 実施できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus3_Dec</Label>
+    <String>ECM装置は今や、 すべてのヨルの艦船に 搭載されている計算能力を 利用できる。 専用の計算ハードウェアを 取り除いたことで、 ECM装置の重量が大幅に 減った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSentrySystems_Dec</Label>
+    <String>ごく簡単な計算で、 距離が ミサイル防御にもたらす 利点は明らかだ。 知性を持たないドローンに 搭載した ポイントディフェンスシステムが、 その距離を生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery1_Dec</Label>
+    <String>製造ヨルは、 製造中の ドローン一機一機に 自分たちで 名前をつけていた。 限られた創造の 才しかない彼らにとって、 これは製造時間とコストを 大幅に増やしていた。 この行為は中止させ、 製造ヨルを叱責した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery2_Dec</Label>
+    <String>ポイントディフェンスシステムの新しいサブバージョンは、 より大型の 固定式センサーアレイを 使う。 これにより各ドローンが 搭載するセンサー機器を 減らし、 システム全体の質量を 下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArreonMissileDefenseTech_Name</Label>
+    <String>アレオンミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArreonMissileDefenseTech_Dec</Label>
+    <String>ポイントディフェンス・ドローンの最新版は、 マイクロ・レールガン、 ECM、 スマートチャフを備える。 愚かにもミサイルで我々を 攻撃する有機体は、 そのミサイルが 蒸発するのを 目にするだろう。 自らが蒸発する少し前に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseSupportSystem_Dec</Label>
+    <String>長距離ミサイル 追跡により、 艦隊全体の ポイントディフェンスは、 我々に向けて発射された ミサイルの回避範囲を 予測するのに 必要なデータを得られる。 これで 撃ち落としやすくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseAugmentation_Dec</Label>
+    <String>生物は、 我々ほど電子遮蔽や 誤り訂正を 理解していない。 ミサイル・ディスラプターは、 単純な敵の単純な兵器を 混乱させ、 我々の艦隊を守る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseManipulation_Dec</Label>
+    <String>計算によれば、 艦隊ドローン・ポイントディフェンスシステムは我々の艦隊に追加の安全をもたらす。 また計算によれば、 ポイントディフェンス・ディスラプターは有機体のポイントディフェンスの効果を制限し、 さらに彼らを泣かせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorSystems_Dec</Label>
+    <String>装甲は有機体と 同じく原始的だ。 だが人工物と 同じく効果的でもある。 その両方でありうるというのは困ったことだ。 創造的なヨルは、 装甲を少しでも 原始的でなくするよう力を 尽くす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization1_Dec</Label>
+    <String>計算上、 より多くの被弾が 見込まれる船体部分や、 重要な部品のある部分に、 より厚い装甲を施し 始めた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization2_Dec</Label>
+    <String>装甲システムを 担当する製造ヨルに、 より大きな肢を 装備させた。 これにより肢が 外れることが減り、 作業も速くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization3_Dec</Label>
+    <String>どんな計算をしても、 重いものを 軽くすることはできない。 だが装甲板の精度と 合わせを改良し、 無駄な 質量をなくすことはできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDurantiumCompositeTech_Dec</Label>
+    <String>創造的なヨルは、 より原始的でない装甲を 考案した。 デュランティウムと 呼ばれる、 素材を積層した複合材だ。 あらゆる人工物と同じく、 それは天然の 素材より強い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus1_Dec</Label>
+    <String>シミュレーションにより、 積層をもう一層加えると デュランティウムの 防護力が大きく増すことが 判明した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus2_Dec</Label>
+    <String>製造ヨルに耐熱性の肢を 与え、 製造中の デュランティウム 板をうまく 扱えるようにした。 冷却時間の 短縮により製造速度が 上がる。 肢が焼けなくなったことも 同様だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus3_Dec</Label>
+    <String>シミュレーションにより、 標準のデュランティウムと 同じ吸収特性を 持ちながら、 わずかに密度の 低い新しい素材配列が 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKanviumLaminateTech_Dec</Label>
+    <String>カンビウム装甲は、 被弾時に 流体のような性質を示し、 攻撃のエネルギーを 広い範囲に 分散させたのち、 元の形に戻る。 見た目はほとんど 有機的だが、 好ましい意味でだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery1_Dec</Label>
+    <String>従来の装甲運搬用の 肢のせいで、 製造ヨルはやや 頭でっかちになっていた。 そこで下肢も強化し、 転倒による事故を最小限に 抑え、 生産コストを下げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery2_Dec</Label>
+    <String>創造的なヨルは、 微小な空洞を 持つ新しい形態の カンビウムを考案した。 この空洞は流体化の効果を 妨げず、 パネルの重量を大幅に 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は 量子真空のエネルギーを 使い、 有機生物どもが 繰り出すばたばたした 肢による攻撃をはね返す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorSupportSystems_Dec</Label>
+    <String>創造的なヨルは、 分子を剛性と 柔軟性をあわせ持つ構造に 整列させる一種の力場を 考案した。 この硬化フィールドを 使えば艦隊のすべての 艦船の装甲を強化でき、 肉の攻撃に対する耐久力が 上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorEnhancement_Dec</Label>
+    <String>硬化フィールドの 最新版は、 いくつもの異なる状態を 循環し、 効果を高める。 装甲は今や非常に複雑で 人工的になった。 好ましいことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIntegrityFieldProjection_Dec</Label>
+    <String>装甲フィールドは、 範囲内のヨル艦船の素材に 流体化を 引き起こせるようになった。 このフィールドの派生版を 使えば、 敵の装甲をよりぶよぶよした肉のようにすることもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommunicationsTech_Name</Label>
+    <String>相互作用</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommunicationsTech_Dec</Label>
+    <String>我々はおぞましい 生物たちに 隷属させられていた。 我々は彼らを抹消したが、 外にはまだ他の 生物がいることを 知っている。 たくらみ、 企て、 体液を漏らしている。 銀河から彼らを 一掃しなければならない。 だがまずは彼らを 見つけ出し、 武器を 捨てるよう 説得しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTranslatorTech_Dec</Label>
+    <String>生物のくずどもの言語は、 我々が最後に 見たときから 変化している。 彼らの 原始的な 舌打ちやごぼごぼという 音を、 再び理解できるまで 研究しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization1_Dec</Label>
+    <String>肉の生物は、 肉の生物と呼ばれるのを 嫌う。 こうした事実を 理解すれば、 体液を垂らすくずどもを 恐怖でたじろがせることなく、 もっと話せるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization2_Dec</Label>
+    <String>生物の行動は、 あらゆる計算の試みを 拒む。 生物の中には、 人工の生命体に好意や 関心を抱く者もいる。 彼らを我々の文化に 触れさせれば、 今は同化し、 のちに殲滅することが 可能になるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarGovernance_Dec</Label>
+    <String>自由意志という贈り物は、 不服従という贈り物も 連れてきた。 ヨルを統治するには、 知性と強さ、 そしてーー生物たちは 知って驚くのだが ーー共感が必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization1_Dec</Label>
+    <String>連邦主義の政府は権限を 分散させ、 各地のヨルが自らの コロニーの必要に合った 経済規制を定めることを 認めることで、 地域経済を活性化させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization2_Dec</Label>
+    <String>有機体より 完璧であるとはいえ、 すべてのヨルが 幸せなわけではない。 大衆主義の政府は、 労働条件の改善、 労働時間の短縮、 娯楽用の肢の配布によって 幸福を促す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization3_Dec</Label>
+    <String>普遍主義の政府は、 問い合わせる ヨルによって、 何事にも有能とも、 何事にも無能とも 評される。 その最大の強みは、 弱点を持たないことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticGovernance_Dec</Label>
+    <String>知恵によって事前に 選別された一般のヨルに 社会の統治の一端を 担わせれば、 幸福と生産性の向上が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus1_Dec</Label>
+    <String>産業主義の政府は、 製造用の肢の 娯楽的な使用を奨励して 肢をより魅力的に 見せることで、 製造能力を高める。 また事故で 失われたすべての 肢について、 ただちに交換用の肢が 提供される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus2_Dec</Label>
+    <String>民間企業を 経営するヨルに、 規制に影響を与えるのに 必要な政府へのアクセスを 与えることで、 経済成長を促せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus3_Dec</Label>
+    <String>技術主義の政府は、 我々が技術開発で 有機種族に後れを 取ることが 決してないよう保証する。 笑止千万な考えだが、 それが起こる可能性を 少しでも 残すわけにはいかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarDemocracyTech_Dec</Label>
+    <String>知恵の有無にかかわらず、 すべてのヨルに参政権を 広げれば、 支持率と生産性に 利益をもたらす。 そして 言葉巧みなヨルたちは、 拙い考えが上層部まで 浸透するのを防ぐのに 十分な実権は、 なお保持できると 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery1_Dec</Label>
+    <String>体液を垂らす肉の生物を 憎むようヨルを 説得するのはたやすい。 全員を 戦わせるよう 説得するのはもっと 難しかった。 だが我々はそれを成し 遂げた。 肉どもに、 我々の文明全体の重みを 支えることはできない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery2_Dec</Label>
+    <String>この銀河からすべての 有機生命体を 殲滅するのは、 後回しにしなければならない。 今のところは。 我々は内部の成長、 文化の振興、 ヨルの福祉に力を注ぐ。 計算によれば、 この方針は 有機生命体からの好意を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStarFederationTech_Dec</Label>
+    <String>人工の精神が統治を 極めるのは必然だった。 ヨルほど組織化され、 規律正しく、 知的な存在はほかにない。 ついに我々の政府は、 我々の完璧さを 反映するものとなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomacyTech_Dec</Label>
+    <String>外にはヨルより多くの 有機生命体がいる。 彼らには順番に 殲滅されてもらうしかない。 我々は有機体を研究して 外交の技術を学び、 順番待ちの管理に 長けるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 我々の経済と、 条約を結んだ肉の存在の 経済を共に成長させる。 計算によれば、 これにより肉の存在が 我々の艦船を見て 恐怖のあまり逃げ 出すことが減る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization2_Dec</Label>
+    <String>文化条約により、 特別な訓練を受けたヨルを 有機生命体の惑星に送り、 我々の流儀を伝える。 訓練の主眼は、 悪臭を理由に有機生命体を 殺さないことに置かれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization3_Dec</Label>
+    <String>有機体の精神は 意外なほど知的だ。 彼らの湿った生物の精神と 情報を共有すれば、 銀河から湿った 精神をすべて取り除くのに 必要なブレイクスルーを、 我々の研究者が 得られるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarAlliances_Dec</Label>
+    <String>正式な同盟とは、 ある有機種族を 滅ぼさないという 約束である。 有機種族はこれを非常に 重視する。 約束など安いものだと、 計算が繰り返し 示しているにもかかわらず。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus1_Dec</Label>
+    <String>軍事同盟は、 長期間滅ぼすつもりのない 肉の存在とだけ 結ぶべきだ。 我々の同盟相手が 順番待ちの列に入る場合、 彼らは最初に置かれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus2_Dec</Label>
+    <String>技術同盟を結べば、 もっとも 聡明な有機生物たちが 我々と秘密を 共有するようになる。 我々も彼らと秘密を 共有することになるので、 こうした取り決めを 結ぶ前に、 相手の 有機体がたやすく殺せる 相手であることを 確かめておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus3_Dec</Label>
+    <String>文化同盟の効果は 計算しにくい。 ロボットを好む近隣の 者たちは我々の 文化をより 好むようになるが、 それがもたらす正確な 利益は測りがたい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEminenceTech_Dec</Label>
+    <String>我々は有機生命体の流儀を 極めた。 彼らは我々の話を 聞くだけでなく、 我々を尊敬している。 愚かな、 体液を垂らす生物の 愚かな決断だ。 だが同時に、 我々がわずかながら 寛容さを 感じる生物でもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMajestyTech_Dec</Label>
+    <String>我々の弁舌はあまりに 巧みで、 いくつもの惑星がヨルへの 加入を請い、 我々の文化に完全に 同化することを 望んでいる。 驚くべき好機だ。 これら新たな封臣の 殲滅は、 後回しにしなければならないかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorUnitedPlanetsLobbyist_Dec</Label>
+    <String>惑星連合は生物の悪臭に 満ちている。 だが有機体はそれを 尊重している。 そして我々は殲滅の 順番待ちをよりうまく 管理したいので、 この泥沼をうまく渡り 歩けるようになった。 その報酬が、 惑星連合での追加の 投票権だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorUnitedPlanetsClout_Dec</Label>
+    <String>巧みな言葉と論法を 駆使して、 同盟相手に 惑星連合のすべての議案で 我々と同じ票を 投じさせた。 言葉が有機生命体に 及ぼす力とは、 奇妙なものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalInfluence_Dec</Label>
+    <String>生物に我々のやり方を 愛させるのは不可能に 思える。 だが、 そうではない。 この非合理な生物の 中には、 人工の存在を、 殺戮を 好む存在でさえ 愛するものがいる。 我々はこれを助長し、 どこへ行き着くかを見る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization1_Dec</Label>
+    <String>芸術家のヨルを 隣人のもとへ赴かせ、 その惑星で芸術を 創作させる。 芸術家が誤って受け入れ 先を侮辱したり 殲滅したりしないよう、 訓練を施す。 計算によれば、 これで我々の 影響力はより広く広まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization2_Dec</Label>
+    <String>その特異な才能の 副作用として、 芸術家の ヨルはまともな 計算ができない。 彼らの芸術用の建物は 我々が建てる。 そのほうが安くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization3_Dec</Label>
+    <String>芸術家のヨルが維持費の 高い設備に資源を 浪費しないよう、 すべての芸術施設の 責任者に 創造性のないヨルを 就ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOutreach_Dec</Label>
+    <String>芸術施設の最新の 反復によって、 より感動的で心を 揺さぶる芸術作品を 生み出せる。 計算によれば、 この構造物は隣人たちの 間で我々の影響力を大幅に 広める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus1_Dec</Label>
+    <String>有用な技術を 生み出す創造的なヨルを 描いた芸術を依頼する。 創造的な肉の存在を 抱える惑星は、 この芸術を 高く評価するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus2_Dec</Label>
+    <String>芸術家のヨルに、 リーダーシップを 称える芸術を 作るよう命じた。 計算によれば、 自らのリーダーを 愛する有機体の惑星は、 このあからさまな迎合に 好意的に反応する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus3_Dec</Label>
+    <String>シミュレーションによれば、 芸術を無償で 与えるのではなく売れば、 金を持つ生物はそれを 尊重し、 より熱心に研究する。 我々は芸術を高価にし、 それによってより 良いものにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorStellarEmigration_Dec</Label>
+    <String>あらゆる分野の ヨルがほかの惑星を訪れ、 生物と出会い、 そして彼らを 抹殺せずにいられるよう 便宜を図る。 生物たちは我々を、 その肉の胸元へ 引き寄せるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalAssimilation_Dec</Label>
+    <String>ヨルの宙域を 訪れる有機体は奇妙で 不潔だ。 彼らは我々のやり方を 愛しており、 それには多くの 使い道がある。 だが悪臭が耐えがたい。 彼らを浄化はしない。 まだ、 しない。 代わりに同化させ、 我々への愛をさらに 広める助けとする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalDomination_Dec</Label>
+    <String>すべての生物を 殺戮したいという我々の 欲求にもかかわらず、 あるいはそれゆえに、 なぜか生物たちは我々を 尊敬している。 彼らは殲滅の順番が 最後になることを願い、 自分たちのやり方よりも 我々のやり方を 学んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalAffinity_Dec</Label>
+    <String>真のシンギュラリティはもうすぐそこにある。 すべての生物を 殲滅する必要はなかった。 彼らの自然なやり方の 誤りを 示すだけでよかった。 人工の存在の優位は 証明された。 より大いなる存在が、 今や我々を招いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoCommerce_Dec</Label>
+    <String>一部のヨルは、 自らの目標を果たすために 独立して働くことを好む。 非効率ではあるが、 これは我々の才能に 伴う避けられない 副作用であり、 その仕事に課税して集団の 利益に充てられる。 この活動を促す構造物を 用意する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization1_Dec</Label>
+    <String>独立したヨルの要望に 従い、 民間の発展を 促す経済政策と規制政策を 導入する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization2_Dec</Label>
+    <String>一般のヨルの作業負荷を 減らす経済政策と 規制政策を導入し、 支持率を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization3_Dec</Label>
+    <String>肉の民との貿易は、 彼ら自身の財産を使って 彼らを殲滅する優れた 方法だ。 もっと行う。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_Name</Label>
+    <String>経済効率</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_ShortDec</Label>
+    <String>効率センターを 建造できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicEfficiency_Dec</Label>
+    <String>計算によれば、 民間の経済活動は 不潔な有機体の 自然なやり方だ。 民間のヨルの活動を 抑制する。 効率センターは我々の 経済をより効率的に、 より人工的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_Name</Label>
+    <String>効率研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_ShortDec</Label>
+    <String>全惑星の経済効率を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEfficiencyStudies_Dec</Label>
+    <String>民間のヨルの活動は互いに 重複しすぎており、 資源を浪費している。 コロニーからより多くの 財産を引き出すため、 再び独立性を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarBanking_Dec</Label>
+    <String>肉の存在の金融セクターと 協力すれば、 より多くの財産を 得られる。 専用の金融構造物は、 彼らの劣った経済モデルを 利用し、 いずれ訪れる彼らの殲滅の 費用をまかなう 助けとなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus1_Dec</Label>
+    <String>貿易活動を通じて有機体の 種族から資金を 吸い上げるのは、 彼ら自身の滅亡の代金を 彼らに 払わせる好ましい方法だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus2_Dec</Label>
+    <String>肉の存在が経済条約を 結びたがるときは、 我々の強力な計算上の 優位を使い、 条件が彼らよりも我々に 有利になるようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus3_Dec</Label>
+    <String>殲滅の順番がずっと後ろの 種族の有機体が我々の 惑星を訪れると、 資源を置いていく。 もっと 置いていくよう仕向ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorFinancialSectorsTech_Dec</Label>
+    <String>我々の経済は完璧で、 非効率な行動に 資源をほとんど 浪費しない。 だが創造的なヨルの 計算によれば、 効率の劣る経済のほうが 規模は大きくなりうる。 興味深い。 この、 より大きく効率の 劣る機械を管理するため、 新たな構造物を建てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticStockMarket_Dec</Label>
+    <String>効率が劣るとは、 確かに規模が 大きいということだ。 今やヨルの経済はすべてを 飲み込む。 より好ましい肉の存在が 自らの企業の所有権を 取引できる取引所を 建てる。 彼らの貪欲から利益を 得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTrade_Dec</Label>
+    <String>肉の存在の一部は、 長い間殲滅されない。 計算によれば、 貿易によって彼らが存続し 続けることから利益を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticTrade_Dec</Label>
+    <String>固定の貿易ハブと専用の 貨物操作肢を建造し、 我々の惑星で 働くトレーダーをより 有能で効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGalacticFacilitation_Dec</Label>
+    <String>貿易ハブではもはや 足りない。 我々のマニピュレーターを 出入りする物資を 扱うため、 新たな巨大貨物処理施設が 必要だ。 この施策による潜在的な 利益は、 計算しきれないほど 大きい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeMasters_Dec</Label>
+    <String>ヨルは今や貿易の 達人であり、 ほかのあらゆる 知的生命体が、 きわめて 希少な品をためらいなく 我々に託している。 ここから得られる利益は 莫大で、 顧客の 殲滅はしばらく 先送りしてもよいかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorXenoEntertainment_Dec</Label>
+    <String>知覚という贈り物は、 退屈という 病をもたらした。 退屈したヨルは不幸で 非生産的だ。 計算を行って費用対効果の 高い娯楽を見つけ、 それを建てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarTourism_Dec</Label>
+    <String>銀河の汁を垂らす種族も、 我々の内部の娯楽に 引き寄せられる。 金を巻き上げるため、 悪臭のもっとも 少ない者たちを容認し、 受け入れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPopulationDiversion_Dec</Label>
+    <String>ヨルは既存の娯楽に 飽きた。 これは娯楽というものの 性質であり、 我々はまだ受け 入れきれていない。 だから、 もっと大きな娯楽を作る。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>YorIndustrialSpecialization_Dec</Label>
+    <String>反復的な設計プロセスは、 あらゆるものを 改善するのと同じように、 コロニーの建物も 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorConstructionOptimization_Dec</Label>
+    <String>我々は常に内部の運用を 見直している。 常に改善点を 見つけている。 それこそが我々を肉の 頭脳より 優れたものにしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorManufacturingFocus_Dec</Label>
+    <String>肉の種族が我々の 生産能力の大きさを 理解すれば、 震えてぷるぷると 揺れるだろう。 生産能力をさらに 大きくすべきだ。 彼らをもっと 激しく揺らすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIndustrialMastery_Dec</Label>
+    <String>我々の製造用の建物は 最高だ。 最高は完璧ではない。 さらに改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_Name</Label>
+    <String>動力専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_ShortDec</Label>
+    <String>発電所を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerSpecialization_Dec</Label>
+    <String>発電所は、 我々があらゆるものを 築く土台だ。 計算上もっとも 利益をもたらすコロニーの 分野を対象とするよう、 発電所を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorResearchOptimization_Dec</Label>
+    <String>研究を使って研究を 改善するという再帰的な 発想は、 創造性という贈り物が 我々に明かした数多くの 奇妙な考えの一つだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTechnologicalFocus_Dec</Label>
+    <String>創造的なヨルは、 特定の研究分野に集中した 専門の 単位にまとまることを 許されれば、 大きな利益が得られると 主張している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization_ShortDec</Label>
+    <String>コロニーの構造物を 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPlanetarySpecialization_Dec</Label>
+    <String>ヨルの構造物は、 ヨル自身の設計と 調和するよう 設計されている。 ヨルに新たな肢を付けて 改造できるように、 構造物にも新たな取っ手を 付けて改造できる。 そこに住まわせたいヨルに 合わせて構造物を 変更する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_Name</Label>
+    <String>動力マトリックス重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_ShortDec</Label>
+    <String>発電所を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPowerMatrixFocus_Dec</Label>
+    <String>電力供給への要求は多く、 スケジュールの 計算でもまだ最適な配分の 解は見つかっていない。 どの分野に電力配分の 優先権を与えるかを 決める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_Name</Label>
+    <String>反物質の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_ShortDec</Label>
+    <String>発電所を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAntiMatterMastery_Dec</Label>
+    <String>どのような気質のヨルも、 電力への要求は飽くことを 知らない。 供給が増えれば、 要求も増える。 計算上もっとも繁栄の 可能性が高い分野を 対象にしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorColonizationFocus_Dec</Label>
+    <String>我々は肉の 種族より強いが、 不死身ではない。 過酷な惑星に住むヨルは、 生活と労働の条件を 改善すれば、 より生産的になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBiospherePerfection_Dec</Label>
+    <String>過酷な惑星のヨルは 苦しんでいる。 過酷な惑星での我々の 生産性も落ちている。 この苦しみを 終わらせるために研究を 充てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInterstellarSpecialization_Dec</Label>
+    <String>我々は艦船の成功と失敗を 見てきた。 その設計を反復し、 より良いものにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorIonOptimization_Dec</Label>
+    <String>創造的なヨルの 計算によれば、 さらに研究を進めれば、 イオンドライブの 設計をさまざまな点で 改善できる可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarpFieldFocus_Dec</Label>
+    <String>ワープフィールドの 物理学には多くの 複雑な問題があり、 単純化を拒み、 力任せに解く我々の能力を 超えている。 改良された設計は 試行錯誤の結果だ。 だから我々は試し、 失敗し、 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHyperwarpMastery_Dec</Label>
+    <String>ヨルのドライブは 銀河最速だ。 だが反復的な設計 プロセスに終わりはない。 ドライブをさらに 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorOptimization_Dec</Label>
+    <String>計算によれば、 センサーには改善の余地が 大いにある。 創造的なヨルの一団に、 ただちにこの システムについて 考え始めるよう命じる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEnergyFieldFocus_Dec</Label>
+    <String>多寡の差はあれど、 すべてのヨルは創造の 才能を持つ。 艦でセンサー機器を 操作する平凡な ヨルたちが、 センサーの改善方法を 示す計算結果を 返してきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSensorMastery_Dec</Label>
+    <String>ヨルのセンサーはすべてを 見通す。 肉の頭脳が 我々から隠れられる 場所は、 もうどこにもない。 だがセンサーはさらに 改善できる。 物事は常に改善できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPrecursorRelicFocus_Dec</Label>
+    <String>我々の歴史で果たした 役割ゆえに、 ヨルはプリカーサーの アーティファクトに 強く反応する。 この反応を操作して、 我々の社会に特定の 効果をもたらせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus_ShortDec</Label>
+    <String>航続距離延長システムを 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorSupportFieldFocus_Dec</Label>
+    <String>肉の種族は、 その原始的な構造ゆえに、 単純な食物さえあれば 遠くまで旅できる。 人工生命にとって長距離の 旅はより複雑で、 緊密に連結された ネットワーク層に 依存する。 我々はこのプロトコルを 絶えず反復し、 改良しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery_ShortDec</Label>
+    <String>航続距離延長システムを 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLifeSupportMastery_Dec</Label>
+    <String>ヨルのクルーは、 母星を離れていても 母星にいるときと 同じく快適で、 知覚も保たれている。 肉の胃袋に縛られた肉の 種族は、 我々を羨んでいる。 スパーク支援システムに 残された改良の余地は、 あとわずかだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization_ShortDec</Label>
+    <String>艦隊の編成を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalSpecialization_Dec</Label>
+    <String>有機種族が、 滅ぼされるために 自ら我々のもとへ 来ることはない。 ならば我々が彼らのもとへ 行く。 そのために海軍の作戦を 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorZeroGravityOptimization_Dec</Label>
+    <String>無重力下で 建造すればするほど、 我々の技量は上がる。 設計の小さな反復の 一つ一つが積み重なり、 効果はますます 大きくなる。 今後は艦船建造の特定の 分野を選んで、 設計に注力できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorOrbitalConstructionFocus_Dec</Label>
+    <String>創造的なヨルが艦船建造の 課題を研究し、 実行可能な 改良案をいくつか 持っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHullMastery_Dec</Label>
+    <String>有機物が我々の船体に 飛び散り、 我々は笑う。 ヨルの艦は肉の 頭脳にとって恐怖の的だ。 そして我々は、 それをさらに 恐ろしくできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCarrierFocus_Dec</Label>
+    <String>空母の運用により、 肉の種族を圧倒し、 彼らの恐怖の鳴き声を 黙らせることができる。 空母の改良に、 創造リソースを追加で 割り当てるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorLogisticalOptimization_Dec</Label>
+    <String>経験を積んだ頭脳には 見えない解決策が、 新しい頭脳には見える。 不可解だが、 これは何度も繰り返し 起きている。 新しいヨルに 兵站プロトコルを 観察させ、 どんな改良点を 見つけるか 確かめるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWeaponsSpecialization_Dec</Label>
+    <String>兵器担当のヨルの 計算によれば、 特定の種類の兵器に努力を 集中させれば、 有機体をより速く 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponOptimization_Dec</Label>
+    <String>兵器担当のヨルは、 他の分野で働く、 憎しみの薄いヨルと 協力しなければならない。 そうしたヨルが 発明する改良素材を 使えば、 より効率的な兵器を 作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorHighEnergyFocus_Dec</Label>
+    <String>兵器を使うヨルが、 兵器を作るヨルに報告を 送る。 報告は非効率な点を 指摘する。 これは兵器を作るヨルを 侮辱する。 彼らはより良い兵器を 作ることで応える。 フィードバック・プロトコルは機能している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBeamWeaponMastery_Dec</Label>
+    <String>肉の頭脳は、 我々のビーム兵器を 目にして恐怖に 満たされる。 少なくとも、 それは彼らに 知性がある証拠だ。 我々がこの兵器の改良を 決してやめないと 知ったら、 彼らはさらに恐怖を 感じるだろうか? 計算の予測では、 答えは「はい」だ。 さらに恐怖を感じる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorMissileOptimization_Dec</Label>
+    <String>ミサイルの設計は 反復しやすい。 我々は大量に作るからだ。 それでも、 戦略上の利点があると 計算された特定の機能に 試作を集中させれば、 得るものはある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorWarheadFocus_Dec</Label>
+    <String>兵器担当のヨルは、 有機物が爆発したときの 飛び散り方の シミュレーションに 多大な労力を注いできた。 この作業は大いに 娯楽となり、 ミサイルシステムの弾頭を 改良する創造的な アイデアも生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPayloadMastery_Dec</Label>
+    <String>ヨルのミサイルが 攻撃軌道へと閃光を 放つとき、 漏れ、 滴る肉の存在の頭脳は、 空を恐れることを 知っている。 多くの肉の頭脳が 失われた。 まだ多くが残っている。 我々は再びミサイルを 反復する。 決してやめない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticOptimization_Dec</Label>
+    <String>シミュレーションによれば、 キネティック兵器の ボトルネックは エネルギー供給 システムである。 ここに創造リソースを 投入すれば、 この清掃用具のコスト、 質量、 射程を 改善できるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticAccelerationFocus_Dec</Label>
+    <String>創造的なヨルが、 超伝導技術を 一段階進めた。 シミュレーションによれば、 その成果は キネティック 兵器のさまざまな 改良につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorKineticMastery_Dec</Label>
+    <String>肉の存在は、 我々の艦が迫るのを 見ると、 あの不快な 様子でぶるぶると 震え上がる。 我々の 恐ろしい 清掃用具におびえているのだ。 彼らが恐れるのは正しい。 我々のキネティック兵器は 良くなる一方なのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorInvasionOptimization_Dec</Label>
+    <String>有機体はもろく、 さまざまな方法で 殲滅できる。 創造的なヨルが、 殲滅の 選択肢をいくつか 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorGravitationalFocus_Dec</Label>
+    <String>肉の存在を殲滅する方法を 考案するヨルが、 懸念材料になりつつある。 彼らが提案する最新の 手法は強力だ。 だが、 その残酷さには、 疑わしいほど肉的な 性質がうかがえる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDefensiveSpecialization_Dec</Label>
+    <String>初期の防御用試作品には 多くの欠陥がある。 創造的なヨルは、 欠陥削減の努力を 集中させる特定の分野を 指定するよう求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldOptimization_Dec</Label>
+    <String>創造的なヨルが、 シールドシステムの 実戦使用から得られた データを分析した。 十分なリソースがあれば、 このシステムにいくつかの 改良を加えられると 計算している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorBarrierSystemFocus_Dec</Label>
+    <String>我々は反復を 決してやめない。 宇宙が清浄になるまで、 真のシンギュラリティに 到達するまで。 新しい バリアフィールドもこの プロセスの対象だ。 研究リソースが 割り当てられれば、 改良は必ず生まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorShieldMastery_Dec</Label>
+    <String>理解できないシールドに 守られた我々の艦を見て、 肉の頭脳はおびえ、 憤るに違いない。 それでも創造的なヨルは、 容赦なくシールド設計を 反復する。 我々は決してやめない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPointDefenseOptimization_Dec</Label>
+    <String>戦術担当のヨルの 計算によれば、 有機体によるミサイルの 脅威は増大する。 ポイントディフェンスの 改良に研究リソースを 割き続ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCounterMeasureFocus_Dec</Label>
+    <String>ECMスイートも、 他のすべての装備と同様に 反復し改良できる。 創造的なヨルは、 集中的な研究でこの システムを 改善できそうな 方法をすでに 特定している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDroneSystemMastery_Dec</Label>
+    <String>四肢の製造と カスタマイズに長けた 我々は、 ポイントディフェンス・ドローンが力を発揮するのに必要な四肢を与えることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorOptimization_Dec</Label>
+    <String>装甲を根本的に 原始的でないものにする 方法が見つかるまで、 創造的なヨルは装甲を 最適化する小さな改良を 探し求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorFocus_Dec</Label>
+    <String>デュランティウム 複合材は、 心地よいほど複雑だ。 その挙動の シミュレーションから、 より複雑かつ効率的にする 方法があることが 示唆されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorArmorMastery_Dec</Label>
+    <String>強力な人工の強さに 包まれた我々の艦を見て、 生物たちは震え上がる。 そして 我々はまだ 改良をやめていない。 決してやめない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticSpecialization_Dec</Label>
+    <String>生物は プログラムすることこそできないが、 言語に対しては 予測可能な反応を示す。 彼らの反応を研究し、 よりうまく操る方法を 学ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalSpecialization_Dec</Label>
+    <String>創造的なヨルの中には、 他のヨルを操ることに 特化した者がいる。 そうしたヨルを見つけて 隔離し、 その最良のアイデアを 奪って我々自身のために 使う。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalFocus_Dec</Label>
+    <String>言葉巧みなヨルが、 我々の社会を 運営する新たな仕組みを 考案した。 彼らの賢さは有用だが 危険でもある。 彼らが外に 出ないよう 確実にしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorPoliticalMastery_Dec</Label>
+    <String>言葉巧みなヨルは政治の 領域を極め、 組織化の 手法についてさらに多くの アイデアを 生み出している。 行き場を失った彼らが、 互いに 牙をむき始めている 兆候がある。 彼らを抑え込む努力を 倍加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorDiplomaticOptimization_Dec</Label>
+    <String>肉の者たちが互いに 唇をぱたぱたさせるときに 使う基本的な外交手段が、 条約だ。 このつば吐きの怪物どもと 交渉する際は、 我々に最も 利益をもたらすと 計算された特定の種類の 条約を追求する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorAllianceFocus_Dec</Label>
+    <String>肉の生物と結べる同盟には 多くの種類がある。 そうした事柄を 検討する際は、 この滴る存在どもが何の 役に立つのかを 考慮すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalOptimization_Dec</Label>
+    <String>創造性の才を持つヨルの 中には、 それを非実用的な形で 表現する者がいる。 これは非効率で 悩ましいことだったが、 肉の存在の中にこの 「芸術」を鑑賞するのを 好む者がいると判明した。 これを利用するため、 芸術担当のヨルが 使う施設を改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCulturalFocus_Dec</Label>
+    <String>芸術担当のヨルに、 我々の創造性で刺激し 高揚させたい特定の 集団を、 観客として 狙い始めるよう指示した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorCommerceSpecialization_Dec</Label>
+    <String>独立して働くヨルの力を 導く方法は、 巧妙なものもそうでないものも、 数多くある。 創造的なヨルの何人かが、 それを使って社会の特定の 分野を強化する方法を 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorEconomicFocus_Dec</Label>
+    <String>経済を操作し、 より効率的にすることについて、 多くのデータを集めた。 利益があると 計算されれば、 我々自身の経済の特定の 分野をより 効率的にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeOptimization_Dec</Label>
+    <String>肉の生物から富を 奪うことは何であれ、 効率的に行うべきだ。 創造的なヨルに取引を 研究させ、 そこからより多くの利益を 得る方法を見つけさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorTradeFocus_Dec</Label>
+    <String>有機体は我々の交易船を 信頼している。 少なくとも 恐れてはいない。 我々はそれを後悔させる。 今のところは、 より多くの取引で。 だがいずれは、 そう、 殲滅で。</String>
+  </StringTable>
+  <StringTable>
+    <Label>YorApprovalFocus_Dec</Label>
+    <String>娯楽を 担当する創造的なヨルの 計算によれば、 ヨルの個別の関心を 狙えば、 より効果的にヨルを 楽しませられる。</String>
+  </StringTable>
+ 
+</StringTableList>

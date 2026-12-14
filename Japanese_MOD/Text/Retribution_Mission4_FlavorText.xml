@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>新たな一日が始まった。 ドレンジン帝国は 敗れたが、 存続している。 セイランが予言した未来は 訪れず、 セイラン自身も姿を 消しつつある。 銀河の文明が皆でひと 息つく時が来たようだ。 今この時も、 科学者たちは、 ハイパーゲート 技術によって 数十年のうちに他の 銀河にも 到達できるようになると 予測している。 テラン同盟は銀河の 超大国として台頭したが、 他にどんな勢力が 存在するのか誰に 分かるだろう? だが今は、 成功を噛みしめよう。 平和は手の 届くところにある。 あなたの勝利だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>ヴァルキリー、 そしてテレナンスの最後の 欠片を失ったD.L. ブラッドリーには、 災厄を使ってドレンギを、 そしてそれと共に ドレンジン帝国を完全に 滅ぼすほかに 選択肢はなかった。
+
+だがそうすることで、 彼は内に秘められた古の 邪悪な力を 解き放ってしまう。 こうして悪に対する彼の 大いなる十字軍が始まり、 それは最終的にこの宇宙の 破滅によってのみ終わり、 ドラジノールの循環を 再び始めることになるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンギ星系に 到達しました。 エネルギー 反応からすると、 手遅れかもしれません。 ドレンギ周辺の戦いは、 これまで 見たこともないものです。 その火力と破壊は、 畏怖の念を抱かせると 同時に恐ろしいものです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>クルセイダーに連絡を 取れ。 ブラッドリーが災厄を 使う前に 止めなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>信号の位置は 特定しましたが、 応答がありません。
+
+第一艦隊の他の艦が ドレンジンと 交戦中にもかかわらず、 動いていないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>位置を教えろ。 今すぐクルセイダーへ 向かう必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DestroyDrengi_VictoryOveride</InternalName>
+    <FlavorTextOption>
+      <Text>ジェナ・ケイシー大佐と 生存者からなる彼女の 小艦隊は、 ドレンジン帝国の 完全な滅亡を目撃した。 師であり友である人をこの 闇の力に奪われたことを 悟り、 テラン・レジスタンスの 残存部隊は破壊に背を 向け、 地球へと逃げ帰った。
+
+クルセイダーから最後の メッセージが届く。 もはや彼女の知らない男の 声だった。
+
+「これは 始まりにすぎない。 何者も、 宇宙全土のあらゆる悪を 殲滅する我々を 止めることはできない。 この十字軍から逃れられる 場所などどこにもない」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>悪い知らせです。 ブラッドリーは ドレンジン大艦隊の 向こう側にいます。 第一艦隊が明らかに 優勢ですが、 弱体化しているとはいえ、 間にいるドレンジン 大艦隊に我々では 太刀打ちできません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>できるだけ早く突破する 方法を 見つける必要がある。
+[COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>敵の戦列の弱点を探せ。 そこを切り開いて 突破する。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Arrival3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が鉄槌となり、 第一艦隊を 金床にすればいい。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DestroyTheBane_VictoryOveride</InternalName>
+    <FlavorTextOption>
+      <Text>マスクリサスの出現と 共に、 災厄と欠片はともに閃光の 中に消え去った。 D.L. ブラッドリーはよろめき、 大きな重荷が 取り除かれたかのように 深く大きく息を 吸い込んだ。 そしてマスクリサスの声が 艦内に響き渡り続けた。
+
+「ドラジノールの循環は、 我が宇宙に究極の 死をもたらした。 この宇宙はその循環を 断ち切った。 そのことに、 我は永遠に感謝する。 D.L. ブラッドリーよ、 汝は大いなる自制を示し、 災厄の誘惑に抗った。 そうすることで、 汝は死よりもはるかに 悪い運命を免れたのだ。 今日、 汝と汝の民が取った 行動によって、 より広い宇宙が汝らに 開かれた。 さらばだ」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>気づかれずに突破するのは 不可能です。 ドレンジンは 帝国中から増援を 呼び寄せています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最近我々がやってのけた 不可能なことの リストはかなり 長くなってきた。 今また 一つ追加したところだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>慎重に 行かねばなりません。 ドレンジンは 帝国中から増援を 呼び寄せています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念ながら、 我々の増援は宙域の 反対側にいて、 呼びかけに応答しません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>第一艦隊が奴らを 弱体化させましたが、 ドレンギは依然として 堅固に守られています。 ドレンジン帝国の他の 地域からの 増援もまだ到着し 続けています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ArrivaResponse3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦隊を丸ごと失っても 構わない。 何としても欠片を クルセイダーに 届けなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Incoming1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 ドレンジンの増援が我々の 戦線の 後方から迫っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_Incoming1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>バウアーコロニーに脅威を 警告しろ。 可能になり次第、 救援を送る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンの増援が次々と 到着しています。 宙域のあらゆる方向から 来ているようです。 全てドレンギへ 向かっています。 避けた方がいいでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>さらなる増援に警戒し、 奴らの進路を避けろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 私の民は自らの行いの 愚かさに気づきました。 私達の中から選ばれた 少数が、 あなたの取り組みを 支援すると志願しました。 今やあなたが私達の唯一の 希望であることは 明らかです。 全てが 危うい均衡にある今、 私達に 手助けさせてください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>遅刻だな、 大使。 どうやらそれが君たちの 傾向らしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かに。 ですが、 私の助けを 受け入れてくださることを 願います。 私達は過去に幾度も同盟を 結んできました。 最後にもう一度、 手を結びましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちの種族をすぐにまた 信頼する気はないが、 君のことは信頼しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>命令に従う限り、 君たちの艦船を歓迎する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私の艦隊はあなたのものです。 共にこれを 終わらせましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>手遅れでなければな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私の艦隊はあなたのものです。 今後、 私達があなたを 煩わせることはありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それが本当であることを 確かめてくれよ、 大使。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>第一艦隊はドレンジンに 壊滅的な打撃を 与えています。 しかし、 絶え間ない増援によって 第一艦隊はドレンギへの 接近を 阻まれているようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReinfocmentsMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>運が良ければ、 ドレンジンが彼らを 足止めしている間に我々が クルセイダーに 辿り着ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 お前たちの小艦隊には 気づいているぞ。 第一艦隊を片付けたら、 お前たちの 相手をしてやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は 友だったことはないが、 通してくれればこの狂気を 止められるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやって? お前たちのちっぽけな 艦隊などドレンジンの力の 前では無に等しい。
+
+虫けらのように 払いのけられたくなければ、 直ちにこの 宙域から逃げ去れ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリーにはお前たちの星を滅ぼす力がある。 それを止めさせてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちは当然の報いを 受けているのだ。 我々はどこへも行かない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人間の言葉を 信じるほど我々は 愚かではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンを 説得しようとするなんて、 私が愚かだった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちが 泥から這い上がる前に、 お前たちの星に胞子を 撒いておくべきだった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_DrenginMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>心配するな。 その後悔を抱えて 生きるのも長くはない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 何をしている? 今までどこにいた?
+
+イーヴェンIIIで 何か分かったのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私の話を聞いて、 直ちに災厄の 使用をやめることが 重要なのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何の話だ?
+
+ドレンジンを母星まで押し 戻せたのは、 災厄のおかげだ。 奴らを永遠に排除し、 完全な平和を 実現するのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イーヴェンで 幽閉されていた ドレッドロードを 見つけたんです...... 説明することが 多すぎます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>無駄にする時間はないぞ、 大佐! ドレンギへの最後の攻勢の 準備中なのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お願いです、 提督! 私達が到着するまで、 災厄で 何もしないでください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessage3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>攻撃を中止してください! 何がかかっているか 分かっていないのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>急げ。 長くは待たんぞ。 それ相応の 理由があるんだろうな、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今向かっています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 命令違反は許さん。 十分早く来られるなら話は 聞くが、 私には 戦うべき戦争がある。
+
+邪魔をするな。 警告したぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_CrusadeMessageResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ValkyrieLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなたを信じた私が 間違っていました。 私達は皆破滅です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらジェナ・ケイシー 大佐よりTASクルセイダーへ。 攻撃中止を命じます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらTASクルセイダー、 D.L. ブラッドリー大佐だ。 その要請は却下する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー大佐、 私達はテレナンスの欠片を 持っています。
+
+災厄でドレンギを 破壊してはなりません!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジン帝国は脅威だ。 今こそ奴らを永遠に 排除する好機なのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イーヴェンIIIで 分かったのです。 災厄を使うたびに、 その内に潜む邪悪な力への 束縛が弱まると。
+
+アーナーはそれをラーと ジーノの力と 呼んでいました。 復讐と報復の霊です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランの予言が真実だと 言うのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなたはドラジノールの 循環を再び始め、 この現実を 破滅させることになるのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もしそれを使って惑星を 丸ごと一つ滅ぼせば、 D.L. は消滅し、 その霊たちがあなたと 融合して、 何か別の、 より暗い 存在になるでしょう。 ドラジノールの循環が 再び始まり、 そうしてこの現実の 破滅へとつながるのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>乗艦しろ、 大佐。 報告の続きを聞いた 方がよさそうだ。
+[COLOR=BenevolentBlue](欠片を使って災厄を 無力化する)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランの大使を伴い、 ケイシー大佐は テレナンスの欠片を クルセイダーに持ち込み、 D.L. ブラッドリーと対面した。
+
+2つの古代遺物が 引き合わされると、 頭上の空間に 巨大な裂け目が現れた。 古くも穏やかな声が部屋を 満たす。
+
+「我はマスクリサス。 この宇宙の 守護者たるミスリラーの 最後の一人。 ついに、 循環は断ち切られた」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission4_ReachCrusader4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もうたくさんだ。 直ちにこの宙域を去れ。 さもなくば ドレンジンもろとも 滅びるがいい。
+[COLOR=WarRed](災厄を使って ドレンギを破壊する)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

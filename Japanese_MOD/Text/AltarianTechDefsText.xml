@@ -1,0 +1,1664 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AltarianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>AltarianTechTree_Name</Label>
+    <String>アルタリアンの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTechTree_ShortDec</Label>
+    <String>研究と影響力を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTechTree_Dec</Label>
+    <String>研究と影響力を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianColonizationTech_Dec</Label>
+    <String>ついに星々へ手を伸ばし、 それをつかむ技術を 手にした。 これでアルタリアを 運命へと 導くことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoIndustrializationTech_Dec</Label>
+    <String>異星の地表では、 何もかもが難しくなる。 だが、 アルタリアンの創意工夫で 乗り越えられないほど 難しいものはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialSpecialization1_Dec</Label>
+    <String>エンジニアたちは、 異星で物を製造する際に 経験してきた 問題のいくつかについて、 回避策を見つけることに 成功した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialSpecialization2_Dec</Label>
+    <String>研究能力を拡大すれば、 アルタリアンの 科学者たちは 今以上にたやすく ブレイクスルーを成し 遂げられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialSpecialization3_ShortDec</Label>
+    <String>製造と研究の建物を 安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialSpecialization3_Dec</Label>
+    <String>アルタリアンはめったに 過ちを犯さず、 犯したとしても同じ過ちを 二度は繰り返さない。 建設手法に 見つかったいくつかの 問題を修正したことで、 今後の建設はすべて少し 安くなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAdvancedConstruction_Dec</Label>
+    <String>新素材とそれを 扱う設備によって、 労働者たちはこれまで 以上に有能になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianConstructionOptimization1_Dec</Label>
+    <String>製造用の工具を 変えるたびに、 新たな非効率が次々と 現れる。 それに対処すれば、 真の潜在能力の 発揮にぐっと 近づくだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianConstructionOptimization2_Dec</Label>
+    <String>費用対効果の高い製造は、 すべてのアルタリアンが 評価できるものだ。 社会福祉やその他の恩恵に 回せるお金が 増えるからである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianConstructionOptimization3_Dec</Label>
+    <String>製造工程の環境への 影響をわずかでも 減らせれば、 工場の運営コストを 大きく下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoManufacturingMethods_Dec</Label>
+    <String>最も精密な製造工程を、 設置先となるさまざまな 環境に適応させるのは、 意外なほど難しかった。 だがこれで、 アルタリアンは 文明のどこにいても、 最も安全で最も 高度な製造施設の恩恵を 受けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianManufacturingFocus1_Dec</Label>
+    <String>誰もがアルタリアンの 英知を歓迎し、 あるいは 理解してくれるふりをするわけにはいかない。 軍事製造の改良は 悲しいことだが、 非常に賢明な一歩である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianManufacturingFocus2_Dec</Label>
+    <String>社会施設やその他の 民間施設の建設を 改善できるなら、 アルタリアンの民は喜んで 支持するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianManufacturingFocus3_Dec</Label>
+    <String>英知と 慎重さをもってすれば、 アルタリアンは最も 高度な製造工程でさえ、 より効率的で 安価にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialExpertise_Dec</Label>
+    <String>最新の 原子操作ツールにより、 アルタリアンの エンジニアは 比類のない精度と複雑さを 備えた物を 作り出せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialMastery1_Dec</Label>
+    <String>強力な軍の助けなしにこの 銀河を偉大さへ 導くことはできないと、 我々の民は 理解するだろう。 最良の思想でさえ、 後ろ盾となる力を 必要とするのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialMastery2_Dec</Label>
+    <String>農場であれ、 公園であれ、 病院であれ、 我々の惑星を銀河で最も 住みやすくしているものはすべて、 建設に費用がかかる。 だが今は、 少しだけ安くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPracticalFusion_Dec</Label>
+    <String>連鎖核融合反応を民間で 使えるほど 安全にするには、 多大な創意工夫が 必要だった。 多少の危険は残るものの、 我々は民がこの技術を 成熟した責任ある態度で 使うと信じている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianQuantumPower_Dec</Label>
+    <String>最新の発電所は 量子ゼロ点エネルギーを 取り出せるようになった。 膨大なエネルギー源を 手にしたことで、 アルタリアは研究でも 製造でも銀河の最先端に 立ち続けるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXeonMysticism_Name</Label>
+    <String>異星神秘主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXeonMysticism_ShortDec</Label>
+    <String>ソーシャル・マトリックスを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXeonMysticism_Dec</Label>
+    <String>ソーシャル・マトリックスは、 すべてのアルタリアンが 仲間と交流し、 互いを評価し 合う場となる。 これにより製造部門と 研究部門の両方で生産性が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory1_Name</Label>
+    <String>アルノールの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory1_ShortDec</Label>
+    <String>研究と影響力を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory1_Dec</Label>
+    <String>先駆者たるアルノールの 英知と知性を尊ぶことで、 我々の文明のすべての 惑星で研究が促進され、 近隣に対する影響力も 高まるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory2_Name</Label>
+    <String>ドレッドロードの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory2_ShortDec</Label>
+    <String>軍事生産と軍務を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory2_Dec</Label>
+    <String>ドレッドロードが 持っていた意志の強さを 尊ぶことで、 我々の文明のすべての 惑星で軍事生産能力が 高まり、 すべての 兵士がより有能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDarkEnergeyReseach_Name</Label>
+    <String>ダークエネルギー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDarkEnergeyReseach_ShortDec</Label>
+    <String>ダークエネルギー研究所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDarkEnergeyReseach_Dec</Label>
+    <String>ダークエネルギー 研究所は、 プリカーサーの秘密の エネルギー源を利用し、 惑星の研究と生産に 大きな ボーナスをもたらす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInstitutionalResearch_Dec</Label>
+    <String>アルタリアンの 思索家たちに物質世界を 観察する専用の場を 用意すれば、 研究の ブレイクスルーがはるかに 頻繁に起こると 期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchOptimization1_Dec</Label>
+    <String>科学者たちの懸念や提案に 耳を傾け、 ただちに対応することで、 研究の進め方を 少しばかり合理化し、 改善することができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchOptimization2_Dec</Label>
+    <String>研究のように 重要なものであっても、 費用対効果よく 行えないはずはない。 我々の民は、 どれほど 善意からのものであれ、 無駄を決して許さない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchOptimization3_Dec</Label>
+    <String>研究所は高価で 壊れやすい 機器であふれている。 これらの機器の寿命を 少しでも延ばせれば、 研究センターの運営費を 大幅に下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchCenters_Dec</Label>
+    <String>アルタリアンは 生まれつき科学の研究に 秀でており、 我々の研究所はすでに 銀河の羨望の的だ。 新たな研究センターは、 その優位をさらに 広げる助けとなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIntegratedResearch_Dec</Label>
+    <String>我々の民は宇宙の秘密を 解き明かすことに 強い関心を持っており、 研究所は 優秀な 研究者であふれている。 全員を受け入れるには、 より大きな学術機関が 必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchMatrixTech_Dec</Label>
+    <String>都市ほどの規模を 持つ巨大施設に 何百万人もの科学者が 集まれば、 想像もできなかった速さで ブレイクスルーを 生み出せるだろう。 より大きな課題は 科学者たちを 満足させ続けることだが、 我々の民は昔からそれが 得意だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDeeperKnowledge_Dec</Label>
+    <String>我々の研究者が 深遠なパターンを 難なく理解する様は、 銀河の羨望の的だ。 その深遠なパターンを 研究する専門の施設を 設ければ、 我々はさらに先へ 進めるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianQuantumUnderstanding_Dec</Label>
+    <String>研究者と哲学者たちは、 ついに亜原子の世界の 内なる仕組みを理解し 始めている。 これにより、 ほぼすべての分野で 驚くべきブレイクスルーが 起きている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeyondMortality_Dec</Label>
+    <String>アセンションこそ、 アルタリアが 長らく目指してきたもの。 我々が 当然受けるべき 報いである。 それは我々を不死とし、 この現実の 彼方にある現実へと 導くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchCoordination_Dec</Label>
+    <String>アルタリアンにとってはごく自然な基本的な連携に、 他の種族が 苦労しているのを見るのは 時に愉快だ。 新たな研究調整 センターは、 我々の研究をさらに押し 上げるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianNeroLinking_Dec</Label>
+    <String>脳と脳を 直接つなぐ ネットワークには、 悩ましい 倫理的問題がある。 研究上の利点は 明らかだが、 研究者の生活の質が 損なわれないよう、 導入は慎重に監視する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetaryImprovement_Name</Label>
+    <String>惑星施設</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetaryImprovement_Dec</Label>
+    <String>異星の惑星に 社会・市民生活の基盤を 築くのは資源の無駄に 見えるかもしれない。 だが、 どこに 住むアルタリアンにも 十分に高い生活の質を 保証したいのなら、 まさにそれをしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetarySpecialization1_Dec</Label>
+    <String>研究の一部を作物の 収穫量の向上に充てれば、 すべての コロニーでより多くの 人口を養えるはずだ。 人は多いほど楽しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetarySpecialization2_Dec</Label>
+    <String>異星の世界で子供を 育てる入植者たちの苦労を 支えれば、 人口の成長を 速められるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetarySpecialization3_Dec</Label>
+    <String>科学者たちは食料の 栄養密度を高める方法を 見つけた。 これで労働者は 毎日もう少しだけ多く 働けるようになり、 生産が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoAgriculturalAdaptation_Dec</Label>
+    <String>先進農場があれば、 アルタリアンが 近ごろよく住むことになる 奇妙な異星の世界でも、 かつてないほど多くの 食料を育てられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAgriculturalOptimization1_Dec</Label>
+    <String>アルタリアンは 食べ物にとてもうるさく、 異星の環境で育てた作物を 口に合うものにするには 大変な努力が要った。 だがそれも成し遂げた今、 食料生産の向上が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAgriculturalOptimization2_Dec</Label>
+    <String>効率を 重んじるアルタリアンの 気質により、 農家たちはコロニーが 作られる前に、 必要な農業機器を 予測できるようになった。 これで立ち上げのコストが 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAgriculturalOptimization3_Dec</Label>
+    <String>宇宙進出以前の 古い農業技術を 見直したところ、 その一部は異星の世界でも 使えるだけでなく、 維持費を大幅に 削減できることがわかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIntensiveFarming_Dec</Label>
+    <String>使える土地が 限られているときは、 土壌から可能な限り多くの 食料を得る必要がある。 そしてアルタリアンの 創意工夫のおかげで、 まさにそれができるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFarmingFocus1_Dec</Label>
+    <String>異星の土壌の微生物は、 アルタリアとは 異なる反応を栄養素に 示す。 適切なバランスを 見つけるには施肥の方法を 慎重に 調整する必要があるが、 それさえ済めば作物の 収穫量を増やせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFarmingFocus2_Dec</Label>
+    <String>もっとも幅広い環境に 適応できる植物の種と 品種を、 ついに絞り込んだ。 これで農場の運営コストを 少し下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFarmingFocus3_Dec</Label>
+    <String>アルタリアンは自らの 知恵を他者と 分かち合うことを好む。 文明全体に 情報共有システムを 導入すれば、 農家たちの優れた手法を 広め、 あらゆる場所で農業の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLosslessFarming_Dec</Label>
+    <String>農家たちは、 水も栄養素もまったく 無駄にしない、 ほぼ完璧な効率の農場を 作り上げた。 すべてのアルタリアンは 彼らに大きな恩がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFoodDistributionTech_Dec</Label>
+    <String>食料の 貯蔵・流通システムを 改善すれば、 これまで無駄になっていた 多くの食料を救える。 間接的に生産も 増えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoIrrigation_Dec</Label>
+    <String>異星の惑星の灌漑は 意外にも複雑な問題で、 どこでも 通用する 解決策はほとんどない。 だがアルタリアンに手に 負えない難題などない。 これが 農業部門にもたらす恩恵は 大きいだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPopulationEnhancement_Dec</Label>
+    <String>すべてのアルタリアンは、 アルタリアンを 増やすことの賢明さと 必要性を理解している。 だが時には、 優しい言葉以上の助けも 必要だ。 不妊治療センターがその 助けとなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBioReplication_Dec</Label>
+    <String>生体複製は非常に 悩ましい技術であり、 我々は 不本意ながら導入する。 だが出生率への効果は 否定できない。 そして、 アルタリアンが増えれば 銀河がより 良くなることもまた 否定できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnvironmentalEngineering_Dec</Label>
+    <String>入植者の必要に合わせて 環境を改良し始めれば、 コロニーをより安全で、 生産的で、 幸せに 暮らせる場所にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianExtremeWorldColonization_Dec</Label>
+    <String>アルタリアンの入植者は 銀河の他の多くの 種族よりはるかに勇敢で、 回復力に富む。 困難な世界の コロニー化という難題も 進んで引き受ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianColonizationFocus1_Dec</Label>
+    <String>海洋惑星での生活を、 我々の 偉大な文明のどこにも 劣らないほど 快適なものにできた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianColonizationFocus2_Dec</Label>
+    <String>アルタリアンは 氷結型惑星に見事に 適応し、 そこでの生産性と生活の 質は他のどこにも 劣らない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianColonizationFocus3_Dec</Label>
+    <String>不毛型惑星で暮らすために 必要な厳しい水の リサイクル規則を、 アルタリアンがきちんと 守れるとわかっても、 さほど 驚くことではなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAtmosphericCleansing_Dec</Label>
+    <String>もっとも汚れた 有毒な惑星環境でさえ、 強い意志を 持つアルタリアンなら コロニー 化できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBiospherePerfection1_Dec</Label>
+    <String>我々の民は、 こうした世界の初期の 入植者に生じた 突然変異をほとんど 容認しなかった。 アルタリアンの肉体は 完璧であり、 神聖不可侵でなければならない。 だが最新の 技術のおかげで、 そうした突然変異は 過去のものとなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBiospherePerfection2_Dec</Label>
+    <String>我々はもっとも 有毒な惑星での 生活という難題さえも 克服した。 アルタリアンは、 この銀河のすべてを 活用することもできない 劣った種族を嘲笑う。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTerraformingTech_Dec</Label>
+    <String>テラフォーミングには 一種の繊細さが 求められる。 アルタリアンはそれを 豊かに備えているようで、 惑星の生態系の必要と 新たな住人の必要とを 両立させることの 賢明さをよく 理解している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHabitatImprovement_Dec</Label>
+    <String>もっとも役に 立たない土地でさえ、 文明のために 転用できるようになった。 ついにアルタリアンは、 これら汚らわしい異星の 惑星で自然が犯した過ちを 正せるようになったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianParadiseWorlds_Name</Label>
+    <String>楽園の惑星</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianParadiseWorlds_ShortDec</Label>
+    <String>究極の テラフォーミングプラントを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianParadiseWorlds_Dec</Label>
+    <String>アルタリアンが完璧に 満たないもので 妥協する理由はない。 それが我々の運命なのだ。 そして最新の テラフォーミング 技術によって、 もはや 妥協する 必要もなくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSoilReclamation_Dec</Label>
+    <String>惑星上のほぼあらゆる 地形を テラフォーミングし、 荒れるにまかせていた 自然の 営みから取り 戻せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEngineeringTech_Dec</Label>
+    <String>我らが兄弟テランと、 彼らの発明した 「ハイパードライブ」によって、 宇宙旅行ははるかに 実用的になった。 これが銀河の 安定にもたらす影響は 危惧されるが、 拡大競争でアルタリアが 後れを 取るわけにはいかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarTravel_Dec</Label>
+    <String>宇宙船を ハイパードライブに 対応させる過程で、 センサーや生命維持装置、 さらには ハイパードライブそのものの設計にも改良の余地があることがわかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarSpecialization1_Dec</Label>
+    <String>もちろん、 アルタリアンの頭脳がこの テランの発明を 改良する方法を 見つけるのは時間の 問題だった。 研究者たちは、 すべての艦船の速度を 上げる方法をいくつか 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarSpecialization3_Dec</Label>
+    <String>宇宙を旅するクルーの 安全と快適さを 確保するためには、 出費を 惜しんではならない。 生命維持装置の 改良によって艦船の 有効航続距離が 伸びるのは、 うれしい偶然にすぎない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIonDriveTech_Dec</Label>
+    <String>ハイパードライブ航行中に 磁場でイオンを捕らえ、 エンジンの反応物質に 加えられる。 これで ハイパードライブ全体の 速度と効率が上がる。 星々も、 そしてアルタリアの 運命も、 少しだけ近づいた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIonOptimization1_Dec</Label>
+    <String>イオンドライブの磁場の 調整は複雑な作業で、 艦のクルーが最適な設定を 見つけるまでにしばらくかかった。 だがそれが分かった今、 全艦隊で速度の向上が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIonOptimization2_Dec</Label>
+    <String>コスト削減策を 探す内部プログラムが実を 結び、 既存のハイパードライブの 製造コストを 下げる方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIonOptimization3_Dec</Label>
+    <String>ハイパードライブの 小型化に力を入れれば、 ほかの艦船の部品を 載せる余地が広がる。 エンジンだけを宇宙に 送り出すのは、 ひどく非効率だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarpFieldTheory_Dec</Label>
+    <String>エンジニアたちは、 ハイパードライブの空間を 曲げる性質を、 言わば積み重ねることで 強化する方法を見つけた。 この新しい「ワープ」エンジンは、 前の世代よりはるかに 強力だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarpFieldFocus1_Dec</Label>
+    <String>新たに積み重ねた ハイパーフィールドは、 驚くほどさまざまな方法で 操作できる。 そのもっとも 単純なものだけで、 すべてのワープドライブの 速度がわずかに上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarpFieldFocus2_Dec</Label>
+    <String>最も身分の 低い労働者にまで教育を 施してきた我々の 慣習のおかげで、 労働者たちは自力で コスト削減策を 見つけられるようになった。 彼らの努力によって、 すべてのドライブが少し 安くなる。 そして我々の先見の 明によって。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarpFieldFocus3_Dec</Label>
+    <String>調達方針を入念に見直した 結果、 システムの出力を 落とさずに、 より小型の 新しい フィールドジェネレーターをワープドライブに使えることが分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperwarpWaves_Dec</Label>
+    <String>聡明なエンジニアたちが 「ハイパーワープ」という 新技術を考え出した。 連鎖する ワープフィールドを使い、 すでに圧縮された 空間をさらに圧縮する。 アルタリア全土が彼らの 才能を誇りに思っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperwarpMastery1_Dec</Label>
+    <String>我々のドライブで本当に 驚くべきなのは、 あれほどの性能を 持ちながら、 これほど安く 製造できることだ。 近隣の文明はきっと、 どうやっているのかと 首をかしげているだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperwarpMastery2_Dec</Label>
+    <String>可能な限り小さな ドライブから最大の力を 引き出すことには、 とても心地よい、 実にアルタリアンらしい 何かがある。 完璧に 少しだけ 近づいているかのようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianStellarFoldingTech_Dec</Label>
+    <String>いまや宇宙そのものが、 アルタリアンの才知の 前にきしみを上げている。 新しいドライブは、 かつてない規模で空間を 曲げる。 これを搭載した艦は、 ほとんどありえないほどの 速さを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperfieldProjection_Dec</Label>
+    <String>エンジニアたちは、 ハイパーフィールド波の 範囲を広げる巧みな方法を 見つけた。 適切な装備をした 艦1隻で、 艦隊全体のドライブ効率を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGravityFieldManipulation_Dec</Label>
+    <String>人工重力場を適切に 使えば、 悲しいが時には 避けられない戦闘の 場面で、 艦の横方向の機動力を 高められるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperfieldDisruption_Dec</Label>
+    <String>艦隊の速度を 上げる技術を、 敵艦の速度を 制限するためにも 使えるようになった。 敵には、 その敵意を考え直す時間を 与えてやろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianStellarFieldProjection_Dec</Label>
+    <String>恒星フィールド投射機は 艦隊の速度を 高めるモジュールの 効果をさらに高め、 もっとも遅い艦でも 最新鋭の 艦についていけるようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarSurvey_Dec</Label>
+    <String>センサーを改良すれば、 艦は目的地に着く前にその 先を見通せるようになり、 惑星の調査能力も上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorOptimization1_Dec</Label>
+    <String>センサーシステムの データ処理と パターン照合の アルゴリズムに少し手を 加えれば、 性能をわずかに 上げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorOptimization2_Dec</Label>
+    <String>我々の ハイパーフィールド 探知機は、 もともとやや場当たり的に 作られていた。 センサー専用の製造工程を 導入すれば、 ある程度の コスト削減になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorOptimization3_Dec</Label>
+    <String>センサーシステムの 軽量化にさほど 手間はかからないだろう。 この分野でのこれまでの 仕事は、 かなり粗雑で 原始的なものだったからだ。 まあ、 我々にとっては粗雑で 原始的ということだ。 銀河のほかの者たちは、 きっと 違う見方をするだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldSensors_Dec</Label>
+    <String>ハイパードライブが 放つフィールドを 探知する方法に最初に 気づいたのは、 間違いなく アルタリアンだ。 この分野の研究の最新の 進歩で、 センサーの優位はさらに 広がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldFocus1_Dec</Label>
+    <String>優秀な若い アルタリアンが、 センサーシステムの性能を 高める方法を考え出した。 彼は我々の民が 与えうる最大の称賛を 受けた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldFocus2_Dec</Label>
+    <String>センサーは宇宙探査に 欠かせないが、 民が多くのものを切に 求めているときに、 そこに 贅沢をする理由はない。 センサーのコストを 下げる努力をすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldFocus3_Dec</Label>
+    <String>高密度の フィールド 探知部品によって、 センサーシステムはより 軽く小型になる。 空いた余地は、 銀河を 見るためだけでなく、 銀河に我々の意志を 示すためにも使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSubspaceSensors_Dec</Label>
+    <String>亜空間センサーを使えば、 艦は我々の次元と 並行する次元の一つを 利用して、 かつてないほど遠くまで 見通せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorMastery1_Dec</Label>
+    <String>我々のものほど強力な センサーは安くはない。 コストを 下げられる 手段があるなら、 ただちに追求すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorMastery2_Dec</Label>
+    <String>探知の大部分は並行次元で 行われるようになったので、 機器の 多くはもはやこちらの 次元に 存在する必要がない。 この作業を「別の場所」に 保管した機器に移せば、 センサーシステムの質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTargetingAssistTech_Dec</Label>
+    <String>戦闘において、 アルタリアンの艦は 力押しよりも知恵と 精密さで勝利を 収めようとする。 そのために、 最新の照準システムと ステルスシステムは我々の 狙いを正確にし、 敵の狙いを 狂わせるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInherentMagic_Name</Label>
+    <String>生来の才能</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInherentMagic_ShortDec</Label>
+    <String>命中率を高め、 敵の照準を妨害する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInherentMagic_Dec</Label>
+    <String>アルタリアンが生まれ 持つ素早い思考と 位置取りの才能を生かした 制御システムを 開発できた。 これで照準システムと 対抗措置システムの効果が 大きく上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTargetingSupport_Dec</Label>
+    <String>少し手を加えれば、 艦隊全体の照準能力と 戦術的回避能力を 高める サポートモジュールを 作れるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoArcheology_Dec</Label>
+    <String>我々がプリカーサーと 呼ぶ種族が遺した アーティファクトは、 驚くべき性質を 持っている。 これらの遺物を 探知できるほど柔軟な 考えを持つ種族は少なく、 解読できる種族はなおさら 少ない。 幸い、 アルタリアンはその少数に 入る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorStudies_Dec</Label>
+    <String>最高の頭脳たちが翻訳用の 写本を作り上げた。 これでプリカーサーとその アーティファクトの研究が 大きく進むはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorRelicFocus1_Dec</Label>
+    <String>プリカーサーの技術を 我々の研究に 応用するのは、 控えめに言っても難しい。 彼らの技術はあまりにも 先を行っている。 だが、 その差を埋めることに 我々は上達しつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorRelicFocus2_Dec</Label>
+    <String>アルタリアンは プリカーサーを 敬愛しており、 もし彼らが今も 生きていたら、 きっとほかのどの 種族よりも我々を 好むはずだと考えている。 発見したプリカーサーの アーティファクトをすべて 公表すれば、 こうした 文化的な恩恵をさらに 生かせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorRelicFocus3_Dec</Label>
+    <String>新たなプリカーサーの 遺物の発見は、 しばしば地元の経済を 潤す。 製造業者がこぞってその 外観や 効果をまねようとするからだ。 何がいちばん売れるかを 研究すれば、 この経済効果を少し 高められるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorExploitation_Dec</Label>
+    <String>最新世代の専用機器と 施設は、 プリカーサー研究を 大きく後押しする。 彼らの秘密は 少しずつ我々の前に 明かされつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorEngineering_Dec</Label>
+    <String>プリカーサーの最も 高度な技術を 再現するには、 きわめて高度な製造機器が 必要になる。 アルタリア全土が、 次にどんな ブレイクスルーが 訪れるかと期待に 打ち震えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorUnderstanding_Dec</Label>
+    <String>我々は銀河のどの 種族よりもプリカーサーを 理解している。 もし彼らが今も 生きていたら、 きっと我々を 対等な者として 迎えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupport_Dec</Label>
+    <String>帰還を 確実にするためにあらゆる 手を尽くさずに、 アルタリアンを宇宙に 送り出すことはしない。 最先端の生命維持装置は クルーの健康を 守るだけでなく、 艦の航続距離も延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportOptimization1_Dec</Label>
+    <String>生命維持装置を入念に 分析した結果、 クルーの快適さを高め、 各艦の航続距離を 延ばす小さな 改良点がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の コスト削減に 明らかな 利点があるとはいえ、 クルーの安全を 犠牲にしていないことを 彼らに確実に 伝えなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportOptimization3_Dec</Label>
+    <String>生命維持装置のように 重要なものであっても、 可能な限り質量効率を 高めてはならない 理由はない。 ここで得られた軽量化は、 すべての艦に 恩恵をもたらす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldGeneration_Dec</Label>
+    <String>探検家の福祉を アルタリアンほど 気にかける者は少ない。 最新世代の フィールド 式処理装置によって、 クルーは安全に保護され、 艦の航続距離も最大限に 延びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldFocus1_Dec</Label>
+    <String>新しいフィールド 式生命維持装置は非常に 複雑で、 改良の余地が大いにある。 クルーからは、 このシステムを使うのは 少々屈辱的だという報告が 来ているので、 まずはそこから 手をつけるべきかもしれない。 あるいは、 単に艦の航続距離をまた 延ばしてもいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldFocus2_Dec</Label>
+    <String>生命維持装置を 安くすることは、 アルタリアンの間では 微妙な話題で、 多くの報道番組で痛烈に 批判されてきた。 この取り組みがクルーを 決して 危険にさらさないよう 徹底しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldFocus3_Dec</Label>
+    <String>より効率的な フィールドジェネレーターを使えば、 航続距離やクルーの 快適さを損なわずに、 生命維持装置の質量を少し 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン支援 システムは、 フィールドを使って 必要な栄養素をすべて クルーの体内に 直接送り込む。 あまり快適な 体験ではないが、 アルタリアンでさえ時には 苦しみに耐えることを 学ばねばならない。 それで艦の航続距離が 延びるならなおさらだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportMastery1_Dec</Label>
+    <String>クルーの快適さと安全を 最大限に 高めようとする我々の 生来の関心のおかげで、 生命維持装置は効果が 高いだけでなく、 費用対効果にも 優れたものになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportMastery2_Dec</Label>
+    <String>プロメシオン・フィールド 作用装置を 小型化したことで、 栄養スラッジに 直接埋め 込めるようになった。 これにより、 生命維持装置の重量と 容積をさまざまな面で 削減できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLosslessSupportSystems_Dec</Label>
+    <String>我々の 生命維持システムは、 今やほぼ完全な効率を 達成し、 発生した廃棄物をすべて 新鮮な栄養素へ 再生している。 アルタリアンの クルーがこれほど快適に 旅したことはない。 これほど遠くまで 旅したこともない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldMastery_Dec</Label>
+    <String>フィールド方式の 生命維持と 均一な栄養 ブロックにより、 適切な装備を持つ艦隊では 生命維持の役割を複数の 艦で分担できる。 同じ技術で、 宇宙基地が近くの艦船の 航続距離を 補うこともできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianExplorationExtention_Dec</Label>
+    <String>艦隊や宇宙基地に 置く生命維持モジュールを 最新のプロメシオン技術で 強化し、 艦隊の総航続距離をさらに 伸ばした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalManufacturing_Dec</Label>
+    <String>建造作業を軌道上に 移せば、 はるかに大きな構造物を 造れるようになる。 あとは安全に行う方法を 見つけるだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalSpecialization1_ShortDec</Label>
+    <String>宇宙港の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalSpecialization1_Dec</Label>
+    <String>軌道上の労働者への 訓練課程を充実させれば、 作業環境はより 安全になり、 製造能力も上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalSpecialization3_Dec</Label>
+    <String>軌道上での 大規模な製造は、 組織運営の面で 大きな挑戦である。 幸い、 我々の民の知性と 忍耐力は、 こうした挑戦に 取り組むのにうってつけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalSpecialization2_Dec</Label>
+    <String>我々の船体は、 スペースを無駄にするには 貴重すぎる。 積載量をわずかでも 効率化できるなら、 追い求める価値がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroGravityConstruction_Dec</Label>
+    <String>微小重力下での建造には 難しさがあるが、 アルタリアンが宇宙で物を 造る最善の方法を 見いだすのに 長くはかからなかった。 少し経験を積んだ今、 さらに大きな艦を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroGravityOptimization1_Dec</Label>
+    <String>我々の 優秀な若いエンジニアの 一人が、 効率的な船体補強の 新手法を発見した。 追加コストをほぼかけずに 艦船が頑丈になる。 彼女の業績は、 アルタリアンの卓越性を 示す輝かしい例である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroGravityOptimization3_Dec</Label>
+    <String>最も効率的な船体建造の 手法を計画するために 多くの労力を 注いできたが、 その成果が 安価な船体という形で表れ 始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroGravityOptimization2_Dec</Label>
+    <String>構造材の一部を 中空にすれば、 その空洞に 小さな艦船部品を 収められる。 重量が減り、 他の装備のための場所も 空く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLargeScaleConstruction_Dec</Label>
+    <String>より大きな宇宙船の 船体があれば、 アルタリアンの 存在という恵みにまだ 浴していない銀河の 各地でも、 アルタリアン海軍がより 大きな権威を 示せるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalConstructionFocus1_Dec</Label>
+    <String>アルタリアンの創意に 栄光あれ! 微小空洞の効果に 関する研究から、 衝撃を受けたときの挙動を 予測しやすい新世代の 船体が生まれた。 より強く、 より粘り強い船体である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalConstructionFocus3_Dec</Label>
+    <String>労働者が船体の製造に 使う道具と技法の改善に 専念した結果、 これまでになく安く安全に 船体を造れるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalConstructionFocus2_Dec</Label>
+    <String>アルタリアンは無駄を 嫌う。 恥ずかしながら、 最近の船体の中には、 設計の効率が最善とは 言えないものがあった。 この誤りを正し、 ただちに船体の 使用可能な空間を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMassiveScaleConstruction_Dec</Label>
+    <String>アルタリアンが誰かを 恐れる 理由などこれまでなかったし、 最新の艦船があればこの 先も恐れる必要はない。 この銀河の遅れた 種族どもが、 我々と我々の 輝かしい未来の間に 立ちはだかることはもうない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHullMastery2_Dec</Label>
+    <String>最新の設計改良により、 我々は銀河でも最大級の 艦船を建造している。 しかも近隣の文明が 明らかに劣った艦に 費やす額よりはるかに 安くだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHullMastery1_Dec</Label>
+    <String>我々の文明と同じく、 アルタリアンの艦船は 効率と熟慮された設計の 模範である。 最新の取り組みにより、 すべての艦船が 少しだけ多く 積めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHullStrengthening_Dec</Label>
+    <String>船体に強化フィールドを 埋め込むなどという 発想ができる柔軟な思考の 持ち主は、 ほとんどの種族にいない。 だがアルタリアンは違う。 おかげで我々の 艦船はさらに 粘り強くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHullRepairSystems_Dec</Label>
+    <String>船体強化技術を改良し、 造船所を離れた場所でも 部分的な修理を 行える方法を見つけた。 クルーの安全をもう少し 確かなものにできるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSelfHealingHulls_Dec</Label>
+    <String>ナノボットを 使うシステムは混沌とした 環境では制御が難しいが、 ついにその方法を 見つけた。 艦船と宇宙基地に 修理モジュールを 搭載すれば、 戦闘の最中でも艦船が 自らを修理できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCarrierTech_Dec</Label>
+    <String>空母がもたらす戦術上の 利点は無視するには 大きすぎる。 たとえアルタリアンの パイロットを極めて 高い危険にさらすとしてもだ。 彼らの犠牲は 記憶されるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighCapacityCarriers_Dec</Label>
+    <String>最新世代の空母は超小型の 戦闘機を使い、 同じスペースではるかに 大きな攻撃火力を 生み出す。 これまでになく多くの アルタリアンを 危険にさらすことになるが、 勇敢な者たちは必ずや 志願するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarLogistics_Dec</Label>
+    <String>艦隊を作戦可能な状態に 保つのは、 複雑だが 欠かせない仕事だ。 アルタリアを守るのに 必要な燃料、 食料、 人員がそろっていなければならない。 これをうまくこなせるほど、 我々は皆より安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLogisticalOptimization1_Dec</Label>
+    <String>兵站能力の向上に向けた 努力はどれも、 より大きく効果的な 艦隊につながり、 アルタリアンの 安全をより 確かなものにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLogisticalOptimization2_Dec</Label>
+    <String>我々の最も優れた兵站の 頭脳を採掘作業に 向ければ、 生産量を 上げる 方法はたやすくいくつか 見つかるはずだ。 そうすればアルタリアの 鉱物資源の富も増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLogisticalOptimization3_ShortDec</Label>
+    <String>宇宙港の減衰率を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLogisticalOptimization3_Dec</Label>
+    <String>宇宙港の維持には非常に 費用がかかる。 コスト削減策は容易に 見つかるはずで、 浮いた資金を他に回せば、 より大きな効果が 得られるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFleetLogisticsTech_Dec</Label>
+    <String>海軍の作戦規模の拡大は、 意外なほど簡単だった。 最も身分の 低いアルタリアンでさえ、 銀河の劣った種族が羨望に 震えるほどの組織力と 知性を備えているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDeepSpaceLogistics_Dec</Label>
+    <String>アルタリアンの偉大さは、 言葉や軍事力だけでなく、 勤勉によって 確かなものとなる。 兵站能力の 向上のためにできることはすべて、 我々の艦隊をより大きく、 より効果的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGalacticLogistics_Dec</Label>
+    <String>アルタリアンが兵站を 極めるのは当然のことだ。 それほど単純なことで、 劣った頭脳なら簡単に 見過ごしてしまう。 だがそれこそが、 我々の艦隊を銀河で 最大かつ最も装備の 整ったものにするのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarMining_Dec</Label>
+    <String>異論を 唱える アルタリアンもいるかもしれないが、 採掘技術を改善すれば、 増えた資源を 文明のあらゆる面に 役立てられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEfficiencyMining_Dec</Label>
+    <String>採掘作業をできるだけ 安全にしようと努力を 続けてきたところ、 効率も 上がるという嬉しい 副次効果があった。 またしても、 我々の慈悲深い本質が 進むべき道を 示してくれたのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResourceExtraction_Dec</Label>
+    <String>アルタリアンの 英知により、 小惑星の地下を自律的に 航行して、 これまで 採取できないとされていた 資源を集める探査機が 開発された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLosslessMining_Dec</Label>
+    <String>最新の ナノボット支援型採掘 ヘッドを探査機に 組み込むことで、 資源をさらに 効率よく 採取できるようになった。 さらに、 最も希少な資源も採取の 対象にできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarfareTech_Dec</Label>
+    <String>この銀河には 我々より単純な 種族があふれている。 言葉の英知だけですべてを 味方にできるなどと 考えるわけにはいかない。 ただちに自衛のための 技術を 追求しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSystemsTech_Dec</Label>
+    <String>攻撃兵器は、 アルタリアンの事柄に 干渉しようとする未開な 頭脳の持ち主に対して、 有効な抑止力となる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecializationTech1_Dec</Label>
+    <String>研究時間を有効に使った 結果、 既存兵器の照準システムを 大幅に 向上させることができた。 得られた知見は、 今後のすべての 兵器システムに 活かすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecializationTech2_ShortDec</Label>
+    <String>全兵器システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecializationTech2_Dec</Label>
+    <String>研究時間を有効に使った 結果、 既存の兵器システムの 質量を 減らすことができた。 得られた知見は、 今後のすべての兵器にも 活かすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecializationTech3_ShortDec</Label>
+    <String>全兵器システムのコストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecializationTech3_Dec</Label>
+    <String>研究時間を有効に使った 結果、 既存の兵器システムの コストを 下げることができた。 得られた知見は、 今後のすべての兵器にも 活かすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeapons_Dec</Label>
+    <String>たとえ平和的な意図を 持っていても、 軍拡競争で後れを 取るわけにはいかない。 この次世代の ビーム兵器があれば、 劣った種族も我々に 攻撃的な態度をとる前に 二の足を踏むだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponOptimization1_Dec</Label>
+    <String>兵器研究者たちが、 はるかに 大きなエネルギー曲線に 耐えられる新型の 集束クリスタルを 開発した。 ビーム兵器の 潜在的な破壊力が増す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器はひどく 高価だが、 大量に 生産するようになった今、 コスト削減につながる 規模の 経済がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponOptimization3_Dec</Label>
+    <String>ビーム兵器はもともと 好ましいほど省 スペースで、 艦船により多くの 有用な装備を積める。 だからといってさらに 小型化しない 理由にはならない。 研究者たちならきっと、 さらなる改良を 考え出せるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMatterDisruption_Dec</Label>
+    <String>我々の研究所の天才が、 強い核力を 乱すことのできる粒子を 発見した。 このブレイクスルーを 兵器化すれば、 途方もない破壊力を 持つ兵器になる。 使う必要はないが、 持っていればより安全だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyFocus1_Dec</Label>
+    <String>集束クリスタルに 変動電流を流すことで、 激しく爆発することなく 少し多くのエネルギーを 扱えるようになった。 我々の ビーム兵器はすべて、 少しだけ恐ろしさを増す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyFocus2_Dec</Label>
+    <String>ビーム兵器の製造工程を 洗練させ、 1基ごとに 必要な個別調整の量と、 製造工程全体のコストを 減らした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyFocus3_Dec</Label>
+    <String>エンジニアたちが、 ビーム兵器システムの チャージコイルを 軽量化する方法を 見つけた。 必要とする艦船には、 もう数基載せる 余裕ができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlasmaProjection_Dec</Label>
+    <String>兵器研究に向いた気質の アルタリアンは少ないが、 その少数は極めて優秀だ。 最近、 彼らはプラズマを平行に 収束させて 致命的なビームにする 方法を見つけた。 銀河が我々を 愛さないのなら、 せめて敬うことを 学んでもらおう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponMastery1_Dec</Label>
+    <String>アルタリアンの産業が、 気が進まないながらも 兵器開発に本腰を 入れたことで、 我々の 供給網はいっそう 改善され、 効率化された。 これによりビーム兵器の コストが下がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponMastery2_Dec</Label>
+    <String>最新の研究の成果により、 我々のビーム兵器は エネルギー効率がほぼ 完璧になり、 可能な限り小型・ 軽量になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は 連鎖反応を引き起こし、 物質を 幽霊のような ニュートリノに分解して、 事実上蒸発させる。 我々ほど悟りに 至っていない者の手にこの 兵器が渡ったらと思うと、 身震いがする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDoomRayTech_Dec</Label>
+    <String>ドゥーム・レイは、 フェイザーの 物質分解反応を 改良したもので、 いまや銀河史上最も 致命的な兵器だ。 これが我々の 手にある以上、 アルタリアとその運命の 間に立ちはだかろうとする 者はほとんどいないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponAugmentation_Dec</Label>
+    <String>研究者たちは、 ビーム兵器の 蓄電システムを外部の フィールドで 増強できることを 発見した。 このフィールドは理論上、 遠距離まで投射できる。 適切な装備を 積んだ艦船なら、 艦隊全体のビーム出力を 高められる可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyTransfer_Dec</Label>
+    <String>我々の兵器エンジニアは 実に優秀で、 ビーム兵器システムを 変調させて敵のシールドの 効果を弱める方法を 見つけ出した。 関連する技術により、 我々の艦船に対する敵の ビーム攻撃を 一部吸収することもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyMagnification_Dec</Label>
+    <String>ビーム増強システムの 効果がさらに高まり、 これを装備した 艦隊はいっそう恐るべき 存在になった。 さらに、 敵のシールドを完全に 無力化できる ビームシステムも 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileWeapons_Dec</Label>
+    <String>ミサイル兵器にはどこか 粗野なところがあり、 アルタリアンらしからぬ 戦い方に思える。 だが、 費用対効果が高いことは 否定できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileOptimization1_Dec</Label>
+    <String>ミサイル兵器の 装填システムを改良し、 少し速く 撃てるようにした。 どうせ使うなら、 効果が出るだけの数を 使うべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileOptimization2_Dec</Label>
+    <String>ミサイルに 魅力があるとすれば、 それは安さだ。 我々の民は防衛費の無駄を 許さない。 もう少し研究を重ねれば、 ミサイルシステムはさらに 安くなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileOptimization3_Dec</Label>
+    <String>ミサイルを 必要とする艦船が 抑止効果を高めるには、 大量のミサイルが 必要になる。 より多く積めるよう、 ミサイルシステムの質量を 減らすためにあらゆる手を 尽くすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHarpoonTech_Dec</Label>
+    <String>兵器に確かな抑止効果を 持たせるには、 侵略的な種族を 脅かせるものでなければならない。 新型の ハープーン級ミサイルは、 現在の防御技術を 打ち破れるので、 まさにその役目を 果たすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarheadFocus1_Dec</Label>
+    <String>成形炸薬の最新技術を 取り入れた、 より軽く効率的な 弾頭により、 推進剤を積む余地が増え、 ミサイルの射程が少し 延びる。 侵略者から 離れていられるほど、 好都合だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarheadFocus2_Dec</Label>
+    <String>弾頭の製造は、 これまで常に ミサイル製造工程の中で 最も危険で 費用のかかる部分だった。 だが最新の 超安定爆薬により、 この工程は安くなり、 何より安全になるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarheadFocus3_Dec</Label>
+    <String>成形炸薬弾頭は、 効果を落とさずに ミサイル1発あたりの 重量を 大きく減らせるため、 より狭い空間により多くの ミサイルを積める。 最も小さな艦船でも 自衛できるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPhotonicWarheads_Dec</Label>
+    <String>光子弾頭は、 着弾の瞬間に 放出される高エネルギーの 光子のバーストで、 装甲とシールドの両方を 貫通する。 この銀河の遅れた 種族たちも、 これからは我々を 攻撃する前によく 考えることだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPayloadMastery1_Dec</Label>
+    <String>ミサイルの製造技術は 完成の域に達し、 工程はこれ 以上ないほど安全で 安価になった。 破壊がこれほど安く 作れてしまうのを 見るのは、 少し悲しい。 原始的な種族がその誘惑に 負けてしまうのもうなずける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPayloadMastery2_Dec</Label>
+    <String>最新の推進剤は、 この宇宙の物理法則が 許す限界まで エネルギー密度が 高まったと考えられる。 我々のミサイル兵器は、 質量効率の面でこれ 以上ないものになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPhotonTorpedos_Dec</Label>
+    <String>光子を利用した徹甲弾頭を 改良した結果、 光子魚雷が開発された。 これにより我々の艦船は、 かつてない 脅威無力化能力を 手にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianNightmareTorpedoTech_Dec</Label>
+    <String>この魚雷の1本1本には 極小のシンギュラリティが 封じられており、 着弾と同時に目標を 壊滅させる。 まさに 恐るべき兵器であり、 放つ前には、 狙いと意図に 誤りがないことを 確かめなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileAugmentation_Dec</Label>
+    <String>ミサイルはいささか 不格好で、 アルタリアンらしからぬ 戦い方ですらある。 そこで我々の最も 優秀な頭脳の一人が、 ミサイルの追尾性能と 射程を 高める支援システムを 考案した。 これでミサイルははるかに 正確で効率的になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAdvancedMissileGuidance_Dec</Label>
+    <String>おとりと回避の システムにより、 我々のミサイルは ポイントディフェンスを 装備した侵略者に 対してもはるかに 有効になるはずだ。 また、 ミサイル支援 システムもさまざまな点で 見直され、 射程がさらに延びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIntelligentWarheads_Dec</Label>
+    <String>敵のポイントディフェンスを狙うスマートクラスターを弾頭に組み込むことで、 最も装備の整った 侵略者でさえ、 たちまち圧倒できる。 ミサイル支援 システムもさらに 改良された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticWeapons_Dec</Label>
+    <String>キネティック 兵器がどれほど 野蛮であっても、 銀河の他の種族がその 威力を見逃すとは 思えない。 我々も専用の キネティック 兵器開発計画を 進めなければならない。 せめて、 我々を脅かそうと 考える種族を 抑止するためだけにでも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticOptimization1_Dec</Label>
+    <String>銀河の攻撃的な種族と 距離を置くのは 賢明な考えだ。 キネティック兵器の 有効射程を延ばす最新の 取り組みが、 その助けになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticOptimization2_Dec</Label>
+    <String>初期の キネティック兵器は、 製造上の問題に 悩まされていた。 工場が基本的な工程を 習得したいま、 生産ははるかに速く、 経済的に進むはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticOptimization3_Dec</Label>
+    <String>ある聡明な若い アルタリアンの技術者が、 電磁コイルをより効率よく 巻く新しい方法を 発見した。 これにより、 同じ効果を得るのに 必要なコイルが少なくて 済む。 彼の才覚のおかげで、 すべての キネティック兵器が少し 軽くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPulseCannonTech_Dec</Label>
+    <String>密集した高速粒子の束は、 キネティック兵器と 同じ戦術的特性を 数多く持つが、 破壊力をはるかに 大きく拡張でき、 より強力な 兵器につながる。 これがあれば、 アルタリアンの艦船は少し 安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticAccelerationFocus1_Dec</Label>
+    <String>他文明の艦船の性能限界を 観測したことで、 照準システムが敵の 未来位置をもう少し正確に 予測できるようになった。 その結果、 キネティック兵器の 有効射程が延びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticAccelerationFocus2_Dec</Label>
+    <String>電磁コイルとその 冷却システムを少し 壊れにくくすることに 注力した。 これにより、 生産時の無駄と安全上の 問題が減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticAccelerationFocus3_Dec</Label>
+    <String>キネティック兵器の チャージシステムの 軽量化に力を注ぎ、 加速器の質量を減らした。 これほど 破壊的なものであっても、 無駄を 減らすことにはどこか 喜びがある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGravitonThrower_Dec</Label>
+    <String>我々の防衛産業は、 合成グラヴィトンの パルスを発射できる兵器を 考案した。 アルタリアンの艦船を 脅かそうとする者は、 自らの艦船が 内側から引き 裂かれることになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticMastery1_Dec</Label>
+    <String>アルタリアンの労働者は、 自らの仕事に大きな誇りを 持っている。 キネティック兵器の コストを下げた最近の 働きぶりを見れば、 それも当然だ。 こうした 小さな積み重ねが、 アルタリアをより 安全にするのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticMastery2_Dec</Label>
+    <String>兵器製造は洗練を重ね、 キネティック兵器は 完璧な効率に達した。 これ以上ないほど小型で、 致命的だ。 アルタリアンは何事にも 秀でることができるらしい。 戦争でさえも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianQuantumDrivers_Dec</Label>
+    <String>量子ドライバーが 撃ち出す砲弾は、 着弾の瞬間まで 存在しない質量で敵を 打ちのめす。 いまやアルタリアとその 運命の間に 立ちはだかろうとする 者は、 ほとんどいないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSingularityDrivers_Dec</Label>
+    <String>シンギュラリティ・ドライバーは、 合成したブラックホールを 敵に撃ち込む。 その効果は、 予想どおり壊滅的だ。 この銀河のせいで、 我々がこれほど 暴力的にならざるを 得なかったのは残念だ。 だが、 我々が定められた 道から外れることはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticAugmentation_Dec</Label>
+    <String>キネティック増強 フィールドは、 新しい形の慣性制御を 用いて、 艦隊のすべての キネティック兵器の 有効射程を延ばす。 もはや 攻撃的な種族をこれほど 近くまで 寄せつける必要はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMassManipulation_Dec</Label>
+    <String>外殻を超高密度に 自己生成できる キネティック兵器は、 敵の装甲を貫くのに 最適だ。 また、 キネティック増強 システムにも 改良できる点がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInertialMagnification_Dec</Label>
+    <String>弾体を硬化させるのに 使った技術で、 装甲システムを 直接攻撃し、 弱めたり 粉砕したりできるようになった。 艦隊の キネティック増強 システムも、 いまや 恐ろしいほど強力だ。 アルタリアを 止められる 者などいるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMilitarizationTech_Dec</Label>
+    <String>宇宙で軍事装備を造ると 決めた以上、 軍事専用の造船所と 防衛プラットフォームを 備え、 きちんと取り組むべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveMeditation_Name</Label>
+    <String>防御瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveMeditation_ShortDec</Label>
+    <String>チャンピオンの神殿を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveMeditation_Dec</Label>
+    <String>勇者の神殿は、 アルタリアンにさまざまな 武術の奥義を教える。 そして、 悟りを開いた種族でさえ、 弱き者を守るために時には 力を使わねばならない 理由も。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetaryInvasion_Dec</Label>
+    <String>万が一、 攻撃的な種族と 全面的な衝突に至った 場合、 何らかの方法で彼らの 惑星を平定する必要が 出てくるかもしれない。 不快に聞こえるだろうが、 少なくともそうした事態に 備えておかないのは 愚かなことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInvasionOptimization1_Dec</Label>
+    <String>軌道上から他の生命体を 攻撃するのは、 あまりに残酷で 冷酷な行為だ。 この戦術は最後の 手段としてのみ使うか、 抑止力として 用意しておくだけにすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInvasionOptimization2_Dec</Label>
+    <String>敵が防衛部隊を 連携させる能力に大損害を 与えるのは、 敵の力を 削ぐ賢い方法であり、 地上戦が 必要になったときに我々の 部隊が負うリスクも 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInvasionOptimization3_Dec</Label>
+    <String>生物兵器など 考えられないことだ。 しかし、 アルタリアの未来、 ひいてはその 存続そのものが深刻に 脅かされるなら、 その考えられないことも 考えなければならないのかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGravitationalFocus1_Dec</Label>
+    <String>我々は重力場を 操作する技術を手に 入れた。 侵攻したい惑星に 破壊的な波動と地殻変動を 引き起こせる。 これを使う日が 来ないことを願おう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGravitationalFocus2_Dec</Label>
+    <String>鎮圧が必要な惑星で、 惑星全体に 及ぶ大規模な火山活動を 引き起こせるようになった。 これは極端な、 ほとんど 考えられないほどの 行為だ。 本当にそれに値する劣った 種族にだけ使うよう、 くれぐれも気をつけよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDroneSoldiers_Dec</Label>
+    <String>ドローン兵士は通常の 兵士よりも有能であり、 アルタリアンが戦争に 抱いていた最大の 反対理由の一つ、 つまり兵士たちが 負うリスクを 取り除いてくれる。 もっとも、 これからはドローンの 権利を訴える団体と 向き合わなければならないが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAdvancedInvasionTactics_Dec</Label>
+    <String>高性能・大容量の輸送艦と 新世代の 侵攻戦術によって、 我々の 地上部隊はかつてないほど 敵を圧倒できるようになる。 アルタリアが 軽々しく戦争を 始めることは決してない。 だが、 戦うとなれば必ず勝つ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefenseSystemTech_Dec</Label>
+    <String>攻撃的な隣人によって、 アルタリアンが宇宙で 直面するリスクは 無視できない。 我々の艦船を 守る防衛システムの 開発に、 一刻も 早く着手しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveSpecialization1_Dec</Label>
+    <String>シールドシステムは扱いが 難しく、 費用もかかる。 建造費を少し 下げることには 成功したが、 その性能を最大限に 引き出すにはさらなる 研究が必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスシステムの発射速度を上げるだけで、 その効果、 そしてクルーの安全を 劇的に高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveSpecialization3_Dec</Label>
+    <String>装甲を 軽くするためにできることには限りがある。 重さこそが装甲の設計上の 特徴だからだ。 だが、 重なりを 最小限にするちょっとした 変更で、 クルーの安全を 損なうことなく少しだけ 軽量化できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldSystems_Dec</Label>
+    <String>最新の シールドシステムは、 従来の デフレクターよりはるかに 強力な防御を提供する。 飛来する砲弾やビームを 逸らすだけでなく、 食い止めることもできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldOptimization1_Dec</Label>
+    <String>クルーの安全のためなら、 どんな出費も 惜しくはない。 多大な努力の末、 シールドシステムを 少しだけ強化する 方法がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldOptimization2_Dec</Label>
+    <String>あいにく シールドシステムはかなり 高価だ。 クルーを 守るためなら 出費をためらうことはないが、 このシステムの 費用対効果を少しでも 高めようと 努力してはいけない 理由もない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldOptimization3_Dec</Label>
+    <String>我々のシールドシステムが 効果を発揮するには、 非常に大型の フィールド放射器が 必要だ。 民間部門での 予期せぬ ブレイクスルーによって、 より小型のモデルが 生まれ、 全体の 軽量化につながった。 アルタリアンの 創意工夫による、 またひとつの勝利である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBarrierFieldGeneration_Dec</Label>
+    <String>バリアフィールドによって、 シールドは受けた エネルギーの一部を 吸収できるようになり、 防御のエネルギー効率と 回復力が大きく向上する。 これで我々の艦船と クルーははるかに 安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBarrierSystemFocus1_Dec</Label>
+    <String>艦船のエンジニアたちの 意見を聞き、 吸収用コンデンサーがより 効率よく動作するよう、 バリアフィールドシステムに手を加えた。 これでシールド強度に 大きな差が出るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBarrierSystemFocus2_Dec</Label>
+    <String>シールドシステムの 部品はすべて大量に 生産されるようになり、 規模の 経済のおかげでさまざまな コスト削減を実現できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBarrierSystemFocus3_Dec</Label>
+    <String>最新の超伝導体によって、 はるかに小型の 冷却システムで シールドシステムを 造れるようになり、 大幅な 軽量化につながった。 これで艦船はより多くの 装備を積めるようになる。 あるいは、 より多くのシールドを。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianForceFieldTech_Dec</Label>
+    <String>クルーの安全を守るための 継続的な取り組みの中で、 研究者たちは、 攻撃を 受けているシールドの 区画に追加のエネルギーを 振り向ける新型シールドを 開発した。 これにより、 はるかに強力で汎用性の 高いシールドシステムが 実現した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldMastery1_Dec</Label>
+    <String>シールドを 安くすることにあまりにも 力を注いできたので、 少々気恥ずかしいほどだ。 アルタリアンは、 我々がクルーを守るために 大金を費やすことを 期待しているのに、 もうそれができないのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldMastery2_Dec</Label>
+    <String>我々のシールドは、 空間と質量の効率において 限界に達した。 放射器は物理法則が 許すかぎりのエネルギーを 送り出している。 どうやら、 アルタリアンの 創意工夫にも 限界はあるらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInvulnerabilityTech_Dec</Label>
+    <String>最新のシールドは、 可能なかぎり無敵に近い。 これを貫けるのは理論上の 兵器だけだ。 我々の クルーがこれほど 安全だったことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldSupportSystems_Dec</Label>
+    <String>研究者たちは、 シールド放射器の 焦点をこれまでより 遠くまで合わせる方法を 見つけた。 これにより、 艦隊全体で味方の シールドを強化できる。 アルタリアの艦船は、 力を合わせることでより 強くなるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldAugmentation_Dec</Label>
+    <String>バリアフィールドシステムを十分な距離をおいて展開できるようになったため、 艦隊の シールド強化システムに 組み込み、 さらに強力な補強効果を 得られるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldManipulation_Dec</Label>
+    <String>我々の最も優れた 頭脳たちが、 シールド強化 モジュールのさらなる 改良を考え出した。 加えて、 同じ技術を応用して敵の シールドシステムを 妨害することもできるようになった。 今やアルタリアに 立ち向かおうとするのは、 よほど愚かな 種族だけだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenses_Dec</Label>
+    <String>改良型の ポイントディフェンスを 建造すれば、 我々の艦船は ミサイル攻撃に 対してはるかに 安全になる。 ただし他の種類の 兵器にはあまり 効果がないため、 クルーの安全を完全に 確保するには別の対策も 必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseOptimization1_Dec</Label>
+    <String>ミサイルが ポイントディフェンスの 迎撃を 回避する方法はかなり 限られている。 その回避パターンを 学習・ 予測しやすくなるため、 ポイントディフェンスシステムの効果は大きく向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseOptimization2_Dec</Label>
+    <String>ポイントディフェンスの コストを下げる方法が 見つかれば、 より多く搭載する 余裕ができる。 あるいは、 その資源を別の防御手段に 回すこともできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseOptimization3_Dec</Label>
+    <String>ポイントディフェンスの 用途なら、 小型のレールガンと 弾体でも 同じくらい効果がある。 大幅に軽量化できるので、 艦船はその分を他の 防御装備の搭載に使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCounterMeasures_Dec</Label>
+    <String>電子対抗手段は 飛来するミサイル攻撃を 妨害・攪乱し、 我々の艦船とクルーの 生存率を高める。 泣いている親たちに 送る手紙は、 できるかぎり 少なくしたい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCounterMeasureFocus1_Dec</Label>
+    <String>最新のECMシステムは、 さまざまな防御手段を ランダム化できるため、 飛来するミサイルに 対してより 効果的になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCounterMeasureFocus2_Dec</Label>
+    <String>ECM装置の回路と 放射器を 規格化する取り 組みのおかげで、 以前よりはるかに 安く製造できるようになった。 自衛のためであっても、 無駄にお金を 使う必要はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCounterMeasureFocus3_Dec</Label>
+    <String>ECM装置の部品点数を 減らし、 多くの 機能をより小さな ユニットにまとめることで、 効果を損なわずに重量を 大幅に削減できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDroneSentrySystems_Dec</Label>
+    <String>ポイントディフェンスシステムをドローン・プラットフォーム群に移して外側に展開すれば、 敵のミサイルがクルーを 脅かすはるか手前で 迎撃できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDroneSystemMastery1_Dec</Label>
+    <String>工場の労働者たちには、 ポイントディフェンス用 ドローンに愛着を 持つのをやめるよう 命じた。 かわいい 名前までつけていたのだ。 これで生産が速まり、 ドローンが 戻ってこなかったときの 士気の問題も減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDroneSystemMastery2_Dec</Label>
+    <String>ドローンの エネルギー供給と 推進システムを 改良したことで、 より小さくコンパクトな ドローンを 造れるようになった。 我々の艦船は安全で、 しかも 広々としたものになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArreonMissileDefenseTech_Dec</Label>
+    <String>エアリオン・ドローンは 従来の ドローンのごく一部の 大きさしかないが、 効果は変わらない。 つまり、 今やはるかに多くの ドローンを送り出せる。 我々の艦船が ミサイル兵器に 対してこれほど 安全だったことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseSupportSystem_Dec</Label>
+    <String>長距離ミサイル追跡 システムによって、 艦隊全体の ポイントディフェンスシステムが射界を連携させ、 飛来するミサイルからより 効果的に 防御できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseAugmentation_Dec</Label>
+    <String>ECM連携装置によって、 艦隊全体の ポイントディフェンスシステムが回避行動をより緊密に連携させ、 すべての味方艦船の ミサイルに対する安全性が 高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseManipulation_Dec</Label>
+    <String>艦隊規模の ドローンシステムが、 艦隊の周囲を 効果的な ポイントディフェンスで 満たす。 さらに、 我々のミサイルシステムに 対・対抗手段を 搭載できるようになり、 こちらのミサイル攻撃の 効果も高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorSystems_Dec</Label>
+    <String>超高密度装甲の 分厚い板は、 いかに無骨であろうと、 艦船を大いに 守ってくれる。 深く考えすぎる 必要はない。 原始的な種族も、 攻撃について 深く考えたりはしないのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorOptimization1_Dec</Label>
+    <String>あるエンジニアの チームが、 装甲パネルの 回復力をいくらか高める 硬化処理を発見した。 彼らの努力によって、 アルタリアンの クルーは皆、 少しだけ安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorOptimization2_Dec</Label>
+    <String>装甲の製造を安全に 行うのは難しい。 関わるものすべてが 重いからだ。 だが、 こうした素材の扱いにも 慣れてきたので、 労働者の安全を 保ちながら生産を 速められるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorOptimization3_Dec</Label>
+    <String>装甲はどうしても 重くなる。 アルタリアンの 天才をもってしても、 それは避けられない。 だが、 取り付けと固定の システムを改良すれば、 重量を少し 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDurantiumCompositeTech_Dec</Label>
+    <String>クルーの安全を守るための 継続的な取り組みの中で、 驚異的な衝撃吸収力を 持つ複合材料を発明した。 我々はこれを デュランティウムと 呼んでいる。 これで我々の 装甲システムははるかに 頑丈になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorFocus1_Dec</Label>
+    <String>極度の負荷がかかると、 装甲板が特定のパターンで 割れていた。 新しい手法で 積層加工すれば、 耐久性を少し 高められることがわかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorFocus2_Dec</Label>
+    <String>防衛システムの費用を 節約しようとするときは、 常に世論に気を 配らなければならない。 アルタリアンの民は、 我々が彼らの息子や娘を 危険にさらすことを 許さないだろう。 だが、 装甲の費用対効果を 高めるという形で示せば、 うまくいくはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorFocus3_Dec</Label>
+    <String>エンジニアが、 デュランティウム複合材の 変種を見つけ出した。 装甲のダメージ吸収能力を 損なうことなく、 わずかに 軽量化されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKanviumLaminateTech_Dec</Label>
+    <String>カンヴィウム装甲は衝撃を 受けると部分的に 流動化し、 そのエネルギーをはるかに 広い範囲へ分散させる。 装甲の効果が 高まるだけでなく、 衝撃を受けた後に部分的に 流れ戻って元の形に 戻ることもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorMastery1_Dec</Label>
+    <String>我々の最先端の 装甲システムは、 高度に専門化した専門家が 取り付けなければならず、 費用が 大幅にかさんでいた。 ようやくこの工程の一部を 簡略化・ 自動化できたので、 いくらかの 経費削減につながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorMastery2_Dec</Label>
+    <String>カンヴィウム・ラミネートの積層工程に手を加えたことで、 わずかに薄い装甲板でも 流動化効果が 働くようになった。 我々の装甲システムは、 重量効率において 考えうる限界に 近づいている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroPointArmorTech_Dec</Label>
+    <String>アルタリアンの工学の 才により、 我々の最新の装甲は 量子真空の ゼロ点エネルギーを 引き出せるようになった。 衝撃を受けると、 膨大なエネルギーが外側へ 放たれ、 飛来するあらゆる攻撃を 消し去る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorSupportSystems_Dec</Label>
+    <String>ある種の フォースフィールドには 硬化作用があることが 知られている。 それを艦載の 強力な発生装置で 発生させれば、 艦隊のすべての艦船の 耐久力を大幅に 高められる。 攻撃的な種族が我々の 艦隊を脅かすことは、 もはやない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorEnhancement_Dec</Label>
+    <String>艦載の硬化フィールドを 周期的かつ継続的に 調整すると、 その効果が大幅に 高まるようだ。 これにより、 艦隊はさらに頑丈になり、 クルーはさらに 安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIntegrityFieldProjection_Dec</Label>
+    <String>カンヴィウム・ラミネートと同じ流動化特性を持つ装甲フィールドを生み出せるようになった。 適切な装備を 持つ艦隊のすべての 艦船を、 可能な限り不死身に 近づけることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommunicationsTech_Name</Label>
+    <String>影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommunicationsTech_Dec</Label>
+    <String>この銀河にいるのが 我々だけではないことは、 ずっと 前から知られていた。 星々を我々の故郷と 同じくらい 平和にしたいのなら、 新たな隣人との対話を 始めるために、 ただちに通信技術の研究に 着手しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTranslatorTech_Dec</Label>
+    <String>多大な努力と、 少なからぬ才気の末に、 我々は ユニバーサル翻訳機を 開発した。 これで、 この銀河の劣った種族とも 意思を 通わせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticSpecialization1_Dec</Label>
+    <String>すべての異星人が アルタリアンのように 考えるわけではない。 彼らにとっては 不幸なことだ。 だが、 彼らと接する際に 異なる話法を試せば、 我々への態度を 改善させることはできるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticSpecialization2_Dec</Label>
+    <String>アルタリアンの文化は、 異星文明が 持つものより明らかに 優れている。 それを彼らに 広めることができれば、 きっと彼らは我々に心を 開いてくれるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarGovernance_Dec</Label>
+    <String>アルタリアンは 礼儀正しく、 従順で治めやすい民だ。 だが、 だからといって 慢心したり、 より良い導き方を 探すのをやめたりしてよい 理由にはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalSpecialization1_Dec</Label>
+    <String>連邦主義政党は、 中央政府の力を弱め、 権力の多くを アルタリアンの地方政府に 委ねる。 地方による規制を 重んじるこの姿勢は、 経済発展を促すようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalSpecialization2_Dec</Label>
+    <String>大衆主義政党は、 我々の民を幸せにし、 外交上のポテンシャルを 高めるためのものだ。 そのせいで政府の 効率がやや 落ちることもあるが、 幸せな アルタリアンはたいていすぐに許してくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalSpecialization3_Dec</Label>
+    <String>普遍主義の政府は、 あらゆる 人々にとってのあらゆるものであろうとする。 それは本質的にバランスの 取れた手法であり、 大半のアルタリアンの 感性に訴える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGalacticGovernance_Dec</Label>
+    <String>この銀河の他の一部の 種族とは違い、 アルタリアンには 限定的な自治の権限を 委ねても安心できる。 このように政府を民に 開くことで、 民の満足度が高まると 見込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalFocus1_Dec</Label>
+    <String>産業主義政党は、 さまざまな報酬と インセンティブによって 産業能力を最大化する。 これがアルタリアの 名高い生活の質に悪影響を 与えないようにするには、 大変な手腕が必要だ。 もちろん、 我々はうまくやってのけたが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalFocus2_Dec</Label>
+    <String>重商主義政党は、 貿易によって アルタリアンの力を 高める。 他文明と 接するトレーダーたちは、 諜報活動でも独自の強みを 持つことになる。 もっとも、 我々がそのようなことに 身を落とす気があればの 話だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalFocus3_Dec</Label>
+    <String>技術主義者は 理解している。 アルタリアのあらゆる 努力と資源を研究に 注げば、 我々は精神面と 同じく技術面でも高みに 達した 文明になれるのだと。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarDemocracyTech_Dec</Label>
+    <String>星間民主制は、 究極の説明責任と 透明性をもたらす。 アルタリアンはついに、 自らにふさわしい政府を 持つことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalMastery1_Dec</Label>
+    <String>隣人の一部が 劣っていることは 否定しがたく、 その暴力的な傾向を 無視することはなおさら 難しい。 主戦派政党は、 こうした 頑迷な愚か者たちと 渡り合い、 いかなる手段を使ってでも アルタリアの運命を 確かなものにする 覚悟がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalMastery2_Dec</Label>
+    <String>平和主義政党が文化と 社会福祉の振興に力を 注げば、 アルタリアンは銀河社会で 大いに好かれ、 その人気そのものが我々の 安全を 保証するようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianStarFederationTech_Dec</Label>
+    <String>宇宙における統治の 究極形。 アルタリアが、 この銀河の知的存在の 頂点に立つ文明としての 地位を 確かなものにするための、 理想的な基盤となる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomacyTech_Dec</Label>
+    <String>隣人と話し合うほうが、 戦うよりも常に 安上がりだ。 それに、 文明の運営方法について 我々の助言を 聞くという恩恵を、 彼らから 奪うべきではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 商取引を妨げる関税などの 障壁を引き下げる。 これらの条約は、 アルタリアにも、 我々が取引の恩恵を 授ける相手にも、 財産の 増加をもたらすはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticOptimization2_Dec</Label>
+    <String>文化条約を結べば、 思想や考えが境界を 越えやすくなり、 恵まれない隣人たちを アルタリアの光で 照らすことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticOptimization3_Dec</Label>
+    <String>正式な研究条約は、 我々と隣人双方の研究者の 仕事を助ける。 我々がそばにいることは、 隣人にとってなんと 幸運なことか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarAlliances_Dec</Label>
+    <String>他の種族と同盟を結ぶ際は 注意が必要だ。 友好的な種族でさえ、 驚くほど 原始的なふるまいをすることがある。 それでも、 友好関係の恩恵は 無視するにはあまりに 大きい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 アルタリアとその同盟国の 安全はいっそう高まる。 銀河のならず者や 悪党どもも、 身の振り方に 気をつけるようになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAllianceFocus2_Dec</Label>
+    <String>技術同盟は、 我々と同盟国双方の 研究計画を飛躍的に 促進する。 同盟国はついに アルタリアンの創意工夫の 恩恵を受けられる。 逆もまた、 多少はそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAllianceFocus3_Dec</Label>
+    <String>隣人との間で、 境界を越える民間人の 移動の障壁を 引き下げれば、 彼らの考え方や 情勢にこれまで以上に 影響を与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEminenceTech_Dec</Label>
+    <String>アルタリアンの声は 遠くまで届き、 敵でさえ我々に耳を 傾けることが自らの 利益になると知っている。 より高度な 外交施設があれば、 これはかつてないほど 容易になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMajestyTech_Dec</Label>
+    <String>隣人の大半は、 とうの昔にアルタリアンの 予言の光を目にしている。 彼らの惑星に赴く我々の 使節は神に近い存在として 扱われ、 多くの者が アルタリアン・リパブリックの一員にしてほしいと懇願してくる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianUnitedPlanetsLobbyist_Dec</Label>
+    <String>惑星連合は、 劣った知性の 者たちであふれた、 外交議論の場としては 粗末なところだ。 だが開かれた議論には常に 価値がある。 そして我々の外交の 才により、 そこで使える追加の票を 得ることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianUnitedPlanetsClout_Dec</Label>
+    <String>同盟国を説得して、 惑星連合での投票を我々に 合わせさせるのは 造作もなかった。 アルタリアンの道の 利点は、 彼らにも誰にも 劣らずよくわかるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalInfluence_Dec</Label>
+    <String>文化の恩恵を アルタリアンほど 理解している者はいない。 我々の文化に触れた 柔軟な種族は、 すぐにその理由を 知るだろう。 だが少し助けが 必要な者のためには、 内容をかみ 砕いてやることもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalOptimization1_Dec</Label>
+    <String>我々の外交官は、 アルタリアの代弁者を 務めるだけでなく、 アルタリアンの生き方の 広告塔にもなれる。 彼らをより優れた 文化大使にできれば、 影響力をさらに 広げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalOptimization2_Dec</Label>
+    <String>アルタリアンは芸術を 愛し、 そのために資源を 費やすことをまったくいとわない。 だが、 それは無駄遣いの 言い訳にはならない。 少し努力すれば、 文化施設をもう少し 安く建てられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalOptimization3_Dec</Label>
+    <String>文化施設に多くの資源を 費やすことになるのなら ーーそしてアルタリアンは 必ずそれを 求めるだろうーーそれらの 施設をできる限り安く 維持できるようにしておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalOutreach_Dec</Label>
+    <String>隣人に働きかけ、 我々の芸術と思想を 彼らにとって 身近でわかりやすいものにする施設は、 アルタリアンの文化の 光をさらに遠くへ 広める助けとなる。 気に入らないというなら、 気に入るように 教えてやろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalFocus1_Dec</Label>
+    <String>文化的な産物にいくつか 細かな調整を加えれば、 科学者や 研究者にとってもっと 魅力的なものにできる。 数学ジョークを増やす、 といった具合に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalFocus2_Dec</Label>
+    <String>リーダーシップと 善政をたたえる文化など 死ぬほど退屈に 聞こえるが、 支持率の高い惑星に アルタリアの影響力を 広める助けになる。 それに実際、 善政を 嫌う者などいるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalFocus3_Dec</Label>
+    <String>銀河の多くの者が 困窮しているときに 富をたたえるのは、 少々品がないように 思える。 だが、 金で買える悪趣味な 品々をたたえるよう文化を 調整すれば、 裕福な人口を抱える惑星に 影響力を 広めることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianStellarEmigration_Dec</Label>
+    <String>我々の文明が 提供するすべてを 考えれば、 劣った種族が我々を 仰ぎ見るのはごく 自然なことだ。 移住の手続きを 容易にすれば、 アルタリアンは銀河に 我々の光を照らし、 影響力を 大きく高めるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalAssimilation_Dec</Label>
+    <String>アルタリアンの 宙域にやってくる人々の 多くは、 古く劣った 伝統にしがみついている。 彼らの 古く後進的な文化への 執着を 取り除くことができれば、 我々の文化の 受け入れはいっそう 進むだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalDomination_Dec</Label>
+    <String>アルタリアンの 生活水準は、 いまやこの銀河の 知的生命体にとって 明らかに最上の 選択肢となった。 正気の者は皆、 アルタリアンとなって 我々と共に運命へと 歩むことを夢見ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalAffinity_Dec</Label>
+    <String>アルタリアンの民の 運命は、 この宇宙ではなく次の 宇宙にある。 我々の最高の頭脳たちは、 栄光ある我らの文明をその 高次の世界へと 送り届ける準備をすでに 進めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoCommerce_Dec</Label>
+    <String>アルタリアンが民間事業を 宇宙に持ち出すことを 認めるには、 慎重な規制が必要になる。 さもなければ、 公益のためにもっと有効に 使えるはずの資源を 非効率に 使いはじめかねない。 だが、 強い経済がもたらす 可能性は無視できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommerceSpecialization1_Dec</Label>
+    <String>民間事業が自らの財産を 築くことを認めるのは、 我々の民の多くにとって 悩ましい考えであり、 我々が掲げる理念の多くに 反する。 だが、 経済の活性化は間接的に、 あらゆる場所の アルタリアンに 恩恵をもたらすはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommerceSpecialization2_Dec</Label>
+    <String>経済政策を労働者の 支援と、 仕事と生活の調和の 全般的な改善に 向け直せば、 文明全体のアルタリアンが 喜ぶだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommerceSpecialization3_Dec</Label>
+    <String>近隣の文明との取引量を 増やせば、 より多くの利益が 得られるだけでなく、 彼らを我々と我々の 運命にいっそう強く 結びつけることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianXenoEconomics_Dec</Label>
+    <String>我々はかつてないほど 複雑で入り組んだ市場を 相手にしている。 アルタリアンが生活の質を 犠牲にすることなくこの 状況から利益を 得られるよう、 規制の見直しと経済施設が 必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarBanking_Dec</Label>
+    <String>我々の民間部門は 驚くべき速さで成長し、 多くのアルタリアンが 文明の行く末に不安を 抱いている。 この財産が持続可能な形で 増えていくよう、 新世代の銀行と規制が 必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEconomicFocus1_Dec</Label>
+    <String>銀河中の人々が アルタリアンの品を 高く評価している。 我々が手を触れたものは 何でも、 彼らの 目にはより 価値があるように 映るらしい。 皆の羨望を利用するため、 取引をさらに 強化すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEconomicFocus2_Dec</Label>
+    <String>偉大さがアルタリアンの 民に約束されていることはあまりに明白だ。 いまや我々は、 条約パートナーから有利な 条件を 引き出しはじめることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEconomicFocus3_Dec</Label>
+    <String>観光客を 受け入れるためにできる 限りのことをすれば、 より多くの者がここを 訪れ、 我々の流儀を 学ぶよう促せる。 副次的な効果として、 滞在中に少し多めにお金を 使ってくれるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFinancialSectorsTech_Dec</Label>
+    <String>複雑な金融工作に特化した 施設は、 我が文明に多くの財産を 新たにもたらすはずだ。 アルタリアンとしては 少々品位に 欠けるとしても、 断りがたい話である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGalacticStockMarket_Dec</Label>
+    <String>銀河株式市場によって、 アルタリアンはかつてなく 容易に財産を 生み出せるようになる。 アルタリアはこれまで 常に、 啓蒙された人々で 知られてきた。 そしてこれからは、 裕福な人々でも 知られることになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarTrade_Dec</Label>
+    <String>貿易は、 近隣の文明と友好関係を 築くための優れた手段だ。 アルタリアの文化を 愛さなかった者も、 我々の 品なら愛するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGalacticTrade_Dec</Label>
+    <String>専用の貿易ハブを 設ければ、 我々のトレーダーとその 取引相手は、 より多くの商売をここで 行うようになる。 ここなら課税もしやすく、 ひいてはすべての アルタリアンの 利益になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGalacticFacilitation_Dec</Label>
+    <String>我々が取引の味を 覚えた今、 港を通過する品の量は 大幅に増えた。 アルタリアンの金庫に金が 流れ込みつづけるよう、 強化した施設が 必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTradeMasters_Dec</Label>
+    <String>銀河のあらゆる劣った 種族は、 品を流通させられる場所は アルタリアンの 市場だけだと知っている。 最新世代の貿易施設は、 我々の貿易収入をさらに 増やすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnjoymentTech_Name</Label>
+    <String>娯楽</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnjoymentTech_Dec</Label>
+    <String>公共の娯楽に資源を 費やすことは、 すべてのアルタリアンが 支持し、 求めさえすることだ。 アルタリアンの生活の質を 向上させること以上に 崇高な 目的などあるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarTourism_Dec</Label>
+    <String>アルタリアンが 享受する豊かで充実した 暮らしは銀河の羨望の 的であり、 我々はすでに近隣の 文明から訪問者を 呼び込みはじめている。 観光インフラを 拡充すれば、 この流れを後押しできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMeditationTech_Name</Label>
+    <String>瞑想</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMeditationTech_ShortDec</Label>
+    <String>瞑想センターを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMeditationTech_Dec</Label>
+    <String>瞑想センターは、 アルタリアンが自らの 人生、 銀河の本質、 そしてその中で我々が 占めるべき正当な 地位について 思索するための 静かな場所となり、 惑星の支持率を大幅に 高める。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>AltarianIndustrialSpecialization_Dec</Label>
+    <String>産業を惑星の外に 移すことは 予想よりはるかに 危険だとわかり、 作業を安全に行えると 確信できるまで、 我々はすべての進行を 遅らせた。 だが分析を終えた今、 産業の専門化を 始められる方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianConstructionOptimization_Dec</Label>
+    <String>アルタリアン文明が 拡大するにつれ、 我々はほとんど絶え間なく 建設を続けることになる。 建設の 手法をできる限り 効率的にしておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianManufacturingFocus_Dec</Label>
+    <String>製造工程を専門化すれば、 特定の部門の容量を 増やしたり、 資金を節約してほかの 方法で民の生活向上に 充てたりできるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIndustrialMastery_Dec</Label>
+    <String>我々の民はいまや勤勉さで 銀河中に名を 知られている。 それでも、 この進んだ段階に 至ってなお、 彼らは休もうとしない。 まだいくつか改良の余地が 残っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory_Name</Label>
+    <String>プリカーサーの歴史</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory_ShortDec</Label>
+    <String>プリカーサーの 英知によって我々の社会を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorHistory_Dec</Label>
+    <String>プリカーサーの 歴史をより深く 理解すれば、 我々の 種族をいまよりさらに 偉大にするための手を 打ちはじめることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianResearchOptimization_Dec</Label>
+    <String>アルタリアンの 研究者はもちろん 天才ぞろいだ。 だが、 闇のヴェールを押し 広げようとするあまりの 熱意から、 非効率なやり方がいくつも 身についてしまった。 今こそ、 その一部を正すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTechnologicalFocus_Dec</Label>
+    <String>研究施設を専門化すれば、 アルタリアの未来を 守るうえでもっとも 重要な分野で、 発見の速度を 上げられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPlanetarySpecialization_Dec</Label>
+    <String>アルタリアンは、 理想的な 入植者となれるほど知的で 適応力に富んでいる。 そして今では、 コロニーの特定の面を 向上させるために力を 注ぐ余裕もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAgriculturalOptimization_Dec</Label>
+    <String>我々の 農業部門にはさまざまな 面で最適化の 余地があるようだ。 それを実施すれば、 農場ははるかに 効率的になるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianFarmingFocus_Dec</Label>
+    <String>我が文明が優れた農耕の 民となったことに、 驚く者はいないだろう。 我々の平和的で 慈しみ深い気質は、 この銀河で 並ぶものがない。 それでもなお、 農業にはまだいくつか 改良の余地がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianColonizationFocus_Dec</Label>
+    <String>我々の民は、 たとえ過酷な 惑星にあっても 苦しむことがあってはならない。 どこに住んでいようと、 すべてのアルタリアンの 生活の質を守るために、 できる 限りのことをしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBiospherePerfection_Dec</Label>
+    <String>最新の技術のおかげで、 どれほど致命的で 有毒な惑星であっても、 そこに 住むアルタリアンにこれほど過酷な犠牲を強いることはなくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInterstellarSpecialization_Dec</Label>
+    <String>アルタリアの 安全からますます遠くへ 艦船を 送り出しつづけるのなら、 ただちに装備と航法技術の 改良に取りかかるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianIonOptimization_Dec</Label>
+    <String>アルタリアンは決して 「良い」程度では 満足しない。 エンジニアたちがしばらく イオンドライブ・システムを扱う機会を得た今、 それをさらに 良くする方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarpFieldFocus_Dec</Label>
+    <String>ワープフィールド技術は 信じられないほど複雑だ。 だがそれは、 改良の余地が 大いにあるということでもある。 我々の最高の頭脳たちは、 すでに 有望な手がかりをいくつか 見つけている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHyperwarpMastery_Dec</Label>
+    <String>アルタリアンの 艦船はすでに銀河で最高の 性能を誇っている。 それでも エンジニアたちは、 エンジンからさらに力を 引き出す方法を探して 何時間も費やしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorOptimization_Dec</Label>
+    <String>センサーシステムは、 もっと華やかな技術の陰で 見過ごされがちだ。 そのため、 ごくわずかな努力で 改良できる可能性が非常に 高い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEnergyFieldFocus_Dec</Label>
+    <String>我々の艦船のエンジニアの 一部から、 フィールド探知機を 改良する 方法がいくつもあるとの 報告が届きはじめている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSensorMastery_Dec</Label>
+    <String>我々はほかのどの種族にも 劣らないほどセンサー 技術を極めた。 だが、 それで手を 止める理由にはならない。 まだいくつかの 改良ができるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPrecursorRelicFocus_Dec</Label>
+    <String>プリカーサーの遺物が 我々の社会に与える影響を 観察した今、 アルタリアンが遺物に 対してきわめて特定の 反応を 示すよう 導くことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportOptimization_Dec</Label>
+    <String>生命維持装置の最適化に 取り組んでいると 約束すれば、 予算監督委員会を 説得するのはたやすい。 誰もがクルーのために 最善を望んでいるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianSupportFieldFocus_Dec</Label>
+    <String>フィールド式の 生命維持装置は強力だが、 まだ少々扱いにくい。 設計と運用に手を 加えれば、 はるかに効率的で快適に 使えるようになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLifeSupportMastery_Dec</Label>
+    <String>我々は、 銀河で最高の 生命維持装置を 作るためなら費用を 惜しまない。 我々ほどクルーを 大切にする 種族はほとんどいない。 今この瞬間にも、 研究者たちはこの 装置をもう少し 改良しようと 取り組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalSpecialization_Dec</Label>
+    <String>軌道上での建造はきわめて 困難であることがわかってきた。 改善すべき分野を特定して 対処を始めるには、 さらなる研究が必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianZeroGravityOptimization_Dec</Label>
+    <String>微小重力下での建造の 規模を拡大することは、 困難ながらも 実りある取り 組みとなった。 そして最近、 建造の管理者たちが、 さらに効率よく建造を 始められる方法をいくつか 見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianOrbitalConstructionFocus_Dec</Label>
+    <String>アルタリアンの 造船業はかつてないほど 好調であり、 エンジニアたちは 大規模建造の技術を 改良する方法を次々と 見つけている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHullMastery_Dec</Label>
+    <String>アルタリアの艦船はすでに 銀河の舞台を 支配している。 それでもなお、 エンジニアたちはさらに 良くする方法を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCarrierFocus_Dec</Label>
+    <String>アルタリアンの パイロットを戦闘機での 戦闘という 危険にさらすのなら、 空母システムをできる限り 洗練された 効率的なものにしておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianLogisticalOptimization_Dec</Label>
+    <String>浪費は決して許されない。 宇宙の 深淵ではなおさらだ。 兵站能力を 高める新たな方法を 見つけるため、 研究の 力をいくらか注ぐべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWeaponsSpecialization_Dec</Label>
+    <String>自衛のために 兵器システムへ資源を 回すのなら、 特定の種類の兵器に研究を 集中させたほうが 有益だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponOptimization_Dec</Label>
+    <String>材料科学に 携わるエンジニアたちの 努力のおかげで、 次世代の ビーム兵器ははるかに 効率的になるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianHighEnergyFocus_Dec</Label>
+    <String>ビーム兵器がいかに 強力になろうとも、 改善できる非効率な 点はまだいくつも 残っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBeamWeaponMastery_Dec</Label>
+    <String>攻撃的な種族にとっては 残念なことに、 アルタリアはビーム兵器の 扱いに熟達した。 それでも我々は優位に 甘んじることなく、 兵器をさらに少しでも 良くする努力を怠らない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianMissileOptimization_Dec</Label>
+    <String>試射場での 多大な作業(本人たちは 楽しんでいなかったと 断言している)の末、 兵器エンジニアたちは ミサイルシステムを 改良する方法をいくつか 見つけ出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianWarheadFocus_Dec</Label>
+    <String>兵器研究者たちは、 面白半分に物を 吹き飛ばしていたわけではないと断言している。 実際、 ミサイル弾頭を 改良する方法をいくつも 見つけたという。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPayloadMastery_Dec</Label>
+    <String>兵器研究者たちがはしゃぎすぎているのを見ると、 少々がっかりさせられる。 これほど破壊的な道具を 使って楽しむなど、 まったく アルタリアンらしくない。 とはいえ、 彼らの熱意は我々の 自衛能力のさらなる 向上につながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticOptimization_Dec</Label>
+    <String>どれほど凶悪な 兵器であっても、 使うからには少なくとも 正しく使うべきだ。 キネティック兵器の研究を 進めれば、 さまざまな 改良につながるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticAccelerationFocus_Dec</Label>
+    <String>我々のキネティック兵器は 信じがたいほど 危険なものになり、 銀河の攻撃的な種族も、 我々を侮ってはならないと 悟った。 自衛能力を維持するため、 キネティック兵器の改良を 続けるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianKineticMastery_Dec</Label>
+    <String>アルタリアンは キネティック兵器を 極めた。 今や我々の艦船を 脅かそうとする愚かな 種族はほとんどいない。 この状態を保つため、 研究を続けよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianInvasionOptimization_Dec</Label>
+    <String>たとえ 使うつもりがなくとも、 高度な侵攻戦術を 使える能力があれば、 銀河の舞台で信頼に 足る存在になれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianGravitationalFocus_Dec</Label>
+    <String>重力場を操る能力は、 地上部隊に独自の 戦術的可能性をいくつももたらす。 ただし、 どうしても必要な場合を 除き、 これらの兵器を決して 使わないと決意すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDefensiveSpecialization_Dec</Label>
+    <String>初期の防御システムには 改善の余地が 多く残っていた。 クルーのために、 もっと良いものを 作らなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldOptimization_Dec</Label>
+    <String>より強く、 より安く、 より軽く。 シールドシステムを 改良する 方法はいくつもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianBarrierSystemFocus_Dec</Label>
+    <String>バリアフィールドシステムを慎重に分析した結果、 そのポテンシャルをまったく活かしきれていないことが分かった。 ただちに改良に 取りかかるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianShieldMastery_Dec</Label>
+    <String>シールド技術を 極めようとする献身的な 努力のおかげで、 アルタリアンのクルーは 今や驚くほど 安全になった。 だが、 それは 休む理由にはならない。 シールドシステムはまだ 改良できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPointDefenseOptimization_Dec</Label>
+    <String>我々の ポイントディフェンスシステムはまだかなり原始的で、 改善の余地が大きい。 クルーのために、 これらのシステムを改良し 続けなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCounterMeasureFocus_Dec</Label>
+    <String>我々のECM装置はすでに 驚くほど効果的だが、 これは第一歩にすぎない。 このシステムにはまだ 改良の 余地がいくつもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムは ミサイル攻撃に対して 驚異的な防護をもたらす。 だが完璧な システムなどない。 エンジニアたちは、 このシステムにはまだ コストや重量を 削る余地があると 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorOptimization_Dec</Label>
+    <String>クルーの防護には出費を 惜しむべきではない。 ただちに既存の 装甲システムを 改良する方法を 探すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorFocus_Dec</Label>
+    <String>高度な コンピューターモデリングにより、 被弾時の装甲の挙動を シミュレートできる。 これでエンジニアたちは、 装甲システムの設計を 改良する方法を 見いだせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianArmorMastery_Dec</Label>
+    <String>これまでクルーを 守るために 素晴らしい成果を 上げてきたが、 我々を 脅かす暴力的な者たちが 兵器の研究をやめると 思い込んではならない。 装甲システムの改良を 続けなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticSpecialization_Dec</Label>
+    <String>隣人たちにどう自分たちを 見せるかは、 よくよく考えるべきだ。 まずは、 彼らのこっけいなほど 遅れた考え方を 研究することから 始めよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalSpecialization_Dec</Label>
+    <String>すべてのアルタリアンの 福祉と安全を 確保するため、 政府の組織のあり方は 慎重に選ぶべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalFocus_Dec</Label>
+    <String>我々の輝かしい文明が 成長するにつれ、 政府を 組織する新たな 方法がいくつも 現実的になってきた。 その中から慎重に 選ぶべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianPoliticalMastery_Dec</Label>
+    <String>我々は礼節ある議論と 理性的思考の達人であり、 アルタリア全体がその 恩恵を受けている。 自制心の力があまりに 強いため、 最も高度な政治体制も 選べるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianDiplomaticOptimization_Dec</Label>
+    <String>結ぶ条約が人民に最大限の 利益をもたらすよう 徹底すべきだ。 それ以下で 妥協してはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianAllianceFocus_Dec</Label>
+    <String>同盟にはいくつかの 種類があり、 それぞれを 熟知しておくべきだ。 同盟相手の種族の 限界によっては、 より適したものとそうでないものがある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalOptimization_Dec</Label>
+    <String>アルタリアンの文化は、 文明的な存在が 到達しうる 頂点であることが 明らかだ。 銀河中に広めるため、 あらゆる手を 尽くすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCulturalFocus_Dec</Label>
+    <String>どれほど優れていても、 我々の文化が 本来届くべきところまで 浸透しないことはよくある。 銀河の器の 小さい者たちが、 器の小さい関心事に気を 取られているからだ。 しかし特定の工夫を 施せば、 こうした手ごわい相手にも 届けられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianCommerceSpecialization_Dec</Label>
+    <String>対象を絞った 計画によって、 アルタリア経済の特定の 分野を押し上げ、 最も必要とされるところに 財産と恩恵を 届けることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianEconomicFocus_Dec</Label>
+    <String>銀河市場の 複雑さをより深く 理解すれば、 経済の特定の分野を押し 上げ、 成長する経済によって アルタリアの戦略上の 必要を 満たせるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTradeOptimization_Dec</Label>
+    <String>我々のトレーダーは、 銀河の 単純な種族から利益を 搾り取ることにすでに 長けている。 だが、 もう少し努力して特定の 市場を狙えば、 貿易ルートをさらに 儲かるものにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianTradeFocus_Dec</Label>
+    <String>アルタリアンの トレーダーへの信頼は 厚く、 今や文明の戦略目標を 助ける物資を 扱う貿易ルートを 築けるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianApprovalFocus_Dec</Label>
+    <String>我々の民は 生まれつき指導者層を 支持する心に 満ちているので、 その態度を 操作するのはいささか 品がないように思える。 だが、 ごくまれに支持率が 下がった場合に備え、 民を再び 味方につけるための手法を 用意しておくのが 賢明だろう。</String>
+  </StringTable>
+ 
+</StringTableList>

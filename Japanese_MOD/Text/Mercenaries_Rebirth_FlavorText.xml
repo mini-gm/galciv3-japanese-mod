@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Rebirth_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>新たな友の助けを得て、 トリアン・レジームは 再生を果たした。 彼らはドレンジン帝国を 自らの セクターから追い出し、 再建のための強固な基盤を 築いた。
+残る問題は、 ドレンジン帝国が 反撃してくるかどうかではなく、 いつ反撃してくるかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Rebirth_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>トリアン・レジームは、 自由を得る最後の機会を 手放してしまった。 勝利したドレンジンは、 トリアンの無礼と 見なすものに対して究極の 復讐を果たすだろう。 古き民トリアンが記憶の 中だけの存在となるのに、 そう時間はかからない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Envoys_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、 大使たちがアルシアンと テランの使節との協議を 終えました。 両者とも、 ドレンジンに対する我々の 革命に協力することに 同意しました。
+ただし、 テランの代表によると、 ブラッドリー司令官の 優先事項により、 艦隊の大半は別の場所で 必要とされているとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Envoys_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>物資の援助を申し 出てくれたのか、 それとも 精神的な支援だけか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Envoys_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らがドレンジンへの 攻撃を続けてくれる限り、 それで十分な支援と 考えよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それが閣下、 彼らはドレンジンの セクター司令部の 近くにあるドレンジンの コロニーを 2つ奪いました。 残念ながら、 それ以上敵の宙域に 踏み込むつもりはないようです。
+彼らの主力艦隊とすべての T.A.S. クルセイダーは、 いまだ母星である地球の 近くで激しい戦闘を 続けています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 得られるものを 受け取るしかないな。 アルシアンのほうはどうだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らはドレンジンの セクター司令部の 近くにあるドレンジンの コロニーを 2つ奪いましたが、 艦隊の大半は母星に 引き戻されました。
+何か大きなことを 計画しているようです。 私の見たところ、 ドレンジへの 直接攻撃かもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 彼らがドレンジに 進軍すれば、 ドレンジンはそちらにかかりきりになるだろう。 アルシアンについて 何か知らせは?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR1-R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 彼らはドレンジンに 隷属させられるということについて、 新たな見方を得たのです。
+彼は我々に正式な同盟を 申し出て、 今後の支援を 約束しました。 ただし、 現在は自分たちの領域の 防備を固めることに力を 注いでいるため、 どれほどの支援が 得られるかはまだわかりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR1-R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よかろう。 運がよければ、 我々が同じことをする間、 ドレンジンは気を 取られたままでいてくれるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR2-R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 彼らはドレンジンに 隷属させられるということについて、 新たな見方を得たのです。
+彼は正式な同盟を申し 出て、 今後の支援を 約束しました。 ただし、 現在は自分たちの領域の 防備を固めることに力を 注いでいるため、 どれほどの支援が 得られるかはまだわかりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_EnvoysR2-R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よかろう。 運がよければ、 我々が同じことをする間、 ドレンジンは気を 取られたままでいてくれるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、 偵察隊から 報告がありました。 この宙域に残っていた ドレンジンの部隊の 大半は、 より安全な領域へ 撤退しています。
+ただ、 隣のブライト星系には、 まだドレンジンの 採掘コロニーが 残っていることがわかりました。 そこを 素早く奪取できれば、 トリアの 周囲数光年以内に、 ドレンジンの 支援拠点はひとつもなくなります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 トリアン解放艦隊を 派遣して、 ブライト星系を確保しろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Warning_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 ただし、 惑星を奪取するための 輸送艦がなければ、 ドレンジンの存在を完全に 取り除くことはできません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あいにく、 ブライト星系を 確保するための輸送艦が 1隻もない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Warning_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>提督たちによると、 我々が必要な手段を手に 入れるまでの間、 解放艦隊で少なくとも 星系の脅威を 一掃することはできるとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 トラス・クジエンタ様。 あなた方が 再びドレンジンのくびきから解放されたと知り、 たいへんうれしく 思いました。 残念ながら、 我々の 民はそれほど 幸運ではありませんでした。
+ご覧のとおり、 我々は 生き延びる新たな方法を 探さざるを 得ませんでした。 ですが、 そのおかげで、 あなた方のお役に 立てる立場にあるのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスが生き延びる道を 見つけたのは 驚くことではない。 儲ける道も 見つけたのだろう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくご存じで。 この暗い時代にあっても、 我々は 少しばかりクレジットを 稼ぐ方法を見つけました。
+銀河でも指折りの腕利きの 傭兵たちを集めたのです。 彼らには、 ちゃんとした 代理人がつけば、 海賊まがいの 暮らしよりましな 生活ができると 納得してもらいました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い話だが、 我々は母星を 取り戻したばかりで、 控えめに言っても資源が 乏しい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええ、 ええ、 承知しております。 それでも、 輸送艦がお入り 用だということには 気づかずにいられませんでした。
+ドレンジンに虐げられた 者同士として、 お力になりたいのです。 ドレンジンに報いを 受けさせられるなら、 それだけで 十分な利益です。 少なくとも、 今のところは。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>輸送艦をすぐに 用意してもらえるなら、 恩に着る!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpIsOffered3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それを 当てにしておりますよ。
+
+艦隊にもう少し戦力が 必要になったときは、 我々のことを 思い出してください。 さまざまな専門分野の 者がそろっております。 お入り用のものなら、 たいていご用意できますよ。 少なくとも、 お代をいただければ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_CaptureBlight_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブライトIIを 奪取しましたが、 傭兵の友人が 少々張り 切りすぎたようです。 惑星のインフラの大半が 失われました。
+
+生き残ったドレンジンの 採掘者たちはどうしましょう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_CaptureBlight_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は 敵よりもましな 存在でなければならない。 身柄を拘束しろ。 だが、 決して危害を加えるな。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_CaptureBlight_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙を 飛べる一番安いポンコツ 船に乗せて、 ドレンジに向けて 送り出せ。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_CaptureBlight_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>処刑しろ。 我々の民を 直接苦しめていなかったとしても、 それを 後押ししていたのだ。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブライトIIでの勝利、 おめでとう! 目的を果たすために傭兵の 輸送艦を雇わざるを 得なかったと聞いた。 気をつけるといい。 コルクスは相変わらず 抜け目がない。
+今後は自力で輸送艦を 建造できるよう、 我々の [COLOR=UIDefaultHot]惑星侵攻[/COLOR]テクノロジーを贈ろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>心から感謝する。 その厚意にふさわしいことを証明できるよう、 全力を尽くそう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンの敵は、 誰であれ我々の支援に 値する。
+
+新しい輸送艦をドレンジに 向けてくれさえすれば、 それで十分だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 我々の合意を アルシアン議会に 提出したところ、 同盟が承認された。
+我々はドレンジンの 妨害をほとんど受けずに 自領へ戻れたが、 まだこの宙域に 残っている大艦隊を スキャンで捉えた。 気をつけてほしい。 あの艦隊だけで、 現在の我々の戦力を 上回る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>警告に感謝する。 用心しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それまでの間、 あなた方と [COLOR=UIDefaultHot]境界開放[/COLOR]条約を 結びたいと考えています。
+私達の惑星の 間にある領域の 比較的な安全を 活用しなければなりません。 実際、 私達の 間にいくつか交易ルートを 確立する良い 機会かもしれません。
+準備ができた時のために、 私達の首都の 座標をお送りします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ArceanMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 安全だと判断したら、 すぐに貨物船を送ろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Reminder_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ様。
+念のためお知らせしておきますが、 我々の傭兵の中でも特に 破壊力のある者たちを 雇いたいという申し出が 何件も来ております。 いくつかはあなた方の 同盟相手である アルシアンから。 ほかは ドレンジンからです。
+できる限り引き 延ばしますが、 現時点でドレンジン帝国に 公然と 逆らうわけにはまいりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Reminder_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>わかった。 生き延びるためにすべきことをするしかないのだろう。 警告に感謝する。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Reminder_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>できる限り引き 延ばしてくれ。 在庫の問題は、 なるべく早く我々が 引き取って 解消できるよう手を 尽くそう。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_Reminder_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分たちの種族を 滅ぼしかけた種族と手を 組むというのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ReminderR3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>望んでのことではありません。 ですが、 コルクスはいまやかつての 面影もありません。 傭兵の司令官たちを 怒らせて銀河バザーの 支配権を失えば、 我々には何も残りません。
+そして、 ドレンジンが再び我々に 全力を向けてきたら、 間違いなく完全に 滅ぼされてしまいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ReminderR3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>好きにするがいい。 奴らが我々に差し 向ける傭兵は、 すべて破壊する。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ReminderR3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうおっしゃると 思っておりました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンの旗艦に 対する勝利、 改めておめでとう。 あの忌まわしい ドレッドノートには、 多くの高潔な戦士を 失ってきた。 これで、 トリアンの民への我々の 信頼が 間違っていなかったことが 証明された。
+もっと実際的な形でも 礼をしたい。 これがドレンジンをさらに 困らせる助けになれば 幸いだ。 [COLOR=UIDefaultHot]2500 クレジット。 [/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は生き延びるために 必要なことをしているだけだ。 だが、 そちらの助けにはいつも 感謝している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 そちらが領域の確保を 進めている間に、 ドレンジンの旗艦が我々の 部隊を攻撃し始めた。 どうやら我々の 新しい同盟が気に 入らないらしい。
+あの忌まわしい ドレッドノートは 撃破できたが、 多くの勇敢な戦士を 失った。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そちらの犠牲には 心から哀悼の意を表する。 あの怪物を 排除したことで、 銀河に 大きな貢献をしてくれた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 良い知らせだ! ドレンジンの旗艦を 撃破した。 奴らは厚かましくも、 我々をこの セクターから追い出せると 思っていたらしい。
+奴らの敗北が、 そちらの戦いの 助けになることを 願っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestoyFlagShip3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>支援に感謝する。 あの怪物を 排除したことで、 銀河に 大きな貢献をしてくれた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeBlessing_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この惑星はまさに天の 恵みです。 母星系のこれほど近くで 別の水生惑星を 見つけられたのは非常に 幸運でしたし、 しかも非常に高クラスの 惑星です。
+ブレッシングIIも 有望ですが、 居住可能にするには[COLOR=UIDefaultHot] 極限惑星コロニー化[/COLOR]の 研究が必要です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeBlessing_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい提案だ。 緊急時に 退避できる安全な 場所があれば、 大いに役立つだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_MercNeedsHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ様、 傭兵の司令官の 一人から救難信号を 受け取りました。 何か問題に見舞われ、 ブラックホールの 向こう側にある無人の 惑星で 立ち往生しているようです。
+そこまでコロニー船を 送って手を 貸していただければ、 きっと見返りとして、 あなた方のために 働いてくれるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_MercNeedsHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何ができるか 考えてみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyena_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、 この惑星にしばらく前から 取り残されていた傭兵の 船を発見しました。 我々に会えてとても 喜んでいるようです。
+悪い知らせは、 コロニーの 司令官によると、 彼らは墜落する前、 ドレンジンのためにこの 宙域を 偵察していたのではないかということです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyena_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分罰は 受けただろう。 修理を手伝って、 惑星から送り出してやれ。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyena_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この惑星から出たいなら、 これからは トリアン・レジームに 仕えてもらうと伝えろ。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyena_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンのために 働く者を 許すつもりはない。 処刑して、 船はスクラップにしろ。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、 自己紹介をさせてください。 私はリーフ・ファーシーア、 ジンデリットの 司令官です。
+我々を 救出してくださったのは、 あなた方だと伺いました。 ドレンジンとあの契約を 結んだことを、 心から後悔しております。 今後、 我々が トリアン・レジームにとって脅威となることは決してないとお約束します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>実に貴重な教訓を得たな。 身のためを思うなら、 二度とトリアンの宙域で 姿を見せないことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、 自己紹介をさせてください。 私はリーフ・ファーシーア、 ジンデリットの 司令官です。
+救出していただき 感謝いたします。 あなた方のもとで働いて、 この借りを 返させていただければ 幸いです。 ジンデリットは武装が 充実した高速の調査船で、 航続距離が非常に長いのが 特徴です。
+修理を終えるまで 数週間かかります。 数週間後に、 そちらの母星へ 出頭いたします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちの働きは大いに 役立つだろう。 しっかり働けば、 ドレンジンのために 働いていたことは 忘れてやってもいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下。 傭兵の 悪党リーフ・ファーシーアを処刑しました。 我々に敵対する契約を 引き受けた 者がどうなるか、 バザーへの 見せしめになるでしょう。
+彼の船ジンデリットは 大きく 損傷していましたが、 価値ある装備をいくつか 回収できました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_HelpedoutMercR3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構。 そのクレジットで、 もっと賢い傭兵を 雇うとしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_GetMerc_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ閣下、 リーフ・ファーシーアが 報告いたします。 ジンデリットの修理が 完了し、 出発の準備が整いました。 トリアン星系に 到着しましたので、 ご命令をお待ちしております。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_GetMerc_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構。 お前たちにも、 お前たちの船にも、 きっと良い使い道が 見つかるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyce_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トリアン・レジームが 成長していくのを 見るのはうれしい。 あなた方のコロニーが 我々の 境界にこれほど 近づいた今、 良好な関係を 保つことはこれまで以上に 重要だ。
+我々の科学者たちから、 あなた方に [COLOR=UIDefaultHot]技術研究条約[/COLOR]を 提案するよう 頼まれている。 知識を共有することで、 ドレンジン帝国により 効率よく 抵抗できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyce_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>名案だ! 力を合わせれば、 我々の研究能力は 大きく高まるだろう。 [COLOR=BenevolentBlue]研究条約を 承諾する(慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyce_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それよりも、 あなた方の既存の テクノロジーをいくつか 分けてもらえるほうが 助かる。 [COLOR=PragmaticGold]テクノロジーを 求める(実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyceR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すばらしい! ドレンジンの技術水準に 追いつければ、 彼らをきっぱりと 打ち負かせる 見込みはずっと高くなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyceR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>同感だ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyceR2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方が 苦しい状況にあることは 理解している。 何か役に立つものが 見つかるといいのだが。
+[COLOR=UIDefaultHot]2000 研究ポイント[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeRoyceR2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何であれ、 もらえるものは 助けになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TerranMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 あなた方の宙域に 残っている我々の 部隊から、 あなた方の民にとって 非常に 役立つかもしれない報告が 届いた。
+ドレンジンの支配領域の 端で、 まだコロニー 化されていない水の惑星を 見つけたそうだ。 彼らの 本拠地ダークスカイへの 侵攻を始めるのに、 うってつけの 橋頭堡になると 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TerranMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>支援に感謝する。 ただちに部隊を集結させ、 その惑星を確保しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TerranMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>情報に感謝する。 だが残念ながら、 ドレンジンの 宙域にそこまで 深く踏み込む 準備はまだできていない。 今はまだ、 な。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeBlueOcean_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンとの戦争が 順調に進んでいるようで 何よりだ。 いまだに 回せる艦船はないが、 現地の 研究スタッフから志願者を 募った。 彼らはブルーオーシャンへ 派遣され、 あなた方が 必要とするあらゆる研究を 手伝うよう 命じられている。 [COLOR=UIDefaultHot]3000 研究ポイント[/COLOR] 技術。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_ColonizeBlueOcean_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本当に感謝する、 ブラッドリー司令官。 彼らの力を 賢く使わせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TerranMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 あなた方の セクターにいる我々の 部隊から、 重大な知らせが届いた。
+あなた方の部隊が ドレンジンの注意を 引きつけている隙を 突こうと、 彼らは ダークスカイにある ドレンジンの現地首都に 奇襲をかけた。
+だが、 完膚なきまでに 打ち負かされた。 どうやらドレンジンは、 強力な艦隊でその惑星を 守っているらしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TerranMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>実に重大な知らせだ。 警告に感謝する。 倒れた兵士たちの仇は必ず 討つ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyTorian_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トリアンのクズどもめ。 貴様らは自分たちと、 自分たちが住む銀河の 哀れな辺境を 解放したつもりかもしれん。 だが、 よく聞け。 テランの肉袋どもを 片づけたら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyTorian_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戻ってくるなら、 強力な新しい友と共に 待ち構えていよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyArcean_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トリアンのクズどもめ。 貴様らはアルシアンを 丸め込んで、 自分たちと、 自分たちが住む銀河の 哀れな辺境を 解放させたのかもしれん。 だが、 よく聞け。 テランの肉袋どもを 片づけたら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyArcean_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戻ってくるなら、 待ち構えていよう。 我々の友は アルシアンだけではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyTerran_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トリアンのクズどもめ。 貴様らはテランを 丸め込んで、 自分たちと、 自分たちが住む銀河の 哀れな辺境を 解放させたのかもしれん。 だが、 よく聞け。 テランどもをこの 世から消し去ったら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_TakeDarkSkyTerran_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戻ってくるなら、 待ち構えていよう。 我々の友は テランだけではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestroytheDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トラス・クジエンタ、 カエルの群れにしては、 なかなか 威勢がいいではないか。 機会があったときに、 貴様をおやつにしておかなかったのが悔やまれる。
+自由を楽しむがいい。 長くは続かんぞ。 次に会うときは、 これほど手加減はせん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Mercenaries_Rebirth_DestroytheDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>待ち構えていよう。 もっとも、 テラン・クルセイドを 生き延びられればの 話だがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

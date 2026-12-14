@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>トリアンの件はひとまず 片付いたが、 より大きな問題が地平線の 彼方に迫っている。 ドレンジンの脅威を 排除しうる兵器を手に 入れられる可能性は 魅力的だ。 あまりにも 魅力的かもしれない。 セイランが 長らく唱えてきた 不吉な警告が、 急に現実味を帯びて 聞こえてくる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>その驚異的な 戦力にもかかわらず、 テラン艦隊は同盟国を 解放できなかった。 ドレンジン帝国がほぼ 無傷のまま残る今、 地球が 長く自由でいられる 可能性は大きく低下した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Orders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やあ、 ケイシー大佐。 まもなくアルシア方面を 確保できそうだ。 そちらの状況を 報告してくれるか? ドレンジンからトリアを 救出できる 見込みはどれくらいある?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Orders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何とも言えません。 センサーがトーラス周辺で ハイパースペース 撹乱装置の兆候を 捉えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Orders2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらでもいくつか 見かけた。 あれがあるとトリアへの 攻撃は大幅に 遅れるだろう。 作戦拠点を築いたら、 それが次の任務だ。 撹乱装置宇宙基地を 破壊しろ。
+
+完了したら連絡してくれ。 その頃には アルシア宙域での仕事も 終わっているはずだから、 ドレンジンとの次の戦線に 移れる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Orders2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐か? 太陽系防衛艦隊の アラン将軍だ。 また会えて嬉しい。 知らせておきたいことがある。
+
+この周辺宙域で アルタリアンと話をした。 ブラッドリーと彼の 艦について懸念を 抱いているそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どんな懸念ですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>懸念しているのは 彼らだけじゃありませんよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>嫉妬しているように 聞こえますね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「災厄」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうすべきだと 思いますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰にとって危険なんです? 我々の敵にとって?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうかもしれないし、 そうでないかもしれない。 あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「災厄」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうすべきだと 思いますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰にとって危険なんです? 我々の敵にとって?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今のところは、 その他の遺物に目を 光らせておくくらいでいいだろう。 役に立つにせよ 危険にせよ、 知っておいて損はない。 もし見つけたら...... まあ、 君なら正しい使い方が 分かるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだといいのですが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええ、 分かります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分からない。
+
+今のところは、 その他の遺物に目を 光らせておいてくれ。 役に立つにせよ 危険にせよ、 知っておいて損はない。 もし見つけたら...... まあ、 君なら正しい使い方が 分かるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだといいのですが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_Warning5_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええ、 分かります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColony1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーを築きました、 大佐。 ここから現地の ドレンジン守備隊を 打ち破り、 トリアを奪還するだけの 戦力を 蓄えられるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColony1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>報告ありがとう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColony2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーを築きました、 大佐。 現地のドレンジン守備隊を 打ち破り、 トリアを奪還するだけの 戦力を蓄えるための、 十分な 基盤となるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColony2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>報告ありがとう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColonyFollowup_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう一つあります、 大佐。 あの巨大な星雲から 断続的な信号を 受信しています。 既知のどの 通信プロトコルとも 違います。 新たな異星人の 兆候かもしれません。 調査する 価値があるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColonyFollowup_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調べてみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_OnColonyFollowup_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>未知のものは嫌いだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 この銀河に 群がる奇妙な 多細胞生命体がまた一つ。 少なくともあなた方は 撃ってきませんね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は人類だ。 はじめまして。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneUnhide_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだ撃っていないだけだ。 何者だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はスラインです。 みすぼらしい 有様をお許しください。 ドレンジンは何年も前に 私達の母星を 滅ぼしました。 ここはコロニーにすぎず、 この星雲の強力な嵐に身を 隠しながら、 最後に残った 僅かな者たちが 生き延びているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンにはよくある 話だ。 我々自身も奴らの 手でひどく苦しめられた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はまさに今、 ドレンジンを滅ぼしに 向かっているところだ。 手を貸さないか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1a_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>他にもドレンジンを 憎む者がいると知って、 私達の細胞小器官も 温まります。 何年もの間、 私達は奴らが苦しむのを、 叩き潰され拷問され、 兵士も民間人も 命乞いをする姿を 見ることを 切望してきました。 その光景が私達の 糧でした。 私達を支えてきたのです。
+
+最近では、 単純な根絶でも構わないと 受け入れるようになりました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1a_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは少々過激だな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse1a_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私も似たような考えを 書き溜めたノートを 持っているよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2a_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうですか? 奴らにどんな些細な 迷惑をかけられたら、 そんなに 寛大でいられるのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2a_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らは我々の コロニーをすべて 壊滅させた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2a_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らは我々を何十億人も 殺し、 あるいは奴隷にした。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2a_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らは我々の母星を シールドの向こうに 閉じ込めた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2b_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それでもまだ、 奴らを 許すつもりなのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2b_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>許しはしない。 ただ、 根絶はしないだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2b_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうかもしれないし、 そうでないかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2c_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い。 そして残念です。 何か情報があれば考えが 変わるでしょうか。
+
+ある交易商から、 別の人類の艦が ドレッドロードの遺物を 積んでいると聞きました。 私達は他の同様の遺物を 知っています。 テレナンスと 呼ばれる古代の クリスタルの欠片です。 これを使えば、 奴らが私達の世界を 滅ぼしたように、 ドレンジンの世界を 滅ぼすことができるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2c_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それはかなり過酷だな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2d_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本当ですか? ふむ。 直接お手伝いはできませんが、 ドレンジンと 対決する助けになりそうな 貴重な情報があります。
+
+ある交易商から、 別の人類の艦が ドレッドロードの遺物を 積んでいると聞きました。 私達は他の同様の遺物を 知っています。 テレナンスと 呼ばれる古代の クリスタルの欠片です。 これを使えば、 奴らが私達の世界を 滅ぼしたように、 ドレンジンの世界を 滅ぼすことができるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2d_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それはかなり過酷だな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse2d_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやってそれを?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだ決めないでください。 お話しすることはまだあります。
+
+私達はドレンジンの通信も 傍受してきました。 奴らはあなた方が トリアンを解放しに 来たことを知っていて、 トリアに罠を 仕掛けています。 人類にのみ作用するよう 設計された胞子ウイルスの 変種です。 あなた方の兵士が 一人でもその惑星に足を 踏み入れれば、 病は艦隊全体に 広がるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやって艦隊全体に 広がるというんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse3a_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達にも完全には 分かりません。 ですが、 苦痛を与えることにかけて ドレンジンの創意工夫に 限界がないことは 知っています。 そして奴らは長年この 胞子ウイルスを 研究してきたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse3a_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>知らせてくれて感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse3a_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>わざわざ 教えてくれるのには 理由があるんだろう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このウイルスは人類の 遺伝コードに合わせて 作られています。 スラインには効きません。 そして私達は喜んで、 あなた方の 同盟者であるトリアンの 解放をお手伝いします。 一つ条件があります。
+
+トリアンを解放した後、 テレナンスの欠片の 場所をお教えします。 あなた方はそれを 見つけ出し、 それを使ってドレンジンを 根絶しなければなりません。 全てのドレンジンを、 どこにいようとも。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は大量虐殺はしない、 スライン。 トリアンを解放する別の 方法を見つける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>取引成立だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>後悔はさせません。 そしてドレンジンは 間違いなく 後悔するでしょう。
+
+直ちにあなた方と同盟を 結びます。 トリア周辺の撹乱装置を 破壊したら 連絡してください。 その時に輸送船を 提供します。 トリアが解放されたら、 欠片の場所について話し 合いましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうしよう。 気をつけてな、 スライン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse5b_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何という傲慢さ。 トリアンを解放する他の 方法など見つかりません。 あなた方がただ無力に 傍観している間、 彼らはどれほど 苦しむことでしょう。
+
+それほどまでに ドレンジンを 愛しているのですか? 奴らにこんな真似を 許すほどに?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse5b_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はドレンジンを 憎んでいる。 だが、 その要求は過大だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse5b_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいだろう。 協力する。 その欠片がどこにあるか 教えてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念です。 復讐を果たす他の手段を 見つけなければなりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_SlyneResponse6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいでしょう。 お好きになさい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_1First2Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_1First2Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_1First3Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_1First3Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_2First1Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_2First1Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_2First3Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_2First3Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_3First1Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_3First1Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_3First2Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_3First2Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー提督に 連絡しています。 どうやら提督は アルシア宙域での活動を 終えつつあるようです。 こちらの活動については 定期的に報告を 送っているので、 状況はすでに 把握しているはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最悪だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー提督に 連絡しています。 どうやら提督は アルシア宙域での活動を 終えつつあるようです。 こちらの活動については 定期的に報告を 送っているので、 状況はすでに 把握しているはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最悪だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー提督に 連絡しています。 どうやら提督は アルシア宙域での活動を 終えつつあるようです。 こちらの活動については 定期的に報告を 送っているので、 状況はすでに 把握しているはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_LastDestabilizerDown3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最悪だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ちょうど提督から 通信です。
+
+繋ぎます......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>許可しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送船を 送るのをなぜ 遅らせている?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それには 問題があるかもしれません、 提督。 地表に罠が 仕掛けられているようなのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの汚らわしい ドレンジンどもめ! 奴らは品位というものを 知らん。 ならば奴らに品位で 応じる必要もない。
+
+ならば、 あのスラインと手を 結んだのは好都合だ。 汚れ仕事は彼らに任せろ。 欠片の場所を 提供されたら、 直ちに確保せよ。 私は今からドレンギへの 進攻準備を進める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今すぐスラインに 連絡します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スラインはあまり 好きではありませんが、 提督。 でも選択の 余地はなさそうですね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置の除去、 お見事でした、 人間。 その過程で大勢の ドレンジンが 死にましたか? ああ、 言わないでください。 あなたの説明では、 私達が 想像していたものには 到底及ばないでしょうから。
+
+約束を果たす時です。 兵員輸送船を1隻、 あなた方の艦隊に 合流させます。 大切に扱ってください。 これがトリアンを安全に 解放できる唯一の 輸送船なのですから!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownSlyne4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 大切に扱うよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaConquered_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐! トリアに胞子ウイルスの 変種が潜伏していました! トリアンには 影響がありませんでしたが、 地表に降り立った人類の 海兵隊員は 全員発病しました! さらに悪いことに、 この変種の奥深くには 何らかの 異星心理学的作用が コードされているようです。 トリアの 軌道上にいる人類、 さらには宙域全体の 人類までもが発病し 始めています。
+
+我々は 何ということを......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaConquered_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんな......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedBySlyne1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スラインから報告が 来ています、 大佐。 ドレンジンが惑星に残した 抵抗は最小限でした。 胞子変種の 除染にはしばらくかかりますが、 ひとまずトリアンは 解放されました!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedBySlyne1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>良い知らせだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スラインに連絡しよう。 欠片の場所を 突き止める時だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よし。 スラインに繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>トリアンは 解放されました、 人間。 私達は約束を 果たしました。 今度はあなた方が 果たす番です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テレナンスの欠片。 どこにある?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>欠片の場所を 今から送信します。 入手が容易かどうかは 保証できません。 ですが、 必ず手に 入れなければなりません!
+
+ドレンジンに苦しみを 味わわせねばならないのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_ToriaLiberatedSlyneFollowup3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 スライン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ちょうど提督から 通信です。
+
+繋ぎます......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>許可しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送船を 送るのをなぜ 遅らせている?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それには 問題があるかもしれません、 提督。 地表に罠が 仕掛けられているようなのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの汚らわしい ドレンジンどもめ! 奴らは品位というものを 知らん。 ならば奴らに品位で 応じる必要もない。
+
+君には失望したぞ、 大佐。 スラインとのやり取りの 記録を読んだ。 ドレンジンの脅威を永久に 排除することなど、 トリアンを解放するための 代償としては安いものだ。 代償とすら呼べない。 どのみち 我々はそうするつもりなのだからな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうなのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンを 皆殺しにしなくても、 奴らを 打ち負かすことはできます、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君はドレンジンを 滅ぼしうる兵器を 拒絶したのだぞ、 大佐。 一撃でこの戦争を 終わらせられたかもしれないのに。 そのせいで何人の兵士が、 何人の人類が死ぬと思う? 私に言わせれば、 それは反逆罪も同然だ。
+
+そして今度はトリアンを 運命に委ねるしかないと? これは完全な大失態だ、 大佐。 この件は後で改めて 話そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission2_DestablizersDownNoSlyne4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

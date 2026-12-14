@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <!-- *********************************************-->
+  <!-- ** Homeworld - Everyone is Happy ** -->
+  <!-- *********************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HOMEWORLD_HIGHMORALE</InternalName>
+
+    <FlavorTextOption>
+      <Text>「{PLANETNAME:1}は私の心の 特別な場所なんだ。 これ以上の幸せはないよ」</Text>
+      <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の中心だ。 ほかの場所に住むなんて 考えられない」</Text>
+      <Text>「{PLANETNAME:1}ーーご先祖様にとって 十分だったんだから、 この{PLAYERFACTION:1}にとっても十分さ」</Text>
+      <Text>「正直に言うと、 {PLANETNAME:1}はまあまあってところだね...... 引っ越すのが 面倒なだけさ」</Text>
+      <Text>「正直に言うと、 {PLANETNAME:1}は最高だよ。 絶対に引っ越さない」</Text>
+      <Text>「正直に言うと、 {PLANETNAME:1}にはすっかり 魅了されているんだ。 その美しさ、 その歴史。 全部大好きだよ」</Text>
+      <Text>「この惑星が 大好きなんだ。 {PLANETNAME:1}を離れるなんてありえないよ」</Text>
+    </FlavorTextOption>
+
+    <!-- EARTH -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>「考えてもみてよ。 {PLANETNAME:1}から 出られなかったご先祖様は、 銀河にいるのは 自分たちだけだと 思っていたんだ。 きっと驚くだろうね」</Text>
+      <Text>「本当にすごいことだよ。 ご先祖様は{PLANETNAME:1}が平らだと 思っていたのに、 2000年もしないうちに 星々を 探検するようになったんだ。 「宇宙」の時間で言えば、 まばたきするほどの 間にね」</Text>
+      <Text>「{PLANETNAME:1}は、 星々の中でいつまでも私の 故郷だ。 私に言わせれば楽園だよ」</Text>
+      <Text>「{PLANETNAME:1}はご先祖様の 故郷なんだ。 外にどんな惑星が 見つかろうと、 私はここで十分幸せだよ」</Text>
+      <Text>「両親は{PLANETNAME:1}の外での 暮らしを 夢見ていたものさ。 それが 見つかったなんてすごいことだよ」</Text>
+      <Text>「{PLANETNAME:1}は素晴らしいよ。 ほかの場所に 住みたがる人がいるなんて 信じられない」</Text>
+      <Text>「{PLANETNAME:1}は畏敬の念を 抱かせるーーまさに人類の 銀河のゆりかごだ」</Text>
+      <Text>「{PLANETNAME:1}は完璧だ。 ほかのどの 惑星もかなわない」</Text>
+      <Text>「{PLANETNAME:1}は昔から、 夢追い人と探検家の 故郷だった。 {PLAYERFACTIONLONG:1}の中心にふさわしいよ」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 歴史がありすぎる。 楽しみも。 それにバナナも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここは両親が育った 場所なんだ。 その両親も、 そのまた両親もね。 子どもたちにもここにいてほしい。 その子どもたちにも。 そのまた子どもたちにも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 星々に 憧れる 人もいるだろうけど、 この小さな青いビー 玉こそが私の星間の 故郷なんだ」</Text>
+      <Text>「ハワイのビーチで 暮らして、 すごく幸せなんだ。 当分{PLANETNAME:1}を 離れる必要なんてないよ」</Text>
+      <Text>「フィレンツェ、 リオ、 ニューロンドンーー{PLANETNAME:1}には 最高に美しい都市がある」</Text>
+      <Text>「香港での暮らしにとても 満足しているよ、 ご親切にどうも。 当分{PLANETNAME:1}を 離れるつもりはないね」</Text>
+      <Text>「私に言わせれば、 パリは{PLANETNAME:1}の外で 見つかるどんなものにも 負けないくらい美しいよ」</Text>
+      <Text>「京都の寺院には今でも 感動するよ。 {PLANETNAME:1}は文化と 歴史にあふれているんだ」</Text>
+      <Text>「{PLAYERFACTIONLONG:1}の市民を 名乗っておいて、 テラに 住みたくないなんてどういうことだい。 ちなみにテラってのは ラテン語で{PLANETNAME:1}のことだよ」</Text>
+      <Text>「正直に言うと、 {PLANETNAME:1}は最高だよ! まあ、 サメを除けばね。 それと地震も。 でもそれ以外は、 {PLANETNAME:1}が一番さ!」</Text>
+      <Text>「{PLANETNAME:1}にいるととても 安心できるんだ。 だって、 ここまでずっと私たちを 支えてくれたんだから、 そうだろう?」</Text>
+      <Text>「{PLANETNAME:1}ほど豊かな歴史を 持つ惑星はほかにない。 初期の人類の暮らしには、 いつも 驚かされるよ......」</Text>
+      <Text>「{PLANETNAME:1}には偉大なリーダーが 代々いた。 {LEADERNAME:1}も間違いなくその 一人だ」</Text>
+      <Text>「{PLAYERFACTIONLONG:1}発祥の地である{PLANETNAME:1}に 住むのが夢だったんだ。 ここにいるだけでわくわくするよ」</Text>
+      <Text>「{PLANETNAME:1}に住むのが 夢だったの。 うれしくて泣きそう」</Text>
+      <Text>「{PLANETNAME:1}に住むのが生涯の 夢だったんだ。 ここにいるなんて 信じられない!」</Text>
+      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
+      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+    <!-- DRENGI -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+      </Requirements>
+      <Text>「{PLANETNAME:1}には、 ほかでは 再現できない匂いがある。 強者の匂いだ。 そして実際、 強烈な匂いがする」</Text>
+      <Text>「{PLANETNAME:1}には、 ほかではまねできない 匂いがある。 故郷の匂いだ。 かなり硫黄くさいけど」</Text>
+      <Text>「{PLANETNAME:1}には匂いがある。 この銀河が知る最も 恐ろしい戦士たちの 匂いだ。 敵の鼻に恐怖を 突き刺す匂いだ」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちも、 偉大なる{LEADERNAME:1}を誇りに 思うだろう」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 我々の 境界がいつかほかのすべての星々を包み込むことを知っていた。 その日は急速に 近づいている」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 栄光ある拡大への道を 我々に示した。 彼らの構想を 裏切りはしない」</Text>
+      <Text>「{PLANETNAME:1}の兵士は{PLAYERFACTIONLONG:1}で最強だ。 彼らの手にかかって 死ぬ機会が得られるなら、 彼らと戦ってもいい」</Text>
+      <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の赤い宝石だ。 ほかのどの惑星も 及ばない」</Text>
+      <Text>「息子が戦っているのは {PLANETNAME:1}のため。 {PLANETNAME:1}のためなら、 あの子は喜んで 死ぬでしょう」</Text>
+      <Text>「{PLANETNAME:1}が夜空に 赤く輝くように、 敵の血もまた 赤く輝くだろう」</Text>
+      <Text>「我々は{PLANETNAME:1}から銀河の 征服に乗り出した。 じきに誰もがその名を 知ることになる」</Text>
+      <Text>「じきに誰もが{PLANETNAME:1}に忠誠を 誓うだろう。 {LEADERNAME:1}がそうさせるはずだ」</Text>
+      <Text>「{PLANETNAME:1}は本当に素晴らしい。 戦いの後に敵の頭蓋骨を 砕くような気分だ」</Text>
+      <Text>「{PLANETNAME:1}は本当に最高だ。 戦場で敵を倒した後、 その資源を 略奪するような気分だ」</Text>
+      <Text>「{PLANETNAME:1}は本当に心地いい。 敵の母星に侵攻したときに 上がる、 苦悶の叫びのようだ」</Text>
+      <Text>「{PLANETNAME:1}は私の心の中で 特別な場所。 これ以上の幸せはない。 #ジェノサイド」</Text>
+      <Text>「銀河の弱小国家どもが 自慢しようと、 {PLANETNAME:1}に匹敵する異文明の 惑星などない」</Text>
+      <Text>「銀河の弱小国家どもは、 じきに{PLANETNAME:1}の真の力を目の 当たりにするだろう」</Text>
+      <Text>「銀河の弱小国家どもは、 {PLAYERFACTIONLONG:1}の偉大さを目の 当たりにするだろう」</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+  </FlavorTextDef>
+
+
+  <!-- *********************************************-->
+  <!-- ** Homeworld - Everyone is Kinda Happy ** -->
+  <!-- *********************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HOMEWORLD_MIDMORALE</InternalName>
+    
+    <FlavorTextOption>
+        <Text>「{PLANETNAME:1}は私の心の 特別な場所なんだ。 これ以上の幸せはないよ」</Text>
+        <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の中心だ。 ほかの場所に住むなんて 考えられない」</Text>
+        <Text>「{PLANETNAME:1}ーーご先祖様にとって 十分だったんだから、 この{PLAYERFACTION:1}にとっても十分さ」</Text>
+        <Text>「正直に言うと、 {PLANETNAME:1}は最高だよ。 絶対に引っ越さない」</Text>
+        <Text>「正直に言うと、 {PLANETNAME:1}にはすっかり 魅了されているんだ。 その美しさ、 その歴史。 全部大好きだよ」</Text>
+    </FlavorTextOption>
+
+    <!-- EARTH -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>「考えてもみろよ。 {PLANETNAME:1}に縛られていた 祖先たちは、 銀河にいるのは 自分たちだけだと 思っていたんだ。 さぞ驚くだろうな」</Text>
+      <Text>「本当にすごいことだよ。 ご先祖様は{PLANETNAME:1}が平らだと 思っていたのに、 2000年もしないうちに 星々を 探検するようになったんだ。 「宇宙」の時間で言えば、 まばたきするほどの 間にね」</Text>
+      <Text>「{PLANETNAME:1}は、 星々の中でいつまでも私の 故郷だ。 私に言わせれば楽園だよ」</Text>
+      <Text>「{PLANETNAME:1}はご先祖様の 故郷なんだ。 外にどんな惑星が 見つかろうと、 私はここで十分幸せだよ」</Text>
+      <Text>「両親は{PLANETNAME:1}の外での 暮らしを 夢見ていたものさ。 それが 見つかったなんてすごいことだよ」</Text>
+      <Text>「{PLANETNAME:1}は素晴らしいよ。 ほかの場所に 住みたがる人がいるなんて 信じられない」</Text>
+      <Text>「{PLANETNAME:1}は畏敬の念を 抱かせるーーまさに人類の 銀河のゆりかごだ」</Text>
+      <Text>「{PLANETNAME:1}は完璧だ。 ほかのどの 惑星もかなわない」</Text>
+      <Text>「{PLANETNAME:1}は昔から、 夢追い人と探検家の 故郷だった。 {PLAYERFACTIONLONG:1}の中心にふさわしいよ」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 歴史がありすぎる。 楽しみも。 それにバナナも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここは両親が育った 場所なんだ。 その両親も、 そのまた両親もね。 子どもたちにもここにいてほしい。 その子どもたちにも。 そのまた子どもたちにも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 星々に 憧れる 人もいるだろうけど、 この小さな青いビー 玉こそが私の星間の 故郷なんだ」</Text>
+      <Text>「ハワイのビーチで 暮らして、 すごく幸せなんだ。 当分{PLANETNAME:1}を 離れる必要なんてないよ」</Text>
+      <Text>「フィレンツェ、 リオ、 ニューロンドンーー{PLANETNAME:1}には 最高に美しい都市がある」</Text>
+      <Text>「香港での暮らしにとても 満足しているよ、 ご親切にどうも。 当分{PLANETNAME:1}を 離れるつもりはないね」</Text>
+      <Text>「私に言わせれば、 パリは{PLANETNAME:1}の外で 見つかるどんなものにも 負けないくらい美しいよ」</Text>
+      <Text>「京都の寺院にはいまだに 驚かされる。 {PLANETNAME:1}は文化と 歴史であふれているね」</Text>
+      <Text>「{PLAYERFACTIONLONG:1}の市民を 名乗っておいて、 テラに 住みたくないなんてどういうことだい。 ちなみにテラってのは ラテン語で{PLANETNAME:1}のことだよ」</Text>
+      <Text>「認めざるを得ないね。 {PLANETNAME:1}は最高だ! まあ、 サメは別として。 それと地震も。 でもそれ以外なら、 {PLANETNAME:1}は一番だ!」</Text>
+      <Text>「{PLANETNAME:1}にいるととても 安心できるんだ。 だって、 ここまでずっと私たちを 支えてくれたんだから、 そうだろう?」</Text>
+      <Text>「{PLANETNAME:1}ほど豊かな歴史を 持つ惑星はほかにない。 初期の人類の暮らしには、 いつも 驚かされるよ......」</Text>
+      <Text>「{PLANETNAME:1}には偉大なリーダーが 代々いた。 {LEADERNAME:1}も間違いなくその 一人だ」</Text>
+      <Text>「{PLAYERFACTIONLONG:1}発祥の地である{PLANETNAME:1}に 住むのが夢だったんだ。 ここにいるだけでわくわくするよ!」</Text>
+      <Text>「{PLANETNAME:1}に住むのが 夢だったの。 うれしくて泣きそう」</Text>
+      <Text>「{PLANETNAME:1}に住むのが生涯の 夢だったんだ。 ここにいるなんて 信じられない!」</Text>
+      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+    <!-- DRENGI -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+      </Requirements>
+      <Text>「{PLANETNAME:1}には、 ほかでは 再現できない匂いがある。 強者の匂いだ。 そして実際、 強烈な匂いがする」</Text>
+      <Text>「{PLANETNAME:1}には、 ほかではまねできない 匂いがある。 故郷の匂いだ。 かなり硫黄くさいけど」</Text>
+      <Text>「{PLANETNAME:1}には匂いがある。 この銀河が知る最も 恐ろしい戦士たちの 匂いだ。 敵の鼻に恐怖を 突き刺す匂いだ」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちも、 偉大なる{LEADERNAME:1}を誇りに 思うだろう」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 我々の 境界がいつかほかのすべての星々を包み込むことを知っていた。 その日は急速に 近づいている」</Text>
+      <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 栄光ある拡大への道を 我々に示した。 彼らの構想を 裏切りはしない」</Text>
+      <Text>「{PLANETNAME:1}の兵士は{PLAYERFACTIONLONG:1}で最強だ。 彼らの手にかかって 死ぬ機会が得られるなら、 彼らと戦ってもいい」</Text>
+      <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の赤い宝石だ。 ほかのどの惑星も 及ばない」</Text>
+      <Text>「息子が戦っているのは {PLANETNAME:1}のため。 {PLANETNAME:1}のためなら、 あの子は喜んで 死ぬでしょう」</Text>
+      <Text>「{PLANETNAME:1}が夜空に 赤く輝くように、 敵の血もまた 赤く輝くだろう」</Text>
+      <Text>「我々は{PLANETNAME:1}から銀河の 征服に乗り出した。 じきに誰もがその名を 知ることになる」</Text>
+      <Text>「じきに誰もが{PLANETNAME:1}に忠誠を 誓うだろう。 {LEADERNAME:1}がそうさせるはずだ」</Text>
+      <Text>「{PLANETNAME:1}は本当に素晴らしい。 戦いの後に敵の頭蓋骨を 砕くような気分だ」</Text>
+      <Text>「{PLANETNAME:1}は本当に最高だ。 戦場で敵を倒した後、 その資源を 略奪するような気分だ」</Text>
+      <Text>「{PLANETNAME:1}は本当に心地いい。 敵の母星に侵攻したときに 上がる、 苦悶の叫びのようだ」</Text>
+      <Text>「{PLANETNAME:1}は私の心の中で 特別な場所。 これ以上の幸せはない。 #ジェノサイド」</Text>
+      <Text>「銀河の弱小国家どもが 自慢しようと、 {PLANETNAME:1}に匹敵する異文明の 惑星などない」</Text>
+      <Text>「銀河の弱小国家どもは、 じきに{PLANETNAME:1}の真の力を目の 当たりにするだろう」</Text>
+      <Text>「銀河の弱小国家どもは、 {PLAYERFACTIONLONG:1}の偉大さを目の 当たりにするだろう」</Text>
+      <Text>「{PLANETNAME:1}の力の前に、 すべてがひれ伏すのだ!」</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+  </FlavorTextDef>
+
+
+  <!-- *********************************************-->
+  <!-- ** Homeworld - Everyone is Unhappy ** -->
+  <!-- *********************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HOMEWORLD_LOWMORALE</InternalName>
+    <FlavorTextOption>
+      <Text>「{PLANETNAME:1}は美しい。 残念ながら、 {LEADERNAME:1}みたいな リーダーがそれを 台無しにしているけどね」</Text>
+      <Text>「母星での 暮らしにはとても 満足している。 {LEADERNAME:1}にはあまり 満足していないけど」</Text>
+      <Text>「{PLANETNAME:1}は好き。 {LEADERNAME:1}は嫌い。 ほかに質問は?」</Text>
+      <Text>「{PLANETNAME:1}には 偉大な リーダーがたくさんいた。 {LEADERNAME:1}はその一人じゃない」</Text>
+      <Text>「{PLANETNAME:1}の偉大な歴史が、 {LEADERNAME:1}のへまのせいで 汚されるなんて残念だ」</Text>
+      <Text>「正直に言うと、 {PLANETNAME:1}はまあまあってところだね...... 引っ越すのが 面倒なだけさ」</Text>
+    </FlavorTextOption>
+
+    <!-- EARTH -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>「{PLANETNAME:1}には忍耐の 長い歴史がある。 でも、 {LEADERNAME:1}の無能ぶりに 耐え抜けるかは 自信がない」</Text>
+      <Text>「祖先たちも墓の 中でのたうち回っているに 違いない。 {LEADERNAME:1}は{PLANETNAME:1}史上最悪の リーダーだ」</Text>
+      <Text>「歴史書によれば、 {PLANETNAME:1}の昔の民主国家は 『弾劾手続き』というものを使っていたらしい。 {LEADERNAME:1}を弾劾できる 見込みはないのかな?」</Text>
+    </FlavorTextOption>
+
+  </FlavorTextDef>
+
+
+  <!-- *********************************************-->
+    <!-- ** High Quality Planet - Everyone is Happy ** -->
+    <!-- *********************************************-->
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHPLANETQUALITY_HIGHMORALE</InternalName>
+      <FlavorTextOption>
+        <Text>「{PLANETNAME:1}は住むのに 美しい場所だ。 {PLAYERFACTIONLONG:1}は市民の扱い方を 本当によく 分かっている!」</Text>
+        <Text>「{PLANETNAME:1}より素晴らしい 惑星なんて想像できない。 ここに住めるなんて 夢がかなったよ!」</Text>
+        <Text>「ここ{PLANETNAME:1}は 完璧...... これ以上の幸せはない!」</Text>
+        <Text>「お高くとまっていると 思われてもかまわない......{PLANETNAME:1}は{PLAYERFACTIONLONG:1}で一番住みやすい場所だ。 文句なしにね!」</Text>
+        <Text>「{PLANETNAME:1}での 暮らしはどうかって? ひと言で言えば、 大好きだね!」</Text>
+        <Text>「すてきな隣人、 すてきな雰囲気、 すてきな食べ 物...... 総合すると、 {PLANETNAME:1}はすてきな惑星だ!」</Text>
+      </FlavorTextOption>
+
+      <!-- YOR -->
+      <FlavorTextOption>
+        <Requirements>
+          <ListenerFaction>FACTION_YOR</ListenerFaction>
+        </Requirements>
+        <Text>「{PLANETNAME:1}は住みやすくて 快適だ。 そうした理由もあって、 私は{LEADERNAME:1}を支持している」</Text>
+      </FlavorTextOption>
+      
+    </FlavorTextDef>
+
+    <!-- ***************************************************-->
+    <!-- ** High Quality Planet - Everyone is Kinda Happy ** -->
+    <!-- ***************************************************-->
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHPLANETQUALITY_MIDMORALE</InternalName>
+      <FlavorTextOption>
+        <Text>「こんなに 美しい惑星なんだから、 政府は{PLANETNAME:1}をもっと 活用できると 思うんだけど。 ちょっともったいないよ」</Text>
+        <Text>「どうかな......{PLANETNAME:1}は悪くない。 でも、 ここが快適なのは 惑星がもともと 住みやすいからで...... 政府が 何かしたからじゃない」</Text>
+        <Text>「{PLANETNAME:1}はなかなか住みやすい 場所だよ...... 潜在能力を最大限に 活かしきれていないとしてもね」</Text>
+      </FlavorTextOption>
+
+      <!-- YOR -->
+      <FlavorTextOption>
+        <Requirements>
+          <ListenerFaction>FACTION_YOR</ListenerFaction>
+        </Requirements>
+        <Text>「{PLANETNAME:1}には最高の 素質がたくさんあるのに、 きちんと 管理されていない。 もっと 良い居住地になるはずだ」</Text>
+      </FlavorTextOption>
+      
+    </FlavorTextDef>
+
+    <!-- ***********************************************-->
+    <!-- ** High Quality Planet - Everyone is Unhappy ** -->
+    <!-- ***********************************************-->
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHPLANETQUALITY_LOWMORALE</InternalName>
+      <FlavorTextOption>
+          <Text>「{PLANETNAME:1}はかなり良い 惑星だ...... だから、 ここの 暮らしをここまでひどくするには、 政府に本物の 大まぬけがいるに 違いない。 そうだ、 {LEADERNAME:1}、 あんたのことだよ!」</Text>
+          <Text>「眺めはいいけど、 {PLANETNAME:1}は本当に退屈だ。 何か楽しいことをさせてくれよ...... 働いてばかりで 遊びがないと、 どんなにひどい異星の 惑星でも魅力的に 見えてくる」</Text>
+          <Text>「1セクター 離れたところから 見ればきれいかもしれないけど、 実際に住んでみると {PLANETNAME:1}はかなりひどいよ」</Text>
+          <Text>「脳みその 死んだ小規模種族でさえ、 {PLANETNAME:1}の天然資源をもっとうまく使えるだろうに。 {LEADERNAME:1}は何を 考えているんだ?!」</Text>
+          <Text>「{LEADERNAME:1}も一度ここを訪れて、 暮らしが 実際どれほど悲惨か 見てみればいい。 {PLANETNAME:1}は書類の上では 良く見えるかもしれないが、 住んでみると話は別だ」</Text>
+      </FlavorTextOption>
+
+      <!-- YOR -->
+      <FlavorTextOption>
+        <Requirements>
+          <ListenerFaction>FACTION_YOR</ListenerFaction>
+        </Requirements>
+        <Text>「{PLANETNAME:1}は 最適な居住地になる 可能性を秘めているが、 {LEADERNAME:1}のずさんな管理のせいで 資源が無駄になっている。 不満は高まる一方だ」</Text>
+      </FlavorTextOption>
+      
+    </FlavorTextDef>
+
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ***********************************************-->
+  <!-- ** Medium Quality Planet - Everyone is Happy ** -->
+  <!-- ***********************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_MIDPLANETQUALITY_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+      <Text>「この惑星には手を 入れる必要があると 言う人もいるけど、 私はありのままの{PLANETNAME:1}が 好き!」</Text>
+      <Text>「{PLANETNAME:1}はなかなか住みやすい 場所だよ」</Text>
+    </FlavorTextOption>    
+  </FlavorTextDef>
+
+  <!-- *****************************************************-->
+  <!-- ** Medium Quality Planet - Everyone is Kinda Happy ** -->
+  <!-- *****************************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_MIDPLANETQUALITY_MIDMORALE</InternalName>
+    <FlavorTextOption>
+      <Text>「{PLANETNAME:1}はまあまあ住める 場所だけど、 完璧にはほど遠いね」</Text>
+      <Text>「少し テラフォーミングすれば {PLANETNAME:1}も良い 場所になるだろうけど、 今のところは、 ほかの 場所のほうがいいかな」</Text>
+      <Text>「誤解しないでくれ。 噂に聞く一部の 場所よりはましだよ。 でも今のところ、 {PLANETNAME:1}はまあまあってとこだ」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <!-- *************************************************-->
+  <!-- ** Medium Quality Planet - Everyone is Unhappy ** -->
+  <!-- *************************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_MIDPLANETQUALITY_LOWMORALE</InternalName>
+    <FlavorTextOption>
+      <Text>「こんな平凡な惑星が、 こんなにひどい住み 心地だなんて誰が思った? {PLANETNAME:1}での暮らしは最悪だ!」</Text>
+      <Text>「{PLANETNAME:1}での暮らしも少しは 気に入るかと 思っていたけど...... 結局、 心底嫌いになっただけだった」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ********************************************-->
+  <!-- ** Low Quality Planet - Everyone is Happy ** -->
+  <!-- ********************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_LOWPLANETQUALITY_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+      <Text>「確かに 完璧じゃないけど、 {PLANETNAME:1}にもそれなりの 魅力はあるよ」</Text>
+      <Text>「岩だらけで、 ほとんどの 生き物がいない惑星が 好きなら、 {PLANETNAME:1}はなかなかいい 場所だよ...... 私みたいにね」</Text>
+      <Text>「{PLANETNAME:1}での暮らしは気に 入っているよ...... もともと一人が 好きなほうだしね」</Text>
+      <Text>「{PLANETNAME:1}には「何かある」と 「何もない」のちょうどいいバランスがあって、 それで満足しているんだ」</Text>
+      <Text>「{LEADERNAME:1}がこの場所に何を 見いだしたのか、 分かってきた気がする。 {PLANETNAME:1}は慣れるまで 少しかかるかもしれないけど、 何もないよりはましだ」</Text>
+      <Text>「{PLANETNAME:1}は家族を 育てる場所として 第一希望じゃなかったけど、 文句は言えない。 健康で、 愛する家族がいる。 それで十分だ」</Text>
+    </FlavorTextOption>
+
+    <!-- YOR -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>「従来の センサーならコロニー化に 向かない貧相な惑星と 判定しただろうけど、 {PLANETNAME:1}はコロニー 化してみたらなかなかの 惑星だった」</Text>
+    </FlavorTextOption>
+    
+  </FlavorTextDef>
+
+  <!-- **************************************************-->
+  <!-- ** Low Quality Planet - Everyone is Kinda Happy ** -->
+  <!-- **************************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_LOWPLANETQUALITY_MIDMORALE</InternalName>
+    <FlavorTextOption>
+	    <Text>「多少手を 入れたところで、 {PLANETNAME:1}はずっとぱっとしないままだろうね」</Text>
+      <Text>「政府がこの 惑星にお金をかけてくれたらいいのに......{PLANETNAME:1}には愛情が必要だよ」</Text>
+      <Text>「お金が十分たまったら、 こんなところ 出ていくよ......{PLANETNAME:1}みたいな惑星で暮らすのには限度がある」</Text>
+      <Text>「{PLANETNAME:1}での暮らしは、 もっとひどくてもおかしくない...... 大してひどくはならないだろうけど、 もっとひどくてもおかしくはない」</Text>
+      <Text>「{PLANETNAME:1}はちょっと臭い。 文字どおりの意味でね。 服に染みついた 悪臭がどうしても 取れないんだ」</Text>
+      <Text>「{PLANETNAME:1}は 臭いキノコみたいなものだ...... だんだん 好きになってくるけど、 臭いことに変わりはない」</Text>
+    </FlavorTextOption>
+
+    <!-- YOR -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>「この惑星には整備が 必要だ。 それまでは、 {PLANETNAME:1}はかろうじて 住めるという程度だ」</Text>
+    </FlavorTextOption>
+    
+  </FlavorTextDef>
+
+  <!-- *************************************************-->
+  <!-- ** Low Quality Planet - Everyone is Unhappy ** -->
+  <!-- *************************************************-->
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_LOWPLANETQUALITY_LOWMORALE</InternalName>
+    
+    <FlavorTextOption>
+      <Text>「こんな肥だめに 置き去りにしやがって、 どういうつもりだ?! ここから出してくれ!! {PLANETNAME:1}は最悪だ」</Text>
+      <Text>「これがお役所仕事ってもんさ。 お偉いさんたちは 良い惑星で贅沢に暮らし、 俺たち労働者階級は{PLANETNAME:1}に 押し込められる。 銀河で最悪の 居住可能惑星にな!」</Text>
+      <Text>「言葉が悪くて失礼だが、 {PLANETNAME:1}での暮らしなんて ****だ」</Text>
+      <Text>「{PLANETNAME:1}をどう思うかって? {LEADERNAME:1}が俺たちを押し込めた、 この湯気の立つクソの 山のことか?!」</Text>
+      <Text>「{PLANETNAME:1}での暮らしは最悪だ! さ・い・あ・く!」</Text>
+    </FlavorTextOption>
+
+    <!-- YOR -->
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_YOR</ListenerFaction>
+      </Requirements>
+      <Text>「{PLANETNAME:1}は、 有機生命体と サイバネティック 生命体のどちらにとっても、 最適とは 言えない生活環境だ。 {LEADERNAME:1}は、 この惑星を コロニー化する前にそれを 予見すべきだった」</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- *************************************************-->
+  <!-- ** Player Has High Empire Culture ** -->
+  <!-- *************************************************-->
+
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHEMPIRECULTURE_HIGHMORALE</InternalName>
+      <FlavorTextOption>
+
+        <Text>「教養ある文明社会に 住めて、 本当によかった。 指導者たちも 分かってやってるしね」</Text>
+        <Text>「他の種族の 話をいろいろ聞くと、 {PLAYERFACTION:1}の一員で 本当によかったと思うよ」</Text>
+        <Text>「{PLAYERFACTION:1}の 市民であることをとても 誇りに思う! {LEADERNAME:1}は私たちの文化を 力強く保ってくれていると 思う」</Text>
+
+      </FlavorTextOption>
+    </FlavorTextDef>
+
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHEMPIRECULTURE_MIDMORALE</InternalName>
+      <FlavorTextOption>
+        <Text>「{LEADERNAME:1}の決定すべてに 賛成ってわけじゃないけど、 少なくとも{PLAYERFACTION:1}の文化は 誇れるものだ」</Text>
+        <Text>「他の種族の 話をいろいろ聞いたよ。 まあ、 世の中にはおぞましい 習慣があるってことさ。 しかもそれは、 皮を食べるのとは 関係ない習慣のほうだ!」</Text>
+      </FlavorTextOption>
+    </FlavorTextDef>
+    
+    <FlavorTextDef>
+      <InternalName>WORDONTHESTREET_HIGHEMPIRECULTURE_LOWMORALE</InternalName>
+      <FlavorTextOption>
+        
+        <Text>「{LEADERNAME:1}がこの 惑星をめちゃくちゃにしたやり方は気に入らない。 でも少なくとも、 よその種族よりはましだ」</Text>
+        <Text>「蛮族並みの 社交性しかない幸せな 異星人より、 多少なりとも 礼儀をわきまえた 不幸な市民でいたいね」</Text>
+        
+      </FlavorTextOption>
+    </FlavorTextDef>
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ********************************************************** -->
+  <!-- ** Planet is under the Influence of High Empire Culture ** -->
+  <!-- ********************************************************** -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HIGHALIENCULTURE_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「{PLAYERFACTIONLONG:1}の一員でいるのは 本当に好きだし、 {PLANETNAME:1}は住みやすい場所だ。 でも、 {PLAYERFACTION:2}の生き方にも 良いところはたくさんあるよ!」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HIGHALIENCULTURE_MIDMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「{PLANETNAME:1}もそれなりにいい 所だけど、 {PLAYERFACTIONLONG:2}から入ってくる音楽や 食べ物や服がなかったら、 たいして 楽しくないだろうな」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_HIGHALIENCULTURE_LOWMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「{PLANETNAME:1}に住むのは嫌だ。 でも{PLAYERFACTIONLONG:1}ほどじゃない。 市民みんなで団結して、 {PLAYERFACTIONLONG:2}に加わろうじゃないか。 どうせあっちのほうが気が 合いそうだし」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ************************ -->
+  <!-- ** Planet is Defended ** -->
+  <!-- ************************ -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_PLANETISDEFENDED_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「{PLANETNAME:1}が 守られているのはいいね。 {LEADERNAME:1}が私たちの安全を 考えてくれていると 思うと、 心が温かくなる」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_PLANETISDEFENDED_MIDMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「{LEADERNAME:1}が{PLANETNAME:1}を守る手を 打ったんだから、 今度はこの 惑星がまだ抱えている他の 問題にも 取り組んでほしい」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_PLANETISDEFENDED_LOWMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「薄汚い軍艦の群れに、 この惑星の 上空をうろつかれるのはごめんだ! これだけ艦船がいたら、 {PLAYERFACTION:1}の愚かなリーダーの{LEADERNAME:1}が {PLANETNAME:1}から攻撃を 計画してるって、 他の種族に警告灯を 点けてるようなものだ。 さすがだよ、 まぬけめ」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ********************** -->
+  <!-- ** Empire is in Debt ** -->
+  <!-- ********************** -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_INDEBT_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「これほど強大な帝国を 運営するなら、 お金を使うのは 当たり前さ。 少しくらいの赤字は 気にしないよ...... 私には特に影響ないしね」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_INDEBT_MIDMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「政府がいつまでも 赤字から抜け 出せないのは、 ちょっと怖くなってきた。 財政の均衡を 最優先にしてほしい」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_INDEBT_LOWMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「指導者たちの使って 使って 使いまくるやり 方...... 本当に将来が心配だ。 まずは 借金から抜け出そう。 あのばかな{LEADERNAME:1}をどう 思ってるかは、 その後で話してやる」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ********************************* -->
+  <!-- ** Worker Citizen is On Planet ** -->
+  <!-- ********************************* -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CITIZENONPLANET_WORKER_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「みんないつも以上に 集中して、 一生懸命働いてる。 {WORKERNAME:1}がいなかったらどうなってたことか」</Text>
+      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと言って、 生産性が +33%上がってるよ」</Text>
+      <Text>「{WORKERNAME:1}がいてくれて本当に 助かる。 社会事業が 記録的なペースで 完成してるんだ」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CITIZENONPLANET_WORKER_MIDMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「みんないつも以上に 集中して、 一生懸命働いてる。 {WORKERNAME:1}がいなかったらどうなってたことか」</Text>
+      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと言って、 生産性が +33%上がってるよ」</Text>
+      <Text>「{WORKERNAME:1}がいてくれて本当に 助かる。 事業が記録的なペースで 完成してるんだ」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CITIZENONPLANET_WORKER_LOWMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「みんないつも以上に 必死で働いてる。 {WORKERNAME:1}は確かに尻のたたき方を 心得てるよ。 念のため言っておくけど、 これは苦情だ。 {WORKERNAME:1}なんか大嫌いだ」</Text>
+      <Text>「{WORKERNAME:1}が来てから生産性は 確かに上がったけど、 みんなの士気はちっとも 上がってない」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- ********************************* -->
+  <!-- ** Have Reached Population Cap ** -->
+  <!-- ********************************* -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CROWDED_HIGHMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「ここはちょっと 混雑してるね。 文句を 言ってるわけじゃないよ。 {PLANETNAME:1}は最高さ! ただ混んでるだけで」</Text>
+      <Text>「{PLANETNAME:1}には{PLAYERFACTIONLONG:1}中から人が 集まり続けてる。 いつもより混雑してるのも 無理はない」</Text>
+      <Text>「{LEADERNAME:1}に 指図する 立場じゃないけど、 {PLANETNAME:1}にはもう一つ 都市があったほうがいいんじゃないかな」</Text>
+
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CROWDED_MIDMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「ここはちょっと 混雑してるね。 {PLANETNAME:1}には都市があと 一つ二つ必要だよ。 もう我慢できない」</Text>
+      <Text>「{PLANETNAME:1}はいまだに人口過剰の 問題を抱えてる。 {LEADERNAME:1}が解決策を 考えてくれているといいけど」</Text>
+      <Text>「{PLANETNAME:1}はどんどん 混雑してきてる。 本当に 問題になってきたよ」</Text>
+
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_CROWDED_LOWMORALE</InternalName>
+    <FlavorTextOption>
+
+      <Text>「おい{LEADERNAME:1}、 こっちは肩と 肩がぶつかるほどぎゅうぎゅう詰めなんだ。 何とかしてくれ!」</Text>
+      <Text>「ひどい人口過剰と 不便さと 無秩序さえなければ、 {PLANETNAME:1}はかなりいい 所なんだけどね。 残念ながら、 {LEADERNAME:1}は何もしてくれない」</Text>
+      <Text>「人口過剰の{PLANETNAME:1}から、 一刻も 早く出ていきたいよ」</Text>
+      <Text>「{PLANETNAME:1}は人が多すぎて、 住む場所が足りない。 もう我慢できない」</Text>
+      
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <!-- ********************************************************************************************************************************************** -->
+
+  <!-- *********** -->
+  <!-- ** Names ** -->
+  <!-- *********** -->
+
+  <FlavorTextDef>
+    <InternalName>WORDONTHESTREET_NAMES</InternalName>
+    
+    <FlavorTextOption>
+      <Text>アンジェラ</Text>
+      <Text>ブラッド</Text>
+      <Text>デビー</Text>
+      <Text>カリ</Text>
+      <Text>ラウル</Text>
+      <Text>ハーミー</Text>
+      <Text>キム</Text>
+      <Text>ラリー</Text>
+      <Text>ハリー</Text>
+      <Text>ジェシー</Text>
+      <Text>ジミー</Text>
+      <Text>ジェニファー</Text>
+      <Text>ポール</Text>
+      <Text>パット</Text>
+      <Text>スコット</Text>
+      <Text>スージー</Text>
+      <Text>アルベルト</Text>
+      <Text>サマンサ</Text>
+      <Text>ピーター</Text>
+      <Text>A.J.</Text>
+      <Text>ジョージ</Text>
+      <Text>アンドリュー</Text>
+      <Text>デレク</Text>
+      <Text>エディ</Text>
+      <Text>サンディ</Text>
+      <Text>エドワード</Text>
+      <Text>エディ</Text>
+      <Text>エリック</Text>
+      <Text>アカーシュ</Text>
+      <Text>テディ</Text>
+      <Text>ジェイムズ</Text>
+      <Text>アレックス</Text>
+      <Text>アキル</Text>
+      <Text>ジム</Text>
+      <Text>チャウンシー</Text>
+      <Text>エドワード</Text>
+      <Text>ティミー</Text>
+      <Text>リサ</Text>
+      <Text>ザック</Text>
+      <Text>ケリー</Text>
+      <Text>ウェイン</Text>
+      <Text>ライアン</Text>
+      <Text>マディソン</Text>
+      <Text>ガース</Text>
+      <Text>レオ</Text>
+      <Text>ロバート</Text>
+      <Text>アラン</Text>
+      <Text>キャシー</Text>
+      <Text>ジョディ</Text>
+      <Text>マイケル</Text>
+      <Text>ブライアン</Text>
+      <Text>クリス</Text>
+    </FlavorTextOption>
+    
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+      </Requirements>
+      <Text>ダスバー</Text>
+      <Text>イグラス</Text>
+      <Text>ムーアソン</Text>
+      <Text>クインソール</Text>
+      <Text>ウモース</Text>
+      <Text>エグバール</Text>
+      <Text>オタス</Text>
+      <Text>ペチュナール</Text>
+      <Text>ダイソール</Text>
+      <Text>メリソール</Text>
+      <Text>ドラコル</Text>
+      <Text>キバス</Text>
+      <Text>ランドス</Text>
+      <Text>ラー</Text>
+      <Text>ユイグラ</Text>
+      <Text>グレンドン</Text>
+      <Text>ディンログ</Text>
+      <Text>ミテオン</Text>
+    </FlavorTextOption>
+
+    
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ALTARIAN</ListenerFaction>
+      </Requirements>
+      <Text>エパノ</Text>
+      <Text>アルトス</Text>
+      <Text>ウミス</Text>
+      <Text>ラルトス</Text>
+      <Text>イルタス</Text>
+      <Text>シヴィス</Text>
+      <Text>アトモス</Text>
+      <Text>アルレミス</Text>
+      <Text>エルゴス</Text>
+      <Text>カルティス</Text>
+      <Text>エルトス</Text>
+      <Text>カルトス</Text>
+      <Text>アルレモス</Text>
+      <Text>アルティス</Text>
+      <Text>カルティス</Text>
+    </FlavorTextOption>
+
+  </FlavorTextDef>
+  
+  
+  <!-- ********************************************************************************************************************************************** -->
+
+</FlavorTextDefs>

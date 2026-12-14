@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>MilkyWay_Name</Label>
+    <String>天の川</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Name</Label>
+    <String>天の川</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Dec</Label>
+    <String>テラン同盟として プレイし、 地球から出発して Galactic Civilizationsの銀河を探検します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_ShortDec</Label>
+    <String>テラン同盟として プレイし、 地球から出発して Galactic Civilizationsの銀河を探検します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_ALTARIAN_Name</Label>
+    <String>アルタリアン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_IRIDIUM_Name</Label>
+    <String>イリジウム・コーポレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_KRYNN_Name</Label>
+    <String>クリン・シンジケート</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_YOR_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_THALAN_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_ICONIAN_Name</Label>
+    <String>アイコニアン・レフュージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_MARAUDER_Name</Label>
+    <String>マローダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_DARK_YOR_Name</Label>
+    <String>ダーク・ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_BURRAN_Name</Label>
+    <String>ブラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_SNATHI_Name</Label>
+    <String>スナティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_GAULOX_Name</Label>
+    <String>ゴーロックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_KAXX_Name</Label>
+    <String>カックス・コレクティブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_ODAIR_Name</Label>
+    <String>オデイル・コンクラーベ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_EXIS_Name</Label>
+    <String>エクシス帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_KLEPART_Name</Label>
+    <String>クレパート</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_LANTERN_Name</Label>
+    <String>ランタン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_GOSSAMER_Name</Label>
+    <String>ゴサマー</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_MINOR_ORPHICA_Name</Label>
+    <String>オルフィカ・エンクレイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_FACTION_PIRATES_Name</Label>
+    <String>宇宙海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilkyWay_MilkyWay_Win_Message</Label>
+    <String>すべての勝利条件が 有効です。</String>
+  </StringTable>
+ 
+</StringTableList>

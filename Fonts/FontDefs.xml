@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FontList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/FontDefine.xsd">
+
+<!--  <Font>
+    <InternalName>NormalConsolas</InternalName>
+    <FaceName>Consolas</FaceName>
+    <FontFile>Consola.ttf</FontFile>
+    <Size>Normal</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+  </Font> -->
+  
+  <!--New Fonts (Japanese: Noto Sans JP, SIL OFL 1.1)-->
+
+  <Font>
+    <InternalName>TinyHeader</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>Tiny</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+  </Font>
+
+  <Font>
+    <InternalName>SmallHeader</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>Small</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+  </Font>
+  
+  <Font>
+    <InternalName>NormalHeader</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>Normal</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+  <Font>
+    <InternalName>LargeHeader</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>Large</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+  <Font>
+    <InternalName>ExtraHeader</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>ExtraLarge</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+  <Font>
+    <InternalName>SmallValueText</InternalName>
+    <FaceName>Segoe UI</FaceName>
+    <FontFile>NotoSansJPGC3-Medium.ttf</FontFile>
+    <FontBoldFile>NotoSansJPGC3-Bold.ttf</FontBoldFile>
+    <FontItalicFile>NotoSansJPGC3-Medium.ttf</FontItalicFile>
+    <FontBoldItalicFile>NotoSansJPGC3-Bold.ttf</FontBoldItalicFile>
+    <Size>Small</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+  </Font>
+
+  <Font>
+    <InternalName>NormalValueText</InternalName>
+    <FaceName>Segoe UI</FaceName>
+    <FontFile>NotoSansJPGC3-Medium.ttf</FontFile>
+    <FontBoldFile>NotoSansJPGC3-Bold.ttf</FontBoldFile>
+    <FontItalicFile>NotoSansJPGC3-Medium.ttf</FontItalicFile>
+    <FontBoldItalicFile>NotoSansJPGC3-Bold.ttf</FontBoldItalicFile>
+    <Size>Normal</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+  <Font>
+    <InternalName>LargeValueText</InternalName>
+    <FaceName>Segoe UI</FaceName>
+    <FontFile>NotoSansJPGC3-Medium.ttf</FontFile>
+    <FontBoldFile>NotoSansJPGC3-Bold.ttf</FontBoldFile>
+    <FontItalicFile>NotoSansJPGC3-Medium.ttf</FontItalicFile>
+    <FontBoldItalicFile>NotoSansJPGC3-Bold.ttf</FontBoldItalicFile>
+    <Size>Large</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+	<Font>
+		<InternalName>ExtraLargeValueText</InternalName>
+		<FaceName>Segoe UI</FaceName>
+		<FontFile>NotoSansJPGC3-Medium.ttf</FontFile>
+		<FontBoldFile>NotoSansJPGC3-Bold.ttf</FontBoldFile>
+		<FontItalicFile>NotoSansJPGC3-Medium.ttf</FontItalicFile>
+		<FontBoldItalicFile>NotoSansJPGC3-Bold.ttf</FontBoldItalicFile>
+		<Size>ExtraLarge</Size>
+		<Weight>Normal</Weight>
+		<Style>Normal</Style>
+		<ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+	</Font>
+
+  <Font>
+    <InternalName>BattleText</InternalName>
+    <FaceName>BankGothic Md BT</FaceName>
+    <FontFile>NotoSansJPGC3-Bold.ttf</FontFile>
+    <Size>ExtraLarge</Size>
+    <Weight>Normal</Weight>
+    <Style>Normal</Style>
+    <ColorDefine>White</ColorDefine>
+    <SizeToFitWidthFudgeFactor>0</SizeToFitWidthFudgeFactor>
+  </Font>
+
+</FontList>

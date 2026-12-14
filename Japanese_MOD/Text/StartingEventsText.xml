@@ -1,0 +1,650 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- StartingEventsText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Cloningevent_Name</Label>
+    <String>違法クローン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Dec</Label>
+    <String>{PLANETNAME}で違法なクローン実験が 見つかりました。 この実験が進めば、 まもなく人口が 大きく増えるでしょう。 しかし、 そのDNAは市民の 許可なく 採取されたものです。 どうしますか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Benevolent_Bonus_Name</Label>
+    <String>まだ工程は 始まっていない。 DNAを持ち主に返し、 本人たちに判断させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10% 人口の成長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Neutral_Bonus_Name</Label>
+    <String>コロニー化を進めれば、 人口は限界まで逼迫する。 今回に限り、 このクローンを 使うことにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 対象の惑星で 25ターンの間 100% 成長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Merciless_Bonus_Name</Label>
+    <String>このクローンには 権利など無い。 [BR]すぐに孵化させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cloningevent_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 惑星に +2 人口。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Name</Label>
+    <String>プリカーサー・アーティファクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Dec</Label>
+    <String>{PLANETNAME}の近くで、 古代プリカーサー 文明のものと 思われる古代の アーティファクトを 発見しました。 起動させると、 それは我々の状態を 評価し、 力を貸そうと申し 出てきました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Benevolent_Bonus_Name</Label>
+    <String>(スカウト船に 変形させる)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 スカウト船を獲得。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Neutral_Bonus_Name</Label>
+    <String>(センサーの記録を調べて 周辺宙域を確認する)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 コロニーに +6 センサー範囲。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Merciless_Bonus_Name</Label>
+    <String>(惑星で 働かせるロボット奴隷の 軍団に変える)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArtifactEvent_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 +1 人口</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Name</Label>
+    <String>放棄されたデバイス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Dec</Label>
+    <String>{PLANETNAME}の近くで、 古代プリカーサー 文明のものと 思われる古代の装置を 発見しました。 起動させると、 装置はかつて彼らと 強大な敵との間で 大戦争があったことを 告げました。 この装置は、 彼らが敗れた場合に、 未来の文明を 捕食者から守る 手助けをするために 残されたものだそうです。 装置は2つの選択肢を 提示しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Benevolent_Bonus_Name</Label>
+    <String>(近くの惑星を テラフォーミングする)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Benevolent_Bonus_Dec</Label>
+    <String>コロニー化できる最低限の 惑星を新たに得る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Neutral_Bonus_Name</Label>
+    <String>我々の道は我々が決める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Neutral_Bonus_Dec</Label>
+    <String>艦船に改造する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Merciless_Bonus_Name</Label>
+    <String>惑星の生産を一時的に 高め、 拡大を加速させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AbandonedDevice_Merciless_Bonus_Dec</Label>
+    <String>惑星の現在の 建設プロジェクトが 完了する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Name</Label>
+    <String>プリカーサーの遺物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Dec</Label>
+    <String>{PLANETNAME}の近くで、 何世紀も漂流していたと 思われる古代の記録装置を 発見しました。 繊細ですが、 極めて高度な技術です。 ご命令は?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Benevolent_Bonus_Name</Label>
+    <String>その記録を活用して我々の 惑星を[BR]影響力の 中心地にしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 +1000 影響力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Neutral_Bonus_Name</Label>
+    <String>その精密な機器を活用し、 しばらくの間、 惑星の開発を促進しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 現在の建設プロジェクトが 完了する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Merciless_Bonus_Name</Label>
+    <String>兵器化して砲艦にしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRelicEvent_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 軍艦を獲得。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Name</Label>
+    <String>謎の前哨基地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Dec</Label>
+    <String>{PLANETNAME}の近くの外縁惑星の 一つで、 長く放棄されていた 異星人の前哨基地を 発見しました。 誰が我々を 見張っていたのでしょうか? 　なぜ? 　科学者たちは、 この前哨基地を我々が 利用できると 考えています。 どうしますか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Benevolent_Bonus_Name</Label>
+    <String>我々の前哨基地として 改装しよう</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 クラス1の惑星を獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Neutral_Bonus_Name</Label>
+    <String>設備を回収して、 現在の建設プロジェクトの 完成に充てろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 +80 惑星に 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Merciless_Bonus_Name</Label>
+    <String>奴隷を送り込んで 前哨基地に駐屯させ、 管理能力を高めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousOutpost_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 +5 管理</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Name</Label>
+    <String>メッセージ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Dec</Label>
+    <String>我々の民が、 宇宙へビーコンを 送り出したいと 望んでいます。 いつの 日か出会うであろう、 他の宇宙航行種族への メッセージです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Benevolent_Bonus_Name</Label>
+    <String>平和と希望のメッセージを 送ろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 +1 外交、 -10% 軍務</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Neutral_Bonus_Name</Label>
+    <String>時間の無駄だ。 もっと実用的な[BR]対策に 資源を投入すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 +100 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Merciless_Bonus_Name</Label>
+    <String>いずれ我々の 奴隷になる 覚悟をするよう[BR]伝える メッセージを送ろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MessageEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 -1 外交、 +10% 軍務</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Name</Label>
+    <String>食料不足</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Dec</Label>
+    <String>{PLANETNAME}で作物の病害が 発生しました。 行政官たちは、 全市民に行き渡るだけの 食料はないと 警告しています。 富裕層はすでに食料の 備蓄を始めており、 追い詰められた人々はその 備蓄を襲い始めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Benevolent_Bonus_Name</Label>
+    <String>備蓄を接収し、 恵まれない者たちと 分け合え。 苦しみは皆で分かち合う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10ターンの間 -25% 成長、 -10% 収入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Neutral_Bonus_Name</Label>
+    <String>備蓄を接収し、 物資をリーダーたちに 分配しろ。 この危機を乗り切るには 彼らの力が必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 10ターンの間 -25% 成長、 -10% 士気</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Merciless_Bonus_Name</Label>
+    <String>民の間で争いを 起こさせろ。 誰が勝とうと構わない。 後で食わせる口が 減ればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FamineEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 対象の惑星で -1 人口</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Name</Label>
+    <String>ニュージェネレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Dec</Label>
+    <String>{PLANETNAME}で新しい世代が 誕生しました。 遠い惑星で生き、 そして 死んでいくであろう最初の 世代です。 彼らの未来に向けて、 どう備えさせるのが 最善でしょうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Benevolent_Bonus_Name</Label>
+    <String>我々が彼らの道を 決めるべきではない。 それは彼らが選ぶことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Neutral_Bonus_Name</Label>
+    <String>最も優秀な頭脳が我々を 宇宙へ導くだろう。 彼らを見つけ出し 教育するために、 労を惜しむな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 +10% 研究、 -10% 収入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Merciless_Bonus_Name</Label>
+    <String>善は急げだ。 彼らをコロニー船に乗せて 宇宙へ送り出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NewGenerationEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 コロニー船を無償で獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Name</Label>
+    <String>プリカーサーの探査船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Dec</Label>
+    <String>{PLANETNAME}の軌道上を 周回するプリカーサーの 探査船を発見しました。 なぜここに送られたのか、 いつからここにあるのかはわかりませんが、 その技術は 高度なものです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Benevolent_Bonus_Name</Label>
+    <String>研究して、 何が学べるか確かめよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10ターンの間 +5 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Neutral_Bonus_Name</Label>
+    <String>ビーコンを科学者たちに 送って調査させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 現在のテクノロジーの 研究が完了する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Merciless_Bonus_Name</Label>
+    <String>分解して、 兵器に使える部品にしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProbe_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 1000 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Name</Label>
+    <String>遺産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Dec</Label>
+    <String>我々の最初期の宇宙船の 残骸を発見しました。 我々がおそるおそる{PLANETNAME}の 外へ踏み出した時代の 証です。 この歴史の 一片をどうしますか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Benevolent_Bonus_Name</Label>
+    <String>未来の世代に刺激を 与えるよう、 博物館に収めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 対象の惑星で +5% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Neutral_Bonus_Name</Label>
+    <String>ノスタルジーには何の 価値もない。 [BR]部品として解体しよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 +250 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Merciless_Bonus_Name</Label>
+    <String>再び稼働させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LegacyEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 スカウトを無償で獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Name</Label>
+    <String>カルト教団</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Dec</Label>
+    <String>{PLANETNAME}で新しいカルト教団が 広まり始めています。 この教団は裕福な信者に 多額の寄付をさせて富を 蓄えています。 信者たちは、 我々は異星の種族によって 生命を与えられたと 信じており、 その創造主たちがまもなく 帰還して我々を導くと 予言しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Benevolent_Bonus_Name</Label>
+    <String>好きに信じさせておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Neutral_Bonus_Name</Label>
+    <String>税を課そう。 重税をな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 対象の惑星で +5% 経済</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Merciless_Bonus_Name</Label>
+    <String>それはいい考えだ。 私を崇めるカルトを 立ち上げろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 対象の惑星で +5% 士気</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Name</Label>
+    <String>抗議活動</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Dec</Label>
+    <String>ある集団が、 銀河の探検に 費やされている資源に 抗議し始めました。 その資源は{PLANETNAME}の人々の 生活向上に使うべきだと 主張しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Benevolent_Bonus_Name</Label>
+    <String>彼らに予算委員会で意見を 述べる機会を与えよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 対象の惑星で -5% 収入</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Neutral_Bonus_Name</Label>
+    <String>抗議はいいとして、 それ以上の [BR]行為をする者は 逮捕すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Merciless_Bonus_Name</Label>
+    <String>惑星環境を改善したいと 願うなら[BR]そのための 仕事をさせればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtestEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 対象の惑星で +5% 生産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Name</Label>
+    <String>財政黒字</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Dec</Label>
+    <String>行政官たちから、 財政が黒字になったとの 報告がありました。 余った 資金をどうしますか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Benevolent_Bonus_Name</Label>
+    <String>市民に減税をしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10ターンの間 +25% 士気</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Neutral_Bonus_Name</Label>
+    <String>研究に注ぎ込め。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 現在の研究を完了</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Merciless_Bonus_Name</Label>
+    <String>私の個人口座に 入れておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BudgetSurplusEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 +250 クレジット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Name</Label>
+    <String>財政黒字</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Dec</Label>
+    <String>伝記作家が、 あなたの権力の座への 歩みを本にするため、 インタビューをしています。 彼は、 {PLANETNAME}を飛び立ち未知の宇宙へ 進む先頭に立った動機は 何かと尋ねています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Benevolent_Bonus_Name</Label>
+    <String>我々は偉大さを成し 遂げた。 それを銀河と 分かち合うのは我々の 責任だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10ターンの間 +25% 影響力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Neutral_Bonus_Name</Label>
+    <String>我々は宇宙が 提示するモノのほんの 一部しか[BR]見ていない。 まだ多くのモノが我々を 待っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 スカウト船を無償で獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Merciless_Bonus_Name</Label>
+    <String>私は征服すべき新たな 世界を求めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiographerEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 +5% 軍務</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Name</Label>
+    <String>博物館</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Dec</Label>
+    <String>あなたの人生に 関する展示をする博物館が [BR]開設されます。 そこで、 あなたがこれまで[BR]成し 遂げた最大の功績は 何かお伺いします。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Benevolent_Bonus_Name</Label>
+    <String>私は何もしていない。 我々が力を合わせて、 すべてを成し遂げたのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 10ターンの間 +25% 士気</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Neutral_Bonus_Name</Label>
+    <String>私の最大の 功績はこれから築かれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 10ターンの間 +25% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Merciless_Bonus_Name</Label>
+    <String>私の敵どもの墓だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuseumEventNew_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Name</Label>
+    <String>インタビュー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Dec</Label>
+    <String>インタビューで、 銀河を探検し異星の種族と 出会っていくにあたり、 {PLANETNAME}の市民が成功するために 最も必要なものは何かと 問われています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Benevolent_Bonus_Name</Label>
+    <String>希望だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Benevolent_Bonus_Dec</Label>
+    <String>+5 慈悲、 調査船を無償で獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Neutral_Bonus_Name</Label>
+    <String>決意だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Neutral_Bonus_Dec</Label>
+    <String>+5 実用主義、 コロニー船を無償で獲得</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Merciless_Bonus_Name</Label>
+    <String>高出力の兵器だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterviewEventNew_Merciless_Bonus_Dec</Label>
+    <String>+5 悪意、 軍用艦を無償で獲得</String>
+  </StringTable>
+ 
+</StringTableList>

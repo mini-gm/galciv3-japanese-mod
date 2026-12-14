@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- IStarSystem.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>SolSystem_Name</Label>
+    <String>ソル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolSystem_Dec</Label>
+    <String>人類の太陽系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrengiSystem_Name</Label>
+    <String>ドレンジア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrengiSystem_Dec</Label>
+    <String>ドレンジンの母星系。 クラス11と
+クラス5の惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltariaSystem_Name</Label>
+    <String>アルタリス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltariaSystem_Dec</Label>
+    <String>アルタリアンの母星系。 クラス10と
+クラス6の惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiaSystem_Name</Label>
+    <String>イリディ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiaSystem_Dec</Label>
+    <String>イリジウムの母星系。 クラス12とクラス4の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconiaSystem_Name</Label>
+    <String>アイコス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconiaSystem_Dec</Label>
+    <String>かつてはアイコニアン、 現在はヨルの母星系。
+クラス16の惑星が 1つだけある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrysethSystem_Name</Label>
+    <String>クリセス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrysethSystem_Dec</Label>
+    <String>クリンの母星系。 クラス8の惑星が1つと、 クラス4の惑星が 2つある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconisSystem_Name</Label>
+    <String>アイコニス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IconisSystem_Dec</Label>
+    <String>アイコニアン種族の 新たな母星系。 クラス13とクラス3の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalisSystem_Name</Label>
+    <String>タリス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThalisSystem_Dec</Label>
+    <String>この宇宙における セイラン・コンティンジェンシーの故郷。
+クラス16の惑星が 1つだけ
+ある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnathiSystem_Name</Label>
+    <String>スナトス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnathiSystem_Dec</Label>
+    <String>スナティの古の故郷。
+クラス15(穀倉)の 惑星が1つだけ
+ある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MinorSystem_Name</Label>
+    <String>アーブ星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MinorSystem_Dec</Label>
+    <String>小規模種族用の ランダムな母星系。 クラス16の惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeadSystem_Name</Label>
+    <String>アビドス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeadSystem_Dec</Label>
+    <String>荒廃した星系。 居住可能な惑星はなく、 燃え尽きた岩があるだけ。 勇敢で冒険好きな者向け。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceaSystem_Name</Label>
+    <String>アルシア星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceaSystem_Dec</Label>
+    <String>アルシアン帝国の母星系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorusSystem_Name</Label>
+    <String>トーラス星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TorusSystem_Dec</Label>
+    <String>トリアン・レジームの 母星系。 クラス5とクラス11の 水の惑星がある。 水生でない 種族にはおすすめしない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarterSereneSystem_Name</Label>
+    <String>セレニティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarterSereneSystem_Dec</Label>
+    <String>観光と支持率に ボーナスがある、 美しいクラス12の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnyxSystem_Name</Label>
+    <String>オニキス星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnyxSystem_Dec</Label>
+    <String>オニキスの母星系。 小惑星の多い星系で、 クラス11とクラス5の 惑星があり、 どちらも活動中のコアを 持つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlyneSystem_Name</Label>
+    <String>スライン星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlyneSystem_Dec</Label>
+    <String>スラインの母星系。 クラス11の覆われた 惑星と、 クラス9の 氷結型惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProximaCentauriSystem_Name</Label>
+    <String>プロキシマ・ケンタウリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProximaCentauriSystem_Dec</Label>
+    <String>追放された テラン・レジスタンスの 母星系。 シールドに守られた クラス15の惑星が 1つある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KoraSystem_Name</Label>
+    <String>ラナゴ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KoraSystem_Dec</Label>
+    <String>コラスの母星系です。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathaSystem_Name</Label>
+    <String>ドラティス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathaSystem_Dec</Label>
+    <String>ドラスの母星系。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TywomSystem_Name</Label>
+    <String>アルファ・レペキュラエ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TywomSystem_Dec</Label>
+    <String>タイウォムの太陽系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MukaySystem_Name</Label>
+    <String>ベータ・パヴォ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MukaySystem_Dec</Label>
+    <String>ムーケイの太陽系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MowlingsSystem_Name</Label>
+    <String>デルタ・クシフィオス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MowlingsSystem_Dec</Label>
+    <String>モーリングの太陽系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeTrandalsSystem_Name</Label>
+    <String>デルタ・グラディウス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeTrandalsSystem_Dec</Label>
+    <String>フリー・トランダルの 太陽系。 クラス11とクラス5の 惑星がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScryveSpace_Name</Label>
+    <String>スクライヴ星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScryveSpace_Dec</Label>
+    <String>スクライヴ帝国の 故郷として知られる、 火の試練の地。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeasuredSystem_Name</Label>
+    <String>デルタ・ドモス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeasuredSystem_Dec</Label>
+    <String>メジャードの母星。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhamyshtSytem_Name</Label>
+    <String>ベータ・イシカワA</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhamyshtSytem_Dec</Label>
+    <String>ファミシュトとして 知られる種族の、 腹を空かせた小さな故郷。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XrakiSystem_Name</Label>
+    <String>ウルカラカー・スクレチ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XrakiSystem_Dec</Label>
+    <String>完璧、 恐ろしい、 無。 このような小さな 銀河にあるべきではない。</String>
+  </StringTable>
+ 
+</StringTableList>

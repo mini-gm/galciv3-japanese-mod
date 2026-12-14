@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ColonizeEventText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Name</Label>
+    <String>ツリウム・ムーンの研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Dec</Label>
+    <String>はるか昔、 プリカーサーは 小さなツリウム鉱床を 捕らえ、 この惑星の軌道に 置きました。 このすぐに 使えるツリウム源を 利用すれば、 我々の造船所で 建造する艦船のHPを 強化できます。
+また、 科学者たちはほかに 何がわかるか、 これを研究したいと 考えています。 人工月を 作り出せる技術は、 むだにしてよいものではありません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Benevolent_Bonus_Name</Label>
+    <String>この研究は 間違いなく重要だ。 プリカーサーの技術を 研究するよう奨励しよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Neutral_Bonus_Name</Label>
+    <String>建造場所にかかわらず、 我々の艦船を 強化するためにこの技術を 使う方法を探させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +5% HP(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Merciless_Bonus_Name</Label>
+    <String>この月は明らかに、 この惑星を 守るのにうってつけの 兵器プラットフォームだ。 技術を調べ回るのは 後でいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoonEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 惑星の防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Name</Label>
+    <String>デュランティウム雲の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Dec</Label>
+    <String>かつて古代の プリカーサーの 種族がここに 住んでいたようです。 彼らは、 いまこの惑星を 周回している デュランティウムの 小惑星群を 残していきました。 これを使えば、 艦船のマスドライバーの 効率を高められます。
+ただし、 このすぐに 使えるデュランティウム 源をほかの目的に 使うこともできるかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Benevolent_Bonus_Name</Label>
+    <String>このデュランティウムを 使ってこの惑星の生産を 増やし、 民の負担を軽くしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +1 原料生産量(この コロニー)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Neutral_Bonus_Name</Label>
+    <String>余った デュランティウムで、 全艦船の装甲の効率を 高める方法を探すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +5% 装甲値(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Merciless_Bonus_Name</Label>
+    <String>デュランティウムはすでに、 より優れた マスドライバーの製造に 使っている。 大事なことに集中し 続けよう。 つまり、 敵を殺すことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloudEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +5% マスドライバー 攻撃(全艦船、 追加)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Name</Label>
+    <String>プリカーサー・アクセラレータの研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Dec</Label>
+    <String>巨大な プリカーサー・アクセラレータがこの惑星を周回しています。 この装置を利用して、 さらに 強力な推進システムを 作り出せました。 ここで 建造する艦船はすべて、 速度が大きく向上します。
+一部の科学者は、 このアクセラレータで エレリウムも精製できると 考えており、 実験をしたいと 望んでいます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Benevolent_Bonus_Name</Label>
+    <String>素晴らしい。 そのエレリウムを使って、 コロニーの 防衛フィールドを作ろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 惑星の防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Neutral_Bonus_Name</Label>
+    <String>このエレリウムを使えば、 シールドシステムの強度を 高められるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +5% シールド強度(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Merciless_Bonus_Name</Label>
+    <String>エレリウムはビーム兵器を 作るのにうってつけだろう? 迷うことはない。 もっと大きな爆発を 起こすことに力を 注ぐべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAcceleratorEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +5% ビーム攻撃(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Name</Label>
+    <String>プリカーサー・エレベーターの研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Dec</Label>
+    <String>この惑星に先に住んでいた プリカーサーは、 完全に 機能する宇宙 エレベーターを 残していきました。 これにより、 製造物を宇宙へ運ぶ能力が 大幅に高まり、 我々の造船所にとって 非常に役立つはずです。
+あいにく、 公共部門やほかのいくつかの団体から強い圧力がかかっています。 彼らはこのエレベーターを 自分たちのプロジェクトに 使いたがっているのです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Benevolent_Bonus_Name</Label>
+    <String>軍の通行を妨げない限り、 空いているときは 行楽地として 使ってかまわない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +5 士気、 +10% 観光収入(この コロニー)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Neutral_Bonus_Name</Label>
+    <String>エレベーターの使用時間の 一部を商業利用に 開放しよう。 収入が増えるなら何でも 役に立つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% コロニーの収入と 貿易ルート収入。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Merciless_Bonus_Name</Label>
+    <String>このエレベーターは、 軍事以外の目的に 浪費するにはあまりに 貴重だ。 暇な時間があるなら、 戦争に協力させればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevatorEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 軍事生産(全造船所)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Name</Label>
+    <String>プロメシオン精錬所の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Dec</Label>
+    <String>この惑星の両極の軌道を、 2つの 巨大なプリカーサーの 構造物が回っています。 どうやらプロメシオンの ガス惑星を、 居住可能な惑星に テラフォーミングするのに 使われたようです。 中に蓄えられた プロメシオンを使えば、 我々の造船所で 建造する艦船の航続距離を 伸ばせます。
+科学者たちは、 この巨大な機械でもっと 多くのことができると 考えており、 さらに研究する許可を 求めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Benevolent_Bonus_Name</Label>
+    <String>地表を テラフォーミングする 方法が 見つかるか調べさせよう。 使える土地が 増えるのはいつでも 歓迎だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 2タイルを即座に追加で テラフォーミング。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Neutral_Bonus_Name</Label>
+    <String>いま所有している土地の 価値を 高める[BR]方法がないか 調べてもらおう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +1 レベル(この 惑星のすべての施設)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Merciless_Bonus_Name</Label>
+    <String>文句を言う連中を 黙らせて、 仕事に就かせる方法を 考えろ。 我々には 征服すべき 銀河があるのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefineryEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +8 士気(コロニー)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Name</Label>
+    <String>プリカーサー衛星の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Dec</Label>
+    <String>この惑星にかつて 住んでいた プリカーサーは、 非常に強力な人工衛星の 大規模なアレイを軌道上に 残していきました。 これを利用して、 惑星と、 ここで建造される艦船の センサー範囲を 拡大することができました。
+研究者たちは衛星の一つを 捕獲して調査したいと 望んでおり、 アレイに悪影響はないと 請け合っています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Benevolent_Bonus_Name</Label>
+    <String>見事だ。 研究者たちには、 衛星を使って センサー範囲をさらに 広げることに 注力させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 全艦船とコロニーに +5 センサーパワー。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Neutral_Bonus_Name</Label>
+    <String>研究者たちに動力源の 秘密を突き止めさせ、 我々のシステムで 使えるようにしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +1 惑星の原料生産量。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Merciless_Bonus_Name</Label>
+    <String>またとない好機だ。 研究者たちには、 発見したものを 兵器システムの 命中率向上に必ず 役立てさせよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellitesEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 全艦船の全種類の兵器に +5% 命中率。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Name</Label>
+    <String>プリカーサー宝庫の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Dec</Label>
+    <String>この惑星は 巨大なプリカーサーの環に 囲まれています。 環には、 収入を生み出すのに 使える貴重な資産が 満ちています。
+さらに調査したところ、 この環はかつて古代の 兵器だったことが 判明しました。 研究者たちは、 その仕組みを 解明できるか 実験してみたいと 考えています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Benevolent_Bonus_Name</Label>
+    <String>このアーティファクトから 学べることは 数多くあるが、 破壊以外のことに 注目しよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 このコロニーに +10% 研究。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Neutral_Bonus_Name</Label>
+    <String>新たな兵器技術はいつでも 歓迎だが、 「金の卵を 産むガチョウ」を 壊す危険は冒したくない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 全艦船の全兵器に +5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Merciless_Bonus_Name</Label>
+    <String>代償がどうあれ、 あらゆる手段を使ってこの 秘密を突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasuryEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 全艦船の全兵器に +5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Name</Label>
+    <String>プリカーサー工場の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Dec</Label>
+    <String>集中的な研究により、 この惑星を周回する古代の プリカーサーの工場を 利用して、 製造の出力を 高められるようになりました。
+これを担った研究チームの 何人かが、 この素晴らしい新たな 資産の活用法を 提案しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Benevolent_Bonus_Name</Label>
+    <String>余剰の製造力を使って、 この惑星の市民の生活の 質を向上させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 このコロニーに +4 士気。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Neutral_Bonus_Name</Label>
+    <String>工場にはインフラの整備に 注力させよう。 そうすれば、 すべての施設の 建設コストが下がる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 このコロニーに +10% 社会生産。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Merciless_Bonus_Name</Label>
+    <String>この研究の成果を使えば、 製造力をより効率的に 地元の造船所へ 振り向けられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorldEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 造船所の建造。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Name</Label>
+    <String>プリカーサー・ラボ 惑星の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Dec</Label>
+    <String>この惑星の 軌道上にある古代の プリカーサー 研究基地群が、 この惑星の研究能力を 高めています。
+研究者たちは、 これらの新たな資産の 用途を特化させる方法を 探る許可を求めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Benevolent_Bonus_Name</Label>
+    <String>もちろんだ。 我々の惑星の生産性を 高める方法を 研究させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +3 生産、 +3 士気。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Neutral_Bonus_Name</Label>
+    <String>すべてを研究させろ! 長い目で見れば、 幅広いテクノロジーを 持つほうが得るものは 大きい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 このコロニーに +10% 研究。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Merciless_Bonus_Name</Label>
+    <String>研究者たちには、 兵器をより致命的かつ 効率的にする方法に 注力させよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorldEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 全兵器に +5% 射程。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Name</Label>
+    <String>プリカーサー監獄の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Dec</Label>
+    <String>大気を浄化したことで、 プリカーサーの監獄の インフラを利用し、 この惑星の製造の質を 高められるようになりました。
+しかし、 ほかにも 多くの...... 暗い性質の 発見があるようです。 これらの資産を 利用すべきでしょうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Benevolent_Bonus_Name</Label>
+    <String>この惑星の 暗い過去をかき回すのは 避けるべきだ。 コロニーの発展に 注力しよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 社会生産。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Neutral_Bonus_Name</Label>
+    <String>監獄のインフラは、 この新たな惑星の防備を 固めるのに使うのが 一番だろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 惑星の防衛、 +10% 惑星の抵抗力。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Merciless_Bonus_Name</Label>
+    <String>発見の 性質などどうでもいい! より不穏な装置を使って、 兵士を 容赦のない存在にしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrisonEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 文明全体に +5% 軍務。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Name</Label>
+    <String>プリカーサー実験場の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Dec</Label>
+    <String>この惑星を 周回する巨大な プリカーサーの 実験ステーションは、 この惑星の新技術の研究を 助ける素晴らしい 資源となっています。
+また、 もう少し手を加えれば 完了できそうな興味深い 実験もいくつか 見つかりました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Benevolent_Bonus_Name</Label>
+    <String>近隣の文明をこの 素晴らしい アーティファクトの研究に 招待しよう。 好意を 得る助けになるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 このコロニーに毎ターン +10 影響力。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Neutral_Bonus_Name</Label>
+    <String>これらの 実験にはできるだけ多く 取り組み続けるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 毎ターン +10 研究ポイント。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Merciless_Bonus_Name</Label>
+    <String>この惑星の生産性を 高める方法が 見つかるなら、 それを最優先にすべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorldEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 このコロニーに +8 生産ポイント。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Name</Label>
+    <String>プリカーサーの 隔離所の研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Dec</Label>
+    <String>この惑星の大気を 浄化したところ、 驚くほど生産性が高く、 資源も豊富であることが 分かりました。
+研究者たちは惑星を 周回するプリカーサーの 封じ込め装置を 調べており、 これを使えばこの惑星の ポテンシャルをさらに 高められると 考えています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Benevolent_Bonus_Name</Label>
+    <String>この惑星を 入植者にとってできる限り 快適にすることに 注力すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 この惑星に +10% 人口の成長。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Neutral_Bonus_Name</Label>
+    <String>これらの技術を使って、 この惑星の食料生産能力を 高めるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 この惑星に +6 人口上限。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Merciless_Bonus_Name</Label>
+    <String>使える土地を 増やせないか 試してみよう。 人はあとからいくらでも 増やせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantineEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 この惑星に +2 惑星クラス。</String>
+  </StringTable>
+ 
+</StringTableList>

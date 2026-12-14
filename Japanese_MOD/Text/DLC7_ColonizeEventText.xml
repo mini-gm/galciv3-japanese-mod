@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ColonizeEventText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Name</Label>
+    <String>ハイパーゲート・コア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Dec</Label>
+    <String>古代異星都市の遺跡の 地下で、 高度なハイパーゲート 発生装置を発見しました。 非常に 高速なハイパードライブの 核として 使うこともできますし、 さらに研究してその秘密を 解き明かすこともできます。 ただ残念ながら、 分析を試みれば アーティファクト自体が 使えなくなる可能性が 高いでしょう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Benevolent_Bonus_Name</Label>
+    <String>艦隊全体を強化するほうが 明らかに優れた選択だ。 アーティファクトを 分解して研究し、 その秘密を解き明かせ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 全艦船の移動力+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Neutral_Bonus_Name</Label>
+    <String>破壊しない範囲で、 できる限り研究しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 +5% 移動力(全艦船)、 ハイパーゲート・コア 部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Merciless_Bonus_Name</Label>
+    <String>今すぐドライブに 改造して、 最大の軍艦に詰め込め。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateCoreEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より高速な ハイパーゲート・コア 部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Name</Label>
+    <String>亜空間スプリンター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Dec</Label>
+    <String>古代の宇宙船を 発見しましたが、 中には...... 奇妙なものがありました。 結晶質の球体で、 どういうわけか亜空間の 構造に生じた裂け目を 内包しています。 特定のエネルギー場を 当てれば、 艦隊全体を 包み込んでさまざまな 恩恵をもたらす亜空間 エンベロープを 発生させられるかもしれません。 どの効果を 引き出しましょうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Benevolent_Bonus_Name</Label>
+    <String>エンベロープを調整して、 艦船を守り、 速度を上げろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 妨害能力付きの 亜空間スプリンター。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Neutral_Bonus_Name</Label>
+    <String>エンベロープを調整して、 艦隊の速度を最大限に 高めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 より高速な亜空間 スプリンター部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Merciless_Bonus_Name</Label>
+    <String>エンベロープを調整して、 ビームの威力と艦隊の 速度を高めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 ビーム兵器の強化付きの 亜空間スプリンター。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Name</Label>
+    <String>亜空間レゾネーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Dec</Label>
+    <String>軌道上で放棄された センサープラットフォームを発見しました。 中には 奇妙な センサーアレイがあります。 密閉されたユニットで、 開ければ 使えなくなるのはほぼ 確実です。 ですが、 惑星や艦船に 配備することには何の 支障もありません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Benevolent_Bonus_Name</Label>
+    <String>市民を守るため、 惑星に配備すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 亜空間レゾネーター施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Neutral_Bonus_Name</Label>
+    <String>強力なセンサーを艦船に 搭載すれば、 さまざまな面で役に 立つだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 亜空間レゾネーター部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Merciless_Bonus_Name</Label>
+    <String>強力なセンサーを艦船に 搭載すれば、 誰を殺すべきかがずっと 早く分かる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 亜空間レゾネーター部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Name</Label>
+    <String>古代の プロメシオン浄化装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Dec</Label>
+    <String>放棄された 小惑星採掘施設を発見し、 中に奇妙な 生命維持装置がありました。 非常に効果的ですが、 艦船に搭載すると放射線を 発し、 クルーががんを 発症する危険が確実に 高まります。 解体してその秘密を学び、 内部のプロメシオン原料を 回収したほうがよいかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Benevolent_Bonus_Name</Label>
+    <String>解体して、 仕組みを 解明できるか調べろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 +5 プロメシオン、 全艦船の航続距離+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Neutral_Bonus_Name</Label>
+    <String>クルーを守れるだけの 遮蔽を施して、 艦船に搭載しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 プロメシオン 浄化装置部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Merciless_Bonus_Name</Label>
+    <String>艦船に搭載しろ。 クルーならいくらでも 補充できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionCleanserEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より強力なプロメシオン 浄化装置部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Name</Label>
+    <String>原子結合器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Dec</Label>
+    <String>洞窟を探検中に、 何百万年もそこにあったと 思われる アーティファクトを 発見しました。 物質を原子レベルで 再構成し、 はるかに 強靭にする 能力があるようです。 艦船の装甲への応用は 明らかですが、 この技術を応用して マスドライバーの効果を 高めることもできるかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Benevolent_Bonus_Name</Label>
+    <String>重要な艦船の一隻に 搭載して、 クルーを守らせよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 より強力な 原子結合器部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Neutral_Bonus_Name</Label>
+    <String>壊さずに 学べるだけのことを 学んだら、 艦船の一隻に搭載しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 原子結合器部品、 +5% キネティック 攻撃(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Merciless_Bonus_Name</Label>
+    <String>頑丈な艦が一隻あるのも 悪くない。 だが、 より致命的な 弾丸のほうがいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 +15% キネティック 攻撃(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Name</Label>
+    <String>プラズマ・アーチ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Dec</Label>
+    <String>トレーダーの一人が、 新型のビーム兵器を 積んでいるらしい廃船を 偶然見つけました。 軍事への応用は 明らかですが、 惑星全体に電力を 供給できるよう改造できる 独特の動力源も 備えています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Benevolent_Bonus_Name</Label>
+    <String>惑星の 一つにもたらす恩恵は、 殺しの手段がまた 一つ増えることよりはるかに大きい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 プラズマ炉施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Neutral_Bonus_Name</Label>
+    <String>分解せずに動力源を 研究しろ。 だが、 兵器としての可能性も 無視はできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 プラズマアーク部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Merciless_Bonus_Name</Label>
+    <String>冗談だろう? すぐにこいつを艦船に 載せろ。 いや、 それより速くだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より強力なプラズマアーク 部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Name</Label>
+    <String>プリカーサーの エネルギー兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Dec</Label>
+    <String>採掘者たちが、 どういうわけか近くの 小惑星に 閉じ込められていた古代の 船を偶然見つけました。
+その船には 奇妙な兵器があります。 標準的なビーム兵器とほぼ 同じように 機能するようですが、 調整次第でさまざまな 種類のダメージを 与えられるようです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Benevolent_Bonus_Name</Label>
+    <String>そのままにしておけ。 元の状態でも、 市民をよりよく守るのに 使える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 キネティックとミサイルの ダメージも 与えるプリカーサーの エネルギー兵器部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Neutral_Bonus_Name</Label>
+    <String>改造して、 ダメージの種類を少し 均等にしてみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 すべての種類のダメージを 均等に 与えるプリカーサーの エネルギー兵器部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Merciless_Bonus_Name</Label>
+    <String>最も得意なことに 特化させたほうが、 より致命的になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 非常に高いビームの ダメージを 与えるプリカーサーの エネルギー兵器。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Name</Label>
+    <String>フォースバブル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Dec</Label>
+    <String>プリカーサーの艦船の 残骸を発見しました。 ひどく損傷していますが、 何らかの 高度な シールドシステムがまだ 作動しています。 無傷で回収できると 思われますが、 分解すれば全艦船の シールド強度を 高める方法が 分かるかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Benevolent_Bonus_Name</Label>
+    <String>無傷のまま保ちつつ、 艦隊全体を守れるように フィールドを調整しよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 艦隊の全艦船にシールドを 与えるフォースバブル 部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Neutral_Bonus_Name</Label>
+    <String>システムを分解して 研究しろ。 このアーティファクトは、 シールド技術の向上に 使うほうがはるかに 有益だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 +15% シールド強度(全艦船)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Merciless_Bonus_Name</Label>
+    <String>その力をすべて一隻の 艦船に集中させたら、 どれほど効果があるか 見てみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 単艦用の 強力なフォースバブル 部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Name</Label>
+    <String>古代の防衛システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Dec</Label>
+    <String>このコロニーの 地殻深くで、 自己生成型の ミサイルシステムを備えた 防衛装置が 埋もれているのを 発見しました。 惑星の防衛システムとして 使えるよう改造できると 思われます。 ですが、 分解してその秘密を学び、 ほかに活用するのも 魅力的です。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Benevolent_Bonus_Name</Label>
+    <String>本来の目的どおりに使い、 惑星の一つを守らせよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 古代の 防衛システム-B施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Neutral_Bonus_Name</Label>
+    <String>一部を解体して研究し、 残りは無傷のまま艦船に 載るサイズにしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 全コロニーの 惑星抵抗力+5%、 古代防衛システム部品。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Merciless_Bonus_Name</Label>
+    <String>艦船に詰め込もう。 それがあれば、 いつでもさらに惑星を 征服できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より強力な古代防衛 システムの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Name</Label>
+    <String>反物質兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Dec</Label>
+    <String>深層コア採掘の作業で、 強力なアーティファクトが 見つかりました。 どういうわけか自ら 反物質燃料を 生み出すミサイル 兵器です。 既存の弾頭で 使えるよう改造できると 考えていますが、 分解して反物質システムを 取り出し、 民間で 使うこともできるかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Benevolent_Bonus_Name</Label>
+    <String>戦争の兵器はもう十分だ。 反物質生成装置は、 もっと実用的な目的に 使える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 +5 反物質、 全コロニーで +5% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Neutral_Bonus_Name</Label>
+    <String>反物質を得るもっと 実用的な方法はある。 このような兵器を 無駄にすべきではない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 反物質兵器の部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Merciless_Bonus_Name</Label>
+    <String>兵器が一つあっても 仕方ない。 たくさん必要だ。 こいつを分解して、 その技術で全ミサイルを 強化しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponCEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 +5 反物質、 全艦船の ミサイル攻撃+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Name</Label>
+    <String>防衛ドローンポッド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Dec</Label>
+    <String>この惑星の南極の 地下にある洞窟で、 奇妙な装置を 見つけました。 何千もの小さなドローンが 入っているようです。 かつては 防衛システムとして 使われていたと 思われますが、 展開の際の構成がいくつも 考えられます。 もちろん、 分解して秘密を 解き明かすこともできます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Benevolent_Bonus_Name</Label>
+    <String>ポイントディフェンス・システムにぴったりだな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 強力な ポイントディフェンス・ドローンポッドの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Neutral_Bonus_Name</Label>
+    <String>多様な防御ができる構成を 探してみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 全種類の防御に対応した 防衛ドローンポッド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Merciless_Bonus_Name</Label>
+    <String>こんな小物はばらして、 どういう仕組みで 動いているのか 調べたほうがいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 全艦船の ミサイル攻撃+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Name</Label>
+    <String>古代シンギュラリティ・キャノン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Dec</Label>
+    <String>高い山頂に埋もれていた 強力な砲を見つけました。 おそらく惑星の防衛に 使われていたものです。 あるいは、 とてつもなく大きな鳥を 撃つためのものかもしれません。 我々が 作れるどんなものよりはるかに強力で、 あまりに巨大なため、 我々の最大級の 艦船でなければ 搭載できません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Benevolent_Bonus_Name</Label>
+    <String>足の遅い艦船にしか 載せられないとしても、 コロニーを守るには 十分だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 強力な古代 シンギュラリティ・キャノンの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Neutral_Bonus_Name</Label>
+    <String>多少効果が落ちても、 質量を少し削ってみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 質量を減らした 古代シンギュラリティ・キャノンの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Merciless_Bonus_Name</Label>
+    <String>どのみち大型艦を 造るほうが楽しい。 この化け物を載せられる、 大きくて 凶悪な艦船もきっと 見つかる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 強力な古代 シンギュラリティ・キャノンの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Name</Label>
+    <String>古代キネティック・オーグメンター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Dec</Label>
+    <String>近くのガス惑星の環に、 奇妙なアーティファクトが 浮かんでいるのを 見つけました。 動力を入れると、 範囲内に 入ったあらゆる物体を 加速させるようです。 これ単体でも 強力な 兵器になりえますが、 調整すれば艦隊全体の 攻撃力に影響を 与えられる 可能性もあります。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Benevolent_Bonus_Name</Label>
+    <String>味方の艦隊を 支援するほうが明らかに 優れている。 そのように働くよう装置を 改造しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 艦隊全体のキネティックを 大きく強化する古代 キネティック・オーグメンター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Neutral_Bonus_Name</Label>
+    <String>間を取れないか? 兵器としての機能を 完全には失わずに、 どんな艦隊支援効果が 得られるか見てみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 艦隊全体のキネティックを 少し強化する古代 キネティック・オーグメンター兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Merciless_Bonus_Name</Label>
+    <String>これは兵器だ。 台なしにするな。 できるかぎり大きな ダメージを引き出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 強力な古代キネティック 兵器の部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Name</Label>
+    <String>アトミック・ポラライザー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Dec</Label>
+    <String>近くの小惑星帯の中心で、 プリカーサーの残骸を 見つけました。 艦船は 使い物になりませんが、 装甲の強度を 大きく高めるらしい装置が 積まれていました。 我々の艦船に取り付ければ 明らかに役立ちますが、 科学者たちに 研究させれば、 さらに 役立つかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Benevolent_Bonus_Name</Label>
+    <String>全艦船を守る機会を 逃すわけにはいかない。 分解して秘密を 解き明かせ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 全艦船の装甲値+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Neutral_Bonus_Name</Label>
+    <String>少し研究しろ。 ただし、 艦船の部品としての価値を 完全に損なうな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 アトミック・ポラライザーの部品</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Merciless_Bonus_Name</Label>
+    <String>触るな、 いじるな。 ただちに 使えるよう準備しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より強力な アトミック・ポラライザー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Name</Label>
+    <String>プリカーサー・バイオレプリケーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Dec</Label>
+    <String>この惑星の海底で、 プリカーサーが 残したとみられる アーティファクトを 見つけました。 操作する生命体に完璧に 合った食料を 生み出せるようです。 驚くべき贈り物です。 あとは、 どう使うのが最善かを 決めるだけです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Benevolent_Bonus_Name</Label>
+    <String>何を迷うことがある? 食料は民に与えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 施設「プリカーサー・バイオレプリケーター」、 全コロニーで +5% 食料</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Neutral_Bonus_Name</Label>
+    <String>食料の供給を分けよう。 半分は入植者に、 半分はこの贈り物を利益に 変えられるトレーダーに 回せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 施設「プリカーサー・バイオレプリケーター-P」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Merciless_Bonus_Name</Label>
+    <String>民には、 兵士が食べた残りを 与えればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 プリカーサー・バイオレプリケーター施設、 兵士能力+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Name</Label>
+    <String>エレメンタル・エクストラクター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Dec</Label>
+    <String>偵察隊の1隻が、 外縁の星系で謎の アーティファクトを 見つけました。 貴金属をすばやく探し 当てて 抽出できる 採掘道具のようです。 使うには大量の動力が 必要ですが、 惑星施設として 設置することは 十分可能です。 あるいは、 分解して秘密の一部を 解き明かすこともできます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Benevolent_Bonus_Name</Label>
+    <String>分解しろ。 一つの惑星だけでなく、 全採掘作業を 強化する方法を 学ぶ必要がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 全採掘基地の資源+5%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Neutral_Bonus_Name</Label>
+    <String>設置したまま研究しろ。 いじることで効率が 落ちても、 これで利益を 最大化できるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 +5% コロニーの 財産をもたらす 施設「エレメンタル・エクストラクター」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Merciless_Bonus_Name</Label>
+    <String>起動しろ。 これがあれば、 コロニーの 一つからクレジットを 最後の1枚まで 搾り取れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 より強力な 施設「エレメンタル・エクストラクター」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Name</Label>
+    <String>プリカーサー・ファブリケーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Dec</Label>
+    <String>我々の恒星系の一つで、 内側に近づいていた彗星が 最近崩壊し、 中から奇妙な プリカーサーの装置が 現れました。 ほとんど何でも 製造できる 製作装置のようです。 驚くべき贈り物で、 これを活用してこの惑星を 強化する 方法がいくつもあります。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Benevolent_Bonus_Name</Label>
+    <String>製造を改善し、 労働者の暮らしを少し 楽にするために使え。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 製造を 強化する 施設「プリカーサー・ファブリケーター」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Neutral_Bonus_Name</Label>
+    <String>生産を改善すれば、 労働者の一部を他の仕事に 回せる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 生産も 強化する 施設「プリカーサー・ファブリケーター」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Merciless_Bonus_Name</Label>
+    <String>いや、 使い道は一つしかない。 艦船の建造に使え。 大きいのをな。 いますぐだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 造船所の建造を 強化する プリカーサー・ファブリケーター施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Name</Label>
+    <String>プリカーサー研究ノード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Dec</Label>
+    <String>限定的な人工知能の コードを含む、 珍しいアーティファクトを 見つけました。 分析によると完全に 無害で、 所有者の研究活動を 受動的に 後押しするよう 設計されたもののようです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Benevolent_Bonus_Name</Label>
+    <String>銀河の謎について 思索させよう。 何を考え出すか 見てみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Benevolent_Bonus_Dec</Label>
+    <String>+25 慈悲、 プリカーサー研究ノード、 研究ポイント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Neutral_Bonus_Name</Label>
+    <String>専用の施設を建てて、 利用したい民間の 研究者から料金を取れ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Neutral_Bonus_Dec</Label>
+    <String>+25 実用主義、 財産も 強化する 施設「プリカーサー研究 ノード」</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Merciless_Bonus_Name</Label>
+    <String>主要な研究惑星の一つに 設置して、 新たな殺しの方法を 見つける研究を 加速させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeEvent_Merciless_Bonus_Dec</Label>
+    <String>+25 悪意、 強力な施設「プリカーサー 研究ノード」</String>
+  </StringTable>
+ 
+</StringTableList>

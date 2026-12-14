@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ArtifactPowerText.xml -->
+ 
+  <StringTable>
+    <Label>ResearchCharge_Name</Label>
+    <String>プリカーサー・アーカイブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchCharge_Dec</Label>
+    <String>ほぼ無限の知識を収めた 記録庫。 起動すれば、 現在の研究を即座に 完了できる。
+[COLOR=UIDefaultHighlight]現在の研究を完了[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialConstruction_Name</Label>
+    <String>ナノファブリケーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SocialConstruction_Dec</Label>
+    <String>必要なものなら何でも 生み出せる。 起動すれば、 選択した惑星の 社会プロジェクトを即座に 進められる。
+[COLOR=UIDefaultHighlight]+100 惑星の生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryConstruction_Name</Label>
+    <String>モチベーション・ヘリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryConstruction_Dec</Label>
+    <String>かつて存在した奴隷商人の 古代種族の遺物。 起動すると 勤労意欲をかき立て、 選択した造船所の生産を 高める。
+[COLOR=UIDefaultHighlight]+500 造船所の生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetInfluence_Name</Label>
+    <String>エコーイング・ハートストーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetInfluence_Dec</Label>
+    <String>創造の中心から生まれた 欠片。 起動すると、 選択した惑星の影響力が 大きく高まる。
+[COLOR=UIDefaultHighlight]+1,000 影響力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetClass_Name</Label>
+    <String>キメラ・バイオマス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetClass_Dec</Label>
+    <String>このアーティファクトは 原始有機物を豊富に 含む物質を生み出す。 この物質を使えば、 どんな惑星でもクラスを 向上させられる。
+[COLOR=UIDefaultHighlight]1タイルを テラフォーム[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMoves_Name</Label>
+    <String>無限アストロコンパス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMoves_Dec</Label>
+    <String>艦船の航法システムと 連結することで、 このアーティファクトは 選択した艦隊の移動力を 恒久的に向上させる。
+[COLOR=UIDefaultHighlight]+1 移動力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttack_Name</Label>
+    <String>アルノール・エンバース</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttack_Dec</Label>
+    <String>この壊れたアルノールの 兵器からは動力源を 回収でき、 選択した艦隊の攻撃力を 向上させる。
+[COLOR=UIDefaultHighlight]+3 攻撃[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefense_Name</Label>
+    <String>マトリョーシカ・フォージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefense_Dec</Label>
+    <String>物質を次元をまたいで 折り重ねることで、 物理法則が許す以上に 強固な装甲板が生まれ、 選択した艦隊の防御力が 高まる。
+[COLOR=UIDefaultHighlight] +21 防御[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetHitpoints_Name</Label>
+    <String>アルノール・ヘイロー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetHitpoints_Dec</Label>
+    <String>このアルノールの象徴を 起動すると、 その永続性の一端が 選択した艦隊に宿り、 HPが増加する。
+[COLOR=UIDefaultHighlight]+25% HP[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Wormhole_Name</Label>
+    <String>ワームホール・ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Wormhole_Dec</Label>
+    <String>かつて銀河の中継装置の 一部だったもので、 今は休眠している。 起動すると選択した 艦隊をどこかへ 送り込むが、 行き先は制御できない。
+[COLOR=UIDefaultHighlight]艦隊をランダムに テレポート[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FOWReveal_Name</Label>
+    <String>次元鏡</String>
+  </StringTable>
+  <StringTable>
+    <Label>FOWReveal_Dec</Label>
+    <String>このプリカーサーの アーティファクトは、 理由は不明だがここに 残されていた。 これを使えば、 指定した宙域を詳細に 観測できる。
+[COLOR=UIDefaultHighlight]マップの一部を表示[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDamage_Name</Label>
+    <String>ベータトロン・コライダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDamage_Dec</Label>
+    <String>空間をゆがめるビームを 放ち、 敵艦隊全体に 大きなダメージを 与えられる。
+[COLOR=UIDefaultHighlight]25% ダメージ[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpawnOverlord_Name</Label>
+    <String>ナノマシン・トランスミッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpawnOverlord_Dec</Label>
+    <String>銀河のどこへでも ナノマシンの流れを 送り込み、 即座に戦闘艦を 建造できる。
+[COLOR=UIDefaultHighlight]オーバーロード艦を スポーン[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonster_Name</Label>
+    <String>プレアンブラル・ビーコン</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonster_Dec</Label>
+    <String>このビーコンは 遠い宇宙から呼び寄せる。 ただし注意が必要だ。 怪獣を 制御できるわけではない。
+[COLOR=UIDefaultHighlight]宇宙怪獣をスポーン[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulation_Name</Label>
+    <String>ベルナル・スフィア</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulation_Dec</Label>
+    <String>この自立型の 居住施設はどの惑星にも 設置でき、 住民に快適な住まいを 提供する。
+[COLOR=UIDefaultHighlight]+1 人口容量[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApproval_Name</Label>
+    <String>共感エンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApproval_Dec</Label>
+    <String>この装置は、 我々のすべての惑星に心を 落ち着かせる波動を 送ることができる。 ただし、 その影響は 一時的なものだ。
+[COLOR=UIDefaultHighlight]10ターンの間 +10 支持率[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistance_Name</Label>
+    <String>予知センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistance_Dec</Label>
+    <String>この量子センサーは、 脅威の存在を示す兆候が 何一つ現れないうちから、 その脅威を警告する。
+[COLOR=UIDefaultHighlight]+10% 抵抗力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorld_Name</Label>
+    <String>惑星の窯</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorld_Dec</Label>
+    <String>このアーティファクトには 一つの生態系が丸ごと 収められている。 死の惑星に設置すれば、 惑星全体がよみがえる。
+[COLOR=UIDefaultHighlight]死の惑星をクラス5の 惑星に変える[/COLOR]</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

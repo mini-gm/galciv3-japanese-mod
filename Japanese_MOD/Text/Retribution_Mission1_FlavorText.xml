@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>セイランの予言は真実だと 証明された。 放置すれば、 人類は確かに銀河の破滅を 引き起こす。 しかし、 古のドレッドロード、 ゾランの出現が、 終末を 食い止めるかすかな 希望をもたらした。
+
+我々は 古代世界 エレメンタル(現在の アルタリア)へ向かい、 テレナンスの最後の欠片を 手に入れなければならない。 不運にも、 それは 敵陣のはるか奥にあり、 ヨルによって厳重に 要塞化されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>小規模ながら紛れもなく 勇敢なテラン任務部隊は、 復讐に燃えるコラスに 圧倒された。 彼らはまもなく イーヴェンIIIの古代の 秘密を暴き、 それを自らの邪悪な目的に 利用するだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 太陽系を確保する間に、 セイランの 大使からもたらされた 気がかりな情報を 調査してほしい。
+
+彼らは、 我々のドレンジンとの 戦争が銀河の 破滅をもたらすと 主張している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは気がかりですね。 どうしてそんなことが 分かるのでしょう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは、 証拠が イーヴェンIIIという プリカーサーの監獄惑星で 見つかると主張している。
+
+さらに、 我々の30年後の 未来から来たとも 主張している。 控えめに言っても、 私は懐疑的だ。
+
+とにかく、 そのイーヴェンIIIを 調査して、 彼らの話に 真実があるかどうか 確かめてほしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その宙域で抵抗は 予想されますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イーヴェン 宙域にはいくつかの未知の 種族が 潜伏している 兆候があるが、 君の邪魔にはならないと 考えている。
+
+もし邪魔をしてきたら、 どう対処するのが最善かは 君の判断に任せる。
+
+だが、 焦点を見失うな。 我々の最終目標は、 イーヴェンIIIに 何があるかを突き止め、 できる限りのことを 学ぶことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 イーヴェンIIIを 確保し、 できれば新たな敵を 作らずに済ませます。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イーヴェンIIIはまもなくあなたのものです。 必要なことは 何でもします。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 邪魔をする者がいれば 後悔させてやります。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>とにかく確実にやり 遂げろ。 私がドレンジンを片付けた 後で、 我々の 敵になりたがる 者などいないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい、 大佐。 完了したら知らせてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_Orders3Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その意気だ、 大佐。 とにかく確実にやり 遂げろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_SignalDetected_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 近くの惑星で生命の兆候を 探知しています。 見覚えのある信号です。 ドラスかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_SignalDetected_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らはドレンジンに 滅ぼされたと聞いていた。 調査すべきだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご挨拶申し上げます、 人類よ。 あなた方が ドレッドロードの到来を 生き延びたのは 喜ばしいことですが、 私達の新しい住処に 出くわさないでいてくれた 方がよかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の情報源では、 あなた方の種族は戦争で 失われたとされていた。 それが誤りだったと知って 嬉しく思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はわざわざその噂が 広まるようにしてきたのです。 損失から立ち直るには 何世代もかかるでしょう。 この銀河の静かな片隅で、 平和のうちにそれができることを願っていたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>理解できます。 我々は緊急の 任務でここにいますが、 復興のお手伝いができることがあれば知らせてください。
+[COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>他人に戦いを 任せたくなるのはいつものことだな。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お申し出には感謝します。 ですが、 私達が 望むのはただ 放っておいてもらうことだけです。
+
+とはいえ、 あなた方が早くこの 宙域から出て 行ってくれるなら、 お手伝いできることがあるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どんな助けでも歓迎する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達は人類が陸に 這い上がる前から、 自分たちの戦争を 戦ってきました。
+ 
+とはいえ、 あなた方が早くこの 宙域から出て 行ってくれるなら、 お手伝いできることがあるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverNewDrath2Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>聞こう......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イーヴェンIIIからの 信号を調査しに 来たのでしょう?
+
+
+私達はしばらく前からあの プリカーサーの惑星を 監視しています。 ですが、 私達以外の種族も、 中には高潔とは 言えない意図を 持つ者たちも、 あの惑星に 注目していることを 知っておくべきです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どういう意味だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達の宿敵コラスも、 ドレッドロード戦争を 生き延びていたのです。 不運にも、 彼らはイーヴェンIIIの 近くの惑星に 植民しています。 彼らは、 ドレンジン帝国の指導権を 取り戻せる遺物を イーヴェンIIIで 探していると私達は 考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構なことだ。 昔なじみがみんなこの 宙域に隠れていたらしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まったくです。 私達も彼らが 近くにいるのは 不愉快です。
+
+イーヴェンIIIを手に 入れたいなら、 彼らを 追い出す必要があります。
+
+この宙域からその脅威を 取り除いてくれるなら、 喜んで私達の手持ちの 資源をお分けしましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コラスは我々の 友ではない。 喜んで力を貸そう。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の目標は イーヴェンIIIを手に 入れることだ。 それが宙域からコラスを 一掃することを 意味するなら、 なお結構だ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コラスが 邪魔をするなら 死んでもらう。 君たちの資源が欲しければ 君たちも殺している。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 進捗を 見守らせてもらいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 進捗を 見守らせてもらいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathHelp3Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達を滅ぼすのは 思ったより難しいと 気づくかもしれませんよ。 ご心配なく、 邪魔はしません。 ですが進捗は 見守らせてもらいます。 あまり早く 死なないように。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見えているぞ、 肉塊ども。
+
+来るのが遅すぎたな。 我が軍はすでに イーヴェンIIIに 上陸した。 調査チームが展開し、 すでに 惑星をくまなく 探している。 まもなく遺物は 我々のものになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 コラスか。 ドレンジンがまともな 仕事をしてお前たちを 根絶してくれていたら、 なんて 期待しすぎだったか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らは試みたが、 コラスは常に帝国の 心臓だった。 我々は劣った者どもの 餌食になるには 知りすぎていたのだ。
+
+イーヴェンIIIで 発見する驚異で、 あの成り上がりの コナをすぐに身の程に 戻してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が片付けた後で ドレンギに 何か残っていたら 幸運だな。 もっとも、 お前たちがそれを 確かめるまで 生きているとは思えんが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最後の警告だ、 肉塊め。 これ以上目障りになって 即座に排除が 必要になる前に、 この宙域から部隊を 引き上げ、 D.L. ブラッドリーのもとへ 帰れ。
+
+イーヴェンIIIは 我々のものだ。 この宙域の残りもな。 ブラッドリーとコナ閣下に 伝えるがいい。 次はお前たちの番だとな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お返しに言ってやろう。 これが最後の警告だ。 我々はイーヴェンIIIを 取りに行く。 我々が着いた 時にはそこにいるな。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンが 弱すぎてできなかった 根絶を、 仕上げるのが楽しみだ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのちっぽけな 艦隊をずいぶん 買いかぶっているな。 お前の骨で歯をほじるのが 楽しみだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYivenKorath3Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのちっぽけな 艦隊をずいぶん 買いかぶっているな。 お前の骨で歯をほじるのが 楽しみだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathBase_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コラスとの会話を 傍受していました。 どうやら共通の 敵がいるようですね。
+
+私達は再建のための資材を 備蓄してきましたが、 私達よりあなた方の方が 役立てられると思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathBase_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 物資に感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>補給船をそちらへ 送ります。 私達の資材を 賢く使ってください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>無駄にはしない。 ありがとう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コラスとの 戦いへのご協力に 引き続き感謝しています。 もう1隻、 補給船を用意できました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 継続的な支援に感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>物資が不足し始めており、 民もこれ以上は 長く我慢しないでしょう。 それでも、 あなた方の 戦いのためにもう1隻補給船を用意しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 賢く使わせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これ以上経済を 逼迫させるわけにはいきませんが、 最後の補給船を 1隻用意することを民に 納得させました。 今となっては、 幸運を 祈ることしかできません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DrathWorkerShipAward4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちの犠牲に感謝する。 無駄にはしない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コラス領への 継続的な進攻に、 私の民は感銘を 受けています。 物資は不足し 始めていますが、 分け合える資源の備蓄が 少しあります。 戦争遂行のために他に 必要なものはありますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦隊の増強と宇宙基地の 強化のために デュランティウムが 必要だ。 [COLOR=PragmaticGold](+50 デュランティウム)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>兵器を強化したいので、 割ける反物質があれば 助かる。 [COLOR=PragmaticGold](+50 反物質)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyard_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>必要な大量のツリウムが 見つからず困っている。 [COLOR=PragmaticGold](+50 ツリウム)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで私達の 備蓄はほとんどなくなりますが、 うまく使ってくれることを 願います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで私達の 備蓄はほとんどなくなりますが、 うまく使ってくれることを 願います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_UncoverKorathShipyardResourceAward3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これで私達の 備蓄はほとんどなくなりますが、 うまく使ってくれることを 願います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyDrath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランの 言うとおりでした。 人類は信用できません。 あなた方は銀河の 終わりをもたらすでしょう。 せめてもの慰めは、 私達がそれを 見届ける 必要がないことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureKorathHome_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>軟弱な種族にしては、 なかなか 牙があるようだな。 だがイーヴェンIIIは 渡さん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureKorathHome_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>好きなだけ吠えるがいい。 少なくともドレンジンは 手応えがあった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyKorath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を倒したと 思っているだろうが、 コラスはドレンジン帝国の 心臓だ。 我々は再び立ち上がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_DestroyKorath_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゴキブリらしく影の 中にいるべきだったな。 そうしないなら、 喜んでまた 叩き潰してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 イーヴェンIIIを 制圧しました。
+
+遺物の外側の環を突破した 瞬間、 地表で 大規模なエネルギーの 急上昇を探知しました。
+
+何かが地下で 目覚めつつあります! 通信が 圧倒されて......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その信号を封鎖しろ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご挨拶申し上げる。 我はゾラン、 最後の ドレッドロードである。 最後の警告を伝えるため、 この牢獄で何千年も 待っていた。
+
+お前たちの指導者は、 ポケット宇宙から恐るべき 道具を持ち帰った。 それは 恐るべき目的にしか 使えない。 災厄の力はあまりに 強大で、 あまりに堕落をもたらし、 あまりに邪悪だ。 それによって彼は銀河を 滅ぼすだろう。 以前にもそうしたように。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>以前にも? どうしてそんなことが?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼はこの銀河の 破滅から逃れ、 また別の宇宙へと 逃げ込み、 再び循環を始めるだろう。
+
+それを許してはならない。 エレメンタルの惑星へ 行け。 そこで、 これが再び起こるのを 防ぐのに必要なもの ーーテレナンスの最後の 欠片ーーを 見つけるだろう。 それを手にして初めて、 災厄は無力化され、 循環は断ち切られる。 だが、 それを使うのはD.L. ブラッドリー次第だ。
+
+これが彼と我々にとって 唯一の贖罪の希望なのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>エレメンタル? そんな惑星は知らない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission1_CaptureYiven3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちはそれを アルタリアとして 知っている。
+
+さあ行け。 この務めを果たし、 我はついに完結し、 忘却へと解き放たれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

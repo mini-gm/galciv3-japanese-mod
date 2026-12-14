@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Renaissance_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Renaissance_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>さまざまな種族の 研究者から成る コンソーシアムが、 研究の効率を大幅に 高める新技術を 考案しました。 しかし、 彼らが求める価格は非常に 高額です。 我々がすぐに 買い取る気がないなら、 求める者には誰にでも リースすると 言っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Renaissance_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>知識の共有を 奨励すべきだ。 近隣諸国と共に、 彼らにも新技術を リースさせよう。
+[COLOR=BenevolentBlue](慈悲+50、 全種族の 基本研究+10%、-500クレジット)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Renaissance_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>適切な見返りを 用意すれば、 リース契約を我々に 有利なものにできるはずだ。
+[COLOR=PragmaticGold](実用主義+50、 全種族の 基本研究+5%、-1000クレジット、 +500技術ポイント)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Renaissance_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ゆすられるのは気に 入らない。 奴らを追い詰めて、 その研究を 我々のものにしろ。
+[COLOR=WarRed](+50 悪意、 +1000 技術ポイント)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

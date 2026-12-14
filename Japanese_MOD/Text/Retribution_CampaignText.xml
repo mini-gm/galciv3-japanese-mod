@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Retribution_Name</Label>
+    <String>報復</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_Name</Label>
+    <String>迫る終末</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_Dec</Label>
+    <String>セイランの大使が、 人類がまもなく銀河の 破滅を 引き起こすという予言を 明かした。 この情報を懸念した D.L. ブラッドリーは、 失われたプリカーサーの 監獄惑星を調査し、 迫り来る終末の証拠を 見つけるため、 小規模な艦隊を派遣した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_ShortDec</Label>
+    <String>セイランの大使が、 人類がまもなく銀河の 破滅を 引き起こすという予言を 明かした。 この情報を懸念した D.L. ブラッドリーは、 失われたプリカーサーの 監獄惑星を調査し、 迫り来る終末の証拠を 見つけるため、 小規模な艦隊を派遣した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Drath_Name</Label>
+    <String>ドラス・レギオン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission1_EXP4_M1_Korath_Name</Label>
+    <String>コラス・クラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_CaptureYiven_Message</Label>
+    <String>イーヴェンIIIを 調査する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_DestroythKorath_Message</Label>
+    <String>コラスを滅ぼす(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission1_AssisttheDrath_Message</Label>
+    <String>ドラスを支援する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_Name</Label>
+    <String>エレメンタル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_Dec</Label>
+    <String>D.L. ブラッドリーは、 テレナンスの最後の欠片を 見つけるため、 ケイシー大佐を アルタリアへ派遣した。 不運にも、 ヨルがすでにアルタリアを 占領し、 宙域の要塞化を 始めていた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_ShortDec</Label>
+    <String>D.L. ブラッドリーは、 テレナンスの最後の欠片を 見つけるため、 ケイシー大佐を アルタリアへ派遣した。 不運にも、 ヨルがすでにアルタリアを 占領し、 宙域の要塞化を 始めていた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission2_EXP4_M2_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission2_EXP4_M2_Yor_Name</Label>
+    <String>ヨル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_RetrieveShard_Message</Label>
+    <String>ミスリラーの欠片を 回収する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_UncoverYorShipyard_Message</Label>
+    <String>ハイパースペース 撹乱装置を突破する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission2_DestroytheYor_Message</Label>
+    <String>ヨルを撃破する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_Name</Label>
+    <String>コンティンジェンシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_Dec</Label>
+    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使って災厄の力を 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_ShortDec</Label>
+    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使って災厄の力を 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission3_EXP4_M3_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission3_EXP4_M3_Thalan_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_GettoHypergate_Message</Label>
+    <String>欠片を ハイパーゲートへ運ぶ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_KeepValkyrieAlive_Message</Label>
+    <String>T.A.S. ヴァルキリーを守る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission3_SecureHypergate_Message</Label>
+    <String>ハイパーゲートを確保する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_Name</Label>
+    <String>欠片の汚染</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_Dec</Label>
+    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで、 彼がこの道を進み続ければ 皆に待ち受ける 破滅について 説得しなければならない。 そうして初めて、 テレナンスの欠片で災厄を 鎮め、 この破壊の循環を 終わらせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_ShortDec</Label>
+    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで、 彼がこの道を進み続ければ 皆に待ち受ける 破滅について 説得しなければならない。 そうして初めて、 テレナンスの欠片で災厄を 鎮め、 この破壊の循環を 終わらせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Crusade_Name</Label>
+    <String>テランの十字軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Retribution_Mission4_EXP4_M4_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_GettotheCrusader_Message</Label>
+    <String>T.A.S. クルセイダーに到達する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_KeepValkyrieAlive_Message</Label>
+    <String>T.A.S. ヴァルキリーを守る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_DestroyDrengi_Message</Label>
+    <String>ドレンギを 破壊する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Retribution_Mission4_DestroyTheBane_Message</Label>
+    <String>災厄を破壊する(任意)</String>
+  </StringTable>
+ 
+</StringTableList>

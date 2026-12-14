@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>PrototypeSurveyModule_Name</Label>
+    <String>プロトタイプ調査船 モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrototypeSurveyModule_Dec</Label>
+    <String>艦船がアノマリーを 調査できるようになる。 建造にツリウムが必要。</String>
+  </StringTable>
+  
+</StringTableList>

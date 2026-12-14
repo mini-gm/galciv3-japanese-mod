@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BrainsNotBrawn_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブレイニアックと 呼ばれる新たな種族が、 隠れ住んでいた 場所から姿を現しました。 非常に 優秀な 研究者たちのようで、 これらのテクノロジーを 取引する 意思もあるようです。 しかし、 彼らの 軍事力はまったくお粗末なものだとわかりました。 この危険な銀河で、 助けなしに独立を保つのは 難しいだろうと顧問たちは 見ています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この新たな種族と友好を 結び、 より好戦的な隣人たちから 彼らを 守らなければならない。 [COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が守る代わりに、 彼らはきっと テクノロジーの一部を 喜んで差し出すだろう。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>BrainsNotBrawn_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究者ならもう 十分にいる。 彼らの惑星のほうは、 きっと有効に 活用できるだろう。
+ [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

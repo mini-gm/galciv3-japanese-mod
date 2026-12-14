@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DLC5_ShipHullText.XML -->
+
+ 
+  <StringTable>
+    <Label>Korx_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Korx_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+ 
+  
+  <StringTable>
+    <Label>Drath_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Drath_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Korx_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Korx_Starbase_Hull_00_Dec</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Drath_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Drath_Starbase_Hull_00_Dec</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+</StringTableList>

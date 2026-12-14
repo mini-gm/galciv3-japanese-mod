@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+		<InternalName>ELECTION_WARNING_LOSE</InternalName>
+		<FlavorTextOption>
+			<Text>5週間後に選挙が 予定されています。 世論調査によれば、 我々は[COLOR=UIDefaultHighlight]大差で 敗北する[/COLOR]見込みです。
+
+			選挙では支持率に細心の 注意を 払う必要があります。 有権者は短期的な施策には 簡単には動かされず、 長期間にわたる士気を 考慮します。 税率の引き下げや 支持率向上施設の 建設など、 支持率を 高めるあらゆることが 選挙での勝利に 役立ちます。 あるいは、 選挙を行わない政府を 検討することもできます。 選挙に敗れると [COLOR=UIDefaultHighlight]連立政権[/COLOR]に転落し、 権限が制限されます。 宣戦布告ができなくなることも含めてです。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_LOW</InternalName>
+		<FlavorTextOption>
+			<Text>5週間後に選挙が 予定されています。 世論調査によれば、 我々は[COLOR=UIDefaultHighlight]僅差で 敗北する[/COLOR]見込みです。 士気の向上に 注力すべきです。
+
+			選挙では支持率に細心の 注意を 払う必要があります。 有権者は短期的な施策には 簡単には動かされず、 長期間にわたる士気を 考慮します。 税率の引き下げや 支持率向上施設の 建設など、 支持率を 高めるあらゆることが 選挙での勝利に 役立ちます。 あるいは、 選挙を行わない政府を 検討することもできます。 選挙に敗れると [COLOR=UIDefaultHighlight]連立政権[/COLOR]に転落し、 権限が制限されます。 宣戦布告ができなくなることも含めてです。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_HIGH</InternalName>
+		<FlavorTextOption>
+			<Text>5週間後に選挙が 予定されています。 世論調査によれば、 我々は[COLOR=UIDefaultHighlight]僅差で 勝利する[/COLOR]見込みです。 士気を 下げるわけにはいきません。
+
+			選挙では支持率に細心の 注意を 払う必要があります。 有権者は短期的な施策には 簡単には動かされず、 長期間にわたる士気を 考慮します。 税率の引き下げや 支持率向上施設の 建設など、 支持率を 高めるあらゆることが 選挙での勝利に 役立ちます。 あるいは、 選挙を行わない政府を 検討することもできます。 選挙に敗れると [COLOR=UIDefaultHighlight]連立政権[/COLOR]に転落し、 権限が制限されます。 宣戦布告ができなくなることも含めてです。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_WIN</InternalName>
+		<FlavorTextOption>
+			<Text>5週間後に選挙が 予定されています。 世論調査によれば、 我々は [COLOR=UIDefaultHighlight]圧勝する[/COLOR]見込みです。
+
+			選挙では支持率に細心の 注意を 払う必要があります。 有権者は短期的な施策には 簡単には動かされず、 長期間にわたる士気を 考慮します。 税率の引き下げや 支持率向上施設の 建設など、 支持率を 高めるあらゆることが 選挙での勝利に 役立ちます。 あるいは、 選挙を行わない政府を 検討することもできます。 選挙に敗れると [COLOR=UIDefaultHighlight]連立政権[/COLOR]に転落し、 権限が制限されます。 宣戦布告ができなくなることも含めてです。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_ECONOMY</InternalName>
+		<FlavorTextOption>
+			<Text>経済オプションを 確認しよう。 [COLOR=UIDefaultHighlight](経済画面へ)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>政府オプションを 確認しよう。 [COLOR=UIDefaultHighlight](政府画面へ)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ELECTION_WARNING_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>少し時間が欲しい。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING</InternalName>
+		<FlavorTextOption>
+			<Text>我々の政府は、 成長する文明の必要を 満たすには不十分です。 新しいコロニーは政府が 母星にしか 奉仕していないと不満を 訴え、 惑星全体の 意思決定はますます深まる 官僚制の階層によって 遅れがちになっています。
+
+        政府が効果的に 管理できる惑星の数には 限りがあります。 この[COLOR=UIDefaultHighlight]コロニー上限[/COLOR]を 超えると、 上限を超えて 支配する コロニー1つごとに 士気ペナルティを 受けます。 [COLOR=UIDefaultHighlight]連邦[/COLOR]を結成して、 直接管理しなければならないコロニーの数を減らすこともできます。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING_RESPONSE_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>政府オプションを 確認しよう。 [COLOR=UIDefaultHighlight](政府画面へ)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_RESPONSE_COMMONWEALTH</InternalName>
+    <FlavorTextOption>
+      <Text>連邦を結成しよう。 [COLOR=UIDefaultHighlight](連邦画面を開く)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+		<InternalName>COLONY_LIMIT_WARNING_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>少し時間が欲しい。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH</InternalName>
+    <FlavorTextOption>
+      <Text>我々の政府は、 成長する文明の必要を 満たすには不十分です。 新しいコロニーは政府が 母星にしか 奉仕していないと不満を 訴え、 惑星全体の意思決定は 官僚制によってますます 遅れがちになっています。
+
+        政府が効果的に 管理できる惑星の数には 限りがあります。 この[COLOR=UIDefaultHighlight]コロニー上限[/COLOR]を 超えると、 上限を超えた コロニー1つごとに 士気ペナルティを 受けます。 残念ながら、 コロニー上限を 引き上げる政府はまだ 発見できていません。 研究するか他文明との 取引によって、 より高度な政府を 可能にする技術を手に 入れるべきです。 [COLOR=UIDefaultHighlight]連邦[/COLOR]を結成して、 直接管理しなければならないコロニーの数を減らすこともできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_TECH</InternalName>
+    <FlavorTextOption>
+      <Text>研究オプションを 確認しよう。 [COLOR=UIDefaultHighlight](研究画面へ)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_COMMONWEALTH</InternalName>
+    <FlavorTextOption>
+      <Text>連邦を結成しよう。 [COLOR=UIDefaultHighlight](連邦画面を開く)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>COLONY_LIMIT_WARNING_TECH_RESPONSE_WAIT</InternalName>
+    <FlavorTextOption>
+      <Text>少し時間が欲しい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+		<InternalName>CHOOSE_FIRST_GOVERNMENT</InternalName>
+		<FlavorTextOption>
+			<Text>母星を越えて拡大した今、 入植者たちは秩序を [BR]求めています。 銀河文明に 対応できる統治形態を [BR]選択する時が 来たのです。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>CHOOSEFIRSTGOVERNMENT_RESPONSE_GO_NOW</InternalName>
+		<FlavorTextOption>
+			<Text>よし、 始めよう! [COLOR=UIDefaultHighlight](政府画面へ)[/COLOR]</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>CHOOSEFIRSTGOVERNMENT_RESPONSE_WAIT</InternalName>
+		<FlavorTextOption>
+			<Text>少し時間が欲しい。</Text>
+		</FlavorTextOption>
+	</FlavorTextDef>
+  
+</FlavorTextDefs>

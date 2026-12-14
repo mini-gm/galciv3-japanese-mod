@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+
+    <StringTable>
+        <Label>FIRST_HYPERGATE_NAME</Label>
+        <String>最初のハイパーゲート</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERGATE_DESC</Label>
+        <String>艦はハイパーゲートの 最大事象地平のすぐ外で 待機軌道に入った。 艦は自動的にゲートの スキャンを開始し、 多数のエネルギー多様体の 現在の状態を 検出していく。 ハイパーゲートは、 通過した旅人が自分の 胃袋の中に 放り出されたりしないよう、 ちょうど良い具合に 刺激してやらねばならない。 数値に満足したあなたは、 コンピューターに 破断シーケンスの開始を 指示した......</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERLANE_NAME</Label>
+        <String>最初のハイパーレーン</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_HYPERLANE_DESC</Label>
+        <String>準備は完了し、 目に見える脈動とともに ハイパーゲートが 接続された。 2つの端点間の移動時間は 大幅に短縮される。 一撃のもとに、 計り知れない広大な宇宙は 少しだけ小さくなった。 少しだけ文明的に。</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_ARTIFACT_POWER_USED_NAME</Label>
+        <String>最初の アーティファクトパワー</String>
+    </StringTable>
+
+    <StringTable>
+        <Label>FIRST_ARTIFACT_POWER_USED_DESC</Label>
+        <String>この銀河は 数十億年もの間、 知性を持つ異星人たちの 住処となってきた。 我々が 知るより多くのものが 発明され、 忘れ去られてきた。 [BR]しかし、 これは違う。 これは... 何であれ、 我々のものとなるのだ。 あなたが命令を出せば、 エネルギーが 流れはじめる。</String>
+    </StringTable>
+ 
+</StringTableList>

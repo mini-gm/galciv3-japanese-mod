@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テレナンスの最後の欠片は 我々のものとなった。 ヨルは母星系へ 逃げ去った。 だが迫り来る終末を 止めるには、 まだ欠片を第一艦隊へ 届けなければならない。 セイラン・コンティンジェンシーが立ちはだかる以上、 この任務も 一筋縄ではいかないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>ヨル・シンギュラリティは、 テランがテレナンスの 最後の欠片を手に 入れるのを阻止することに 成功した。 彼らはまもなくその不屈の 力を用いてより高次の 状態へと進化し、 無限の銀河を意のままに 形作るだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 アルタリア宙域に 到達しました。 ですが 手遅れかもしれません。 アルタリアはすでにヨルの 手に落ちています。
+
+アルタリアンは 戦い続けています。 アルタリアの 地下抵抗組織から信号を 受信しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルがまだテレナンスの 欠片を 見つけていないといいのだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>第一艦隊とも連絡を 取ろうとしてきました。 しかし、 彼らはドレンジン領の 奥深くにいるため、 ここからは届きません。
+
+試み続けますが、 自力でやるしかないかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はD.L. ブラッドリーなしで 10年生き延びてきた。 ヨルくらい自分たちで 何とかできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>予想以上に 難しいかもしれません。 ヨルはアラリス星系を 囲むように一連の 特殊な宇宙基地を 建設しました。
+
+それらは ハイパードライブ 撹乱装置の ネットワークとして 機能します。 その範囲に入った ヨル以外の艦船は 這うような速度に 落とされ、 彼らの艦隊の格好の 標的になります。
+
+唯一の希望は、 侵攻艦隊が 通過できるだけの 撹乱装置を 破壊することです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一つずつ片付けていこう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>引き続き宙域を監視し、 突破口や迂回路が 見つからないか探ります。
+
+このアルタリアの 地下組織と連絡が 取れれば、 彼らが 助けてくれるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Orders4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地下組織と連絡が 取れたら、 我々が欠片を取りに行くと 伝えてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 お会いできて 嬉しいのですが、 ヨルに 探知されないよう通信は 手短にしなければなりません。
+
+最も近い撹乱装置基地の 位置を特定できました。 今から座標を送信します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どんな情報でも助かる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置基地に エージェントを 潜り込ませようとしています。 ですがドレンジンと違い、 ヨルは私達の民を 奴隷として使うことに 興味がないようです。
+
+実際、 彼らは 私達のことなどまったく 気にかけていないようです。 彼らの唯一の関心は、 あなた方が欠片を手に 入れるのを 阻止することです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このテレナンスの 欠片について 何か教えてくれないか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは私達の最も古い宝の 一つです。 その使い方の秘密は 何千年も前に 失われてしまいましたが。
+
+ヨルが侵攻してきた時、 それを隠し通すので 精一杯でした。 今のところ欠片は 無事ですが、 日ごとに彼らは隠し場所に 近づいています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助けてくれてありがとう。 今向かっている。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が着くまで無事に 守っていてくれ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星を奪われたみたいに、 それまで 奪われないようにしてくれよ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>古き従兄弟として、 それくらいは 期待しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方は 忠実な同盟者です。 私達はあなた方を 見捨てません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>急いでください。 すでに多くの命が 失われています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>とにかく生き延びてくれ。 必ず行く。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達の損失は甚大です。 ですが 忘れないでください、 私達が 戦っているのはあなた方の 戦争なのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianContact2Response3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はやるべきことをやっている。 欠片を守れ。 すぐに行く。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>遅すぎたな、 人類よ。 我々はすでに エレメンタルを手に 入れた。 まもなく欠片も我々の 支配下に入る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>なぜドレンジンに手を貸し 続ける?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンは役に 立ったが、 今の我々の最大の同盟者は D.L. ブラッドリーだ。
+
+ドレンジンを滅ぼそうと 急ぐ彼の焦りが、 銀河の 破滅をもたらすのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河の破滅がお前たちに 何の役に立つ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>災厄はこの宇宙を 引き裂き、 我々がシンギュラリティの 達成に必要な力を 解き放つことを 可能にする。
+
+我々が神となった暁には、 別の次元へ跳躍し、 新たな宇宙を意のままに 形作る自由を得る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河全体を消し 去らなくても 進化はできるだろう? [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちが シンギュラリティに 到達することは決して 許さない。 我々に立ち向かうことで、 お前たちは破滅を 選んだのだ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>できる。 だが待つ 理由がどこにある? 銀河から生物の害虫を 一掃する退屈な手間を 省けるのだぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どかないなら、 どかしてやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3esponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちの生存確率は 我々が 気にかけるほど高くない。 早く苦しみから 解放されたいなら、 こちらへ来るがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_YorMessage3esponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かめてみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 撹乱装置基地の一つへの 潜入に成功しました。
+
+システムの妨害を 試みていますが、 ヨルは厳重に 管理しています。
+
+エージェントたちは 撹乱装置基地DS-3を 標的にするよう 勧めています。 それを破壊すれば、 残りの基地の間を抜けて アルタリアへ 直行する細い道が開けると 考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ステーションにいる 君たちの エージェントはどうなる?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは最後の瞬間まで 基地の妨害を 試み続けます。
+
+基地に 到達できるならためらわないでください。 彼らは欠片を守るために 命を捧げる覚悟ですが、 その犠牲を 無駄にしないでください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らの犠牲は 無駄にしない。 約束する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 接近中の複数の テラン艦船から通信を 受信しています。
+
+我々がコラスと遭遇した 時に第一艦隊から 派遣された艦船です。 ようやく 追いついたようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリーから何か 知らせはあるか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らもしばらく ブラッドリーと連絡が 取れていないそうです。
+
+彼らが受けた命令は、 我々を支援し、 できるだけ早く第一艦隊に 合流できるよう 手助けすることだけだそうです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助けはありがたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_Reinforcements3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それで 足りればいいのだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 悪い知らせです。 撹乱装置基地DS-3にいた私達のエージェントが発見されました。
+
+ヨルは、 あなた方があの基地を 標的にすることを知ったと 考えるしかありません。 待ち構えているかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>止められるものなら 止めてみろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>基地に残った エージェントからの連絡が 途絶えました。 彼女がまだ 生きていることを 願っています。
+
+ですが、 あとどれだけ 持ちこたえられるか 分かりません。 どうか急いでください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianReminder4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>希望を捨てるな。 今向かっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置基地DS-3が 爆発する直前、 そこにいた エージェントから緊急 メッセージを 受け取りました。
+
+メッセージはただこうでした。 「欠片を守って」
+
+彼女がどうやったのかは 分かりませんが、 基地はもうありません。 あなた方の部隊のための 道が開かれました</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちの エージェントのことも、 彼女が払った代償も、 決して忘れない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼女の犠牲を 無駄にしないでください。 あとどれだけ欠片を隠し 通せるか分かりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>持ちこたえてくれ。 君たちが決して欠片を 明け渡さないことは 分かっている。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もし失敗しても、 その仇は必ず 取るーー10倍にしてな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達は降伏しません。 ですが、 あなた方の助けなしでは 長くは持ちません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>決して期待を 裏切りません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はあなた方の戦争の 燃料になるより、 生き延びて 再建したいのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_AltarianSabotage1Response2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう少しだけ 持ちこたえてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 こんなに近くまで 来てくれて 嬉しく思います。 私達は 自星系外とのあらゆる 通信の制御を失いました。 ヨルを私達の 惑星から追い出せるだけの 戦力を 連れてきてくれていることを願います。
+
+すぐにアルタリアに 到着していただけなければ、 これが最後の メッセージになります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>さらに艦船が 向かっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyardAward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>星系の通信網を失う前に、 近くの星系に潜んでいた 最後の主力艦に 呼び戻しをかけました。
+
+あなたの命令に 従うよう 指示してあります。
+
+ラスト・ホープを有効に 使ってください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_UncoverYorShipyardAward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>また話そう。 持ちこたえてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_DSB3Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>撹乱装置基地DS-3が 沈黙しました。 あなた方が破壊したものと 思います。 それと同時に、 私達は自星系外と 通信する能力を 失いました。
+
+このメッセージを 受信しているなら、 どうか急いでください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 アルタリアの解放は私の 民に永遠に 記憶されるでしょう。
+
+今、 テレナンスの最後の 欠片をあなたに託します。 D.L. ブラッドリーにそれを 賢明に 使うよう説得してくれると 信じています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>守ってくれてありがとう。 君たちがいなければ全てが 失われていただろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この警告をD.L. ブラッドリーに 伝えてください。
+
+災厄は誰であれ 扱うにはあまりに 強大な力です。 欠片は災厄を 止められますが、 それはD.L. ブラッドリーがこれを 受け入れ、 なすべきことをなした 場合に限ります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼は正しいことをする。 我々はこの戦争を 終わらせ、 アルタリアの民は 再び繁栄するだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>欠片があれば、 彼はこの銀河に平和と 秩序をもたらすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼は力を前にして 尻込みするような 人間ではない。 滅びを恐れるべきは ドレンジンだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなたが正しく、 人類への私達の信頼が 見当違いでないことを 願います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission2_CaptureAltaria3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私も同じことを 願っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

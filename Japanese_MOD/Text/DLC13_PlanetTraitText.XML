@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>SterileWorld_Name</Label>
+    <String>[ICON=SterileWorldIcon] 不毛の惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SterileWorld_Dec</Label>
+    <String>あらゆる生命に 過酷な惑星だが、 管理された実験を行うには 最適だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileWorld_Name</Label>
+    <String>[ICON=FertileWorldIcon] 肥沃な惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileWorld_Dec</Label>
+    <String>帝国を養えるほどの惑星。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TranquilWorld_Name</Label>
+    <String>[ICON=TranquilWorldIcon] 平穏な惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TranquilWorld_Dec</Label>
+    <String>いずれは引退した者たちに 占領されるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicWorld_Name</Label>
+    <String>[ICON=ValcanicWorldIcon] 火山型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicWorld_Dec</Label>
+    <String>豊富な エネルギーはありがたいが、 地震にはうんざりする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FissuredWorld_Name</Label>
+    <String>[ICON=FissuredWorldIcon] 亀裂のある惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FissuredWorld_Dec</Label>
+    <String>地表は過酷だが、 肥沃な亀裂と 採掘できる豊富な 天然資源がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BombardedWorld_Name</Label>
+    <String>[ICON=BombardedWorldIcon] 爆撃された惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BombardedWorld_Dec</Label>
+    <String>大部分は水をたたえた カルデラだらけの陸地で、 地熱エネルギーが豊富だ。</String>
+  </StringTable>
+ 
+</StringTableList>

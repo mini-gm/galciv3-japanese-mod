@@ -1,0 +1,789 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CultureTraitText.xml -->
+ 
+  <StringTable>
+    <Label>OutreachTrait1_Name</Label>
+    <String>開拓精神</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait1_Dec</Label>
+    <String>装備が整ったコロニー船を 1隻無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait1_ShortDec</Label>
+    <String>あなたの民は星々の探検を 熱望しており、 さらに重要なことに、 そのためのクレジットを 喜んで出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait2_Name</Label>
+    <String>探検家</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait2_Dec</Label>
+    <String>これまで 気づかれていなかった クラス10の惑星が、 母星系の近くで見つかる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait2_ShortDec</Label>
+    <String>調査船が、 不毛だと思われていた 惑星が コロニー 化可能であることを 発見した。 何より、 その惑星はすぐ 近くにある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait3_Name</Label>
+    <String>豊富</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait3_Dec</Label>
+    <String>新たなコロニーはすべて、 人口が2多い状態で 始まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait3_ShortDec</Label>
+    <String>最近の急激な人口増加に 加え、 新たな惑星での暮らしを 熱望する人々がいる。 その結果、 今後のコロニー化が順調に 進む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait4_Name</Label>
+    <String>熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait4_Dec</Label>
+    <String>既存のコロニーそれぞれの タイルが1つ増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait4_ShortDec</Label>
+    <String>探検と コロニー化における 専門知識が再び実を結び、 各コロニーで 使えるタイルをさらに 1つ見つけることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachTrait5_Name</Label>
+    <String>ビーコン</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait5_Dec</Label>
+    <String>クラス16の惑星を得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OutreachTrait5_ShortDec</Label>
+    <String>銀河の他の 地域から長く隠れていた 隠遁の惑星が、 我々の文明こそ啓蒙の 灯台であり、 手を結ぶ価値があると 判断した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait1_Name</Label>
+    <String>高尚</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait1_Dec</Label>
+    <String>偉業「エレベーション・ファウンデーション」を建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait1_ShortDec</Label>
+    <String>エレベーション・ファウンデーションは、 あなたの文明を訪れた 者が、 あなたの種族の 文化により深く 同化するよう促す。 コロニーの士気を 100%高め、 10ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait2_Name</Label>
+    <String>威厳</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait2_Dec</Label>
+    <String>母星の支持率が 50%上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait2_ShortDec</Label>
+    <String>母星の住民は、 その遺産を誇りに 思うあまり、 そこがあなたの文明で最も 過密な惑星の 一つであることも 気にしていないようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait3_Name</Label>
+    <String>感謝</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait3_Dec</Label>
+    <String>最初の5つの惑星が 支持率ボーナスを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait3_ShortDec</Label>
+    <String>最初の入植者の子孫は、 あなたの文明に並外れた 誇りと信頼を抱いている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait4_Name</Label>
+    <String>忠実</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait4_Dec</Label>
+    <String>すべてのコロニーが 抵抗力に10%の ボーナスを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait4_ShortDec</Label>
+    <String>我々の市民は自分たちの 惑星を愛するようになり、 その防衛のために 立ち上がるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AffinityTrait5_Name</Label>
+    <String>高潔</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait5_Dec</Label>
+    <String>すべてのコロニーが 支持率に50%の ボーナスを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AffinityTrait5_ShortDec</Label>
+    <String>政府は市民の力を 隷属させ、 その精神を 支配することはできても、 その心は 勝ち取ることでしか 得られない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait1_Name</Label>
+    <String>エミネンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait1_Dec</Label>
+    <String>宣教センターを 建設できる。 10ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait1_ShortDec</Label>
+    <String>宣教センターは、 銀河を巡ってあなたの 文明の偉大さを 広める宣教師を生み出す。 この施設は影響力に 強力なボーナスを与え、 慈悲深い種族としての 評判を築く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait2_Name</Label>
+    <String>称賛</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait2_Dec</Label>
+    <String>母星の影響力が 毎ターン追加で増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait2_ShortDec</Label>
+    <String>母星の文明の文化と 生活水準は、 銀河中で称賛され、 羨まれている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait3_Name</Label>
+    <String>魅惑</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait3_Dec</Label>
+    <String>我々の影響力の 範囲内にあるすべての 惑星と宇宙基地が、 我々の文明に加わる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait3_ShortDec</Label>
+    <String>我々の評判は高まり、 影響力の範囲内にあるどの 惑星も、 我々の文明への加入を 懇願するまでになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait4_Name</Label>
+    <String>魅惑</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait4_Dec</Label>
+    <String>すべての宇宙基地が、 種類にかかわらず影響力を 生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait4_ShortDec</Label>
+    <String>我々の宇宙基地は、 ガラスとチタンでできた 星のように、 宇宙の深い闇の中で 輝いている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProminenceTrait5_Name</Label>
+    <String>光輝</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait5_Dec</Label>
+    <String>すべての惑星の影響力が 毎ターン追加で増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProminenceTrait5_ShortDec</Label>
+    <String>我々の惑星はとても豊かで 進歩しているため、 その一つひとつが銀河の 他の地域から 崇拝されている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait1_Name</Label>
+    <String>教養</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait1_Dec</Label>
+    <String>150研究ポイントを 無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait1_ShortDec</Label>
+    <String>開かれた心で 受け入れるあなたの 文化は、 偉大な思想家の誕生を常に 促している。 そうした頭脳の持ち主の 一人が名乗り出て、 宇宙への理解を 大きく前進させた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait2_Name</Label>
+    <String>熟練</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait2_Dec</Label>
+    <String>すべての惑星が研究に 10%のボーナスを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait2_ShortDec</Label>
+    <String>我々の宇宙基地は帝国の 鼓動する心臓であり、 そこから各部へ血液が 流れる。 物資や艦船を 運ぶだけでなく、 さらに重要なことに、 惑星間の通信を担い、 最高の頭脳たちが容易に 意見を 交わせるようにしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait3_Name</Label>
+    <String>充実</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait3_Dec</Label>
+    <String>偉業「啓発の寺院」を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait3_ShortDec</Label>
+    <String>啓発の寺院を建設できる。 コロニーの研究に 200%のボーナスを 与え、 5ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait4_Name</Label>
+    <String>ブレイクスルー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait4_Dec</Label>
+    <String>300研究ポイントを 無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait4_ShortDec</Label>
+    <String>我々の文明はあまりに 魅力的になったため、 銀河中の偉大な頭脳が 我々の惑星へ 移り住み始め、 科学の進歩の 新たな黄金時代が幕を 開けた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnlightenmentTrait5_Name</Label>
+    <String>量子飛躍</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait5_Dec</Label>
+    <String>600研究ポイントを 無償で得る。 すべてのコロニーの研究が 毎ターン5増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnlightenmentTrait5_ShortDec</Label>
+    <String>その進歩はあまりにも 大きく、 我々は自らが 何になろうとしているのか 想像もできなかった。 そして変容を遂げたとき、 かつての自分たちが 何であったかを 思い出せなくなっていた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait1_Name</Label>
+    <String>備え</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait1_Dec</Label>
+    <String>即応センターを 建設できる。 10ターンごとに 実用主義の イデオロギーポイントを 生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait1_ShortDec</Label>
+    <String>実用主義の民は、 最悪の事態に 備えておくほうがよいと 知っている。 このセンターにより、 我々の惑星は銀河の 厳しい現実にうまく 対処できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait2_Name</Label>
+    <String>周到</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait2_Dec</Label>
+    <String>我々と戦争中の相手は、 支持率に25%の ペナルティを受ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait2_ShortDec</Label>
+    <String>我々の文明は銀河で非常に 高く評価されているため、 我々に宣戦布告した 種族は、 すぐに自らの民の反発を 受けることになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait3_Name</Label>
+    <String>慎み</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait3_Dec</Label>
+    <String>我々の 支配圏にいる敵艦は、 センサーと航続距離に 25%のペナルティを 受ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait3_ShortDec</Label>
+    <String>我々の民は、 敵対的な種族が我々の 領域を移動しにくく、 道を見つけることすら 難しくなるよう、 常に気を 配るようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait4_Name</Label>
+    <String>用心深さ</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait4_Dec</Label>
+    <String>すべての惑星が、 防衛艦を3隻無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait4_ShortDec</Label>
+    <String>銀河がますます 危険になるにつれ、 我々の市民は自らの惑星を 守る力を高め、 そのための手段も 見いだした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantTrait5_Name</Label>
+    <String>ウォッチャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait5_Dec</Label>
+    <String>我々の支配圏にいる間、 すべての艦船が 護衛戦闘機を1機無償で 得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantTrait5_ShortDec</Label>
+    <String>我々の市民はインフラを 守ることにきわめて 熱心になり、 領域を巡回して艦隊を 攻撃から守る 志願団体をいくつも 結成した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait1_Name</Label>
+    <String>建設的</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait1_Dec</Label>
+    <String>建設船を3隻無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait1_ShortDec</Label>
+    <String>我々は官民の協力体制を 築き、 インフラ整備に 役立つ建設船の建造を 後押ししている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait2_Name</Label>
+    <String>協調的</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait2_Dec</Label>
+    <String>造船所が、 コロニーから2倍の 距離まで100%の効率で 稼働する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait2_ShortDec</Label>
+    <String>計画の改善により造船所の 効率が大幅に上がり、 我々の経済と軍事の インフラの有効性が劇的に 向上した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait3_Name</Label>
+    <String>発明好き</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait3_Dec</Label>
+    <String>すべての宇宙基地の 効果範囲が2広がる</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait3_ShortDec</Label>
+    <String>倹約家の 宇宙基地 エンジニアたちはきわめて 有能で、 いまや 宇宙のより遠くにある 資源や惑星にまで手が 届くようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait4_Name</Label>
+    <String>リソースフル</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait4_Dec</Label>
+    <String>採掘するすべての資源の 収量が毎ターン. 1増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait4_ShortDec</Label>
+    <String>我々の採掘者たちは、 追加のインフラなしに 宇宙基地の収量を 増やすことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuilderTrait5_Name</Label>
+    <String>効率的</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait5_Dec</Label>
+    <String>宇宙基地の 維持費がかからなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BuilderTrait5_ShortDec</Label>
+    <String>我々のエンジニアは 宇宙基地の 建造にすっかり熟達し、 いまや宇宙基地は周囲の 宇宙空間にある資源で 自らを維持できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait1_Name</Label>
+    <String>輸出業者</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait1_Dec</Label>
+    <String>貨物船と交易許可証を 無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait1_ShortDec</Label>
+    <String>適切なインフラが整えば、 恒星間航行の 可能性をはるかにうまく 活かせるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait2_Name</Label>
+    <String>商人</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait2_Dec</Label>
+    <String>すべての貿易収入が 25%増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait2_ShortDec</Label>
+    <String>我が文明のトレーダーは、 銀河でもっとも 手ごわい商売人として 知られている。 どこへ行こうと、 最高の 値をつけさせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait3_Name</Label>
+    <String>贅沢</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait3_Dec</Label>
+    <String>高級品貿易ルートを 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait3_ShortDec</Label>
+    <String>高級品貿易ルートは利益が 大きいだけでなく、 結んだ惑星の 影響力&amp;支持率も高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait4_Name</Label>
+    <String>不可欠</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait4_Dec</Label>
+    <String>貿易ルートを 結んでいる文明との関係が 良くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait4_ShortDec</Label>
+    <String>我々の 貿易ルートはすっかり 定着し、 取引相手の文明はそれを 維持するためならほとんど 何でもするほどになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersTrait5_Name</Label>
+    <String>抜け目なし</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait5_Dec</Label>
+    <String>クレジットを 受け取る外交取引で、 25%が上乗せされる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersTrait5_ShortDec</Label>
+    <String>我々の交渉人としての 手腕はきわめて 優れており、 どんな取引でも必ず我が 文明が 得をするよう 運ぶことができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait1_Name</Label>
+    <String>中立</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait1_Dec</Label>
+    <String>今後50ターンの間、 どの文明も我々に 宣戦布告しない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait1_ShortDec</Label>
+    <String>我が文明は話の 通じる相手だという評判を 確立した。 当面は、 あらゆる紛争を話し合いで 切り抜けることができるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait2_Name</Label>
+    <String>愛嬌</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait2_Dec</Label>
+    <String>すべての種族との関係が 良くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait2_ShortDec</Label>
+    <String>近隣の文明と話すときの、 慎重ながらも 理性的な姿勢によって 築かれた評判は、 あらゆる外交交渉で我々の 役に立つだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait3_Name</Label>
+    <String>仲裁者</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait3_Dec</Label>
+    <String>仲裁センター(偉業)を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait3_ShortDec</Label>
+    <String>公正で均衡の取れた 文明という評判が、 自分たちの争いの解決を 我々に手伝ってほしいと 望む者たちの注目を 集めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait4_Name</Label>
+    <String>人望</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait4_Dec</Label>
+    <String>我々に宣戦布告した 文明は、 銀河のほかのすべての 種族を怒らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait4_ShortDec</Label>
+    <String>交渉人としての我々の 評判は高まり、 我々の敵でさえ、 我々に宣戦布告する者を 疑いの目で 見るほどになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NegotiatorTrait5_Name</Label>
+    <String>尊崇</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait5_Dec</Label>
+    <String>我々の母星に侵攻した 文明には、 その文明と 同盟していないほかのすべての種族がただちに宣戦布告する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>NegotiatorTrait5_ShortDec</Label>
+    <String>我々の母星は、 銀河全体で中立地帯として 知られるようになった。 そこを侵せば、 銀河のほとんどの種族の 怒りを招くことになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait1_Name</Label>
+    <String>軍国的</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait1_Dec</Label>
+    <String>フリゲート級の軍艦を 1隻無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait1_ShortDec</Label>
+    <String>我が文明が軍事の 研究開発に強い関心を 注いできた結果、 まさに時代の先を 行く試作艦が生まれた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait2_Name</Label>
+    <String>意欲的</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait2_Dec</Label>
+    <String>惑星を征服するたびに、 我々の民の支持率が 永続的に上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait2_ShortDec</Label>
+    <String>勝利を重ねるたびに、 我が軍は自らの大義への 確信を深め、 それを果たすために 必要なことをやり遂げる 決意を固めていく。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait3_Name</Label>
+    <String>威嚇的</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait3_Dec</Label>
+    <String>輸送艦を3隻無償で得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait3_ShortDec</Label>
+    <String>我々の民は征服に 飢えるあまり、 侵攻艦隊をまるごと一つ、 私費で揃えて人員まで 送り込んだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait4_Name</Label>
+    <String>危険</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait4_Dec</Label>
+    <String>護衛戦闘機を備えた 高度な輸送艦モジュールを アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait4_ShortDec</Label>
+    <String>我々の 輸送艦 モジュールはきわめて 効率的になり、 攻撃に備えて護衛戦闘機を 搭載できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressionTrait5_Name</Label>
+    <String>血に飢えた</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait5_Dec</Label>
+    <String>すべての惑星が、 完全武装した オーバーロード級の艦船を 1隻得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressionTrait5_ShortDec</Label>
+    <String>我が文明は暴力に 飢えるあまり、 どの惑星も大型の防衛艦を 建造する資源をかき 集めることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait1_Name</Label>
+    <String>威圧</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait1_Dec</Label>
+    <String>脅迫センターの施設を アンロックする。 この施設は 10ターンごとに悪意の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait1_ShortDec</Label>
+    <String>脅迫センターは、 力ずくで支持率を 引き上げることができる。 問題の多い惑星に置けば、 泣き言を言う連中を 黙らせ、 我々が誰からもふざけた 真似...... いや、 たわごとを 許さない種族だという 評判を改めて 知らしめる助けになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait2_Name</Label>
+    <String>容赦なし</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait2_Dec</Label>
+    <String>母星に生産を無償で 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait2_ShortDec</Label>
+    <String>労働者は働くためにいる。 そうは思わなかった 何人かを 派手な 見せしめにしたので、 母星の生産が大幅に 伸びることを期待できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait3_Name</Label>
+    <String>無慈悲</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait3_Dec</Label>
+    <String>母星の軍事生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait3_ShortDec</Label>
+    <String>我々の母星は影響力を 広めようという意欲に 満ちており、 その造船所は 銀河のほぼどの惑星よりも 速く艦船を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait4_Name</Label>
+    <String>執念深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait4_Dec</Label>
+    <String>死の溶鉱炉(偉業)を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait4_ShortDec</Label>
+    <String>この恐ろしい死の 溶鉱炉は、 惑星の生産性を大幅に 高める。 もっとも、 見た目はかなり 不快になるが。 また、 5ターンごとに悪意の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotivationTrait5_Name</Label>
+    <String>冷酷</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait5_Dec</Label>
+    <String>すべてのコロニーが、 原料生産量に20%の ボーナスを得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MotivationTrait5_ShortDec</Label>
+    <String>もっとも愉快で苦痛に 満ちた「怠惰への制裁」を 文明全体に 放送するようになってから、 あらゆる場所の労働者が 110%の力を 出さないことを恐れて 暮らしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait1_Name</Label>
+    <String>狭量</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait1_Dec</Label>
+    <String>惑星の収入が 10%増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait1_ShortDec</Label>
+    <String>我々の惑星の 行政官たちは、 担当する惑星の 経済から収益の 一部をかすめ取る 専門家になった。 実に簡単な話だ。 文句を言う者は、 たちまち暗くて 騒がしい場所で 働くはめになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait2_Name</Label>
+    <String>功利的</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait2_Dec</Label>
+    <String>最初の5つの惑星の クラスが1上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait2_ShortDec</Label>
+    <String>我々のコア惑星は、 土地とは 開発されるためにあり、 種族の生産性を最大限に 高めるには最低限の 地形でさえ 搾取しなければならないことを理解している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait3_Name</Label>
+    <String>強欲</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait3_Dec</Label>
+    <String>収益のシタデル(偉業)を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait3_ShortDec</Label>
+    <String>収益のシタデルは 銀河中でひそかに 語られているが、 惑星から最後の 1クレジットまで 搾り取るためにそれが 用いる手法を 知る者はほとんどいない。 所有しているだけで、 10ターンごとに悪意の イデオロギーポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait4_Name</Label>
+    <String>奴隷主</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait4_Dec</Label>
+    <String>すべての貿易ルートが、 クレジットに加えて奴隷も 持ち帰るようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait4_ShortDec</Label>
+    <String>少々創意に 富んだ管理によって、 我々のトレーダーは 異文明の惑星から奴隷を 輸入しはじめることができた。 たいていは 貿易パートナーに 気づかれずに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GreedTrait5_Name</Label>
+    <String>非情</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait5_Dec</Label>
+    <String>各惑星の利用可能な土地が 増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GreedTrait5_ShortDec</Label>
+    <String>我が文明は労働者の 苦境をまるで 気にかけないので、 かつては危険で 利用できないと 考えられていた地形まで 活用できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait1_Name</Label>
+    <String>恐怖</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait1_Dec</Label>
+    <String>ほかの文明と境界を 接していても、 ペナルティを受けない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait1_ShortDec</Label>
+    <String>我々と境界を 接する種族は、 それを問題にしないほうが 身のためだと心得ている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait2_Name</Label>
+    <String>畏怖</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait2_Dec</Label>
+    <String>ほかの種族が、 我々により有利な条件で 取引するようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait2_ShortDec</Label>
+    <String>我々の評判を前にして、 いまや弱い種族は我々の 足元にひれ伏し、 法外なほど気前のよい 取引条件で我々の好意を 乞うようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait3_Name</Label>
+    <String>不気味</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait3_Dec</Label>
+    <String>我々の 支配圏にいる敵艦は、 HPに25%の ペナルティを受ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait3_ShortDec</Label>
+    <String>我々の領域にいる敵艦は 極度の疑心暗鬼に陥り、 文字どおり恐怖で自らを 揺さぶってばらばらにしてしまうかのようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait4_Name</Label>
+    <String>崇高</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait4_Dec</Label>
+    <String>境界の 近くにあるクラス16の コロニーが、 あなたの文明に寝返る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait4_ShortDec</Label>
+    <String>指導者に何を 言われようと、 我々の威光に 逆らうべきではないと 悟るほど賢明な 惑星もある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AweTrait5_Name</Label>
+    <String>不屈</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait5_Dec</Label>
+    <String>惑星と宇宙基地が、 文化による転向を 受けなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AweTrait5_ShortDec</Label>
+    <String>我々の民は誇り高く、 異文明の文化に 屈するという考えなど 思いもよらない。 彼らは最後の最後まで 忠実であり続けるだろう。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

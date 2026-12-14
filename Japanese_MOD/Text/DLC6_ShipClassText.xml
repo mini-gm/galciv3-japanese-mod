@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipClassText.xml -->
+ 
+<!-- Ship Name -->
+ 
+  <StringTable>
+    <Label>XendarScout_Class_Name</Label>
+    <String>スカウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarScout_Dec</Label>
+    <String>非武装だが高速で、 センサー範囲に優れる。 戦えば必ず負けるので、 戦闘に 巻き込まないようにすること。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarScout_Class_Name</Label>
+    <String>試作型スカウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarScout_Dec</Label>
+    <String>プロメシオンで強化した ハイパードライブのおかげで、 このスカウトはこれまで 建造できたどの艦船よりも 速い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSniper_Class_Name</Label>
+    <String>スナイパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSniper_Dec</Label>
+    <String>短射程で、 ビーム戦闘向けの装備を 持つ。 たちの 悪い小さな切り裂き屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSniper_Class_Name</Label>
+    <String>試作型アサシン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSniper_Dec</Label>
+    <String>この恐るべき短射程の 艦船はエレリウムを 動力とする試作型兵器を 搭載し、 はるかに大きな艦船並みの 火力を持つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarSniper_Class_Name</Label>
+    <String>スナイパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarSniper_Dec</Label>
+    <String>短射程で、 ビーム戦闘向けの装備を 持つ。 たちの 悪い小さな切り裂き屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBomber_Class_Name</Label>
+    <String>爆撃機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBomber_Dec</Label>
+    <String>短射程でミサイル戦闘に 特化。 小型で凶悪な魚雷艇。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBomber_Class_Name</Label>
+    <String>試作型爆撃機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBomber_Dec</Label>
+    <String>短射程だが、 強力な試作型反物質 ミサイルを搭載している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarBomber_Class_Name</Label>
+    <String>爆撃機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarBomber_Dec</Label>
+    <String>短射程でミサイル戦闘に 特化。 小型で凶悪な魚雷艇。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardian_Class_Name</Label>
+    <String>守護</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardian_Dec</Label>
+    <String>短射程で、 キネティック戦闘に 最適化されている。 気性の 荒い小さな投石屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGuardian_Class_Name</Label>
+    <String>試作型ガーディアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGuardian_Dec</Label>
+    <String>短射程だが、 試作型 デュランティウム・ドライバーを搭載している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGuardian_Class_Name</Label>
+    <String>守護</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGuardian_Dec</Label>
+    <String>短射程で、 キネティック戦闘に 最適化されている。 気性の 荒い小さな投石屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKnight_Class_Name</Label>
+    <String>ナイト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKnight_Dec</Label>
+    <String>短射程だが用途が広い。 ツリウムによる船体補強を 備え、 かなりの攻撃に 耐えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarKnight_Class_Name</Label>
+    <String>ナイト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarKnight_Dec</Label>
+    <String>短射程だが用途が広い。 ツリウムによる船体補強を 備え、 かなりの攻撃に 耐えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultFighter_Class_Name</Label>
+    <String>突撃戦闘機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultFighter_Dec</Label>
+    <String>高速で致命的。 敵のもとへ素早く到達し、 価値の高い標的を 仕留めるよう 設計されている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneInterceptor_Class_Name</Label>
+    <String>迎撃ドローン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneInterceptor_Dec</Label>
+    <String>遠隔操縦式で接近戦向けの 設計。 敵の支援艦を探知して 破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardianFighter_Class_Name</Label>
+    <String>ガーディアン・ドローン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGuardianFighter_Dec</Label>
+    <String>小さいが頑丈なこの ドローンは、 支援船を最後まで 守り抜く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSurvey_Class_Name</Label>
+    <String>試作型調査船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarSurvey_Dec</Label>
+    <String>プロトタイプ調査 モジュールを搭載し、 アノマリーを 調査できる小型軽量の 艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarExplorer_Class_Name</Label>
+    <String>エクスプローラー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarExplorer_Dec</Label>
+    <String>非武装だが快速で、 探検に特化している。 戦うよりも逃げるための 船だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutter_Class_Name</Label>
+    <String>バトルアックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 装備した中距離艦。 その名に恥じない性能だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCutter_Class_Name</Label>
+    <String>アックス-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 装備した中距離艦。 その名に恥じない性能だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutterL_Class_Name</Label>
+    <String>バトルアックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCutterL_Dec</Label>
+    <String>高速ビーム再充填装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCutter_Class_Name</Label>
+    <String>バトルアックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 装備した中距離艦。 その名に恥じない性能だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefender_Class_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefender_Dec</Label>
+    <String>ポイントディフェンスを 装備した 中距離ミサイル艇。 強烈な一撃を放つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDefender_Class_Name</Label>
+    <String>防衛艦-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDefender_Dec</Label>
+    <String>ポイントディフェンスを 装備した 中距離ミサイル艇。 強烈な一撃を放つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarDefender_Class_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarDefender_Dec</Label>
+    <String>ポイントディフェンスを 装備した 中距離ミサイル艇。 強烈な一撃を放つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefenderL_Class_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDefenderL_Dec</Label>
+    <String>ミサイル兵器補助装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIXendarDefenderL_Class_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIXendarDefenderL_Dec</Label>
+    <String>ミサイル兵器補助装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboat_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGunboat_Class_Name</Label>
+    <String>プロトタイプ砲艦-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboatL_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarGunboatL_Dec</Label>
+    <String>高速装填システムを 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGunboat_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFury_Class_Name</Label>
+    <String>フューリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFury_Dec</Label>
+    <String>あらゆる戦闘をこなせる 中距離艦。 どれにも 秀でてはいないが、 それでもかなりタフだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFury_Class_Name</Label>
+    <String>フューリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFury_Dec</Label>
+    <String>あらゆる戦闘をこなせる 中距離艦。 どれにも 秀でてはいないが、 それでもかなりタフだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSurvey_Class_Name</Label>
+    <String>調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarSurvey_Dec</Label>
+    <String>星図の作成と、 何かから逃げることに 向いた長距離船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeavyXendarSurvey_Class_Name</Label>
+    <String>重調査船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeavyXendarSurvey_Dec</Label>
+    <String>武装と装甲を強化した 調査船。 探査が 危険になったときのために。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvette_Class_Name</Label>
+    <String>コルベット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCorvette_Class_Name</Label>
+    <String>コルベット-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteL_Class_Name</Label>
+    <String>コルベット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteL_Dec</Label>
+    <String>高速ビーム再充填装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteP_Class_Name</Label>
+    <String>コルベット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCorvetteP_Dec</Label>
+    <String>エネルギーアクセラレータを装備し、 艦に搭載したすべての ビーム兵器の射程が大幅に 伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCorvette_Class_Name</Label>
+    <String>コルベット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRanger_Class_Name</Label>
+    <String>レンジャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRanger_Dec</Label>
+    <String>ミサイル戦用の中型艦。 大量のミサイルを 素早く宇宙空間に放てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarRanger_Class_Name</Label>
+    <String>レンジャー-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarRanger_Dec</Label>
+    <String>ミサイル戦用の中型艦。 大量のミサイルを 素早く宇宙空間に放てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerL_Class_Name</Label>
+    <String>レンジャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerL_Dec</Label>
+    <String>ミサイル兵器補助装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerP_Class_Name</Label>
+    <String>レンジャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarRangerP_Dec</Label>
+    <String>スリングショットブースターを装備し、 艦のミサイル兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarRanger_Class_Name</Label>
+    <String>レンジャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarRanger_Dec</Label>
+    <String>ミサイル戦用の中型艦。 大量のミサイルを 素早く宇宙空間に放てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigate_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFrigate_Class_Name</Label>
+    <String>フリゲート-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateL_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateL_Dec</Label>
+    <String>高速装填システムを 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateP_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFrigateP_Dec</Label>
+    <String>キネティックアクセラレータを装備し、 艦に搭載したすべての キネティック兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFrigate_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarPaladin_Class_Name</Label>
+    <String>バトルハンマー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarPaladin_Dec</Label>
+    <String>能力のバランスが取れた 中型戦闘艦。 どんな艦隊でも主力を 担える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarPaladin_Class_Name</Label>
+    <String>バトルハンマー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AIDefenseXendarPaladin_Dec</Label>
+    <String>能力のバランスが取れた 中型戦闘艦。 どんな艦隊でも主力を 担える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiser_Class_Name</Label>
+    <String>巡洋艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCruiser_Class_Name</Label>
+    <String>巡洋艦-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserL_Class_Name</Label>
+    <String>巡洋艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserL_Dec</Label>
+    <String>高速ビーム再充填装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserP_Class_Name</Label>
+    <String>巡洋艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserP_Dec</Label>
+    <String>エネルギーアクセラレータを装備し、 艦に搭載したすべての ビーム兵器の射程が大幅に 伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserD_Class_Name</Label>
+    <String>巡洋艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCruiserD_Dec</Label>
+    <String>エネルギー撹乱部品を 装備し、 敵のシールド防御をより 効率的に切り裂ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyer_Class_Name</Label>
+    <String>駆逐艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyer_Dec</Label>
+    <String>致死的なミサイルの雲を 噴出する、 大型ミサイル戦闘 プラットフォーム。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDestroyer_Class_Name</Label>
+    <String>駆逐艦-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDestroyer_Dec</Label>
+    <String>致死的なミサイルの雲を 噴出する、 大型ミサイル戦闘 プラットフォーム。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerL_Class_Name</Label>
+    <String>駆逐艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerL_Dec</Label>
+    <String>ミサイル兵器補助装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerP_Class_Name</Label>
+    <String>駆逐艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerP_Dec</Label>
+    <String>スリングショットブースターを装備し、 艦のミサイル兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerD_Class_Name</Label>
+    <String>駆逐艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDestroyerD_Dec</Label>
+    <String>クラスター弾頭を装備し、 ミサイル兵器が ポイントディフェンスを 100%の効率で 打ち破れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleship_Class_Name</Label>
+    <String>戦艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleship_Dec</Label>
+    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBattleship_Class_Name</Label>
+    <String>戦艦-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarBattleship_Dec</Label>
+    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipL_Class_Name</Label>
+    <String>戦艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipL_Dec</Label>
+    <String>高速装填システムを 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipP_Class_Name</Label>
+    <String>戦艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipP_Dec</Label>
+    <String>キネティックアクセラレータを装備し、 艦に搭載したすべての キネティック兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipD_Class_Name</Label>
+    <String>戦艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBattleshipD_Dec</Label>
+    <String>徹甲弾を装備し、 装甲値を100%の効率で 削る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarOverlord_Class_Name</Label>
+    <String>オーバーロード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarOverlord_Dec</Label>
+    <String>汎用性に優れた 大型戦闘艦。 決めかねているが、 立派な棍棒は 欲しいという人に。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCarrier_Class_Name</Label>
+    <String>空母</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCarrier_Dec</Label>
+    <String>価値の高い敵目標の破壊を 狙う、 高速で強力な突撃戦闘機を 搭載する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatar_Class_Name</Label>
+    <String>アバター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarAvatar_Class_Name</Label>
+    <String>アバター-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarL_Class_Name</Label>
+    <String>アバター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarL_Dec</Label>
+    <String>高速ビーム再充填装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarP_Class_Name</Label>
+    <String>アバター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarP_Dec</Label>
+    <String>エネルギーアクセラレータを装備し、 艦に搭載したすべての ビーム兵器の射程が大幅に 伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarD_Class_Name</Label>
+    <String>アバター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAvatarD_Dec</Label>
+    <String>エネルギー撹乱部品を 装備し、 敵のシールド防御をより 効率的に切り裂ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortress_Class_Name</Label>
+    <String>要塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortress_Dec</Label>
+    <String>ミサイル戦闘設計の 巨大艦艇。 とにかくミサイルの数が 凄まじい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFortress_Class_Name</Label>
+    <String>要塞-R</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarFortress_Dec</Label>
+    <String>ミサイル戦闘設計の 巨大艦艇。 とにかくミサイルの数が 凄まじい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressL_Class_Name</Label>
+    <String>要塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressL_Dec</Label>
+    <String>ミサイル兵器補助装置を 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressP_Class_Name</Label>
+    <String>要塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressP_Dec</Label>
+    <String>スリングショットブースターを装備し、 艦のミサイル兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressD_Class_Name</Label>
+    <String>要塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFortressD_Dec</Label>
+    <String>クラスター弾頭を装備し、 ミサイル兵器が ポイントディフェンスを 100%の効率で 打ち破れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnought_Class_Name</Label>
+    <String>ドレッドノート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnought_Dec</Label>
+    <String>キネティック戦闘設計の 巨大艦艇。 現れた場所の不動産価値を 低下させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDreadnought_Class_Name</Label>
+    <String>プロトタイプ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProtoTypeXendarDreadnought_Dec</Label>
+    <String>キネティック戦闘設計の 巨大艦艇。 現れた場所の不動産価値を 低下させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtL_Class_Name</Label>
+    <String>ドレッドノート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtL_Dec</Label>
+    <String>高速装填システムを 装備し、 発射速度が向上している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtP_Class_Name</Label>
+    <String>ドレッドノート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtP_Dec</Label>
+    <String>キネティックアクセラレータを装備し、 艦に搭載したすべての キネティック兵器の射程が 大幅に伸びている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtD_Class_Name</Label>
+    <String>ドレッドノート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDreadnoughtD_Dec</Label>
+    <String>徹甲弾を装備し、 装甲値を100%の効率で 削る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTitan_Class_Name</Label>
+    <String>タイタン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTitan_Dec</Label>
+    <String>あらゆる戦闘形態を 想定した設計の [BR]巨大艦艇。 あらゆる方法で敵を殺す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultCarrier_Class_Name</Label>
+    <String>強襲空母</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarAssaultCarrier_Dec</Label>
+    <String>価値の高い敵目標の破壊を 狙う、 高速で強力な突撃戦闘機を 搭載する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarColony_Class_Name</Label>
+    <String>コロニー船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarColony_Dec</Label>
+    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarConstructor_Class_Name</Label>
+    <String>建設船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarConstructor_Dec</Label>
+    <String>宇宙基地を建造できる、 大型だが脆い艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBasicConstructor_Class_Name</Label>
+    <String>基本型建設船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBasicConstructor_Dec</Label>
+    <String>宇宙基地を建造できる、 大型だが脆い艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarEarthUnitTransport_Class_Name</Label>
+    <String>ユニット輸送船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarEarthUnitTransport_Dec</Label>
+    <String>重要な市民を惑星間で 輸送するために [BR]使用する、 非武装の輸送船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTransport_Class_Name</Label>
+    <String>輸送艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTransport_Dec</Label>
+    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFreighter_Class_Name</Label>
+    <String>貨物船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarFreighter_Dec</Label>
+    <String>遠くの惑星と貿易ルートを 確立するのに使う、 大型だが脆い艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneCarrier_Class_Name</Label>
+    <String>ドローン・キャリアー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarDroneCarrier_Dec</Label>
+    <String>敵の支援艇を探し出して 破壊する、 高速で 強力なドローン迎撃機を 搭載する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBeamSupport_Class_Name</Label>
+    <String>ビーム支援艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarBeamSupport_Dec</Label>
+    <String>艦隊全体のビーム兵器と 装甲を強化し、 どんな逆境でも 勝利をつかむ 後押しをする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarMissileSupport_Class_Name</Label>
+    <String>ミサイル支援艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarMissileSupport_Dec</Label>
+    <String>艦隊全体のミサイル兵器と 装甲を強化し、 どんな逆境でも 勝利をつかむ 後押しをする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKineticSupport_Class_Name</Label>
+    <String>キネティック支援艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarKineticSupport_Dec</Label>
+    <String>艦隊全体の キネティック兵器と装甲を 強化し、 どんな逆境でも 勝利をつかむ 後押しをする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTacticalSupport_Class_Name</Label>
+    <String>戦術支援艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarTacticalSupport_Dec</Label>
+    <String>照準から修理まで、 あらゆる面で助けになる。 大艦隊には常に 置いておく価値がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingScout_Class_Name</Label>
+    <String>スカウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingScout_Dec</Label>
+    <String>非武装だが高速で、 センサー範囲に優れる。 戦えば必ず負けるので、 戦闘に 巻き込まないようにすること。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingSurvey_Class_Name</Label>
+    <String>調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingSurvey_Dec</Label>
+    <String>星図の作成と、 何かから逃げることに 向いた長距離船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingColony_Class_Name</Label>
+    <String>コロニー船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarStartingColony_Dec</Label>
+    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarScout_Class_Name</Label>
+    <String>スカウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarScout_Dec</Label>
+    <String>非武装だが高速で、 センサー範囲に優れる。 戦えば必ず負けるので、 戦闘に 巻き込まないようにすること。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarCutter_Class_Name</Label>
+    <String>バトルアックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 装備した中距離艦。 その名に恥じない性能だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarDefender_Class_Name</Label>
+    <String>防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarDefender_Dec</Label>
+    <String>ポイントディフェンスを 装備した 中距離ミサイル艇。 強烈な一撃を放つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarGunboat_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarSurvey_Class_Name</Label>
+    <String>調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarSurvey_Dec</Label>
+    <String>星図の作成と、 何かから逃げることに 向いた長距離船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFrigate_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarOverlord_Class_Name</Label>
+    <String>オーバーロード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarOverlord_Dec</Label>
+    <String>汎用性に優れた 大型戦闘艦。 決めかねているが、 立派な棍棒は 欲しいという人に。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarColony_Class_Name</Label>
+    <String>コロニー船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarColony_Dec</Label>
+    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarConstructor_Class_Name</Label>
+    <String>建設船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarConstructor_Dec</Label>
+    <String>宇宙基地を建造できる、 大型だが脆い艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFreighter_Class_Name</Label>
+    <String>貨物船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarFreighter_Dec</Label>
+    <String>遠くの惑星と貿易ルートを 確立するのに使う、 大型だが脆い艦船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarTransport_Class_Name</Label>
+    <String>輸送艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AwardXendarTransport_Dec</Label>
+    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGuardian_Class_Name</Label>
+    <String>守護</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGuardian_Dec</Label>
+    <String>短射程で、 キネティック戦闘に 最適化されている。 気性の 荒い小さな投石屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGuardian_Class_Name</Label>
+    <String>守護</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGuardian_Dec</Label>
+    <String>短射程で、 キネティック戦闘に 最適化されている。 気性の 荒い小さな投石屋だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGunboat_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGunboat_Class_Name</Label>
+    <String>砲艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarGunboat_Dec</Label>
+    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarFrigate_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignXendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarFrigate_Class_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignAIDefenseXendarFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignTransport_Class_Name</Label>
+    <String>貨物船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XendarCampaignTransport_Dec</Label>
+    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+  </StringTable>
+ 
+</StringTableList>

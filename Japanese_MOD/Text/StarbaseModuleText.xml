@@ -1,0 +1,1426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- StarbaseModuleText.xml -->
+ 
+  <StringTable>
+    <Label>StarbaseDefenseSystem_Name</Label>
+    <String>宇宙基地防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseDefenseSystem_Dec</Label>
+    <String>全タイプの宇宙基地の 防衛能力を[BR]強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseDefenseSystem_ShortDec</Label>
+    <String>全タイプの宇宙基地の 防衛能力を[BR]強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdvancedStarbaseDefenseSystem_Name</Label>
+    <String>高度な宇宙基地防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdvancedStarbaseDefenseSystem_Dec</Label>
+    <String>兵器が増えれば破壊も 増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdvancedStarbaseDefenseSystem_ShortDec</Label>
+    <String>兵器が増えれば破壊も 増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaStarbaseDefenseSystem_Name</Label>
+    <String>オメガ宇宙基地防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>OmegaStarbaseDefenseSystem_Dec</Label>
+    <String>専門化なしで 装備できる兵器全て。</String>
+  </StringTable>
+  <StringTable>
+    <Label>OmegaStarbaseDefenseSystem_ShortDec</Label>
+    <String>専門化なしで 装備できる兵器全て。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ParticleBeamModule_Name</Label>
+    <String>粒子ビーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParticleBeamModule_Dec</Label>
+    <String>粒子ビーム・アレイを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParticleBeamModule_ShortDec</Label>
+    <String>粒子ビーム・アレイを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DisruptorModule_Name</Label>
+    <String>ディスラプター</String>
+  </StringTable>
+  <StringTable>
+    <Label>DisruptorModule_Dec</Label>
+    <String>ディスラプターバンクを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>DisruptorModule_ShortDec</Label>
+    <String>ディスラプターバンクを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaTurretModule_Name</Label>
+    <String>プラズマ砲塔</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaTurretModule_Dec</Label>
+    <String>プラズマ砲塔を追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaTurretModule_ShortDec</Label>
+    <String>プラズマ砲塔を追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhaserArrayModule_Name</Label>
+    <String>フェーザー・アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhaserArrayModule_Dec</Label>
+    <String>フェーザー・アレイを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhaserArrayModule_ShortDec</Label>
+    <String>フェーザー・アレイを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StationaryDoomRayModule_Name</Label>
+    <String>据付型ドゥーム・レイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>StationaryDoomRayModule_Dec</Label>
+    <String>据付型 ドゥーム・レイを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>StationaryDoomRayModule_ShortDec</Label>
+    <String>据付型 ドゥーム・レイを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StingerTurretModule_Name</Label>
+    <String>スティンガー砲塔</String>
+  </StringTable>
+  <StringTable>
+    <Label>StingerTurretModule_Dec</Label>
+    <String>スティンガー砲塔を 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>StingerTurretModule_ShortDec</Label>
+    <String>スティンガー砲塔を 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarpoonSavoModule_Name</Label>
+    <String>ハープーン斉射</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarpoonSavoModule_Dec</Label>
+    <String>ハープーン斉射を追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarpoonSavoModule_ShortDec</Label>
+    <String>ハープーン斉射を追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonicTorpedoArrayModule_Name</Label>
+    <String>光子魚雷アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonicTorpedoArrayModule_Dec</Label>
+    <String>光子魚雷アレイを追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonicTorpedoArrayModule_ShortDec</Label>
+    <String>光子魚雷アレイを追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PhotonLauncherModule_Name</Label>
+    <String>光子ランチャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonLauncherModule_Dec</Label>
+    <String>光子魚雷ランチャーを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>PhotonLauncherModule_ShortDec</Label>
+    <String>光子魚雷ランチャーを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NightmareDeliverySystemModule_Name</Label>
+    <String>ナイトメア投射システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>NightmareDeliverySystemModule_Dec</Label>
+    <String>攻撃者にナイトメアを 届ける</String>
+  </StringTable>
+  <StringTable>
+    <Label>NightmareDeliverySystemModule_ShortDec</Label>
+    <String>攻撃者にナイトメアを 届ける</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RailgunRackModule_Name</Label>
+    <String>レールガン・ラック</String>
+  </StringTable>
+  <StringTable>
+    <Label>RailgunRackModule_Dec</Label>
+    <String>レールガン・ラックを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>RailgunRackModule_ShortDec</Label>
+    <String>レールガン・ラックを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MountedPulseCannonModule_Name</Label>
+    <String>パルスキャノン</String>
+  </StringTable>
+  <StringTable>
+    <Label>MountedPulseCannonModule_Dec</Label>
+    <String>パルスキャノンを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>MountedPulseCannonModule_ShortDec</Label>
+    <String>パルスキャノンを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravitonAcceleratorModule_Name</Label>
+    <String>加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravitonAcceleratorModule_Dec</Label>
+    <String>グラビトン加速器を 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravitonAcceleratorModule_ShortDec</Label>
+    <String>グラビトン加速器を 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumDriverArrayModule_Name</Label>
+    <String>量子ドライバーアレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>QuantumDriverArrayModule_Dec</Label>
+    <String>量子ドライバーを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>QuantumDriverArrayModule_ShortDec</Label>
+    <String>量子ドライバーを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CintificalSingularityDiverModule_Name</Label>
+    <String>シンギュラリティ・ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>CintificalSingularityDiverModule_Dec</Label>
+    <String>シンギュラリティ・ドライバーを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>CintificalSingularityDiverModule_ShortDec</Label>
+    <String>シンギュラリティ・ドライバーを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldGeneratorModule_Name</Label>
+    <String>シールドジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldGeneratorModule_Dec</Label>
+    <String>シールドジェネレーターを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>ShieldGeneratorModule_ShortDec</Label>
+    <String>シールドジェネレーターを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrierArrayModule_Name</Label>
+    <String>バリア・アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierArrayModule_Dec</Label>
+    <String>バリア・アレイシステムを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>BarrierArrayModule_ShortDec</Label>
+    <String>バリア・アレイシステムを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceFieldProjectorModule_Name</Label>
+    <String>フォースフィールド投射機</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceFieldProjectorModule_Dec</Label>
+    <String>フォースフィールド・プロジェクターを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceFieldProjectorModule_ShortDec</Label>
+    <String>フォースフィールド・プロジェクターを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InvulnerabilitySphereModule_Name</Label>
+    <String>難攻不落スフィア</String>
+  </StringTable>
+  <StringTable>
+    <Label>InvulnerabilitySphereModule_Dec</Label>
+    <String>難攻不落スフィア 投射機を追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>InvulnerabilitySphereModule_ShortDec</Label>
+    <String>難攻不落スフィア 投射機を追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDefenseBanksModule_Name</Label>
+    <String>ポイントディフェンス・バンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefenseBanksModule_Dec</Label>
+    <String>ポイントディフェンスシステムを追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>PointDefenseBanksModule_ShortDec</Label>
+    <String>ポイントディフェンスシステムを追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CounterMeasureModule_Name</Label>
+    <String>対抗手段モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>CounterMeasureModule_Dec</Label>
+    <String>対抗手段を追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>CounterMeasureModule_ShortDec</Label>
+    <String>対抗手段を追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroidSentrySystemModule_Name</Label>
+    <String>ドロイド・セントリーシステム</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroidSentrySystemModule_Dec</Label>
+    <String>ドロイド・セントリーを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroidSentrySystemModule_ShortDec</Label>
+    <String>ドロイド・セントリーを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AereonMissileDefenseModule_Name</Label>
+    <String>エアリオン・ミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>AereonMissileDefenseModule_Dec</Label>
+    <String>エアリオン・ミサイル防衛 システムを追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>AereonMissileDefenseModule_ShortDec</Label>
+    <String>エアリオン・ミサイル防衛 システムを追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TitaniumPlateModule_Name</Label>
+    <String>チタニウム板</String>
+  </StringTable>
+  <StringTable>
+    <Label>TitaniumPlateModule_Dec</Label>
+    <String>チタニウムメッキを 追加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>TitaniumPlateModule_ShortDec</Label>
+    <String>チタニウムメッキを 追加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCompositeModule_Name</Label>
+    <String>デュランティウム複合材</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumCompositeModule_Dec</Label>
+    <String>デュランティウム 複合装甲を追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumCompositeModule_ShortDec</Label>
+    <String>デュランティウム 複合装甲を追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KanviumLaminateModule_Name</Label>
+    <String>カンヴィウム・ラミネート</String>
+  </StringTable>
+  <StringTable>
+    <Label>KanviumLaminateModule_Dec</Label>
+    <String>カンヴィウム・ラミネート 装甲を追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>KanviumLaminateModule_ShortDec</Label>
+    <String>カンヴィウム・ラミネート 装甲を追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZeroPointArmorModule_Name</Label>
+    <String>ゼロポイント装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroPointArmorModule_Dec</Label>
+    <String>ゼロポイント装甲を追加</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroPointArmorModule_ShortDec</Label>
+    <String>ゼロポイント装甲を追加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterceptorModule_Name</Label>
+    <String>迎撃機</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterceptorModule_Dec</Label>
+    <String>宇宙基地に 迎撃ドローン5機を配備</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterceptorModule_ShortDec</Label>
+    <String>宇宙基地に 迎撃ドローン5機を配備</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssaultModule_Name</Label>
+    <String>突撃戦闘機</String>
+  </StringTable>
+  <StringTable>
+    <Label>AssaultModule_Dec</Label>
+    <String>宇宙基地に5機の 突撃戦闘機を配備</String>
+  </StringTable>
+  <StringTable>
+    <Label>AssaultModule_ShortDec</Label>
+    <String>宇宙基地に5機の 突撃戦闘機を配備</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PerimeterScannersModule_Name</Label>
+    <String>境界スキャナー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PerimeterScannersModule_Dec</Label>
+    <String>センサー範囲+4</String>
+  </StringTable>
+  <StringTable>
+    <Label>PerimeterScannersModule_ShortDec</Label>
+    <String>センサー範囲+4</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SectorScannerModule_Name</Label>
+    <String>セクタースキャナー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SectorScannerModule_Dec</Label>
+    <String>センサー範囲+8</String>
+  </StringTable>
+  <StringTable>
+    <Label>SectorScannerModule_ShortDec</Label>
+    <String>センサー範囲+8</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SurveillanceSystemModule_Name</Label>
+    <String>監視システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveillanceSystemModule_Dec</Label>
+    <String>センサー範囲+12</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveillanceSystemModule_ShortDec</Label>
+    <String>センサー範囲+12</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumSensorArrayModule_Name</Label>
+    <String>デュランティウム・センサーアレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumSensorArrayModule_Dec</Label>
+    <String>センサー範囲+16</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumSensorArrayModule_ShortDec</Label>
+    <String>センサー範囲+16</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArnorianRelicStudy_Name</Label>
+    <String>アルノーリアン遺物研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorianRelicStudy_Dec</Label>
+    <String>プリカーサーの遺物の 恩恵+25%。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArnorianRelicStudy_ShortDec</Label>
+    <String>プリカーサーの遺物の 恩恵+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorObservatory_Name</Label>
+    <String>プリカーサー観測所</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorObservatory_Dec</Label>
+    <String>どの宇宙基地でも プリカーサーの[BR]遺物と アセンション・ゲートを [BR]研究できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorObservatory_ShortDec</Label>
+    <String>どの宇宙基地でも プリカーサーの[BR]遺物と アセンション・ゲートを [BR]研究できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoArcheologyLabModule_Name</Label>
+    <String>異星考古学研究所</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenoArcheologyLabModule_Dec</Label>
+    <String>どの宇宙基地でも プリカーサーの[BR]遺物と アセンション・ゲートを [BR]研究できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenoArcheologyLabModule_ShortDec</Label>
+    <String>どの宇宙基地でも プリカーサーの[BR]遺物と アセンション・ゲートを [BR]研究できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionStudies_Name</Label>
+    <String>アセンションゲート研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>AscensionStudies_Dec</Label>
+    <String>宇宙基地がアセンションの 秘密を探れるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AscensionStudies_ShortDec</Label>
+    <String>宇宙基地がアセンションの 秘密を探れるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientStudiesCenterModule_Name</Label>
+    <String>古代研究センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientStudiesCenterModule_Dec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientStudiesCenterModule_ShortDec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoArcheologyInstituteModule_Name</Label>
+    <String>異星考古学研究所</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenoArcheologyInstituteModule_Dec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenoArcheologyInstituteModule_ShortDec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEngineeringCenter_Name</Label>
+    <String>プリカーサー工学センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEngineeringCenter_Dec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEngineeringCenter_ShortDec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorStudiesCenterModule_Name</Label>
+    <String>プリカーサー研究センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorStudiesCenterModule_Dec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorStudiesCenterModule_ShortDec</Label>
+    <String>遺物からのボーナスを増加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SupportFieldStabilizationModule_Name</Label>
+    <String>サポートフィールド安定化</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupportFieldStabilizationModule_Dec</Label>
+    <String>宇宙基地の効果範囲を 2拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupportFieldStabilizationModule_ShortDec</Label>
+    <String>宇宙基地の効果範囲を 2拡大</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChaoticParticleAbsorptionSystemModule_Name</Label>
+    <String>探査支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticParticleAbsorptionSystemModule_Dec</Label>
+    <String>宇宙基地の効果範囲を 2拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>ChaoticParticleAbsorptionSystemModule_ShortDec</Label>
+    <String>宇宙基地の効果範囲を 2拡大</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryRingModule_Name</Label>
+    <String>軍事リング</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryRingModule_Dec</Label>
+    <String>宇宙基地を文明とその 資産の[BR]保護に特化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryRingModule_ShortDec</Label>
+    <String>宇宙基地を文明とその 資産の[BR]保護に特化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenseNetworkModule_Name</Label>
+    <String>防衛ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenseNetworkModule_Dec</Label>
+    <String>付近の艦船の攻撃力と 防御力が向上</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenseNetworkModule_ShortDec</Label>
+    <String>付近の艦船の攻撃力と 防御力が向上</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SectorDefenseGridModule_Name</Label>
+    <String>セクター防衛グリッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>SectorDefenseGridModule_Dec</Label>
+    <String>付近の艦船の攻撃力と 防御力が向上</String>
+  </StringTable>
+  <StringTable>
+    <Label>SectorDefenseGridModule_ShortDec</Label>
+    <String>付近の艦船の攻撃力と 防御力が向上</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnergyMagnificationModule_Name</Label>
+    <String>エネルギー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyMagnificationModule_Dec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyMagnificationModule_ShortDec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnergyMagnificationArrayModule_Name</Label>
+    <String>エネルギー増幅アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyMagnificationArrayModule_Dec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyMagnificationArrayModule_ShortDec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnergyAccelerationGridModule_Name</Label>
+    <String>エネルギー加速グリッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyAccelerationGridModule_Dec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EnergyAccelerationGridModule_ShortDec</Label>
+    <String>付近の艦船のビーム攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceSystemModule_Name</Label>
+    <String>ミサイル誘導システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceSystemModule_Dec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceSystemModule_ShortDec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceArrayModule_Name</Label>
+    <String>ミサイル誘導アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceArrayModule_Dec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceArrayModule_ShortDec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileGuidanceNetworkModule_Name</Label>
+    <String>ミサイル誘導ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceNetworkModule_Dec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MissileGuidanceNetworkModule_ShortDec</Label>
+    <String>付近の艦船の ミサイル攻撃を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialDamperModule_Name</Label>
+    <String>慣性ダンパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialDamperModule_Dec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialDamperModule_ShortDec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InertialFieldProjectorModule_Name</Label>
+    <String>慣性フィールドプロジェクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialFieldProjectorModule_Dec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>InertialFieldProjectorModule_ShortDec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SelectiveInertiaModifierModule_Name</Label>
+    <String>選択的慣性変更装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>SelectiveInertiaModifierModule_Dec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SelectiveInertiaModifierModule_ShortDec</Label>
+    <String>付近の艦船の キネティック攻撃を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldAugmenterModule_Name</Label>
+    <String>フィールド増強装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmenterModule_Dec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmenterModule_ShortDec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldAugmentationArrayModule_Name</Label>
+    <String>フィールド増強アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationArrayModule_Dec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationArrayModule_ShortDec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FieldAugmentationNetworkModule_Name</Label>
+    <String>フィールド増強 ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationNetworkModule_Dec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FieldAugmentationNetworkModule_ShortDec</Label>
+    <String>付近の艦船の シールド強度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingleDisruptorModule_Name</Label>
+    <String>単一ディスラプター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SingleDisruptorModule_Dec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SingleDisruptorModule_ShortDec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetedEMPModule_Name</Label>
+    <String>標的型EMP</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetedEMPModule_Dec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TargetedEMPModule_ShortDec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DroneInterceptorModule_Name</Label>
+    <String>ドローン迎撃機</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneInterceptorModule_Dec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DroneInterceptorModule_ShortDec</Label>
+    <String>付近の艦船の ポイントディフェンスを 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntegrityFieldModule_Name</Label>
+    <String>インテグリティ・フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityFieldModule_Dec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntegrityFieldModule_ShortDec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HullEnhancementfieldModule_Name</Label>
+    <String>船体強化フィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullEnhancementfieldModule_Dec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>HullEnhancementfieldModule_ShortDec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceIntegrityArrayModule_Name</Label>
+    <String>亜空間保全アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceIntegrityArrayModule_Dec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceIntegrityArrayModule_ShortDec</Label>
+    <String>付近の艦船の装甲値を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlipstreamGeneratorModule_Name</Label>
+    <String>スリップストリーム発生機</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamGeneratorModule_Dec</Label>
+    <String>付近の艦船の移動力が向上</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlipstreamGeneratorModule_ShortDec</Label>
+    <String>付近の艦船の移動力が向上</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellerWakeGeneratorModule_Name</Label>
+    <String>恒星航跡ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellerWakeGeneratorModule_Dec</Label>
+    <String>付近の艦船の移動力が向上</String>
+  </StringTable>
+  <StringTable>
+    <Label>StellerWakeGeneratorModule_ShortDec</Label>
+    <String>付近の艦船の移動力が向上</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GravityFieldGeneratorModule_Name</Label>
+    <String>重力場ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravityFieldGeneratorModule_Dec</Label>
+    <String>付近の敵艦船の 移動力を低下</String>
+  </StringTable>
+  <StringTable>
+    <Label>GravityFieldGeneratorModule_ShortDec</Label>
+    <String>付近の敵艦船の 移動力を低下</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TractorBeamModule_Name</Label>
+    <String>トラクタービーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TractorBeamModule_Dec</Label>
+    <String>付近の敵艦船の 移動力を低下</String>
+  </StringTable>
+  <StringTable>
+    <Label>TractorBeamModule_ShortDec</Label>
+    <String>付近の敵艦船の 移動力を低下</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicRingModule_Name</Label>
+    <String>経済リング</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicRingModule_Dec</Label>
+    <String>宇宙基地をコア惑星の 経済構築に[BR]特化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicRingModule_ShortDec</Label>
+    <String>宇宙基地をコア惑星の 経済構築に[BR]特化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseFactoryModule_Name</Label>
+    <String>宇宙基地内工場</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseFactoryModule_Dec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseFactoryModule_ShortDec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZeroGScalingModule_Name</Label>
+    <String>無重力スケーリング</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroGScalingModule_Dec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroGScalingModule_ShortDec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalReplicatorModule_Name</Label>
+    <String>軌道レプリケーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalReplicatorModule_Dec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalReplicatorModule_ShortDec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarCollectorModule_Name</Label>
+    <String>星間収集機</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarCollectorModule_Dec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarCollectorModule_ShortDec</Label>
+    <String>付近の惑星の製造を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseLaboratoryModule_Name</Label>
+    <String>宇宙基地内研究所</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseLaboratoryModule_Dec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseLaboratoryModule_ShortDec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZeroGExperimentationModule_Name</Label>
+    <String>無重力実験場</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroGExperimentationModule_Dec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZeroGExperimentationModule_ShortDec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalResearchCenterModule_Name</Label>
+    <String>軌道リサーチセンター</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalResearchCenterModule_Dec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalResearchCenterModule_ShortDec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalInstituteModule_Name</Label>
+    <String>軌道研究所</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalInstituteModule_Dec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalInstituteModule_ShortDec</Label>
+    <String>付近の惑星の研究を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseMarket_Name</Label>
+    <String>宇宙基地内市場</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseMarket_Dec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseMarket_ShortDec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalShoppingCenter_Name</Label>
+    <String>軌道ショッピングセンター</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalShoppingCenter_Dec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrbitalShoppingCenter_ShortDec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbasePromenade_Name</Label>
+    <String>宇宙基地プロムナード</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbasePromenade_Dec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbasePromenade_ShortDec</Label>
+    <String>付近の惑星の収入を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FranchiseCenter_Name</Label>
+    <String>フランチャイズセンター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FranchiseCenter_Dec</Label>
+    <String>付近の惑星の収入と 影響力をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>FranchiseCenter_ShortDec</Label>
+    <String>付近の惑星の収入と 影響力をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePostModule_Name</Label>
+    <String>貿易ステーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradePostModule_Dec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradePostModule_ShortDec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenterModule_Name</Label>
+    <String>貿易センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeCenterModule_Dec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradeCenterModule_ShortDec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradingHubModule_Name</Label>
+    <String>貿易ハブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradingHubModule_Dec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradingHubModule_ShortDec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradingMechaModule_Name</Label>
+    <String>貿易のメッカ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradingMechaModule_Dec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradingMechaModule_ShortDec</Label>
+    <String>効果範囲内の惑星の 貿易ルートの[BR]収入を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultureRingModule_Name</Label>
+    <String>文化リング</String>
+  </StringTable>
+  <StringTable>
+    <Label>CultureRingModule_Dec</Label>
+    <String>宇宙基地を、 銀河全体に影響力を 広める役目に充てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>CultureRingModule_ShortDec</Label>
+    <String>宇宙基地を、 銀河全体に影響力を 広める役目に充てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalForumModule_Name</Label>
+    <String>文化フォーラム</String>
+  </StringTable>
+  <StringTable>
+    <Label>CulturalForumModule_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>CulturalForumModule_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InformationHubModule_Name</Label>
+    <String>情報ハブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>InformationHubModule_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>InformationHubModule_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarExchangeModule_Name</Label>
+    <String>星間交流所</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarExchangeModule_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarExchangeModule_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarEmbassyModule_Name</Label>
+    <String>星間大使館</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarEmbassyModule_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarEmbassyModule_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarMinistryModule_Name</Label>
+    <String>星間省</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarMinistryModule_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstellarMinistryModule_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndoctrinationCenter_Name</Label>
+    <String>教化センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>IndoctrinationCenter_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>IndoctrinationCenter_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HiveMindCenter_Name</Label>
+    <String>ハイヴマインド</String>
+  </StringTable>
+  <StringTable>
+    <Label>HiveMindCenter_Dec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>HiveMindCenter_ShortDec</Label>
+    <String>文化の影響力拡大を補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseFortifcationModule_Name</Label>
+    <String>宇宙基地要塞化モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseFortifcationModule_Dec</Label>
+    <String>宇宙基地の効果範囲内の [BR]味方艦船の防御力を 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarbaseFortifcationModule_ShortDec</Label>
+    <String>宇宙基地の効果範囲内の [BR]味方艦船の防御力を 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstelerDefenseModule_Name</Label>
+    <String>星間防衛モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstelerDefenseModule_Dec</Label>
+    <String>自文明の全艦船の移動力を [BR]ブーストし、 宇宙基地の効果範囲[BR]内の 敵艦船の移動力を 減少させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>InterstelerDefenseModule_ShortDec</Label>
+    <String>自文明の全艦船の移動力を [BR]ブーストし、 宇宙基地の効果範囲[BR]内の 敵艦船の移動力を 減少させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZalonDefenseSystemModule_Name</Label>
+    <String>ザロン防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZalonDefenseSystemModule_Dec</Label>
+    <String>宇宙基地の効果範囲内で、 味方のすべての艦船の 攻撃を高め、 敵の防御を弱める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZalonDefenseSystemModule_ShortDec</Label>
+    <String>宇宙基地の効果範囲内で、 味方のすべての艦船の 攻撃を高め、 敵の防御を弱める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningRingModule_Name</Label>
+    <String>採掘リング</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningRingModule_Dec</Label>
+    <String>宇宙基地を戦略資源の 採掘に充てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningRingModule_ShortDec</Label>
+    <String>宇宙基地を戦略資源の 採掘に充てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningBarrackModule_Name</Label>
+    <String>鉱山兵舎</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningBarrackModule_Dec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningBarrackModule_ShortDec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningHeadquarterModule_Name</Label>
+    <String>採掘司令部</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningHeadquarterModule_Dec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningHeadquarterModule_ShortDec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ExtractionCenterModule_Name</Label>
+    <String>抽出センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>ExtractionCenterModule_Dec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ExtractionCenterModule_ShortDec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResourceSectorModule_Name</Label>
+    <String>資源セクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourceSectorModule_Dec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourceSectorModule_ShortDec</Label>
+    <String>資源の収量をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionExtractorModule_Name</Label>
+    <String>プロメシオン抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>PromethionExtractorModule_Dec</Label>
+    <String>プロメシオン資源の収量を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>PromethionExtractorModule_ShortDec</Label>
+    <String>プロメシオン資源の収量を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumExtractorModule_Name</Label>
+    <String>ツリウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumExtractorModule_Dec</Label>
+    <String>ツリウム資源の収量を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumExtractorModule_ShortDec</Label>
+    <String>ツリウム資源の収量を ブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntiMatterExtractorModule_Name</Label>
+    <String>反物質抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>AntiMatterExtractorModule_Dec</Label>
+    <String>接続している反物質資源の 産出量を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>AntiMatterExtractorModule_ShortDec</Label>
+    <String>接続している反物質資源の 産出量を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumExtractorModule_Name</Label>
+    <String>デュランティウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumExtractorModule_Dec</Label>
+    <String>デュランティウム資源の 収量をブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>DurantiumExtractorModule_ShortDec</Label>
+    <String>デュランティウム資源の 収量をブースト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumExtractorModule_Name</Label>
+    <String>エレリウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>EleriumExtractorModule_Dec</Label>
+    <String>エレリウム資源の収量を ブースト</String>
+  </StringTable>
+  <StringTable>
+    <Label>EleriumExtractorModule_ShortDec</Label>
+    <String>エレリウム資源の収量を ブースト</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

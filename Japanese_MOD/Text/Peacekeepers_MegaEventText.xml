@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_Name</Label>
+    <String>ピースキーパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_Dec</Label>
+    <String>銀河のすべての戦争を 止めるため、 ピースキーパーが 到来した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Peacekeepers_Peacekeepers_ShortDec</Label>
+    <String>銀河のすべての戦争を 止めるため、 ピースキーパーが 到来した。</String>
+  </StringTable>
+ 
+</StringTableList>

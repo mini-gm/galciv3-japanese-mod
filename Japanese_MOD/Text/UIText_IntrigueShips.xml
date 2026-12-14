@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>CrisisArchangelShip_Name</Label>
+    <String>アークエンジェル</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisisArchangelShip_Dec</Label>
+    <String>惑星一つ分の希望がこの 艦に込められた。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisGoliathShip_Name</Label>
+    <String>ゴリアテ</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisisGoliathShip_Dec</Label>
+    <String>十分に大きな大砲で 解決できない問題には、 まだ出会ったことがない。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisRetributionShip_Name</Label>
+    <String>報復</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisisRetributionShip_Dec</Label>
+    <String>船体には何百万もの名前が 刻まれている。 制御者の非情さによって 命を奪われた 犠牲者一人一人の名だ。 この艦はその一人一人の 仇を討つことを 願っている。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisMessengerShip_Name</Label>
+    <String>メッセンジャー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisisMessengerShip_Dec</Label>
+    <String>彼方の制御者に メッセージを届けるため、 宇宙の果てまで 旅できるよう建造された。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisTimelessShip_Name</Label>
+    <String>タイムレス</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrisisTimelessShip_Dec</Label>
+    <String>タイムレスは通常の時間の 外に存在できる フィールドを生成する。 それによって、 我々の知る物理法則の 限界を破ることができる。 これが我々の知る銀河を 損なわないことを願う。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentAristocracyShip_Name</Label>
+    <String>フレイル</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentAristocracyShip_Dec</Label>
+    <String>当初は奴隷の反乱を 暴力的に鎮圧するために 建造されたフレイルは、 敵の軍艦の破壊にも 同じくらい効果的だ。 この艦は非常に 恐れられており、 奴隷が働く畑にフレイルの 影を再現する看板を 立てる 所有者もいるほどだ。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentCoalitionShip_Name</Label>
+    <String>パトリオット</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentCoalitionShip_Dec</Label>
+    <String>この重武装艦こそ、 絶望的な時に我々を 救うのにまさに 必要なものかもしれない。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentCommunionShip_Name</Label>
+    <String>コミッサール</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentCommunionShip_Dec</Label>
+    <String>コミッサールは銀河で最も 豪華な艦であり、 1万人以上の市民を 優雅にもてなすことができる。 セレブリティや要人の 予定を絶えず組むことで、 周回する惑星に 士気+20をもたらす。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentEmpireShip_Name</Label>
+    <String>エンフォーサー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentEmpireShip_Dec</Label>
+    <String>この大型軍艦は侵攻を 指揮するために 建造された。 周回する惑星の全生産を 25%高める製造 プラットフォームまで 備えている。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentFederationShip_Name</Label>
+    <String>銀河大統領</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentFederationShip_Dec</Label>
+    <String>地域の問題や 不要な官僚制を 直接解決することで、 銀河大統領は 周回する惑星に 生産+50%をもたらす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentJihadShip_Name</Label>
+    <String>審問官</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentJihadShip_Dec</Label>
+    <String>主に戦闘用に 設計されているが、 インクイジターは 周回する惑星に 軍事生産+25%ももたらす。 これは艦固有の 能力というより、 その存在がもたらす 威圧効果によるものだ。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentKingdomShip_Name</Label>
+    <String>総督</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentKingdomShip_Dec</Label>
+    <String>総督は惑星を 征服するために 建造された。 攻撃を指揮することから、 次の星系へ移る前に 再建できるよう周回する 惑星の全生産を 20%高めることまで 行う。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentMonarchyShip_Name</Label>
+    <String>王女</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentMonarchyShip_Dec</Label>
+    <String>王女は我らが君主の 左手であり、 その監督により、 彼女の艦が周回する惑星に 収入+25%と 士気+25%がもたらされる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentMonarchyShip2_Name</Label>
+    <String>王子</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentMonarchyShip2_Dec</Label>
+    <String>王子は我らが君主の 右手であり、 その監督により、 彼の艦が周回する惑星に 軍事生産+25%がもたらされる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentOligarchyShip_Name</Label>
+    <String>見えざる手</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentOligarchyShip_Dec</Label>
+    <String>見えざる手は、 惑星全体の金融取引を 監視できる。 そのデータを、 どんなに 小さな投資家にも、 資金を必要とする全ての 者にも提供し、 円滑に 取引できるようにする。 これにより、 周回する惑星に 収入+100%がもたらされる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentPlutocracyShip_Name</Label>
+    <String>ジェロン行政官</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentPlutocracyShip_Dec</Label>
+    <String>ジェロン行政官は天才だ。 彼の監督は 周回する 惑星のほぼあらゆる面を 改善し、 研究+10%、 収入+10%、 生産+10%、 士気+10%をもたらす。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentRepublicShip_Name</Label>
+    <String>首相の宇宙船</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentRepublicShip_Dec</Label>
+    <String>首相の直接の監督が惑星に 活力を与え、 全生産、 影響力、 士気に +30%をもたらす。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentScientificShip_Name</Label>
+    <String>科学皇帝</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentScientificShip_Dec</Label>
+    <String>科学皇帝は分子レベルでの 大規模な相互作用を シミュレートできる。 この能力を周回する惑星に 提供することで、 研究+50%をもたらす。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentSingularityShip_Name</Label>
+    <String>AIオーバーマインド</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentSingularityShip_Dec</Label>
+    <String>オーバーマインドは 周回する惑星の生産を 高めるが、 その真の力はその 伝説にある。 黒曜石の月のように 周回し、 周回する惑星に 影響力+100%と 社会生産力+100%をもたらす。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentTheocracyShip_Name</Label>
+    <String>信仰の守護者</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentTheocracyShip_Dec</Label>
+    <String>神の恩寵の象徴。 その姿は 周回する惑星全体の 信仰心を奮い立たせ、 士気+5をもたらす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentUnityShip_Name</Label>
+    <String>長官</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GovernmentUnityShip_Dec</Label>
+    <String>長官は周回する惑星の 製造システムを連携させ、 全生産に+5をもたらす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent00_Name</Label>
+    <String>政府の紋章</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent00_Dec</Label>
+    <String>政府艦は維持費を払わない</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent01_Name</Label>
+    <String>信仰の守護者</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent01_Dec</Label>
+    <String>この艦が 周回している惑星の 士気+5。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent02_Name</Label>
+    <String>長官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent02_Dec</Label>
+    <String>この艦が 周回している惑星の 生産+5。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent03_Name</Label>
+    <String>首相の宇宙船</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent03_Dec</Label>
+    <String>この艦が 周回している惑星の 全生産、 影響力、 士気+30%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent04_Name</Label>
+    <String>王子</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent04_Dec</Label>
+    <String>この艦が 周回している惑星の 艦船生産+25%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent05_Name</Label>
+    <String>王女</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent05_Dec</Label>
+    <String>この艦が 周回している惑星の 収入+25%、 士気+25%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent06_Name</Label>
+    <String>見えざる手</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent06_Dec</Label>
+    <String>この艦が 周回している惑星の 収入+100%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent07_Name</Label>
+    <String>審問官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent07_Dec</Label>
+    <String>この艦が 周回している惑星の 艦船生産+25%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent08_Name</Label>
+    <String>エンフォーサー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent08_Dec</Label>
+    <String>この艦が 周回している惑星の 生産+25%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent09_Name</Label>
+    <String>AIオーバーマインド</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent09_Dec</Label>
+    <String>この艦が 周回している惑星の 影響力+100%、 社会生産力+100%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent10_Name</Label>
+    <String>銀河大統領</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent10_Dec</Label>
+    <String>この艦が 周回している惑星の 生産+50%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent11_Name</Label>
+    <String>コミッサール</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent11_Dec</Label>
+    <String>この艦が 周回している惑星の 士気+20。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent12_Name</Label>
+    <String>総督</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent12_Dec</Label>
+    <String>この艦が 周回している惑星の 生産+5。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent13_Name</Label>
+    <String>科学皇帝</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent13_Dec</Label>
+    <String>この艦が 周回している惑星の 研究+50%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent14_Name</Label>
+    <String>ジェロン行政官</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GovernmentShipComponent14_Dec</Label>
+    <String>この艦が 周回している惑星の研究、 生産、 士気、 収入+10%。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisTimelessShipComponent_Name</Label>
+    <String>リアルタイム・エンジン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisTimelessShipComponent_Dec</Label>
+    <String>タイムレスを通常の時間の 外に存在させることで、 ほぼ瞬時に移動でき、 戦闘で攻撃を 当てることはほぼ 不可能になる。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisMessengerShipComponent_Name</Label>
+    <String>無限エコー中継器</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisMessengerShipComponent_Dec</Label>
+    <String>既知宇宙の限界を超えて 信号を送り、 彼方の何者かに メッセージを届けようと 試みるために開発された。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisArchangelShipComponent_Name</Label>
+    <String>タラリア・エンジン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrisisArchangelShipComponent_Dec</Label>
+    <String>このエンジンは長くは 燃焼できない。 だが最初の一回で我々を 救えなければ、 その後に 必要になることもほとんどない。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Starbase_DebuffGrowth_Name</Label>
+    <String>アスパイア宇宙基地</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Starbase_DebuffIncome_Name</Label>
+    <String>アスパイア宇宙基地</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Starbase_BuffManufacturing_Name</Label>
+    <String>アスパイア製造宇宙基地</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Starbase_BuffIncome_Name</Label>
+    <String>アスパイア収入宇宙基地</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Starbase_Base_Name</Label>
+    <String>アスパイア宇宙基地</String>
+  </StringTable>
+   
+</StringTableList>

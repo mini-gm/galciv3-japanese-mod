@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_Name</Label>
+    <String>ドレッドロードの帰還</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_Dec</Label>
+    <String>休眠していた ドレッドロードの コロニーが目覚めた。 彼らが強大になりすぎて 銀河のあらゆる生命を 一掃してしまう前に、 阻止しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreadLordsReturn_DreadLordsReturn_ShortDec</Label>
+    <String>休眠していた ドレッドロードの コロニーが目覚めた。 彼らが強大になりすぎて 銀河のあらゆる生命を 一掃してしまう前に、 阻止しなければならない。</String>
+  </StringTable>
+ 
+</StringTableList>

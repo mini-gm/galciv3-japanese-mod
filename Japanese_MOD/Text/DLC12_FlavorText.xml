@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+		    <Text>お前に存在する許可は 与えられていない、 異星人。 我々がそれを処理する前に 手短に話せ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>会話ハンドシェイク・プロトコルを開始するため、 標準化された挨拶を 提示してください。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>まあ、 なんて素敵! 新鮮な異星人! 美味しそう!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>病んだ、 病んだ、 混沌のこんにちは! お前はもうすぐ 喰われるぞ、 異星人。 飢えた眼がやって来る。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+		</FlavorTextDef>
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+		    <Text>落ち着いてください。 危害を 加えるつもりはありません。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>平和のうちにご挨拶します、 見知らぬ異星人よ。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>私達は美味しく、 そして平和的です、 親切な異星人よ。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>わかった。 我々は平和のために来た、 見知らぬ異星人よ。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+		</FlavorTextDef>	
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			 <Text>我々が存在するのにお前の 許可など要らん。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>普通に「こんにちは」と 言うのはどうだろう、 見知らぬ異星人よ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>口を慎め、 異星人。 舌だけでなく口全体をな。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>気をつけろ、 異星人。 喰われるのはそっちかもしれんぞ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+      </FlavorTextDef>
+		
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>またしても哀れな異星人が 画面を横切る。 一体何の用だ?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+			<Text>標準化された挨拶を 省略し、 簡易チャットプロトコルに 移行:ご機嫌いかがですか?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>素晴らしい! またあの 愉快な異星人さんたちね。 何かご用かしら、 子猫ちゃん?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>悩ましいご挨拶! ハイハイ、 バイ、 イック。 失礼。 ここでは時間の 流れが...... 違うのだ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>Scryve_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>お前の鎖もここまでだ、 野蛮人。 今こそお前たちの 文明という汚れを 銀河から拭い去ってやる。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>標準戦争プロトコルに 基づき、 我々による貴殿らの殲滅を 許可するための全書類が 提出済みであり、 今後も 引き続き提出される。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>ねえプリンちゃん、 ファミシュト卿の 結社でちょっとおしゃべりしたんだけど、 残念ながらあなた方と 戦争することに 決まったの。 心からお悔やみ申し 上げるわ。 長引かせるのはやめましょうね、 などなど。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>秩序ある存在よ、 お前はまもなく 無秩序となる。 戦争が始まる。 混沌が支配する混沌が 支配する混沌が支配する。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>かつての我々と同様、 お前は自らの価値を 証明した、 異星人。 我々はこの戦争を 終わらせ、 お前を 生かしておくことにした。 受け入れるか?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>この戦争は破壊的であり、 多くの記録の喪失を 招いた。 終わらせねばならない。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>良い知らせよ、 あなた! この恐ろしい戦争はもう 過去のものにできるわ。 あなたが私達と 同じくらい終わらせる 気になってくれればね。 私達はとっても、 その気よ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>秩序はもうしばらく残る、 くそっ。 我々は平和を望む。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>到底あり得ないように 思えるが、 お前は我々が 必要とするものを 持っている。 その見返りに、 こちらも何かを与えよう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>相互交換のための交流が、 当方の 必要な全当局によって 承認されました。 そちらはいかがですか?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>申し出を持ってきたわ、 美味しそうな異星人さん。 受けるのが賢明よ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>与える奪う、 与える奪う、 奪う奪う。 我々は与える。 お前も与える。 誰もが奪う。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>Scryve_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>申し出を受け入れよう、 野蛮人。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+			</Requirements>
+		    <Text>受諾します。 臨時相互交換ファイルを 作成する 必要がありますが、 それ自体が喜びです。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>なんて 思いがけないご馳走! 喜んで 条件をお受けするわ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>そうだ、 そうだ。 受け入れれば、 全ての 秩序ある文明をより早く 喰らい尽くせる。 受け入れる。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TALK_Scryve_GENERAL</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+			</Requirements>
+			<Text>世間話をしている 暇はない、 野蛮人。 お前のような輩とはな。</Text>
+			<Text>無礼な異星人どもを 屈服させるのは 忙しい仕事なのだ、 野蛮人。 手短にしろ。</Text>
+			<Text>我々はこの宙域を何千年も 支配してきた、 異星人。 お前たちが消え去った 後も、 さらに何千年も支配し 続けるだろう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>文明間 チャットプロトコルを 開始。 全ログ記録を最大に設定。</Text>
+      <Text>会えて嬉しいです! そうじゃないなら 別ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
+      <Text>標準低誠意挨拶を 展開しました。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+
+    
+    <FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+			</Requirements>
+		    <Text>こんにちは、 愛しい人! また会えてなんて 素敵なの!</Text>
+		    <Text>あなた、 私達の画面にあなたが 映るのはいつだって 嬉しいわ。 見ているだけで食欲が 湧いてくるもの。</Text>
+		    <Text>あら、 私達の一番大切で、 一番美味しいお友達じゃない。 ああ、 なんて幸せな日!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+			</Requirements>
+		    <Text>楽しい世間話だと? 忌まわしい! だが、 どうしてもと言うなら。</Text>
+		    <Text>怒り怒り怒り! こんにちは、 ご機嫌いかが? 怒り怒り怒り。</Text>
+		    <Text>この秩序ある宙域の 思考はひどい。 整いすぎている! 言葉も大差ないが、 そうだな、 それも分かち合おう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+      </Requirements>
+      <Text>こちらこそ会えて 嬉しいよ、 ファミシュト。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
+      </Requirements>
+      <Text>本題に入ろう、 ファミシュト。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+      </Requirements>
+      <Text>では本題に入ろう。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
+      </Requirements>
+      <Text>こっちもお前との 世間話はもう終わりだ、 スクライヴ。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+		<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+      </Requirements>
+      <Text>お、 おう。 こちらこそ会えて 嬉しいよ。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Xraki</SpeakerFaction>
+      </Requirements>
+      <Text>少し落ち着け、 クラキ。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+			<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>こちらも楽しい会話を 期待しているよ。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
+      </Requirements>
+      <Text>お前と話すのは骨が 折れそうだな?</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	</FlavorTextDef>
+	
+	
+	
+	
+</FlavorTextDefs>

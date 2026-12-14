@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Name</Label>
+    <String>スナティの復讐</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Name</Label>
+    <String>スナティの復讐</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Dec</Label>
+    <String>千年にわたって自分たちを 閉じ込めてきた 刑務所惑星から脱出する、 無慈悲なスナティの種族を 率いよ。 彼らの 神であるドレッドロードを 打ち倒した種族に復讐を 果たすよう、 彼らを導け。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_ShortDec</Label>
+    <String>千年にわたって自分たちを 閉じ込めてきた 刑務所惑星から脱出する、 無慈悲なスナティの種族を 率いよ。 彼らの 神であるドレッドロードを 打ち倒した種族に復讐を 果たすよう、 彼らを導け。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_DLC_SNATHI_Name</Label>
+    <String>スナティ・リベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_Snathi_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_FACTION_SNATHI_WARDENS_Name</Label>
+    <String>アルノラン・ウォーデンズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_FACTION_PIRATES_Name</Label>
+    <String>宇宙海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_CaptureTheRevenge_Message</Label>
+    <String>T.A.S. リベンジ IIIを鹵獲する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_SurveyArea_Message</Label>
+    <String>区域を調査する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DefeattheWardens_Message</Label>
+    <String>ウォーデンズを 倒す(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_ColonizeStepstone_Message</Label>
+    <String>ステップストーンを コロニー化する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DestroyTerrans_Message</Label>
+    <String>テランを殲滅する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_SnathiPrime_Message</Label>
+    <String>スナティ・プライムを 奪還する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RevengeoftheSnathi_Revenge_DestroyDrengin_Message</Label>
+    <String>ドレンジンを 撃破する(任意)</String>
+  </StringTable>
+ 
+</StringTableList>

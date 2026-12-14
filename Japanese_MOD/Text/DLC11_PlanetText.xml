@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+     <!-- Tywom -->	
+<StringTable><Label>PlanetAlphaRepeculaeI_Name</Label><String>アルファ・レペキュラエ I</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeII_Name</Label><String>アルファ・レペキュラエ II</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeIII_Name</Label><String>アルファ・レペキュラエ III</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeIV_Name</Label><String>アルファ・レペキュラエ IV</String></StringTable>
+<StringTable><Label>PlanetTywomia_Name</Label><String>タイウォミア</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVI_Name</Label><String>アルファ・レペキュラエ VI</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVII_Name</Label><String>アルファ・レペキュラエ VII</String></StringTable>
+<StringTable><Label>PlanetAlphaRepeculaeVIII_Name</Label><String>アルファ・レペキュラエ VIII</String></StringTable>
+	
+	
+     <!-- Mukay -->	
+<StringTable><Label>PlanetBetaPavoI_Name</Label><String>ベータ・パヴォ I</String></StringTable>
+<StringTable><Label>PlanetMuKayaan_Name</Label><String>ムーケイアーン</String></StringTable>
+<StringTable><Label>PlanetBetaPavoIII_Name</Label><String>ベータ・パヴォ III</String></StringTable>
+<StringTable><Label>PlanetBetaPavoIV_Name</Label><String>ベータ・パヴォ IV</String></StringTable>
+<StringTable><Label>PlanetBetaPavoV_Name</Label><String>ベータ・パヴォ V</String></StringTable>
+<StringTable><Label>PlanetPiRala_Name</Label><String>ピラーラ</String></StringTable>
+	
+	
+	
+	    <!-- Mowlings -->
+		<StringTable><Label>PlanetMoop_Name</Label><String>ムープ</String></StringTable>
+		<StringTable><Label>PlanetDeltaXiphiosII_Name</Label><String>デルタ・クシフィオス B II</String></StringTable>
+		<StringTable><Label>PlanetDeltaXiphiosIII_Name</Label><String>デルタ・クシフィオス B III</String></StringTable>
+		<StringTable><Label>PlanetBloop_Name</Label><String>ブループ</String></StringTable>
+		<StringTable><Label>PlanetIshara_Name</Label><String>イシャラ</String></StringTable>
+		<StringTable><Label>PlanetPloop_Name</Label><String>プループ</String></StringTable>
+		<StringTable><Label>PlanetBurrrr_Name</Label><String>ブルルル</String></StringTable>
+	
+	
+	<StringTable><Label>PlanetAlphaAcroixI</Label><String>アルファ・アクロワ I</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixII</Label><String>アルファ・アクロワ II</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixIII</Label><String>アルファ・アクロワ III</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixIV</Label><String>アルファ・アクロワ IV</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixV</Label><String>アルファ・アクロワ V</String></StringTable>
+	<StringTable><Label>PlanetAlphaAcroixVI</Label><String>アルファ・アクロワ VI</String></StringTable>
+	
+	
+		  <!-- Free Trandals -->
+		  
+<StringTable><Label>PlanetDeltaGladiusI_Name</Label><String>デルタ・グラディウス I</String></StringTable>
+<StringTable><Label>PlanetDeltaGladiusII_Name</Label><String>デルタ・グラディウス II</String></StringTable>
+<StringTable><Label>PlanetVillsy_Name</Label><String>ヴィルシー</String></StringTable>
+<StringTable><Label>PlanetEmalsa_Name</Label><String>エマルサ</String></StringTable>
+<StringTable><Label>PlanetHilx_Name</Label><String>ヒルクス</String></StringTable>
+
+</StringTableList>

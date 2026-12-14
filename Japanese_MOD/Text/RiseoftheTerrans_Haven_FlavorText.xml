@@ -1,0 +1,966 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- RiseoftheTerrans_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Haven_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>人類は星々の間に居場所を 得た。 自らの最悪の本性を 乗り越え、 地球とそのコロニーは 一つになって新たな時代を 迎えた。
+彼らを 結びつける新たな政府を 作った新生テラン同盟は、 銀河が何を 突きつけてこようとも 立ち向かう 準備ができている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Haven_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>ユナイテッド・アース 政府の宇宙への第一歩は 悲劇に終わり、 ステラー・ギルドという 形で自らの破滅を 生み出した。
+それでも、 ステラー・ギルドという 形で人類は残っている。 問題は、 彼らが 銀河にまたがる偉大な 文明に成長するのか、 それとも互いに牙をむき、 銀河最初の 海賊にすぎない 存在になるのかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こんにちは、 事務総長。 私は新しい自律技術・ 自動化機構(Autonomous Technology and Automation Mechanism)です。 「アタム」とお呼びください。
+
+私は、 我々が星々へ 進出するにあたり、 新しいコロニー船団の 管理と 指揮をお手伝いするために 作られました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アタムか、 かわいいな。 何か報告があるのか、 それともあいさつだけか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こんにちは、 アタム。 君の製作者たちがこの 報告をできない 理由でもあるのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おや、 どうやら「ユーモアの センス」の AI開発はすべて 無駄になりそうですね。
+現在、 完成したコロニー船2隻が 軌道上でご命令を 待っています。 また、 新しい旗艦には、 宇宙空間の 脅威をより正確に 評価できるという 新しい「試作型調査 モジュール」が 搭載されたと 聞いています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 調査担当は、 コロニー化できる 惑星をもう見つけたのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 「アタム」。 ここからは私が艦隊を 直接指揮する。 外に何があるのか見に 行く時だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは、 私が24時間体制であなたを補佐できることを望んでおり、 実験の 邪魔をしたくないそうです。
+ですが、 私がうまくいけば、 新たに出会う種族に 売る技術がまた 一つ増えると 期待しているのでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 科学の進歩に 協力するのはかまわない。 だがこの実験が
+終わったら、 生身の人間に 報告してもらいたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>楽観的なのは認めるが、 他の種族が ロボットから全部の 知らせを聞きたがるとは 思えないな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このことについてのお気持ちは、 彼らに必ず 伝えておきます。
+
+それまでは、 必要なときにいつでもお呼びください。 いま何かお役に 立てることはありますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まずは 新しいコロニー船について 報告してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>画面から消えてくれ。 コロニー船が私の命令を 待っているんだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私がとても親切な性格に プログラムされていることが、 きっとお分かりいただけると思います。
+
+いま何かお役に 立てることはありますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まずは 新しいコロニー船について 報告してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>画面から消えてくれ。 コロニー船が私の命令を 待っているんだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>現在、 完成したコロニー船2隻が 軌道上でご命令を 待っています。 また、 新しい旗艦には、 宇宙空間の 脅威をより正確に 評価できるという 新しい「試作型調査 モジュール」が 搭載されたと 聞いています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 調査担当は、 コロニー化できる 惑星をもう見つけたのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 「アタム」。 ここからは私が艦隊を 直接指揮する。 外に何があるのか見に 行く時だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>現在、 完成したコロニー船2隻が 軌道上でご命令を 待っています。 また、 新しい旗艦には、 宇宙空間の 脅威をより正確に 評価できるという 新しい「試作型調査 モジュール」が 搭載されたと 聞いています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 調査担当は、 コロニー化できる 惑星をもう見つけたのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 「アタム」。 ここからは私が艦隊を 直接指揮する。 外に何があるのか見に 行く時だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1-A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1-A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1-B_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1-B_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もちろんです。 ただ、 お知らせしておいたほうがよいでしょう。 天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もちろんです。 ただ、 お知らせしておいたほうがよいでしょう。 天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-1-A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-A-1-A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-1-A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>天文学者たちが 有望な恒星をいくつか 見つけましたが、 居住可能な 惑星があるかどうかは 保証できないそうです。
+
+旗艦なら、 地上の 研究者たちよりはるかに 速く新たな居住可能惑星を 見つけられると、 彼らは請け合っています。 もっとも近いのは アルファ・ケンタウリです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2-B-1-A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 今日から、 人類は星々へと 広がっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Surveying_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>旗艦から、 新しい調査モジュールが 順調に機能しているとの 報告が入りました。 すでに 価値のある アーティファクトをいくつも発見しています。
+また、 スターゲートを使わずに 星々を旅していたに 違いない、 古い種族の痕跡が豊富に 見つかっているとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Surveying_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い知らせだ。 アルシアンはそんな 種族のことなど一言も 口にしなかった。 ほかに何を 隠しているのだろうな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Surveying_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>船長は、 価値のあるテクノロジーに 目を光らせておけと 言っていた。 特に兵器だ。 思ったより早く 必要になるかもしれないからな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_AsteroidMining_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いくつかの民間企業が、 近隣の小惑星に採掘基地を 設置することに関心を 示しています。
+
+これらの基地はいずれも、 我々の側でかなりの 初期投資が 必要になりますが、 その後は時間も 資金もほとんど追加で 投じる 必要はないはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_AsteroidMining_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 現地へ 送り出す余裕ができ次第、 仕事を任せると 伝えてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_AsteroidMining_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これらの基地は民間で 運営されることを 忘れないでください。 ほかの種族の影響下に 入れば、 おそらくその種族に資源を 売りはじめるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauri_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニー船が アルファ・ケンタウリへの 着陸に成功しました。
+
+初期の報告によれば、 居住は可能なものの、 期待していたほどの 惑星ではないようです。 大部分が砂漠で、 食料の栽培は 難しいでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauri_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>完璧ではないかもしれないが、 異星の惑星であることに 変わりはない。 銀河のさらに奥を 探検するための拠点として 使えるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriEvent_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 アルファ・ケンタウリの コロニーから緊急の メッセージが届きました。
+惑星全体に広がる地下の 水路網に、 原始的な生命体が 生息しているのを 発見したそうです。
+この水があれば 惑星をずっと 住みやすくできますが、 多くの入植者は、 新たに見つかった生命体に 手を出してはならないと 強く主張しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriEvent_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最も近い隣人の生命に 対する我々の最初の 行動が、 破壊的なものであってはならない。 水は使うな。
+[COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriEvent_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もちろんこの生命体は 保護しなければならないが、 入植者が最優先だ。 水は使え。 ただし生物は保護しろ。 [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriEvent_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もはや、 銀河に 生命はありふれていると 言って差し 支えないだろう。 微生物が 一つ減ったところで誰も 惜しみはしない。 水を使え。
+[COLOR=WarRed](+10 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルファ・ケンタウリから 最新の報告が届きました。
+一部の入植者が、 保護されている帯水層に 井戸を 掘っていたようです。 コロニー統治者が数名を 逮捕しましたが、 微生物を守るために 生き延びようと 必死な人々を罰すれば、 本格的な 反乱につながるのではないかと強く懸念しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は正しいことを 貫かねばならない。 違反した入植者には罰金を 科し、 それでも 掘り続けるなら地球へ 送り返せ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>入植者の必要を 最優先すべきだ。 警告だけで放免してやれ。 ただし、 生命体が 汚染されないよう最善を 尽くしてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルファ・ケンタウリから 最新の報告が届きました。
+最善を 尽くしたにもかかわらず、 地下水の生命体は 死滅しつつあるようです。 科学者たちは、 損傷は 取り返しがつかないと 見ています。
+統治者は、 損傷がもう避けられない 以上、 水を全面的に 利用する許可がほしいと 言っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何としても生命体を守れ。 研究者を専任で 張り付かせろ。 入植者には割り当てられた 水で生き延びるすべを 身につけてもらうしかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼の言うとおりかもしれない。 生命体を救う努力は 続けつつ、 水はコロニーの 成長のために使え。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルファ・ケンタウリから 最新の報告が届きました。
+地下水の利用が現地の 生命体を 死滅させていることを、 科学者たちが 確認しました。
+環境保護を 重んじる人々のかなりの 割合が抗議を始めており、 給水設備への妨害工作の 報告まで上がっています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>抗議する権利はある。 だが妨害する者は誰であれ 逮捕しろ。 コロニーは 存続しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>インフラへの妨害工作で 捕まった者は処刑しろ。 コロニーが 最優先だということを、 全員に 思い知らせねばならない。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuild_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 分析官たちが、 お耳に入れておくべきだと 考える動きが 広がりつつあると 指摘しています。
+不満を抱く一部の入植者が 「ステラー・ギルド」と 名乗る団体を 組織しはじめました。 彼らは地球がコロニー化の 過程を統制していることを 強く批判しています。 最も気がかりなのは、 地球にいる複数の 裕福な派閥から支援を 受けているらしいことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuild_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らには不満を 言う権利がある。 だが、 次のコロニーではもっと 慎重にならねばならないな。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuild_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>情報機関に彼らを 監視させろ。 不満を 言う以上のことをするつもりかどうか知りたい。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuild_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この歴史的な時に、 分裂している暇などない。 メンバーだと 判明している入植者を 一斉に拘束し、 地球へ送り返せ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>偵察隊が、 深宇宙に 漂う大きな遺物をいくつか 発見しました。 我々の見る限り、 非常に古いものです。 これほど巨大な構造物を 建造する技術は、 我々はもちろん、 これまでに出会ったどの 異星種族の力も 大きく超えています。
+
+科学者たちは、 遺物の創造者を 「プリカーサー」と 呼びはじめました。 さらなる研究のため、 近くに宇宙基地を 建造してほしいと 求めています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究は許可する。 だが、 この古代の宝を 傷つけてはならない。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その「プリカーサー」とやらが、 遺物を取り戻しに 戻ってくる 可能性はあるのか? [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 プリカーサーの秘密を 解き明かすためなら、 どんな手段を 使ってもかまわないと 伝えろ。 必要なら一つずつ 分解してもいい。 [COLOR=WarRed](+10 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>科学者たちは、 これらが数千年にわたって 放置されてきたと 確信しているようです。
+
+ただし、 ほかの種族がこれらの 所有権を 主張してくることを、 近いうちに 心配しなければならなくなるかもしれません。 だからこそ、 彼らはできるだけ早く 宇宙基地を 建造したがっているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>優先度は高くしよう。 だが、 コロニーが先だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_PrecursorRelics-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どれほど壮大だろうと、 錆びついた古い遺跡を 調べている暇はない。 居住可能な惑星を 見つけることを 優先すべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeEvent_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニー船が プロキシマ・ウルサエIIに着陸しました。 この惑星は アルファ・ケンタウリよりわずかに質が高いものの、 地球ほど 住みやすくはありません。 ただし地球に似た 気候なので、 それほど苦労せずに 繁栄できるはずです。 在来の生物が 点在しているようですが、 知性を 持つものはいません。 しかし、 かつて人が住んでいた 建造物の遺跡が 見つかっています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeEvent_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>考古学者たちに遺跡を 慎重に調査させろ。 この惑星の 過去から 学べることはきっと 多いはずだ。
+[COLOR=BenevolentBlue](+20 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeEvent_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もともとの住民に何が 起きたのかを突き止めろ。 自然に死に絶えたのか、 それとももっと 危険な何かが起きたのかを 知る必要がある。 [COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeEvent_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>遺跡から役に立つものを 探し出し、 使えないものはすべて 取り壊せ。 今やプロキシマ・ウルサエの未来は人類のものだ。 [COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロキシマ・ウルサエから 最新の報告です。 入植者たちが古代の遺跡を 住居として 使いはじめました。 考古学者たちは統治者に 苦情を申し立て、 入植者を強制的に 退去させるか、 地球へ 送り返すよう 求めています。 ステラー・ギルドの 活動家たちはこれに 乗じて、 すべてのコロニーの自治を 訴えているようです。 惑星の統治者は、 行動を起こす前に指示を 仰ぎたいとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>不法居住者は退去させろ。 ただし、 自分たちの新しい家を 建てる手助けはしてやれ。 文句のある ステラー・ギルドの メンバーは地球へ 送り返せばいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい惑星は危険だ。 我々が状況を 掌握していなければならない。 不法居住者と扇動者を 逮捕し、 必要なら黙らせろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロキシマ・ウルサエから 緊急の報告が届きました。
+かつてそこに住んでいた 種族は、 何らかの病気によって 滅んだことを科学者たちが 突き止めました。 現在は安全だと 考えていますが、 時間がたてば人間に 適応するかもしれないと 懸念しています。
+ステラー・ギルドは、 これこそ地球による コロニー化の 運営がいかにお粗末かを 示すまた一つの例だと 主張しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>遺跡を隔離しろ。 この病気が変異しても 食い止められると 確信できるまで、 誰も近づけるな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>変異する前に治療法を 見つけるよう科学者たちに 伝えろ。 ステラー・ギルドには、 地球がいなければこの 脅威の 存在すら 知らなかったはずだと 言ってやれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロキシマ・ウルサエから 不穏な知らせが 届きました。
+どうやらかつてそこに 住んでいた種族は何らかの 病気によって 死滅しており、 その病気が人類にも 感染するよう 変異したようです。 科学者たちは治療法の 発見が近いと 考えていますが、 人口のほぼ50%が 発病しています。
+恒星ギルドは、 地球がこの脅威を 知りながら入植者に 隠していたと 主張しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>治療法の発見のため、 最も優秀な研究者たちを 彼らのもとへ派遣する。 ステラー・ギルドの 愚か者どもは放っておけ。 我々が入植者の安全だけを 考えていることは、 入植者たちもわかっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こんな嘘を 許すわけにはいかない。 ステラー・ギルドの 扇動者どもを逮捕し、 次の船で地球へ送り返せ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWildcats_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球の 造船所から憂慮すべき 報告が届きました。
+ステラー・ギルドの 活動家たちが、 おんぼろのコロニー船を 独自に建造し、 建設船 モジュールをいくつか盗み 出したようです。
+彼らはどうにか 気づかれずに太陽系を 抜け出しました。 わかっているのは、 最後に 目撃されたときシリウスへ 向かっていたということだけです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWildcats_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々のコロニーを 脅かさない限り、 自分たちだけで コロニー化の危険を 冒したいというなら 止めはしない。
+[COLOR=BenevolentBlue](+20 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWildcats_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 地球の 後ろ盾があることがいかに 大事か、 すぐに痛い目を見て 学ぶだろう。 生き延びられればの 話だがな。
+[COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWildcats_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この計画に手を貸した者を 一人残らず捕らえろ。 盗まれたモジュールの 代金は、 牢獄で 朽ち果てながら 払ってもらう。 [COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SpaceMonster_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロキシマ・ウルサエから 奇妙な報告が入りました。 星系を調査中だった現地の 偵察機が消息を 絶ったようです。
+最後の報告は、 深宇宙を移動する何らかの 巨大な宇宙生物に 関するものでした。 パイロットは近くで 見てみたいと言ったきり、 連絡が途絶えました。
+惑星の統治者は、 武装した艦船を 派遣してこの 「宇宙怪獣」を追跡し、 コロニーにとって 脅威でないことを 確かめるよう 要請しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SpaceMonster_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>手が空き次第艦船を送ると 伝えろ。 ただし、 再びその生物を 見かけたら近づかないよう 住民に命じさせておけ。 [COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SpaceMonster_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい、 初の恒星間狩猟の機会だ。 できるだけ早く攻撃艦を 派遣しよう。 [COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Concerns_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球の情報部が、 ステラー・ギルドの 離脱について 調べています。 彼らは去る前、 近隣宇宙に対する「地球の 支配」を阻止しようと 公然と 計画していたようです。
+
+また、 コロニー船で逃げた ステラー・ギルドの メンバーの多くは、 元入植者や 元軍人だったようです。
+
+情報部は、 彼らが近いうちに現実の 脅威になるのではないかと 懸念しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Concerns_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残っている ステラー・ギルドの メンバーを監視しろ。 警戒は必要だが、 我々が力を注ぐべきは、 コロニーを繁栄させて 彼らが間違っていると 証明することだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_Concerns_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残っている ステラー・ギルドの メンバーを全員特定しろ。 何かたくらめば、 すぐに 取り締まれるようにな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildArming_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ステラー・ギルドが軍艦の 建造を始めたとの報告を、 情報部が確認しました。 彼らは地球の干渉から身を 守るためだと 主張しています。
+
+しかし、 彼らが脅威を感じた 場合に、 我々のコロニーや 輸送艦にとって 危険な存在となるのに 必要なものを、 今や確実に 手にしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildArming_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らには自衛の 権利がある。 だが、 監視は続ける必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildArming_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その艦船で我々の コロニーに近づけば、 こちらは見ているぞと 伝えておけ。 二度と不意を 突かれはしない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニー船がヘイヴンに 到着しました。 これまでに発見した中で 最も質の 高い惑星であることが 分かり、 その潜在力は 地球をもしのぐと 言う者もいます。
+また、 おおよそ石器時代の技術を 持つ先住民にも 遭遇しました。 彼らはおおむね我々を 避けており、 人口も少数です。 資源がわずかに 制限されるかもしれませんが、 彼らにあまり干渉せずに コロニーを築けると 考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何としても彼らとの接触を 避け、 自らの力で 進化させなければならない。
+[COLOR=BenevolentBlue](+25 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類学者には彼らの研究を 許可するが、 一般の住民には 手出しさせるな。 [COLOR=PragmaticGold](+25 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな種族を教育し、 この惑星の新たな支配者と 融和させる好機だ。 少なくとも、 安い労働力にはなるだろう。 [COLOR=WarRed](+25 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンから気がかりな 知らせです。 先住民の一部が居住区域に 迷い込むようになり、 何人かが死体で 見つかりました。 研究者たちは、 人間の病気が生態系を 汚染したのではないかと 心配しています。 ただちに コロニーから 撤退しなければ、 先住民全体が 危険にさらされるおそれがあるとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンを 今さら放棄するには、 あまりに多くを 投資しすぎた。 居住地の周りに壁を築き、 先住民との接触を 一切避けるよう徹底しろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>被害はおそらくもう 出てしまっている。 研究者たちに彼らを 救う方法を探させろ。 だが、 ここまで来てヘイヴンを 去るわけにはいかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンから悲しい 知らせです。 考古学者たちの注意が 足りず、 ウイルスが変異して現地の 住民に 感染するようになってしまいました。
+
+病気は住民の 間にたちまち 広まりました。 最新の報告によると、 確認されている先住民は 全滅したとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>実に痛ましいことだ。 野生で生き延びた 者がいる場合に備えて、 科学者たちに先住民の 治療法を探させろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最善は尽くしたが、 これも 運命だったのかもしれない。 古きものが新しきものに 道を譲らねばならないこともある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヘイヴンから気がかりな 知らせです。
+
+先住民を 利用しようとする試みは 失敗に終わったようです。 人間の病気のいくつかが 変異し、 現地の住民に 感染するようになったようです。
+
+病気は住民の 間にたちまち 広まりました。 最新の報告によると、 確認されている先住民は 全滅したとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは残念だ。 次に備えられるよう、 何が起きたのかを 調査しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあいい。 安い労働力は 高望みだったようだが、 少なくともヘイヴンは 完全に誰にも 争われない領土になった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_IncomingMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長。
+
+ステラー・ギルドから 我々の各コロニーに 向けて、 メッセージが 送られているとの報告が 入っています。 どうやら彼らは ヘイヴンでの出来事を 聞きつけ、 それを口実に 全面的な反乱を 扇動しようとしているようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_IncomingMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ユナイテッド・アースの 全コロニーに告ぐ! 我々はステラー・ギルド。 諸君を解放しに来た。
+地球の統治の無能さは、 ついに限度を超えた。 ヘイヴンの 先住民にもたらされた 破滅は、 地球が コロニー化する 惑星のことなど 気にかけず、 支配する資源にしか 関心がないことを、 はっきりと証明した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>(聞き続ける...)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もうたくさんだ。 この愚か者どもを 始末するぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本日をもって、 ステラー・ギルドは 各コロニーが自らを 統治する自由を 持つべきだと宣言する。
+人類は星々への道を 見いだした。 古いしきたりや 暴君のようなリーダーに 縛られることなく、 自由に 探検できなければならない。
+ステラー・ギルドは星々に 手を伸ばし、 新たな種族から学ぶ。 彼らの惑星を 奪おうとはしない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>(聞き続ける...)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まったく、 こいつらには 死んでもらう時が 来たようだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>地球のすべての コロニーに、 我々に 加わるよう呼びかける。 束縛を振り払え。 地球は何光年も 彼方にある。 今こそ自らの足で立ち、 我々全員のためにより良い 未来を築く時だ。
+そして地球のすべての 艦船に告ぐ。 お前たちが法を 押しつけようとするなら、 ステラー・ギルドがそれを 阻止する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーに命じて、 あらゆる移動を 封鎖させろ。 ステラー・ギルドの艦船に 目を光らせておけ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerGuildWar3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全艦にステラー・ギルドの 艦船を 警戒するよう命じろ。 発見しだい撃沈せよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerRaiders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>複数の コロニーから新たな報告が 入っています。
+
+すぐに独立を 宣言しなかったことで、 ステラー・ギルドの怒りを 買ったようです。 ギルドはヘイヴンに対して 小規模な襲撃を 何度か行い、 そのうち1回で複数の 死傷者が出ました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerRaiders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全艦にこの襲撃者どもを 追い詰めるよう命じろ。 降伏の機会は与えるが、 応じなければ撃破しろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_StellerRaiders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この襲撃者どもを、 奴らが拠点にしている岩の 塊ごと追い詰め、 完全に叩き潰してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_UnknownSingle_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ステラー・ギルドの 襲撃者を捜索中の艦船の 一部が、 ヘイヴンの 先にある星系から 発信される信号を 受信したと 報告しています。 解読はできませんが、 より高度な 文明からのものであることは確かです。
+反対方向へ 戻っていく返信も 受信しましたが、 ブラックホールによってかき消されているため、 発信源を特定できません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_UnknownSingle_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全艦にその信号に 注意させろ。 だが、 まずはステラー・ギルドを 片付けねばならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_UnknownSingle_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河には常に信号が 飛び交っているはずだ。 ステラー・ギルドの対応で 手一杯なのに、 こんなことに労力を 割いてはいられない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SomeoncesListening_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船の1隻が、 セクターの 反対側でかろうじて 居住可能な惑星を 発見しました。 そこでは「ドレンジン」と 呼ばれる種族の 科学調査チームが調査を 行っていました。 武装した艦船は 持っていないようでした。
+
+実のところ、 彼らはとても 友好的でした。 見た目が 怖い連中にしては、 ですが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SomeoncesListening_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。 取引に 応じる気があるか 聞いてみろ。 きっと 彼らから学べることは 多いはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SomeoncesListening_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船に彼らを 監視させろ。 残念だが、 隣人と親しくなる前に、 まずはコロニーの安全を 確保しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SomeoncesListening-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンの 研究者たちから、 取引の申し入れへの 返答がありました。
+
+彼らには取引の 権限がないため、 申し入れを携えて母星系へ 戻るところだそうです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_SomeoncesListening-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは残念だ。 だが、 きっとうまくやっていけるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_DestroyStellerGuildRaiders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ステラー・ギルドの最後の 襲撃者を追い詰め、 撃破しました。
+
+彼らは最後まで降伏命令を 無視し続けました。 ステラー・ギルドの一部が 生き残っているとしても、 身を潜めています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_DestroyStellerGuildRaiders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結局、 奴らは海賊と 何ら変わらないことを 自ら証明した。 奴らがいないほうが 銀河のためだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_KillSpaceMonster_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船が 「宇宙怪獣」を追い詰め、 仕留めました。 驚くほど手強い 相手でした。
+
+しかし乗組員たちは非常に 懸念しています。 詳しく調べたところ、 まだ幼体だったようなのです。
+
+母親が探しに 来るのではないかと、 ひどく心配しています</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_KillSpaceMonster_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その時が 来たら立ち向かうまでだ。 だが、 今後は彼らと意思疎通を 図る方法を 探るべきだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_KillSpaceMonster_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河の探検が危険なのは 分かっていたが、 これほど楽しいとは 思わなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_EverythingWillBeFineNow_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ステラー・ギルドの 襲撃者を倒して以来、 事態は 落ち着きつつあるようです。 すべてのコロニーが 繁栄し、 支持率も上がっています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_EverythingWillBeFineNow_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>多くの過ちを 犯したとはいえ、 ステラー・ギルドは 一つだけ正しかった。 人類はもはや 地球だけのものではないのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_EverythingWillBeFineNowCont1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのとおりです。 コロニーの統治者の 多くが、 新たな憲法制定会議の 開催を望んでいます。
+確かに、 地球のすべての コロニーがより均衡の 取れた同盟を 結んでいれば、 ステラー・ギルドがこれほど急速に脅威へと成長することはなかったでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RiseoftheTerrans_Haven_EverythingWillBeFineNowCont1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らの言うとおりだと 思う。 新たな政府を、 すべてのテランの コロニーによる真の同盟を 作るときだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC6_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Name</Label>
+    <String>地球連合</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_ShortName</Label>
+    <String>地球連合</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_LeaderName</Label>
+    <String>グレゴリー・マシューズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Dec</Label>
+    <String>テラン同盟の 前身である ユナイテッド・アース 政府。 銀河の他の文明からは 未熟と見なされているが、 その革新的な精神と、 生き残るためになすべきことをなす覚悟によって、 まもなく一目置かれる 勢力となるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_LeaderDec</Label>
+    <String>ユナイテッド・アース 最後の 偉大なリーダーにして、 テラン同盟の父。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupTitle</Label>
+    <String>我らの運命は星々の 中にある!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupDescription</Label>
+    <String>テラン同盟の 前身である ユナイテッド・アース 政府は、 銀河に ハイパードライブをもたらし、 銀河を永遠に変えた 大宇宙開発競争を始めた 種族だ。 彼らの 驚異的な推進システムは 瞬く間に銀河中に広まり、 何世代も 出会うことのない 文明にまで届いた。
+
+外交の 担い手としてはまだ 知られていないが、 銀河の他の 文明から注視されている。 素早く革新する 能力ですでに尊敬に 値する 種族となっているが、 ゼンダーに 対する残忍かつ決定的な 勝利によって、 恐れるべき 種族ともなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_DLC_EARTH_StartupTraitsDescription</Label>
+    <String>人間は聡明で 革新的であり、 また非常に生産性が高い。 経験豊富な戦士であり、 生き延びた戦いの 一つ一つからすぐに学ぶ。</String>
+  </StringTable>
+ 
+</StringTableList>

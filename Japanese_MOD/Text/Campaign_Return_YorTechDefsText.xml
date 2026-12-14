@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_YorTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_YorTechTree_Name</Label>
+    <String>リターン:ヨル・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPropagationTech_Name</Label>
+    <String>増殖</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorCollectiveManufacturingTech_Name</Label>
+    <String>集団製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorIndustrialMechanizationTech_Name</Label>
+    <String>産業の機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization4_Name</Label>
+    <String>製造ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization4_ShortDec</Label>
+    <String>製造施設の隣接ボーナスを 増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization2_Name</Label>
+    <String>効率的な機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorConstructionOptimization3_Name</Label>
+    <String>持続可能な機械化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorManufacturingFocus3_Name</Label>
+    <String>同期製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorManufacturingMatrixTech_Name</Label>
+    <String>製造マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorIndustrialMastery2_Name</Label>
+    <String>惑星建設の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerTech_Name</Label>
+    <String>パワー・マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerTech_ShortDec</Label>
+    <String>パワー・マトリックスを 建造できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization1_Name</Label>
+    <String>製造容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization1_ShortDec</Label>
+    <String>発電所を最適化し、 製造施設を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization2_Name</Label>
+    <String>技術容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization2_ShortDec</Label>
+    <String>発電所を最適化し、 研究施設を強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization3_Name</Label>
+    <String>繁殖容量</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerSpecialization3_ShortDec</Label>
+    <String>より多くのヨルを アセンブリできるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchArrayTech_Name</Label>
+    <String>研究アレイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchArrayTech_ShortDec</Label>
+    <String>高度な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization1_Name</Label>
+    <String>最適化ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization1_ShortDec</Label>
+    <String>研究施設の隣接ボーナスを 増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchOptimization3_Name</Label>
+    <String>自立型研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMindTech_Name</Label>
+    <String>研究マインド</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMindTech_ShortDec</Label>
+    <String>特殊な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMatrixTech_Name</Label>
+    <String>研究マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorResearchMatrixTech_ShortDec</Label>
+    <String>究極の研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetUtilizationTech_Name</Label>
+    <String>惑星活用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization2_Name</Label>
+    <String>繁殖の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization2_ShortDec</Label>
+    <String>より多くのヨルを アセンブリできるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization4_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization4_ShortDec</Label>
+    <String>生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization3_Name</Label>
+    <String>採掘の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPlanetarySpecialization3_ShortDec</Label>
+    <String>戦略資源の産出量を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixTech_Name</Label>
+    <String>核融合マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixTech_ShortDec</Label>
+    <String>核融合マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus1_Name</Label>
+    <String>製造の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus1_ShortDec</Label>
+    <String>発電所を最適化し、 製造を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus2_Name</Label>
+    <String>研究の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus2_ShortDec</Label>
+    <String>発電所を最適化し、 研究を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus3_Name</Label>
+    <String>繁殖の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPowerMatrixFocus3_ShortDec</Label>
+    <String>惑星の人口上限を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntimatterMatrixTech_Name</Label>
+    <String>反物質マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntimatterMatrixTech_ShortDec</Label>
+    <String>反物質マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery1_Name</Label>
+    <String>社会的有効性</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery1_ShortDec</Label>
+    <String>全施設の隣接ボーナスを 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery2_Name</Label>
+    <String>繁殖の有効性</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorAntiMatterMastery2_ShortDec</Label>
+    <String>アセンブリ・プロジェクトの効果を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMatrixTech_Name</Label>
+    <String>量子マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMatrixTech_ShortDec</Label>
+    <String>量子マトリックスを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMiniaturizationTech_Name</Label>
+    <String>量子小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorQuantumMiniaturizationTech_ShortDec</Label>
+    <String>ヨルの個体それぞれに、 ほぼ無限の動力を 持つ専用の発電装置を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkofLife_Name</Label>
+    <String>生命のスパーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkofLife_ShortDec</Label>
+    <String>高速アセンブリ・プロジェクトで、 新たなヨルの ライフスパークを 生み出す能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkReplication_Name</Label>
+    <String>スパークの複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkReplication_ShortDec</Label>
+    <String>大容量 アセンブリ・プロジェクトで、 成熟したライフスパークを 複製できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkContinuity_Name</Label>
+    <String>スパークの継続</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSparkContinuity_ShortDec</Label>
+    <String>究極アセンブリ・プロジェクトで、 ライフスパークを 新しい船体に 移せるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorTerraformingTech_Name</Label>
+    <String>テラフォーミング</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorTerraformingTech_ShortDec</Label>
+    <String>テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSoilReclamation_ShortDec</Label>
+    <String>高度な テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldGeneration_Name</Label>
+    <String>艦船航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldGeneration_ShortDec</Label>
+    <String>高度な航続距離延長 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus1_Name</Label>
+    <String>航続距離延長重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus2_Name</Label>
+    <String>航続装置製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus2_ShortDec</Label>
+    <String>航続距離延長システムの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus3_Name</Label>
+    <String>低質量航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorSupportFieldFocus3_ShortDec</Label>
+    <String>航続距離延長システムの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPromethionSupportSystems_Name</Label>
+    <String>プロメシオン航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な航続距離延長 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery1_Name</Label>
+    <String>航続距離延長装置組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery1_ShortDec</Label>
+    <String>航続距離延長システムの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery2_Name</Label>
+    <String>航続距離延長装置の 質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLifeSupportMastery2_ShortDec</Label>
+    <String>航続距離延長システムの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLosslessSupportSystems_Name</Label>
+    <String>無損失航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLosslessSupportSystems_ShortDec</Label>
+    <String>究極の 航続距離延長システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalOptimization4_Name</Label>
+    <String>作戦行動範囲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalOptimization4_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalSupport_Name</Label>
+    <String>兵站支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorLogisticalSupport_ShortDec</Label>
+    <String>効率的な艦船と、 自己完結型の艦隊を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorCommunicationsTech_Name</Label>
+    <String>相互作用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEconomicEfficiency_Name</Label>
+    <String>経済効率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEconomicEfficiency_ShortDec</Label>
+    <String>効率センターを 建造できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEfficiencyStudies_Name</Label>
+    <String>効率研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_YorEfficiencyStudies_ShortDec</Label>
+    <String>全惑星の経済効率を 高める。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

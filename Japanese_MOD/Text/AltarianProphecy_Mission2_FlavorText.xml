@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AltarianProphecy_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Mission2_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>人類は初めて真の 銀河同盟を結んだ。 新たなパートナーである アルタリアンと共に、 コルクス・ドミニオンを 打ち砕いたのだ。 しかし、 真の敵がいまだ影に 潜んでいることを、 彼らはまだ知らない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mission2_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>生まれたばかりの テラン同盟は、 銀河の共同体の中に 居場所を確保できず、 地球へと撤退しはじめた。
+彼らはこの 敗北から立ち 直れるのだろうか? 　それとも、 愚かにも自らの最大の 功績を手放した 種族として、 銀河の歴史の脚注に名を 残すだけで 終わるのだろうか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Orders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官。
+私がアルタリアでの 条約交渉にかかりきりの間、 この宙域の艦隊の指揮は 君に任せる。
+アルタリアンの反感を 買うようなことは 決してしないでくれ。 どれほど強調しても 足りないくらいだ。
+ドレンジンと 親しくしすぎるのも 同様だ。 ドレンジンと戦争を 始めたくはないが、 アルタリアンに、 我々が彼らの「やり方」を 認めていると 思われたくもない。 それが何を 意味するにせよ、 だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Orders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 新たな戦争を始めずに 済むなら、 それに 越したことはありません。 [COLOR=BenevolentBlue](+5 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Orders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 しかし、 我々は ドレンジンについてほとんど何も知りません。 アルタリアンの 言うほど悪い連中だと、 どうしてわかるのでしょう? [COLOR=PragmaticGold](+5 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Concerns_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだな、 ドレンジンが今の時点で 我々にとって 危険かどうかはわからない。 それに、 複数の 星々にまたがる帝国を 相手にするのは、 一度に 一つだけにしておきたい。 アルタリアンは、 コルクスがドレンジンを 味方に 引き込もうとするだろうと 考えている。 それは何としても 阻止しなければならない。
+そのための最善策は、 アルタリアンが コルクスとの戦争を 早く終わらせられるよう 手を貸すことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Concerns_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>厄介なことになりそうです。 報告によれば、 このセクターには彼らの 守りの 固いコロニーがいくつもあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Concerns_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一度は撃退したのです。 もう一度やれます。 [COLOR=WarRed](+5 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Plan_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争ではできる限り アルタリアンを 支援してくれ。 ただし彼らを 待つ必要はない。 我々の戦略家の 見立てでは、 彼らの コロニーをいくつか 奪えば、 コルクスも手に 負えない相手に手を 出したと悟り、 道理に耳を傾けるはずだ。
+だが、 もし降伏しないなら、 完全に 叩き潰してかまわない。
+彼らのコロニーは、 我々にとって絶好の 辺境拠点になるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Plan_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンの領域の 近くで我々が多くの惑星を 支配すれば、 彼らは懸念を 抱くのではありませんか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Colonies_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは私に任せてくれ。 我々と強い同盟を結べば、 双方に大きな利益がある。 しかも、 テランのコロニーは アルタリアンと ドレンジンの間の格好の 緩衝地帯にもなりうる。
+実際、 ヴォルよりアルタリアに 近い惑星を コロニー化しない限り、 この一帯で 新たなコロニーを 探してよいという 許可をすでに得ている。 だから、 コロニー化する価値のある 惑星を見つけたら、 必ずテランの旗を 立ててくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Colonies_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 [COLOR=PragmaticGold](+5 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Colonies_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスを倒し、 ドレンジンは避け、 コロニー化する価値のある 惑星は片っ端から手に 入れる。 面白そうですね。 [COLOR=WarRed](+5 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Report_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官。
+アルタリアンが、 コルクスのコロニーの 位置を親切にも 送ってきました。 現在の戦争の 作戦拠点として 使われていると、 彼らが 考えているコロニーです。
+そのコロニーを奪えば 戦争の流れが 変わるかもしれない、 と彼らは考えています。 守りが非常に固いと見て、 行動を起こす前に 新しい艦船の建造に力を 注いでいるようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Report_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやら我々の情報部の 報告とも 一致しているようだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスの領域に早々と 踏み込めば、 コア惑星を奪うどころか、 生きて帰るだけの 火力すら 足りなくなるのではないかと、 一部の指揮官たちが 懸念しています。
+マシューズ長官が アルタリアへ発ってから、 艦船間で暗号化された 通信が盛んに 交わされています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しいコロニーの守りを 固めるまで、 コルクス・ドミニオンする 領域には踏み込まない。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>勝利に 必要な艦船がそろうまで 動かないと、 彼らにしっかり 伝えておいてくれ。 [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>指揮を任されたのは私だ。 疑問があるなら 私のところへ 来るよう伝えておけ。 [COLOR=WarRed](+10 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching1and2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>賢明なご判断です。 それまでの間、 艦隊に何か任務を 与えてはいかがでしょう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching1and2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私が直接、 彼らに命令を下そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 ですが率直に申し 上げますと、 多くの指揮官は、 なぜ自分たちではなく 司令官に指揮が 任されたのかを 知りたがっています。
+とはいえ、 彼らが司令官の命令に 従うことは 間違いありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Bitching3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私が直接、 彼らに命令を下そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_OpenBorders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官。
+アルタリアン・コンフェデレーションのマレイラ大使だ。 あなたに知らせを 伝えるよう頼まれた。
+交渉は順調に進み、 我々は「境界開放条約」を 当面延長することにした。 今後は我々の領域を自由に 探検してもらってかまわない。 ただし、 その中で見つけた惑星は コロニー 化しないようお願いしたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_OpenBorders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは 実にうれしい知らせだ。 お会いできて光栄だ、 大使。 これが長く実りある友好の 始まりになることを 願っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginHello_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テラン同盟よ、 こちらはドレンジン帝国の コナ司令官だ。
+貴様らが アルタリアン・コンフェデレーションと手を組み、 我々の近隣の コロニーにとってかなり 目障りになりそうな艦隊を 築いていることに 気づいた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginHello_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご挨拶申し上げる、 コナ司令官。 心配には及ばない。 我々は新しいコロニーの 守りを固めているだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WhatAreYouDoing_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本当にそうか? 　では コルクスから届いている 報告はどうなのだ? 　恐るべきテランに 理由もなく攻撃されたと、 ずっと泣き言を 並べているぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WhatAreYouDoing_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はアルタリアンとの 戦争を 終わらせるよう説得を 試みたが、 彼らは我々に 宣戦布告することで 応えたのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 コルクスなど我々の 知ったことではない。 つい最近まで、 気に留める価値すらない 連中だった。
+だが、 貴様らがアルタリアンと 手を組んでいることは 気がかりだ。 今は和平を結んでいるが、 我々は過去に何度も彼らと 戦ってきた。 それに奴らは、 銀河のほかの者たちを 薄汚い蛮族のように 扱うことで知られている。
+友より敵を 多く作ってしまう前に、 もっと 厄介でない取引相手を 探すことを勧めておこう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンは 我々にとって 頼れる相手だと 証明している。 それに、 どの報告を見ても、 銀河が恐れているのは ドレンジンのほうだ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>警告は政府に 伝えておこう。 私は一介の 司令官にすぎないのでね。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かに、 彼らが何かを 隠しているような 気はしている。 警告は真剣に 受け止めよう。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰を信じようと勝手だが、 これだけは覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は戦争を 始める気はないが、 必要とあれば自らを守る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいだろう。 貴様らのささやかな戦争は 好きにするがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一介の司令官にしては、 ずいぶん大きな艦隊を 自由に動かせるようだな。 だが、 これだけは覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>争う必要などないはずだ。 惑星は 分け合えるほどたくさんある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいだろう。 貴様らのささやかな戦争は 好きにするがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうするのが賢明だろう。
+だが、 これも覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はどちらの側とも 慎重に付き合う。 そちらの惑星に手を 出すつもりはない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarning3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいだろう。 貴様らのささやかな戦争は 好きにするがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WhyDoYouHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テランよ。 あなた方はアルタリアンが 戦いに勝つのを助けたが、 戦争はまだ続いている。
+問題は、 なぜ彼らに手を 貸すのかだ。 我々が戦う理由などない。 我々の不満は アルタリアンに 向けられたものだ。 何らかの 折り合いはつけられるはずだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WhyDoYouHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はコルクスと アルタリアンの和平を 仲介すると申し出た。 その見返りが宣戦布告だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方に軽率にも 宣戦布告した司令官は、 ヴォルで命を落とした。 だが、 彼がコルクス全体を 代弁していたわけではない。
+ドミニオンは常に 交易によって栄えてきた。 あなた方が手を引き、 アルタリアンに自分たちの 戦争を戦わせるなら、 それに見合うだけのものを 用意できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私は何よりも条約交渉を 守るよう命じられている。 [COLOR=BenevolentBlue](+20 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンは我々の 友人にふさわしいと 証明してきた。 この戦争は 止めねばならない。 [COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>賄賂に興味はない。 だが、 そちらの降伏なら喜んで 受け入れよう。 [COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>案の定、 力のない愚か者を相手に 時間を無駄にしたようだ。
+ならば覚えておくがいい。 アルタリアンを支援し 続けるなら、 奴らの惑星を 一つずつ奪い終えた後、 次はお前たちの番だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はアルタリアンと共に 立ち、 この戦争を終わらせる。 どんな手を使ってでもな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らを高潔だと 思っているのか。 奴らは盗人で人殺しだ。 「より大きな善」の 名のもとに、 必要とあらば何でもする。
+アルタリアンを支援し 続けるなら、 奴らの惑星を 一つずつ奪い終えた後、 次はお前たちの番だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>脅しは我々の決意を 固めるだけだ。 この戦争は終わらせる。 どんな手を使ってでもな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者め、 一度勝ったくらいで銀河の 一大勢力になったつもりか。 我々は 小規模種族とみなされているが、 お前たちが原始の 泥から這い出る前から 星々を旅してきたのだ。
+道理に耳を貸さぬなら、 覚えておくがいい。 アルタリアンを支援し 続けるなら、 奴らの惑星を 一つずつ奪い終えた後、 次はお前たちの番だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Makeadeal3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を脅したことを 後悔するぞ。 こちらの惑星に 来るまでもない。 我々がお前たちの惑星へ 向かう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 良い知らせだ。 アルタリアンが 正式な同盟に同意した。
+戦争での君の 働きによって、 我々が信頼に値すると 納得してくれたのだ。 力を合わせれば、 この戦争を完全に 終わらせるのに 必要な戦力がそろう。
+だが、 まだ警戒は怠れない。 ドレンジンは依然として 危険な要素であり、 無視するわけにはいかないのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい知らせです。 引き続き敵のコア惑星への 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 良い知らせだ。 アルタリアンが 正式な同盟に同意した。
+戦争での君の 働きによって、 我々が信頼に値すると 納得してくれたのだ。 力を合わせれば、 この戦争を完全に 終わらせるのに 必要な戦力がそろう。
+だが、 まだ警戒は怠れない。 ドレンジンは依然として 危険な要素であり、 無視するわけにはいかないのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい知らせです。 引き続き敵のコア惑星への 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceTurnCount_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 良い知らせだ。 アルタリアンが 正式な同盟に同意した。
+コルクスの侵入が 続いているにもかかわらず、 我々が信頼に値すると 納得させることができた。
+だが、 君が戦争で目に 見える成果を 挙げてくれれば、 さらに助かる。
+早急に敵の コア惑星をいくつか 奪取してほしい。 我々の連合艦隊を 打ち破る望みなどないと、 コルクスに 示す必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AllianceTurnCount_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 遅れて申し訳ありません。 行動に移る前に、 必要な艦船を 確実にそろえておきたかったのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarTerrans_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 アルタリアン・コンフェデレーションは、 ドレンジン帝国に 対してあなた方と共に 立つことを約束する。
+今回ばかりは、 ドレンジンもやりすぎた。 奴らは昔から銀河の 害悪だったが、 このハイパードライブの 時代になって、 まさにネズミのように 広がっている。
+力を合わせれば、 ドレンジンとコルクスの 両方に 立ち向かえるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarTerrans_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご助力に感謝する。 共にドレンジンをこの セクターから追い出そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarAltairans_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 悲しい知らせだ。 ドレンジン帝国が アルタリアン・コンフェデレーションに宣戦布告した。
+コルクスのためなのか、 単に今の 混乱につけ 込んでいるだけなのかは 分からない。 理由がどうあれ、 テラン同盟は アルタリアンの側に立つ。
+我々はドレンジンに 全面戦争を宣言した。 ドレンジンの艦船と コロニーはすべて 敵対目標として扱え。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_DrenginWarAltairans_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>共にドレンジンをこの セクターから追い 出しましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeHarborFirst_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ハーバー星系での勝利、 おめでとう。 情報部によれば、 コルクスは 降伏寸前だという。 残念ながら、 軍の指導部は君の侵攻の 前に惑星から 脱出していたようだ。 近隣の別の星系、 コマースか ウィルソンのどちらかに 退却したと見ている。
+奴らを追跡してくれ。 その惑星を奪取できれば、 蛇の頭を切り落とし、 この戦争を完全に 終わらせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeHarborFirst_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 この戦争をすぐに 終わらせます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeCommerceFirst_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コマース星系での勝利、 おめでとう。 情報部によれば、 コルクスは 降伏寸前だという。 残念ながら、 軍の指導部は君の侵攻の 前に惑星から 脱出していたようだ。 近隣の別の星系、 ウィルソンか ハーバーのどちらかに 退却したと見ている。
+奴らを追跡してくれ。 その惑星を奪取できれば、 蛇の頭を切り落とし、 この戦争を完全に 終わらせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeCommerceFirst_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 この戦争をすぐに 終わらせます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeWilsonFirst_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウィルソン星系での勝利、 おめでとう。 情報部によれば、 コルクスは 降伏寸前だという。 残念ながら、 軍の指導部は君の侵攻の 前に惑星から 脱出していたようだ。 近隣の別の星系、 コマースか ハーバーのどちらかに 退却したと見ている。
+奴らを追跡してくれ。 その惑星を奪取できれば、 蛇の頭を切り落とし、 この戦争を完全に 終わらせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeWilsonFirst_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 この戦争をすぐに 終わらせます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_HarborFirstReward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 あなたには 感心させられてばかりだ。 ハーバーでの勝利の報は、 すでに コンフェデレーション中に 広まっている。
+あなたはテラン同盟が 頼もしい 同盟相手であることを 証明した。 我々の民はすでに、 D.L. ブラッドリーの名を 大いなる敬意をもって 口にし始めている。 また、 より形のある称賛を 贈ることも 許可されている。 このささやかな報酬が、 我々の 同盟をいっそう 強めることを願う。 [COLOR=PragmaticGold](6000 クレジット、 3000 研究ポイント)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_HarborFirstReward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご支援は実にありがたい。 だが我々の真の目的は、 双方の民に 平和をもたらすことだ。 コルクスが 立ちはだかる限り、 我々はなすべきことをする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_CommerceFirstReward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 あなたには 感心させられてばかりだ。 コマースでの勝利の報は、 すでに コンフェデレーション中に 広まっている。
+あなたはテラン同盟が 頼もしい 同盟相手であることを 証明した。 我々の民はすでに、 D.L. ブラッドリーの名を 大いなる敬意をもって 口にし始めている。 また、 より形のある称賛を 贈ることも 許可されている。 このささやかな報酬が、 我々の 同盟をいっそう 強めることを願う。 [COLOR=PragmaticGold](6000 クレジット、 3000 研究ポイント)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_CommerceFirstReward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご支援は実にありがたい。 だが我々の真の目的は、 双方の民に 平和をもたらすことだ。 コルクスが 立ちはだかる限り、 我々はなすべきことをする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WilsonFirstReward_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 あなたには 感心させられてばかりだ。 ウィルソンでの勝利の 報は、 すでに コンフェデレーション中に 広まっている。
+あなたはテラン同盟が 頼もしい 同盟相手であることを 証明した。 我々の民はすでに、 D.L. ブラッドリーの名を 大いなる敬意をもって 口にし始めている。 また、 より形のある称賛を 贈ることも 許可されている。 このささやかな報酬が、 我々の 同盟をいっそう 強めることを願う。 [COLOR=PragmaticGold](6000 クレジット、 3000 研究ポイント)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WilsonFirstReward_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご支援は実にありがたい。 だが我々の真の目的は、 双方の民に 平和をもたらすことだ。 コルクスが 立ちはだかる限り、 我々はなすべきことをする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeHarborSecond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官、 ハーバーを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeHarborSecond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeCommerceSecond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官、 コマースを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeCommerceSecond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeWilsonSecond_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー司令官、 ウィルソンを 制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TakeWilsonSecond_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Concession_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もういい!
+        こちらはコルクスの 統治者クララックスだ。 このセクターで生き残った 最高位の者として、 和平を請願し、 このセクターに 残る我々のすべての コロニーを代表して停戦を 申し出る。
+        これ以上、 この茶番に 加わるつもりはない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Concession_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>停戦に同意してもいい。 だが、 いわれのない戦争を茶番と 呼ぶのはいかがなものか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AltEndKorxKilled_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もういい!
+        こちらはコルクスの 統治者クララックスだ。 このセクターで生き残った 最高位の者として、 和平を請願し、 このセクターに 残る我々のすべての コロニーを代表して停戦を 申し出る。
+        これ以上、 この茶番に 加わるつもりはない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_AltEndKorxKilled_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>停戦に同意してもいい。 だが、 いわれのない戦争を茶番と 呼ぶのはいかがなものか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Confession_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何も知らぬのだな。 この戦争を引き起こした 愚か者どもは、 少々都合の悪いことに、 この惑星へのお前たちの 前回の攻撃で死んだ。
+奴らは陰で操られていた 強欲な愚か者だった。 新しいテクノロジーと 財産で 買収されていたのだ。
+だが、 お前たちのおかげで奴らは 一掃され、 コルクス・ドミニオンは 再び賢明な者たちが 治めている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_Confession_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その「愚か者」たちを 操っていたのは誰だ? ドレンジンか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TheDrath_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 ドレンジンは我々で足を 拭くことすら 潔しとしない。 奴らにとって、 我々は奴隷の 供給源であり、 たまのおやつにすぎない。
+ドラスの仕業だ! いつものように、 奴らは影に潜み、 他者を言いくるめて汚れ 仕事をさせる。 奴らの言葉に耳を貸すなと 何度も警告したが、 聞き入れられず、 厄介払いのためにこの 見捨てられたコロニーへ 送られたのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_TheDrath_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドラスだと? 我々は 彼らについてほとんど何も 知らない。 コルクスとアルタリアンの 間に戦争を起こして、 彼らに何の得がある?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_HomeWorld_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>知らないのか? 当然だな。 お前たちの新しい友人は、 わざわざ教える 価値があるとは 思わなかったのだろう。
+ドラスは、 アルタリアンの 首都である アルタリアこそが 自分たちの祖先の故郷だと 主張している。
+私の知る限り、 それは本当かもしれない。 だが、 我々の 基準でさえはるか昔の 話だ。
+実のところ、 もはやどうでもいいことだ。 重要なのは、 この無意味な戦争を 終わらせることだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_HomeWorld_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まさに、 そのとおりだ。 停戦を受け入れよう、 コルクスのクララックス。 お前が先人たちよりも 賢く民を導けることを 願う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_EndTalk_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>勝利おめでとう。 テラン同盟と アルタリアン・コンフェデレーションの双方が停戦に同意した。 マレイラ大使と私で、 このクララックスとの 正式な和平交渉を 手配する。
+ドラスとその動機に 関する彼らの 主張についても、 内密に 問い合わせておいた。 ドラスについてはほとんど 分かっていないが、 情報によれば、 閉鎖的ながらも 強大な種族らしい。 必要な資源を 持っていることは 間違いない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_EndTalk_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その主張が本当なら、 この戦争はまだ本当には 終わっていません。 アルタリアンは 間違いなく復讐を 望むでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_EndTalk1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念ながら、 そのとおりだろう。 その件は私に任せてくれ。 アルタリアンの 友人たちとは話し 合うべきことが 山ほどあるし、 何としても 答えてもらわねばならない 疑問もいくつもある。
+それまでの間、 君は待ちに待った休息を 勝ち取った。 ゆっくり休みたまえ、 「准将」ブラッドリー。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_EndTalk1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はい、 了解しました!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_KillDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我らの最も弱い辺境の コロニーとの 小競り合いには 勝ったかもしれん。 だが、 貴様らがしたことといえば、 貴様らの哀れな肉の頭を 切り落とすための剣を、 我らのために 鍛えてやったことにすぎない。
+このセクターは貴様らと アルタリアンの 友人にくれてやる。 せいぜい奴らのそばを 離れぬことだ。 次に会うとき、 貴様らはドレンジン帝国の 真の力を 思い知ることになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_KillDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>好きなだけ脅すがいい。 だが、 お前たちが負けたことは 互いに分かっている。 ドレンジンがあくまで 我々を押してくるなら、 我々も押し返す。 そうなって 困るのはそちらだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WarWithAltarians_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー、 この愚か者め! 何ということをしてくれた? 君への命令は、 アルタリアンとの 同盟締結を 手助けすることであって、 彼らと戦争を 始めることではない。
+君を指揮官の任から解く。 艦が地球に帰還するまで 自室での謹慎を命じる。 帰還後は 軍法会議にかけられることになる。
+君には心底失望した。 こうなっては、 処刑を免れれば 幸運というものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission2_WarWithAltarians_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええと...... ごくり。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

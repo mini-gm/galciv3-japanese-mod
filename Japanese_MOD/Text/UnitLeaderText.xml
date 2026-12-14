@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitLeaderText.xml -->
+ 
+  <StringTable>
+    <Label>ApprovalLeader_Name</Label>
+    <String>支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>ApprovalLeader_Dec</Label>
+    <String>惑星の士気を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialManufacturingLeader_Name</Label>
+    <String>社会生産</String>
+  </StringTable>
+  <StringTable>
+    <Label>SocialManufacturingLeader_Dec</Label>
+    <String>惑星の生産力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLeader_Name</Label>
+    <String>研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResearchLeader_Dec</Label>
+    <String>研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryManufacturingLeader_Name</Label>
+    <String>艦船建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryManufacturingLeader_Dec</Label>
+    <String>艦船生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicLeader_Name</Label>
+    <String>財産</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicLeader_Dec</Label>
+    <String>惑星の富の収入を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfluenceLeader_Name</Label>
+    <String>影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfluenceLeader_Dec</Label>
+    <String>惑星の影響力生成を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmingLeader_Name</Label>
+    <String>農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmingLeader_Dec</Label>
+    <String>食料生産を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdministrationLeader_Name</Label>
+    <String>管理</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdministrationLeader_Dec</Label>
+    <String>行政官ポイントを提供する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryLeader_Name</Label>
+    <String>レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitaryLeader_Dec</Label>
+    <String>惑星の抵抗力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetLeader_Name</Label>
+    <String>艦隊</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetLeader_Dec</Label>
+    <String>艦隊の耐久値を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EspionageLeader_Name</Label>
+    <String>防諜</String>
+  </StringTable>
+  <StringTable>
+    <Label>EspionageLeader_Dec</Label>
+    <String>敵が技術を 盗むのをより困難にする。</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

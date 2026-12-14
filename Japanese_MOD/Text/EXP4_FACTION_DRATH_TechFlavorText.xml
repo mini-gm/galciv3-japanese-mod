@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_FACTION_DRATH_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>ドラス・ツリー</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>言語変換</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>他種族の言葉を我々の 母語に変換する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>外国影響警察</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MinistryOfAliensAffairs_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>異星人を我々の領域に 入れる前に、 まず彼らが我らが 高貴な民を 惑わさないよう監視する 組織を設けねばならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>渡航の開放</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Immigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>異星種族が我々の惑星を 訪れることを認めれば 成長は加速するが、 最も好戦的な市民の怒りを 買う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>異星人の統合</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OpenImmigration_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>高貴な市民の全員が、 他の惑星から労働者を 受け入れる必要性を 理解するわけではない。 だが彼らを我々の経済に 統合するのは 必要悪である。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+ <FlavorTextDef>
+    <InternalName>DepartmentofColonization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>明日の都市</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DepartmentofColonization_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
+      </Requirements>
+      <Text>古代の記録から、 我々は他の 知的生命体よりはるかに 大柄であることが 分かっている。 他の惑星に都市を 建設するには、 綿密な計画と管理が 必要だ。 この技術により、 高貴な建築家たちは 母星でもこの技を 磨くことができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  
+
+</FlavorTextDefs>

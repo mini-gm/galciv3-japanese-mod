@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_EventsText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Event_Aristocracy02_Name</Label>
+    <String>チェインブレイカーズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy02_Dec</Label>
+    <String>脱走奴隷の組織が我々の 文明を標的にし始めた。 奴隷を解放することで 我々の経済の基盤を 麻痺させようとしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy01_Name</Label>
+    <String>服従の時代</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy01_Dec</Label>
+    <String>奴隷たちはついに屈服し、 我らが文明の 栄光における自らの役割を 受け入れた。 生産性、 支持率、 さらには研究までもが 突如として急上昇し、 あらゆる鎖が艶やかに 磨き上げられている。
+
+[COLOR=UIDefaultHighlight]全体効果:5ターンの間、 生産、 支持率、 研究+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy03_Name</Label>
+    <String>追い込み</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Aristocracy03_Dec</Label>
+    <String>いくつかの締め切りが 予想外に重なったことで、 監督官たちは 奴隷をより酷使し始めた。 これにより生産性は劇的に 向上したが、 何人がこの過程を 生き延びるかは 分からない。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 生産+10%、 成長-0.1[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial02_Name</Label>
+    <String>バウンティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial02_Dec</Label>
+    <String>反体制グループが 「バウンティ」という 強力な軍艦を建造し、 彼らが「抑圧的な体制」と 呼ぶものへの報復として 我々の惑星を襲撃し 始めた。 彼らはコロニーが自らの 運命により大きな発言権を 持てるよう、 コロニー政府を直ちに 廃止するよう 要求している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial01_Name</Label>
+    <String>建国記念日</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial01_Dec</Label>
+    <String>文明中のコロニーが、 コロニーのさまざまな 節目の記念日を 祝い始めた。 おかげで祝日の カレンダーはひどく 分かりにくくなったが、 文明全体の幸福度は 全般的に高まった。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 支持率+10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial03_Name</Label>
+    <String>迅速な立て直し</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial03_Dec</Label>
+    <String>あなたの民は植民の技に 長けており、 誰にも気づかれないうちに 余った 部品から新しいコロニー 船をすばやく作り上げた。
+
+[COLOR=UIDefaultHighlight]無料のコロニー船[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial04_Name</Label>
+    <String>商人の噂話</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Colonial04_Dec</Label>
+    <String>艦長や指揮官たちは常に 互いに語り合い、 星の旅の知恵を 共有する非公式の ネットワークを 形成している。 最近この噂の ネットワークがある種の 臨界点に達し、 安全な航路や 儲かる交易ルートに 関する有益な情報が大量に 生まれた。
+
+[COLOR=UIDefaultHighlight]20ターンの間、 交易ルート収入+50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency02_Name</Label>
+    <String>苛立ち</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency02_Dec</Label>
+    <String>この危機を乗り切るために 課した緊急措置に、 民が苛立ち始めている。 危機はもう去った、 あるいは 以前ほど悪くないと 言う者も多く、 昔のやり方に 戻りたがっている。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 支持率-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency01_Name</Label>
+    <String>連帯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency01_Dec</Label>
+    <String>この危機の時が民間人に 新たな愛国心を 芽生えさせ、 軍への関心と支持が 高まった。
+
+[COLOR=UIDefaultHighlight]全体効果:20ターンの間、 兵士能力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency03_Name</Label>
+    <String>黙祷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Emergency03_Dec</Label>
+    <String>しばしの間、 文明の全員が手を止め、 我が民をこの暗い道へと 導いた出来事を偲んだ。
+
+[COLOR=UIDefaultHighlight]全体効果:2ターンの間、 生産-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial01_Name</Label>
+    <String>皇帝の即位</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial01_Dec</Label>
+    <String>皇帝万歳! 新皇帝の即位は帝国中で 盛大な祝賀を 巻き起こした。 どこの市民も、 前の奴よりずっと 好きになれると 確信している。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 支持率+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial02_Name</Label>
+    <String>市民の道</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Imperial02_Dec</Label>
+    <String>帝国の最前線からの 武勇伝が民衆に貪るように 読まれ、 今や兵士稼業や 軍全般にまつわるあらゆるものが崇拝の対象となっている。
+
+[COLOR=UIDefaultHighlight]全体効果:20ターンの間、 兵士能力と 抵抗力+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic01_Name</Label>
+    <String>通商破壊者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic01_Dec</Label>
+    <String>組織化された海賊集団が 結託し、 略奪活動を 効率化するための 大型主力艦を建造した。 彼らは我々の繁栄ゆえに 我々を標的にしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Name</Label>
+    <String>疑惑の元老院議員</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Dec</Label>
+    <String>元老院議員の一人が、 海賊集団から賄賂を 受け取ったとして 告発された。 犯罪行為の証拠はなく、 本人も容疑を 否定しているが、 市民は対処を求めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice1Dec</Label>
+    <String>不正の 気配すら容認できない。 罷免しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice1BonusDec</Label>
+    <String>+5 慈悲、 10ターンの間 士気+10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice2Dec</Label>
+    <String>容疑が証明されるまでは 何の処分もできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice2BonusDec</Label>
+    <String>+5 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice3Dec</Label>
+    <String>昇進させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02_Choice3BonusDec</Label>
+    <String>+5 悪意、 10ターンの間 収入+10%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02b_Name</Label>
+    <String>疑惑の元老院議員 パート2</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Republic02b_Dec</Label>
+    <String>疑惑の元老院議員に 関する調査により、 噂は誠実な議員の信用を 失墜させようとした 海賊集団が 流したものだったことが 判明した。 彼へのあなたの信頼は 報われ、 民のあなたへの敬意は 高まっている。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+5%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Monarchy01_Name</Label>
+    <String>黄金時代</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Monarchy01_Dec</Label>
+    <String>あなたの賢明で 思慮深い指導は、 領土に待望の 安定をもたらし、 臣民全員の努力と思いが 一つになった。 経済、 研究、 生産性の 恩恵があらゆる場所で 感じられる。 歴史はこの時代を好意的に 振り返るだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 研究、 生産、 収入+10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Utopian01_Name</Label>
+    <String>他者を照らす灯台</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Utopian01_Dec</Label>
+    <String>銀河は我々がここに 築いたものと、 我らがユートピア政府の 恩恵を目の 当たりにしている。 移民希望者が急増し、 招かれもせずにやって来た 者たちまでいる。 どこかに場所を 見つけてやろう。
+
+[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 成長+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Jihad01_Name</Label>
+    <String>震える軍靴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Jihad01_Dec</Label>
+    <String>我々の新政府と、 敵の殲滅への 揺るぎない決意の噂が 銀河中に広まるにつれ、 恐怖が広がり始めた。 彼らは我々が来ることを 知っている。 そして我々を 止める力がないことも。
+
+[COLOR=UIDefaultHighlight]全体効果:50ターンの間、 兵士能力+20%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Kingdom01_Name</Label>
+    <String>星々の饗宴</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_Kingdom01_Dec</Label>
+    <String>今年は栄光ある銀河王国の 建国を祝し、 星々の饗宴を催す。 全ての惑星領主は民に 食料庫を 開放するよう 命じられており、 皆大いに陽気で 満ち足りることだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気+25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval01_Name</Label>
+    <String>労働者のストライキ!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval01_Dec</Label>
+    <String>労働者の士気は 過去最低だ。 各惑星で何百万人もの デモ参加者が、 政府が変わるまで 働くことを拒否している。 工場は閉鎖を 余儀なくされ、 建設現場は休止状態だ。
+
+[COLOR=UIDefaultHighlight]全体効果:5ターンの間、 社会生産力-25%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval02_Name</Label>
+    <String>広がる抗議活動!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval02_Dec</Label>
+    <String>士気と政府の支持が 下がり続ける中、 市民は大規模な抗議活動を 始めた。 銀河中の 報道機関がこれらの抗議を 放送しており、 他文明における我々の 立場を損なっている。
+
+[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 影響力-50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval03_Name</Label>
+    <String>市民が逃げ出している!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_LowApproval03_Dec</Label>
+    <String>政府の支持率があまりに 下がり、 多くの市民が他の文明の 一員になろうと 去っている。 輸送船は 出国しようとする乗客で 満員で、 他文明の交易船は出港時に 連れて行ってほしいと 頼む市民に押し 寄せられている。
+
+[COLOR=UIDefaultHighlight]全体効果:15ターンの間、 影響力-75%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval01_Name</Label>
+    <String>愛国的な祝賀!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval01_Dec</Label>
+    <String>政府への高い支持に 後押しされた愛国心の 波が、 我々の惑星を 席巻している。 多くの者がこれを我が 文明の黄金時代と 称えており、 皆が一つになった 重要な瞬間として 記憶されるだろう。
+
+[COLOR=UIDefaultHighlight]全体効果:侵攻への 抵抗力が恒久的に +10%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval02_Name</Label>
+    <String>過去最高の支持率!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval02_Dec</Label>
+    <String>我々の政府は惑星中で 大人気で、 政府ブランドの ライセンス商品が 飛ぶように売れている。 先の休暇シーズンには 敬愛する指導者の コスチュームが最も人気を 集め、 指導者の人気の スローガンは 衣料品からトイレの 吸盤まであらゆる商品に 刻まれている。 このライセンス料が政府の 金庫に 思わぬ 臨時収入をもたらした。
+
+[COLOR=UIDefaultHighlight]+450 クレジット[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval03_Name</Label>
+    <String>他の文明が羨んでいる!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Event_HighApproval03_Dec</Label>
+    <String>我々の高い支持率は他の 文明の 間でもよく知られている。 我が民が享受する贅沢と 政府への支持は、 他国の市民を 羨ましがらせている。
+
+[COLOR=UIDefaultHighlight]全体効果:15ターンの間、 影響力+100%[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

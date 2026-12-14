@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Mercenaries_Name</Label>
+    <String>傭兵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Name</Label>
+    <String>傭兵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Dec</Label>
+    <String>テランの帰還により、 ドレンジンは占領下の 惑星から軍艦を 引き揚げざるを 得なくなった。 トリアンはこの機に乗じて 自由を勝ち取る。 だが彼らはまだ ドレンジンの領域におり、 このセクターを 確保しなければ 再び奴隷にされてしまう。 たとえ銀河バザーの傭兵と 取引することになろうとも。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_ShortDec</Label>
+    <String>テランの帰還により、 ドレンジンは占領下の 惑星から軍艦を 引き揚げざるを 得なくなった。 トリアンはこの機に乗じて 自由を勝ち取る。 だが彼らはまだ ドレンジンの領域におり、 このセクターを 確保しなければ 再び奴隷にされてしまう。 たとえ銀河バザーの傭兵と 取引することになろうとも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_DLC_Torians_Name</Label>
+    <String>トリアン・レジーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_DLC_Arceans_Name</Label>
+    <String>アルシアン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_Rebirth_Mercenaries_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_CaptureBlight_Message</Label>
+    <String>ブライトIIを占領する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_ColonizeBlue_Ocean_Message</Label>
+    <String>ドレンジンの領域に コロニーを建設する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_DestroytheDrengin_Message</Label>
+    <String>ドレンジンを 撃破する(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_Rebirth_CaptureDarkSky_Message</Label>
+    <String>ダークスカイを占領する</String>
+  </StringTable>
+ 
+</StringTableList>

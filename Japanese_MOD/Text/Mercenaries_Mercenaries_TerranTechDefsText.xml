@@ -1,0 +1,2792 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_TerranTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_TerranTechTree_Name</Label>
+    <String>傭兵テランの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationTech_Name</Label>
+    <String>コロニー化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationTech_ShortDec</Label>
+    <String>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIndustrializationTech_Name</Label>
+    <String>異星産業化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIndustrializationTech_ShortDec</Label>
+    <String>改良型のコロニー建物を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization1_Name</Label>
+    <String>製造の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization2_Name</Label>
+    <String>研究の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization2_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization3_Name</Label>
+    <String>産業の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialSpecialization3_ShortDec</Label>
+    <String>製造センターと 研究センターの 建設コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedConstruction_Name</Label>
+    <String>高度な建設</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedConstruction_ShortDec</Label>
+    <String>高度な製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization1_Name</Label>
+    <String>製造の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization2_Name</Label>
+    <String>効率的な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization2_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization3_Name</Label>
+    <String>持続可能な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranConstructionOptimization3_ShortDec</Label>
+    <String>製造工場の維持費を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoManufacturingMethods_Name</Label>
+    <String>精密製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoManufacturingMethods_ShortDec</Label>
+    <String>特殊な製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus1_Name</Label>
+    <String>軍需産業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus1_ShortDec</Label>
+    <String>軍事の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus2_Name</Label>
+    <String>社会産業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus2_ShortDec</Label>
+    <String>民間の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus3_Name</Label>
+    <String>競争力のある製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranManufacturingFocus3_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialExpertise_Name</Label>
+    <String>産業の熟練</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialExpertise_ShortDec</Label>
+    <String>究極の製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery1_Name</Label>
+    <String>軍事組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery1_ShortDec</Label>
+    <String>軍事の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery2_Name</Label>
+    <String>社会生産の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIndustrialMastery2_ShortDec</Label>
+    <String>社会の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPracticalFusion_Name</Label>
+    <String>実用核融合</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumPower_Name</Label>
+    <String>量子動力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumPower_ShortDec</Label>
+    <String>特殊な発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInstitutionalResearch_Name</Label>
+    <String>研究機関</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInstitutionalResearch_ShortDec</Label>
+    <String>改良型の研究施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization1_Name</Label>
+    <String>研究の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization2_Name</Label>
+    <String>研究コスト削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization2_ShortDec</Label>
+    <String>研究施設の製造コストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization3_Name</Label>
+    <String>持続可能な研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchOptimization3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCenters_Name</Label>
+    <String>研究センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCenters_ShortDec</Label>
+    <String>高度な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus1_Name</Label>
+    <String>研究の集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus2_Name</Label>
+    <String>研究生産重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus2_ShortDec</Label>
+    <String>研究施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus3_Name</Label>
+    <String>研究の経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTechnologicalFocus3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegratedResearch_Name</Label>
+    <String>統合研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegratedResearch_ShortDec</Label>
+    <String>特殊な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchMatrixTech_Name</Label>
+    <String>研究マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchMatrixTech_ShortDec</Label>
+    <String>究極の研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeeperKnowledge_Name</Label>
+    <String>深遠なる知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeeperKnowledge_ShortDec</Label>
+    <String>深層研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumUnderstanding_Name</Label>
+    <String>量子の理解</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumUnderstanding_ShortDec</Label>
+    <String>改良型の深層研究施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeyondMortality_Name</Label>
+    <String>死を超えて</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeyondMortality_ShortDec</Label>
+    <String>高度な深層研究施設の 建設が可能になる。 文明のアセンションへの 準備を整える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCoordination_Name</Label>
+    <String>研究の調整</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResearchCoordination_ShortDec</Label>
+    <String>研究支援施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNeroLinking_Name</Label>
+    <String>ニューロリンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNeroLinking_ShortDec</Label>
+    <String>改良型の研究支援施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryImprovement_Name</Label>
+    <String>惑星施設</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryImprovement_ShortDec</Label>
+    <String>民間施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization1_Name</Label>
+    <String>土壌改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization2_Name</Label>
+    <String>成長の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization2_ShortDec</Label>
+    <String>人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization3_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetarySpecialization3_ShortDec</Label>
+    <String>生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoAgriculturalAdaptation_Name</Label>
+    <String>農業適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>改良型の農場の建設が 可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization1_Name</Label>
+    <String>農業の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization2_Name</Label>
+    <String>効率的な農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization2_ShortDec</Label>
+    <String>農場のコストを削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization3_Name</Label>
+    <String>持続可能な農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalOptimization3_ShortDec</Label>
+    <String>農場の維持費を削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntensiveFarming_Name</Label>
+    <String>集約農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntensiveFarming_ShortDec</Label>
+    <String>高度な農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus1_Name</Label>
+    <String>栄養の重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus2_Name</Label>
+    <String>農場適応性重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus2_ShortDec</Label>
+    <String>農場のコストを削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus3_Name</Label>
+    <String>農場管理重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFarmingFocus3_ShortDec</Label>
+    <String>農場の維持費を削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessFarming_Name</Label>
+    <String>ロスのない農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessFarming_ShortDec</Label>
+    <String>特殊な農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery1_Name</Label>
+    <String>熟練の農家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery2_Name</Label>
+    <String>豊年</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAgriculturalMastery2_ShortDec</Label>
+    <String>農場が人口の成長を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFoodDistributionTech_Name</Label>
+    <String>食料の流通</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFoodDistributionTech_ShortDec</Label>
+    <String>農業支援施設の建設が 可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIrrigation_Name</Label>
+    <String>異星灌漑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoIrrigation_ShortDec</Label>
+    <String>改良型の農業支援施設の 建設が可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiomassResequencing_Name</Label>
+    <String>バイオマス再配列</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiomassResequencing_ShortDec</Label>
+    <String>高度な農業支援施設の 建設が可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoBiology_Name</Label>
+    <String>異星生物学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoBiology_ShortDec</Label>
+    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationEnhancement_Name</Label>
+    <String>人口の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationEnhancement_ShortDec</Label>
+    <String>高度な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBioReplication_Name</Label>
+    <String>バイオ複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBioReplication_ShortDec</Label>
+    <String>特殊な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalEngineering_Name</Label>
+    <String>環境工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalEngineering_ShortDec</Label>
+    <String>土壌改良が可能になり、 隣接する地形の効果が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExtremeWorldColonization_Name</Label>
+    <String>極限惑星への植民</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExtremeWorldColonization_ShortDec</Label>
+    <String>極限環境の惑星に 入植できるようになる(生産ポテンシャルは低下)。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus1_Name</Label>
+    <String>海洋惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus1_ShortDec</Label>
+    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus2_Name</Label>
+    <String>氷結型惑星マスタリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus2_ShortDec</Label>
+    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus3_Name</Label>
+    <String>不毛惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranColonizationFocus3_ShortDec</Label>
+    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAtmosphericCleansing_Name</Label>
+    <String>大気浄化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAtmosphericCleansing_ShortDec</Label>
+    <String>放射性惑星と有毒型惑星に 入植できるようになる(生産ポテンシャルは低下)。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection1_Name</Label>
+    <String>放射性惑星マスタリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection1_ShortDec</Label>
+    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection2_Name</Label>
+    <String>有毒惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBiospherePerfection2_ShortDec</Label>
+    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTerraformingTech_Name</Label>
+    <String>テラフォーミング</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTerraformingTech_ShortDec</Label>
+    <String>テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHabitatImprovement_Name</Label>
+    <String>居住地の改善</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHabitatImprovement_ShortDec</Label>
+    <String>高度な テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSoilReclamation_Name</Label>
+    <String>土壌再生</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSoilReclamation_ShortDec</Label>
+    <String>ほとんど役に 立たない地形を 利用できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalResequencing_Name</Label>
+    <String>環境再配列</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnvironmentalResequencing_ShortDec</Label>
+    <String>コロニー化したすべての 惑星で、 利用可能な土地を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEngineeringTech_Name</Label>
+    <String>工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEngineeringTech_ShortDec</Label>
+    <String>ハイパードライブや 小型船体が [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTravel_Name</Label>
+    <String>恒星間航行</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTravel_ShortDec</Label>
+    <String>すべての艦船のセンサー、 生命維持装置、 速度を向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization1_Name</Label>
+    <String>ハイパードライブ特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization2_Name</Label>
+    <String>輸送特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization2_ShortDec</Label>
+    <String>コロニー&amp;建設船 モジュールの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization3_Name</Label>
+    <String>高度再循環</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSpecialization3_ShortDec</Label>
+    <String>すべての艦船の航続距離を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonDriveTech_Name</Label>
+    <String>イオンドライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonDriveTech_ShortDec</Label>
+    <String>改良型ハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization1_Name</Label>
+    <String>高出力推進装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization2_Name</Label>
+    <String>ドライブ製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization3_Name</Label>
+    <String>ドライブ小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIonOptimization3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldTheory_Name</Label>
+    <String>ワープフィールド理論</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldTheory_ShortDec</Label>
+    <String>高度なハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus1_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus2_Name</Label>
+    <String>フィールド発生装置重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus3_Name</Label>
+    <String>フィールド発生装置の 小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarpFieldFocus3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpWaves_Name</Label>
+    <String>ハイパーワープ波</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpWaves_ShortDec</Label>
+    <String>特殊なハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery1_Name</Label>
+    <String>推進装置製造の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery1_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery2_Name</Label>
+    <String>推進装置の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperwarpMastery2_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFoldingTech_Name</Label>
+    <String>恒星折りたたみ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFoldingTech_ShortDec</Label>
+    <String>究極のハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldProjection_Name</Label>
+    <String>ハイパーフィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldProjection_ShortDec</Label>
+    <String>速度を 高める サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravityFieldManipulation_Name</Label>
+    <String>重力場操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravityFieldManipulation_ShortDec</Label>
+    <String>速度を 高める高度な サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldDisruption_Name</Label>
+    <String>ハイパーフィールド妨害</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHyperfieldDisruption_ShortDec</Label>
+    <String>敵の速度を 下げるモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFieldProjection_Name</Label>
+    <String>恒星フィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarFieldProjection_ShortDec</Label>
+    <String>速度を 高める高度な サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSurvey_Name</Label>
+    <String>恒星間調査</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarSurvey_ShortDec</Label>
+    <String>改良型センサーと 調査モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization1_Name</Label>
+    <String>センサー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization2_Name</Label>
+    <String>センサー製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization3_Name</Label>
+    <String>センサーの小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorOptimization3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldSensors_Name</Label>
+    <String>エネルギー場センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldSensors_ShortDec</Label>
+    <String>高度なセンサーを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus1_Name</Label>
+    <String>センサーフィールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus2_Name</Label>
+    <String>センサー効率重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus3_Name</Label>
+    <String>高密度センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldFocus3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSubspaceSensors_Name</Label>
+    <String>亜空間センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSubspaceSensors_ShortDec</Label>
+    <String>特殊なセンサーを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery1_Name</Label>
+    <String>センサーの簡素化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery1_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery2_Name</Label>
+    <String>センサーの質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSensorMastery2_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingAssistTech_Name</Label>
+    <String>照準補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingAssistTech_ShortDec</Label>
+    <String>照準モジュールと ステルスモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingSupport_Name</Label>
+    <String>照準支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTargetingSupport_ShortDec</Label>
+    <String>照準モジュールと 妨害モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoArcheology_Name</Label>
+    <String>異星考古学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoArcheology_ShortDec</Label>
+    <String>プリカーサー研究を 増やし、 アセンションへの道を 開く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorStudies_Name</Label>
+    <String>プリカーサー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorStudies_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus1_Name</Label>
+    <String>プリカーサー技術者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus1_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る研究の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus2_Name</Label>
+    <String>プリカーサー文化研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus2_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る文化の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus3_Name</Label>
+    <String>プリカーサーの商業化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorRelicFocus3_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る経済の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorExploitation_Name</Label>
+    <String>プリカーサー資源の活用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorExploitation_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorEngineering_Name</Label>
+    <String>プリカーサー工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorEngineering_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorUnderstanding_Name</Label>
+    <String>プリカーサーの理解</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPrecursorUnderstanding_ShortDec</Label>
+    <String>プリカーサー研究を 増やす。 文明がアセンションに 備える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupport_Name</Label>
+    <String>生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupport_ShortDec</Label>
+    <String>改良型生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization1_Name</Label>
+    <String>改良型生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization1_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization2_Name</Label>
+    <String>生命維持装置製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization2_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization3_Name</Label>
+    <String>生命維持装置の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportOptimization3_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldGeneration_Name</Label>
+    <String>支援フィールド生成</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldGeneration_ShortDec</Label>
+    <String>高度な生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus1_Name</Label>
+    <String>支援範囲重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus1_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus2_Name</Label>
+    <String>支援装置製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus2_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus3_Name</Label>
+    <String>低質量支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldFocus3_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPromethionSupportSystems_Name</Label>
+    <String>プロメシオン支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery1_Name</Label>
+    <String>支援システム組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery1_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery2_Name</Label>
+    <String>支援装置の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLifeSupportMastery2_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessSupportSystems_Name</Label>
+    <String>無損失支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessSupportSystems_ShortDec</Label>
+    <String>究極の生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldMastery_Name</Label>
+    <String>支援フィールドの熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSupportFieldMastery_ShortDec</Label>
+    <String>艦隊用の 生命維持モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExplorationExtention_Name</Label>
+    <String>探索範囲の拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranExplorationExtention_ShortDec</Label>
+    <String>高度な艦隊用生命維持 モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalManufacturing_Name</Label>
+    <String>軌道上での製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalManufacturing_ShortDec</Label>
+    <String>改良された製造施設と 小型船体を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization1_Name</Label>
+    <String>熟練宇宙船建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization1_ShortDec</Label>
+    <String>造船所の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization3_Name</Label>
+    <String>兵站の改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization3_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization2_Name</Label>
+    <String>格納の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalSpecialization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityConstruction_Name</Label>
+    <String>無重力建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityConstruction_ShortDec</Label>
+    <String>中型船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization1_Name</Label>
+    <String>船体補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization3_Name</Label>
+    <String>造船所の効率化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization2_Name</Label>
+    <String>大容量船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroGravityOptimization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLargeScaleConstruction_Name</Label>
+    <String>大規模建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLargeScaleConstruction_ShortDec</Label>
+    <String>大型船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus1_Name</Label>
+    <String>強化船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus3_Name</Label>
+    <String>宇宙船製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus2_Name</Label>
+    <String>船体容量重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalConstructionFocus2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassiveScaleConstruction_Name</Label>
+    <String>超大規模建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassiveScaleConstruction_ShortDec</Label>
+    <String>巨大船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery2_Name</Label>
+    <String>熟練の造船工</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery2_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery1_Name</Label>
+    <String>船体の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullMastery1_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullStrengthening_Name</Label>
+    <String>船体の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullStrengthening_ShortDec</Label>
+    <String>より頑丈な船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullRepairSystems_Name</Label>
+    <String>船体修理システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHullRepairSystems_ShortDec</Label>
+    <String>船体支援・修理 モジュールの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSelfHealingHulls_Name</Label>
+    <String>自己治癒船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSelfHealingHulls_ShortDec</Label>
+    <String>戦術修理モジュールの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierTech_Name</Label>
+    <String>空母</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierTech_ShortDec</Label>
+    <String>空母モジュールを 構築できる[BR]ようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus1_Name</Label>
+    <String>迎撃ドローン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus1_ShortDec</Label>
+    <String>安価で 軽量な迎撃ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus2_Name</Label>
+    <String>守護ドローン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCarrierFocus2_ShortDec</Label>
+    <String>安価で 軽量な守護ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighCapacityCarriers_Name</Label>
+    <String>大容量空母</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighCapacityCarriers_ShortDec</Label>
+    <String>大容量空母モジュールの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarLogistics_Name</Label>
+    <String>恒星間兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarLogistics_ShortDec</Label>
+    <String>採掘施設の建造が 可能になる。 兵站が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization1_Name</Label>
+    <String>高度な兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization1_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization2_Name</Label>
+    <String>高出力採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization2_ShortDec</Label>
+    <String>採掘の生産量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization3_Name</Label>
+    <String>持続可能な造船所</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLogisticalOptimization3_ShortDec</Label>
+    <String>造船所の減衰率が 低下する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFleetLogisticsTech_Name</Label>
+    <String>艦隊兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFleetLogisticsTech_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeepSpaceLogistics_Name</Label>
+    <String>深宇宙兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDeepSpaceLogistics_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticLogistics_Name</Label>
+    <String>銀河兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticLogistics_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarMining_Name</Label>
+    <String>恒星間採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarMining_ShortDec</Label>
+    <String>採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEfficiencyMining_Name</Label>
+    <String>高効率採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEfficiencyMining_ShortDec</Label>
+    <String>改良型採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResourceExtraction_Name</Label>
+    <String>資源抽出</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranResourceExtraction_ShortDec</Label>
+    <String>高度な採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessMining_Name</Label>
+    <String>ロスレス採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranLosslessMining_ShortDec</Label>
+    <String>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarfareTech_Name</Label>
+    <String>戦争</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarfareTech_ShortDec</Label>
+    <String>兵器テクノロジーの研究が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSystemsTech_Name</Label>
+    <String>兵器システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSystemsTech_ShortDec</Label>
+    <String>基本的な兵器システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech1_Name</Label>
+    <String>照準の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech1_ShortDec</Label>
+    <String>すべての兵器システムの 命中率が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech2_Name</Label>
+    <String>小型化の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech2_ShortDec</Label>
+    <String>すべての兵器システムの 質量が減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech3_Name</Label>
+    <String>生産の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWeaponsSpecializationTech3_ShortDec</Label>
+    <String>すべての兵器システムの コストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeapons_Name</Label>
+    <String>ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeapons_ShortDec</Label>
+    <String>改良型ビーム兵器の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization1_Name</Label>
+    <String>集束ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization1_ShortDec</Label>
+    <String>ビーム兵器のダメージが 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization2_Name</Label>
+    <String>低コストビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization2_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization3_Name</Label>
+    <String>ビーム兵器の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponOptimization3_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMatterDisruption_Name</Label>
+    <String>物質崩壊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMatterDisruption_ShortDec</Label>
+    <String>高度なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus1_Name</Label>
+    <String>ビーム増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus1_ShortDec</Label>
+    <String>ビーム兵器のダメージが 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus2_Name</Label>
+    <String>ビーム製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus2_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus3_Name</Label>
+    <String>低質量ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyFocus3_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlasmaProjection_Name</Label>
+    <String>プラズマ投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlasmaProjection_ShortDec</Label>
+    <String>特殊なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery1_Name</Label>
+    <String>ビーム組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery1_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery2_Name</Label>
+    <String>高密度ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponMastery2_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyPhasing_Name</Label>
+    <String>エネルギー位相制御</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyPhasing_ShortDec</Label>
+    <String>破壊的なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDoomRayTech_Name</Label>
+    <String>ドゥーム・レイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDoomRayTech_ShortDec</Label>
+    <String>究極のビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponAugmentation_Name</Label>
+    <String>ビーム兵器の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBeamWeaponAugmentation_ShortDec</Label>
+    <String>ビーム支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyTransfer_Name</Label>
+    <String>高エネルギー伝達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyTransfer_ShortDec</Label>
+    <String>改良型の ビーム支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyMagnification_Name</Label>
+    <String>高エネルギー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHighEnergyMagnification_ShortDec</Label>
+    <String>高度なビーム支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileWeapons_Name</Label>
+    <String>ミサイル兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileWeapons_ShortDec</Label>
+    <String>改良型のミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization1_Name</Label>
+    <String>速射ミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization1_ShortDec</Label>
+    <String>ミサイル兵器の発射速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization2_Name</Label>
+    <String>低コストミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization2_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization3_Name</Label>
+    <String>ミサイル小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileOptimization3_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHarpoonTech_Name</Label>
+    <String>ハープーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranHarpoonTech_ShortDec</Label>
+    <String>高度なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus1_Name</Label>
+    <String>弾頭加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus1_ShortDec</Label>
+    <String>ミサイル兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus2_Name</Label>
+    <String>弾頭製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus2_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus3_Name</Label>
+    <String>低質量弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWarheadFocus3_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonicWarheads_Name</Label>
+    <String>光子弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonicWarheads_ShortDec</Label>
+    <String>特殊なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery1_Name</Label>
+    <String>ミサイル組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery1_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery2_Name</Label>
+    <String>高密度弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPayloadMastery2_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPhotonTorpedos_ShortDec</Label>
+    <String>破壊的なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNightmareTorpedoTech_Name</Label>
+    <String>ナイトメア魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranNightmareTorpedoTech_ShortDec</Label>
+    <String>究極のミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileAugmentation_Name</Label>
+    <String>ミサイル増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMissileAugmentation_ShortDec</Label>
+    <String>ミサイル支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedMissileGuidance_Name</Label>
+    <String>高度ミサイル誘導</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedMissileGuidance_ShortDec</Label>
+    <String>改良型の ミサイル支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntelligentWarheads_Name</Label>
+    <String>インテリジェント弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntelligentWarheads_ShortDec</Label>
+    <String>高度なミサイル支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticWeapons_Name</Label>
+    <String>キネティック兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticWeapons_ShortDec</Label>
+    <String>改良型の キネティック兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization1_ShortDec</Label>
+    <String>キネティック兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization2_Name</Label>
+    <String>キネティック兵器製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization2_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization3_Name</Label>
+    <String>キネティック小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticOptimization3_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPulseCannonTech_Name</Label>
+    <String>パルスキャノン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPulseCannonTech_ShortDec</Label>
+    <String>高度なキネティック兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus1_Name</Label>
+    <String>無摩擦加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus1_ShortDec</Label>
+    <String>キネティック兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus2_Name</Label>
+    <String>低コスト加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus2_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus3_Name</Label>
+    <String>低質量加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAccelerationFocus3_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitonThrower_Name</Label>
+    <String>グラビトン投射機</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitonThrower_ShortDec</Label>
+    <String>特殊なキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery1_Name</Label>
+    <String>加速器組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery1_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery2_Name</Label>
+    <String>高密度加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticMastery2_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumDrivers_Name</Label>
+    <String>量子ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranQuantumDrivers_ShortDec</Label>
+    <String>強力なキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSingularityDrivers_Name</Label>
+    <String>シンギュラリティ・ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSingularityDrivers_ShortDec</Label>
+    <String>究極のキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAugmentation_Name</Label>
+    <String>キネティック強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKineticAugmentation_ShortDec</Label>
+    <String>キネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassManipulation_Name</Label>
+    <String>質量操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMassManipulation_ShortDec</Label>
+    <String>改良型キネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInertialMagnification_Name</Label>
+    <String>慣性増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInertialMagnification_ShortDec</Label>
+    <String>高度なキネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarizationTech_Name</Label>
+    <String>軍事化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarizationTech_ShortDec</Label>
+    <String>軍用造船所と 防衛プラットフォームの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization1_Name</Label>
+    <String>強化訓練</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization1_ShortDec</Label>
+    <String>兵士の能力が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization2_Name</Label>
+    <String>防衛要塞</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization2_ShortDec</Label>
+    <String>惑星の防衛力が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization3_Name</Label>
+    <String>抵抗部隊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMilitarySpecialization3_ShortDec</Label>
+    <String>コロニーが侵攻者に 抵抗する力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryInvasion_Name</Label>
+    <String>惑星侵攻</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryInvasion_ShortDec</Label>
+    <String>輸送艦モジュールの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization1_Name</Label>
+    <String>惑星爆撃</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization1_ShortDec</Label>
+    <String>侵攻時に惑星爆撃を 行えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization2_Name</Label>
+    <String>情報戦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization2_ShortDec</Label>
+    <String>侵攻時に情報戦の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization3_Name</Label>
+    <String>生物兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvasionOptimization3_ShortDec</Label>
+    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStallerMarines_Name</Label>
+    <String>星間海軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStallerMarines_ShortDec</Label>
+    <String>兵士の能力と輸送力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus1_Name</Label>
+    <String>潮汐破壊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus1_ShortDec</Label>
+    <String>侵攻時に潮汐破壊の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus2_Name</Label>
+    <String>コア・デトネーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGravitationalFocus2_ShortDec</Label>
+    <String>侵攻時に コア・デトネーションの 戦術を使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSoldiers_Name</Label>
+    <String>ドローン兵士</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSoldiers_ShortDec</Label>
+    <String>兵士の能力と輸送力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedInvasionTactics_Name</Label>
+    <String>高度侵攻戦術</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAdvancedInvasionTactics_ShortDec</Label>
+    <String>兵士の能力が向上し、 高度な輸送艦の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFortification_Name</Label>
+    <String>惑星要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFortification_ShortDec</Label>
+    <String>防衛要塞の建造が 可能になり、 惑星の防衛力が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus1_Name</Label>
+    <String>爆撃シェルター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus1_ShortDec</Label>
+    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus2_Name</Label>
+    <String>情報システムの強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus2_ShortDec</Label>
+    <String>すべてのコロニーが 情報戦の影響を 受けなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus3_Name</Label>
+    <String>適応型ワクチン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveFocus3_ShortDec</Label>
+    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranOrbitalDefencePlatform_ShortDec</Label>
+    <String>防衛戦闘機を軌道に 配置し、 惑星の防衛力を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryDefenseDome_Name</Label>
+    <String>惑星防衛ドーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPlanetaryDefenseDome_ShortDec</Label>
+    <String>惑星防衛ドームが 建設可能になり、 [BR]惑星の防衛を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefenseSystemTech_Name</Label>
+    <String>防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefenseSystemTech_ShortDec</Label>
+    <String>基本的な防衛システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization1_Name</Label>
+    <String>シールド専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization2_Name</Label>
+    <String>ポイントディフェンス 専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization3_Name</Label>
+    <String>装甲専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDefensiveSpecialization3_ShortDec</Label>
+    <String>装甲の質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSystems_Name</Label>
+    <String>シールドシステム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSystems_ShortDec</Label>
+    <String>改良型シールドシステムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization1_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization1_ShortDec</Label>
+    <String>シールド強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization2_Name</Label>
+    <String>低コストシールドシステム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization2_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization3_Name</Label>
+    <String>シールド小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldOptimization3_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierFieldGeneration_Name</Label>
+    <String>障壁フィールド生成</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierFieldGeneration_ShortDec</Label>
+    <String>高度なシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus1_Name</Label>
+    <String>高出力シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus1_ShortDec</Label>
+    <String>シールド強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus2_Name</Label>
+    <String>低コストシールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus2_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus3_Name</Label>
+    <String>低質量シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranBarrierSystemFocus3_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranForceFieldTech_Name</Label>
+    <String>フォースフィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranForceFieldTech_ShortDec</Label>
+    <String>特殊なシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery1_Name</Label>
+    <String>シールド組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery2_Name</Label>
+    <String>高密度シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldMastery2_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvulnerabilityTech_Name</Label>
+    <String>難攻不落</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInvulnerabilityTech_ShortDec</Label>
+    <String>究極のシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSupportSystems_Name</Label>
+    <String>シールド支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldSupportSystems_ShortDec</Label>
+    <String>シールド支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldAugmentation_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranShieldAugmentation_ShortDec</Label>
+    <String>改良型の シールド支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldManipulation_Name</Label>
+    <String>エネルギー場操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEnergyFieldManipulation_ShortDec</Label>
+    <String>高度なシールド支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenses_Name</Label>
+    <String>ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenses_ShortDec</Label>
+    <String>ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization1_Name</Label>
+    <String>スマート・ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization1_ShortDec</Label>
+    <String>ポイントディフェンスの 強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization2_Name</Label>
+    <String>低コスト・ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization3_Name</Label>
+    <String>ポイントディフェンスの 小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseOptimization3_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasures_Name</Label>
+    <String>対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasures_ShortDec</Label>
+    <String>高度な ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus1_Name</Label>
+    <String>適応型対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus1_ShortDec</Label>
+    <String>ポイントディフェンスの 強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus2_Name</Label>
+    <String>対抗手段製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus3_Name</Label>
+    <String>低質量対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCounterMeasureFocus3_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSentrySystems_Name</Label>
+    <String>ドローン哨戒システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSentrySystems_ShortDec</Label>
+    <String>特殊な ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery1_Name</Label>
+    <String>ポイントディフェンス 組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery1_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery2_Name</Label>
+    <String>高密度 ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDroneSystemMastery2_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArreonMissileDefenseTech_Name</Label>
+    <String>エアリオン・ミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArreonMissileDefenseTech_ShortDec</Label>
+    <String>究極の ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseSupportSystem_Name</Label>
+    <String>ポイントディフェンス支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseSupportSystem_ShortDec</Label>
+    <String>ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseAugmentation_Name</Label>
+    <String>ポイントディフェンス強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseAugmentation_ShortDec</Label>
+    <String>改良型の ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseManipulation_Name</Label>
+    <String>ポイントディフェンス操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPointDefenseManipulation_ShortDec</Label>
+    <String>高度な ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSystems_Name</Label>
+    <String>装甲システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSystems_ShortDec</Label>
+    <String>改良型の装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization1_Name</Label>
+    <String>強化装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization1_ShortDec</Label>
+    <String>装甲の強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization2_Name</Label>
+    <String>低コスト装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization2_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization3_Name</Label>
+    <String>装甲の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorOptimization3_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDurantiumCompositeTech_Name</Label>
+    <String>デュランティウム複合材</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDurantiumCompositeTech_ShortDec</Label>
+    <String>高度な装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus1_Name</Label>
+    <String>装甲積層</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus1_ShortDec</Label>
+    <String>装甲の強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus2_Name</Label>
+    <String>装甲製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus2_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus3_Name</Label>
+    <String>装甲の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorFocus3_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKanviumLaminateTech_Name</Label>
+    <String>カンヴィウム・ラミネート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranKanviumLaminateTech_ShortDec</Label>
+    <String>特殊な装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery1_Name</Label>
+    <String>熟練装甲工</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery1_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery2_Name</Label>
+    <String>高密度装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorMastery2_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroPointArmorTech_Name</Label>
+    <String>ゼロポイント装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranZeroPointArmorTech_ShortDec</Label>
+    <String>究極の装甲システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSupportSystems_Name</Label>
+    <String>装甲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorSupportSystems_ShortDec</Label>
+    <String>装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorEnhancement_Name</Label>
+    <String>装甲強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranArmorEnhancement_ShortDec</Label>
+    <String>改良型の 装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegrityFieldProjection_Name</Label>
+    <String>構造維持フィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranIntegrityFieldProjection_ShortDec</Label>
+    <String>高度な装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommunicationsTech_Name</Label>
+    <String>統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommunicationsTech_ShortDec</Label>
+    <String>通信技術が 研究できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTranslatorTech_Name</Label>
+    <String>ユニバーサル翻訳機</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTranslatorTech_ShortDec</Label>
+    <String>異星人との意思疎通が 可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization1_Name</Label>
+    <String>外交的推論</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization1_ShortDec</Label>
+    <String>外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization2_Name</Label>
+    <String>有力な声</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization2_ShortDec</Label>
+    <String>影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization3_Name</Label>
+    <String>情熱的な伝え手</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticSpecialization3_ShortDec</Label>
+    <String>他種族との取引で、 より有利な条件を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarGovernance_Name</Label>
+    <String>星間統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarGovernance_ShortDec</Label>
+    <String>政府形態「ステラー・エンパイア」を使用可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization1_Name</Label>
+    <String>フェデラリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization1_ShortDec</Label>
+    <String>フェデラリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization2_Name</Label>
+    <String>ポピュリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization2_ShortDec</Label>
+    <String>ポピュリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization3_Name</Label>
+    <String>ユニバーサリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalSpecialization3_ShortDec</Label>
+    <String>ユニバーサリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticGovernance_Name</Label>
+    <String>銀河統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticGovernance_ShortDec</Label>
+    <String>政府形態「ギャラクティック・リパブリック」を使用可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus1_Name</Label>
+    <String>インダストリアリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus1_ShortDec</Label>
+    <String>インダストリアリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus2_Name</Label>
+    <String>マーカンタイル党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus2_ShortDec</Label>
+    <String>マーカンタイル党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus3_Name</Label>
+    <String>テクノロジスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalFocus3_ShortDec</Label>
+    <String>テクノロジスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarDemocracyTech_Name</Label>
+    <String>星間民主主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarDemocracyTech_ShortDec</Label>
+    <String>政府形態「星間民主主義」を使用可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery1_Name</Label>
+    <String>主戦党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery1_ShortDec</Label>
+    <String>主戦党を選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery2_Name</Label>
+    <String>平和主義党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPoliticalMastery2_ShortDec</Label>
+    <String>平和主義党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStarFederationTech_Name</Label>
+    <String>スター・フェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStarFederationTech_ShortDec</Label>
+    <String>政府形態「スター・フェデレーション」を使用可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomacyTech_Name</Label>
+    <String>外交</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomacyTech_ShortDec</Label>
+    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization1_Name</Label>
+    <String>経済条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization1_ShortDec</Label>
+    <String>経済条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization2_Name</Label>
+    <String>文化条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization2_ShortDec</Label>
+    <String>文化条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization3_Name</Label>
+    <String>研究条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranDiplomaticOptimization3_ShortDec</Label>
+    <String>研究条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarAlliances_Name</Label>
+    <String>星間同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarAlliances_ShortDec</Label>
+    <String>改良型の外交施設を 建造可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus1_Name</Label>
+    <String>軍事同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus1_ShortDec</Label>
+    <String>軍事同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus2_Name</Label>
+    <String>技術同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus2_ShortDec</Label>
+    <String>技術同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus3_Name</Label>
+    <String>文化同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranAllianceFocus3_ShortDec</Label>
+    <String>文化同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEminenceTech_Name</Label>
+    <String>エミネンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEminenceTech_ShortDec</Label>
+    <String>高度な外交施設を 建造可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMajestyTech_Name</Label>
+    <String>マジェスティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranMajestyTech_ShortDec</Label>
+    <String>同化条約の締結を 許可する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsLobbyist_Name</Label>
+    <String>惑星連合のロビイスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsLobbyist_ShortDec</Label>
+    <String>追加の決議を 提案可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsClout_Name</Label>
+    <String>惑星連合での影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranUnitedPlanetsClout_ShortDec</Label>
+    <String>より強力な決議を 提案可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalInfluence_Name</Label>
+    <String>文化の影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalInfluence_ShortDec</Label>
+    <String>基本的な文化施設を 建造可能になる。 影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization1_Name</Label>
+    <String>熱心な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization1_ShortDec</Label>
+    <String>影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization2_Name</Label>
+    <String>効率的な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization2_ShortDec</Label>
+    <String>文化施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization3_Name</Label>
+    <String>自立した代表権</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOptimization3_ShortDec</Label>
+    <String>文化施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOutreach_Name</Label>
+    <String>文化交流</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalOutreach_ShortDec</Label>
+    <String>改良型の文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus1_Name</Label>
+    <String>研究重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus1_ShortDec</Label>
+    <String>研究惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus2_Name</Label>
+    <String>支持率重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus2_ShortDec</Label>
+    <String>支持率の高い惑星の 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus3_Name</Label>
+    <String>富重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalFocus3_ShortDec</Label>
+    <String>裕福な惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarEmigration_Name</Label>
+    <String>星間移住</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranStellarEmigration_ShortDec</Label>
+    <String>高度な文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAssimilation_Name</Label>
+    <String>文化的同化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAssimilation_ShortDec</Label>
+    <String>エキゾチックな文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalDomination_Name</Label>
+    <String>文化による支配</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalDomination_ShortDec</Label>
+    <String>究極の文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAffinity_Name</Label>
+    <String>文化の親和性</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCulturalAffinity_ShortDec</Label>
+    <String>文明にアセンションの 準備をさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoCommerce_Name</Label>
+    <String>異星通商</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoCommerce_ShortDec</Label>
+    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization1_Name</Label>
+    <String>裕福な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization1_ShortDec</Label>
+    <String>財産が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization2_Name</Label>
+    <String>協力的な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization2_ShortDec</Label>
+    <String>支持率が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization3_Name</Label>
+    <String>指定交易相手</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranCommerceSpecialization3_ShortDec</Label>
+    <String>貿易ルート+1。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEconomics_Name</Label>
+    <String>異星経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEconomics_ShortDec</Label>
+    <String>改良型の経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarBanking_Name</Label>
+    <String>星間銀行</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarBanking_ShortDec</Label>
+    <String>高度な経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus1_Name</Label>
+    <String>貿易経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus1_ShortDec</Label>
+    <String>貿易ルート収入が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus2_Name</Label>
+    <String>巧みな条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus2_ShortDec</Label>
+    <String>外交による貿易収入が 増加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus3_Name</Label>
+    <String>観光局</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranEconomicFocus3_ShortDec</Label>
+    <String>観光収入が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFinancialSectorsTech_Name</Label>
+    <String>金融セクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranFinancialSectorsTech_ShortDec</Label>
+    <String>エキゾチックな経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticStockMarket_Name</Label>
+    <String>銀河株式市場</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticStockMarket_ShortDec</Label>
+    <String>究極の経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTrade_Name</Label>
+    <String>星間貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTrade_ShortDec</Label>
+    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization2_Name</Label>
+    <String>貿易拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeOptimization2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticTrade_Name</Label>
+    <String>銀河貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticTrade_ShortDec</Label>
+    <String>改良型の貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus1_Name</Label>
+    <String>関税ステーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus1_ShortDec</Label>
+    <String>すべての宇宙基地が、 効果範囲内のコロニーの 貿易収入を 大きく引き上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus2_Name</Label>
+    <String>交易ルート重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeFocus2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticFacilitation_Name</Label>
+    <String>銀河流通促進</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticFacilitation_ShortDec</Label>
+    <String>高度な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeMasters_Name</Label>
+    <String>貿易の達人</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranTradeMasters_ShortDec</Label>
+    <String>エキゾチックな貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEntertainment_Name</Label>
+    <String>ゼノ・エンターテインメント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranXenoEntertainment_ShortDec</Label>
+    <String>基本的な娯楽施設を 建設可能にする。 支持率が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTourism_Name</Label>
+    <String>星間観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranInterstellarTourism_ShortDec</Label>
+    <String>改良型の娯楽施設を 建設可能にする。 観光収入の獲得を 開始する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationDiversion_Name</Label>
+    <String>人口の気晴らし</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPopulationDiversion_ShortDec</Label>
+    <String>高度な娯楽施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus1_Name</Label>
+    <String>満足しやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus1_ShortDec</Label>
+    <String>コロニーの士気を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus2_Name</Label>
+    <String>気が散りやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus2_ShortDec</Label>
+    <String>娯楽施設の建設コストを 大幅に下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus3_Name</Label>
+    <String>喜ばせ上手</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranApprovalFocus3_ShortDec</Label>
+    <String>娯楽施設の維持費を 大きく減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSuperiorRecreation_Name</Label>
+    <String>優れた娯楽</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranSuperiorRecreation_ShortDec</Label>
+    <String>エキゾチックな娯楽施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranContentmentTech_Name</Label>
+    <String>満足</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranContentmentTech_ShortDec</Label>
+    <String>究極の娯楽施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticCruseLines_Name</Label>
+    <String>銀河クルーズライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranGalacticCruseLines_ShortDec</Label>
+    <String>観光施設の建設が 可能になる。 観光収入が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWondersoftheGalaxy_Name</Label>
+    <String>銀河の驚異</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranWondersoftheGalaxy_ShortDec</Label>
+    <String>高度な観光施設の建設が 可能になる。 観光収入が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPilgrimageTech_Name</Label>
+    <String>巡礼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TerranPilgrimageTech_ShortDec</Label>
+    <String>エキゾチックな観光施設の 建設が可能になる。 観光収入が増える。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

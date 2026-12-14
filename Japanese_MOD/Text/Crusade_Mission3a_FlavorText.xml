@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テランはテレナンスの 欠片を手に入れた。 ポケット次元で得た災厄と 合わせ、 テランは今や ドレッドロードの 時代以来、 誰も手にしたことのない 力を持つに至った。 いや、 それ以上かもしれない......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>その驚異的な 戦力にもかかわらず、 テラン艦隊は欠片を 確保できなかった。 ドレンジン帝国がほぼ 無傷のまま残る今、 地球が 自由であり続ける可能性は 大きく低下した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達は長い間この日が 近づいてくるのを 見てきました、 人間。 頭上の空が炎に染まる中、 私達の民は 語り合いました。 もしこの日を 再び迎えられたなら 何をするか。 いかにして再びの悲劇を 防ぐかを。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何の話だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>謎かけはもう十分だ、 虫けらめ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方に欠片は 渡しません、 人間。 あなた方は数多くの次元、 数多くの未来を 破壊してきました。 ですが、 この未来は 破壊させません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それが 君たちがここにいる 理由か?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageA_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そこをどけ、 セイラン。 我々は二度と 奴隷にはならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この現実に到着して以来、 私達がしてきたことはすべて、 この日のための 準備でした。
+
+今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を 止めることはできない。 今すぐ道を開けろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もっと多くの惑星を 用意してくるべきだったな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴隷になる 必要はありません。 ですが、 そのためにすべてを 滅ぼすことは 許されません。
+
+私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この現実に到着して以来、 私達がしてきたことはすべて、 このための準備でした。 今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を 止めることはできない。 今すぐ道を開けろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もっと多くの惑星を 用意してくるべきだったな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>止めなければならないからこそ、 私達はあなた方を 止められるのです。 全存在がそれにかかっているのですから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_TurnOneMessageResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちとは話にならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 セイランが 欠片のある星雲の周囲に 特殊な宇宙基地を 配置したようです。 欠片をこの 宇宙から隔離する、 何らかのフィールドを 発しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その手のフィールドは 大嫌いだ。 止める方法はあるのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 セイランが 欠片のある星雲の周囲に 特殊な宇宙基地を 配置したようです。 欠片をこの 宇宙から隔離する、 何らかのフィールドを 発しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その手のフィールドは 大嫌いだ。 止める方法はあるのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 セイランが 欠片のある星雲の周囲に 特殊な宇宙基地を 配置したようです。 欠片をこの 宇宙から隔離する、 何らかのフィールドを 発しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbase3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その手のフィールドは 大嫌いだ。 止める方法はあるのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おそらく昔ながらの 方法でしょう。 あの宇宙基地を 破壊すれば、 欠片は再びこの宇宙に 現れるはずです。
+
+それが済んだら、 ブラッドリー提督に クルセイダーで確保しに 来てもらうよう 連絡できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>報告ありがとう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_UncoverStarbaseFollowUp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 そのためにこれだけの砲を 持ってきたんだからな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では教えてくれ。 何がかかっているんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyA_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分聞いた。 さらばだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では教えてくれ。 何がかかっているんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyB_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分聞いた。 さらばだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では教えてくれ。 何がかかっているんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColonyC_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分聞いた。 さらばだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テレナンスの欠片と災厄を 組み合わせれば、 創造の 始まり以来見られなかった 兵器を 手にすることになります。 想像を絶する力を 持つ兵器を。 その力はあまりに強大で、 創造そのものを 引き起こしたのはそれではないかと私達は疑っているほどです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんなに悪いことには 聞こえないな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分聞いた。 さらばだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな現実、 新たな時間軸の創造は、 この時間軸を破壊します。 この兵器を使って ドレンジンだけを 滅ぼすことはできません。 あなた方はすべてを 滅ぼしてしまうのです!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうしろと言うんだ? ドレンジンが 我々にしたことをすべて 忘れろと?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンとの戦いを 始めたのは我々じゃない。 だが終わらせるのは 我々だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この悪の根源にあるのは、 あなた方の復讐への 渇望なのです!
+
+どうか! 引き返すのに 遅すぎることはありません! 新たな未来を築くのを 手伝ってください。 全現実の破滅で 終わらない未来を。 これが 欠片とそれがもたらす 破滅を拒む、 本当に最後の 機会なのです!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>上官には 叱られるだろうな。 だが、 君の言葉に納得したよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンとの戦いを 始めたのは我々じゃない。 だが終わらせるのは 我々だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達の民はあらゆる現実で 涙しています。 あなた方は偉大なことを 成し遂げたのです、 人間。
+
+この新たな未来の礎を 築くため、 ここでやるべきことがたくさんあります。 どうか、 今はこの宙域を 離れてください。 近いうちにまた 連絡します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戦いを終わらせることに 名誉があると 思っているのですか?
+
+なんと憎しみに 満ちていることか。 しかもそれは 新しいものではなく、 ドレンジンが 引き起こしたものでもありません。 その憎しみはずっと 昔からそこにあったのです、 人間。 あなた方は存在の 始まりからずっと 悪役だったのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_CaptureColony6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう十分だ。 さらばだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First2Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First2Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First3Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1First3Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐。 よくやった。
+
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_1FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First1Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First1Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First3Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2First3Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐。 よくやった。
+
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_2FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First1Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First1Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First2Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+
+今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3First2Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大変結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3FirstClose_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐。 よくやった。
+
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_3FirstClose_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんな。 私達が失敗するなんて!
+
+お願いです、 人間! これをやめなければなりません! 再びすべてを 滅ぼしてはなりません!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が 何をしようとしていると 思っているんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう聞き飽きた。 人類だってお前たちの手で 死んでいるんだ、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方は自分たちを 救うでしょう。 これまでもそうしてきたように。 これからもそうするように。
+
+そしてそうすることで、 他の全員を 破滅させるのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんなことはしない。 見ていろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ならば私達は 失敗したのです。 どこか別の次元で、 他の誰かが 成功していることを 願うばかりです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3a_ShardClaimed3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>せいぜい頑張ってくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- EXP1_Mercenaries_FlavorText.xml -->
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_MAIN</InternalName>
+  
+    <FlavorTextOption>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 もちろん、 手頃なお値段で。 この機会をお見逃しなく! 数には限りがありますし、 敵対勢力のほうが取引に 乗り気かもしれませんよ。</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 どれほど役に立つかを 知っていただくため、 [COLOR=UIDefaultHot]傭兵を 1人無料[/COLOR]でご提供することもいといません。 ただし、 数に限りがありますのでお早めに。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 もちろん、 手頃なお値段で。 この機会をお見逃しなく! 数には限りがありますし、 敵対勢力のほうが取引に 乗り気かもしれませんよ。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 どれほど役に立つかを 知っていただくため、 [COLOR=UIDefaultHot]傭兵を 1人無料[/COLOR]でご提供することもいといません。 ただし、 数に限りがありますのでお早めに。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 もちろん、 手頃なお値段で。 この機会をお見逃しなく! 数には限りがありますし、 敵対勢力のほうが取引に 乗り気かもしれませんよ。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>ようこそ、 {LEADERNAME:2}様。 銀河バザーへいらっしゃいませ! 外の銀河が 危険だということには、 もうお気づきでしょう。 良い知らせは、 我々コルクスがここにいて、 いつでもお力添えできるということです!
+        お手伝いを申し 出ている腕利きの傭兵が 何人もおります。 どれほど役に立つかを 知っていただくため、 [COLOR=UIDefaultHot]傭兵を 1人無料[/COLOR]でご提供することもいといません。 ただし、 数に限りがありますのでお早めに。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>おや、 {LEADERNAME:2}様、 こんなに 早くまたお会いできるとはうれしいかぎりです。 ワッサルー司令官はお役に 立っていることと 存じます。
+
+他の種族に 雇われてしまう前に、 現在の 顔ぶれをご覧になってはいかがでしょう。 残念ながら、 司令官の中には 我々ほど相手を選ばず、 ほとんど誰のためにでも 働く者もおりますので。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_RESPONSE_ACCEPT</InternalName>
+  
+    <FlavorTextOption>
+      <Text>では、 何があるか 見せてもらおうか。</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>それはご親切に。 ありがたく 使わせてもらおう。 だが、 ほかに何を 提供できるのかも 見せてもらえないか?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>では、 何があるか 見せてもらおうか。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>それはご親切に。 ありがたく 使わせてもらおう。 だが、 ほかに何を 提供できるのかも 見せてもらえないか?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>では、 何があるか 見せてもらおうか。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>それはご親切に。 ありがたく 使わせてもらおう。 だが、 ほかに何を 提供できるのかも 見せてもらえないか?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>よかろう、 誰が雇えるのか 見せてもらおう。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  <FlavorTextDef>
+    <InternalName>MERC_FIRST_CONTACT_RESPONSE_NOTNOW</InternalName>
+  
+    <FlavorTextOption>
+      <Text>今のところ傭兵は 必要ない。 だが、 いずれまた 立ち寄るかもしれん。</Text>
+      <PreferenceWeight>2</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>試供品に感謝する。 追加の買い物をする前に、 この傭兵の働きぶりを 見させてもらおう。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+      </Requirements>
+      <Text>今のところ傭兵は 必要ない。 だが、 いずれまた 立ち寄るかもしれん。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>試供品に感謝する。 追加の買い物をする前に、 この傭兵の働きぶりを 見させてもらおう。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>今のところ傭兵は 必要ない。 だが、 いずれまた 立ち寄るかもしれん。</Text>
+      <PreferenceWeight>10</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_TERRAN</ListenerFaction>
+        <ListenerRaceTrait>DiscreetAbility</ListenerRaceTrait>
+      </Requirements>
+      <Text>試供品に感謝する。 追加の買い物をする前に、 この傭兵の働きぶりを 見させてもらおう。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>Mercenaries_DLC_Torians</ListenerFaction>
+      </Requirements>
+      <Text>自分たちの宙域の安全を 確保するまでは、 機会を逃す危険を 冒すしかない。</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  
+  </FlavorTextDef>
+  
+  
+  </FlavorTextDefs>

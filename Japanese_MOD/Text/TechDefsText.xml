@@ -1,0 +1,4832 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- TechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>GenericTechTree_Name</Label>
+    <String>汎用テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechTree_ShortDec</Label>
+    <String>バランスの取れた テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationTech_Name</Label>
+    <String>コロニー化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationTech_ShortDec</Label>
+    <String>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationTech_Dec</Label>
+    <String>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 他の惑星に足が 踏み入れられている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIndustrializationTech_Name</Label>
+    <String>異星産業化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIndustrializationTech_ShortDec</Label>
+    <String>改良型のコロニー建物を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIndustrializationTech_Dec</Label>
+    <String>異星の地表では何もかもが 難しい。 手持ちの機械はすべて 重力や大気の違いに 合わせて 調整しなければならず、 これまでの定数や 経験則はすべて捨てて 書き直す必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization1_Name</Label>
+    <String>製造の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization1_Dec</Label>
+    <String>異星の環境でものを 作るのに「最低限の 能力」で 満足する理由はない。 たとえば、 いまだに 繰り返している数々の 失敗から学ぶべきだろう。 製造能力を 高めるためだけだとしてもだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization2_Name</Label>
+    <String>研究の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization2_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization2_Dec</Label>
+    <String>急速に 広がる辺境のおかげで、 顕微鏡でのぞくべき 新しいものが何千何万と 手に入った。 研究能力を拡大すれば、 科学者たちもそれに 追いつけるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization3_Name</Label>
+    <String>産業の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization3_ShortDec</Label>
+    <String>製造センターと 研究センターの 建設コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization3_Dec</Label>
+    <String>異星で何がうまくいき、 何がうまくいかないかが 分かってきたので、 建物の 建設手法をある程度標準化 ・モジュール化できた。 文明全体で建設コストが 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedConstruction_Name</Label>
+    <String>高度な建設</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedConstruction_ShortDec</Label>
+    <String>高度な製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedConstruction_Dec</Label>
+    <String>材料科学の進歩により、 より大きく大胆なものを 建てる手段が手に入った。 建築家たちのとっぴな 構想にも、 ようやく追いつけそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization1_Name</Label>
+    <String>製造の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization1_Dec</Label>
+    <String>製造の規模を 広げるたびに、 失敗の規模も広がる。 それを取り除くには時間と 労力がかかるが、 製造の真の潜在力を 引き出したいならやるしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization2_Name</Label>
+    <String>効率的な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization2_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization2_Dec</Label>
+    <String>会計士を製造センターに 入れることには 長らく抵抗してきた。 作業が危険だからであり、 誰も彼らを 好きではないからでもある。 だが、 こっそり入り込む方法を 見つけた彼らは、 確かに製造コストを 削減する方法をいくつも 見つけてくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization3_Name</Label>
+    <String>持続可能な製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization3_ShortDec</Label>
+    <String>製造工場の維持費を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization3_Dec</Label>
+    <String>工場や製造プラントは、 処分に 費用のかかる有毒な 副産物を大量に出す。 製造工程の無駄を少しでも 減らせば、 プラントの稼働期間を 通じて幅広いコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoManufacturingMethods_Name</Label>
+    <String>精密製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoManufacturingMethods_ShortDec</Label>
+    <String>特殊な製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoManufacturingMethods_Dec</Label>
+    <String>精密な製造工程の一部は、 さらされる環境の幅の 広さに苦しみ、 地球外への 移転がなかなか 進まなかった。 もう大丈夫だと思うが、 念のため延長保証への 加入をおすすめする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus1_Name</Label>
+    <String>軍需産業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus1_ShortDec</Label>
+    <String>軍事の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus1_Dec</Label>
+    <String>製造センターの設備を 軍事生産に特化させれば、 こちらを 注視している者には 相当な敵意の メッセージとして伝わる。 とはいえ、 迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus2_Name</Label>
+    <String>社会産業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus2_ShortDec</Label>
+    <String>民間の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus2_Dec</Label>
+    <String>これほどの規模の文明を 運営して初めて分かった 副作用の一つは、 これだけの 人々にやることを 見つけてやらねばならないことだ。 人々を満足させるのは、 安全を守るのと 同じくらい重要だが、 それがなかなか難しい 場合もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus3_Name</Label>
+    <String>競争力のある製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus3_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus3_Dec</Label>
+    <String>前回で追い出したと 思っていたが、 また会計士が 何人か製造センターに 入り込んだ。 それとも、 もう壁の中に 住み着いているのか。 いずれにせよ、 製造の間接費を 減らす方法をさらに 見つけてくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialExpertise_Name</Label>
+    <String>産業の熟練</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialExpertise_ShortDec</Label>
+    <String>究極の製造施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialExpertise_Dec</Label>
+    <String>物質を原子レベルで 操作することで、 比類のない精度でものを 作れるようになった。 これにより産業能力は 大幅に拡大したが、 まったく新しい種類の、 かなり恐ろしい 労働安全上の問題も 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery1_Name</Label>
+    <String>軍事組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery1_ShortDec</Label>
+    <String>軍事の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery1_Dec</Label>
+    <String>軍事の製造工程から、 最後に残された効率を 少しずつ絞り出している。 我々の文明そのものが、 徐々に戦争機械と 化しつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery2_Name</Label>
+    <String>社会生産の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery2_ShortDec</Label>
+    <String>社会の製造能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery2_Dec</Label>
+    <String>生きるために 頼っている農場や病院、 娯楽施設の 建設がどれほど大変か、 気づいている 市民はほとんどいないようだ。 しかも、 いまはどれほどうまくやっているかを伝えようとするたびに、 彼らはあくびをして 立ち去ってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPracticalFusion_Name</Label>
+    <String>実用核融合</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPracticalFusion_Dec</Label>
+    <String>多段式の核融合炉を、 頑丈で改ざんされにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumPower_Name</Label>
+    <String>量子動力</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumPower_ShortDec</Label>
+    <String>特殊な発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumPower_Dec</Label>
+    <String>真空の 量子ゼロ点エネルギーを 利用することで、 膨大な動力源が手に 入ったと物理学者たちは 主張する。 無限ではないが、 とにかく量は多い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingStimulus_Name</Label>
+    <String>製造業刺激策</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingStimulus_ShortDec</Label>
+    <String>15ターンの間、 文明の製造を大幅に 高める。 (キャップストーン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingStimulus_Dec</Label>
+    <String>すべての研究施設を製造の 向上に集中させれば、 製造能力を 大きく高められる。 少なくとも、 研究者たちがもっと エキゾチックな 実験をさせてもらえないと 文句を言い始めるまでは。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInstitutionalResearch_Name</Label>
+    <String>研究機関</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInstitutionalResearch_ShortDec</Label>
+    <String>改良型の研究施設を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInstitutionalResearch_Dec</Label>
+    <String>我々がもっとも輝くのは、 この宇宙にただ 生きているときではなく、 宇宙を 観察しているときだ。 解明し、 時には小さな一部を 分解しているときだ。 そのための専用の場所を 設ければ、 研究の ブレイクスルーがはるかに 頻繁に起こるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization1_Name</Label>
+    <String>研究の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization1_Dec</Label>
+    <String>多くの研究手法を改良し 効率化した。 研究が速くなるか、 少なくとも 官僚的な手続きに不満を 言う研究者は減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization2_Name</Label>
+    <String>研究コスト削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization2_ShortDec</Label>
+    <String>研究施設の製造コストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization2_Dec</Label>
+    <String>急速な拡大がもたらした 膨大な新データの処理と 分析を急ぐあまり、 ひどく無駄の 多い研究のやり方が 当たり前になっていた。 それを排除すれば、 研究の コストをかなり 下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization3_Name</Label>
+    <String>持続可能な研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization3_Dec</Label>
+    <String>研究所は 高価なおもちゃであふれており、 それらはほぼ常に 壊れかけている。 もう少し 持続可能なやり方を 考えれば、 研究所の寿命全体で 幅広いコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCenters_Name</Label>
+    <String>研究センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCenters_ShortDec</Label>
+    <String>高度な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCenters_Dec</Label>
+    <String>最も優秀な人材とお気に 入りのおもちゃを一つの 建物に集めれば、 新たな分野を 研究する能力が 大きく向上するだろう。 ついでに食事も 与えておけば、 外に出る理由もなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus1_Name</Label>
+    <String>研究の集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus1_Dec</Label>
+    <String>純粋な研究に力を 注いだ結果、 新たな発見の速度を 大きく 向上させることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus2_Name</Label>
+    <String>研究生産重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus2_ShortDec</Label>
+    <String>研究施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus2_Dec</Label>
+    <String>研究インフラに力を 注いだ結果、 新しい施設の建設コストを 削減できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus3_Name</Label>
+    <String>研究の経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus3_Dec</Label>
+    <String>研究者の働き方を見直し、 無駄の 多い実験をいくつか 取りやめた結果、 研究施設の維持費を 大きく削減できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegratedResearch_Name</Label>
+    <String>統合研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegratedResearch_ShortDec</Label>
+    <String>特殊な研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegratedResearch_Dec</Label>
+    <String>我々は宇宙の理解において 大きな進歩を遂げた。 さらにその先へ 踏み込むには、 学際的な研究を支える、 より大きな学術機関が 必要だ。 研究者たちは 「教職員用 バー」なるものも 要求している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchMatrixTech_Name</Label>
+    <String>研究マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchMatrixTech_ShortDec</Label>
+    <String>究極の研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchMatrixTech_Dec</Label>
+    <String>都市ほどの大きさの 研究施設で、 何百万もの科学者が 働く姿を想像してほしい。 天候や最低限の 人付き合いといった外の 世界の雑事に 煩わされることもない。 たしかに、 何人かは精神に 異常をきたすだろう。 だが、 どのみち 監視しておくつもりだった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeeperKnowledge_Name</Label>
+    <String>深遠なる知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeeperKnowledge_ShortDec</Label>
+    <String>深層研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeeperKnowledge_Dec</Label>
+    <String>宇宙に対する我々の理解は 飛躍的に深まった。 歩みを緩めてこれらの 発見が意味するところを 考察してきたチームが、 いま現実の構造に潜む、 より深いパターンを 明らかにしつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumUnderstanding_Name</Label>
+    <String>量子の理解</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumUnderstanding_ShortDec</Label>
+    <String>改良型の深層研究施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumUnderstanding_Dec</Label>
+    <String>最新の施設は、 もはや亜原子の世界の端を 手探りしているわけではない。 まず端は20か所あり、 それは 端というよりトーラスに 近く、 しかも実際には今や ゼロ個になっている。 現実というのは実に 複雑なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeyondMortality_Name</Label>
+    <String>死を超えて</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeyondMortality_ShortDec</Label>
+    <String>高度な深層研究施設の 建設が可能になる。 文明のアセンションへの 準備を整える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeyondMortality_Dec</Label>
+    <String>アセンションは我々を 不死にし、 この世界を超えた現実へと 導くだろう。 その先に何があるのかは 謎のままだが、 我々はこれまで 謎から逃げたことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCoordination_Name</Label>
+    <String>研究の調整</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCoordination_ShortDec</Label>
+    <String>研究支援施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchCoordination_Dec</Label>
+    <String>文明が成長するにつれ、 研究の 調整はますます 難しくなってきた。 研究調整 センターがあれば、 その難しさを和らげ、 重複した取り組みを 最小限に抑え、 周辺の研究施設の生産性を 高められるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNeroLinking_Name</Label>
+    <String>ニューロリンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNeroLinking_ShortDec</Label>
+    <String>改良型の研究支援施設の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNeroLinking_Dec</Label>
+    <String>脳と脳の直接通信の恩恵は 幅広い分野に及ぶだろう。 だが、 人付き合いの 苦手な研究者が多いことを 考えると、 最も得をするのは 雑談のない世界で 暮らせる彼ら 自身かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryImprovement_Name</Label>
+    <String>惑星学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryImprovement_ShortDec</Label>
+    <String>民間施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryImprovement_Dec</Label>
+    <String>新しい場所に移る楽しみの 半分は、 自分の好みに合わせて手を 加えることだ。 その場所が異星の 惑星まるごととなると 難しくなるが、 我々はついにそれを 可能にする道具と技術を 開発しつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization1_Name</Label>
+    <String>土壌改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization1_Dec</Label>
+    <String>農業技術は劇的に進歩し、 その結果として作物の 収穫量が 増えはじめている。 ニンジンにはまだ妙な味が 残っているが、 改善に 取り組んでいるところだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization2_Name</Label>
+    <String>成長の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization2_ShortDec</Label>
+    <String>人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization2_Dec</Label>
+    <String>異星の環境が出生率に 及ぼす影響を 調整できるようになり、 人口の成長率は 上向きはじめている。 今は赤ん坊が 増えるだけだが、 すぐに労働者が 増えることになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization3_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization3_ShortDec</Label>
+    <String>生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization3_Dec</Label>
+    <String>我々はもはや 新世界でただ生き 延びているのではなく、 繁栄している。 栄養の摂取量と保存技術が 向上したおかげで、 労働者はより長く、 より懸命に 働けるようになり、 文明全体の生産能力が 高まった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoAgriculturalAdaptation_Name</Label>
+    <String>農業適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>改良型の農場の建設が 可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoAgriculturalAdaptation_Dec</Label>
+    <String>我々の農業の 専門知識をさまざまな 異星の環境に 適応させるのは困難で、 土壌、 大気科学、 そしてシャベルに 関する理解を 同時にいくつも 進歩させる必要があった。 そう、 シャベルだ。 惑星によっては 特殊なシャベルが 必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization1_Name</Label>
+    <String>農業の加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization1_Dec</Label>
+    <String>異星の季節の違いに 合わせて植え付け、 施肥、 収穫の計画を調整するには 大変な労力がかかり、 惑星ごとに 細かく 調整しなければならない。 だがそれが 可能になった今、 食料の収穫量の増加が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization2_Name</Label>
+    <String>効率的な農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization2_ShortDec</Label>
+    <String>農場のコストを削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization2_Dec</Label>
+    <String>異星で食料を育てる経験を 積んだことで、 農業エンジニアは コロニーの設立前に、 そこで 必要になる農業機材を 予測できるようになった。 これにより立ち上げの コストが下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization3_Name</Label>
+    <String>持続可能な農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization3_ShortDec</Label>
+    <String>農場の維持費を削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization3_Dec</Label>
+    <String>農業科学の 最先端から一歩引き、 古くても頼れる機材を 使うことで、 ほとんどの農場の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntensiveFarming_Name</Label>
+    <String>集約農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntensiveFarming_ShortDec</Label>
+    <String>高度な農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntensiveFarming_Dec</Label>
+    <String>限られた土地から最大限の 食料を生産するのは 費用がかかるが、 耕作地が貴重な惑星では 欠かせない取り組みだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus1_Name</Label>
+    <String>栄養の重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus1_Dec</Label>
+    <String>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus2_Name</Label>
+    <String>農場適応性重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus2_ShortDec</Label>
+    <String>農場のコストを削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus2_Dec</Label>
+    <String>我々はついに、 最も幅広い環境に 適応できる植物の種と 品種を突き止めた。 これらの作物に生産を 集中させれば、 どの農場でも立ち上げの コストがずっと 手頃になるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus3_Name</Label>
+    <String>農場管理重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus3_ShortDec</Label>
+    <String>農場の維持費を削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus3_Dec</Label>
+    <String>文明じゅうの農家が、 日々それぞれ独自の農業の 課題に取り組んでいる。 文明全体で情報を 共有する仕組みを 導入すれば、 最良の手法をさらに広め、 あらゆる場所で農業の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessFarming_Name</Label>
+    <String>ロスのない農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessFarming_ShortDec</Label>
+    <String>特殊な農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessFarming_Dec</Label>
+    <String>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 それを 少々鼻にかけるようになってきている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery1_Name</Label>
+    <String>熟練の農家</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery1_ShortDec</Label>
+    <String>食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery1_Dec</Label>
+    <String>食料の生産能力がさらに 一歩前進した。 それと、 ついに ニンジンから妙な味を 取り除くことができたのだが、 今では誰もがあの味を 好んでいたことがわかり、 元に戻すはめになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery2_Name</Label>
+    <String>豊年</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery2_ShortDec</Label>
+    <String>農場が人口の成長を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery2_Dec</Label>
+    <String>今や食料があまりにも 過剰なため、 多くの人々はそれをすべて 食べきれるほどの大家族を 作ることを、 ほとんど挑戦のように 受け止めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFoodDistributionTech_Name</Label>
+    <String>食料の流通</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFoodDistributionTech_ShortDec</Label>
+    <String>農業支援施設の建設が 可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFoodDistributionTech_Dec</Label>
+    <String>退屈そうに聞こえるし、 実際に退屈なのだが、 異星会計学の進歩と、 それによる食料流通の 物流の改善のおかげで、 これまで無駄になっていた 大量の食料を 節約できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIrrigation_Name</Label>
+    <String>異星灌漑</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIrrigation_ShortDec</Label>
+    <String>改良型の農業支援施設の 建設が可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoIrrigation_Dec</Label>
+    <String>異星の惑星を 灌漑するには、 意外な 課題がいくつもある。 重力、 土壌、 大気の条件が 驚くほど多様だからだ。 それに、 多くの場合は水が 隠れている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiomassResequencing_Name</Label>
+    <String>バイオマス再配列</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiomassResequencing_ShortDec</Label>
+    <String>高度な農業支援施設の 建設が可能になる。 食料生産を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiomassResequencing_Dec</Label>
+    <String>突き詰めれば、 食料とは炭素の長い鎖が、 我々にとって 消化しやすくおいしい 分子に 組み上がったものにすぎない。 これまで動植物はこの鎖を 見事に配列してきたが、 そろそろロボットに 試させてみてもいいのではないだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoBiology_Name</Label>
+    <String>異星生物学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoBiology_ShortDec</Label>
+    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoBiology_Dec</Label>
+    <String>人間が異星の 微生物環境にどう 適応するかを 理解することは、 星々をコロニー化する際の 生存の可能性を 大きく左右する。 壊滅的な下痢でコロニーを 失うなど、 断じてあってはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationEnhancement_Name</Label>
+    <String>人口の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationEnhancement_ShortDec</Label>
+    <String>高度な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationEnhancement_Dec</Label>
+    <String>ロマンが台無しになるのは 否めないが、 コロニーが成功するには 赤ん坊が、 それもすぐに必要だ。 出生率の向上と ムード音楽にもっと資源を 投入すれば 助けになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBioReplication_Name</Label>
+    <String>バイオ複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBioReplication_ShortDec</Label>
+    <String>特殊な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBioReplication_Dec</Label>
+    <String>生殖から楽しい 部分をすべて 取り除いたことで、 成長率を劇的に 高めることができた。 たしかに生体複製は、 画一主義と 駐車スペース不足に満ちた 悪夢のような世界へ我々を 導いているのかもしれない。 だが、 なんとかなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalEngineering_Name</Label>
+    <String>環境工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalEngineering_ShortDec</Label>
+    <String>土壌改良が可能になり、 隣接する地形の効果が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalEngineering_Dec</Label>
+    <String>活動する環境を 改善・強化する能力は、 コロニー化のほぼすべての 面に恩恵をもたらし、 屋外の散歩も少しは 命がけでなくなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExtremeWorldColonization_Name</Label>
+    <String>極限惑星への植民</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExtremeWorldColonization_ShortDec</Label>
+    <String>極限環境の惑星に 入植できるようになる(生産ポテンシャルは低下)。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExtremeWorldColonization_Dec</Label>
+    <String>もはや銀河の惑星のうち、 手の届きやすいものだけに 縛られることはない。 新たな惑星で 暮らす者にとって 楽な生活ではないだろうが、 それでも生きてはいける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus1_Name</Label>
+    <String>海洋惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus1_ShortDec</Label>
+    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus1_Dec</Label>
+    <String>水生型惑星での生活の 困難に 取り組んだ経験により、 そこでの暮らしを文明内の 他の場所とほぼ同じくらい 快適にできるようになった。 水泳帽の着用義務も 撤廃された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus2_Name</Label>
+    <String>氷結型惑星マスタリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus2_ShortDec</Label>
+    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus2_Dec</Label>
+    <String>雪玉のような惑星での 生活にすっかり慣れ、 多くの入植者が何日も 手袋なしで過ごしている。 ほんの数年前なら、 無謀きわまりない 行為とみなされただろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus3_Name</Label>
+    <String>不毛惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus3_ShortDec</Label>
+    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus3_Dec</Label>
+    <String>高価で 大がかりな水リサイクル 技術が必要だったが、 不毛型惑星での生活は 今やほかの 場所とほぼ同じくらい 生産的になった。 カテーテルの 着け心地もずいぶん 良くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAtmosphericCleansing_Name</Label>
+    <String>大気浄化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAtmosphericCleansing_ShortDec</Label>
+    <String>放射性惑星と有毒型惑星に 入植できるようになる(生産ポテンシャルは低下)。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAtmosphericCleansing_Dec</Label>
+    <String>どれほど汚れて 有毒な惑星環境でも、 我々は コロニー 化できるようになった。 そこへ 向かう哀れな者たちの 幸運を祈るばかりだが、 少なくとも 生き延びる 見込みはできた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection1_Name</Label>
+    <String>放射性惑星マスタリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection1_ShortDec</Label>
+    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection1_Dec</Label>
+    <String>放射性惑星の初期の 入植者にとって 避けられなかった 突然変異や遺伝的欠陥は、 もはや過去のものだ。 今後の突然変異は、 見た目のためだけに 残される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection2_Name</Label>
+    <String>有毒惑星の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection2_ShortDec</Label>
+    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection2_Dec</Label>
+    <String>最も有毒な惑星での生活の 困難さえ克服した。 ヘルメットなしで外に 出たいとは今も 思わないだろうが、 行く価値のある 場所はほとんど屋内に 移しておいた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTerraformingTech_Name</Label>
+    <String>テラフォーミング</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTerraformingTech_ShortDec</Label>
+    <String>テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTerraformingTech_Dec</Label>
+    <String>テラフォーミングは 厄介な仕事だ。 惑星を我々にとって 住みやすくしつつ、 その生物圏全体を 破壊しないよう、 微妙な均衡を 保たねばならない。 しかも、 やり直しはきかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHabitatImprovement_Name</Label>
+    <String>居住地の改善</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHabitatImprovement_ShortDec</Label>
+    <String>高度な テラフォーミングプラントを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHabitatImprovement_Dec</Label>
+    <String>生物圏を操作する能力が 向上し、 大陸全体を キャンバスとして 扱えるまでになった。 描くのは繁栄する文明の 肖像画だろうか。 それとも、 雪の上に小便で名前を 書くようなものだろうか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSoilReclamation_Name</Label>
+    <String>土壌再生</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSoilReclamation_ShortDec</Label>
+    <String>ほとんど役に 立たない地形を 利用できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSoilReclamation_Dec</Label>
+    <String>多くの惑星は、 コロニーとして 使える地形をほとんど 用意してくれない。 自然がしくじったところに 我々が手を入れ、 かつてはごく条件の 悪かった場所も 開発できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalResequencing_Name</Label>
+    <String>環境再配列</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalResequencing_ShortDec</Label>
+    <String>コロニー化したすべての 惑星で、 利用可能な土地を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnvironmentalResequencing_Dec</Label>
+    <String>今や我々は、 かつてない規模で惑星の 地形を操れる強大な力を 手にしている。 この力を賢く使うこと、 少なくとも積極的に 悪用しないことを 心がけねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEngineeringTech_Name</Label>
+    <String>工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEngineeringTech_ShortDec</Label>
+    <String>ハイパードライブや 小型船体が [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEngineeringTech_Dec</Label>
+    <String>何世代にもわたり、 我々は星を見上げて 「もしも」と 思いをはせてきた。 さあ、 シートベルトを締めよう。 その「もしも」が 現実になったのだ。 艦船の周囲の空間を 曲げることで、 通常空間のポケットの中で 従来の推進機関を 使いつつ、 驚異的な速度で 加速できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTravel_Name</Label>
+    <String>恒星間航行</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTravel_ShortDec</Label>
+    <String>すべての艦船のセンサー、 生命維持装置、 速度を向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTravel_Dec</Label>
+    <String>今の驚異的な 速度をもってしても、 近くの恒星より先へ 旅したいなら、 航法システムと 生命維持システムを 大きく改良する 必要がある。 ハイパードライブを 洗練させるのも 悪くないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization1_Name</Label>
+    <String>ハイパードライブ特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization1_Dec</Label>
+    <String>第一世代の ハイパードライブがどう 機能したか(そしてどう 機能しなかったか)を 分析し、 艦船の速度を 上げる方法をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization2_Name</Label>
+    <String>輸送特化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization2_ShortDec</Label>
+    <String>コロニー&amp;建設船 モジュールの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization2_Dec</Label>
+    <String>大型の サポートモジュールを 宇宙で運ぶのは本質的に 無駄が多い。 大きな部品を 小型化・最適化すれば、 1隻により多くを 積めるようになり、 かつてないほど遠く、 速く航行できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization3_Name</Label>
+    <String>高度再循環</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization3_ShortDec</Label>
+    <String>すべての艦船の航続距離を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization3_Dec</Label>
+    <String>帰還した乗組員たちの 不満と咳に耳を傾け、 艦船の 生命維持用再循環 システムを改良した。 これで 実質的な 航続距離がわずかに 伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonDriveTech_Name</Label>
+    <String>イオンドライブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonDriveTech_ShortDec</Label>
+    <String>改良型ハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonDriveTech_Dec</Label>
+    <String>ハイパードライブ航行中に 磁場で 星間物質からイオンを 捕らえ、 その追加の質量を エンジンの排気に 送り込むことで、 全体の速度を上げられる。 イオンドライブと 呼ばれるこの装置は、 要するに 我々をより 速くしてくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization1_Name</Label>
+    <String>高出力推進装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization1_Dec</Label>
+    <String>イオンドライブの イオン捕捉技術には 途方もない量の調整が 必要で、 艦のエンジニアたちはその 自動化をようやく学び 始めたところだ。 この作業が終われば、 艦隊全体の速度がわずかに 上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization2_Name</Label>
+    <String>ドライブ製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization2_Dec</Label>
+    <String>ハイパーフィールド 発生装置は、 もはやかつてのような 希少な機器ではない。 規模の経済が働き始め、 1基あたりのコストが 下がっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization3_Name</Label>
+    <String>ドライブ小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization3_Dec</Label>
+    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldTheory_Name</Label>
+    <String>ワープフィールド理論</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldTheory_ShortDec</Label>
+    <String>高度なハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldTheory_Dec</Label>
+    <String>研究者たちは、 ハイパードライブの空間を 曲げるフィールドを 「積み重ね」て、 加速効果を 増幅できるようになった。 彼らはこの積み重ねた 配置を 「ワープフィールド」と 呼び、 これを使ってはるかに 強力なエンジンを 生み出している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus1_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus1_ShortDec</Label>
+    <String>すべての艦船の速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus1_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 配置をさまざまな次元で 調整することで、 ワープドライブの速度を 上げる意外なほど安価な 方法をいくつか見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus2_Name</Label>
+    <String>フィールド発生装置重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus2_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus2_Dec</Label>
+    <String>積み重ねたフィールドと 多重フィールド発生装置を 使っている今、 コスト効率をほんのわずか 改善するだけでも、 大きな節約につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus3_Name</Label>
+    <String>フィールド発生装置の 小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus3_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus3_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpWaves_Name</Label>
+    <String>ハイパーワープ波</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpWaves_ShortDec</Label>
+    <String>特殊なハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpWaves_Dec</Label>
+    <String>ハイパーワープ波は、 艦の前方に連なって 広がる ワープフィールドからなり、 ワープドライブがすでに 圧縮された空間をさらに 圧縮できるようにする。 複雑な 数学的問題をいくつも 省いた説明だが、 結果として ドライブはさらに 速くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery1_Name</Label>
+    <String>推進装置製造の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery1_ShortDec</Label>
+    <String>ドライブのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery1_Dec</Label>
+    <String>ドライブを 建造する手軽さと 効率において、 我々に並ぶ文明は銀河に 存在しない。 それでも人間の 創意工夫は、 さらにコストを 下げる方法を見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery2_Name</Label>
+    <String>推進装置の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery2_ShortDec</Label>
+    <String>ドライブの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery2_Dec</Label>
+    <String>我々は ハイパーフィールド 技術をほぼ完全に習得し、 最も小さな エンジンからでも 可能な限りの速度を 引き出せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFoldingTech_Name</Label>
+    <String>恒星折りたたみ</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFoldingTech_ShortDec</Label>
+    <String>究極のハイパードライブを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFoldingTech_Dec</Label>
+    <String>恒星折りたたみは、 かつてない規模で空間を 曲げる。 そのハイパーフィールドは 恒星の直径に迫るほどだ。 我々の艦船は今や 銀河最速であり、 おそらく銀河の歴史上でも 最速だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldProjection_Name</Label>
+    <String>ハイパーフィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldProjection_ShortDec</Label>
+    <String>速度を 高める サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldProjection_Dec</Label>
+    <String>艦船が編隊を組んで 航行する際の ハイパーフィールド波の 相互作用を慎重に分析した 結果、 艦隊全体のドライブ効率を 高められる、 より大型の フィールドジェネレーターを建造できる可能性が明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravityFieldManipulation_Name</Label>
+    <String>重力場操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravityFieldManipulation_ShortDec</Label>
+    <String>速度を 高める高度な サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravityFieldManipulation_Dec</Label>
+    <String>重力子を見つけるまでには 長い時間がかかった。 結局、 それはずっと我々の 内側にあったのだ。 だが今やそれを使って 巨大な人工重力場を 発生させられる。 これにより、 戦闘時の艦船の機動性と 戦術の選択肢が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldDisruption_Name</Label>
+    <String>ハイパーフィールド妨害</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldDisruption_ShortDec</Label>
+    <String>敵の速度を 下げるモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperfieldDisruption_Dec</Label>
+    <String>近接して航行する複数の 艦船の ハイパー波フィールドの 干渉効果を 分析することで、 適切な装備を備えた 宇宙基地の 範囲内にいる敵艦の速度を 制限できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFieldProjection_Name</Label>
+    <String>恒星フィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFieldProjection_ShortDec</Label>
+    <String>速度を 高める高度な サポートモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarFieldProjection_Dec</Label>
+    <String>ステラーフィールド・プロジェクターを使えば、 適切な装備を持つ艦船が、 ドライブ性能の劣る艦船を 実質的に「牽引」できる。 同じ技術により、 サポートモジュールの ハイパーフィールド 強化能力も 向上させられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDriveOptimization._Name</Label>
+    <String>ドライブシステム最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDriveOptimization._ShortDec</Label>
+    <String>15ターンの間、 すべての艦船の速度を 大幅に高める。 (キャップストーン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDriveOptimization._Dec</Label>
+    <String>少々説得した結果、 多くの研究者を 居心地のいい研究 センターから連れ出し、 艦船に乗せて 実地研究をさせることができた。 その成果として、 艦船の平均速度が 目覚ましく向上した。 残念ながら、 この取り組みに資金を出し 続けない限り、 研究者たちはまもなく 自分のオフィスに 戻ってしまうだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSurvey_Name</Label>
+    <String>恒星間調査</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSurvey_ShortDec</Label>
+    <String>改良型センサーと 調査モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSurvey_Dec</Label>
+    <String>「跳ぶ前に見よ」は、 人生のあらゆる面、 そして銀河文明の 構築においても優れた 助言だ。 今ようやく、 艦船がまさにそれを 実践するためのセンサーと 調査装置が手に入った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization1_Name</Label>
+    <String>センサー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization1_Dec</Label>
+    <String>最新世代の ナノプロセッサーにより、 センサーが 返す膨大な情報をより速く 処理できるようになり、 センサーシステム全体の 効果が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization2_Name</Label>
+    <String>センサー製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization2_Dec</Label>
+    <String>我々のセンサーが 使うハイパーフィールド 探知機は、 もともと余ったドライブの 部品を寄せ集めて 作られていた。 センサー専用の製造設備を 手に入れた今、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization3_Name</Label>
+    <String>センサーの小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization3_Dec</Label>
+    <String>初期のセンサーは 粗雑な間に合わせの 代物だった。 その部品をセンサー専用の 装置に置き換えていけば、 大幅な軽量化が 見込めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldSensors_Name</Label>
+    <String>エネルギー場センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldSensors_ShortDec</Label>
+    <String>高度なセンサーを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldSensors_Dec</Label>
+    <String>空間折り畳みの効果への 理解が深まり、 ハイパードライブはこれまで考えられていたよりはるかに遠くから探知できることが明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus1_Name</Label>
+    <String>センサーフィールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus1_ShortDec</Label>
+    <String>センサー範囲を広げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus1_Dec</Label>
+    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus2_Name</Label>
+    <String>センサー効率重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus2_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus2_Dec</Label>
+    <String>センサーシステムには 冗長な 部品がいくつもあった。 それらを 取り除いたことで、 より安く効率的な システムを 生産できるようになった。 経理担当者たちは 大喜びだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus3_Name</Label>
+    <String>高密度センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus3_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus3_Dec</Label>
+    <String>高密度の フィールド探知部品を 作れるようになれば、 センサーはより 小型になり、 艦船設計者は砲を 積む余裕が増える。 誰もが得をする。 砲を向けられる者を 除けば。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSubspaceSensors_Name</Label>
+    <String>亜空間センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSubspaceSensors_ShortDec</Label>
+    <String>特殊なセンサーを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 我々の宇宙と直角に 交わり、 少しだけ後ろにずれて 存在する12次元の 空間である。 それを観測する方法を 突き止めるには、 非常に 長い時間がかかった。 その結果、 非常に強力な新世代の センサーを 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery1_Name</Label>
+    <String>センサーの簡素化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery1_ShortDec</Label>
+    <String>センサーのコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery1_Dec</Label>
+    <String>寄せ集めの 科学者兼会計士たちが、 最先端の センサーシステムの コスト削減策を 見つけようと手を 組んだとき、 成功すると信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑い、 つばを 吐きかける者さえいた。 だが、 彼らはどうにかやり 遂げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery2_Name</Label>
+    <String>センサーの質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery2_ShortDec</Label>
+    <String>センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery2_Dec</Label>
+    <String>最新のセンサーシステムを 入念に分析した結果、 その部品のいくつかは、 厳密にはこの宇宙に 存在する必要がないことが 分かった。 その処理を別の次元に 移せば、 こちらで持ち運ぶ質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingAssistTech_Name</Label>
+    <String>照準補助</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingAssistTech_ShortDec</Label>
+    <String>照準モジュールと ステルスモジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingAssistTech_Dec</Label>
+    <String>戦闘における艦船の働きを 研究した結果、 戦術照準 システムにいくつもの 改良を 加えることができた。 同時に、 敵のセンサーを 混乱させるシステムも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingSupport_Name</Label>
+    <String>照準支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingSupport_ShortDec</Label>
+    <String>照準モジュールと 回避モジュールの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を サポートモジュールに 応用した。 これにより、 1隻の艦船が艦隊全体に 命中率と回避のボーナスを 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoArcheology_Name</Label>
+    <String>異星考古学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoArcheology_ShortDec</Label>
+    <String>プリカーサー研究を 増やし、 アセンションへの道を 開く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoArcheology_Dec</Label>
+    <String>我々はしばらく前から、 プリカーサーと呼ばれる、 はるか昔に滅んだ異星人の 種族(あるいは複数の 種族)の存在を 知っていた。 彼らの遺物を 識別できるよう調査 システムを改修するには 時間がかかったが、 それが済んだ今、 彼らの 秘密をいくつか解き 明かせるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorStudies_Name</Label>
+    <String>プリカーサー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorStudies_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorStudies_Dec</Label>
+    <String>プリカーサーの 遺物をいくつか研究する 機会を得て、 そこにパターンを 見いだすことができた。 これをもとに築いた 枠組みは、 今後のプリカーサー研究を 大いに助けるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus1_Name</Label>
+    <String>プリカーサー技術者</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus1_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る研究の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus1_Dec</Label>
+    <String>プリカーサーの アーティファクトを 理解するには、 技術に関する先入観の 多くを捨て 去る必要がある。 そのインターフェイスは、 我々と体のつくりが 違うことを 前提にしているだけではない。 考え方そのものがまったく 違うことを 前提にしているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus2_Name</Label>
+    <String>プリカーサー文化研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus2_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る文化の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus2_Dec</Label>
+    <String>人々はプリカーサーに 夢中になっているようで、 発見した遺物は社会に 驚くほどの影響を 与えている。 この文化的な恩恵を 活用してみよう。 土産物、 おかしな流行語、 そういったものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus3_Name</Label>
+    <String>プリカーサーの商業化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus3_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る経済の恩恵を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus3_Dec</Label>
+    <String>発見したプリカーサーの 遺物のほとんどは 謎のままで、 きれいな光の模様を 作り出す以外にほとんど 何もしない。 ところが、 きれいな光には 巨大な 消費者市場があることが 分かった。 これを 利用しない手はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorExploitation_Name</Label>
+    <String>プリカーサー資源の活用</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorExploitation_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorExploitation_Dec</Label>
+    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorEngineering_Name</Label>
+    <String>プリカーサー工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorEngineering_ShortDec</Label>
+    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorEngineering_Dec</Label>
+    <String>プリカーサーの技術の 一部を再現する試みが [BR]今、 可能になる。 この作業を継続するには [BR]極めて高度な製造設備が 必要になるが、 [BR]他の研究プログラムへの メリットは [BR]計り 知れないものとなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorUnderstanding_Name</Label>
+    <String>プリカーサーの理解</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorUnderstanding_ShortDec</Label>
+    <String>プリカーサー研究を 増やす。 文明がアセンションに 備える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorUnderstanding_Dec</Label>
+    <String>今やプリカーサーの 遺物はたやすくその秘密を 明かし、 我々は自らの手で遺物を 作る一歩手前まで 来ている。 プリカーサーの 技術について、 プリカーサー自身とほぼ 同じくらい深く 理解しているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupport_Name</Label>
+    <String>生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupport_ShortDec</Label>
+    <String>改良型生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupport_Dec</Label>
+    <String>艦船の航続距離を 制限しているのが 生命維持装置だというのは 意外かもしれないが、 それが現実だ。 コロニー船より小さな 艦船にとっては、 エンジンの燃料を 絶やさないことより、 乗員を 生かしておくことのほうが 大きな課題になっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization1_Name</Label>
+    <String>改良型生命維持装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization1_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization1_Dec</Label>
+    <String>過酷な宇宙旅行の経験と、 それに倒れた少数の者が 発した悲鳴まじりの 無線通信から、 既存の生命維持装置に 加えられる小さな 改良点がいくつも 明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization2_Name</Label>
+    <String>生命維持装置製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization2_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization3_Name</Label>
+    <String>生命維持装置の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization3_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization3_Dec</Label>
+    <String>生命維持装置の重量と 体積を最小限に抑えれば、 生命削減装置を積む余裕が 増える。 生命削減装置とは、 我々が 今そう呼んでいる 砲のことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldGeneration_Name</Label>
+    <String>支援フィールド生成</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldGeneration_ShortDec</Label>
+    <String>高度な生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldGeneration_Dec</Label>
+    <String>フォースフィールドへの 理解が深まり、 機械式の生命維持装置を、 より洗練された フィールド式の処理装置に 置き換えられるようになった。 食料は今や 栄養豊富などろどろの 塊一つにまとめて 貯蔵され、 利用者の口へ 直接送り込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus1_Name</Label>
+    <String>支援範囲重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus1_ShortDec</Label>
+    <String>航続距離を延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus1_Dec</Label>
+    <String>乗員に 与える栄養スラッジに 空気を含ませると、 胃の中でかなりかさが 増えるため、 少ない食料でも満腹感が 得られる。 その、 ガスに 関する問題がいくらか 生じているが、 対策として専用の フィルターを開発中だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus2_Name</Label>
+    <String>支援装置製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus2_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus2_Dec</Label>
+    <String>生命維持装置は今や 本当に、 本当に安くなった。 それでも効果は十分だ。 そこは忘れないでほしい。 いっそ「安い」と 呼ぶのもやめようか。 「お手頃」とか「お値打ち」とか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus3_Name</Label>
+    <String>低質量支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus3_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus3_Dec</Label>
+    <String>最新世代の 効率的な フィールドジェネレーターを使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPromethionSupportSystems_Name</Label>
+    <String>プロメシオン支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン生命維持 システムは、 フィールド式の 生命維持をさらに 発展させたものだ。 酸素、 水、 食料といった生物に 必要なものはすべて、 周囲を漂って機器に 付着することなく、 その生物に 直接送り込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery1_Name</Label>
+    <String>支援システム組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery1_ShortDec</Label>
+    <String>生命維持装置のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery1_Dec</Label>
+    <String>乗員の中に、 自分たちの 生命維持装置にどれほどわずかな金しか使われていないかを知る者が出てきた。 「俺たちには価値がないと 思っているのか?」と 彼らは叫ぶ。 そんなことはない、 本当にない。 彼らに 価値がないなんてことはまったくない! 価値が少ない、 というのはそうだが、 それとは別の話だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery2_Name</Label>
+    <String>支援装置の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery2_ShortDec</Label>
+    <String>生命維持装置の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery2_Dec</Label>
+    <String>栄養スラッジは、 内蔵された プロメシオン・フィールド 作動体によって 自ら乗員のもとへ 届くようになった。 重い固定式の作動体を 持ち運ぶ必要がなくなり、 重量を節約できる。 内蔵された作動体は 排泄物とともに排出され、 再利用できる。 もちろん洗浄した後で。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessSupportSystems_Name</Label>
+    <String>無損失支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessSupportSystems_ShortDec</Label>
+    <String>究極の生命維持装置を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessSupportSystems_Dec</Label>
+    <String>生命維持装置は 今やほぼ完璧で、 資源を一切無駄にせず、 ほぼすべての廃棄物を リサイクルする。 おまけにフィールドが 小型化され、 乗員が屈辱を 感じることもずっと 少なくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldMastery_Name</Label>
+    <String>支援フィールドの熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldMastery_ShortDec</Label>
+    <String>艦隊用の 生命維持モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldMastery_Dec</Label>
+    <String>フィールド式の 生命維持装置に 切り替えたことで、 物資の一部を他の艦船に 分担させられるようになった。 さらに、 適切な設備を備えた 施設から無人の 補給探査機を発射し、 艦隊を 補給できるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExplorationExtention_Name</Label>
+    <String>探索範囲の拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExplorationExtention_ShortDec</Label>
+    <String>高度な艦隊用生命維持 モジュールを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericExplorationExtention_Dec</Label>
+    <String>最新の プロメシオン生命維持 フィールド技術を 艦隊支援艦に転用し、 艦隊全体の航続距離を 延ばした。 さらに、 宇宙基地の 生命維持拡張モジュールも 大幅に改良した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalManufacturing_Name</Label>
+    <String>軌道上での製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalManufacturing_ShortDec</Label>
+    <String>改良された製造施設と 小型船体を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalManufacturing_Dec</Label>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出す最初の 一歩が常に最大の 一歩なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization1_Name</Label>
+    <String>熟練宇宙船建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization1_ShortDec</Label>
+    <String>造船所の製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization1_Dec</Label>
+    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではない。 どうやら、 ほとんどの人は軌道とは 何かを 理解していないらしい。 訓練プログラムを 改善すれば、 軌道上での製造能力は 劇的に向上するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization3_Name</Label>
+    <String>兵站の改良</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization3_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization3_Dec</Label>
+    <String>適切な時に適切な軌道へ 資材を届けることに、 我々はようやく慣れ 始めたところだ。 軌道面を変える機動には 莫大な コストがかかることが 分かった。 だが規模を拡大すれば、 兵站能力は 大きく向上するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization2_Name</Label>
+    <String>格納の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization2_Dec</Label>
+    <String>皮肉なことに、 宇宙では空間が貴重だ。 少なくとも船体の中では。 積載効率のわずかな 改善でも、 探し出す価値はある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityConstruction_Name</Label>
+    <String>無重力建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityConstruction_ShortDec</Label>
+    <String>中型船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityConstruction_Dec</Label>
+    <String>微小重力下での建造の 初期の試みは、 地上の 技術をぎこちなく 応用したもので、 石を打ち合わせるのと 大差なかった。 経験を少し積んだいま、 はるかに大きな規模で 建造できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization1_Name</Label>
+    <String>船体補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization1_Dec</Label>
+    <String>数隻の船体を射撃訓練の 標的に差し出し、 受けた構造的損傷を 調べた。 その結果、 各艦船を大幅に 頑丈にする構造補強を 突き止めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization3_Name</Label>
+    <String>造船所の効率化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization3_Dec</Label>
+    <String>軌道上での作業現場の 計画は実に複雑な仕事だ。 だがコツをつかんだいま、 建造する船体ごとに 大きなコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization2_Name</Label>
+    <String>大容量船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization2_Dec</Label>
+    <String>非常に高い圧縮荷重にも 耐えられる中空の構造材を 作れるようになった。 これを最大限に活用し、 さまざまな補助システムを 空洞に通せば、 任務に 不可欠な装備のための 空間を確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLargeScaleConstruction_Name</Label>
+    <String>大規模建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLargeScaleConstruction_ShortDec</Label>
+    <String>大型船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLargeScaleConstruction_Dec</Label>
+    <String>大型の船体を造るのは、 ただ中身を増やすよりも 手間がかかる。 加速の際に 崩壊しないようにするのは 大きな課題だ。 そして、 加速の際に乗組員が崩れ 落ちないようにする 座席も、 意外な難題だった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus1_Name</Label>
+    <String>強化船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus1_ShortDec</Label>
+    <String>船体のHPが増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus1_Dec</Label>
+    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を設けることで、 制御された形で 変形させることができ、 船体の 耐久性がかなり高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus3_Name</Label>
+    <String>宇宙船製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus3_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus3_Dec</Label>
+    <String>最新世代の 自走式製造設備により、 作業員は船体の 内部をはるかに楽に 動き回れるようになる。 建造の難しさとコストが 軽減されるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus2_Name</Label>
+    <String>船体容量重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus2_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus2_Dec</Label>
+    <String>船体が 大きくなり続けるにつれ、 先人たちが持っていた 積み込みの 技をいくらか 失ってしまった。 だがいまや艦船の 規模のおかげで、 積み込みのごくわずかな 改善でも、 ほかのすべてのための 空間が広がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassiveScaleConstruction_Name</Label>
+    <String>超大規模建造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassiveScaleConstruction_ShortDec</Label>
+    <String>巨大船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassiveScaleConstruction_Dec</Label>
+    <String>我々は星々を 覆い隠すほどの 巨大な艦船を造っている。 もちろん、 どんな艦船でも十分に 近づけば星を覆い隠す。 ただこの艦船の場合は、 それほど近づく 必要がないのだ。 近づきたいとも 思わないだろうが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery2_Name</Label>
+    <String>熟練の造船工</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery2_ShortDec</Label>
+    <String>船体のコストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery2_Dec</Label>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery1_Name</Label>
+    <String>船体の最大化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery1_ShortDec</Label>
+    <String>船体の容量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery1_Dec</Label>
+    <String>針山化技術の分野の 進歩のおかげで、 我々の 艦船はかつてないほど 兵器で 針山のようになった。 兵器以外のもので 針山にすることもできるだろう、 たぶん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullStrengthening_Name</Label>
+    <String>船体の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullStrengthening_ShortDec</Label>
+    <String>より頑丈な船体の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullStrengthening_Dec</Label>
+    <String>新しい力場技術を使い、 艦船の構造に 強化フィールドを 埋め込むことに成功した。 これで損傷への耐性が 大幅に高まった。 なお、 なめると ピリピリするようにもなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullRepairSystems_Name</Label>
+    <String>船体修理システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullRepairSystems_ShortDec</Label>
+    <String>船体支援・修理 モジュールの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullRepairSystems_Dec</Label>
+    <String>艦船の強化に 使うフィールド技術は、 部分的な修理にも 使えるようになった。 戦闘で損傷した 構造材をまっすぐにし、 補強する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSelfHealingHulls_Name</Label>
+    <String>自己治癒船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSelfHealingHulls_ShortDec</Label>
+    <String>戦術修理モジュールの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSelfHealingHulls_Dec</Label>
+    <String>自己複製する極小の ナノボットは、 あれこれ 詮索しないかぎり、 ほとんど何でもこなせる。 艦船と宇宙基地に ナノボット修理 モジュールを積めば、 戦闘中に損傷を 修理できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierTech_Name</Label>
+    <String>空母</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierTech_ShortDec</Label>
+    <String>空母モジュールを 構築できる[BR]ようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierTech_Dec</Label>
+    <String>空母による戦闘なら、 主力艦を 危険から遠ざけたまま 戦力を投射できる。 戦闘機は 代わりがききやすく、 操縦を志願する者にも 事欠かない。 とても小さな船で 死ぬことには、 どうやら何か 華やかなものがあるらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus1_Name</Label>
+    <String>迎撃ドローン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus1_ShortDec</Label>
+    <String>安価で 軽量な迎撃ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus1_Dec</Label>
+    <String>この小型ドローンは高速で 強力、 そして何より安価だ。 乗組員を 必要としないので、 人命も 守れるという利点もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus2_Name</Label>
+    <String>守護ドローン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus2_ShortDec</Label>
+    <String>安価で 軽量な守護ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus2_Dec</Label>
+    <String>この頑丈な小型 ドローンは、 サポート艦と主力艦を 最後まで守り抜く。 破壊されても、 失われる命はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighCapacityCarriers_Name</Label>
+    <String>大容量空母</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighCapacityCarriers_ShortDec</Label>
+    <String>大容量空母モジュールの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighCapacityCarriers_Dec</Label>
+    <String>よりコンパクトで 積み込みやすく設計された 最新世代の戦闘機と、 それに合わせて改良された 修理・再装填・ 回収設備のおかげで、 大容量の空母を 配備できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarLogistics_Name</Label>
+    <String>恒星間兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarLogistics_ShortDec</Label>
+    <String>採掘施設の建造が 可能になる。 兵站が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarLogistics_Dec</Label>
+    <String>艦船を造ることと、 それを動かし続けることは 別の話だ。 もちろん、 どれも 面白いことではない。 兵站担当の士官は、 およそ 出会うなかでもっとも 退屈な人々だ。 だが必要悪である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization1_Name</Label>
+    <String>高度な兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization1_ShortDec</Label>
+    <String>兵站を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization1_Dec</Label>
+    <String>相対論的な航行が 時間管理や事務に 生じさせる 問題のいくつかを 解決したことで、 兵站能力を大幅に 向上させることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization2_Name</Label>
+    <String>高出力採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization2_ShortDec</Label>
+    <String>採掘の生産量が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization2_Dec</Label>
+    <String>小惑星の採掘作業は、 掘削機、 鉱石運搬船、 修理ドローンが 小惑星のまわりを群れ 飛ぶ、 活動のバレエだ。 これらを動かし続けるのは 難しく、 組織化を改善すれば確実に 産出量が上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization3_Name</Label>
+    <String>持続可能な造船所</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization3_ShortDec</Label>
+    <String>造船所の減衰率が 低下する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 見方によっては 人類がこれまでに 造ったもっとも 複雑な建造物だ。 この巨獣の管理と運用を 少しでも改善できれば、 大きなコスト 削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFleetLogisticsTech_Name</Label>
+    <String>艦隊兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFleetLogisticsTech_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFleetLogisticsTech_Dec</Label>
+    <String>海軍作戦を複数の 艦艇からなる大艦隊にまで 拡大したことで、 兵站上の 新たな課題がいくつも 生じたが、 ようやく 対処できるようになってきた。 少なくとも、 酸素を積まずに艦船を 送り出すことはもうないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeepSpaceLogistics_Name</Label>
+    <String>深宇宙兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeepSpaceLogistics_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDeepSpaceLogistics_Dec</Label>
+    <String>無人探査機、 深宇宙の補給貯蔵所、 商船のネットワーク。 手段は何であれ、 文明が拡大するなかで 艦隊の物資を十分に 保つことは、 途方もない、 それでいてやはり退屈な 課題であることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticLogistics_Name</Label>
+    <String>銀河兵站</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticLogistics_ShortDec</Label>
+    <String>兵站が大きく増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticLogistics_Dec</Label>
+    <String>大規模兵站における我々の 熟達ぶりは、 銀河の羨望の的だ。 まあ、 兵站に熱を上げる一部の 銀河の、 だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarMining_Name</Label>
+    <String>恒星間採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarMining_ShortDec</Label>
+    <String>採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarMining_Dec</Label>
+    <String>艦船を造るための 資源がなければ、 艦船は持てない。 実のところ、 多くのものについて 同じことが言える。 採掘技術の向上は、 文明のあらゆる面に 恩恵をもたらすだろう。 少なくとも、 何かを 造る必要がある面には。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEfficiencyMining_Name</Label>
+    <String>高効率採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEfficiencyMining_ShortDec</Label>
+    <String>改良型採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEfficiencyMining_Dec</Label>
+    <String>採掘作業は、 かつてないほど多くの 資源を生み出しながら、 失う採掘者は 少なくなった。 採掘者たちは 歓喜している! 　いや、 歓喜とまではいかない。 いつもより 不機嫌でないように 見える。 それでも、 何もないよりはましだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResourceExtraction_Name</Label>
+    <String>資源抽出</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResourceExtraction_ShortDec</Label>
+    <String>高度な採掘施設の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResourceExtraction_Dec</Label>
+    <String>貴重な資源は、 ほとんどの 小惑星にきわめて 低い濃度で含まれている。 地中を自律航行して 中のお宝を 集められる探査機が 開発されるまで、 それを抽出するのは 現実的ではなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessMining_Name</Label>
+    <String>ロスレス採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessMining_ShortDec</Label>
+    <String>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLosslessMining_Dec</Label>
+    <String>資源抽出用の探査機を ナノスケールまで 小型化したことで、 ほぼ損失のない資源抽出が 可能になった。 さらに、 希少資源の 中でもとりわけ 希少なものも、 現実的に抽出の 対象にできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarfareTech_Name</Label>
+    <String>戦争</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarfareTech_ShortDec</Label>
+    <String>兵器テクノロジーの研究が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarfareTech_Dec</Label>
+    <String>銀河で何者に、 あるいは何に出会うか、 甘く考えてはならない。 今後、 我々の艦船は 武装しなければならない。 まだ見ぬ敵から身を 守るためにも、 あるいは我々自身から身を 守るためにも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSystemsTech_Name</Label>
+    <String>兵器システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSystemsTech_ShortDec</Label>
+    <String>基本的な兵器システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSystemsTech_Dec</Label>
+    <String>攻撃は最大の防御だ。 興味深いことに、 攻撃は最大の 攻撃でもある。 それを念頭に、 宇宙での防衛に非常に 適した兵器システムを 開発した。 そして、 先に述べたとおり、 攻撃にも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech1_Name</Label>
+    <String>照準の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech1_ShortDec</Label>
+    <String>すべての兵器システムの 命中率が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech1_Dec</Label>
+    <String>既存の兵器の 照準システムを大幅に 向上させた。 ここで得た知見は、 将来の兵器システムにも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech2_Name</Label>
+    <String>小型化の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech2_ShortDec</Label>
+    <String>すべての兵器システムの 質量が減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech2_Dec</Label>
+    <String>既存の兵器システムの 質量を減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech3_Name</Label>
+    <String>生産の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech3_ShortDec</Label>
+    <String>すべての兵器システムの コストが減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecializationTech3_Dec</Label>
+    <String>既存の兵器システムの コストを減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeapons_Name</Label>
+    <String>ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeapons_ShortDec</Label>
+    <String>改良型ビーム兵器の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeapons_Dec</Label>
+    <String>光であれ、 粒子であれ、 その両方であれ、 大量のものを一か所へ 突然送り込むことには、 実にすさまじい 破壊力がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization1_Name</Label>
+    <String>集束ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization1_ShortDec</Label>
+    <String>ビーム兵器のダメージが 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization1_Dec</Label>
+    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器の ダメージ出力を 高められるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization2_Name</Label>
+    <String>低コストビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization2_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器が 安くなることは 決してないだろう。 だが規模の経済が働き、 これらの兵器に 欠かせない拡大・ 集束装置の価格は 下がりつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization3_Name</Label>
+    <String>ビーム兵器の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization3_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization3_Dec</Label>
+    <String>弾薬庫を 必要としないビーム 兵器は、 もともと質量効率に 優れている。 そして研究所の皆の 努力によって、 さらに少しだけ効率が 上がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMatterDisruption_Name</Label>
+    <String>物質崩壊</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMatterDisruption_ShortDec</Label>
+    <String>高度なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMatterDisruption_Dec</Label>
+    <String>研究者たちは、 強い核力を乱す粒子を 平行ビームにして 兵器化することに 成功した。 原子核を結びつける力を 断ち切り、 物質をより小さな物質の 塊へと変えてしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus1_Name</Label>
+    <String>ビーム増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus1_ShortDec</Label>
+    <String>ビーム兵器のダメージが 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus1_Dec</Label>
+    <String>結晶学の進歩により、 はるかに大量の エネルギーを扱っても 割れない新世代の 集束クリスタルが 生まれた。 我々のビーム兵器は、 どれも 少しだけ凶悪になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus2_Name</Label>
+    <String>ビーム製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus2_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus2_Dec</Label>
+    <String>ビーム兵器の製造は 科学であると同時に 芸術でもあり、 高度な訓練を受けた 技術者が 一基ずつ調整する 必要がある。 だがこの 工程をある程度標準化し、 一部を自動化できれば、 一基あたりのコストを 下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus3_Name</Label>
+    <String>低質量ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus3_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus3_Dec</Label>
+    <String>ビーム兵器でもっとも 重い部分は、 昔から チャージコイルとその 冷却装置だった。 だが最新世代の超伝導体を 使えば、 これまでになく小型で コンパクトに作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlasmaProjection_Name</Label>
+    <String>プラズマ投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlasmaProjection_ShortDec</Label>
+    <String>特殊なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlasmaProjection_Dec</Label>
+    <String>平行化した プラズマ封じ込め場を、 とてつもない距離で 生成できるようになった。 要するに、 あまり好ましくない 相手がいる方向へ、 大量のプラズマを 相対論的な速度で 送り込めるということだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery1_Name</Label>
+    <String>ビーム組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery1_ShortDec</Label>
+    <String>ビーム兵器のコストが 減少する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め場を 作るための サプライチェーンには 解決すべき 問題がいくつかあったが、 それも片づいた。 これで ビーム兵器をはるかに 安く作れるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery2_Name</Label>
+    <String>高密度ビーム兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery2_ShortDec</Label>
+    <String>ビーム兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery2_Dec</Label>
+    <String>ビーム兵器を、 物理法則が 許すエネルギー密度の 限界まで 高められるようになった。 質量あたりの威力をこれ 以上求めるなら、 別の宇宙に 引っ越すしかないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyPhasing_Name</Label>
+    <String>エネルギー位相制御</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyPhasing_ShortDec</Label>
+    <String>破壊的なビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は、 高度な学位をいくつも 持ち、 できれば 脳がもう一つないと 理解するのはほぼ 不可能だ。 要するに、 この粒子は敵を ニュートリノにまで 分解する連鎖反応を 引き起こし、 事実上蒸発させてしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDoomRayTech_Name</Label>
+    <String>ドゥーム・レイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDoomRayTech_ShortDec</Label>
+    <String>究極のビーム兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDoomRayTech_Dec</Label>
+    <String>フェイザー粒子放射器を 改良した結果、 誘発される物質分解反応が 大幅に強化された。 また特筆すべきこととして、 この反応が宇宙全体を 飲み込むことはまずないだろうと科学者たちは考えている。 良い知らせだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponAugmentation_Name</Label>
+    <String>ビーム兵器の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponAugmentation_ShortDec</Label>
+    <String>ビーム支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponAugmentation_Dec</Label>
+    <String>ビームの エネルギー貯蔵システムの 容量は、 外部からの場によって 増強できることがわかった。 これによりビームの出力を 高められる。 この場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyTransfer_Name</Label>
+    <String>高エネルギー伝達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyTransfer_ShortDec</Label>
+    <String>改良型の ビーム支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyTransfer_Dec</Label>
+    <String>ビーム兵器が シールドシステムや船体と 亜原子レベルでどう作用し 合うかを入念に研究した 結果、 敵のシールドの効果を 下げたり、 自軍の艦船への敵の ビーム攻撃を 吸収したりできる システムを開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyMagnification_Name</Label>
+    <String>高エネルギー増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyMagnification_ShortDec</Label>
+    <String>高度なビーム支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyMagnification_Dec</Label>
+    <String>ビーム増強場の効果への 理解が深まったことで、 さらに高いビーム出力が 見込めるようになった。 加えて、 敵のシールドを 無力化するビームも 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileWeapons_Name</Label>
+    <String>ミサイル兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileWeapons_ShortDec</Label>
+    <String>改良型のミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileWeapons_Dec</Label>
+    <String>ミサイル兵器は 概念としては単純だ。 だが恥じることはない。 コストの割に 絶大な打撃力を発揮する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization1_Name</Label>
+    <String>速射ミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization1_ShortDec</Label>
+    <String>ミサイル兵器の発射速度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization1_Dec</Label>
+    <String>兵器エンジニアたちは、 ミサイルを 多く撃ち込むほど標的が 早く吹き飛ぶことを 突き止めた。 振り返れば 当たり前のことに思える。 ともかく、 ミサイルランチャーの 発射数が増えた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization2_Name</Label>
+    <String>低コストミサイル</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization2_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization2_Dec</Label>
+    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 それが今、 さらに 少しだけ高くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization3_Name</Label>
+    <String>ミサイル小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization3_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization3_Dec</Label>
+    <String>訓練データと交戦記録を 見直すと、 現場からの最優先の要望が 一つ浮かび上がった。 「ミサイルをもっとくれ。 ミサイルを 増やしてくれ」。 ランチャーと弾薬架の 質量を減らしたことで、 まさにそれが 可能になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHarpoonTech_Name</Label>
+    <String>ハープーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHarpoonTech_ShortDec</Label>
+    <String>高度なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHarpoonTech_Dec</Label>
+    <String>ハープーン級ミサイルは、 速度、 射程、 追尾性能、 弾頭威力の各面で多くの 改良を取り入れている。 その結果、 我々にとって過去最強の 通常ミサイルシステムとなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus1_Name</Label>
+    <String>弾頭加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus1_ShortDec</Label>
+    <String>ミサイル兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus1_Dec</Label>
+    <String>我々の栄光のために、 さらに多くの 標的ドローンが命を 捧げた。 その最期を入念に 分析したところ、 成形炸薬の分野で 興味深い可能性が 見つかった。 弾頭の破壊力が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus2_Name</Label>
+    <String>弾頭製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus2_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus2_Dec</Label>
+    <String>ミサイル製造でもっとも 繊細な部品は、 言うまでもなく 弾頭だった。 だが最新世代の 超安定爆薬を使えば、 製造コストも作業中の 事故も大幅に 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus3_Name</Label>
+    <String>低質量弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus3_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus3_Dec</Label>
+    <String>最新世代の成形炸薬弾頭を 使えば、 破壊力を落とさずに ミサイル一発ごとの重量を 減らせる。 これにより、 ミサイルランチャーを 全体としてより多く 搭載できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonicWarheads_Name</Label>
+    <String>光子弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonicWarheads_ShortDec</Label>
+    <String>特殊なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonicWarheads_Dec</Label>
+    <String>着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく貫通できる。 弾頭の破壊力は大幅に 増す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery1_Name</Label>
+    <String>ミサイル組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery1_ShortDec</Label>
+    <String>ミサイル兵器のコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery1_Dec</Label>
+    <String>ミサイル製造施設はほぼ 完璧な効率に達し、 材料をまったく 無駄にしなくなった。 破壊がこれほど安く手に 入っていいはずはないのだが、 現にそうなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery2_Name</Label>
+    <String>高密度弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery2_ShortDec</Label>
+    <String>ミサイル兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery2_Dec</Label>
+    <String>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonTorpedos_ShortDec</Label>
+    <String>破壊的なミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPhotonTorpedos_Dec</Label>
+    <String>光子被覆による 装甲貫通技術の 広帯域版を、 最新の反物質弾頭と 組み合わせることで、 まさに桁外れの破壊力を 持つ兵器が生まれた。 光る色も新しくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNightmareTorpedoTech_Name</Label>
+    <String>ナイトメア魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNightmareTorpedoTech_ShortDec</Label>
+    <String>究極のミサイル兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷には、 ポケット宇宙に 閉じ込められた 微小な特異点が 収められている。 解放されると、 我々が 「ナイトメア 魚雷」なるものを 撃ち込んでいる 場所のそばに愚かにも 居合わせたあらゆるものに、 恐ろしい損害を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileAugmentation_Name</Label>
+    <String>ミサイル増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileAugmentation_ShortDec</Label>
+    <String>ミサイル支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileAugmentation_Dec</Label>
+    <String>兵器研究者たちは、 ミサイルの追尾性能、 ひいては射程を 向上させる艦船用・ 宇宙基地用の モジュールをいくつも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedMissileGuidance_Name</Label>
+    <String>高度ミサイル誘導</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedMissileGuidance_ShortDec</Label>
+    <String>改良型の ミサイル支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedMissileGuidance_Dec</Label>
+    <String>おとりと迷彩のシステムが 改良され、 ポイントディフェンスに 対するミサイルの生存率が 大きく上がる。 さらに ミサイル支援 モジュールには 予測システムがいくつも 組み込まれ、 ミサイルの 射程がいっそう 伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntelligentWarheads_Name</Label>
+    <String>インテリジェント弾頭</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntelligentWarheads_ShortDec</Label>
+    <String>高度なミサイル支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntelligentWarheads_Dec</Label>
+    <String>クラスター弾頭は、 敵のポイントディフェンスシステムを狙い撃ちして無力化できる。 さらに ミサイル支援システムは、 情報を 共有する「パイロット」ミサイルを利用できるようになった。 誘導の効率が上がり、 射程も伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticWeapons_Name</Label>
+    <String>キネティック兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticWeapons_ShortDec</Label>
+    <String>改良型の キネティック兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticWeapons_Dec</Label>
+    <String>実体弾には、 どこか素朴で 誠実なところがあると 思わないか? しかも巨大な電磁石の 一団の助けを借りて、 極めて高速な弾体を 扱えるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization1_ShortDec</Label>
+    <String>キネティック兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization1_Dec</Label>
+    <String>弾体をわずかに小さくし、 エネルギー供給システムを 改良したことで、 弾体一つひとつの速度が 大きく向上した。 それにより各兵器の 有効射程も伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization2_Name</Label>
+    <String>キネティック兵器製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization2_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization2_Dec</Label>
+    <String>これほど大量の 電磁コイルを作る必要に 迫られたことはかつてなく、 キネティック兵器の 黎明期は供給問題に 悩まされていた。 だがそれもようやく 解決し、 すべての キネティック兵器計画で コストを 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization3_Name</Label>
+    <String>キネティック小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization3_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization3_Dec</Label>
+    <String>電磁コイルの巻き方を 実験したところ、 利用できる微妙な 相乗効果がいくつも 見つかった。 これによりコイルをより 密でコンパクトにでき、 最終的に兵器の質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPulseCannonTech_Name</Label>
+    <String>パルスキャノン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPulseCannonTech_ShortDec</Label>
+    <String>高度なキネティック兵器を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPulseCannonTech_Dec</Label>
+    <String>粒子の密な塊を高速で 放出することで、 実体弾式の マスドライバーが 抱える実用上の制約の 一部を回避できる。 このパルスキャノンの 戦術的な特性は従来の キネティック兵器と 似ている。 単に、 より強力なだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus1_Name</Label>
+    <String>無摩擦加速</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus1_ShortDec</Label>
+    <String>キネティック兵器の射程を 伸ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus1_Dec</Label>
+    <String>最新の超伝導体と、 それによって 可能になる急峻な エネルギー 供給曲線により、 弾体が小さくなる代わりに 砲口初速が上がるはずだ。 これらの兵器は、 破壊力を落とさずに 有効射程が伸びるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus2_Name</Label>
+    <String>低コスト加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus2_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus2_Dec</Label>
+    <String>最新世代の 超伝導電磁コイルは冷却の 要求が緩く、 取り扱い時に 壊れにくくなった。 製造中に壊す数が 減るので、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus3_Name</Label>
+    <String>低質量加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus3_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus3_Dec</Label>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitonThrower_Name</Label>
+    <String>グラビトン投射機</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitonThrower_ShortDec</Label>
+    <String>特殊なキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitonThrower_Dec</Label>
+    <String>グラビトンのパルスを 放つことで、 命中した敵艦の局所重力を 大きく変動させられる。 これは凄まじいダメージを 与え、 近くに 立っている者はおそらく 死の直前にひどいめまいを 覚えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery1_Name</Label>
+    <String>加速器組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery1_ShortDec</Label>
+    <String>キネティック兵器の コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery1_Dec</Label>
+    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery2_Name</Label>
+    <String>高密度加速器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery2_ShortDec</Label>
+    <String>キネティック兵器の質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery2_Dec</Label>
+    <String>科学者たちは キネティック兵器をほぼ 極め、 理論上可能な限り 質量効率を高めた。 これで最小の艦でさえ、 とてつもない一撃を 放てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumDrivers_Name</Label>
+    <String>量子ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumDrivers_ShortDec</Label>
+    <String>強力なキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericQuantumDrivers_Dec</Label>
+    <String>量子ドライバーが 撃ち出す砲弾には 小さな量子場が 封じられており、 着弾時に 隣接する次元から膨大な 質量を引き込む。 どの次元なのかはよく 分からない。 その質量が向こうで 必要とされていないことを 祈るばかりだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSingularityDrivers_Name</Label>
+    <String>シンギュラリティ・ドライバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSingularityDrivers_ShortDec</Label>
+    <String>究極のキネティック兵器の 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSingularityDrivers_Dec</Label>
+    <String>キネティック兵器技術の 頂点。 着弾の直後に崩壊して 出現するマイクロ特異点を 撃ち出す。 避けられない者にとっては 悪い知らせーーいや、 最悪の知らせだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAugmentation_Name</Label>
+    <String>キネティック強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAugmentation_ShortDec</Label>
+    <String>キネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAugmentation_Dec</Label>
+    <String>慣性制御はこの宇宙では 不可能なはずで、 だからこそ 実現できたときは 少々驚いた。 この幸運を利用して、 キネティック兵器の速度と 有効射程を 高めるシステムを 作り上げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassManipulation_Name</Label>
+    <String>質量操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassManipulation_ShortDec</Label>
+    <String>改良型キネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMassManipulation_Dec</Label>
+    <String>慣性制御技術を弾体に 組み込めるようになった。 これにより弾体は 短時間だけ超高密度の 外殻を生成し、 装甲貫通力を高める。 キネティック強化 システムも少し性能が 上がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInertialMagnification_Name</Label>
+    <String>慣性増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInertialMagnification_ShortDec</Label>
+    <String>高度なキネティック支援 システムの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInertialMagnification_Dec</Label>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMilitarizationTech_Name</Label>
+    <String>軍事化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMilitarizationTech_ShortDec</Label>
+    <String>軍用造船所と 防衛プラットフォームの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMilitarizationTech_Dec</Label>
+    <String>軌道上にも地上にもすでに 多くの構造物があり、 どれもわずかな追加投資と 新しい制服で 軍事化できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryInvasion_Name</Label>
+    <String>惑星侵攻</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryInvasion_ShortDec</Label>
+    <String>輸送艦モジュールの建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetaryInvasion_Dec</Label>
+    <String>惑星に降下し、 力ずくで奪うための装備と 戦術を開発した。 想像しにくいが、 今や人類こそが異星の 侵略者なのだと 受け入れなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization1_Name</Label>
+    <String>惑星爆撃</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization1_ShortDec</Label>
+    <String>侵攻時に惑星爆撃を 行えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization1_Dec</Label>
+    <String>質量の性質のおかげで、 何かを 鎮圧するいちばん簡単な 方法は、 その上に何かを 落とすことだと分かった。 うまくやるには少し練習が 要るが、 練習そのものが楽しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization2_Name</Label>
+    <String>情報戦</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization2_ShortDec</Label>
+    <String>侵攻時に情報戦の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization2_Dec</Label>
+    <String>情報戦には肉体に 訴える魅力が欠けている。 だが、 EMPや標的を絞った ハッキング攻撃は、 我々の肉体を 危険にさらすことなく、 敵の連携を麻痺させ防衛の 効果を下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization3_Name</Label>
+    <String>生物兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization3_ShortDec</Label>
+    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization3_Dec</Label>
+    <String>正直に言おう。 我々が今や異星の 侵略者なら、 善人のふりをする 理由はない。 確かに生物兵器を使った 結果は 背負わねばならない。 だが少なくとも、 生き残るのは我々の方だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStallerMarines_Name</Label>
+    <String>星間海軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStallerMarines_ShortDec</Label>
+    <String>兵士の能力と輸送力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStallerMarines_Dec</Label>
+    <String>効果的な地上戦に 必要な戦術と訓練への 理解が深まり、 敵対的な重力井戸に 橋頭堡を築くことに 特化した新たな軍事部隊が 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus1_Name</Label>
+    <String>潮汐破壊</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus1_ShortDec</Label>
+    <String>侵攻時に潮汐破壊の戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus1_Dec</Label>
+    <String>強力な重力場を敵の 地上防衛に向ければ、 洪水や 地殻変動さえ引き 起こせる。 敵の足元ーーあるいは足に 相当する器官の下ーーで 大地が揺れるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus2_Name</Label>
+    <String>コア・デトネーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus2_ShortDec</Label>
+    <String>侵攻時に コア・デトネーションの 戦術を使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus2_Dec</Label>
+    <String>惑星全体で突如として 大規模な火山活動を 起こさせるのは、 かなり極端な手段だ。 とはいえ、 敵対勢力は確実に 鎮圧できる。 ついでに溶かしもする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSoldiers_Name</Label>
+    <String>ドローン兵士</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSoldiers_ShortDec</Label>
+    <String>兵士の能力と輸送力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSoldiers_Dec</Label>
+    <String>部隊が命令に必ず 従うよう プログラムされていれば、 信頼性と連携の面で 大きな利点がある。 それに、 この部隊を失っても、 それほど心を痛めずに 済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedInvasionTactics_Name</Label>
+    <String>高度侵攻戦術</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedInvasionTactics_ShortDec</Label>
+    <String>兵士の能力が向上し、 高度な輸送艦の建造が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAdvancedInvasionTactics_Dec</Label>
+    <String>新世代の侵攻輸送艦と、 薪のように 積み重ねられても 気にしない新世代の 兵士によって、 かつてないほど速く地上に 部隊を送り込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefenseSystemTech_Name</Label>
+    <String>防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefenseSystemTech_ShortDec</Label>
+    <String>基本的な防衛システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefenseSystemTech_Dec</Label>
+    <String>艦のクルーは 悪名高いほど柔らかく、 真空の中で動く艦では 守るのが難しい。 だが何か手を 打たなければ、 彼らは艦に 乗らなくなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization1_Name</Label>
+    <String>シールド専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization1_Dec</Label>
+    <String>飛来する攻撃をそらしたり 拡散させたりするのは 非常に難しく、 十分に 理解するにはほど遠い。 最新の研究でも、 既存のシールドシステムを 少し安く 作れるようになっただけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization2_Name</Label>
+    <String>ポイントディフェンス 専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスに 艦の周囲へもっと ガラクタをばらまかせるのは、 複雑な問題への 単純な答えだ。 それでも 意外なほど効果がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization3_Name</Label>
+    <String>装甲専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization3_ShortDec</Label>
+    <String>装甲の質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization3_Dec</Label>
+    <String>装甲板の大きさと配置を 調整して重なりなどの 無駄を最小限にした。 これで艦に同じ防御力を、 より軽い総重量で 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSystems_Name</Label>
+    <String>シールドシステム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSystems_ShortDec</Label>
+    <String>改良型シールドシステムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSystems_Dec</Label>
+    <String>もはや艦が 粗末な偏向フィールドの 陰で縮こまる必要はない。 最新世代のシールドは 高価だが、 攻撃をそらしたり 拡散させたりするだけでなく、 完全に止められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization1_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization1_ShortDec</Label>
+    <String>シールド強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization1_Dec</Label>
+    <String>シールドシステムの 改良について 現場から寄せられた提案の 中で、 いちばん多かったのは 「もっと 大きくしてくれ」だった。 なので、 そうした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization2_Name</Label>
+    <String>低コストシールドシステム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization2_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization2_Dec</Label>
+    <String>シールドシステムを 安くする取り 組みについては、 たとえ全員にシールドが 行き渡ることになるとしても、 兵士たちの前で 話さないほうがいいだろう。 彼らはそうは 受け取らないからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization3_Name</Label>
+    <String>シールド小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization3_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization3_Dec</Label>
+    <String>我々のシールドシステムに 使われた初期の フィールド放射器は、 驚くほどかさばり 扱いにくかった。 正直に言えば今もそうだ。 少しましになっただけである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierFieldGeneration_Name</Label>
+    <String>障壁フィールド生成</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierFieldGeneration_ShortDec</Label>
+    <String>高度なシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierFieldGeneration_Dec</Label>
+    <String>最新世代のシールド、 いわゆる バリアフィールドは、 命中したエネルギーの 一部を吸収できる。 これによりシステムの エネルギー効率が劇的に 向上し、 最終的にははるかに 強力なシールドが 実現する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus1_Name</Label>
+    <String>高出力シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus1_ShortDec</Label>
+    <String>シールド強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus1_Dec</Label>
+    <String>バリアフィールドシステムの初代エネルギー吸収装置には、 ときおり激しく爆発する コンデンサーが 使われていた。 クルーの受け止め方は実に 複雑だったため、 もう少し頑丈な型に 交換した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus2_Name</Label>
+    <String>低コストシールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus2_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus2_Dec</Label>
+    <String>最初のシールド放射器が 出荷されて以来、 我々はこのシステムの 製造で少しずつ規模の 経済を実現してきた。 今後の設置コストはすべて 下がるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus3_Name</Label>
+    <String>低質量シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus3_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus3_Dec</Label>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericForceFieldTech_Name</Label>
+    <String>フォースフィールド</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericForceFieldTech_ShortDec</Label>
+    <String>特殊なシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericForceFieldTech_Dec</Label>
+    <String>最新世代のシールドは、 被弾の 瞬間からナノ秒以内に、 膨大な追加エネルギーを シールドの特定の区画へ 振り向けることができる。 重量に比べてはるかに 強いシールドが実現する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery1_Name</Label>
+    <String>シールド組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery1_ShortDec</Label>
+    <String>シールドのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery1_Dec</Label>
+    <String>安いシールドが性能の 低いシールドを 意味したことは 一度もない。 クルーがようやくそれを 理解するのに 数十年しかかからなかった。 ありがたいことだ。 我々のシールドは今や 驚くほど安いのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery2_Name</Label>
+    <String>高密度シールド発生装置</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery2_ShortDec</Label>
+    <String>シールドの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery2_Dec</Label>
+    <String>エンジニアによれば、 シールドの エネルギー放射器をこれ 以上高密度にするのは 不可能だという。 彼らはこの手の 主張をよくしては後で 撤回するのだが、 今回はかなり 自信があるようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvulnerabilityTech_Name</Label>
+    <String>難攻不落</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvulnerabilityTech_ShortDec</Label>
+    <String>究極のシールドシステムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvulnerabilityTech_Dec</Label>
+    <String>「難攻不落」は 少々大げさかもしれない。 研究者たちも、 理論上はこのシールドを 貫通できる 兵器がありうると 認めている。 だがそれはかなり恐ろしい 兵器になるだろうし、 その場合でも、 このシールドの 内側にいるほうがましだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSupportSystems_Name</Label>
+    <String>シールド支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSupportSystems_ShortDec</Label>
+    <String>シールド支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldSupportSystems_Dec</Label>
+    <String>シールドジェネレーターの 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldAugmentation_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldAugmentation_ShortDec</Label>
+    <String>改良型の シールド支援システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldAugmentation_Dec</Label>
+    <String>離れた場所にシールドを 生成するのに使ってきた 技術を、 バリアフィールドシステムでも使えるようになった。 艦隊の生存性がさらに 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldManipulation_Name</Label>
+    <String>エネルギー場操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldManipulation_ShortDec</Label>
+    <String>高度なシールド支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldManipulation_Dec</Label>
+    <String>シールドの生成と維持に 必要なエネルギー場を 極めたことで、 いくつか興味深い新技術が 生まれた。 敵のシールドシステムを 妨害したり、 範囲内の友軍ユニットを 強力なシールドで 守ったりできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenses_Name</Label>
+    <String>ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenses_ShortDec</Label>
+    <String>ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenses_Dec</Label>
+    <String>コンピューター制御の 小型レールガンを並べ、 飛来するミサイルを 追尾して破壊する。 ミサイル攻撃から艦船と 宇宙基地を 守ることにかけては 比類がないが、 他の種類の 兵器にはあまり役に 立たない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization1_Name</Label>
+    <String>スマート・ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization1_ShortDec</Label>
+    <String>ポイントディフェンスの 強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization1_Dec</Label>
+    <String>さまざまなミサイルの 性能限界を入念に分析し、 ポイントディフェンス・システムの射撃パターンを調整した。 これで少し効果が上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization2_Name</Label>
+    <String>低コスト・ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization2_Dec</Label>
+    <String>ポイントディフェンス・システムが使うセンサー機器はかなり特殊なもので、 当初は希少で高価だった。 ポイントディフェンスを 大量に 作るようになった今、 価格が下がり始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization3_Name</Label>
+    <String>ポイントディフェンスの 小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization3_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization3_Dec</Label>
+    <String>ポイントディフェンスが 撃ち出す弾は 大きくなくてよいのだが、 これ以上小さな レールガンを 作れないことが 制約になっていた。 よりコンパクトな ユニットを 作れるようになった今、 すべての ポイントディフェンス・システムで大幅な軽量化が見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasures_Name</Label>
+    <String>対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasures_ShortDec</Label>
+    <String>高度な ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasures_Dec</Label>
+    <String>飛来するミサイル攻撃を 妨害・攪乱する 電子対抗手段を 配備したことで、 艦船と宇宙基地の生存性が 大きく向上した。 少なくともミサイルに 対しては。 レーザーを攪乱するのは 今も難しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus1_Name</Label>
+    <String>適応型対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus1_ShortDec</Label>
+    <String>ポイントディフェンスの 強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus1_Dec</Label>
+    <String>ミサイルの設計者と ECMの設計者の間では、 世代ごとに 抜きつ抜かれつの争いが 続いている。 だが最新の アルゴリズムで、 今回は我々が敵の一歩先を 行ったと考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus2_Name</Label>
+    <String>対抗手段製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus2_Dec</Label>
+    <String>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus3_Name</Label>
+    <String>低質量対抗手段</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus3_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus3_Dec</Label>
+    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSentrySystems_Name</Label>
+    <String>ドローン哨戒システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSentrySystems_ShortDec</Label>
+    <String>特殊な ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSentrySystems_Dec</Label>
+    <String>艦船の周囲を離れて 周回する ドローン・プラットフォームにポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層を 一枚増やせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery1_Name</Label>
+    <String>ポイントディフェンス 組立の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery1_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery1_Dec</Label>
+    <String>公平を期して言えば、 戦闘中にドローン同士が 実際に撃ち合ったことは 数えるほどしかない。 だがそれをもう少し 減らせば、 ポイントディフェンスの 費用対効果を少し 高められるはずだ。 少し面白みは減るが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery2_Name</Label>
+    <String>高密度 ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery2_ShortDec</Label>
+    <String>ポイントディフェンスの 質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery2_Dec</Label>
+    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArreonMissileDefenseTech_Name</Label>
+    <String>エアリオン・ミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArreonMissileDefenseTech_ShortDec</Label>
+    <String>究極の ポイントディフェンス・システムを建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArreonMissileDefenseTech_Dec</Label>
+    <String>ポイントディフェンス 技術の極致。 レールガン、 ECM、 スマート・チャフを備えた 最新世代の マイクロドローンを 搭載する。 エアリオン・システムは 艦の周囲を濃密な破片の 雲で満たし、 敵のミサイルはまず 生き残れない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseSupportSystem_Name</Label>
+    <String>ポイントディフェンス支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseSupportSystem_ShortDec</Label>
+    <String>ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseSupportSystem_Dec</Label>
+    <String>小規模な ポイントディフェンスの 運用経験から、 長距離ミサイル追跡 システムが生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseAugmentation_Name</Label>
+    <String>ポイントディフェンス強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseAugmentation_ShortDec</Label>
+    <String>改良型の ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseAugmentation_Dec</Label>
+    <String>広域ミサイル・ディスラプターは既存の対抗手段の効果を高め、 艦隊に必要だった ミサイル防御の 層をもう一枚加える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseManipulation_Name</Label>
+    <String>ポイントディフェンス操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseManipulation_ShortDec</Label>
+    <String>高度な ポイントディフェンス支援 システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseManipulation_Dec</Label>
+    <String>艦隊規模の ドローン・システムは、 艦隊全体に 強力なミサイル 防御をもたらす。 さらに、 一種の対抗手段への 対抗手段である ポイントディフェンス・ディスラプターも装備できるようになった。 これで我々の ミサイル攻撃の効果が 高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSystems_Name</Label>
+    <String>装甲システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSystems_ShortDec</Label>
+    <String>改良型の装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSystems_Dec</Label>
+    <String>超高密度素材の 大きな塊は、 洗練されてはいないが、 現代の宇宙兵器から身を 守る有効な手段であり 続けている。 もっとも、 洗練など 過大評価されているものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization1_Name</Label>
+    <String>強化装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization1_ShortDec</Label>
+    <String>装甲の強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization1_Dec</Label>
+    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で 回復力のある装甲パネルが 生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 沈みにくくなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization2_Name</Label>
+    <String>低コスト装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization2_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization2_Dec</Label>
+    <String>装甲製造の最大の課題の 一つは、 希少で重い資源や素材を 運ぶ兵站そのものだった。 サプライチェーンが 整った今、 かなりのコスト削減が 期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization3_Name</Label>
+    <String>装甲の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization3_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization3_Dec</Label>
+    <String>装甲はその性質上、 どうしても 質量のかさむ 防御手段である。 とはいえ、 装甲板の 精度とはめ合わせを 改善する 余地はいくらかあり、 それで重量を少し 削れるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDurantiumCompositeTech_Name</Label>
+    <String>デュランティウム複合材</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDurantiumCompositeTech_ShortDec</Label>
+    <String>高度な装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDurantiumCompositeTech_Dec</Label>
+    <String>ある種の素材は、 特定の配置で重ねると、 圧縮力を受けたときに 隣り合う素材の強度を 相乗的に高める。 我々はこの新しい複合材を デュランティウムと 呼んでいる。 艦船の生存性を飛躍的に 高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus1_Name</Label>
+    <String>装甲積層</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus1_ShortDec</Label>
+    <String>装甲の強度を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus1_Dec</Label>
+    <String>戦闘で損傷した艦船を 入念に調べた結果、 装甲システムにこれまで 知られていなかった弱点が 見つかった。 要するに、 一部の艦が真っ二つに 割れていた理由が 分かったのだ。 すぐに対策を講じる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus2_Name</Label>
+    <String>装甲製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus2_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus2_Dec</Label>
+    <String>クルーに聞かれたら、 装甲が安物なのではなく、 より効率的な製造方法を 見つけたのだと答えよう。 とはいえ、 確かにかなり安い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus3_Name</Label>
+    <String>装甲の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus3_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus3_Dec</Label>
+    <String>デュランティウム複合材の 配置を実験した結果、 特定の層では装甲の効果を 損なわずに、 やや低密度の素材で 済ませられることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKanviumLaminateTech_Name</Label>
+    <String>カンヴィウム・ラミネート</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKanviumLaminateTech_ShortDec</Label>
+    <String>特殊な装甲システムを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKanviumLaminateTech_Dec</Label>
+    <String>カンヴィウム装甲は 新しい積層方式を 採用しており、 被弾すると周囲の素材が 部分的に流動化し、 元に戻れる形で変形する。 衝撃ははるかに広い範囲に 分散され、 その後素材は元の形へ流れ 戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery1_Name</Label>
+    <String>熟練装甲工</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery1_ShortDec</Label>
+    <String>装甲のコストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery1_Dec</Label>
+    <String>現代の装甲システムでは、 装甲の設計が艦の形を 決めるのと同じくらい、 艦の形が装甲の設計を 決める。 艦に適切な装甲を施すには 複雑なトレードオフが 絡むが、 それをうまくこなせば、 はるかに安く艦を守れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery2_Name</Label>
+    <String>高密度装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery2_ShortDec</Label>
+    <String>装甲の質量を下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery2_Dec</Label>
+    <String>重量あたりで見れば、 我々の装甲システムは 考えうる限界まで 効率化された。 搭載質量の99.3%が、 攻撃エネルギーの 吸収または分散に 充てられている。 研究者いわく「本当に、 本当にすごい」とのことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroPointArmorTech_Name</Label>
+    <String>ゼロポイント装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroPointArmorTech_ShortDec</Label>
+    <String>究極の装甲システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は、 その存在を 証明することすら難しい。 わかっているのは、 それがもたらす 効果だけだ。 量子真空の ゼロ点エネルギーを 利用して、 飛来するエネルギーを 跳ね返しているらしい。 ほぼありえないほど 頑丈だということだけは 証明できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSupportSystems_Name</Label>
+    <String>装甲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSupportSystems_ShortDec</Label>
+    <String>装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorSupportSystems_Dec</Label>
+    <String>工場では、 さまざまな フォースフィールド技術を 応用した装甲板の生産が 始まっている。 このフィールドを 艦船モジュールに 組み込めば、 離れた位置から硬化効果を 与え、 艦隊のすべての艦船の 耐久力を 大きく高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorEnhancement_Name</Label>
+    <String>装甲強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorEnhancement_ShortDec</Label>
+    <String>改良型の 装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorEnhancement_Dec</Label>
+    <String>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の物質内での 硬化効果の向きを 変えられる。 その結果、 はるかに強く、 回復力のある素材が 生まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegrityFieldProjection_Name</Label>
+    <String>構造維持フィールド投射</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegrityFieldProjection_ShortDec</Label>
+    <String>高度な装甲支援システムを 建造可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIntegrityFieldProjection_Dec</Label>
+    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい インテグリティ・フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommunicationsTech_Name</Label>
+    <String>統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommunicationsTech_ShortDec</Label>
+    <String>通信技術が 研究できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommunicationsTech_Dec</Label>
+    <String>この銀河にいるのが 我々だけではないという 証拠は、 すでに断片的に 見えている。 それはとてつもない 危険であると同時に、 ひょっとすると 好機でもある。 だが、 あらためて強調しておく。 危険だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTranslatorTech_Name</Label>
+    <String>ユニバーサル翻訳機</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTranslatorTech_ShortDec</Label>
+    <String>異星人との意思疎通が 可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTranslatorTech_Dec</Label>
+    <String>異星の文字や音声の断片を 徹底的に研究した結果、 ユニバーサル翻訳機を 作り出すことができた。 これで、 今後出会うどんな新しい 種族とも 意思疎通ができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization1_Name</Label>
+    <String>外交的推論</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization1_ShortDec</Label>
+    <String>外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization1_Dec</Label>
+    <String>異星人と 交渉する際のさまざまな 話術や外交手法の シミュレーションを 始めた。 その結果、 相手の我々への態度を 改善する方法がいくつも 見つかった。 要するに、 ロールプレイのおかげで 口がうまくなったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization2_Name</Label>
+    <String>有力な声</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization2_ShortDec</Label>
+    <String>影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization2_Dec</Label>
+    <String>我々の文化には、 外交官にも 伝えられないことを 伝える力がある。 他文明が我々の文化に 触れやすくすれば、 交渉の 席につく前から人々の 心をつかめる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization3_Name</Label>
+    <String>効率的な行政官</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization3_ShortDec</Label>
+    <String>文明が抱えられる行政官の 数を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization3_Dec</Label>
+    <String>文明が成長するにつれ、 遠く散らばった宇宙基地を 監督するために、 ますます多くの行政官が 必要になっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarGovernance_Name</Label>
+    <String>星間統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarGovernance_ShortDec</Label>
+    <String>ステラー・エンパイアの 政府形態を 使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarGovernance_Dec</Label>
+    <String>この規模の文明を 統治することは、 数百年前に我々が 自分たちの世界を探検した 経験に通じるものがある。 その歴史をすぐにでも 学び直したほうがいい。 港に宇宙の紅茶を 投げ捨てられる前に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization1_Name</Label>
+    <String>フェデラリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization1_ShortDec</Label>
+    <String>フェデラリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization1_Dec</Label>
+    <String>フェデラリスト党は 比較的弱い中央政府を 支持し、 その責任の多くを下位の 地方行政組織に委ねる。 地方による規制を 重んじるこの傾向は、 経済発展を促すようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization2_Name</Label>
+    <String>ポピュリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization2_ShortDec</Label>
+    <String>ポピュリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization2_Dec</Label>
+    <String>ポピュリスト型の政府は、 経済力を犠牲にしてでも 人々を 満足させるよう 設計されている。 他者を喜ばせることへの 飽くなき関心の 副作用として、 ポピュリスト 政府はたいてい外交が 非常に得意だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization3_Name</Label>
+    <String>ユニバーサリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization3_ShortDec</Label>
+    <String>ユニバーサリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization3_Dec</Label>
+    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticGovernance_Name</Label>
+    <String>銀河統治</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticGovernance_ShortDec</Label>
+    <String>ギャラクティック・リパブリックの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticGovernance_Dec</Label>
+    <String>最も重要な機能は 中央政府に残しつつ、 社会のさまざまな集団に 限定的な自治権を 与えることで、 民衆の満足度が上がり、 それに伴うあらゆる恩恵が 得られると見込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus1_Name</Label>
+    <String>インダストリアリスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus1_ShortDec</Label>
+    <String>インダストリアリスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus1_Dec</Label>
+    <String>インダストリアリスト 政府は、 市民を生産性だけに 基づいて報いることで、 産業能力を 最大化しようとする。 社会は上から下まで、 勤勉を奨励し、 楽しまないように 組織されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus2_Name</Label>
+    <String>マーカンタイル党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus2_ShortDec</Label>
+    <String>マーカンタイル党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus2_Dec</Label>
+    <String>重商主義者は、 慎重な交渉、 容赦なく不公平な関税、 そしてあからさまな 諜報活動を駆使し、 貿易を通じて自らの文明の 繁栄を確保しようとする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus3_Name</Label>
+    <String>テクノロジスト党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus3_ShortDec</Label>
+    <String>テクノロジスト党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus3_Dec</Label>
+    <String>2つの文明が出会うと、 技術的に劣る側が必ず 痛い目を見てきた。 テクノロジストは、 自分たちが決してその 劣った 文明にならないよう、 政府のあらゆる資源を 注ぎ込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarDemocracyTech_Name</Label>
+    <String>星間民主主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarDemocracyTech_ShortDec</Label>
+    <String>インターステラー・デモクラシーの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarDemocracyTech_Dec</Label>
+    <String>人々が自分で統治者を 選べる、 あるいは少なくとも 選んでいると 思える制度には、 支持率と生産性の面で 明らかな利点がある。 ただ、 これほど巨大な 文明にそれを適用するのは 難しいことがわかっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery1_Name</Label>
+    <String>主戦党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery1_ShortDec</Label>
+    <String>主戦党を選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery1_Dec</Label>
+    <String>他のあらゆる文明を 劣ったものと 見なすにせよ、 単に恐ろしいと 見なすにせよ、 主戦党の党員は、 それに 対処するためなら 文明全体を戦時体制に 置くこともいとわない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery2_Name</Label>
+    <String>平和主義党</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery2_ShortDec</Label>
+    <String>平和主義党を 選択可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery2_Dec</Label>
+    <String>平和主義の政府は、 攻撃と軍事化の言葉を 捨て、 文化と社会福祉の振興に 全力を注ぐ。 そのため銀河社会で 好かれ、 その言葉は遠くまで届く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStarFederationTech_Name</Label>
+    <String>スター・フェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStarFederationTech_ShortDec</Label>
+    <String>スター・フェデレーションの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStarFederationTech_Dec</Label>
+    <String>宇宙における統治の 究極形。 理想的な市民生活を 形作るあらゆる自由、 責任、 そしておいしい調味料が、 理想的に調和している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomacyTech_Name</Label>
+    <String>外交</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomacyTech_ShortDec</Label>
+    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomacyTech_Dec</Label>
+    <String>近隣文明との 同盟がもたらす利益の 可能性は、 常に考慮すべきものだ。 それがかなわなくても、 対話にかかる費用は戦争の 費用のほんの一部で済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization1_Name</Label>
+    <String>経済条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization1_ShortDec</Label>
+    <String>経済条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization2_Name</Label>
+    <String>文化条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization2_ShortDec</Label>
+    <String>文化条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization2_Dec</Label>
+    <String>文化的な産物の交流を 増やし、 民間人が境界を 越えやすくすることで、 近隣文明への影響力を 高められると期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization3_Name</Label>
+    <String>研究条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization3_ShortDec</Label>
+    <String>研究条約の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization3_Dec</Label>
+    <String>他文明と 正式な情報共有協定を 結べば、 現代の研究にしばしば 必要となる膨大な データを、 研究者たちがより簡単に 集められるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarAlliances_Name</Label>
+    <String>星間同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarAlliances_ShortDec</Label>
+    <String>改良型の外交施設を 建造可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarAlliances_Dec</Label>
+    <String>友好的な種族を 正式な同盟相手に 変えるのは、 きわめて繊細な過程だ。 交渉がうまくいく 道はひとつしかなく、 失敗する道は千もある。 異星人との握手の 作法だけでも危険に 満ちている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus1_Name</Label>
+    <String>軍事同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus1_ShortDec</Label>
+    <String>軍事同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 敵にとって人類との 戦争はいっそう 手ごわいものになる。 その代償として、 望まない戦争に 引きずり込まれる 危険もある。 味方を持つのは 安上がりだが、 同盟相手は実に 高くつくこともある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus2_Name</Label>
+    <String>技術同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus2_ShortDec</Label>
+    <String>技術同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus2_Dec</Label>
+    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus3_Name</Label>
+    <String>文化同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus3_ShortDec</Label>
+    <String>文化同盟の締結が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus3_Dec</Label>
+    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEminenceTech_Name</Label>
+    <String>エミネンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEminenceTech_ShortDec</Label>
+    <String>高度な外交施設を 建造可能になる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEminenceTech_Dec</Label>
+    <String>外交を真剣に受け止め、 公正な取引を 長く積み重ねてきた 文明は、 交渉の席で 常により大きな発言力を 持つ。 我々の民はいま、 その評判を築きつつあり、 それによって 強くなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMajestyTech_Name</Label>
+    <String>マジェスティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMajestyTech_ShortDec</Label>
+    <String>同化条約の締結を 許可する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMajestyTech_Dec</Label>
+    <String>銀河は我々の言葉をすべて 信じたがっている。 我々の 評判はそれほど輝かしく、 外交官たちは、 我々の文化に加わりたいと 懇願する惑星にしばしば 出会う。 ペンは剣に 勝っただけではない。 剣に恥をかかせたのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsLobbyist_Name</Label>
+    <String>惑星連合のロビイスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsLobbyist_ShortDec</Label>
+    <String>追加の決議を 提案可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsLobbyist_Dec</Label>
+    <String>惑星連合の表舞台の 裏では、 驚くほど多くの裏取引が 行われている。 だが、 物事とはそうして 作られるものだ。 敵より、 そして 同盟相手よりもうまく立ち 回れれば、 我々は優位に立てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsClout_Name</Label>
+    <String>惑星連合での影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsClout_ShortDec</Label>
+    <String>より強力な決議を 提案可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericUnitedPlanetsClout_Dec</Label>
+    <String>同盟相手は、 我々との友好の利点を 以前から確信している。 そしていま、 我々の知恵と指導力の 利点にも気づいた。 惑星連合のあらゆる 案件で、 彼らの揺るぎない支持を 当てにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalInfluence_Name</Label>
+    <String>文化の影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalInfluence_ShortDec</Label>
+    <String>基本的な文化施設を 建造可能になる。 影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalInfluence_Dec</Label>
+    <String>我々の惑星と近隣の惑星に 強い文化的存在感を 持つことは、 長期的に大きな可能性を 秘めている。 新型マスドライバーのような直感的な魅力には欠けるが、 長い目で見れば人類の 未来を守るうえではるかに 効果的かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization1_Name</Label>
+    <String>熱心な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization1_ShortDec</Label>
+    <String>影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization1_Dec</Label>
+    <String>我々の文化が近隣の惑星に 浸透し始めた今、 人気スターたちに 定期的にそこを訪れて 休暇を過ごしてもらい、 我々の生き方を 伝える 大使になってもらえば、 この影響力を 確かなものにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization2_Name</Label>
+    <String>効率的な代表活動</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization2_ShortDec</Label>
+    <String>文化施設のコストを 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization2_Dec</Label>
+    <String>芸術家や デザイナーはもともとお金のことを考えるのが得意ではない。 だが、 何人かを会計士と 一緒にしばらく部屋に 閉じ込めてみたところ、 仕事をもっと 効率よく進める 方法をいくつも 見つけ出してくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization3_Name</Label>
+    <String>自立した代表権</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization3_ShortDec</Label>
+    <String>文化施設の維持費を 削減する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization3_Dec</Label>
+    <String>文化施設の維持には 相当な費用がかかる。 芸術家や監督たちに、 素材や小道具、 オチまで、 できるかぎり使い回すよう 促せば、 こうした事業の運営費を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOutreach_Name</Label>
+    <String>文化交流</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOutreach_ShortDec</Label>
+    <String>改良型の文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOutreach_Dec</Label>
+    <String>我々の文化的な業績を 民間人や近隣の文明に 広めることに重点を置いた 施設を建てれば、 この宙域での 影響力はさらに 高まるだろう。 少なくとも、 芸術界からの賞は 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus1_Name</Label>
+    <String>研究重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus1_ShortDec</Label>
+    <String>研究惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus1_Dec</Label>
+    <String>我々の文化作品で科学者や 研究者を好意的に 描くようにすれば、 研究者のコミュニティで 評価してくれる観客が 見つかるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus2_Name</Label>
+    <String>支持率重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus2_ShortDec</Label>
+    <String>支持率の高い惑星の 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus2_Dec</Label>
+    <String>リーダーに焦点を当てた 文化は、 リーダーがよい 仕事をしているときにはすばらしいものだ。 だがリーダーがよい 仕事をしていないときには、 辛辣な風刺や 手厳しい モノマネであふれかえる。 そこは 気をつけたほうがいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus3_Name</Label>
+    <String>富重視の文化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus3_ShortDec</Label>
+    <String>裕福な惑星の影響力が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus3_Dec</Label>
+    <String>お金を持っている人々に、 それを 恥じさせるのはやめよう。 これ見よがしの消費や富を 称える文化を奨励すれば、 豊かな暮らしを送る人々に 対して大きな影響力を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarEmigration_Name</Label>
+    <String>星間移住</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarEmigration_ShortDec</Label>
+    <String>高度な文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericStellarEmigration_Dec</Label>
+    <String>人類は銀河じゅうで 称賛されており、 それは我々の文明の成功を 映し出している。 移住の手続きをもっと 簡単にできれば、 我々の影響力をさらに 広げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAssimilation_Name</Label>
+    <String>文化的同化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAssimilation_ShortDec</Label>
+    <String>エキゾチックな文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAssimilation_Dec</Label>
+    <String>異文明の 文化はひどく遅れた 考え方をしているので、 新しく来た者たちを 速やかに同化させ、 その文化的な装いを 取り払うことには 大きな価値がある。 そうすれば、 我々の文化の浸透と 受容をさらに進められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalDomination_Name</Label>
+    <String>文化による支配</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalDomination_ShortDec</Label>
+    <String>究極の文化施設を 建設可能にする。 影響力が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalDomination_Dec</Label>
+    <String>銀河に我々以外の 文化など存在しない。 そうでないと言う者は 異端者だ。 あるいは単に 愚かなだけだ。 正気の者はみな、 まもなく我々の有名人や 思想家の前にひれ 伏すだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAffinity_Name</Label>
+    <String>文化の親和性</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAffinity_ShortDec</Label>
+    <String>文明にアセンションの 準備をさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalAffinity_Dec</Label>
+    <String>他の宇宙も人類の英知と 文化の恩恵を 受けるべきだ。 実際、 彼らがまだそれに 気づいていないのはいささか心外である。 我々の思想家たちは、 次の世界、 さらにその先へと我々の 光を届けるための計画を 練り始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalOutreach_Name</Label>
+    <String>技術による働きかけ</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalOutreach_ShortDec</Label>
+    <String>15ターンの間、 コロニーの影響力の 広がりを大きく高める。 (キャップストーン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalOutreach_Dec</Label>
+    <String>研究者たちには、 その巨大な頭脳を、 他種族の科学者や研究者に 働きかける方法の探求に 向けるよう指示した。 我々のやり方こそが 銀河全体の技術の進歩を 確かなものにする最善の 方法だと、 彼らを納得させる方法を 見つけるためだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoCommerce_Name</Label>
+    <String>異星通商</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoCommerce_ShortDec</Label>
+    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoCommerce_Dec</Label>
+    <String>星々にまたがる 経済というのは、 かなり複雑な怪物だ。 もちろん、 すべてを 理解する必要はない。 施設とゆるやかな規制を 用意して、 自由市場が最も 得意なことをできるようにすればいいだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization1_Name</Label>
+    <String>裕福な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization1_ShortDec</Label>
+    <String>財産が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization1_Dec</Label>
+    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization2_Name</Label>
+    <String>協力的な人口</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization2_ShortDec</Label>
+    <String>支持率が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization2_Dec</Label>
+    <String>経済政策を労働者や 民間人全般の支援に 向ければ、 文明を築くための、 はるかに幅広い支持の 基盤を確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization3_Name</Label>
+    <String>指定交易相手</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization3_ShortDec</Label>
+    <String>貿易ルート+1。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization3_Dec</Label>
+    <String>貿易を奨励し 支援することは、 追加の収入をもたらすと 同時に、 近隣の文明との絆を 深めるすばらしい方法だ。 お金を稼いでいるときは 誰もが幸せなのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEconomics_Name</Label>
+    <String>異星経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEconomics_ShortDec</Label>
+    <String>改良型の経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEconomics_Dec</Label>
+    <String>この経済では買い手と 売り手の距離があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 あらゆる複雑な問題に 対処するには、 新たな銀行・経済の 仕組みが 必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarBanking_Name</Label>
+    <String>星間銀行</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarBanking_ShortDec</Label>
+    <String>高度な経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarBanking_Dec</Label>
+    <String>資本を瞬時に 移動できるようになった。 これによってさまざまな 巧妙な裁定取引の機会が 生まれたため、 それを抑え込むには 新たな規制と銀行理論が 必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus1_Name</Label>
+    <String>貿易経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus1_ShortDec</Label>
+    <String>貿易ルート収入が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus1_Dec</Label>
+    <String>対外貿易を 優先する経済は、 広く銀河社会の富を 利用するのに向いている。 あるいは、 単に銀河社会そのものを 利用するのにも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus2_Name</Label>
+    <String>巧みな条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus2_ShortDec</Label>
+    <String>外交による貿易収入が 増加する</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus2_Dec</Label>
+    <String>条約の 文面づくりにはある種の 技術がある。 対等な者どうしの 合意であっても、 一方がもう一方より「より 対等」になれるのだ。 我々がその 「より対等」な 側になろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus3_Name</Label>
+    <String>観光局</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus3_ShortDec</Label>
+    <String>観光収入が増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus3_Dec</Label>
+    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFinancialSectorsTech_Name</Label>
+    <String>金融セクター</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFinancialSectorsTech_ShortDec</Label>
+    <String>エキゾチックな経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFinancialSectorsTech_Dec</Label>
+    <String>金融専用のセクターは、 文明全体での資本の流れを 促し、 必要な場所でより 多くのものが 建てられるようにするはずだ。 言い換えれば財産の 創出であり、 それはさまざまな目的に 活用できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticStockMarket_Name</Label>
+    <String>銀河株式市場</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticStockMarket_ShortDec</Label>
+    <String>究極の経済施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticStockMarket_Dec</Label>
+    <String>この銀河で証券取引所を 設立するのは 驚くほど難しかった。 通信技術と規制能力の 最新の進歩によって、 ようやく 実現できるようになったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicStudy_Name</Label>
+    <String>経済研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicStudy_ShortDec</Label>
+    <String>15ターンの間、 文明の財産を大幅に 高める。 (キャップストーン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicStudy_Dec</Label>
+    <String>相応の報酬を払うことで、 研究者たちにコロニーの 財産を 高めるさまざまな方法に 専念してもらえるようになったようだ。 残念ながら、 これを 長く続けることはできない。 民間部門のほうがはるかに 良い暮らしができると、 皆が気づいてしまうからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTrade_Name</Label>
+    <String>星間貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTrade_ShortDec</Label>
+    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTrade_Dec</Label>
+    <String>近隣の文明と物資を 交換すれば、 理論上は双方が 豊かになる。 それだけでも 追求する価値がある。 それに、 うまく立ち回れば、 相手よりもずっと 多く儲けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization1_Dec</Label>
+    <String>貿易ルートの送り手側と 受け手側の両方を 最適化したことで、 関係者全員にささやかながら利益をもたらすことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization2_Name</Label>
+    <String>貿易拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization2_Dec</Label>
+    <String>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと我々は 考えている。 少し努力した結果、 資源をやりくりして、 もう1本開設できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticTrade_Name</Label>
+    <String>銀河貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticTrade_ShortDec</Label>
+    <String>改良型の貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticTrade_Dec</Label>
+    <String>固定の貿易ハブを設け、 その周りに発展する市場を 奨励すれば、 銀河社会全体の富が我々の 手を通って 流れるようになる。 ほんの少しだけ、 べたつく我々の手を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus1_Name</Label>
+    <String>貿易関税</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus1_Dec</Label>
+    <String>コロニーに貿易関税を 設けたことで、 貿易ルートの利益を大幅に 増やすことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus2_Name</Label>
+    <String>交易ルート重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus2_Dec</Label>
+    <String>貿易ルートが増えれば、 貿易収入も増える。 関税も 「贅沢品」もいらない。 基本に忠実なのが 一番のときもあるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticFacilitation_Name</Label>
+    <String>銀河流通促進</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticFacilitation_ShortDec</Label>
+    <String>高度な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGalacticFacilitation_Dec</Label>
+    <String>貿易港を通過する物資の 量は膨大で、 その流れを円滑に 管理するには新たな施設が 必要になる。 それも安全に、 だ。 大きな積み荷で 港湾作業員がぺしゃんこになる事故が、 これまでにいくつも 起きている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeMasters_Name</Label>
+    <String>貿易の達人</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeMasters_ShortDec</Label>
+    <String>エキゾチックな貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeMasters_Dec</Label>
+    <String>我々の文明は富と貿易の 代名詞であり、 知的生命なら誰もが、 我々の市場こそ商品を 披露できる唯一の場所だと 知っている。 そしてもちろん、 そうした独占の 持ち主には、 ある種の特典が 転がり込んでくる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEntertainment_Name</Label>
+    <String>ゼノ・エンターテインメント</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEntertainment_ShortDec</Label>
+    <String>基本的な娯楽施設を 建設可能にする。 支持率が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericXenoEntertainment_Dec</Label>
+    <String>我々の民の 支持がなければ、 たいしたことは成し 遂げられない。 さまざまな娯楽で 気をそらすのは 皮肉な 策略かもしれないが、 理性的な存在として 扱おうとするよりは 簡単だろう。 実際のところ、 彼らはそうでないことが 多いのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTourism_Name</Label>
+    <String>星間観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTourism_ShortDec</Label>
+    <String>改良型の娯楽施設を 建設可能にする。 観光収入の獲得を 開始する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarTourism_Dec</Label>
+    <String>娯楽で自分たちの市民の 気をそらせるだけでなく、 銀河の 近隣文明から友好的な 訪問者を 呼び込むこともできる。 関係の改善に 役立つだけでなく、 追加の 収入にもつながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationDiversion_Name</Label>
+    <String>人口の気晴らし</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationDiversion_ShortDec</Label>
+    <String>高度な娯楽施設を 建設可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPopulationDiversion_Dec</Label>
+    <String>もっと娯楽を! もっと大きな娯楽を! 人間というのは 時にひどく単純だ。 ある意味では悩ましいが、 おかげでずいぶん 管理しやすくもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus1_Name</Label>
+    <String>満足しやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus1_ShortDec</Label>
+    <String>コロニーの士気を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus1_Dec</Label>
+    <String>人々をより自信に満ちた 幸せな 気分にできることがわかった。 適切なメッセージを 発信すれば、 高価なインフラがなくても 市民を幸せにしておける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus2_Name</Label>
+    <String>気が散りやすい民</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus2_ShortDec</Label>
+    <String>娯楽施設の建設コストを 大幅に下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus2_Dec</Label>
+    <String>我々の民の 気をそらしておく努力が 実を結んだことがわかった。 いまや何を建てても、 民はそれを楽しいものだと 思ってくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus3_Name</Label>
+    <String>喜ばせ上手</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus3_ShortDec</Label>
+    <String>娯楽施設の維持費を 大きく減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus3_Dec</Label>
+    <String>我々の民は 満足しやすくなっただけでなく、 自分たちの気晴らしに 必要な作業の大半を、 無償で 自ら行うようになった。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>GenericIndustrialSpecialization_Name</Label>
+    <String>産業の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization_Dec</Label>
+    <String>コロニーの建物を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialSpecialization_ShortDec</Label>
+    <String>惑星外での 産業がもたらす 課題にようやく向き 合えるようになるまで、 悲惨な事故がほんの数件で 済んだ。 向き合えるようになったいま、 我々の産業能力を改良し、 専門化していく 方法がいくつも 見えてきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization_Name</Label>
+    <String>建設の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization_Dec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericConstructionOptimization_ShortDec</Label>
+    <String>一見小さな改良でも、 大規模なプロジェクトに 適用すれば大きな効果を 生む。 そして我々はいま、 まさに非常に 大規模なプロジェクトに 取り組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus_Name</Label>
+    <String>製造にフォーカス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus_Dec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericManufacturingFocus_ShortDec</Label>
+    <String>どうあがいても、 「製造技術の 漸進的な改良」では大した 見出しにならない。 そこから見込める恩恵を 考えると、 残念なことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery_Name</Label>
+    <String>産業の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery_Dec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIndustrialMastery_ShortDec</Label>
+    <String>思い描けるものなら、 我々は何でも作れる。 実際、 多くの経済学者はいまや、 我々の産業能力を 制限しているのは 我々自身の想像力だと 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization_Name</Label>
+    <String>研究の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization_Dec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericResearchOptimization_ShortDec</Label>
+    <String>研究者は物を発明するのは 得意だが、 驚くほど発明を 「仕事」として進めるのは 苦手だ。 非効率な 研究慣行がいくつも 根付いてしまっており、 ぜひとも 改善しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus_Name</Label>
+    <String>技術への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus_Dec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTechnologicalFocus_ShortDec</Label>
+    <String>新しい分野の研究に 必要な研究設備の中には、 とてつもなく高価で 特殊なものがある。 最も速く 進歩するためには、 研究の取り組みを 専門化する 必要があるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization_Name</Label>
+    <String>惑星の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization_Dec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPlanetarySpecialization_ShortDec</Label>
+    <String>我々はここ数年で コロニー化の技術を 大きく進歩させた。 今後は、 改良したい特定の分野を 検討し 始めることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization_Name</Label>
+    <String>農業の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization_Dec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalOptimization_ShortDec</Label>
+    <String>農業工程を最適化すれば、 我々の文明を非常に 長きにわたって 支える多くの恩恵が 得られる。 まあ、 人々が食料を 必要としなくなるまでの 話だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus_Name</Label>
+    <String>農業への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus_Dec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericFarmingFocus_ShortDec</Label>
+    <String>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery_Name</Label>
+    <String>農業の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery_Dec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAgriculturalMastery_ShortDec</Label>
+    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus_Name</Label>
+    <String>コロニー化への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus_Dec</Label>
+    <String>過酷な惑星の潜在力を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericColonizationFocus_ShortDec</Label>
+    <String>過酷な惑星での生活を 極めれば、 そこに志願した気の 毒な愚か者たちの 暮らしは、 ずっと 耐えやすいものになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection_Name</Label>
+    <String>生物圏の完成</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection_Dec</Label>
+    <String>過酷な惑星の潜在力を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBiospherePerfection_ShortDec</Label>
+    <String>我々の入植者が 理由もなく死ぬことは、 もうない。 最も過酷な惑星でさえ、 いまや我々にとっては 完全に生存可能だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization_Name</Label>
+    <String>星間の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization_Dec</Label>
+    <String>艦船のシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInterstellarSpecialization_ShortDec</Label>
+    <String>艦船を暗闇の中へ 送り出し、 そのほとんどを 帰還させる経験を 多少なりとも積んだいま、 装備と航法技術を 改良する方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization_Name</Label>
+    <String>イオンの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization_Dec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericIonOptimization_ShortDec</Label>
+    <String>新しい イオンドライブ・システムが広く使われるのを見てきたいま、 その効率を 高める方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus_Dec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarpFieldFocus_ShortDec</Label>
+    <String>ワープフィールド技術は 信じられないほど複雑で、 研究者の脳を 少々溶かしてしまったことも一度や二度ではない。 だが扱いに 慣れてきたいま、 その設計を 改良する方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery_Name</Label>
+    <String>ハイパーワープの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery_Dec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHyperwarpMastery_ShortDec</Label>
+    <String>我々の艦船はすでに 銀河最速であり、 エンジニアはどこへ 行っても英雄として 称えられる。 幸いなことに、 彼らはあまり外出を 好まず、 大切なエンジンにさらなる 改良を加える方法を探し 続けるほうを選ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization_Name</Label>
+    <String>センサーの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization_Dec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorOptimization_ShortDec</Label>
+    <String>センサー・システムの 最適化に力を集中すれば、 さまざまな改良や 効率化につながる 可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus_Name</Label>
+    <String>エネルギー場重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus_Dec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEnergyFieldFocus_ShortDec</Label>
+    <String>装備を現場に 送り出したときにはよくあることだが、 実際にセンサーを 使う技術者たちが、 その効率と効果を 高めるさまざまな 方法をすぐに考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery_Name</Label>
+    <String>センサーの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery_Dec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSensorMastery_ShortDec</Label>
+    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus_Name</Label>
+    <String>プリカーサー遺物重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus_Dec</Label>
+    <String>プリカーサーの遺物の 恩恵を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPrecursorRelicFocus_ShortDec</Label>
+    <String>プリカーサーの 遺物をいくつか確保し、 それが我々の研究と文化に 与える影響を 観察してきた。 今後はプリカーサー研究を 調整し、 文明の特定の分野に 恩恵をもたらすよう 試みることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization_Name</Label>
+    <String>生命維持の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization_Dec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportOptimization_ShortDec</Label>
+    <String>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus_Name</Label>
+    <String>支援フィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus_Dec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericSupportFieldFocus_ShortDec</Label>
+    <String>フィールド式の 生命維持装置を 建造する初期の試みは、 多くの後始末と、 多くの改良の余地を 残した。 我々はいまそれを特定し 始めている。 後始末をすること ーーそれは 言うまでもなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery_Name</Label>
+    <String>生命維持の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery_Dec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLifeSupportMastery_ShortDec</Label>
+    <String>我々は 栄養直接注入技術をほぼ 極めた。 これらの システムから絞り出せる 効率は、 残りわずかとなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization_Name</Label>
+    <String>軌道の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization_Dec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalSpecialization_ShortDec</Label>
+    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization_Name</Label>
+    <String>無重力の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization_Dec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericZeroGravityOptimization_ShortDec</Label>
+    <String>真の無重力建造手法を 最近取り入れたことで、 我々は大きな一歩を 踏み出した。 そしていま、 何度かの試運転と、 ほんのちょっとした事故を 一つ経て、 エンジニアはさらなる 改良点を見いだした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus_Name</Label>
+    <String>軌道建造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus_Dec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericOrbitalConstructionFocus_ShortDec</Label>
+    <String>我々は日を追うごとに 大規模建造の腕を 上げており、 エンジニアの 製図台にはより効率的な 設計手法がいくつも現れ 始めている。 昔からそこにある下品な 落書きとともに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery_Name</Label>
+    <String>船体の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery_Dec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHullMastery_ShortDec</Label>
+    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus_Name</Label>
+    <String>空母への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus_Dec</Label>
+    <String>空母を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCarrierFocus_ShortDec</Label>
+    <String>何事も 何度かやってみれば、 自分がいかに 下手かがよくわかる。 何度か笑える失敗を経て、 空母の運用を 改良する方法がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization_Name</Label>
+    <String>兵站の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization_Dec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericLogisticalOptimization_ShortDec</Label>
+    <String>新世代の 宇宙会計士たちが、 まさにいま訓練を 受けている。 彼らは、 普通の人なら退屈すぎて 気づきもしない兵站の 効率を改善できるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecialization_Name</Label>
+    <String>兵器の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecialization_Dec</Label>
+    <String>兵器システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWeaponsSpecialization_ShortDec</Label>
+    <String>研究者たちは、 兵器技術の特定の分野に 力を注ぐことで、 より効率的な兵器 システムをいくつも 実現できると考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization_Name</Label>
+    <String>ビーム兵器の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization_Dec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponOptimization_ShortDec</Label>
+    <String>兵器研究者が発明を 最大限に生かすには、 他の多くの分野の 進歩にもついていかなければならない。 いま、 材料科学の最近の進歩が、 より効率的な新世代の 兵器への扉を 開きつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus_Name</Label>
+    <String>高エネルギー重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus_Dec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericHighEnergyFocus_ShortDec</Label>
+    <String>現場から送られてきた データを慎重に分析した 結果、 次世代の ビーム・システムで 対処できる 非効率がいくつも 明らかになった。 あの変なにおいも、 ようやく 消せるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery_Name</Label>
+    <String>ビーム兵器の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery_Dec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBeamWeaponMastery_ShortDec</Label>
+    <String>我々の ビーム 兵器はいまやばかげたほど 強力で、 愚かにも人類を敵に 回す者にとっては恐怖の 的だ。 それでもなお、 兵器科学者たちはさらに 改良する方法を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization_Name</Label>
+    <String>ミサイルの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization_Dec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericMissileOptimization_ShortDec</Label>
+    <String>標的ドローン数千機と、 不運な小惑星一つを 吹き飛ばした末に、 兵器エンジニアは ミサイル・プラットフォームに施せる改良点をいくつも考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus_Name</Label>
+    <String>弾頭への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus_Dec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericWarheadFocus_ShortDec</Label>
+    <String>我々はこれまで、 ミサイルシステムの 弾頭部品の 研究にはさほど時間を 割いてこなかった。 だが、 この問題に目を向けた今、 少しの努力でいくつもの 効率化が 実現できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery_Name</Label>
+    <String>ペイロード熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery_Dec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPayloadMastery_ShortDec</Label>
+    <String>この宇宙の 物理的な限界により、 この世代の弾頭からこれ 以上の破壊力を 引き出すことはできない。 だが、 より安く、 より軽くすることは 間違いなくできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization_Name</Label>
+    <String>キネティック最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization_Dec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticOptimization_ShortDec</Label>
+    <String>キネティック兵器の エネルギー伝達 システムにささやかな 改良を加えれば、 各ユニットのコスト、 質量、 射程を改善できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus_Name</Label>
+    <String>キネティック加速重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus_Dec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticAccelerationFocus_ShortDec</Label>
+    <String>超伝導技術の近年の 進歩により、 キネティック兵器の 要であるエネルギー伝達 システムが 改良されるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery_Name</Label>
+    <String>キネティック熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery_Dec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericKineticMastery_ShortDec</Label>
+    <String>物体をほかの物体に向けて 全力で投げつけることを 何世代も続けた結果、 我々の 科学者はすっかりその道の 達人になった。 この分野で 絞り出せる効率化は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization_Name</Label>
+    <String>侵攻最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization_Dec</Label>
+    <String>高度な侵攻戦術を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericInvasionOptimization_ShortDec</Label>
+    <String>朗報だ! 敵の地上部隊を 鎮圧するための、 新しい技術をいくつか 開発した。 道徳的には 問題があるかもしれないが、 効果は確かだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus_Name</Label>
+    <String>重力重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus_Dec</Label>
+    <String>高度な侵攻戦術を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericGravitationalFocus_ShortDec</Label>
+    <String>重力場を操る能力は、 地上部隊にいくつもの 独特な戦術の 可能性をもたらす。 かなり頭の固い連中に 強力な兵器を 持たせることになるので、 目を離さないよう肝に 銘じておくべきだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization_Name</Label>
+    <String>防御専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization_Dec</Label>
+    <String>防御システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDefensiveSpecialization_ShortDec</Label>
+    <String>戦闘で失った数隻の艦の 残骸を調べた結果、 我々のエンジニアは 防御技術に 加えられる 改良案をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization_Name</Label>
+    <String>シールド最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization_Dec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldOptimization_ShortDec</Label>
+    <String>実戦での シールドシステムの 性能について 有用なデータが大量に 集まり、 すぐに 着手できる 改良案がいくつか 考案された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus_Name</Label>
+    <String>障壁システム重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus_Dec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericBarrierSystemFocus_ShortDec</Label>
+    <String>バリアフィールド・システムの初期実装を設計面から入念に見直したところ、 さらなる改良の 道筋がいくつも 見つかった。 設計の見直しが 退屈だなどと、 誰が言ったのか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery_Name</Label>
+    <String>シールド熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery_Dec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericShieldMastery_ShortDec</Label>
+    <String>我々のシールド技術は 完成の域に近づいており、 エンジニアは シールドシステムの能力を 理論上の限界まで押し 上げている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization_Name</Label>
+    <String>ポイントディフェンスの 最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPointDefenseOptimization_ShortDec</Label>
+    <String>ポイントディフェンス・システムを最適化すれば、 さまざまな面で性能が 向上するはずだ。 たとえば、 爆発する艦が 減るかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus_Name</Label>
+    <String>対抗手段重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus_Dec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCounterMeasureFocus_ShortDec</Label>
+    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery_Name</Label>
+    <String>ドローンシステムの熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery_Dec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDroneSystemMastery_ShortDec</Label>
+    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization_Name</Label>
+    <String>装甲最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization_Dec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorOptimization_ShortDec</Label>
+    <String>試験場で 数え切れないほどの 装甲板を吹き飛ばした 結果、 装甲システムに 加えられる 改良案がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus_Name</Label>
+    <String>装甲重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus_Dec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorFocus_ShortDec</Label>
+    <String>我々の装甲システムは 格段に複雑になったが、 着弾時のふるまいを 再現するモデルの 研究がようやく 追いついてきた。 この研究は、 より効果的で 効率的な 設計につながるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery_Name</Label>
+    <String>装甲熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery_Dec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericArmorMastery_ShortDec</Label>
+    <String>我々の 硬化技術はほぼ完成に 達し、 銀河は我が艦の分厚さに 震え上がっている。 だが、 完璧であってもまだ改良の 余地はあるようだ。 もう少し努力すれば、 より安価で 効率的な装甲システムが 得られるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization_Name</Label>
+    <String>外交専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization_Dec</Label>
+    <String>外交効果を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticSpecialization_ShortDec</Label>
+    <String>我々が使う言葉は、 我々の考え方にある程度の 影響を与える。 近隣の文明が使う語彙を 研究すれば、 彼らの考え方について 貴重な洞察が 得られるかもしれない。 そして、 彼らを 操る方法さえ 見つかるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization_Name</Label>
+    <String>政治専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization_Dec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalSpecialization_ShortDec</Label>
+    <String>宇宙を航行する文明の 政府を組織するには、 大まかにいくつかの 方法があり、 どれにもはっきりとした 長所と短所がある。 安心してほしい。 ここに正解はない。 何を選んでも、 誰もが間違った 選択だったと言うだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus_Name</Label>
+    <String>政治重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus_Dec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalFocus_ShortDec</Label>
+    <String>我々が国事を運営し、 そしてしばしば誤った 運営をするうちに、 これまで実現性がないと 考えていた 政治理論のいくつかが、 銀河規模で実践すれば 実はきわめて 実用的かもしれないことが 明らかになってきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery_Name</Label>
+    <String>政治熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery_Dec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericPoliticalMastery_ShortDec</Label>
+    <String>銀河文明全体の 方向性をまとめ 上げるのは、 とてつもなく難しい。 だが、 欺瞞と脳内注入技術の 進歩のおかげで、 この一大興行全体を 戦時体制に移すことも、 望むならその 正反対にすることも、 今では可能になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization_Name</Label>
+    <String>外交最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization_Dec</Label>
+    <String>高度な条約を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericDiplomaticOptimization_ShortDec</Label>
+    <String>文明の現状によって、 ある種の条約からはほかの 条約よりも大きな利益が 得られる。 我々はただちに、 外交姿勢をそちらの方向へ 傾けはじめるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus_Name</Label>
+    <String>同盟重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus_Dec</Label>
+    <String>高度な同盟を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericAllianceFocus_ShortDec</Label>
+    <String>同盟にはさまざまな 種類があり、 我々にとってより 有利なものもある。 そうした交渉に入る前に、 我が文明の優先事項と、 新しい同盟相手が実際に 何の役に立つのかを 検討すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization_Name</Label>
+    <String>文化最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization_Dec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalOptimization_ShortDec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus_Name</Label>
+    <String>文化のフォーカス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus_Dec</Label>
+    <String>特定の惑星の影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCulturalFocus_ShortDec</Label>
+    <String>幅広い層に 受け入れられる芸術作品や 文化的な 品はほとんどなく、 ある程度は対象を 絞ることが 必要になることが多い。 文化的な産物の作風と 内容を微調整すれば、 我々にとって特に 価値のある層に 訴えかけられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization_Name</Label>
+    <String>商業専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization_Dec</Label>
+    <String>経済的な利益を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericCommerceSpecialization_ShortDec</Label>
+    <String>大規模な市場を 管理・規制する経験をある 程度積んだ今、 我々は望む経済的な改善を 狙って 実現できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus_Name</Label>
+    <String>経済重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus_Dec</Label>
+    <String>収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericEconomicFocus_ShortDec</Label>
+    <String>銀河規模の経済の 癖をよりよく理解した今、 特定の産業や地域で 非効率の 原因となっているらしい 規制や政策を 削りはじめることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization_Name</Label>
+    <String>取引最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization_Dec</Label>
+    <String>貿易収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeOptimization_ShortDec</Label>
+    <String>取引は科学であると同時に 芸術でもある。 だが、 トレーダーたちにほんの 少しだけ科学を多めに 使わせれば、 特定の取引相手との取引で 利益を 最大化できるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus_Name</Label>
+    <String>貿易重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus_Dec</Label>
+    <String>高度な貿易ルートを アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericTradeFocus_ShortDec</Label>
+    <String>公正な取引相手、 そして市場の 作り手としての評判を 得た今、 特定の経済部門を 後押しするように 取引活動の対象を 絞ることができるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus_Name</Label>
+    <String>支持率重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus_Dec</Label>
+    <String>特定の惑星の支持率を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>GenericApprovalFocus_ShortDec</Label>
+    <String>我々の 文化エンジニアによれば、 文化的な素材をよく 計画して操作すれば、 我々の民がすでに 持っているものにもっと 満足するようになるという。 見逃すにはあまりに 惜しい好機に思える。</String>
+  </StringTable>
+ 
+</StringTableList>

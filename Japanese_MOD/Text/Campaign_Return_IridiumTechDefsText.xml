@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_IridiumTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_IridiumTechTree_Name</Label>
+    <String>帰還 イリジウム・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumTechTree_ShortDec</Label>
+    <String>商業を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumColonizationTech_Name</Label>
+    <String>拡張</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumXenoIndustrializationTech_Name</Label>
+    <String>資本投資</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAdvancedConstruction_Name</Label>
+    <String>産業投資</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInstitutionalResearch_Name</Label>
+    <String>研究開発(R&amp;D)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumResearchCenters_Name</Label>
+    <String>シンクタンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumResearchCoordination_Name</Label>
+    <String>情報共有</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumPlanetaryImprovement_Name</Label>
+    <String>惑星の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumIntensiveFarming_Name</Label>
+    <String>多収穫作物</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEnvironmentalEngineering_Name</Label>
+    <String>不動産管理</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumLifeSupport_Name</Label>
+    <String>航続距離延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumLifeSupportOptimization1_Name</Label>
+    <String>航続距離改善</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumSupportFieldGeneration_Name</Label>
+    <String>市場拡大</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumSupportFieldMastery_Name</Label>
+    <String>長距離輸送船団</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarMining_Name</Label>
+    <String>資源調達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionTech_Name</Label>
+    <String>買収</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionTech_ShortDec</Label>
+    <String>軍の効率を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization1_Name</Label>
+    <String>兵器の品質</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization1_ShortDec</Label>
+    <String>兵器システムの品質を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization2_Name</Label>
+    <String>防衛の品質</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization2_ShortDec</Label>
+    <String>防衛システムの品質を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization3_Name</Label>
+    <String>艦船の品質</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAcquisitionSpecialization3_ShortDec</Label>
+    <String>艦船のHPを高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEconomicsTech_Name</Label>
+    <String>経済学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomacyTech_Name</Label>
+    <String>契約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization1_Name</Label>
+    <String>経済契約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization2_Name</Label>
+    <String>文化契約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumDiplomaticOptimization3_Name</Label>
+    <String>研究契約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarAlliances_Name</Label>
+    <String>星間パートナーシップ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus1_Name</Label>
+    <String>軍事パートナーシップ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus2_Name</Label>
+    <String>技術パートナーシップ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumAllianceFocus3_Name</Label>
+    <String>文化パートナーシップ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumEminenceTech_Name</Label>
+    <String>名声</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMajestyTech_Name</Label>
+    <String>優位</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingTech_Name</Label>
+    <String>マーケティング</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingTech_ShortDec</Label>
+    <String>イリジウム・ストアの 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization1_Name</Label>
+    <String>ブランド認知</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization1_ShortDec</Label>
+    <String>ストアの影響力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization2_Name</Label>
+    <String>ブランド品質</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingSpecialization2_ShortDec</Label>
+    <String>ストアの利益を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumXenoCommerce_Name</Label>
+    <String>顧客関係</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumCommerceSpecialization2_Name</Label>
+    <String>顧客支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumCommerceSpecialization3_Name</Label>
+    <String>顧客充足</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarCommerce_Name</Label>
+    <String>星間商業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarCommerce_ShortDec</Label>
+    <String>イリジウム・センター 施設の建設が可能になる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarBanking_Name</Label>
+    <String>星間金融</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumInterstellarBanking_ShortDec</Label>
+    <String>投資センターの建設が 可能になる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingMasters_Name</Label>
+    <String>マーケティング・マスター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_IridiumMarketingMasters_ShortDec</Label>
+    <String>イリジウム・ワールド 施設の建設が可能になる</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

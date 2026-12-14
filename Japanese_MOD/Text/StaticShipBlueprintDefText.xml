@@ -1,0 +1,1810 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+
+
+  <StringTable>
+    <Label>Unit Transport</Label>
+    <String>ユニット輸送船</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Mission Ship</Label>
+    <String>ミッション艦船</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Commander</Label>
+    <String>コマンダー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Admiral</Label>
+    <String>アドミラル</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Navigator</Label>
+    <String>ナビゲーター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Martyr</Label>
+    <String>マーター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Intimidator</Label>
+    <String>インティミデーター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Sovereign</Label>
+    <String>ソヴリン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Exterminator</Label>
+    <String>エクスターミネーター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Campaign Spore Transport (Drengin)</Label>
+    <String>キャンペーン 用胞子輸送船(ドレンジン)</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>DrenginSporeTransport_Class_Name</Label>
+    <String>胞子船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrenginSporeTransport_Dec</Label>
+    <String>胞子ウイルスを 散布するモジュールを 搭載した特殊輸送船。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Hyperspace Destabilizer</Label>
+    <String>ハイパースペース撹乱装置</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>The Suspicious Falcon</Label>
+    <String>サスピシャス・ファルコン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Disease Resistant Slyne Transport</Label>
+    <String>耐病性スライン輸送船</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeSlyneTransport_Class_Name</Label>
+    <String>耐病性スライン輸送船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeSlyneTransport_Dec</Label>
+    <String>胞子ウイルスに免疫を 持つスラインの部隊を 乗せた特殊輸送船。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CrusadeThalanCorvette_Class_Name</Label>
+    <String>セイラン・コルベット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeThalanCorvette_Dec</Label>
+    <String>ドレンジンの 胞子コロニーの封鎖を 支援するためにセイランが 提供したコルベット。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Crusade Corvette (Thalan)</Label>
+    <String>十字軍 コルベット(セイラン)</String>
+  </StringTable>
+  
+
+  
+  <StringTable>
+    <Label>Yor Singularity Ship</Label>
+    <String>ヨル・シンギュラリティ艦</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeYorSingularityShip_Class_Name</Label>
+    <String>ヨル・シンギュラリティ艦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeYorSingularityShip_Dec</Label>
+    <String>ヨルが シンギュラリティへの 移行を完了させようと 計画している巨大艦。</String>
+  </StringTable>
+  
+  
+  <StringTable>
+    <Label>Starting Survey (All Races)</Label>
+    <String>初期調査船(全種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Colony  (All Races)</Label>
+    <String>初期コロニー船(全種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Scout (All Races)</Label>
+    <String>初期偵察艦(全種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Survey (Aquatic Races)</Label>
+    <String>初期調査船(水棲種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Colony  (Aquatic Races)</Label>
+    <String>初期コロニー 船(水棲種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Starting Scout (Aquatic Races)</Label>
+    <String>初期偵察艦(水棲種族)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Survey (Terran)</Label>
+    <String>チュートリアル 用調査船(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Colony (Terran)</Label>
+    <String>チュートリアル用コロニー 船(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Cargo (Iconian)</Label>
+    <String>チュートリアル 用貨物船(アイコニアン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Scout (Terran)</Label>
+    <String>チュートリアル 用偵察艦(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Cutter (Terran)</Label>
+    <String>チュートリアル用 カッター(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Bomber (Terran)</Label>
+    <String>チュートリアル用 ボンバー(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Gaurdian (Terran)</Label>
+    <String>チュートリアル用 ガーディアン(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Sniper (Terran)</Label>
+    <String>チュートリアル用 スナイパー(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Frigate (Terran)</Label>
+    <String>チュートリアル用 フリゲート(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Overloard (Terran, Iconian)</Label>
+    <String>チュートリアル用 オーバーロード(テラン、 アイコニアン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Starter Sniper (Pirate)</Label>
+    <String>チュートリアル用初期 スナイパー(海賊)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial Starter Bomber (Pirate)</Label>
+    <String>チュートリアル用初期 ボンバー(海賊)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Crusader (Terran)</Label>
+    <String>キャンペーン用 クルセイダー(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Overlord (Terran)</Label>
+    <String>キャンペーン用 オーバーロード(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Overlord 2 (Terran)</Label>
+    <String>キャンペーン用 オーバーロード2(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Paladin (Terran)</Label>
+    <String>キャンペーン用 パラディン(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Paladin 2 (Terran)</Label>
+    <String>キャンペーン用 パラディン2(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fury (Terran)</Label>
+    <String>キャンペーン用 フューリー(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fury 2 (Terran)</Label>
+    <String>キャンペーン用 フューリー2(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Interceptor (Terran)</Label>
+    <String>キャンペーン用 インターセプター(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian (Terran)</Label>
+    <String>キャンペーン用 ガーディアン(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Transport (Terran)</Label>
+    <String>キャンペーン 用輸送船(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignConstructor  (Terran)</Label>
+    <String>キャンペーン 用建設船(テラン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Dreadnought  (Drengin)</Label>
+    <String>キャンペーン用 ドレッドノート(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Battleship (Drengin)</Label>
+    <String>キャンペーン 用戦艦(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Battleship (Drengin)</Label>
+    <String>キャンペーン 用防衛型戦艦(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign  Frigate (Drengin)</Label>
+    <String>キャンペーン用 フリゲート(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Frigate (Drengin)</Label>
+    <String>キャンペーン用防衛型 フリゲート(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Gunboat (Drengin)</Label>
+    <String>キャンペーン用 ガンボート(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Gunboat (Drengin)</Label>
+    <String>キャンペーン用防衛型 ガンボート(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Interceptor (Drengin)</Label>
+    <String>キャンペーン用 インターセプター(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian (Drengin)</Label>
+    <String>キャンペーン用 ガーディアン(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Guardian (Drengin)</Label>
+    <String>キャンペーン用防衛型 ガーディアン(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Constructor (Drengin)</Label>
+    <String>キャンペーン 用建設船(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Carrier (Drengin)</Label>
+    <String>キャンペーン 用空母(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Drone Carrier (Drengin)</Label>
+    <String>キャンペーン用ドローン 空母(ドレンジン)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Sniper</Label>
+    <String>キャンペーン用スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Sniper</Label>
+    <String>キャンペーン用防衛型 スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Cutter</Label>
+    <String>キャンペーン用カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Cutter</Label>
+    <String>キャンペーン用防衛型 カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Corvette</Label>
+    <String>キャンペーン用コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Corvette</Label>
+    <String>キャンペーン用防衛型 コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Cruiser</Label>
+    <String>キャンペーン用巡洋艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Cruiser</Label>
+    <String>キャンペーン 用防衛型巡洋艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Avatar</Label>
+    <String>キャンペーン用アバター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Avatar</Label>
+    <String>キャンペーン用防衛型 アバター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Constructor </Label>
+    <String>キャンペーン用建設船</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Bomber </Label>
+    <String>キャンペーン用ボンバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Bomber </Label>
+    <String>キャンペーン用防衛型 ボンバー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Denender </Label>
+    <String>キャンペーン用 ディフェンダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Denender </Label>
+    <String>キャンペーン用防衛型 ディフェンダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Ranger </Label>
+    <String>キャンペーン用レンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Ranger </Label>
+    <String>キャンペーン用防衛型 レンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Destroyer</Label>
+    <String>キャンペーン用駆逐艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Destroyer</Label>
+    <String>キャンペーン 用防衛型駆逐艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Fortress</Label>
+    <String>キャンペーン用 フォートレス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Fortress</Label>
+    <String>キャンペーン用防衛型 フォートレス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Guardian</Label>
+    <String>キャンペーン用 ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Guardian</Label>
+    <String>キャンペーン用防衛型 ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Gunboat</Label>
+    <String>キャンペーン用ガンボート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Gunboat</Label>
+    <String>キャンペーン用防衛型 ガンボート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Frigate</Label>
+    <String>キャンペーン用フリゲート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Defense Frigate</Label>
+    <String>キャンペーン用防衛型 フリゲート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Campaign Battleship</Label>
+    <String>キャンペーン用戦艦</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Defense Battleship</Label>
+    <String>キャンペーン用防衛型戦艦</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Dreadnought</Label>
+    <String>キャンペーン用 ドレッドノート</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Campaign Defense Dreadnought</Label>
+    <String>キャンペーン用防衛型 ドレッドノート</String>
+  </StringTable>
+    
+  <StringTable>
+    <Label>Campaign Sniper (Thalan)</Label>
+    <String>キャンペーン用 スナイパー(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Sniper (Thalan)</Label>
+    <String>キャンペーン用防衛型 スナイパー(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cutter (Thalan)</Label>
+    <String>キャンペーン用 カッター(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Cutter (Thalan)</Label>
+    <String>キャンペーン用防衛型 カッター(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Corvette (Thalan)</Label>
+    <String>キャンペーン用 コルベット(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Corvette (Thalan)</Label>
+    <String>キャンペーン用防衛型 コルベット(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cruiser (Thalan)</Label>
+    <String>キャンペーン 用巡洋艦(セイラン)</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>Campaign Defense Cruiser (Thalan)</Label>
+    <String>キャンペーン 用防衛型巡洋艦(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Avatar (Thalan)</Label>
+    <String>キャンペーン用 アバター(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Avatar (Thalan)</Label>
+    <String>キャンペーン用防衛型 アバター(セイラン)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Constructor (Thalan)</Label>
+    <String>キャンペーン 用建設船(セイラン)</String>
+  </StringTable>     
+
+  <StringTable>
+    <Label>Campaign Sniper (Yor)</Label>
+    <String>キャンペーン用 スナイパー(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Sniper (Yor)</Label>
+    <String>キャンペーン用防衛型 スナイパー(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cutter (Yor)</Label>
+    <String>キャンペーン用 カッター(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Cutter (Yor)</Label>
+    <String>キャンペーン用防衛型 カッター(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Corvette (Yor)</Label>
+    <String>キャンペーン用 コルベット(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Corvette (Yor)</Label>
+    <String>キャンペーン用防衛型 コルベット(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Cruiser (Yor)</Label>
+    <String>キャンペーン 用巡洋艦(ヨル)</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>Campaign Defense Cruiser (Yor)</Label>
+    <String>キャンペーン 用防衛型巡洋艦(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Avatar (Yor)</Label>
+    <String>キャンペーン用 アバター(ヨル)</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>Campaign Defense Avatar (Yor)</Label>
+    <String>キャンペーン用防衛型 アバター(ヨル)</String>
+  </StringTable>
+
+
+  <StringTable>
+    <Label>Peacekeeper Tiny</Label>
+    <String>ピースキーパー超小型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Small</Label>
+    <String>ピースキーパー小型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Medium</Label>
+    <String>ピースキーパー中型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Large</Label>
+    <String>ピースキーパー大型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Peacekeeper Huge</Label>
+    <String>ピースキーパー超大型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Juvenile SpaceMonster</Label>
+    <String>少年宇宙怪獣</String>
+  </StringTable>
+  <StringTable>
+    <Label>DreadLord Tiny</Label>
+    <String>ドレッドロード超小型</String>
+  </StringTable>
+  <StringTable>
+    <Label>DreadLord Small</Label>
+    <String>ドレッドロード小型</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Small (Wardens)</Label>
+    <String>ウォーデン 小型(ウォーデンズ)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Medium (Wardens)</Label>
+    <String>ウォーデン 中型(ウォーデンズ)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Warden Large (Wardens)</Label>
+    <String>ウォーデン 大型(ウォーデンズ)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Snathi Terran Overlord (Snathi)</Label>
+    <String>スナティテランオーバーロード(スナティ)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Sniper</Label>
+    <String>ゼンダーキャンペーン用 スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Cutter</Label>
+    <String>ゼンダーキャンペーン用 カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Corvette</Label>
+    <String>ゼンダーキャンペーン用 コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Guardian</Label>
+    <String>ゼンダーキャンペーン用 ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Guardian</Label>
+    <String>ゼンダーキャンペーン 用防衛型ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Gunboat</Label>
+    <String>ゼンダーキャンペーン用 ガンボート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Gunboat</Label>
+    <String>ゼンダーキャンペーン 用防衛型ガンボート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Frigate</Label>
+    <String>ゼンダーキャンペーン用 フリゲート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Defense Frigate</Label>
+    <String>ゼンダーキャンペーン 用防衛型フリゲート</String>
+  </StringTable>
+  <StringTable>
+    <Label>Xendar Campaign Transport</Label>
+    <String>ゼンダーキャンペーン 用輸送船</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Sniper</Label>
+    <String>AFキャンペーン用 スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Sniper</Label>
+    <String>AF2キャンペーン用 スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Sniper</Label>
+    <String>AF-Dキャンペーン用 スナイパー</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Cutter</Label>
+    <String>AFキャンペーン用 カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Cutter</Label>
+    <String>AF-Dキャンペーン用 カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Cutter</Label>
+    <String>AF2キャンペーン用 カッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Corvette</Label>
+    <String>AFキャンペーン用 コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF2 Campaign Corvette</Label>
+    <String>AF2キャンペーン用 コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Corvette</Label>
+    <String>AF-Dキャンペーン用 コルベット</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Cruiser</Label>
+    <String>AFキャンペーン用巡洋艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Cruiser</Label>
+    <String>AF-Dキャンペーン 用巡洋艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF Campaign Avatar</Label>
+    <String>AFキャンペーン用 アバター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AF-D Campaign Avatar</Label>
+    <String>AF-Dキャンペーン用 アバター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>The Prospector</Label>
+	<String>プロスペクター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Facade</Label>
+	<String>ファサード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Path of Rhuin</Label>
+	<String>パス・オブ・ルーイン</String>
+    </StringTable>
+ 
+  <StringTable>
+    <Label>The Ysengard</Label>
+	<String>イゼンガルド</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Sable</Label>
+	<String>セーブル</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The H12-Super</Label>
+	<String>H12スーパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Scoper</Label>
+	<String>スコーパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Xorbert</Label>
+	<String>ゾーバート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fencer</Label>
+	<String>フェンサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Whisper</Label>
+	<String>ウィスパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Pollen</Label>
+	<String>ポルン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Perseverance</Label>
+	<String>パースヴィランス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Anvil</Label>
+	<String>アンヴィル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Legend</Label>
+	<String>レジェンド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RG-278</Label>
+	<String>RG-278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Txlrp</Label>
+	<String>トゥクスルプ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Starlab</Label>
+	<String>スターラボ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bacchanal</Label>
+	<String>バッカナル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Friendly Mike's Traveling Emporium</Label>
+	<String>フレンドリーマイクの 移動百貨店</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Raptor</Label>
+	<String>ラプター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Nail</Label>
+	<String>ザ・ネイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sabre</Label>
+	<String>セイバー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bludgeon</Label>
+	<String>ブラッジョン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Scion</Label>
+	<String>サイオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fist of the Setting Suns</Label>
+	<String>沈みゆく太陽の拳</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Elembrial</Label>
+	<String>エレンブリアル</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Zindellit</Label>
+	<String>ジンデリット</String>
+  </StringTable>
+	
+  <StringTable>
+    <Label>The Tecton</Label>
+	<String>テクトン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Orgot</Label>
+	<String>オーゴット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Crux</Label>
+	<String>クラックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Trireme</Label>
+	<String>トライリム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Coronado</Label>
+	<String>コロナド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Tone Of Respect</Label>
+	<String>トーン・オブ・リスペクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sussinkt</Label>
+	<String>ズシンクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Elsa</Label>
+	<String>エルサ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Phonz</Label>
+	<String>フォンズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Auspicious Start</Label>
+	<String>オスピシャス・スタート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Praxis</Label>
+	<String>プラクシス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Retribution</Label>
+	<String>リトリビューション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gaze</Label>
+	<String>ザ・ゲイズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hivebase One</Label> 
+	<String>ハイヴベース・ワン</String> 
+  </StringTable>
+ 
+  <StringTable> 
+    <Label>The Pursuit</Label>
+	<String>パースーツ</String>
+  </StringTable>
+ 
+  <StringTable> 
+    <Label>The Viper</Label>
+	<String>ヴァイパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Bitte</Label>
+	<String>ビット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Safety In Numbers</Label>  
+	<String>セーフティ・イン・ナンバーズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Heptium</Label>
+	<String>ヘプティウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gestalt</Label>
+	<String>ゲシュタルト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Erragis</Label>
+	<String>エラギス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Miccim</Label>
+	<String>ミッチム</String>
+  </StringTable>
+ 
+  <StringTable>  
+    <Label>The Scow</Label>
+	<String>スコウ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Gesture</Label>
+	<String>ジェスチャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Final Breath</Label>
+	<String>ファイナル・ブレス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Swayer-11</Label>
+	<String>スウェイアー11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Apex</Label>
+	<String>エイペックス</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>The Sidrat</Label>  
+	<String>シドラット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Compact</Label>
+	<String>コンパクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Straisor</Label>  
+	<String>ストレイサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Lutitia</Label>
+	<String>ルティティア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Linked Aerie</Label>  
+	<String>リンクド・エリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Excruciator</Label>
+	<String>エクスクルーシエーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Fissure</Label>
+	<String>フィッシャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Sickle</Label>
+	<String>シックル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Collective</Label>
+	<String>コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Helmder</Label>
+	<String>ヘルムダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Shaout</Label>
+	<String>シャウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Hermitage</Label>
+	<String>エルミタージュ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Willow</Label>
+	<String>ウィロー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Cixma</Label>  
+	<String>シクスマ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Caravan</Label>
+	<String>キャラバン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Derr</Label>  
+	<String>デール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Wraith</Label>
+	<String>レイス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>The Pewpewpewpew</Label>
+	<String>ピューピューピューピュー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TerranStartingConstructor_Class_Name</Label>
+	<String>建設船</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranCrusader_Class_Name</Label>
+	<String>クルセイダー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranOverlord_Class_Name</Label>
+	<String>オーバーロード</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranPaladin_Class_Name</Label>
+	<String>パラディン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignTerranFury_Class_Name</Label>
+	<String>フューリー</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignTerranInterceptor_Class_Name</Label>
+	<String>迎撃</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignTerranGuardian_Class_Name</Label>
+	<String>守護</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranTransport_Class_Name</Label>
+	<String>輸送艦</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranCruiser_Class_Name</Label>
+	<String>巡洋艦</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranRanger_Class_Name</Label>
+	<String>レンジャー</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignTerranCutter_Class_Name</Label>
+	<String>カッター</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDrenginDreadnought_Class_Name</Label>
+	<String>ドレッドノート</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseDrenginDreadnought_Class_Name</Label>
+	<String>防衛型ドレッドノート</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDrenginBattleship_Class_Name</Label>
+	<String>戦艦</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginBattleship_Class_Name</Label>
+	<String>防衛型戦艦</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginFrigate_Class_Name</Label>
+	<String>フリゲート</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginFrigate_Class_Name</Label>
+	<String>防衛型フリゲート</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginGunboat_Class_Name</Label>
+	<String>砲艦</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginGunboat_Class_Name</Label>
+	<String>防衛型ガンボート</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginBomber_Class_Name</Label>
+	<String>爆撃機</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrengin_Class_Name</Label>
+	<String>守護</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDefenseDrenginGuardian_Class_Name</Label>
+	<String>防衛型ガーディアン</String>
+  </StringTable>  
+  
+  <StringTable>
+    <Label>CampaignDrenginConstructor_Class_Name</Label>
+	<String>建設船</String>
+  </StringTable>  
+  
+  <!--<StringTable>
+    <Label>CampaignThalanSniper_Name</Label>
+    <String>T.C.S. フレイム</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanSniper_Dec</Label>
+    <String>短距離で、 ビーム戦闘向けの装備を 備える。 小さいながらも 危険な切り裂き屋。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanSniper_Name</Label>
+    <String>T.C.S. フレイム D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanSniper_Dec</Label>
+    <String>短距離で、 ビーム戦闘向けの装備を 備える。 小さいながらも 危険な切り裂き屋。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCutter_Name</Label>
+    <String>T.C.S. プロスペクト</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 備えた中距離艦。 その名に 恥じない働きをする。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanCutter_Name</Label>
+    <String>T.C.S. プロスペクト D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 備えた中距離艦。 その名に 恥じない働きをする。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCorvette_Name</Label>
+    <String>T.C.S. トラスト</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignDefenseThalanCorvette_Name</Label>
+    <String>T.C.S. トラスト D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>CampaignThalanCruiser_Name</Label>
+    <String>T.C.S. レベレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Name</Label>
+    <String>T.C.S. レベレーション D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignThalanAvatar_Name</Label>
+    <String>T.C.S. カラミティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Name</Label>
+    <String>T.C.S. カラミティ D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignThalanConstructor_Name</Label>
+    <String>T.C.S. フォーミュレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignThalanConstructor_Dec</Label>
+    <String>宇宙基地を建造できる、 大型だが脆い艦船。</String>
+  </StringTable>-->
+  
+  
+  <StringTable>
+    <Label>CampaignThalanSniper_Class_Name</Label>
+	<String>スナイパー</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseThalanSniper_Class_Name</Label>
+	<String>防衛型スナイパー</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCutter_Class_Name</Label>
+	<String>カッター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCutter_Class_Name</Label>
+	<String>防衛型カッター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCorvette_Class_Name</Label>
+	<String>コルベット</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCorvette_Class_Name</Label>
+	<String>防衛型コルベット</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanCruiser_Class_Name</Label>
+	<String>巡洋艦</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanCruiser_Class_Name</Label>
+	<String>防衛型巡洋艦</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanAvatar_Class_Name</Label>
+	<String>アバター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseThalanAvatar_Class_Name</Label>
+	<String>防衛型アバター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignThalanConstructor_Class_Name</Label>
+	<String>建設船</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorSniper_Class_Name</Label>
+	<String>スナイパー</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Class_Name</Label>
+	<String>防衛型スナイパー</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCutter_Class_Name</Label>
+	<String>カッター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Class_Name</Label>
+	<String>防衛型カッター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCorvette_Class_Name</Label>
+	<String>コルベット</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Class_Name</Label>
+	<String>防衛型コルベット</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorCruiser_Class_Name</Label>
+	<String>巡洋艦</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Class_Name</Label>
+	<String>防衛型巡洋艦</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorAvatar_Class_Name</Label>
+	<String>アバター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Class_Name</Label>
+	<String>防衛型アバター</String>
+  </StringTable>    
+  
+  <StringTable>
+    <Label>CampaignYorConstructor_Class_Name</Label>
+	<String>建設船</String>
+  </StringTable>    
+
+  <!--<StringTable>
+    <Label>CampaignYorConstructor_Class_Name</Label>
+	<String>建設船</String>
+  </StringTable>-->
+  
+  <!--<StringTable>
+    <Label>CampaignYorSniper_Name</Label>
+    <String>Y.S.S. APU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorSniper_Dec</Label>
+    <String>短距離で、 ビーム戦闘向けの装備を 備える。 小さいながらも 危険な切り裂き屋。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Name</Label>
+    <String>Y.S.S. APU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorSniper_Dec</Label>
+    <String>短距離で、 ビーム戦闘向けの装備を 備える。 小さいながらも 危険な切り裂き屋。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCutter_Name</Label>
+    <String>Y.S.S. BPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 備えた中距離艦。 その名に 恥じない働きをする。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Name</Label>
+    <String>Y.S.S. BPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCutter_Dec</Label>
+    <String>ビーム兵器とシールドを 備えた中距離艦。 その名に 恥じない働きをする。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCorvette_Name</Label>
+    <String>Y.S.S. CPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Name</Label>
+    <String>Y.S.S. CPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorCruiser_Name</Label>
+    <String>Y.S.S. DPU-BM</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Name</Label>
+    <String>Y.S.S. DPU-BM D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignYorAvatar_Name</Label>
+    <String>Y.S.S. プロセッサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignYorAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Name</Label>
+    <String>Y.S.S. プロセッサー D</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignDefenseYorAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>Tier1MercenaryShip01_Class_Name</Label>
+    <String>プロスペクター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip02_Class_Name</Label>
+    <String>ファサード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip03_Class_Name</Label>
+    <String>パス・オブ・ルーイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip04_Class_Name</Label>
+    <String>イゼンガルド</String>
+  </StringTable>
+
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip05_Class_Name</Label>
+    <String>セーブル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip06_Class_Name</Label>
+    <String>H12スーパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip07_Class_Name</Label>
+    <String>スコーパー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip08_Class_Name</Label>
+    <String>ゾーバート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip09_Class_Name</Label>
+    <String>フェンサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip10_Class_Name</Label>
+    <String>ウィスパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip11_Class_Name</Label>
+    <String>ポルン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip12_Class_Name</Label>
+    <String>パースヴィランス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip13_Class_Name</Label>
+    <String>アンヴィル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip14_Class_Name</Label>
+    <String>レジェンド</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip15_Class_Name</Label>
+    <String>RG-278</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip16_Class_Name</Label>
+    <String>トゥクスルプ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip17_Class_Name</Label>
+    <String>スターラボ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip18_Class_Name</Label>
+    <String>バッカナル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip19_Class_Name</Label>
+    <String>フレンドリーマイクの 移動百貨店</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip20_Class_Name</Label>
+    <String>ラプター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip21_Class_Name</Label>
+    <String>ザ・ネイル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip22_Class_Name</Label>
+    <String>セイバー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip23_Class_Name</Label>
+    <String>ブラッジョン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip24_Class_Name</Label>
+    <String>サイオン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier1MercenaryShip25_Class_Name</Label>
+    <String>フィスト・オブ・ザ・サン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryShip26_Class_Name</Label>
+    <String>エレンブリアル</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip01_Class_Name</Label>
+    <String>ジンデリット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip02_Class_Name</Label>
+    <String>テクトン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip03_Class_Name</Label>
+    <String>オーゴット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip04_Class_Name</Label>
+    <String>クラックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip05_Class_Name</Label>
+    <String>トライリム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip06_Class_Name</Label>
+    <String>コロナド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip07_Class_Name</Label>
+    <String>トーン・オブ・リスペクト</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip08_Class_Name</Label>
+    <String>ズシンクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip09_Class_Name</Label>
+    <String>エルサ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip10_Class_Name</Label>
+    <String>フォンズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip11_Class_Name</Label>
+    <String>オスピシャス・スタート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip12_Class_Name</Label>
+    <String>プラクシス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip13_Class_Name</Label>
+    <String>リトリビューション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip14_Class_Name</Label>
+    <String>ザ・ゲイズ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier2MercenaryShip15_Class_Name</Label>
+    <String>ハイヴベース・ワン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip16_Class_Name</Label>
+    <String>パースーツ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip17_Class_Name</Label>
+    <String>ヴァイパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip18_Class_Name</Label>
+    <String>ビット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip19_Class_Name</Label>
+    <String>セーフティ・イン・ナンバーズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip20_Class_Name</Label>
+    <String>ヘプティウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip21_Class_Name</Label>
+    <String>ゲシュタルト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip22_Class_Name</Label>
+    <String>エラギス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip23_Class_Name</Label>
+    <String>ミッチム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryShip24_Class_Name</Label>
+    <String>スコウ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip01_Class_Name</Label>
+    <String>ジェスチャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip02_Class_Name</Label>
+    <String>ファイナル・ブレス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip03_Class_Name</Label>
+    <String>スウェイアー11</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip04_Class_Name</Label>
+    <String>エイペックス</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip05_Class_Name</Label>
+    <String>シドラット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip06_Class_Name</Label>
+    <String>コンパクト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip07_Class_Name</Label>
+    <String>ストレイサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip08_Class_Name</Label>
+    <String>ルティティア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip09_Class_Name</Label>
+    <String>リンクド・エリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip10_Class_Name</Label>
+    <String>エクスクルーシエーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip11_Class_Name</Label>
+    <String>フィッシャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip12_Class_Name</Label>
+    <String>シックル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip13_Class_Name</Label>
+    <String>コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip14_Class_Name</Label>
+    <String>ヘルムダー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip15_Class_Name</Label>
+    <String>シャウト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip16_Class_Name</Label>
+    <String>エルミタージュ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip17_Class_Name</Label>
+    <String>ウィロー</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip18_Class_Name</Label>
+    <String>シクスマ</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Tier3MercenaryShip19_Class_Name</Label>
+    <String>キャラバン</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Tier3MercenaryShip20_Class_Name</Label>
+    <String>デール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip21_Class_Name</Label>
+    <String>レイス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryShip22_Class_Name</Label>
+    <String>ピューピューピューピュー</String>
+  </StringTable>
+  
+  
+</StringTableList>

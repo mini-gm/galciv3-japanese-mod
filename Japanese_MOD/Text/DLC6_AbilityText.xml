@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AbilityText.xml -->
+ 
+<!-- Abilities Traits -->
+ 
+  <StringTable>
+    <Label>ExperiencedAbility_Name</Label>
+    <String>経験豊富</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ExperiencedAbility_ShortName</Label>
+    <String>経験豊富</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ExperiencedAbility_Desc</Label>
+    <String>[COLOR=UIDefaultHot]全艦船が戦闘で 得る経験値が 25%増える。 [/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

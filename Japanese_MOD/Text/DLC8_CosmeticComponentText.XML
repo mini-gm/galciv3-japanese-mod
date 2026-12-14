@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CosmeticComponentText.XML -->
+
+  <StringTable>
+    <Label>UnitedEarthModel_050_Name</Label>
+    <String>クラシック・モデル 001</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_050_Dec</Label>
+    <String>クラシック・モデル 001</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_051_Name</Label>
+    <String>クラシック・モデル 002</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_051_Dec</Label>
+    <String>クラシック・モデル 002</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_052_Name</Label>
+    <String>クラシック・モデル 003</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_052_Dec</Label>
+    <String>クラシック・モデル 003</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_053_Name</Label>
+    <String>クラシック・モデル 004</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_053_Dec</Label>
+    <String>クラシック・モデル 004</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_054_Name</Label>
+    <String>クラシック・モデル 005</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_054_Dec</Label>
+    <String>クラシック・モデル 005</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_055_Name</Label>
+    <String>クラシック・モデル 006</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_055_Dec</Label>
+    <String>クラシック・モデル 006</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_056_Name</Label>
+    <String>クラシック・モデル 007</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_056_Dec</Label>
+    <String>クラシック・モデル 007</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_057_Name</Label>
+    <String>クラシック・モデル 008</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_057_Dec</Label>
+    <String>クラシック・モデル 008</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_058_Name</Label>
+    <String>クラシック・モデル 009</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_058_Dec</Label>
+    <String>クラシック・モデル 009</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_059_Name</Label>
+    <String>クラシック・モデル 010</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_059_Dec</Label>
+    <String>クラシック・モデル 010</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_060_Name</Label>
+    <String>クラシック・モデル 011</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_060_Dec</Label>
+    <String>クラシック・モデル 011</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_061_Name</Label>
+    <String>クラシック・モデル 012</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_061_Dec</Label>
+    <String>クラシック・モデル 012</String>
+  </StringTable>  
+
+  <StringTable>
+    <Label>UnitedEarthModel_062_Name</Label>
+    <String>クラシック・モデル 013</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_062_Dec</Label>
+    <String>クラシック・モデル 013</String>
+  </StringTable>    
+
+  <StringTable>
+    <Label>UnitedEarthModel_063_Name</Label>
+    <String>クラシック・モデル 014</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_063_Dec</Label>
+    <String>クラシック・モデル 014</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_064_Name</Label>
+    <String>クラシック・モデル 015</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_065_Dec</Label>
+    <String>クラシック・モデル 015</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_065_Name</Label>
+    <String>クラシック・モデル 016</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_066_Dec</Label>
+    <String>クラシック・モデル 017</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_066_Name</Label>
+    <String>クラシック・モデル 017</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_067_Dec</Label>
+    <String>クラシック・モデル 018</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_067_Name</Label>
+    <String>クラシック・モデル 018</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_068_Dec</Label>
+    <String>クラシック・モデル 019</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_068_Name</Label>
+    <String>クラシック・モデル 019</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_069_Dec</Label>
+    <String>クラシック・モデル 020</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_069_Name</Label>
+    <String>クラシック・モデル 020</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_070_Dec</Label>
+    <String>クラシック・モデル 021</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_070_Name</Label>
+    <String>クラシック・モデル 021</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_071_Dec</Label>
+    <String>クラシック・モデル 022</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_071_Name</Label>
+    <String>クラシック・モデル 022</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_072_Dec</Label>
+    <String>クラシック・モデル 023</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_072_Name</Label>
+    <String>クラシック・モデル 023</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_073_Dec</Label>
+    <String>クラシック・モデル 024</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_073_Name</Label>
+    <String>クラシック・モデル 024</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_074_Dec</Label>
+    <String>クラシック・モデル 025</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_074_Name</Label>
+    <String>クラシック・モデル 025</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UnitedEarthModel_075_Dec</Label>
+    <String>クラシック・モデル 026</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UnitedEarthModel_075_Name</Label>
+    <String>クラシック・モデル 026</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_076_Dec</Label>
+    <String>クラシック・モデル 027</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_076_Name</Label>
+    <String>クラシック・モデル 027</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_077_Dec</Label>
+    <String>クラシック・モデル 028</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_077_Name</Label>
+    <String>クラシック・モデル 028</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_078_Dec</Label>
+    <String>クラシック・モデル 029</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_078_Name</Label>
+    <String>クラシック・モデル 029</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_079_Dec</Label>
+    <String>クラシック・モデル 030</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_079_Name</Label>
+    <String>クラシック・モデル 030</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_080_Dec</Label>
+    <String>クラシック・モデル 031</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_080_Name</Label>
+    <String>クラシック・モデル 031</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_081_Dec</Label>
+    <String>クラシックモデル 032</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_081_Name</Label>
+    <String>クラシックモデル 032</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_082_Dec</Label>
+    <String>クラシックモデル 033</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_082_Name</Label>
+    <String>クラシックモデル 033</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>UnitedEarthModel_083_Dec</Label>
+    <String>クラシック・モデル 034</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_083_Name</Label>
+    <String>クラシック・モデル 034</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_084_Dec</Label>
+    <String>クラシックモデル 035</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_084_Name</Label>
+    <String>クラシックモデル 035</String>
+  </StringTable>-->
+  
+  <StringTable>
+    <Label>UnitedEarthModel_085_Dec</Label>
+    <String>クラシック・モデル 036</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_085_Name</Label>
+    <String>クラシック・モデル 036</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_086_Dec</Label>
+    <String>クラシック・モデル 037</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_086_Name</Label>
+    <String>クラシック・モデル 037</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_087_Dec</Label>
+    <String>クラシック・モデル 038</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_087_Name</Label>
+    <String>クラシック・モデル 038</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_088_Dec</Label>
+    <String>クラシック・モデル 039</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_088_Name</Label>
+    <String>クラシック・モデル 039</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_089_Dec</Label>
+    <String>クラシック・モデル 040</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_089_Name</Label>
+    <String>クラシック・モデル 040</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_090_Dec</Label>
+    <String>クラシック・モデル 041</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_090_Name</Label>
+    <String>クラシック・モデル 041</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_091_Dec</Label>
+    <String>クラシック・モデル 042</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_091_Name</Label>
+    <String>クラシック・モデル 042</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_092_Dec</Label>
+    <String>クラシック・モデル 043</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_092_Name</Label>
+    <String>クラシック・モデル 043</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_093_Dec</Label>
+    <String>クラシック・モデル 044</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_093_Name</Label>
+    <String>クラシック・モデル 044</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_094_Dec</Label>
+    <String>クラシック・モデル 045</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_094_Name</Label>
+    <String>クラシック・モデル 045</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_095_Dec</Label>
+    <String>クラシック・モデル 046</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_095_Name</Label>
+    <String>クラシック・モデル 046</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_096_Dec</Label>
+    <String>クラシック・モデル 047</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_096_Name</Label>
+    <String>クラシック・モデル 047</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_097_Dec</Label>
+    <String>クラシック・モデル 048</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_097_Name</Label>
+    <String>クラシック・モデル 048</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_098_Dec</Label>
+    <String>クラシック・モデル 049</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_098_Name</Label>
+    <String>クラシック・モデル 049</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_099_Dec</Label>
+    <String>クラシック・モデル 050</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_099_Name</Label>
+    <String>クラシック・モデル 050</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_100_Dec</Label>
+    <String>クラシック・モデル 051</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_100_Name</Label>
+    <String>クラシック・モデル 051</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_101_Dec</Label>
+    <String>クラシック・モデル 052</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_101_Name</Label>
+    <String>クラシック・モデル 052</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_102_Dec</Label>
+    <String>クラシックモデル 053</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_102_Name</Label>
+    <String>クラシックモデル 053</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>UnitedEarthModel_103_Dec</Label>
+    <String>クラシック・モデル 054</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_103_Name</Label>
+    <String>クラシック・モデル 054</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_104_Dec</Label>
+    <String>クラシックモデル 055</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_104_Name</Label>
+    <String>クラシックモデル 055</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>UnitedEarthModel_105_Dec</Label>
+    <String>クラシック・モデル 056</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_105_Name</Label>
+    <String>クラシック・モデル 056</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_106_Name</Label>
+    <String>クラシック・モデル 057</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_107_Name</Label>
+    <String>クラシック・モデル 058</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_108_Name</Label>
+    <String>クラシック・モデル 059</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_109_Name</Label>
+    <String>クラシック・モデル 060</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_110_Name</Label>
+    <String>クラシック・モデル 061</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_111_Name</Label>
+    <String>クラシック・モデル 062</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>UnitedEarthModel_112_Name</Label>
+    <String>クラシック・モデル 062</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_113_Name</Label>
+    <String>クラシック・モデル 063</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_114_Name</Label>
+    <String>クラシック・モデル 064</String>
+  </StringTable>
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_115_Name</Label>
+    <String>クラシックモデル 065</String>
+  </StringTable>-->
+
+  <!--<StringTable>
+    <Label>UnitedEarthModel_116_Name</Label>
+    <String>クラシックモデル 066</String>
+  </StringTable>-->
+
+  <StringTable>
+    <Label>UnitedEarthModel_117_Name</Label>
+    <String>クラシック・モデル 067</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_118_Name</Label>
+    <String>クラシック・モデル 068</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarthModel_119_Name</Label>
+    <String>クラシック・モデル 069</String>
+  </StringTable>
+ 
+  <!--<StringTable>
+    <Label>UnitedEarthModel_120_Name</Label>
+    <String>クラシックモデル 070</String>
+  </StringTable>-->
+ 
+  <StringTable>
+    <Label>UnitedEarthModel_121_Name</Label>
+    <String>クラシック・モデル 071</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarthModel_122_Name</Label>
+    <String>クラシック・モデル 072</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UnitedEarthModel_123_Name</Label>
+    <String>クラシック・モデル 073</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_124_Name</Label>
+    <String>クラシック・モデル 074</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_125_Name</Label>
+    <String>クラシック・モデル 075</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UnitedEarthModel_126_Name</Label>
+    <String>クラシック・モデル 076</String>
+  </StringTable>
+  
+  <!--<StringTable>
+    <Label>LegacyModel_001_Name</Label>
+    <String>クラシックモデル 070</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_002_Name</Label>
+    <String>クラシック・モデル 071</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_003_Name</Label>
+    <String>クラシック・モデル 072</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_004_Name</Label>
+    <String>クラシック・モデル 073</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_005_Name</Label>
+    <String>クラシック・モデル 074</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_006_Name</Label>
+    <String>クラシック・モデル 075</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_007_Name</Label>
+    <String>クラシック・モデル 076</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_008_Name</Label>
+    <String>クラシックモデル 077</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_009_Name</Label>
+    <String>クラシックモデル 078</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_010_Name</Label>
+    <String>クラシックモデル 079</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_011_Name</Label>
+    <String>クラシックモデル 080</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_012_Name</Label>
+    <String>クラシックモデル 081</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_013_Name</Label>
+    <String>クラシックモデル 082</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>LegacyModel_014_Name</Label>
+    <String>クラシックモデル 083</String>
+  </StringTable>-->  
+  
+</StringTableList>

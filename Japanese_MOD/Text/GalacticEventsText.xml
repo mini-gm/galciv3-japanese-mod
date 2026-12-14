@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- GalacticEventsText.xml -->
+ 
+  <StringTable>
+    <Label>GoldenAgeEvent_Name</Label>
+    <String>黄金時代</String>
+  </StringTable>
+  <StringTable>
+    <Label>GoldenAgeEvent_Dec</Label>
+    <String>銀河全体が新たな繁栄の 時代に突入した。 企業は活況を呈し、 あらゆる文明で生活水準が 驚異的な速度で向上し、 各地で税収が 転がり込んでいる。 銀河の経済専門家たちは 言う。 「これが新たな常態だ。 何も問題が 起きるはずがない!」
+[COLOR=UIDefaultHighlight]全体効果:全種族の 経済+20%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpawnPirates_Name</Label>
+    <String>海賊</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpawnPirates_Dec</Label>
+    <String>宇宙の辺境で、 新たな犯罪勢力が探知され 始めた。 海賊である。
+
+この卑劣な者たちは 無防備な者や油断した者を 食い物にする。 巣を見つけ次第探し出して 破壊しなければ、 我々の 通商にとってますます 大きな脅威となるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Name</Label>
+    <String>赤外線の果てしない濃淡</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Dec</Label>
+    <String>考古学者たちが古代の 小説を発掘した。 翻訳してみると、 それは 多種多様な種族にとって 強烈に 官能的な内容であることが 判明した。 この小説が一般に 流出すると瞬く間に 銀河中に広まり、 今では 既知のあらゆる言語で 出版され、 中には非常に 色鮮やかな 挿絵入りのものまである。 最近の出生率の急上昇は 銀河の歴史上前例がない。
+[COLOR=UIDefaultHighlight]全体効果:全種族の 成長+50%[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BooooooooooooEvent_Name</Label>
+    <String>ブーイング</String>
+  </StringTable>
+  <StringTable>
+    <Label>BooooooooooooEvent_Dec</Label>
+    <String>ある異星のコロニーで、 探検隊が 奇妙な古代異星遺物を 起動したところ、 それが 強力な送信機であることが 判明した。 まもなく銀河中の 知的生命体が頭痛と 奇妙な不満感を 訴え始めた。 どうやら、 民衆を指導者に不満を 抱かせるための超兵器が 誤って発射され、 既知宇宙の各地で暴動を 引き起こしたらしい。</String>
+  </StringTable>
+<StringTable>
+  <Label>BooooooooooooEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:全種族の 支持率-20%[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>HelpfulDustEvent_Name</Label>
+    <String>親切な塵</String>
+  </StringTable>
+  <StringTable>
+    <Label>HelpfulDustEvent_Dec</Label>
+    <String>深宇宙から塵の雲が 出現し、 あらゆる惑星の周囲に 同時に現れたようだ。 遠い銀河からの 訪問者である半知性 ナノボットで 構成されたこの雲は、 ただちに 進行中のあらゆる軌道建設 プロジェクトの支援を 始め、 動機に関わらず全種族を 等しく手助けしている。</String>
+  </StringTable>
+<StringTable>
+  <Label>HelpfulDustEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:造船所の 効率が 向上(軍事支出+20%)、 全種族[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>BloodLustEvent_Name</Label>
+    <String>血の渇望</String>
+  </StringTable>
+  <StringTable>
+    <Label>BloodLustEvent_Dec</Label>
+    <String>驚異的な感染力を 持つ病気が銀河中に 広まり、 あらゆる知的生物の脳を 冒している。 致死性はないが、 感染者は 著しく 攻撃的になるようだ。 宇宙戦闘は半知能の コンピューターシステムに 頼っているため影響は 最小限だが、 より直接的な戦闘には 大きな影響が出るだろう。 そしてもちろん、 外交官たちは誰もが 苦労している。</String>
+  </StringTable>
+<StringTable>
+  <Label>BloodLustEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:兵士能力+20%、 外交-2、 全種族[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>NeighborsEvent_Name</Label>
+    <String>隣人</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeighborsEvent_Dec</Label>
+    <String>ある自己啓発の講演家が、 銀河で 有力な発言者としての 地位を築いた。 複雑な問題に 対する彼のあいまいな 解決策は、 聞く者すべての 心をとらえている。 彼の手法で実際に 解決された問題は 一つもないようだが、 少なくともあらゆる業界の 人々が 隣人とうまくやっていけるようになった。</String>
+  </StringTable>
+<StringTable>
+  <Label>NeighborsEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:既存の 隣接ボーナスすべてに +1、 全種族[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Name</Label>
+    <String>平和を我等に</String>
+  </StringTable>
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Dec</Label>
+    <String>忘れ去られた種族の 謎めいた人物が 銀河をさすらい、 戦争の悲惨な代償を 説いている。 平和と団結を説く彼の メッセージは、 聞く者すべての心に 根付きつつあるようだ。 最も好戦的な 隣人たちでさえ 例外ではない。 銀河中の外交官たちから、 交渉がずっと 進みやすくなったとの 報告が届いている。</String>
+  </StringTable>
+<StringTable>
+  <Label>GivePeaceAChanceEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:外交+1、 全種族[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>TourismBoonEvent_Name</Label>
+    <String>観光ブーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TourismBoonEvent_Dec</Label>
+    <String>銀河がいかに 素晴らしい場所かという 評判が、 銀河中に広まった。 戦争がすべてを 飲み込む前に 見ておきたいと 思ったのか、 あらゆる種族の旅行者が 銀河を巡り、 冒険の土産話を携えて 故郷に帰っている。 観光局からは、 外部からの 訪問者がこれほど関心を 示したことはないとの 報告が届いており、 この機会を最大限に 活かすよう求めている。</String>
+  </StringTable>
+<StringTable>
+  <Label>TourismBoonEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:観光収入+50%、 全種族[/COLOR]</String>
+</StringTable>
+ 
+  <StringTable>
+    <Label>SlowdownEvent_Name</Label>
+    <String>減速</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlowdownEvent_Dec</Label>
+    <String>ハイパーフィールドの 安定した形成に 欠かせない次元の一つで 謎の揺らぎが生じ、 宇宙航行が 著しく困難になった。 当面の間、 銀河のあらゆる艦船の 最高速度が大幅に 低下する。</String>
+  </StringTable>
+<StringTable>
+  <Label>SlowdownEvent_Bonus_Dec</Label>
+  <String>[COLOR=UIDefaultHighlight]全体効果:艦船速度-25%、 全種族[/COLOR]</String>
+</StringTable>
+ 
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>GoldenAgeEvent_Bonus_Dec</Label>
+    <String>全体効果: +20% 収入、 全種族</String>
+  </StringTable>
+  <StringTable>
+    <Label>GoldenAgeEvent_Title</Label>
+    <String>Colonizing_Event_SolarFlare.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>GoldenAgeEvent_Target_Bonus_Name</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>GoldenAgeEvent_Target_Bonus_Dec</Label>
+    <String>20</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Bonus_Dec</Label>
+    <String>全体効果: +50% 成長、 全種族</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Title</Label>
+    <String>Colonizing_Event_Ruins.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfiniteShadesOfInfraredEvent_Target_Bonus_Dec</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>BooooooooooooEvent_Title</Label>
+    <String>Colonizing_Event_LeftoverRobots.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>BooooooooooooEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+  <StringTable>
+    <Label>BooooooooooooEvent_Target_Bonus_Dec</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>HelpfulDustEvent_Title</Label>
+    <String>Galaxtic_Event_Starbase.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>HelpfulDustEvent_Target_Bonus_Name</Label>
+    <String>5</String>
+  </StringTable>
+  <StringTable>
+    <Label>HelpfulDustEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>BloodLustEvent_Title</Label>
+    <String>Galaxtic_Event_Debris.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>BloodLustEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>BloodLustEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeighborsEvent_Title</Label>
+    <String>Colonizing_Event_Animalstotame.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeighborsEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeighborsEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Title</Label>
+    <String>Colonizing_Event_Sentient_Planet.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>GivePeaceAChanceEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>TourismBoonEvent_Title</Label>
+    <String>Colonizing_Event_Disease.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>TourismBoonEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>TourismBoonEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlowdownEvent_Title</Label>
+    <String>Galaxtic_Event_World2.png</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlowdownEvent_Target_Bonus_Name</Label>
+    <String>10</String>
+  </StringTable>
+  <StringTable>
+    <Label>SlowdownEvent_Target_Bonus_Dec</Label>
+    <String>15</String>
+  </StringTable>
+
+  </StringTableList>

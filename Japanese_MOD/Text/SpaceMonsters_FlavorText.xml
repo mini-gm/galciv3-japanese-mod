@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- SpaceMonsters_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スカウトが、 深宇宙から現れた 巨大な宇宙生物を 目撃したと 報告しています。 繁殖しているようで、 抑えなければ 銀河のすべての 文明にとって現実の 脅威になるおそれがあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの雄大な生物は、 我々の艦船や惑星を 直接脅かさない限り、 放っておくべきだ。
+[COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の宙域に 入り込んだ怪物はすべて 破壊する。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>SpaceMonsters_SpaceMonsters_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙怪獣か、 いい狩りになりそうだ。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

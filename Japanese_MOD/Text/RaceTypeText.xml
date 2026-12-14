@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RaceTypeText.xml -->
+ 
+  <StringTable>
+    <Label>CarbonBasedLife_Name</Label>
+    <String>[ICON=RaceType_CarbonBased_Icon] 炭素生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>CarbonBasedLife_ShortName</Label>
+    <String>炭素生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>CarbonBasedLife_Dec</Label>
+    <String>炭素生物の種族は、 水と炭化水素を 化学的な基盤としている。 人口を増やすには農場が 必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmphibiousAbility_Name</Label>
+    <String>[ICON=RaceType_Aquatic_Icon] 水生生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_ShortName</Label>
+    <String>水生生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_Dec</Label>
+    <String>水棲種族は生涯の大半を 深海で過ごし、 複数の水棲専用技術を 利用できる。 ゲーム序盤から ペナルティなしで 海洋惑星に植民でき、 各技術時代ごとに 水タイルを1つ追加で テラフォームできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SiliconBasedLife_Name</Label>
+    <String>[ICON=RaceType_SiliconBased_Icon] ケイ素生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>SiliconBasedLife_ShortName</Label>
+    <String>ケイ素生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>SiliconBasedLife_Dec</Label>
+    <String>ケイ素生物は岩石と 希少な鉱物でできている。 人口を増やすために 貴重なプロメシオンを 摂取するので、 農場を必要としない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SyntheticLife_Name</Label>
+    <String>[ICON=RaceType_Synthetic_Icon] 合成生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>SyntheticLife_ShortName</Label>
+    <String>合成生物</String>
+  </StringTable>
+  <StringTable>
+    <Label>SyntheticLife_Dec</Label>
+    <String>合成生物はロボットの 生命体で、 生存に食料を必要とせず、 さまざまな環境で 活動できる。 柔らかい有機生命体の 種族と違い、 合成生物は人口を 製造するので、 ほぼ際限なく 増えることができる。 全員が「銀河を 支配する」という 目的意識を持って 造られているため、 士気は彼らにとって何の 意味もない。</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- SpecialShipComponentText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>PrecurserHullReinforcement_Name</Label>
+    <String>プリカーサー船体補強</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecurserHullReinforcement_Dec</Label>
+    <String>艦船のHPを高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheBane_Name</Label>
+    <String>ベイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheBane_Dec</Label>
+    <String>計り知れない力を 持つプリカーサーの アーティファクト。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalDisplacementFiled_Name</Label>
+    <String>ユニバーサル変位 フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalDisplacementFiled_Dec</Label>
+    <String>艦船の兵站コストを 下げるプリカーサーの アーティファクト。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalIntegrityFiled_Name</Label>
+    <String>ユニバーサル保全 フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalIntegrityFiled_Dec</Label>
+    <String>艦船の劣化を 防ぐプリカーサーの アーティファクト。</String>
+  </StringTable>
+ 
+</StringTableList>

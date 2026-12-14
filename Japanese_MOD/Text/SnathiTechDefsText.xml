@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- SnathiTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>SnathiTechTree_Name</Label>
+    <String>スナティ・テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiTechTree_ShortDec</Label>
+    <String>多くの種族からかき集め、 邪悪なひねりを加えた テクノロジー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiTechTree_Dec</Label>
+    <String>多くの種族からかき集め、 邪悪なひねりを加えた テクノロジー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiSlavePits_Dec</Label>
+    <String>ドレンジンは 本当にどうかしているーー 生産をすべて奴隷に 頼るなんて。 とはいえ、 最近手に入れた大勢の 囚人を利用しないのも、 ばかげている気がする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiSlaveMills_Dec</Label>
+    <String>奴隷制というものにも、 ドレンジンなりの 一理があるような 気がしてきた。 いざというとき、 奴隷は確かに役に立つ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiArtificialSlaves_Dec</Label>
+    <String>人工の奴隷は最高だ! 文句は言わないし、 我々の体の 小ささをからかったりもしない。 ただ働いて、 働いて、 働くだけ。 もっと造ろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiMolecularFabricationTech_Dec</Label>
+    <String>アイコニアンは、 自分たちがいかに 古く賢いかをいつも語って 聞かせる。 だが、 ドレッドロードの真の 後継者である我々は、 彼らの最も 古く難解な技術さえ解き 明かせるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiObservation_Name</Label>
+    <String>観察</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiObservation_ShortDec</Label>
+    <String>他の種族の技術を 研究しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiObservation_Dec</Label>
+    <String>スナティは銀河中で究極の スカベンジャーとして 知られている。 奪う艦船だけでなく、 敵をただ観察するだけで 盗み取る 技術についてもだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiXeonMysticism_Name</Label>
+    <String>異星神秘主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiXeonMysticism_ShortDec</Label>
+    <String>ソーシャル・マトリックスを建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiXeonMysticism_Dec</Label>
+    <String>アルタリアンは 「ソーシャル・マトリックス」を、 仲間と交流し、 互いを評価する場として 使っている。 我々も 同じことをしているが、 それは悪口の言い合いと 殴り合いと呼ばれている。 とはいえ、 うっぷんを晴らし、 我々をより強く、 より生産的にしてくれるという効果もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiPrecursorHistory2_Name</Label>
+    <String>ドレッドロードの道</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiPrecursorHistory2_ShortDec</Label>
+    <String>軍事生産と軍務を 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiPrecursorHistory2_Dec</Label>
+    <String>ドレッドロードが 持つ意志の強さを 理解したことで、 我々の文明のすべての 惑星で軍事の生産能力が 高まった。 このひらめきによって、 すべての 兵士がより有能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiDarkEnergeyReseach_Name</Label>
+    <String>ダークエネルギー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiDarkEnergeyReseach_ShortDec</Label>
+    <String>ダークエネルギー研究所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiDarkEnergeyReseach_Dec</Label>
+    <String>ダークエネルギー 研究所は、 ドレッドロードの秘密の エネルギー源を利用する。 このエネルギーは、 惑星の研究と生産に 膨大な ボーナスをもたらす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiSlaveringRecycling_Name</Label>
+    <String>奴隷のリサイクル</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiSlaveringRecycling_ShortDec</Label>
+    <String>食料生産と人口の成長を 強化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiSlaveringRecycling_Dec</Label>
+    <String>ドレンジンの言うことにも 一つだけ正しい点がある。 奴隷はおいしいということだ。 だが奴らが 分かっていないのは、 ドレンジンの唐揚げが 死ぬほどうまいということだ。 文字どおりの意味で。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiRecovery_Name</Label>
+    <String>回収</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiRecovery_ShortDec</Label>
+    <String>銀河にすでに 漂っている資源を 活用する方法を学ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiRecovery_Dec</Label>
+    <String>銀河には、 我々が 使えるまともな 物がたくさん 転がっている。 少し努力すれば、 誰よりも先にその 小さな手で手に 入れられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavenging_Name</Label>
+    <String>スカベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavenging_ShortDec</Label>
+    <String>戦闘に勝利したときの スカベンジ率を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavenging_Dec</Label>
+    <String>新しい艦船を 造る必要がどこにある? 少し修理すれば、 敵の艦船を敵に向けて 使えるのに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization1_Name</Label>
+    <String>研究のためのスカベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization1_ShortDec</Label>
+    <String>回収した艦船を使って、 ターンごとの研究を 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization1_Dec</Label>
+    <String>回収した敵の 艦船をいくつか慎重に 分解すると、 楽しい新技をいくつか 学べることが分かった。 これで研究の倍率が 大きく上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization2_Name</Label>
+    <String>構造のスカベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization2_ShortDec</Label>
+    <String>回収した艦船を使って 艦隊を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization2_Dec</Label>
+    <String>スカベンジした 艦船をいくつか 調べたところ、 船体の強度にもっと力を 入れるべきだと気づいた。 船体がバラバラにならずに 済むという 利点もあるようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization3_Name</Label>
+    <String>賢いスカベンジ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization3_ShortDec</Label>
+    <String>戦闘後、 スカベンジした 艦船をより速く 修理できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization3_Dec</Label>
+    <String>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する新しく刺激的な 方法を見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiCreativeRecycling_Name</Label>
+    <String>創造的リサイクル</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiCreativeRecycling_ShortDec</Label>
+    <String>スカベンジ率を高め、 軍事生産を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiCreativeRecycling_Dec</Label>
+    <String>艦隊は敵の艦船の スカベンジにすっかり 熟達し、 それらの艦船を リサイクルするより良い 方法を見つけた。 これにより、 すべてのコロニーで製造が 大幅に向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiUltimateScavengers_Name</Label>
+    <String>究極のスカベンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiUltimateScavengers_ShortDec</Label>
+    <String>戦闘に勝利したときの スカベンジ率を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiUltimateScavengers_Dec</Label>
+    <String>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は全期間で 最高に達している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiVicious_Name</Label>
+    <String>凶暴</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiVicious_ShortDec</Label>
+    <String>軍務と抵抗力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiVicious_Dec</Label>
+    <String>スナティは、 体が小さいせいで 大きな種族に対して 弱い立場にあることを 知っている。 だが、 我々はその小ささを 純粋な凶暴さで補う。 戦いを常に 卑怯な一撃から 始めることには、 多くの利点があるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiTranslatorTech_Dec</Label>
+    <String>我々の不在の間に、 銀河には新たな種族が 数多く現れたようだ。 奴らの哀れな言語を 学んでおくと、 奴らの持ち物が 奪う価値のあるものかどうか分かって便利だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiDiplomacyTech_Name</Label>
+    <String>寛容</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiDiplomacyTech_Dec</Label>
+    <String>ときには、 銀河の 哀れなほど弱い種族と 協力する必要もある。 奴らの存在を 容認する(そしてしばらく 協力する)ことで、 奴らを殺す新しい方法が 見つかるのだ。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>SnathiBiospherePerfection_Dec</Label>
+    <String>入植者が自宅で 苦しむ必要はもうない。 最も過酷な惑星でさえ、 今や我々にとっては申し 分なく暮らせる場所だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization_Name</Label>
+    <String>スカベンジの専門分野</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization_ShortDec</Label>
+    <String>スカベンジした 艦船からより多くを得る</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnathiScavengingSpecialization_Dec</Label>
+    <String>我々の艦船回収の才能は 役に立つが、 少し手を加えれば、 さらに 多くのお宝をこじ開けて 取り出せる。</String>
+  </StringTable>
+ 
+</StringTableList>

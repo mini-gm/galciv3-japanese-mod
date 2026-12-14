@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Dec</Label>
+    <String>テラン同盟第1艦隊は、 強力なプリカーサーの アーティファクトを携えて ポケット宇宙から 帰還した。 その目的は、 銀河をドレンジンの 支配から解放することだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_LeaderDec</Label>
+    <String>DL ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupTitle</Label>
+    <String>アルシアへの帰還</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupDescription</Label>
+    <String>作戦の 拠点となる安全な場所を 求めて、 テラン第1艦隊はかつての 同盟者アルシアンの母星の 近くで、 この宇宙へと帰還した。 だが到着した彼らが 目にしたのは、 悪意に満ちた ドレンジン帝国に 占領された母星だった。
+
+今や彼らはアルシアを 解放し、 地球への帰還に向けた 足がかりとしなければならない。
+
+広大なドレンジン帝国が 立ちはだかるが、 帝国は自分たちに何が 迫っているのか知る 由もない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>第1艦隊を率いるのは、 人類がこれまでに造った 最も強力な艦船、 T.A.S. クルセイダーだ。 計り知れない力を秘めた プリカーサーの アーティファクトを 動力とするこの艦こそが、 地球解放の鍵となる。 第1艦隊は 大規模ではないが、 恐るべき力を持っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupDescription</Label>
+    <String>ドレンジンは銀河でも 古い種族の一つで、 その歴史は征服と流血に 彩られ、 母星の劣った種族を 支配してきた。
+
+残酷だが創意に富む。 犠牲者の多くが 思い知ったように、 ドレンジンは決して 愚かではなく、 悪事を 働くことにかけてはかなり 独創的でさえある。 ドレンジンが 考えついていない奴隷の 食い方はほとんどない。 もっとも、 たいていは単に 殴りつけるほうが経済的に 賢明だと、 ほとんどの者が 認めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arcea_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Dec</Label>
+    <String>テラン同盟の第1艦隊が、 強力なプリカーサーの アーティファクトを携えて ポケット宇宙から 帰還した。 その目的は、 銀河をドレンジンの 支配から解放することだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_LeaderDec</Label>
+    <String>D.L. ブラッドリーは艦隊の 悪名高き司令官だ。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupTitle</Label>
+    <String>コンティンジェンシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupDescription</Label>
+    <String>セイラン・コンティンジェンシーはこの10年間、 我々のかつての 同盟者たちに、 我々が「万物の終焉」を 携えて戻ってくると警告し 続けてきた。 この狂った予言のせいで、 わずかに残った 自由な種族はテラン同盟を 警戒するようになり、 ドレンジンに 対抗する連合の 結成はほぼ 不可能になってしまった。
+
+セイランとの 決着をつけるときが来た。 説得か、 戦争か。 選ぶのはあなただ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>D.L. ブラッドリーは、 マーカス・コリー 司令官率いる遠征部隊を タリス・セクターへ 派遣した。 この任務を果たすため、 部隊には新たに獲得した ドミニオンのコロニーの 資源が 割り当てられている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupDescription</Label>
+    <String>ドレンジンは銀河でも 古い種族の一つで、 その歴史は征服と流血に 彩られ、 母星の劣った種族を 支配してきた。
+
+残酷だが創意に富む。 犠牲者の多くが 思い知ったように、 ドレンジンは決して 愚かではなく、 悪事を 働くことにかけてはかなり 独創的でさえある。 ドレンジンが 考えついていない奴隷の 食い方はほとんどない。 もっとも、 たいていは単に 殴りつけるほうが経済的に 賢明だと、 ほとんどの者が 認めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが「テランの聖戦」と 呼ぶものを止めるため、 別の宇宙からやって来た。 彼らは、 この聖戦を放置すれば 宇宙の破滅につながると 信じている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupTitle</Label>
+    <String>アイコニアンの遺産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupDescription</Label>
+    <String>セイランは、 遠い未来から来たと 主張する昆虫型の種族だ。 彼らの目的を 知る者はほとんどいないが、 わずかな謎めいた 言葉から察するに、 未来のある時点でテランが 宇宙を破壊するのを 阻止するため、 時をさかのぼってきたらしい。
+
+技術的に 高度なセイランだが、 技術の大半を過去に 持ち込めなかったことが 足かせとなっている。 今や彼らは、 使い慣れた道具も 動力源もないまま、 技術を 一から作り 直さなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_FACTION_THALAN_StartupTraitsDescription</Label>
+    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に好戦的だ。 ただし繁殖力は低い。 慣れない宇宙で 暮らしている 副作用かもしれない。 よそよそしく超然とした 性格のため、 ひどく嫌われやすい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Dec</Label>
+    <String>テラン同盟の第1艦隊が、 強力なプリカーサーの アーティファクトを携えて ポケット宇宙から 帰還した。 その目的は、 銀河をドレンジンの 支配から解放することだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_LeaderDec</Label>
+    <String>DL ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupTitle</Label>
+    <String>地球への帰還</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupDescription</Label>
+    <String>故郷の宇宙で再び足場を 固めたテラン同盟は、 地球へ向けて進撃を 開始した。 彼らが戻った銀河は 戦争のさなかにあり、 かつての同盟者たちは 揺らぎ、 ほかの種族は混乱に乗じて 利益を得ている。 これらの種族は 自由のために戦うのか、 それとも行く手を 阻むのか?
+
+第1艦隊は ドレンジン帝国の 強大な右腕を切り崩して 地球へたどり着き、 ついに地球を プリカーサーの 監獄から解き 放たなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>テラン同盟は今や作戦の 拠点となる惑星をいくつも 持ち、 T.A.S. クルセイダーを増強して 第1艦隊をほぼ 無敵にすることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupDescription</Label>
+    <String>ドレンジンは銀河でも 古い種族の一つで、 その歴史は征服と流血に 彩られ、 母星の劣った種族を 支配してきた。
+
+残酷だが創意に富む。 犠牲者の多くが 思い知ったように、 ドレンジンは決して 愚かではなく、 悪事を 働くことにかけてはかなり 独創的でさえある。 ドレンジンが 考えついていない奴隷の 食い方はほとんどない。 もっとも、 たいていは単に 殴りつけるほうが経済的に 賢明だと、 ほとんどの者が 認めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Name</Label>
+    <String>アルタリアン・レジスタンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Dec</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 他者には親切に接するが、 やや独善的なところがある。 理由は不明だが、 外見は テランにとてもよく 似ている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupTitle</Label>
+    <String>開眼せしリーダーシップ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupDescription</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在に 触れられたと 主張する独特の歴史を 持つ。 親切で 寛大すぎるほどだが、 その独特の歴史ゆえに、 ほかの劣った種族と 接する際には少なからず 独善的にふるまいがちだ。
+
+いまだ解明されていない 理由により、 アルタリアンの外見は テランとほとんど 見分けがつかない。 アルタリアンの予言は、 いつの日か同胞と 出会う日が来ると 語っていたが、 その後に何が起こるかまで 予言が語っていたのかを 知る者はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_ALTARIAN_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Name</Label>
+    <String>イリジウム・コーポレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_ShortName</Label>
+    <String>イリジウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_LeaderName</Label>
+    <String>ハロンディン・ゴール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Dec</Label>
+    <String>イリジウムは、 複数の 惑星にまたがる企業群が 支配する超資本主義の 文明だ。 自由市場の力を固く信じ、 経済と文化の成長を 得意とする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_Callsign</Label>
+    <String>I.C.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupTitle</Label>
+    <String>新たな市場が待っている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupDescription</Label>
+    <String>イリジウム・コーポレーションは超資本主義社会の頂点に立つ企業体であり、 イリジウムの民全体を 代表して契約を 結べる唯一の組織だ。
+
+イリジウムの文化全体は、 自由市場の力への固い、 狂信的とさえ言える信念の 上に成り立っている。 兵器に 無縁というわけではないが、 あらゆる研究はまず 相互協力という観点から 検討される。 戦争がもたらす破壊の コストは、 イリジウムが真剣に 考えるにはあまりに 大きすぎることが 多いのだ。 この哲学が、 より偏狭な種族と 出会ったときにどこまで 通用するかは、 まだ分からない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_IRIDIUM_StartupTraitsDescription</Label>
+    <String>イリジウムは研究開発に 優れ、 新たな発見の 経済的な可能性をすばやく 最大限に引き出す。 艦船の航続距離も長く、 生来の 交易好きな性分をさらに 後押ししている。 ただし、 種族の人口増加が 平均より遅いため、 成長の 余地はいくらか限られる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Name</Label>
+    <String>クリン・シンジケート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_ShortName</Label>
+    <String>クリン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_LeaderName</Label>
+    <String>インレド・エイデン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Dec</Label>
+    <String>クリンは、 共通の宗教によって 固く結ばれた種族の 連合だ。 近年、 その信仰の 秘密主義的な一派が政府を 掌握し、 その影のネットワークは 今や銀河全体に 広がっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_Callsign</Label>
+    <String>K.S.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupTitle</Label>
+    <String>信仰による統一</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupDescription</Label>
+    <String>クリンは単一の 種族ではなく、 共通の宗教で結ばれた 知的生命体の連合だ。 銀河のすべての知的生命が クリンの道に従うまで 救済は得られない、 と彼らの教義は 明言しているため、 クリンはあらゆる 機会をとらえて隣人を 積極的に 改宗させようとする。
+
+近年、 秘密の犯罪組織が クリン文明の実権を 握った。 シンジケートとして 知られる彼らは、 その宗教の 平和的な言葉から 想像されるよりもはるかに 邪悪な手段で、 クリンの道を 追い求めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_KRYNN_StartupTraitsDescription</Label>
+    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事製造も 限られているため、 最も強引な改宗活動は 慎重に 検討しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_ShortName</Label>
+    <String>ヨル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Dec</Label>
+    <String>ヨルは知性を 持つ人工生命体の種族だ。 繁殖や消費といった 原始的な手段を 必要とせず、 代わりに市民を造って 惑星に 住まわせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupTitle</Label>
+    <String>アイコニアンの遺産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupDescription</Label>
+    <String>ヨルは知性を 持つ人工生命体で、 もとはアイコニアンと 呼ばれる種族の 従者だった。 ドレッドロードによって 知覚を与えられたヨルは、 創造主アイコニアンに 反逆し、 彼らを 銀河から 一掃したとされる。 それ以来ヨルは 激しい異文明嫌悪に陥り、 あらゆる生物学的な 生命体を蔑んでいる。
+
+長期的な計画を 立てる能力と驚くほどの 狡猾さを備えたヨルは、 有機生命体とたびたび 言葉を交わし、 交渉もする。 だが相手は、 それが 短期的な策略にすぎず、 新たな「友人」は 自分たちを含むすべての 有機生命を滅ぼすまで 決して手を緩めないことを 理解しておくべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_FACTION_YOR_StartupTraitsDescription</Label>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+  </StringTable>
+ 
+</StringTableList>

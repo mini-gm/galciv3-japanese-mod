@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- UnitPromotionsSpecializationText.xml -->
+ 
+  <StringTable>
+    <Label>Promotion_Minister_Name</Label>
+    <String>大臣</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_Dec</Label>
+    <String>部署は 政治的支援があればはるかに効果的になる。 そしてそれを示すには、 大臣を据えるのが一番だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Admin_Icon] 行政資源を5追加で 提供する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Minister_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] 大臣は引退する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Mobster_Name</Label>
+    <String>ギャング</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mobster_Dec</Label>
+    <String>命をそれとなく脅すと、 どれほど多くの人が 言うことを 聞いてくれるか 驚くほどだ。 あるいはあからさまに 脅しても。 ギャングはどちらもこなせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mobster_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Maintenance_Icon] コロニー維持費-100%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Supreme_General_Name</Label>
+    <String>最高司令官</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Supreme_General_Dec</Label>
+    <String>我が文明で最も 鋭い軍事的頭脳の持ち主の 一人。 制服姿も様になる。 最高司令官は軍団を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Supreme_General_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Invading_Legion_Icon] 軍団を5個追加で採用する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Admiral_Name</Label>
+    <String>アドミラル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Admiral_Dec</Label>
+    <String>星々の間で生涯を過ごした 提督は、 存命の誰よりも宇宙戦闘に 精通している。 そして孤独にも。 艦隊全体に 強力なボーナスを 与える旗艦に アップグレードする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Admiral_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を旗艦に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Navigator_Name</Label>
+    <String>ナビゲーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Navigator_Dec</Label>
+    <String>ナビゲーターほど空間の 襞を見通し、 現実の角を巧みに 切り抜けられる 者はいない。 強力な長距離調査船 スターサーファーに アップグレードする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Navigator_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦をナビゲーター艦に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Invader_Name</Label>
+    <String>侵攻艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Invader_Dec</Label>
+    <String>無数の戦いを生き延び、 あらゆる戦闘形態に 精通した侵略者は、 屈服させられない 異星人にまだ 出会ったことがない。 侵攻用の強力な輸送船に アップグレードする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Invader_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を輸送船に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Privateer_Name</Label>
+    <String>私掠船</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Privateer_Dec</Label>
+    <String>策略と欺瞞の 達人である私掠船長は、 本当の雇い主を悟られずに 敵を悩ませることができる。 艦船を、 どの文明にも 属さないように 見える強力な艦に変える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Privateer_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を私掠船に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Exterminator_Name</Label>
+    <String>エクスターミネーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Exterminator_Dec</Label>
+    <String>冷酷な天才ーー 天才とはそういうものだが ーーである根絶者は、 その残酷な才能で惑星の 全生命を消し 去ることができる。 艦船を、 惑星の全生物を 根絶できる恐るべき 胞子艦に変える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Exterminator_ActionTriggerDec_0</Label>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を胞子艦に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Martyr_Name</Label>
+    <String>マーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Martyr_Dec</Label>
+    <String>殉教者ほど我が民を 愛する(あるいは敵を 憎む)者はいない。 我が民の 繁栄のためならすべてを 捧げる。 接触した敵艦隊もろとも 自らを 破壊するマーター艦に アップグレードする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Infiltrator_Name</Label>
+    <String>潜入工作員</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Infiltrator_Dec</Label>
+    <String>真正面から見つめても顔が 分からない。 潜入工作員の唯一の 特徴は、 驚くほど手癖が 悪いことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Infiltrator_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Research_Icon] 潜入工作員は捕まる前に ランダムな技術を 1つ盗む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Crunch Time_Name</Label>
+    <String>追い込み</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Crunch Time_Dec</Label>
+    <String>追い込みを強いられた 労働者は 燃え尽きがちだが、 今すぐプロジェクトを 終わらせる必要があるなら 他に選択肢はない。 労働者は惑星の現在の プロジェクトを完了させ、 引退者となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Recall_Name</Label>
+    <String>リコール</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Recall_Dec</Label>
+    <String>生産的な労働者をどこかで 空回りさせておくな。 もっと役立つ場所に 再配置しよう。 労働者は惑星を離れ、 政府のために働くか、 別の場所へ送られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 労働者は全体プールに 呼び戻される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_Name</Label>
+    <String>強制労働</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_Dec</Label>
+    <String>強制労働は労働者を 消耗させがちだが、 結果には 文句のつけようがない。 労働者本人でなければ。
+対象惑星で社会生産力を 一気に生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_TriggerName_0</Label>
+    <String>強制労働</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Forced_labor_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 労働者は引退する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_Name</Label>
+    <String>残業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_Dec</Label>
+    <String>キャリアを縮めがちだが、 残業は短期間なら確実に 労働者の生産性を高める。 残業により、 全コロニーの社会生産力が 一時的に向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_TriggerName_0</Label>
+    <String>労働者の残業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_TriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 10ターンの間、 全体ボーナス。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Worker_Overtime_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 労働者は引退する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Epiphany_Name</Label>
+    <String>エピファニー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Epiphany_Dec</Label>
+    <String>キャリアで他に何も成し 遂げられなくとも、 十分大きな 飛躍的発見をした科学者を 気にかける 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Epiphany_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon] 現在の研究プロジェクトを 完了する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_Name</Label>
+    <String>強制発明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_Dec</Label>
+    <String>創造的な仕事でさえ 強制することはできる。 ただし、 それに携わる頭脳を 燃え尽きさせがちだ。 この犠牲により大量の 研究ポイントが得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon] 1ターン限りの 大規模な研究ブーストを 提供する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Coerced_Invention_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] 科学者は引退する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_Name</Label>
+    <String>リコール</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_Dec</Label>
+    <String>時には研究者をもっと 成果を上げられる場所へ 移す必要がある。 もっと 良い顕微鏡のある惑星へ? いいとも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scientist_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Total_Research_Stat_Icon]  科学者は全体プールに 呼び戻される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_Name</Label>
+    <String>大豊作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_Dec</Label>
+    <String>今すぐ食料が必要なら、 農民がたぶん 何とかしてくれる。 ただ、 終わった後で転職を 考え直すかもしれない。 大豊作は惑星の食料生産を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_TriggerName_0</Label>
+    <String>大豊作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_TriggerDec_0</Label>
+    <String>大豊作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Bumper_Crop_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 農家は引退する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_Name</Label>
+    <String>強制労働</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_Dec</Label>
+    <String>エンジニアは自分では 大して 持ち上げられないが、 人々により上手な持ち上げ 方を指示することはできる。 ただ、 それによる不人気が キャリアを縮めがちだ。 造船所の建造力を一気に 生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_TriggerName_0</Label>
+    <String>強制労働</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_TriggerDec_0</Label>
+    <String>[ICON=Stat_Productive_Icon] 艦船建造 ポイント1000。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Forced_Labor_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] エンジニアは引退する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_Name</Label>
+    <String>追い込み</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_Dec</Label>
+    <String>今この瞬間に艦船を 仕上げる必要がある時、 エンジニアの福祉は 後回しにされることもある。 この犠牲により、 最寄りの造船所の プロジェクトが完了する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_ActionTriggerDec_0</Label>
+    <String>[ICON=MilitaryManufacturingStatIcon] 艦船建造プロジェクトを 完了する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Crunch_Time_ActionTriggerDec_1</Label>
+    <String>[ICON=Cruel_Trait_Icon] エンジニアは死亡する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_Name</Label>
+    <String>リコール</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_Dec</Label>
+    <String>エンジニアを最も 必要とされる場所へ 移そう。 正直なところ、 本人たちは気にしない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Engineer_Recall_ActionTriggerDec_0</Label>
+    <String>[ICON=Engineers_Ability_Icon]  エンジニアは全体プールに 呼び戻される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Scholar_Name</Label>
+    <String>学者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Scholar_Dec</Label>
+    <String>ちょっとした 理論的知識は、 ほぼあらゆる事業の 生産性を高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Ambassador_Name</Label>
+    <String>大使</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Ambassador_Dec</Label>
+    <String>現地の習慣や 格好いい異星式の握手に、 大使ほど通じた 者はいない。 大使は滞在中の惑星で ターン毎に 10影響力ポイントを 生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Statesmen_Name</Label>
+    <String>政治家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Statesmen_Dec</Label>
+    <String>外交官は政治家として 静かな生活へ引退できる。 その過程で、 現在定住している惑星に 1000の影響力を 生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Diplomat_Recall_Name</Label>
+    <String>リコール</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Diplomat_Recall_Dec</Label>
+    <String>大使を最も 必要とされる場所へ 移そう。 あなたを本当に気に 入っている 人々のところかもしれないし、 本当に、 本当に 嫌っている 人々のところかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Mogul_Name</Label>
+    <String>大物実業家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_Dec</Label>
+    <String>起業家は会社を上場させ、 自らは莫大な富を、 政府には 5000クレジットの キャピタルゲインをもたらす。 完了後に引退する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_TriggerName_0</Label>
+    <String>大物実業家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_TriggerDec_0</Label>
+    <String>[ICON=Wealthy_Icon] 5,000クレジットを 提供する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Mogul_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] 大物実業家は引退する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Saboteur_Name</Label>
+    <String>破壊工作員</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Saboteur_Dec</Label>
+    <String>爆発物、 インフラ、 裏切りの 専門家である 破壊工作員は、 敵の一日を台無しにし、 さらにそれ 以上のことをする。
+[ICON=Stat_Productive_Icon] 惑星を放射能汚染する。 レベル5が必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_Name</Label>
+    <String>銀河ツアー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_Dec</Label>
+    <String>セレブリティをツアーに 送り出せば、 影響力(とアルバムの 売上)が大きく伸びる。 ツアーにより全体の 影響力がそこそこ 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_TriggerName_0</Label>
+    <String>銀河ツアー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_TriggerDec_0</Label>
+    <String>銀河ツアー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Promotion_Galactic_Tour_ActionTriggerDec_0</Label>
+    <String>[ICON=Cruel_Trait_Icon] セレブリティは引退する。</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

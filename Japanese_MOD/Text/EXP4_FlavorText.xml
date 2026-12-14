@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>画面に 映っている 不潔な[BR]汚染物質の生物は 何なんだ?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>良い一日を。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>コラスよ、 あなた方とその同族に 会えて嬉しい。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>あなたにも、 ドラス。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>	
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>コラスよ、 礼儀をわきまえろ。 お前たちを [BR]怖がる者などここには 一人も居ない。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>どれほど良い日になるか 見てみよう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>	
+
+
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>さっさとしろ、 エイリアンのクズが。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>こんにちは、 異星人。 あなた方との 通信にはいつでも時間を 割きますよ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>我々の一員でないとは、 なんと惨めな生を 送っていることか。 それももうすぐ終わる。 お前にも、 お前の同類全てにもな。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>誰もがドラスを 平和的な民と知っている。 お前たちが我々を戦争へと 駆り立てたことに、 誰もが驚くだろう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>異星人よ、 お前たちは自分の強さを 証明した。 [BR]もう戦いは終わりだ。 それぞれ傷の手当てを [BR]しようではないか。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>共にこの暴力を 終わらせましょう。 銀河全体が、 私達に違いを脇に 置くよう懇願しています。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>いいか、 エイリアン。 これは オファーであり[BR]贈り 物だ。 受け取らないのは 愚かだぞ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>あらゆる面で互いに 有益な申し 出をお持ちしました。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>エイリアンよ、 オファーを受け入れよう。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>この申し出は確かにあなた 方にとって有益です。 受け入れましょう。 私達にとって有益か? たぶんね。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>銀河は 汚いエイリアンだらけだ。 [BR]吐き気がするほどにな。</Text>
+			<Text>その醜い顔から発せられる 音に[BR]飽きたことは 無いのか? 私は飽きた。</Text>
+			<Text>くだらん話で双方の時間を 無駄にしないでくれ。 [BR]特に私の時間をな。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>会話をしに来たのですね。 良いことです。 私達はこういうのが 好きです。</Text>
+			<Text>言葉の交換は思考の 交換につながる。 アイデアの種まき! それ自体が 強力なアイデアです。</Text>
+			<Text>ほら、 我々の同輩、 もう一つの強大な文明だ。 あなた 方のような方にはいつでも 時間を割きますよ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+
+
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>話せてよかったよ、 コラス。</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_KORATH</SpeakerFaction>
+			</Requirements>
+			<Text>今日はいつにもまして 醜いな。</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>こちらこそ話せて 嬉しいよ、 ドラス。</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>EXP4_FACTION_DRATH</SpeakerFaction>
+			</Requirements>
+			<Text>目を光らせているぞ、 ドラス。</Text>
+			<PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+	</FlavorTextDef>
+
+</FlavorTextDefs>

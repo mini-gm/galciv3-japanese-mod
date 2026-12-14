@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Retribution_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンギへの ハイパーゲートに到達した ケイシー大佐は、 テレナンスの欠片を携えて 第一艦隊へと急ぐ。 手遅れでなければよいのだが。
+
+欠片には災厄を 無力化する 力があるかもしれない。 だが復讐への渇望と災厄の 力は、 D.L. ブラッドリーが 抗うにはあまりに 強すぎるのではないか? ドレンジンは人類が 登場するずっと 前から宇宙の疫病だった。 数え切れない文明を 隷属させ、 何十億もの命を 奪ってきた。 D.L. がその罪の報復を 果たすのを、 我々は本当に 阻止しようとすべきなのだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>テレナンスの最後の欠片は 失われ、 それと共に、 D.L. ブラッドリーが災厄を 使ってドレンジンを 滅ぼすのを止める望みも 潰えた。 こうして、 この宇宙の 破滅によってのみ終わる 一連の 出来事ーードラジノールの 循環ーーが始まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々と第一艦隊の 間にある、 支配下の最後のコロニーに 到達しました。 宙域の反対側に、 ドレンギへ 直結する ハイパーゲートがあります。
+
+しかし、 セイラン・コンティンジェンシーがハイパーゲート周辺を要塞化しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を欠片へ導いたのは 彼らの警告なのだから、 セイランは 協力してくれるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは ハイパーゲート付近のほぼ 全ての星系に植民するか、 宇宙基地を 建設しています。 まるで我々がこの道を 通らねばならないことを 知っていて、 何らかの理由で 迎え撃とうとしているかのようです。
+
+多数の艦船の反応を 捉えています。 我々を助けに 来たのではないような 気がします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が彼らの 頼んだとおりのことをしていると、 納得させればいいだけだ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こっそり彼らをすり 抜けられる。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Briefing2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>邪魔をされている 暇はない。 必要なら戦って突破する。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランは呼びかけに 応答しません。 交渉する 気はないようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>手遅れになる前に 連絡してくることを 願うしかないな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最優先の目標は欠片を 艦隊に届けることです。 全力を挙げて ヴァルキリーを ハイパーゲートまで 護衛すべきです。 他のことはどうでもいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全ての望みを1隻の艦に 託すのは気が進まないが、 残念ながら君の 言うとおりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らの戦力は手強い。 全ての基地を 根こそぎにするには 時間がかかるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_BriefingResponse3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>邪魔をするなら、 代償を払わせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 ついに私達の警告の真実に 気づいてくださって 嬉しく思います。
+
+しばらく前からあなたの 到着をお待ちしていました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちの警告のおかげで、 テレナンスの最後の欠片に 辿り着けた。 これで君たちが 恐れる破滅を止められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かにそうでしょう。 ですが、 もはや人類にこの問題の 解決を 任せることはできません。
+
+欠片を私達に 引き渡してください。 私達の管理下に置いたら、 残存戦力を率いて ハイパーゲートを通り、 私達自身の手でD.L. ブラッドリーを 今度こそ止めます。 これをやり遂げると 信頼できる者は 他にいないのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>欠片は渡さない。 戦争を止めたいなら道を 開けろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この最後の日々についての 私達の知識は 曇っています。 この任務を他のどの 種族にも 任せるわけにはいきません。
+
+欠片を引き渡せば友として 別れましょう。 抵抗するなら、 どんな犠牲を払ってでも 奪うほかありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>道を開けてくれれば、 D.L. ブラッドリーに欠片を 賢明に使わせると 約束する。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちに 邪魔をさせるわけにはいかない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContact3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>話し合いの時は終わった。 君たちの妨害は忘れない。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse1Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念ですが、 この件ではもう危険を 冒すわけにはいかないのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse1Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ならば我々の間は戦争だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse2Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河を救うために人類との 戦争が必要なら、 私達はためらいません。 こうならざるを 得なかったことを、 ただ悲しく 思うばかりです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse2Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは君たちが 選んだ戦争だ。 我々ではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse3Award_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方の本性が 明らかになった今、 どんな犠牲を 払ってでもあなた方を 止めるほかありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanContactResponse3Award_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その犠牲は君たちの 想像をはるかに 超えるものになるぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Activity1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大量の通信を 傍受しています。 セイランが全予備戦力を 投入しているようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Activity1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>気づかれずにすり 抜けるという 案はこれまでだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Activity2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ハイパーゲートから エネルギー反応。 セイランが増援を 送り込んでいます。
+
+思ったほど簡単には 到達できないかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_Activity2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>力押しだけではこの 戦いには勝てない。 さらに動きがあれば 報告してくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanTaught_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ハイパーゲートには 辿り着けません。 今この瞬間も、 ハイパーレーンを通って 増援がなだれ 込んでいます。 こんな結末である 必要はないのです。
+
+今すぐ欠片を引き渡せば 生き延びられます。 拒むなら、 一斉射撃を 命じるほかありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ThalanTaught_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>答えはもう 分かっているだろう。 通信を切れ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_UncoverHGB1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランのフリゲートが ハイパーゲートを 通過してきました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_UncoverHGB2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイランの増援が ハイパーゲートを通って 次々と現れています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_UncoverHGRelic_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ハイパーゲートから 大規模なエネルギーの 急上昇を検出。 主力艦が向かってきます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方は勝ったと 思っているでしょうが、 私達全員を 破滅させたかもしれません。 人類も、 ドレンジンも、 セイランも ーー私達全員を、 そして銀河もろとも。
+
+今となっては、 あなた方にブラッドリーを 説得して、 彼が進む道から引き 返させ、 私達全員を 救う力があることを 願うしかありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もっと早く我々を 信頼してくれていれば、 双方の多くの命が 救われたはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はドラジノールの 循環を永遠に 終わらせる運命にあると 信じていました。 どうやら私達は 間違っていて、 傲慢と見当違いの誇りに 狂信で 目をくらまされていたようです。
+
+今やあなた次第です、 ケイシー大佐。 銀河の運命はあなたの手の 中にあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>正すのに 遅すぎることはない。 我々に続いて ハイパーゲートを通り、 ブラッドリーと 対峙する我々の側に 立ってくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君たちの過ちは全てを 失わせた。 だが私がブラッドリーを 止める。 そうすれば君たちの犠牲も 無駄にはならないかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリーは私が 止める。 だが君たちの妨害は 忘れない。 銀河の静かな片隅を 見つけて隠れることを 勧めるよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ReachHypergate3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争における私達の 役目は終わりました。 少なくとも、 私達の長い使命も、 良くも 悪くもまもなく 終わります。 幸運を祈ります、 ケイシー大佐。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_HypergateLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者め、 これでどちらも災厄を 阻止するのに間に 合わなくなった。 あなた方は私達全員を 破滅させたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Retribution_Mission3_ValkyrieLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争におけるあなたの 役目は終わりです、 ケイシー大佐。 欠片は私達が持っていき、 なすべきことをなします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

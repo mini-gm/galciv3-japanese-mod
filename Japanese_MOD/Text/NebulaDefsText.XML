@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <!-- Created with the Gal Civ 3 Editor -->
+  <!-- NebulaDefsText.XML -->
+
+
+  <StringTable>
+    <Label>NormalNebula_Name</Label>
+    <String>星雲 -75% 移動力</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>NormalStorm_Name</Label>
+    <String>塵の雲
+-100% 防御システム</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GasStorm_Name</Label>
+    <String>ガス雲
+-25% 戦術移動力
+-50% 移動力 - センサー</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>RadiationStorm_Name</Label>
+    <String>放射線嵐
+-25% HP
+-50% 移動力 - センサー</String>
+  </StringTable>
+
+</StringTableList>

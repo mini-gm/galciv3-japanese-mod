@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+
+<!-- UnitText.xml -->
+  
+  <StringTable>
+    <Label>UNIT_IDLE</Label>
+    <String>待機中</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNIT_IDLE_ON_PLANET</Label>
+    <String>%s で待機中</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNIT_TRAVELING_TO</Label>
+    <String>%s に移動中</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNIT_ASSIGNED_ON</Label>
+    <String>%s に割り当て中</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UNIT_SPYING_ON</Label>
+    <String>%s を諜報中</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>UNIT_SPEAKING_WITH</Label>
+    <String>%s と対話中</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>UNIT_IN_SHIP_RESERVE</Label>
+    <String>艦船を待機中</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>STATIONED_GENERAL</Label>
+    <String>駐屯地の将官</String>
+  </StringTable>
+  
+</StringTableList>

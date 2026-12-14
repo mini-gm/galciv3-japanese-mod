@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_DrenginTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_DrenginTechTree_Name</Label>
+    <String>帰還編ドレンジンのツリー</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_Name</Label>
+    <String>搾取の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_ShortDec</Label>
+    <String>労働力を搾取する能力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIndustrialSpecialization_Dec</Label>
+    <String>住民に無理やり言うことを 聞かせるのが、 常に最善のやり方とは 限らない。 だが、 ほぼ常に 最速のやり方ではある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_Name</Label>
+    <String>労働管理</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_ShortDec</Label>
+    <String>奴隷の無駄遣いをやめる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginConstructionOptimization_Dec</Label>
+    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_Name</Label>
+    <String>奴隷制への注力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_ShortDec</Label>
+    <String>奴隷を最も得意な仕事に 就かせ始める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginManufacturingFocus_Dec</Label>
+    <String>奴隷を最も得意な仕事に 使い始めれば、 あるいはそういうふうに 繁殖させれば、 何もかもがより 効率的になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_Name</Label>
+    <String>研究者の動機付け</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_ShortDec</Label>
+    <String>賢い奴隷をもっと 賢くする。 あるいは安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginResearchOptimization_Dec</Label>
+    <String>賢い奴隷からもっと知恵を 絞り出すのは難しい。 とても壊れやすいからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_Name</Label>
+    <String>搾り取りへの注力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_ShortDec</Label>
+    <String>賢い奴隷をもっともっと 賢くさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTechnologicalFocus_Dec</Label>
+    <String>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPlanetarySpecialization_ShortDec</Label>
+    <String>惑星をむりやり良くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPlanetarySpecialization_Dec</Label>
+    <String>惑星をより良く、 より生産的にするのは、 征服するよりずっとつまらない。 だが、 かなり 重要なことでもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalOptimization_ShortDec</Label>
+    <String>惑星にむりやり食料を 増産させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalOptimization_Dec</Label>
+    <String>肉用作物と植物作物を 異星でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginFarmingFocus_ShortDec</Label>
+    <String>惑星にむりやり効率よく 食料を作らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginFarmingFocus_Dec</Label>
+    <String>肉用作物の仕事は臭くて 不快だ。 だが、 それを誇りに 思わない 理由にはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalMastery_ShortDec</Label>
+    <String>惑星にむりやり食料の 成長を最大化させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAgriculturalMastery_Dec</Label>
+    <String>今や食料をあまりに 効率よく作れるので、 惑星は余ったドレンジンと 奴隷であふれ返っている。 ついに奴らの悪臭が、 肉用作物の悪臭を 上回った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_Name</Label>
+    <String>環境のぶん殴り</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_ShortDec</Label>
+    <String>惑星を 力ずくでさまざまな用途に 向くようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnvironmentOptimization_Dec</Label>
+    <String>研究奴隷どもが、 土地を叩きのめして 望みどおりの 形にする巧妙な新手法を 見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginColonizationFocus_ShortDec</Label>
+    <String>奴隷どもを過酷な世界に 完全に適応させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginColonizationFocus_Dec</Label>
+    <String>研究奴隷どもが、 過酷な世界の住人の 暮らしを快適にする方法を 見つけた。 快適にするなど 我々らしくない。 どうしてこんな手違いが 起きたのかわからない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBiospherePerfection_ShortDec</Label>
+    <String>奴隷どもを、 もっとも過酷な世界に 完全に適応させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBiospherePerfection_Dec</Label>
+    <String>もっとも過酷な世界に 住む者たちも、 もはやそのために 苦しまずに済む。 今後、 すべての苦しみは 意図的なものとする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInterstellarSpecialization_ShortDec</Label>
+    <String>艦船をさまざまな面で 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInterstellarSpecialization_Dec</Label>
+    <String>軍艦を宇宙に送り出すのは 実に楽しい。 研究奴隷どもは、 それをもっとうまくやる 方法をいくつか考え 出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIonOptimization_ShortDec</Label>
+    <String>イオンドライブを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginIonOptimization_Dec</Label>
+    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもによる 面倒な作業が大量に要る。 もしそれ(エンジン)を 少しでも効率化できれば、 それ(奴隷ども)は 少なくて済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarpFieldFocus_ShortDec</Label>
+    <String>ワープエンジンを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarpFieldFocus_Dec</Label>
+    <String>我々が何か新しいものを 作るたびに、 奴隷どもは決まって 後から改良の方法を 見つける。 なぜ奴隷どもが一度で 正しくできないのかは、 大いなる困惑と鞭打ちの 種だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHyperwarpMastery_ShortDec</Label>
+    <String>ハイパーワープドライブを 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHyperwarpMastery_Dec</Label>
+    <String>研究奴隷どもは、 エンジンはもう 十分強力だと泣き言を 言い、 これで満足かと 尋ねてきた。 そこで確かめてみた。 満足していなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorOptimization_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorOptimization_Dec</Label>
+    <String>研究奴隷の一部は、 仕事が 安全そうだという理由で センサーの 研究にことさら興味を 示している。 やる気を保たせるため、 安全でなくしておこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnergyFieldFocus_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEnergyFieldFocus_Dec</Label>
+    <String>センサーシステムに 研究奴隷どもをもっと 投げ込めば、 効率はきっと 上がるだろう。 文字どおり投げ 込むわけではないが、 いや...... よし、 文字どおり投げ 込んでみよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorMastery_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSensorMastery_Dec</Label>
+    <String>研究奴隷どもは、 この宇宙の 性質のせいでこれ 以上遠くは見えないと 文句を言っている。 宇宙を 鞭打つよう命じたが、 その間にも、 実行できる 効率化をいくつか 見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPrecursorRelicFocus_ShortDec</Label>
+    <String>プリカーサーの遺物を 力ずくで役立たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPrecursorRelicFocus_Dec</Label>
+    <String>これらプリカーサーの 遺物は、 我々の社会に 不可解な 恩恵をいくつももたらしている。 どうしてそうなるのかはよくわからないが、 もっと効き目を 上げさせるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportOptimization_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportOptimization_Dec</Label>
+    <String>生命維持装置の改良は、 不要に聞こえて 実はそうでないものの 一つだ。 生命削減装置を目的地まで 届けるには、 この生命維持装置が 必要なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSupportFieldFocus_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginSupportFieldFocus_Dec</Label>
+    <String>研究所に斧を持った巨漢の ドレンジンを一人、 何も言わずにただ 立たせておいた。 研究者どもはほとんど 即座に、 センサーの 改良点をいくつも 見つけた。 なんと幸運な偶然だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportMastery_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLifeSupportMastery_Dec</Label>
+    <String>生命維持装置を良くすれば 艦船も良くなる。 だがもっと重要なのは、 艦船のクルーに屈辱を 与えるのにも 役立つことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalSpecialization_ShortDec</Label>
+    <String>奴隷どもを軌道上の作業に 力ずくで熟達させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalSpecialization_Dec</Label>
+    <String>軌道上の奴隷どもを何かに 縛りつけておくと、 そう簡単には 漂っていかないとわかった。 この「ひも」技術は、 さまざまな改良への扉を 開くはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginZeroGravityOptimization_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginZeroGravityOptimization_Dec</Label>
+    <String>宇宙で物を作るときに 使い潰す奴隷どもが 減ったおかげで、 年老いた賢い奴隷どもが 良いアイデアをたくさん 持っていることがわかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalConstructionFocus_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginOrbitalConstructionFocus_Dec</Label>
+    <String>超巨大な艦船を造るのは 超楽しくて興奮する。 考えれば 考えるほど巧妙な アイデアが浮かび、 ますます興奮してしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHullMastery_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHullMastery_Dec</Label>
+    <String>我々の艦船はとても 大きいので、 建造でいちばんの難題は、 たいてい奴隷どもを 迷子にさせないことだ。 新しい「二人一組制度」によって、 建造の効率がさらに 上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCarrierFocus_ShortDec</Label>
+    <String>空母を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCarrierFocus_Dec</Label>
+    <String>問題にドレンジンをもっと 投げつけるのは、 その問題を解決する、 少なくとも消し 去る良い方法だ。 まさにそのために空母を 改良すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLogisticalOptimization_ShortDec</Label>
+    <String>さまざまな兵站業務を 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginLogisticalOptimization_Dec</Label>
+    <String>宇宙で物を撃つのは 最高だ。 だがそのためには、 まず大量の物を 運ばなければならない。 本当に大量にだ。 退屈だ。 だがこれが上達しなければ 撃たせてもらえない。 だから逃げられない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWeaponsSpecialization_ShortDec</Label>
+    <String>兵器を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWeaponsSpecialization_Dec</Label>
+    <String>宇宙に惨禍と 破壊をまき散らす特定の 方法に研究を絞れば、 たぶんもっと 速くまき散らせるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponOptimization_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponOptimization_Dec</Label>
+    <String>研究奴隷どもは、 最新世代のマテリアルを 使えばビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHighEnergyFocus_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginHighEnergyFocus_Dec</Label>
+    <String>ビーム兵器をより良く、 少なくともより 明るくすることは、 ドレンジンの発明の 才という朗報を銀河の他の 種族に 広める素晴らしい方法だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponMastery_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBeamWeaponMastery_Dec</Label>
+    <String>ちっぽけな 研究奴隷どもは、 物理法則のせいで ビーム兵器はこれ 以上効率化できないと 言う。 「なら新しい物理法則を 発明しろ!」と 怒鳴ってやった。 奴らはいま取り 組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMissileOptimization_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMissileOptimization_Dec</Label>
+    <String>何千もの小惑星や 標的ドローン、 そしてうっかり射撃場の 奴隷どもを消し飛ばした 結果、 ミサイルの 改良案がいくつも 得られた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarheadFocus_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginWarheadFocus_Dec</Label>
+    <String>研究奴隷どもは、 ミサイルシステムの弾頭に 気を配れば、 もっといい爆発が 得られると 考えているらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPayloadMastery_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPayloadMastery_Dec</Label>
+    <String>ミサイルはもう少し安く、 軽くできると思う。 研究奴隷どもの時間は 相当食われるだろうが、 奴らに 趣味などないようにしてあるから、 準備は万端だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticOptimization_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticOptimization_Dec</Label>
+    <String>キネティック兵器を 改良すれば、 食料種族をより速く食料に 変えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticAccelerationFocus_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticAccelerationFocus_Dec</Label>
+    <String>研究奴隷どもは最新の 超伝導体にとても 興奮している。 すぐ興奮する連中なのだ。 そのうえ超伝導体で キネティック兵器が 良くなると言う。 これで皆が興奮している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticMastery_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginKineticMastery_Dec</Label>
+    <String>研究奴隷どもは正気を 失う寸前まで鞭打たれ、 キネティック兵器はほぼ 限界まで良くなったと 報告してきた。 念のため、 もうちょっとだけ 鞭打っておこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMilitarySpecialization_ShortDec</Label>
+    <String>軍隊を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginMilitarySpecialization_Dec</Label>
+    <String>兵士と銃は良いものだし、 我々は大好きだ。 もっと増やすべきだ。 もっと良いものも! そしてさらに増やすのだ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInvasionOptimization_ShortDec</Label>
+    <String>独創的な侵攻戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginInvasionOptimization_Dec</Label>
+    <String>臆病な食料種族を 宇宙から追い払っても、 地上まで 追いかけなければならない。 追いかけさせられたことに 怒ってやるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginGravitationalFocus_ShortDec</Label>
+    <String>危険なほど独創的な 侵攻戦術を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginGravitationalFocus_Dec</Label>
+    <String>非倫理的な行為の 進歩のおかげで、 どんな食料種族の 地上部隊でも 柔らかく下ごしらえできる 新しい手がいくつか手に 入った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveFocus_ShortDec</Label>
+    <String>防衛を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveFocus_Dec</Label>
+    <String>食料種族が我々の故郷を 攻撃しようなどとしたら、 奴らの 小賢しい小細工もろとも 迎え撃てるようにしておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveSpecialization_ShortDec</Label>
+    <String>艦船を力ずくで 死ににくくする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDefensiveSpecialization_Dec</Label>
+    <String>艦船に銃でないものを 与えるというのは、 わけのわからない考えだ。 だが、 それで銃をもっと 使えるようになるのなら、 まあ良いのだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldOptimization_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldOptimization_Dec</Label>
+    <String>研究奴隷どもが、 戦闘での シールドシステムの 挙動についての報告を 見直し、 可能な改良点をいくつか 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBarrierSystemFocus_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginBarrierSystemFocus_Dec</Label>
+    <String>新しい研究奴隷どもを 連れてきた。 奴らは 古い連中より シールドをうまく 扱えるし、 古い連中は 打ちのめすべきだと 言っている。 奴隷どもの間に 情けはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldMastery_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginShieldMastery_Dec</Label>
+    <String>古い研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPointDefenseOptimization_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンスシステムを最適化する方法はまだいくつもある。 もっとも、 臆病な防御技術に労力を 割く気があればの話だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCounterMeasureFocus_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCounterMeasureFocus_Dec</Label>
+    <String>強力な送信機と一緒に 部屋に 数日閉じ込めたところ、 研究奴隷どもは皆頭痛を 抱えたが、 同時にECMシステムを 改良する巧妙な 方法もいくつか見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDroneSystemMastery_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムを 少しでも効率化できれば、 コストや重量を 大きく削れるはずだ。 新しい銃の 研究とほぼ同じくらい 良いことだろう、 たぶん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorOptimization_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorOptimization_Dec</Label>
+    <String>装甲は良いものだし、 正直者だ。 我々は大好きだ。 もっと良くするべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorFocus_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorFocus_Dec</Label>
+    <String>装甲が複雑になってきた。 ややこしくて良くない。 だが我々を 長生きさせてくれるので、 やはり良いものだ。 改良は難しくなったが、 それでもやるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorMastery_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginArmorMastery_Dec</Label>
+    <String>我々の装甲は、 よほど凶暴な 食料種族でもない限り 傷つけられないほど厚い。 だが、 まだ少しは軽く、 安くできるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticSpecialization_ShortDec</Label>
+    <String>言葉を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticSpecialization_Dec</Label>
+    <String>自分の話す言葉に気を 配るなど、 この上なく 退屈なくだらない作業だ。 だが上達すれば、 食料種族を説得して 自ら柔らかく 下ごしらえさせられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalSpecialization_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalSpecialization_Dec</Label>
+    <String>すべてのドレンジンと 奴隷どもを、 いかに効率的な征服軍へと 組織するかは、 とても、 とても重要だ。 退屈な意味でだが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalFocus_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalFocus_Dec</Label>
+    <String>いちばん弱くて 青白い奴隷どもが、 我々の民を 組織する新しい 方法をいくつか考え 出した。 これで 食料種族をもっとうまく 食べられるようになるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_Name</Label>
+    <String>ドレンジン化 - 政治の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginPoliticalMastery_Dec</Label>
+    <String>適切な技術さえあれば、 我々の政治体制を人々の 顔に直接注入できるようになる。 これで政治というもの 全体がずっと楽になり、 正直に言えば、 もっと楽しくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticOptimization_ShortDec</Label>
+    <String>条約を力ずくで改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginDiplomaticOptimization_Dec</Label>
+    <String>外交条約は、 食料種族に物を差し 出させるのにうってつけの 方法だ。 その物を使えば、 食料種族を食べに 行く艦船を作れる。 外交もなかなか 楽しいではないか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAllianceFocus_ShortDec</Label>
+    <String>同盟を無理やり改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginAllianceFocus_Dec</Label>
+    <String>同盟とは奇妙な概念だが、 要するに、 食べるとしても最後に 回す食料種族のことだ。 気に食わない考えだが、 筋ばかりの食料種族が 相手なら 理にかなうかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalOptimization_ShortDec</Label>
+    <String>文化を無理やり改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalOptimization_Dec</Label>
+    <String>芸術品作りに時間と エネルギーを費やすのは 不愉快だ。 せめて芸術品を 効率よく 作るくらいはしよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalFocus_ShortDec</Label>
+    <String>文化を 無理やり集中させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCulturalFocus_Dec</Label>
+    <String>芸術品を特定の者たちに 好まれるように作れば、 その者たちは我々をもっと 好きになる。 選択の余地は与えない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCommerceSpecialization_ShortDec</Label>
+    <String>経済を無理やり改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginCommerceSpecialization_Dec</Label>
+    <String>「標的型」経済政策と 言うと、 実に刺激的で軍事的に 聞こえる。 だが中身は違う。 相変わらず退屈な表計算の ゴミだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEconomicFocus_ShortDec</Label>
+    <String>経済を無理やり改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginEconomicFocus_Dec</Label>
+    <String>金を稼ぐ役目の ドレンジンと奴隷どもは、 さらに稼ぐための 巧妙な手口をいくらでも 思いつく。 少々みっともないくらいだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeOptimization_ShortDec</Label>
+    <String>トレーダーに特定の市場を 狙わせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeOptimization_Dec</Label>
+    <String>トレーダーどもを 説き伏せ、 お得さと 大きな価値という脅しで 特定の市場を 威嚇させれば、 収入を増やせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeFocus_ShortDec</Label>
+    <String>トレーダーに特定の市場を 狙わせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginTradeFocus_Dec</Label>
+    <String>蹂躙したい特定の 経済分野に、 ドレンジンの トレーダーという脅威を 引き続き浴びせるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginApprovalFocus_ShortDec</Label>
+    <String>さまざまな惑星を 無理やり幸せにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_DrenginApprovalFocus_Dec</Label>
+    <String>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</String>
+  </StringTable>
+ 
+</StringTableList>

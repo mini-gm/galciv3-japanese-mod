@@ -1,0 +1,1340 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Haven_DrenginTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Haven_DrenginTechTree_Name</Label>
+    <String>ヘイヴン・ドレンジン・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginImperialismTech_Name</Label>
+    <String>帝国主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginImperialismTech_ShortDec</Label>
+    <String>新しい惑星は、 侵攻するよりコロニー 化するほうが安上がりだ。 面白みには欠けるがな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginXenoExpoltation_Name</Label>
+    <String>異星人搾取</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginXenoExpoltation_ShortDec</Label>
+    <String>役立たずの入植者どもを、 何か役に立つ仕事に 就かせろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIndustrialSpecialization1_Name</Label>
+    <String>労働搾取</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIndustrialSpecialization2_Name</Label>
+    <String>精神搾取</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIndustrialSpecialization3_Name</Label>
+    <String>産業搾取</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIndustrialSpecialization3_ShortDec</Label>
+    <String>製造センターと 研究センターのコストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveryTech_Name</Label>
+    <String>異星人奴隷制</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveryTech_ShortDec</Label>
+    <String>小僧どもに、 より高度な施設を 無理やり建設させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginConstructionOptimization1_Name</Label>
+    <String>鎖つなぎ労働の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginConstructionOptimization2_Name</Label>
+    <String>奴隷の長寿化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginConstructionOptimization3_Name</Label>
+    <String>奴隷の選別保持</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMechanizedSlaveryTech_Name</Label>
+    <String>機械化奴隷制</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMechanizedSlaveryTech_ShortDec</Label>
+    <String>適切な道具があれば、 奴隷どもはもっと多くを 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginManufacturingFocus1_ShortDec</Label>
+    <String>奴隷どもに銃への関心を 持たせろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginManufacturingFocus2_ShortDec</Label>
+    <String>もっとも弱い奴隷どもを 間引け。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginManufacturingFocus3_ShortDec</Label>
+    <String>食べる量が少なく、 長持ちする奴隷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveMastersTech_Name</Label>
+    <String>奴隷監督</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveMastersTech_ShortDec</Label>
+    <String>奴隷による製造技術を 極める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlavePits_Name</Label>
+    <String>奴隷収容坑</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlavePits_ShortDec</Label>
+    <String>利用できる奴隷を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveMills_Name</Label>
+    <String>奴隷工場</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveMills_ShortDec</Label>
+    <String>安い奴隷よりいいものは、 本当に安い奴隷だけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArtificialSlaves_Name</Label>
+    <String>人工奴隷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArtificialSlaves_ShortDec</Label>
+    <String>奴隷を クローニングするほうが、 育つのを待つよりずっと 早い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPersuasiveResearch_Name</Label>
+    <String>説得による研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPersuasiveResearch_ShortDec</Label>
+    <String>もっとも賢い奴隷どもを、 さらに賢くさせろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization1_Name</Label>
+    <String>創造的な動機付け</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization1_ShortDec</Label>
+    <String>創造的な動機付けの技法を 用いて研究を向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization2_Name</Label>
+    <String>創造的な居住</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization2_ShortDec</Label>
+    <String>同じ広さに、 より多くの研究奴隷を 詰め込め。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization3_Name</Label>
+    <String>創造的な資源活用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchOptimization3_ShortDec</Label>
+    <String>研究者がいるのに、 被験体が要るか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchExtraction_Name</Label>
+    <String>研究抽出</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchExtraction_ShortDec</Label>
+    <String>奴らの 賢い小さな脳から アイデアを抽出しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIntelligenceAmplification_Name</Label>
+    <String>知性増幅</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIntelligenceAmplification_ShortDec</Label>
+    <String>奴隷の知性を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDeeperKnowledge_Name</Label>
+    <String>神秘の知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDeeperKnowledge_ShortDec</Label>
+    <String>拷問を減らした研究施設を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginQuantumUnderstanding_Name</Label>
+    <String>苦痛なき理解</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginQuantumUnderstanding_ShortDec</Label>
+    <String>拷問のない研究施設を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeyondMortality_ShortDec</Label>
+    <String>超拷問研究施設を 建設できるようになる。 文明のアセンションへの 準備を整える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchCoordination_Name</Label>
+    <String>奴隷連携</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResearchCoordination_ShortDec</Label>
+    <String>奴隷どもに話をさせるのは 危険だが、 必要だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginNeroLinking_ShortDec</Label>
+    <String>奴隷どもの 脳をつなぎ合わせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetaryImprovement_Name</Label>
+    <String>惑星搾取</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetaryImprovement_ShortDec</Label>
+    <String>新しい惑星を鞭打って、 使える形に仕立て 上げねばならん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetarySpecialization1_ShortDec</Label>
+    <String>惑星にもっと食料を 生産させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetarySpecialization2_ShortDec</Label>
+    <String>惑星にもっと奴隷どもを 生み出させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetarySpecialization3_ShortDec</Label>
+    <String>惑星の生産性を 高めさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>我々の家畜を異星の環境に 適応させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalOptimization1_ShortDec</Label>
+    <String>肉作物をもっと 肉々しくする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalOptimization2_ShortDec</Label>
+    <String>肉農場をもっと 効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalOptimization3_ShortDec</Label>
+    <String>肉農場の維持費を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIntensiveFarming_ShortDec</Label>
+    <String>高密度肉農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFarmingFocus1_ShortDec</Label>
+    <String>肉作物をさらに 肉々しくする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFarmingFocus2_ShortDec</Label>
+    <String>肉農場をさらに 効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFarmingFocus3_ShortDec</Label>
+    <String>肉農場の維持費をさらに 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLosslessFarming_Name</Label>
+    <String>肉の木</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLosslessFarming_ShortDec</Label>
+    <String>異種肉農場の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalMastery1_ShortDec</Label>
+    <String>肉作物の収穫量を 最大化する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalMastery2_Name</Label>
+    <String>精力農法</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAgriculturalMastery2_ShortDec</Label>
+    <String>肉農場が人口の成長を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveringRecycling_Name</Label>
+    <String>奴隷リサイクル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSlaveringRecycling_ShortDec</Label>
+    <String>再利用された奴隷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginProteinResequencing_Name</Label>
+    <String>タンパク質再配列</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginProteinResequencing_ShortDec</Label>
+    <String>タンパク質配列農場の 建設が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPopulationEnhancement_Name</Label>
+    <String>生体強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPopulationEnhancement_ShortDec</Label>
+    <String>人口を無理やり強く、 長生きにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBioReplication_ShortDec</Label>
+    <String>役に立つ奴隷の クローニングを始める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnvironmentalEngineering_ShortDec</Label>
+    <String>惑星を叩きのめして 服従させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginExtremeWorldColonization_ShortDec</Label>
+    <String>奴隷どもを 無理やり過酷な惑星に 住まわせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAtmosphericCleansing_ShortDec</Label>
+    <String>奴隷どもを 無理やり放射性惑星や 有毒型惑星で生きさせ、 死なせる。 ほとんどは死ぬ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTerraformingTech_ShortDec</Label>
+    <String>ひどい惑星を 少しはましにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHabitatImprovement_ShortDec</Label>
+    <String>どれほど手に 負えない土地も叩いて形を 整える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSoilReclamation_ShortDec</Label>
+    <String>ほぼ無から使える土壌を 作る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnvironmentalResequencing_ShortDec</Label>
+    <String>まだ存在すらしない大陸を 使ってやろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEngineeringTech_ShortDec</Label>
+    <String>ハイパードライブと 超小型船体を 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarTravel_ShortDec</Label>
+    <String>軟弱者どもに空気を 増やし、 センサーと ハイパードライブも 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarSpecialization1_ShortDec</Label>
+    <String>艦船を無理やり速くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarSpecialization3_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIonDriveTech_ShortDec</Label>
+    <String>もっと燃料を 食うハイパードライブを 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIonOptimization1_ShortDec</Label>
+    <String>艦船を無理やり速くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIonOptimization2_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIonOptimization3_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarpFieldTheory_ShortDec</Label>
+    <String>ハイパーフィールドを 重ねがけできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarpFieldFocus1_ShortDec</Label>
+    <String>艦船を無理やりもっと 速くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarpFieldFocus2_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarpFieldFocus3_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHyperwarpWaves_ShortDec</Label>
+    <String>ハイパードライブをもっと ハイパーにできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHyperwarpMastery1_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHyperwarpMastery2_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginStellarFoldingTech_ShortDec</Label>
+    <String>究極のハイパードライブを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHyperfieldProjection_ShortDec</Label>
+    <String>友軍の艦船を 無理やり速くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGravityFieldManipulation_ShortDec</Label>
+    <String>艦船を 無理やり機敏にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHyperfieldDisruption_ShortDec</Label>
+    <String>敵艦を無理やり遅くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginStellarFieldProjection_ShortDec</Label>
+    <String>友軍の艦船を 無理やりもっともっと 速くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarSurvey_ShortDec</Label>
+    <String>惑星を 見るためのもっといい 道具を 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSensorOptimization1_ShortDec</Label>
+    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSensorOptimization2_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSensorOptimization3_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnergyFieldSensors_ShortDec</Label>
+    <String>見る道具がまた 進歩したぞ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnergyFieldFocus1_ShortDec</Label>
+    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnergyFieldFocus2_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnergyFieldFocus3_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSubspaceSensors_ShortDec</Label>
+    <String>見る道具の見た 目もすっかり良くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSensorMastery1_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSensorMastery2_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTargetingAssistTech_ShortDec</Label>
+    <String>照準モジュールと ステルスモジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTargetingSupport_ShortDec</Label>
+    <String>艦隊全体の 照準モジュールと 妨害モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginXenoArcheology_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorStudies_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorRelicFocus1_ShortDec</Label>
+    <String>プリカーサーの遺物の 研究を無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorRelicFocus2_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る文化的な 恩恵を無理やり増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorRelicFocus3_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る経済的な 恩恵を無理やり増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorExploitation_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorEngineering_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPrecursorUnderstanding_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupport_ShortDec</Label>
+    <String>生命維持装置の改良で、 艦船がもっと遠くまで 行ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupportOptimization1_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupportOptimization2_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupportOptimization3_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSupportFieldGeneration_ShortDec</Label>
+    <String>高度な生命維持装置で、 クルーに 少ない物資でより多く 働かせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSupportFieldFocus1_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSupportFieldFocus2_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSupportFieldFocus3_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な生命維持装置で、 クルーへの 食事をかつてないほど 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupportMastery1_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLifeSupportMastery2_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLosslessSupportSystems_ShortDec</Label>
+    <String>ロスのない 生命維持装置で、 クルーをかつてないほど 辱める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSupportFieldMastery_ShortDec</Label>
+    <String>サポートフィールドで 艦隊全体の航続距離を 延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginExplorationExtention_ShortDec</Label>
+    <String>高度な サポートフィールドで 艦隊の航続距離をさらに 延ばす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalManufacturing_ShortDec</Label>
+    <String>軌道上で、 もっと大きく凶悪な艦船を 作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalSpecialization1_ShortDec</Label>
+    <String>宇宙港を無理やりもっと 働かせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalSpecialization3_ShortDec</Label>
+    <String>インフラを 無理やり効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalSpecialization2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginZeroGravityConstruction_ShortDec</Label>
+    <String>中型船体を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginZeroGravityOptimization1_ShortDec</Label>
+    <String>艦船を 無理やり頑丈にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginZeroGravityOptimization3_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginZeroGravityOptimization2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLargeScaleConstruction_ShortDec</Label>
+    <String>大型船体を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalConstructionFocus1_ShortDec</Label>
+    <String>艦船を 無理やり頑丈にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalConstructionFocus3_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalConstructionFocus2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMassiveScaleConstruction_ShortDec</Label>
+    <String>巨大船体を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHullMastery2_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHullMastery1_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHullStrengthening_ShortDec</Label>
+    <String>船体を 無理やり頑丈にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHullRepairSystems_ShortDec</Label>
+    <String>船体サポートモジュールと 修理モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSelfHealingHulls_ShortDec</Label>
+    <String>戦術修理モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCarrierTech_ShortDec</Label>
+    <String>空母モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighCapacityCarriers_ShortDec</Label>
+    <String>大容量の空母モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarLogistics_ShortDec</Label>
+    <String>兵站を無理やり高める。 採掘施設を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLogisticalOptimization1_ShortDec</Label>
+    <String>兵站を無理やり高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLogisticalOptimization2_ShortDec</Label>
+    <String>鉱山を無理やりもっと 生産的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLogisticalOptimization3_Name</Label>
+    <String>持続可能な宇宙港</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLogisticalOptimization3_ShortDec</Label>
+    <String>宇宙港の劣化を 無理やり抑える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFleetLogisticsTech_ShortDec</Label>
+    <String>兵站を無理やりずっと 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDeepSpaceLogistics_ShortDec</Label>
+    <String>兵站を無理やりさらに 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticLogistics_ShortDec</Label>
+    <String>兵站を 無理やり最高にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarMining_ShortDec</Label>
+    <String>採掘施設を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEfficiencyMining_ShortDec</Label>
+    <String>採掘施設を 無理やり改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginResourceExtraction_ShortDec</Label>
+    <String>高効率の抽出機を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginLosslessMining_ShortDec</Label>
+    <String>標的型の資源抽出機を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarfareTech_ShortDec</Label>
+    <String>我々が得意なのは 戦争だけではない。 だが、 戦争は本当に得意だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWeaponsSystemsTech_ShortDec</Label>
+    <String>基本的な銃を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeapons_ShortDec</Label>
+    <String>より強力なビーム兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponOptimization1_ShortDec</Label>
+    <String>ビーム兵器のダメージを 無理やり増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponOptimization2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponOptimization3_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMatterDisruption_ShortDec</Label>
+    <String>高度なビーム兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEnergyFocus1_ShortDec</Label>
+    <String>ビーム兵器のダメージを 無理やり増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEnergyFocus2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEnergyFocus3_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlasmaProjection_ShortDec</Label>
+    <String>格別に凶悪なビーム兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponMastery1_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponMastery2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEnergyPhasing_ShortDec</Label>
+    <String>顔が溶けるほど強力な ビーム兵器を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDoomRayTech_ShortDec</Label>
+    <String>究極のビーム兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBeamWeaponAugmentation_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEnergyTransfer_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHighEnergyMagnification_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMissileWeapons_ShortDec</Label>
+    <String>より優れたミサイルを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMissileOptimization1_ShortDec</Label>
+    <String>ミサイルランチャーを 無理やり速く撃たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMissileOptimization2_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMissileOptimization3_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHarpoonTech_ShortDec</Label>
+    <String>もっと凶暴なミサイルを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarheadFocus1_ShortDec</Label>
+    <String>ミサイルランチャーを 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarheadFocus2_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarheadFocus3_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPhotonicWarheads_ShortDec</Label>
+    <String>特殊なミサイルを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPayloadMastery1_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPayloadMastery2_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPhotonTorpedos_ShortDec</Label>
+    <String>とんでもなく危険な ミサイルを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginNightmareTorpedoTech_ShortDec</Label>
+    <String>世界を 終わらせるミサイルを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMissileAugmentation_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAdvancedMissileGuidance_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginIntelligentWarheads_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticWeapons_ShortDec</Label>
+    <String>より優れた キネティック兵器を 建造できる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticOptimization1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticOptimization2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticOptimization3_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPulseCannonTech_ShortDec</Label>
+    <String>より凶悪なキネティック 兵器を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticAccelerationFocus1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticAccelerationFocus2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticAccelerationFocus3_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGravitonThrower_ShortDec</Label>
+    <String>非常に 危険なキネティック兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticMastery1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticMastery2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginQuantumDrivers_ShortDec</Label>
+    <String>ありえないほど凶悪な キネティック兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSingularityDrivers_ShortDec</Label>
+    <String>究極のキネティック兵器を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKineticAugmentation_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMassManipulation_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInertialMagnification_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMilitarizationTech_ShortDec</Label>
+    <String>軍事造船所と 防衛プラットフォームを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMilitarySpecialization1_ShortDec</Label>
+    <String>兵士を無理やり鍛える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginMilitarySpecialization2_ShortDec</Label>
+    <String>惑星の防衛を 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarMachine_Name</Label>
+    <String>戦争機械</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWarMachine_ShortDec</Label>
+    <String>駐屯地を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPlanetaryInvasion_ShortDec</Label>
+    <String>惑星侵攻用の輸送艦を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDroneSoldiers_ShortDec</Label>
+    <String>兵士を無理やり有能にし、 輸送艦に無理やりもっと 積ませる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginAdvancedInvasionTactics_ShortDec</Label>
+    <String>兵士を無理やり有能にし、 輸送艦に無理やりもっと 積ませる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFortification_Name</Label>
+    <String>爆撃シェルター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFortification_ShortDec</Label>
+    <String>惑星爆撃に対する防御を 強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefensiveFocus1_Name</Label>
+    <String>情報システムの強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefensiveFocus2_Name</Label>
+    <String>適応型ワクチン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefensiveFocus3_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginOrbitalDefencePlatform_ShortDec</Label>
+    <String>惑星防衛ドームが 建設可能になり、 [BR]惑星の防衛を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefenseSystemTech_ShortDec</Label>
+    <String>艦船用の防御システムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefensiveSpecialization1_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDefensiveSpecialization3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldSystems_ShortDec</Label>
+    <String>より優れた シールドシステムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldOptimization1_ShortDec</Label>
+    <String>シールドを 無理やり強くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldOptimization2_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldOptimization3_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBarrierFieldGeneration_ShortDec</Label>
+    <String>実に素晴らしい シールドシステムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBarrierSystemFocus1_ShortDec</Label>
+    <String>シールドを 無理やり強くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBarrierSystemFocus2_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBarrierSystemFocus3_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginForceFieldTech_ShortDec</Label>
+    <String>特殊なシールドシステムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldMastery1_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldMastery2_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInvulnerabilityTech_ShortDec</Label>
+    <String>最高のシールドシステムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldSupportSystems_ShortDec</Label>
+    <String>シールドサポートシステムを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginShieldAugmentation_ShortDec</Label>
+    <String>より優れた シールドサポートシステムを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenses_ShortDec</Label>
+    <String>より優れた ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenseOptimization1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenseOptimization2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenseOptimization3_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCounterMeasures_ShortDec</Label>
+    <String>さらに優れた ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCounterMeasureFocus1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCounterMeasureFocus2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCounterMeasureFocus3_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDroneSentrySystems_ShortDec</Label>
+    <String>特殊な ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDroneSystemMastery1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDroneSystemMastery2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArreonMissileDefenseTech_ShortDec</Label>
+    <String>究極の ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenseSupportSystem_ShortDec</Label>
+    <String>艦隊用の ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPointDefenseAugmentation_ShortDec</Label>
+    <String>さらに優れた 艦隊用 ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorSystems_ShortDec</Label>
+    <String>より頑丈な装甲を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorOptimization1_ShortDec</Label>
+    <String>装甲を無理やり強くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorOptimization2_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorOptimization3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDurantiumCompositeTech_ShortDec</Label>
+    <String>はるかに頑丈な装甲を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorFocus1_ShortDec</Label>
+    <String>装甲を無理やり強くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorFocus2_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorFocus3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginKanviumLaminateTech_ShortDec</Label>
+    <String>特殊な装甲を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorMastery1_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorMastery2_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginZeroPointArmorTech_ShortDec</Label>
+    <String>究極の装甲を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorSupportSystems_ShortDec</Label>
+    <String>艦隊用の 装甲サポートフィールドを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginArmorEnhancement_ShortDec</Label>
+    <String>より優れた艦隊用の 装甲サポートフィールドを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCommunicationsTech_Name</Label>
+    <String>脅迫</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCommunicationsTech_ShortDec</Label>
+    <String>食料を威圧するための テクノロジーを 研究できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTranslatorTech_ShortDec</Label>
+    <String>食料と 意思疎通ができるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDiplomaticSpecialization1_ShortDec</Label>
+    <String>外交官を 無理やり有能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDiplomaticSpecialization2_ShortDec</Label>
+    <String>ドレンジンの栄光をさらに 遠くまで広める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization1_Name</Label>
+    <String>奴隷主党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization1_ShortDec</Label>
+    <String>奴隷主党を 利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization2_Name</Label>
+    <String>甘やかし党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization2_ShortDec</Label>
+    <String>甘やかし党を 利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization3_Name</Label>
+    <String>支配党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalSpecialization3_ShortDec</Label>
+    <String>支配党を利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus1_Name</Label>
+    <String>略奪党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus1_ShortDec</Label>
+    <String>略奪党を利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus2_Name</Label>
+    <String>盗賊党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus2_ShortDec</Label>
+    <String>盗賊党を利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus3_Name</Label>
+    <String>知恵者党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalFocus3_ShortDec</Label>
+    <String>知恵者党を 利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalMastery1_ShortDec</Label>
+    <String>主戦党を利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalMastery2_Name</Label>
+    <String>開戦前夜党</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginPoliticalMastery2_ShortDec</Label>
+    <String>開戦前夜党を 利用可能にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginDiplomacyTech_ShortDec</Label>
+    <String>大使館を建造し、 基本的な条約を結べる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarAlliances_ShortDec</Label>
+    <String>改良型の外交施設を 建造できる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEminenceTech_ShortDec</Label>
+    <String>高度な外交施設を 建造できる。 外交が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalInfluence_ShortDec</Label>
+    <String>退屈な民間施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalOptimization1_ShortDec</Label>
+    <String>他者に無理やり我々を 好きにならせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalOptimization2_ShortDec</Label>
+    <String>文化施設を 無理やり安くする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalOptimization3_ShortDec</Label>
+    <String>文化施設の維持費を 無理やり減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalOutreach_ShortDec</Label>
+    <String>改良型の退屈な民間施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginStellarEmigration_ShortDec</Label>
+    <String>高度な文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalAssimilation_ShortDec</Label>
+    <String>特殊な文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCulturalDomination_ShortDec</Label>
+    <String>究極の文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCommerceSpecialization1_ShortDec</Label>
+    <String>惑星を 無理やり豊かにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCommerceSpecialization2_ShortDec</Label>
+    <String>惑星を 無理やり幸せにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginCommerceSpecialization3_ShortDec</Label>
+    <String>惑星に無理やりもっと 取引させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginXenoEconomics_ShortDec</Label>
+    <String>改良型の経済施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBlackMarketTech_Name</Label>
+    <String>ブラックマーケット</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginBlackMarketTech_ShortDec</Label>
+    <String>ブラックマーケットを [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginInterstellarBanking_ShortDec</Label>
+    <String>高度な経済施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEconomicFocus1_ShortDec</Label>
+    <String>貿易ルートに 無理やりもっと稼がせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginEconomicFocus3_ShortDec</Label>
+    <String>観光客に無理やりもっと 金を使わせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFinancialSectorsTech_ShortDec</Label>
+    <String>特殊な経済施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticStockMarket_ShortDec</Label>
+    <String>究極の経済施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticTrade_Name</Label>
+    <String>市場恐喝</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticTrade_ShortDec</Label>
+    <String>改良型の貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticFacilitation_ShortDec</Label>
+    <String>高度な貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFightingPits_Name</Label>
+    <String>闘技場</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginFightingPits_ShortDec</Label>
+    <String>闘技場を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTournamentTech_Name</Label>
+    <String>トーナメント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginTournamentTech_ShortDec</Label>
+    <String>アリーナを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSaughtertoriumTech_Name</Label>
+    <String>スロータートリウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSaughtertoriumTech_ShortDec</Label>
+    <String>スロータートリウムを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSuperiorHunting_Name</Label>
+    <String>狩猟場</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginSuperiorHunting_ShortDec</Label>
+    <String>狩猟場を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginGalacticCruseLines_ShortDec</Label>
+    <String>観光施設を建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginWondersoftheGalaxy_ShortDec</Label>
+    <String>高度な観光施設を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHomageTech_Name</Label>
+    <String>敬意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haven_DrenginHomageTech_ShortDec</Label>
+    <String>力の神殿を建造できる。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

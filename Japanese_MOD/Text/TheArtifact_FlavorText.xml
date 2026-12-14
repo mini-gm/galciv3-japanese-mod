@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- TheArtifact_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TheArtifact_TheArtifact_TheArtifact_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>{PLAYERFACTION:3}の近くで、 時空の 裂け目から奇妙な プリカーサーの アーティファクトが 出現しました。 そのアーティファクトは エネルギー場を放ち始め、 彼らの力を大幅に 増大させているようです。 この効果は拡大を 続けており、 止まらないのではないかと 懸念されます。 他の勢力が アーティファクトの破壊を 試みましたが、 無残に失敗しました。 アーティファクトが彼らを 神の種族に 変えてしまう前に、 {PLAYERFACTIONLONG:3}を滅ぼす 必要があるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>TheArtifact_TheArtifact_TheArtifact_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ただちに彼らと友好関係を 築き、 我々を脅威と 見なさないようにしなければならない。
+[COLOR=BenevolentBlue](+30 慈悲、 +5 外交)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>TheArtifact_TheArtifact_TheArtifact_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>警戒は必要だが、 戦争を始める必要はない。 ただし、 最悪の事態には 備えておこう。 [COLOR=PragmaticGold](+30 実用主義、 +25% 惑星の防衛)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>TheArtifact_TheArtifact_TheArtifact_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>手に負えないほど 強大になる前に、 彼らを 叩きつぶさなければならない。 [COLOR=WarRed](+30 悪意、 +15% 軍事製造)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

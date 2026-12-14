@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- TradeResourceText.xml -->
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Name</Label>
+    <String>ツリウム鉱床</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumCatalyst_ShortDec</Label>
+    <String>ツリウムを 採掘できる希少な鉱床。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalystL1_Name</Label>
+    <String>ツリウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumCatalystL1_ShortDec</Label>
+    <String>特定の種類の兵器に 役立つツリウムの 希少鉱床を採掘でき、 惑星の富も増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalystL2_Name</Label>
+    <String>ツリウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumCatalystL2_ShortDec</Label>
+    <String>ツリウム鉱山の産出量を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalystL3_Name</Label>
+    <String>高度なツリウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThuliumCatalystL3_ShortDec</Label>
+    <String>ツリウム鉱山の産出量を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Name</Label>
+    <String>結晶化エレリウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>CrystallizedElerium_ShortDec</Label>
+    <String>エネルギー兵器に 使われるエレリウムを 採掘できる希少な 惑星鉱床。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedEleriumL1_Name</Label>
+    <String>結晶化エレリウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>CrystallizedEleriumL1_ShortDec</Label>
+    <String>結晶化エレリウムの 希少鉱床を採掘でき、 富を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedEleriumL2_Name</Label>
+    <String>結晶化エレリウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>CrystallizedEleriumL2_ShortDec</Label>
+    <String>結晶化エレリウム鉱山の 産出量を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedEleriumL3_Name</Label>
+    <String>高度なエレリウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>CrystallizedEleriumL3_ShortDec</Label>
+    <String>結晶化エレリウム鉱山の 産出量を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Name</Label>
+    <String>プロメテウス・ストーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrometheusStone_ShortDec</Label>
+    <String>固体化した プロメシオンの、 [BR]採掘可能な希少な鉱床。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStoneL1_Name</Label>
+    <String>プロメシオン抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrometheusStoneL1_ShortDec</Label>
+    <String>交易でも 価値のあるプロメテウス 石の希少鉱床を 採掘できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStoneL2_Name</Label>
+    <String>プロメシオン鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrometheusStoneL2_ShortDec</Label>
+    <String>プロメテウス石鉱山の 産出量を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStoneL3_Name</Label>
+    <String>高度なプロメシオン鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrometheusStoneL3_ShortDec</Label>
+    <String>プロメテウス石鉱山の 産出量を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Name</Label>
+    <String>ヘリオス鉱石</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOre_ShortDec</Label>
+    <String>多くの贅沢品に人気の、 美しい希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOreL1_Name</Label>
+    <String>ヘリオス鉱石抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreL1_ShortDec</Label>
+    <String>多くの贅沢品に人気の、 美しい希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOreL2_Name</Label>
+    <String>ヘリオス鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreL2_ShortDec</Label>
+    <String>多くの贅沢品に人気の、 美しい希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOreL3_Name</Label>
+    <String>高度なヘリオス鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeliosOreL3_ShortDec</Label>
+    <String>多くの贅沢品に人気の、 美しい希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Name</Label>
+    <String>シリケート</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicates_ShortDec</Label>
+    <String>強力な研究データバンク 構築に[BR]役立つ、 珍しい素材。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicatesL1_Name</Label>
+    <String>シリケート抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicatesL1_ShortDec</Label>
+    <String>強力な研究データバンク 構築に[BR]役立つ、 珍しい素材。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicatesL2_Name</Label>
+    <String>シリケート鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicatesL2_ShortDec</Label>
+    <String>強力な研究データバンク 構築に[BR]役立つ、 珍しい素材。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicatesL3_Name</Label>
+    <String>高度なシリケート鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperSilicatesL3_ShortDec</Label>
+    <String>強力な研究データバンク 構築に[BR]役立つ、 珍しい素材。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Name</Label>
+    <String>キサンチウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>XanthiumDeposit_ShortDec</Label>
+    <String>キサンチウムは 珍しい エネルギー[BR]吸収特性を 持つ鉱物で、 銀河中の [BR]造船業者から高く 評価されている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDepositL1_Name</Label>
+    <String>キサンチウム抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>XanthiumDepositL1_ShortDec</Label>
+    <String>銀河中の造船業者に 珍重される希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDepositL2_Name</Label>
+    <String>キサンチウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>XanthiumDepositL2_ShortDec</Label>
+    <String>銀河中の造船業者に 珍重される希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDepositL3_Name</Label>
+    <String>高度なキサンチウム鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>XanthiumDepositL3_ShortDec</Label>
+    <String>銀河中の造船業者に 珍重される希少金属。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Name</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorNanites_ShortDec</Label>
+    <String>銀河の多くの惑星で 休眠状態で 見つかるこれら過去の 遺物は、 何らかのプリカーサーの システムの残骸と 考えられている。 失われた主人のために 銀河を整えようと 果てしなく働き続ける プリカーサー・ナナイトは、 効果的な 地上戦兵器となりうる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanitesL1_Name</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorNanitesL1_ShortDec</Label>
+    <String>惑星の生産量を 増加させる小型の機械。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanitesL2_Name</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorNanitesL2_ShortDec</Label>
+    <String>惑星の生産量を 増加させる小型の機械。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanitesL3_Name</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorNanitesL3_ShortDec</Label>
+    <String>惑星の生産量を 増加させる小型の機械。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Name</Label>
+    <String>ハーモニークリスタル鉱床</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarmonyCrystals_ShortDec</Label>
+    <String>この希少で 美しいクリスタルは 穏やかな音色で共鳴し、 ほとんどの知的生命体に 幸福感をもたらす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystalsL1_Name</Label>
+    <String>ハーモニークリスタル 抽出機</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarmonyCrystalsL1_ShortDec</Label>
+    <String>この希少で 美しいクリスタルは、 穏やかな音を立てて 共鳴する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystalsL2_Name</Label>
+    <String>ハーモニークリスタル鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarmonyCrystalsL2_ShortDec</Label>
+    <String>この希少で 美しいクリスタルは、 穏やかな音を立てて 共鳴する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystalsL3_Name</Label>
+    <String>高度な ハーモニークリスタル鉱山</String>
+  </StringTable>
+  <StringTable>
+    <Label>HarmonyCrystalsL3_ShortDec</Label>
+    <String>この希少で 美しいクリスタルは、 穏やかな音を立てて 共鳴する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Name</Label>
+    <String>テッカポッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>TechapodHive_ShortDec</Label>
+    <String>この6本肢の 小型半知性生物はほぼ 完璧な模倣者で、 簡単な作業を 教え込むことができ、 宇宙船の狭い艦内での 雑用によく使われている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHiveL1_Name</Label>
+    <String>テッカポッド孵化場</String>
+  </StringTable>
+  <StringTable>
+    <Label>TechapodHiveL1_ShortDec</Label>
+    <String>宇宙船での 雑用をこなすよう 訓練可能な[BR]小さな生物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHiveL2_Name</Label>
+    <String>テッカポッドファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TechapodHiveL2_ShortDec</Label>
+    <String>宇宙船での 雑用をこなすよう 訓練可能な[BR]小さな生物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHiveL3_Name</Label>
+    <String>高度な テッカポッド・ハイヴファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TechapodHiveL3_ShortDec</Label>
+    <String>宇宙船での 雑用をこなすよう 訓練可能な[BR]小さな生物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Name</Label>
+    <String>スナッグラーコロニー</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnugglerColony_ShortDec</Label>
+    <String>この驚くほどふわふわで 柔らかい生き物は、 銀河中の子供たちにとって 夢のペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColonyL1_Name</Label>
+    <String>スナッグラー・シェルター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnugglerColonyL1_ShortDec</Label>
+    <String>このふわふわの生き物は、 銀河中の子供たちの憧れの ペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColonyL2_Name</Label>
+    <String>スナッグラー・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnugglerColonyL2_ShortDec</Label>
+    <String>このふわふわの生き物は、 銀河中の子供たちの憧れの ペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColonyL3_Name</Label>
+    <String>高度な スナッグラー・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>SnugglerColonyL3_ShortDec</Label>
+    <String>このふわふわの生き物は、 銀河中の子供たちの憧れの ペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Name</Label>
+    <String>アルノール・スパイス</String>
+  </StringTable>
+  <StringTable>
+    <Label>UltraSpice_ShortDec</Label>
+    <String>アルノール・スパイスがあれば[BR]何でも美味しくなる。 [BR]「アルノール・スパイスで2倍[BR]美味しく!」[BR]この貴重なスパイスは、 惑星全体に [BR]富をもたらすと 知られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpiceL1_Name</Label>
+    <String>アルノール・スパイス 収穫機</String>
+  </StringTable>
+  <StringTable>
+    <Label>UltraSpiceL1_ShortDec</Label>
+    <String>アルノール・スパイスは 意識を拡張し、 研究能力の 向上をもたらす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpiceL2_Name</Label>
+    <String>アルノール・スパイス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>UltraSpiceL2_ShortDec</Label>
+    <String>スパイスの生産量を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpiceL3_Name</Label>
+    <String>高度な アルノール・スパイス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>UltraSpiceL3_ShortDec</Label>
+    <String>スパイスの生産量を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Name</Label>
+    <String>エピメテウス花粉</String>
+  </StringTable>
+  <StringTable>
+    <Label>EpimetheusPollen_ShortDec</Label>
+    <String>この珍しい花の花粉は、 神経を [BR]曇らせる天然薬剤として 作用し、 [BR]より効果的な カモフラージュを [BR]可能にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollenL1_Name</Label>
+    <String>エピメテウス精製所</String>
+  </StringTable>
+  <StringTable>
+    <Label>EpimetheusPollenL1_ShortDec</Label>
+    <String>この希少な花の花粉は 天然の神経攪乱物質として 作用するほか、 さまざまな 特殊化学物質となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollenL2_Name</Label>
+    <String>エピメテウス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>EpimetheusPollenL2_ShortDec</Label>
+    <String>この希少な花の花粉は 天然の神経攪乱物質として 作用するほか、 さまざまな 特殊化学物質となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollenL3_Name</Label>
+    <String>高度な エピメテウス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>EpimetheusPollenL3_ShortDec</Label>
+    <String>この希少な花の花粉は 天然の神経攪乱物質として 作用するほか、 さまざまな 特殊化学物質となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Name</Label>
+    <String>アルトカルプスの果実</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArtocarpusViriles_ShortDec</Label>
+    <String>この驚くべき果実は、 最も乾燥した惑星でも 安定した食料源となる。 ただし、 銀河の既知の種族の大半の 繁殖力を 高めるという 副作用がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusVirilesL1_Name</Label>
+    <String>アルトカルプス果樹園</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArtocarpusVirilesL1_ShortDec</Label>
+    <String>ほとんどの種族の繁殖力を 高める[BR]おいしい果物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusVirilesL2_Name</Label>
+    <String>アルトカルプス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArtocarpusVirilesL2_ShortDec</Label>
+    <String>ほとんどの種族の繁殖力を 高める[BR]おいしい果物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusVirilesL3_Name</Label>
+    <String>高度な アルトカルプス・ファーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArtocarpusVirilesL3_ShortDec</Label>
+    <String>ほとんどの種族の繁殖力を 高める[BR]おいしい果物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArableLand_Name</Label>
+    <String>耕作地</String>
+  </StringTable>
+  <StringTable>
+    <Label>ArableLand_ShortDec</Label>
+    <String>この肥沃な土地は農業に 最適だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmL1_Name</Label>
+    <String>農場</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmL1_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmL2_Name</Label>
+    <String>高収量農場</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmL2_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmL3_Name</Label>
+    <String>先進農場</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmL3_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Name</Label>
+    <String>モンサチウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsatiumDeposit_ShortDec</Label>
+    <String>この栄養豊富な鉱床は、 肥料として使うと農場の 収穫量を大幅に高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDepositL1_Name</Label>
+    <String>モンサチウム</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsatiumDepositL1_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDepositL2_Name</Label>
+    <String>モンサチウム鉱床精錬所</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsatiumDepositL2_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDepositL3_Name</Label>
+    <String>高度なモンサチウム 鉱床精製所</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsatiumDepositL3_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Name</Label>
+    <String>オーロラス樹木園</String>
+  </StringTable>
+  <StringTable>
+    <Label>AurorusArboretum_ShortDec</Label>
+    <String>高さ1キロメートル 近くにも及ぶこの 息をのむほど美しい 生物発光樹は、 銀河の自然の驚異の 一つとされている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretumL1_Name</Label>
+    <String>オーロラス果樹園</String>
+  </StringTable>
+  <StringTable>
+    <Label>AurorusArboretumL1_ShortDec</Label>
+    <String>銀河の自然の 驚異のひとつである、 [BR]生物発光する木々。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretumL2_Name</Label>
+    <String>オーロラス樹木農園</String>
+  </StringTable>
+  <StringTable>
+    <Label>AurorusArboretumL2_ShortDec</Label>
+    <String>銀河の自然の 驚異のひとつである、 [BR]生物発光する木々。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretumL3_Name</Label>
+    <String>高度なオーロラス樹木農園</String>
+  </StringTable>
+  <StringTable>
+    <Label>AurorusArboretumL3_ShortDec</Label>
+    <String>銀河の自然の 驚異のひとつである、 [BR]生物発光する木々。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

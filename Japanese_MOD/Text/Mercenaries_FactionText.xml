@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Mercenaries_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>テランは 生まれつき冒険好きで、 高速で航続距離の 長い艦船を持つ。 その生産能力と外交能力は 高く評価されている。 大艦隊を 展開する能力については、 もう少し警戒の目で 見られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Name</Label>
+    <String>トリアン・レジーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_ShortName</Label>
+    <String>トリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderName</Label>
+    <String>トラス・クジエンタ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTitle</Label>
+    <String>惑星トリアの革命</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupDescription</Label>
+    <String>テラン第1艦隊が ポケット宇宙から帰還し、 地球へ向けて 猛進している。 強大なドレンジン帝国は、 この10年で初めて 恐れるに足る敵を迎え、 手遅れになる前にテランを 止めようと、 もっとも強力な艦船を 呼び戻し始めた。
+
+トリアンの民はこの機を 逃さず、 弱体化したドレンジンの 占領軍を 再び母星から追い払い、 艦隊を奪い取った。 トリアに残る圧制者は、 もはや一人として 生きていない。
+
+アルシアン帝国と テラン同盟の使節が トリアンの領域に 到着した。 彼らは、 トリアが永遠に 自由であり続けるために 必要な 同盟相手となるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_StartupTraitsDescription</Label>
+    <String>新たに生まれ変わった トリアン・レジームには [BR]拿捕したドレンジンの 艦船の小規模艦隊と、 [BR]誰とでも 協力する意欲以外には 資産と [BR]呼べるものはほとんど 無い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Name</Label>
+    <String>アルシアン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_ShortName</Label>
+    <String>アルシアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderName</Label>
+    <String>ロード・ベガ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Dec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTitle</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupDescription</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_StartupTraitsDescription</Label>
+    <String>アルシアン帝国に残された 資産は多くない。 母星と、 ドレンジンから 奪還したわずかな貴重な 資源だけだ。 彼らは 瀬戸際から立ち直り、 かつてないほどたくましく、 回復力を増している。
+
+アルシアンの民は高潔さと 中立の長い歴史を持つが、 占領を経て、 侮辱を許したり、 自由への脅威を 容認したりすることはずっと少なくなった。</String>
+  </StringTable>
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>Mercenaries_FACTION_TERRAN_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_FACTION_DRENGIN_HomeworldName</Label>
+    <String>ドレンギ星系</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Torians_HomeworldName</Label>
+    <String>トーラス星系</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_DLC_Arceans_HomeworldName</Label>
+    <String>アルシア星系</String>
+  </StringTable>
+
+  </StringTableList>

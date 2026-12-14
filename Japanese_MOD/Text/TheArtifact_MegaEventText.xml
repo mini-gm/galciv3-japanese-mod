@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_Name</Label>
+    <String>アーティファクト(イベント)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_Dec</Label>
+    <String>既知の銀河で最も 弱い種族の首都惑星の 近くで、 時空の 裂け目から奇妙な プリカーサーの アーティファクトが 出現した。 そのアーティファクトは エネルギー場を放ち始め、 彼らの力を大幅に 増大させているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheArtifact_TheArtifact_ShortDec</Label>
+    <String>既知の銀河で最も 弱い種族の首都惑星の 近くで、 時空の 裂け目から奇妙な プリカーサーの アーティファクトが 出現した。 そのアーティファクトは エネルギー場を放ち始め、 彼らの力を大幅に 増大させているようだ</String>
+  </StringTable>
+ 
+</StringTableList>

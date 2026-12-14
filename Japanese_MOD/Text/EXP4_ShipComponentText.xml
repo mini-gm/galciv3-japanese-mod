@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>SupplyModule_Name</Label>
+    <String>貨物室</String>
+  </StringTable>
+  <StringTable>
+    <Label>SupplyModule_Dec</Label>
+    <String>送り込んだコロニーに 100の生産力を 提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EngineerComponent_Name</Label>
+    <String>エンジニア部品</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineerComponent_Dec</Label>
+    <String>送り込んだコロニーに 100の宇宙船生産力を 提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HypergateComponent_Name</Label>
+    <String>ハイパーゲート部品</String>
+  </StringTable>
+  <StringTable>
+    <Label>HypergateComponent_Dec</Label>
+    <String>ハイパーゲートを [BR]構築できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SporeComponent_Name</Label>
+    <String>胞子モジュール</String>
+  </StringTable>
+  <StringTable>
+    <Label>SporeComponent_Dec</Label>
+    <String>無防備な惑星の全人口を 一掃できる胞子艦を 作り出す。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

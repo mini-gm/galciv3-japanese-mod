@@ -1,0 +1,6087 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Haven_DenginTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Haven_DenginTechTree_Name</Label>
+    <String>ドレンジンの テクノロジーツリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechTree_ShortDec</Label>
+    <String>軍事と生産に特化した テクノロジーツリー。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechTree_Dec</Label>
+    <String>軍事と生産に特化した テクノロジーツリー。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginImperialismTech_Name</Label>
+    <String>帝国主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginImperialismTech_ShortDec</Label>
+    <String>新しい惑星は、 侵攻するよりコロニー 化するほうが安上がりだ。 面白みには欠けるがな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginImperialismTech_Dec</Label>
+    <String>奴隷どもの肉の悪臭が 耐えがたくなってきた。 特に臭い連中から順に、 新しい惑星へ 移していかねばならん。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoExpoltation_Name</Label>
+    <String>異星人搾取</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoExpoltation_ShortDec</Label>
+    <String>役立たずの入植者どもを、 何か役に立つ仕事に 就かせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoExpoltation_Dec</Label>
+    <String>コロニー化は 休暇ではない! 　誰が 奴隷どもにそんなことを 吹き込んだ? 　この怠け者の 犬どもには、 やるべき仕事とそれをやる 場所が必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization1_Name</Label>
+    <String>労働搾取</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization1_Dec</Label>
+    <String>奴隷どもをもっと 働かせるコツは、 意外にも、 もっと 大きな鞭ではなかった。 もっと小さく、 もっと痛い鞭だったのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization2_Name</Label>
+    <String>精神搾取</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization2_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization2_Dec</Label>
+    <String>鞭では奴隷どもの創造性は 高まらない。 我々は鞭を大量に 持っているので、 これは問題だ。 だが、 殺すぞと 脅すのはよく 効くことがわかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization3_Name</Label>
+    <String>産業搾取</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization3_ShortDec</Label>
+    <String>製造センターと 研究センターのコストを 下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization3_Dec</Label>
+    <String>働くには弱すぎ、 研究するには 愚かすぎる奴隷どもは、 これまで主に射撃の的や バラストとして 使われてきた。 だが、 簡単な保守作業にも 使えることがわかった。 これで運営コストが 下がるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveryTech_Name</Label>
+    <String>異星人奴隷制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveryTech_ShortDec</Label>
+    <String>小僧どもに、 より高度な施設を 無理やり建設させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveryTech_Dec</Label>
+    <String>このひどい異星の惑星で 奴隷どもを健康に 生かしておくなど、 無意味な仕事に思える。 だが、 そうではない! 　物を作るには奴隷が 必要なのだから、 殺すのは 見栄えのためだけにしなければならん。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization1_Name</Label>
+    <String>鎖つなぎ労働の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization1_ShortDec</Label>
+    <String>製造能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization1_Dec</Label>
+    <String>奴隷どもを互いに争わせ、 食料やもっと上等な鞭を 奪い合わせれば、 作業の速度と我々の 製造能力を高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization2_Name</Label>
+    <String>奴隷の長寿化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization2_ShortDec</Label>
+    <String>製造コストを減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization2_Dec</Label>
+    <String>鞭打ちの技術を改良した 結果ーー要するに頭を 狙うのをやめただけだが ーー奴隷どもの生存率が 劇的に向上し、 製造コストが下がった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization3_Name</Label>
+    <String>奴隷の選別保持</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization3_ShortDec</Label>
+    <String>製造工場の維持費を 減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization3_Dec</Label>
+    <String>最も古く経験豊富な 奴隷どもは、 ただ死なないのがうまいだけではない。 仕事のやり方をよく 心得ているのだ。 逆説的に思えるが、 こいつらを死ぬまで 働かせないことで、 すべての作業の効率が 上がる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMechanizedSlaveryTech_Name</Label>
+    <String>機械化奴隷制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMechanizedSlaveryTech_ShortDec</Label>
+    <String>適切な道具があれば、 奴隷どもはもっと多くを 建設できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMechanizedSlaveryTech_Dec</Label>
+    <String>奴隷どもに強力で 危険な道具を与えれば、 これまでにない速さで 製品を作り、 奴隷を使い潰せる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus1_Name</Label>
+    <String>軍需産業</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus1_ShortDec</Label>
+    <String>奴隷どもに銃への関心を 持たせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus1_Dec</Label>
+    <String>奴隷どもの中でも特に 風変わりな連中には、 兵器システムの仕事に 向く生まれつきの 素質がある。 こうした変わり者の 一匹狼を見つけ出し、 正しい方向へ鞭で 追い立てれば、 兵器の製造能力を 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus2_Name</Label>
+    <String>社会産業</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus2_ShortDec</Label>
+    <String>もっとも弱い奴隷どもを 間引け。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus2_Dec</Label>
+    <String>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 奴隷の人口はずっと 見栄えがよくなり、 製造の効率も上がる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus3_Name</Label>
+    <String>競争力のある製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus3_ShortDec</Label>
+    <String>食べる量が少なく、 長持ちする奴隷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus3_Dec</Label>
+    <String>食料をねだった奴隷を 一匹残らず選んで 鞭打ち続けたところ、 やがて 誰もねだらなくなった。 おかげで製造センターの コストが下がった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMastersTech_Name</Label>
+    <String>奴隷監督</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMastersTech_ShortDec</Label>
+    <String>奴隷による製造技術を 極める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMastersTech_Dec</Label>
+    <String>我々の製造能力は頂点に 達した。 奴隷どもから最大限を 搾り取っている。 ときには文字どおりの 意味で。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlavePits_Name</Label>
+    <String>奴隷収容坑</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlavePits_ShortDec</Label>
+    <String>利用できる奴隷を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlavePits_Dec</Label>
+    <String>製造施設でも 研究施設でも、 恐ろしい勢いで奴隷どもを 使い潰している。 進歩の 炎にくべる奴隷どもを 増やすため、 奴隷の穴蔵を 造らねばならん。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMills_Name</Label>
+    <String>奴隷工場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMills_ShortDec</Label>
+    <String>安い奴隷よりいいものは、 本当に安い奴隷だけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveMills_Dec</Label>
+    <String>穴蔵のいいところは、 みじめで ボロボロなことだ。 だが、 場所の無駄が非常に多い。 奴隷工場を造れば、 かつてないほど多くの 奴隷どもを生み出せる。 工場もちゃんとみじめで ボロボロなままにしておくよう、 気をつけねばならんがな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArtificialSlaves_Name</Label>
+    <String>人工奴隷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArtificialSlaves_ShortDec</Label>
+    <String>奴隷を クローニングするほうが、 育つのを待つよりずっと 早い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArtificialSlaves_Dec</Label>
+    <String>人工の奴隷どもは製造の 楽しみをほとんど 奪ってしまう。 命乞いや自由を 求める懇願がまるで 足りんのだ。 だが、 大急ぎで大量に 作り出せるのは確かだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPersuasiveResearch_Name</Label>
+    <String>説得による研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPersuasiveResearch_ShortDec</Label>
+    <String>もっとも賢い奴隷どもを、 さらに賢くさせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPersuasiveResearch_Dec</Label>
+    <String>奴隷どもの一部は、 優しく励ましてやれば 優秀な研究者になる。 厳しく鞭打てばもっと 賢くなるはずだと、 我々は推測している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization1_Name</Label>
+    <String>創造的な動機付け</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization1_ShortDec</Label>
+    <String>創造的な動機付けの技法を 用いて研究を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization1_Dec</Label>
+    <String>最も賢い奴隷どもは痛みが 嫌いらしい。 我々はそれを 活かす素晴らしい方法を 見つけたぞ!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization2_Name</Label>
+    <String>創造的な居住</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization2_ShortDec</Label>
+    <String>同じ広さに、 より多くの研究奴隷を 詰め込め。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization2_Dec</Label>
+    <String>研究者どもの 犬小屋をもっと詰めて 並べると、 アイデアを 共有しやすくなることがわかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization3_Name</Label>
+    <String>創造的な資源活用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization3_ShortDec</Label>
+    <String>研究者がいるのに、 被験体が要るか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization3_Dec</Label>
+    <String>最も役に 立たない研究奴隷を 実験台にすれば、 研究の質が上がるうえ、 実験台にかかる費用も 大幅に節約できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchExtraction_Name</Label>
+    <String>研究抽出</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchExtraction_ShortDec</Label>
+    <String>奴らの 賢い小さな脳から アイデアを抽出しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchExtraction_Dec</Label>
+    <String>研究奴隷の一部が、 我々に出し 惜しみをしていた! 　一番賢い考えを、 脱走と食事の計画のために 取っておいたのだ! 　そこで、 奴らの 脳から直接アイデアを 吸い出す方法を見つけた。 ときには奴らが 生き延びることさえある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus1_Name</Label>
+    <String>研究の集中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus1_ShortDec</Label>
+    <String>研究能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus1_Dec</Label>
+    <String>純粋な研究に力を 注いだ結果、 新たな発見の速度を 大きく 向上させることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus2_Name</Label>
+    <String>研究生産重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus2_ShortDec</Label>
+    <String>研究施設のコストを 削減する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus2_Dec</Label>
+    <String>研究インフラに力を 注いだ結果、 新しい施設の建設コストを 削減できた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus3_Name</Label>
+    <String>研究の経済学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus3_ShortDec</Label>
+    <String>研究施設の維持費を 削減する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus3_Dec</Label>
+    <String>研究者の働き方を見直し、 無駄の 多い実験をいくつか 取りやめた結果、 研究施設の維持費を 大きく削減できた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligenceAmplification_Name</Label>
+    <String>知性増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligenceAmplification_ShortDec</Label>
+    <String>奴隷の知性を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligenceAmplification_Dec</Label>
+    <String>奴隷どもの頭に強い電流を 流すのは、 最初はただの 楽しい趣味だった。 だが、 ある特定のやり方で 流すと、 奴隷どもをはるかに 賢くできるらしい。 ありがたいことに、 相変わらずひどい苦痛も 与えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeeperKnowledge_Name</Label>
+    <String>神秘の知識</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeeperKnowledge_ShortDec</Label>
+    <String>拷問を減らした研究施設を 建設できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeeperKnowledge_Dec</Label>
+    <String>最も賢く最も 弱い奴隷どもは、 拷問を減らせばもっと 速く研究できると 予測している。 これは危険な考えなので、 ごく慎重に 試してみることにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumUnderstanding_Name</Label>
+    <String>苦痛なき理解</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumUnderstanding_ShortDec</Label>
+    <String>拷問のない研究施設を 建設できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumUnderstanding_Dec</Label>
+    <String>拷問を 受けていない 研究奴隷どもは、 宇宙の謎の解明で 目覚ましい進歩を遂げた。 我々は長い間、 奴らを拷問してきたのが 間違いだったのだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeyondMortality_Name</Label>
+    <String>死を超えて</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeyondMortality_ShortDec</Label>
+    <String>超拷問研究施設を 建設できるようになる。 文明のアセンションへの 準備を整える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeyondMortality_Dec</Label>
+    <String>奴隷どもの 拷問をやめたのが 間違いだった! 　もっと 激しく拷問してみたら、 奴らはこんなものを 考え出したぞ! 　アセンションによって、 苦しみを 広める新たな次元が手に 入るのだ!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchCoordination_Name</Label>
+    <String>奴隷連携</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchCoordination_ShortDec</Label>
+    <String>奴隷どもに話をさせるのは 危険だが、 必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchCoordination_Dec</Label>
+    <String>我々は奴隷ども同士が 話すのを好まない。 そのせいで鞭打ちが 多くなる。 だが研究奴隷の場合、 話をさせたほうが 研究がはかどることもある。 困ったものだが、 当面はもう少し 話をさせてやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNeroLinking_Name</Label>
+    <String>ニューロリンク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNeroLinking_ShortDec</Label>
+    <String>奴隷どもの 脳をつなぎ合わせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNeroLinking_Dec</Label>
+    <String>奴隷どもの脳を 仮想研究 マトリックスでつなげば、 研究の効率がさらに 上がる。 新しく仮想の鞭を 作らねばならんが、 それはそれで別の 楽しみがある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryImprovement_Name</Label>
+    <String>惑星搾取</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryImprovement_ShortDec</Label>
+    <String>新しい惑星を鞭打って、 使える形に仕立て 上げねばならん。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryImprovement_Dec</Label>
+    <String>我々が訪れて 征服する新しい惑星の 多くは、 毒に満ちた ゴミのような惑星だ。 だが、 すぐに叩きのめして 屈服させてやる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization1_Name</Label>
+    <String>土壌改良</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization1_ShortDec</Label>
+    <String>惑星にもっと食料を 生産させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization1_Dec</Label>
+    <String>土に向かって怒鳴りつけ、 殴打と強烈な肥料で 脅せば、 植物作物の生産を 高められる。 植物作物はひどい味だが、 少なくとも奴隷どもを 生かしておける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization2_Name</Label>
+    <String>成長の加速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization2_ShortDec</Label>
+    <String>惑星にもっと奴隷どもを 生み出させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization2_Dec</Label>
+    <String>奴隷の穴蔵の大きさと形を 少し調整するだけで、 奴隷どもが 新しい奴隷どもをもっと 早く作るよう促せる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization3_Name</Label>
+    <String>生産の強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization3_ShortDec</Label>
+    <String>惑星の生産性を 高めさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization3_Dec</Label>
+    <String>そびえ立つ炎の柱で激励の メッセージを映し 出す建造物を 地上のあちこちに 設置すれば、 奴隷どもをもっと熱心に 働かせられる。 そして確実に、 もっと熱く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoAgriculturalAdaptation_Name</Label>
+    <String>農業適応</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoAgriculturalAdaptation_ShortDec</Label>
+    <String>我々の家畜を異星の環境に 適応させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoAgriculturalAdaptation_Dec</Label>
+    <String>残念ながら、 奴隷どもに奴隷どもを 食わせるわけにはいかない。 計算が合わないのだ。 それに奴隷の肉は 無駄にするには 貴重すぎる。 食事を補うにはほかの 肉作物が必要だが、 ゴミのような異星の惑星で 肉作物を育てるのは骨が 折れた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization1_Name</Label>
+    <String>農業の加速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization1_ShortDec</Label>
+    <String>肉作物をもっと 肉々しくする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization1_Dec</Label>
+    <String>肉作物をもっと 肉付きよくするには、 植物作物をもっと 食わせる必要がある。 だが奴らはよく嫌がる。 だから今は 無理やり食わせている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization2_Name</Label>
+    <String>効率的な農業</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization2_ShortDec</Label>
+    <String>肉農場をもっと 効率的にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization2_Dec</Label>
+    <String>肉作物は好き嫌いが 激しく、 異星の植物を 食いたがらない。 だが異星の 植物はいくらでもある! 　そこで肉作物に 無理やり 食わせることにした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization3_Name</Label>
+    <String>持続可能な農業</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization3_ShortDec</Label>
+    <String>肉農場の維持費を減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization3_Dec</Label>
+    <String>肉作物は歩き回って 植物作物を 食える広い場所を好む。 だが場所には金がかかる。 そこで肉作物を檻に入れ、 交代で歩き回れる大きめの 檻を一つ 与えることにした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntensiveFarming_Name</Label>
+    <String>集約農業</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntensiveFarming_ShortDec</Label>
+    <String>高密度肉農場の建設が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntensiveFarming_Dec</Label>
+    <String>肉作物を木箱に積み重ね、 歩き回る代わりに 電気ショックを 与えればよいとわかった今、 肉作物の生産を劇的に 増やせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus1_Name</Label>
+    <String>栄養の重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus1_ShortDec</Label>
+    <String>肉作物をさらに 肉々しくする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus1_Dec</Label>
+    <String>食肉作物が勝手に 肉付きよくなるのを 待つのは時間がかかる。 栄養を食肉作物の首に 直接注入すれば、 ずっと 早く肉付きがよくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus2_Name</Label>
+    <String>農場適応性重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus2_ShortDec</Label>
+    <String>肉農場をさらに 効率的にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus2_Dec</Label>
+    <String>研究奴隷どもが、 食肉作物をより立方体に 近い形にする方法を 見つけた。 おかげで、 ずいぶん積み 重ねやすくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus3_Name</Label>
+    <String>農場管理重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus3_ShortDec</Label>
+    <String>肉農場の維持費をさらに 減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus3_Dec</Label>
+    <String>農場奴隷の一部が、 食肉作物に優しく接すると 悲鳴が減り、 仕事が楽になることに 気づいた。 これはゆゆしき 考えなので、 代わりに全員に耳栓を 配った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessFarming_Name</Label>
+    <String>肉の木</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessFarming_ShortDec</Label>
+    <String>異種肉農場の建設が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessFarming_Dec</Label>
+    <String>格子状の木に食肉作物を 吊るして 育てられるようになり、 放牧地がまったく 不要になった。 食料生産は過去最高だ! 悲鳴もだが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery1_Name</Label>
+    <String>熟練の農家</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery1_ShortDec</Label>
+    <String>肉作物の収穫量を 最大化する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery1_Dec</Label>
+    <String>我々の食肉作物は今や 自然への 残酷な冒涜であり、 正気が許す以上の肉を 生み出している。 他の惑星からの訪問者は、 我々の農場の効率ぶりを 目にして嘔吐する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery2_Name</Label>
+    <String>精力農法</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery2_ShortDec</Label>
+    <String>肉農場が人口の成長を 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery2_Dec</Label>
+    <String>我々の食肉農場は 今やあまりに 残酷なほど効率的で、 その光景を 見るだけでたいていの ドレンジンはひどく 興奮する。 奴隷どもはそれほどでもないが、 慣れてきている。 農場の定期見学は、 人口の成長に驚くほどの 効果をもたらした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveringRecycling_Name</Label>
+    <String>奴隷リサイクル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveringRecycling_ShortDec</Label>
+    <String>再利用された奴隷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSlaveringRecycling_Dec</Label>
+    <String>奴隷の肉は珍味であり、 それを奴らに 分けてやるつもりなど 毛頭ない。 だが、 我々が使わない奴隷の 部位は、 栄養豊富で風味の 良いペーストにして、 奴ら自身の食事に 加えさせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginProteinResequencing_Name</Label>
+    <String>タンパク質再配列</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginProteinResequencing_ShortDec</Label>
+    <String>タンパク質配列農場の 建設が可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginProteinResequencing_Dec</Label>
+    <String>研究奴隷どもが、 食肉作物を使わずに肉を 作る方法を見つけた。 生のバイオマスを 再配列すれば、 悲鳴をまったく上げない 食料を大量に作り出せる。 せめて 食えるものにするため、 少しは悲鳴を上げるように 作らせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoBiology_Name</Label>
+    <String>異星生物学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoBiology_ShortDec</Label>
+    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoBiology_Dec</Label>
+    <String>異星の細菌やウイルスが アルタリア型の 生命にどう影響するかを 理解することは、 入植者の安全を 確保したいなら極めて 重要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPopulationEnhancement_Name</Label>
+    <String>生体強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPopulationEnhancement_ShortDec</Label>
+    <String>人口を無理やり強く、 長生きにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPopulationEnhancement_Dec</Label>
+    <String>医療技術を使えば、 奴隷どもを 長生きさせられる。 聞こえは悪いが、 それだけ長く 痛めつけられるということで、 それは良いことだ。 しかも 奴らはより多くのものを 作る。 それはさらに良いことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBioReplication_Name</Label>
+    <String>バイオ複製</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBioReplication_ShortDec</Label>
+    <String>役に立つ奴隷の クローニングを始める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBioReplication_Dec</Label>
+    <String>奴隷のクローンを 作れるようになった。 つまり、 かつてない速さで奴隷を 増やせる。 しかも、 最も頑丈で 従順な奴隷だけを クローンにするのも 簡単だ。 鞭打ちの必要は 減るだろうが、 楽しみのためになら今後も 続けられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalEngineering_Name</Label>
+    <String>環境工学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalEngineering_ShortDec</Label>
+    <String>惑星を叩きのめして 服従させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalEngineering_Dec</Label>
+    <String>地面とは物を 建てるためにある。 建てられない地面は 無礼であり、 科学の力で叩きのめして 服従させねばならない。 身の程をわきまえろ、 土くれめ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExtremeWorldColonization_Name</Label>
+    <String>極限惑星への植民</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExtremeWorldColonization_ShortDec</Label>
+    <String>奴隷どもを 無理やり過酷な惑星に 住まわせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExtremeWorldColonization_Dec</Label>
+    <String>奴隷どもを極限環境の 惑星で 生き延びさせる技術を手に 入れた。 ただ生き延びるだけだが。 奴隷どもは 楽しめないだろう。 だが、 それこそが魅力の半分だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus1_Name</Label>
+    <String>海洋惑星の熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus1_ShortDec</Label>
+    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus1_Dec</Label>
+    <String>奴隷どもに水を 呼吸させようとした結果、 大量の奴隷が死んだが、 ついに強引な手術の助けを 借りて、 何匹かがこつをつかんだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus2_Name</Label>
+    <String>氷結型惑星マスタリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus2_ShortDec</Label>
+    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus2_Dec</Label>
+    <String>奴隷どもが、 氷結型惑星で 繁栄できるほど分厚い 皮膚に適応するのは時間の 問題だった。 倒れた奴隷から剥いだ皮を 重ね着する者も多い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus3_Name</Label>
+    <String>不毛惑星の熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus3_ShortDec</Label>
+    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus3_Dec</Label>
+    <String>水を必要としない奴隷を 作ろうとして、 大量の奴隷を使い潰した。 完全にはうまくいかなかったが、 今では使う水の量が 少なすぎて、 ないも同然だ。 ただし、 触るとかなり カサカサしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAtmosphericCleansing_Name</Label>
+    <String>大気浄化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAtmosphericCleansing_ShortDec</Label>
+    <String>奴隷どもを 無理やり放射性惑星や 有毒型惑星で生きさせ、 死なせる。 ほとんどは死ぬ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAtmosphericCleansing_Dec</Label>
+    <String>研究奴隷ども、 あの裏切り者の 弱虫どもが、 ほかの奴隷を放射性惑星や 有毒型惑星で 暮らせるようにした。 この件の後、 研究奴隷どもは嫌われ 者になるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection1_Name</Label>
+    <String>放射性惑星マスタリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection1_ShortDec</Label>
+    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection1_Dec</Label>
+    <String>多大な苦痛と余分な手足の 切除を経て、 放射性惑星の 過酷な環境から奴隷どもを 守る技術を手に入れた。 余分な手足は、 役に立つと分かった 場合にのみ残される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection2_Name</Label>
+    <String>有毒惑星の熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection2_ShortDec</Label>
+    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection2_Dec</Label>
+    <String>密閉材とフィルターの 進歩のおかげで、 有毒型惑星で奴隷どもが 死ぬ速度はかつてないほど 遅くなった。 それでも少しは死ぬので、 心配は無用だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTerraformingTech_Name</Label>
+    <String>テラフォーミング</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTerraformingTech_ShortDec</Label>
+    <String>ひどい惑星を 少しはましにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTerraformingTech_Dec</Label>
+    <String>惑星は征服するのは 簡単だが、 征服した後は実に強情だ。 愚かで痛みを 感じないからだ。 幸い、 研究奴隷どもが、 惑星に痛みを 感じさせる研究で 大きな進歩を遂げている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHabitatImprovement_Name</Label>
+    <String>居住地の改善</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHabitatImprovement_ShortDec</Label>
+    <String>どれほど手に 負えない土地も叩いて形を 整える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHabitatImprovement_Dec</Label>
+    <String>大爆発と抑えきれぬ憎悪の 力によって、 さらに多くの土地を我々の 意志に 従わせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSoilReclamation_Name</Label>
+    <String>土壌再生</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSoilReclamation_ShortDec</Label>
+    <String>ほぼ無から使える土壌を 作る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSoilReclamation_Dec</Label>
+    <String>惑星のほとんどあらゆる 役立たずの部分を、 多少は役に 立つよう 強制できるようになった。 艦船を 墜落させられるほど硬い 場所なら、 たぶん何かに 使えるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalResequencing_Name</Label>
+    <String>環境再配列</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalResequencing_ShortDec</Label>
+    <String>まだ存在すらしない大陸を 使ってやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnvironmentalResequencing_Dec</Label>
+    <String>我々が見つける惑星の 多くは、 大陸が実に不便な場所に 置かれている。 自然は愚かだからだ。 ついに、 その誤りを正す技術を手に 入れた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEngineeringTech_Name</Label>
+    <String>工学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEngineeringTech_ShortDec</Label>
+    <String>ハイパードライブと 超小型船体を 作れるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEngineeringTech_Dec</Label>
+    <String>テランの発明したこの ハイパードライブを 使えば、 艦船の周囲の空間を曲げ、 驚異的な速度で 加速できる。 星々の征服がずっと 楽になった。 しくじったな、 テランども。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTravel_Name</Label>
+    <String>恒星間航行</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTravel_ShortDec</Label>
+    <String>軟弱者どもに空気を 増やし、 センサーと ハイパードライブも 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTravel_Dec</Label>
+    <String>我々の宇宙船の 艦長たちは、 艦が何も 見えないほどお粗末で、 空気が足りずに 皆死んでいくと不平を 言っている。 この軟弱で息切れした 艦長どもにも、 一理あるのかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization1_Name</Label>
+    <String>ハイパードライブ特化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization1_ShortDec</Label>
+    <String>艦船を無理やり速くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization1_Dec</Label>
+    <String>テランは賢いが、 それほど賢くはない。 このハイパードライブには 改良の 余地がいくらでもあり、 奴らを 狩り立てるのにもっと 役立つものにできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization2_Name</Label>
+    <String>輸送特化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization2_ShortDec</Label>
+    <String>コロニー&amp;建設船 モジュールの質量を 減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization2_Dec</Label>
+    <String>大型の サポートモジュールを 宇宙で運ぶのは本質的に 無駄が多い。 大きな部品を 小型化・最適化すれば、 1隻により多くを 積めるようになり、 かつてないほど遠く、 速く航行できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization3_Name</Label>
+    <String>高度再循環</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization3_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization3_Dec</Label>
+    <String>この弱々しい 宇宙旅行者どもは、 いつも空気と 食料のことばかりだ。 いつだって、 もっと欲しがる。 少ない量でやっていく 方法を教えてやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonDriveTech_Name</Label>
+    <String>イオンドライブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonDriveTech_ShortDec</Label>
+    <String>もっと燃料を 食うハイパードライブを 作れるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonDriveTech_Dec</Label>
+    <String>研究奴隷どもは、 航行中に捕らえたイオンを エンジンに詰め込めば、 ハイパードライブが 速くなることを発見した。 奴らはこれを イオンドライブと呼び、 我々が 蹂躙すべき場所へずっと 早く連れていくと 約束している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization1_Name</Label>
+    <String>高出力推進装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization1_ShortDec</Label>
+    <String>艦船を無理やり速くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization1_Dec</Label>
+    <String>エンジンにもっとイオンを 食わせるのは 面倒な作業だ。 エンジンはときどき吐き 戻すらしい。 それでも、 エンジニアたちはこつをつかみ始めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization2_Name</Label>
+    <String>ドライブ製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization2_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization2_Dec</Label>
+    <String>ハイパードライブを 作る奴隷どもがすっかり 腕を上げ、 ドライブのコストが 下がった。 褒美として、 奴隷どもにはさらに仕事を 与えてやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization3_Name</Label>
+    <String>ドライブ小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization3_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization3_Dec</Label>
+    <String>かつて、 ハイパードライブが 軽いのは、 奴隷どもが部品を 全部入れていないということだった。 だが今では、 部品は全部入れたうえで、 とても 良い仕事をしたということだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldTheory_Name</Label>
+    <String>ワープフィールド理論</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldTheory_ShortDec</Label>
+    <String>ハイパーフィールドを 重ねがけできるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldTheory_Dec</Label>
+    <String>研究奴隷どもが、 以前よりうまく速さを 積み重ねる新型 ハイパードライブを 発明した。 奴らはもっと長い言葉を 使っていたが、 要するにこの 新しいエンジンで艦船が 速くなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus1_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus1_ShortDec</Label>
+    <String>艦船を無理やりもっと 速くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus1_Dec</Label>
+    <String>研究奴隷どもが、 ハイパーフィールドをよりうまく積み重ねる方法を見つけた。 より積み重なり的? とにかく、 これで艦船が速くなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus2_Name</Label>
+    <String>フィールド発生装置重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus2_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus2_Dec</Label>
+    <String>建設奴隷どもが、 新しいワープフィールドを 固定するボルトを 減らしても、 誰も気づかないらしいことを発見した。 よくやった、 建設奴隷ども。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus3_Name</Label>
+    <String>フィールド発生装置の 小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus3_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus3_Dec</Label>
+    <String>何度も殴られた末に、 製造奴隷どもは 自分たちがしくじって、 ワープドライブを 太らせすぎていたと 白状した。 奴らは誤りを正したが、 まあ、 殴打はまだしばらく 止まらないだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpWaves_Name</Label>
+    <String>ハイパーワープ波</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpWaves_ShortDec</Label>
+    <String>ハイパードライブをもっと ハイパーにできるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpWaves_Dec</Label>
+    <String>「連鎖 ワープフィールド」とは 何か? 研究奴隷どもによれば、 すでに押しつぶされた 空間をさらに 押しつぶすものらしい。 これほど単純な答えを 引き出すのに、 どれだけ奴らを 殴らねばならなかったか 想像もつかないだろう。 要するに、 艦船がもっと 進むということだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery1_Name</Label>
+    <String>推進装置製造の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery1_ShortDec</Label>
+    <String>ドライブを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery1_Dec</Label>
+    <String>ドライブがここまで 高度になると、 奴隷どもを強く鞭打っても コストは下がらない。 奴隷どもが高価な部品を 落としてしまうからだ。 代わりに、 奴らの家族をもっと 鞭打つ必要がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery2_Name</Label>
+    <String>推進装置の質量削減</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery2_ShortDec</Label>
+    <String>ドライブを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery2_Dec</Label>
+    <String>ドライブシステムには、 不要な重量を 増やす安全機能が 数多くあった。 それらはもう片付けた。 皆で喜ぶがいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFoldingTech_Name</Label>
+    <String>恒星折りたたみ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFoldingTech_ShortDec</Label>
+    <String>究極のハイパードライブを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFoldingTech_Dec</Label>
+    <String>恒星折りたたみ ドライブは、 かつてないほど空間を 押しつぶす。 我々の艦船は、 支配すべき 目的地にかつてない速さで 到着する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldProjection_Name</Label>
+    <String>ハイパーフィールド投射</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldProjection_ShortDec</Label>
+    <String>友軍の艦船を 無理やり速くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldProjection_Dec</Label>
+    <String>研究奴隷どもの 報告によれば、 我々の艦船の 近くにいるほかの 艦船のためにも空間を 押しつぶせるようになった。 艦隊全体を 速くできるのだ。 研究奴隷どもも、 今回ばかりは 見事な仕事をした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravityFieldManipulation_Name</Label>
+    <String>重力場操作</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravityFieldManipulation_ShortDec</Label>
+    <String>艦船を 無理やり機敏にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravityFieldManipulation_Dec</Label>
+    <String>研究奴隷どもは、 戦闘時に艦船をより速く、 より機敏にする 人工重力場を 生成できるようになったと 主張している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldDisruption_Name</Label>
+    <String>ハイパーフィールド妨害</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldDisruption_ShortDec</Label>
+    <String>敵艦を無理やり遅くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperfieldDisruption_Dec</Label>
+    <String>我々の ハイパーフィールド 発生装置は、 今や敵艦に干渉し、 宇宙基地に近づく敵の 速度を落とせる。 我々を 攻撃するほど愚かな 者には、 考え直す時間がたっぷり 与えられるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFieldProjection_Name</Label>
+    <String>恒星フィールド投射</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFieldProjection_ShortDec</Label>
+    <String>友軍の艦船を 無理やりもっともっと 速くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarFieldProjection_Dec</Label>
+    <String>最も強力な ハイパーフィールドを 味方の艦船にかけ、 最も原始的な艦でさえ 高速で 航行させられるようになった。 しっかりつかまっていろ、 怠け者の犬どもめ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSurvey_Name</Label>
+    <String>恒星間調査</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSurvey_ShortDec</Label>
+    <String>惑星を 見るためのもっといい 道具を 作れるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSurvey_Dec</Label>
+    <String>惑星を 征服したいならーーそして 我々は 大いにそうしたい ーーそれがどこにあるか 知っておくと役に 立つだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization1_Name</Label>
+    <String>センサー増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization1_ShortDec</Label>
+    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization1_Dec</Label>
+    <String>研究奴隷どもがセンサーに 高速なコンピューターを 使ってみたところ、 性能が上がったと 報告してきた。 当たり前のような 気もする。 あの奴隷どもからは目を 離さないでおこう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization2_Name</Label>
+    <String>センサー製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization2_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization2_Dec</Label>
+    <String>センサーシステムを 作るために 器用な小さい指を 持つ奴隷を 全員選び出したので、 ずっと 安く作れるようになるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization3_Name</Label>
+    <String>センサーの小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization3_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization3_Dec</Label>
+    <String>どうやら、 第一世代の センサーシステムには鉛や 石が大量に 使われていたらしい。 今では取り除かれたが、 研究奴隷どもが 我々にいたずらを 仕掛けていたのではないかと思う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldSensors_Name</Label>
+    <String>エネルギー場センサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldSensors_ShortDec</Label>
+    <String>見る道具がまた 進歩したぞ!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldSensors_Dec</Label>
+    <String>研究奴隷どもに何年も 空間折りたたみを 研究させたところ、 奴らは、 これまで 考えられていたよりはるかに遠くの敵艦を探知できるセンサーを作れることに気づいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus1_Name</Label>
+    <String>センサーフィールド強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus1_ShortDec</Label>
+    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus1_Dec</Label>
+    <String>海軍士官たちの 報告によると、 最新のセンサーには 初歩的な 誤りがいくつもあった。 それを修正し、 センサー範囲を広げた。 研究奴隷どもの 処遇はまだ検討中だ。 恥をかかせる服でも 着せるか。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus2_Name</Label>
+    <String>センサー効率重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus2_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus2_Dec</Label>
+    <String>センサー製造を 担当する奴隷どもが、 センサーを安く作る方法を 見つけた。 我々を 喜ばせようとする姿は、 なかなか可愛げがある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus3_Name</Label>
+    <String>高密度センサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus3_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus3_Dec</Label>
+    <String>研究奴隷どもが、 わざとセンサーの効率を 落としていたことが 判明した。 後でセンサーを 軽量化して、 自分たちの 手柄にするためだ。 実に賢い。 賢い罰をもって 報いてやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSubspaceSensors_Name</Label>
+    <String>亜空間センサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSubspaceSensors_ShortDec</Label>
+    <String>見る道具の見た 目もすっかり良くなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSubspaceSensors_Dec</Label>
+    <String>研究奴隷どもによれば、 我らは亜空間を 見通せるようになったという。 亜空間とは、 存在はするが、 あまりしっかりとは 存在していない 場所らしい。 これで我らの艦船は、 撃つつもりの 相手をはるか遠くから 見つけられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery1_Name</Label>
+    <String>センサーの簡素化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery1_ShortDec</Label>
+    <String>センサーを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery1_Dec</Label>
+    <String>センサー製造奴隷どもが、 センサーの建造でさらに コストを削減する方法を 見つけた。 このセンサー 製造奴隷どもはかわいいやつらで、 帝国で一番人気の ペットになりつつある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery2_Name</Label>
+    <String>センサーの質量削減</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery2_ShortDec</Label>
+    <String>センサーを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery2_Dec</Label>
+    <String>「センサーを軽くしろ、 このクズども!」と我らは 怒鳴った。 「今すぐだ!」とも 付け加えた。 すると、 どうだ、 うまくいったではないか。 こういうことは、 考えすぎないほうがいいときもある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingAssistTech_Name</Label>
+    <String>照準補助</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingAssistTech_ShortDec</Label>
+    <String>照準モジュールと ステルスモジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingAssistTech_Dec</Label>
+    <String>我らの艦船の殺戮ぶりが 物足りなかったので、 強化型の照準システムを 作ってやった。 同時に、 殺戮される量も 多すぎたので、 敵のセンサーを 混乱させるシステムも 作ってやった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingSupport_Name</Label>
+    <String>照準支援</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingSupport_ShortDec</Label>
+    <String>艦隊全体の 照準モジュールと 妨害モジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTargetingSupport_Dec</Label>
+    <String>我らの 艦船がよりうまく 殺戮できるよう(そして 殺戮されなくなるよう)設計したセンサーシステムを、 艦隊全体で 活用できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoArcheology_Name</Label>
+    <String>異星考古学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoArcheology_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoArcheology_Dec</Label>
+    <String>かつて、 プリカーサーと 呼ばれる強大な種族がこの 宇宙を住みかとしていた。 奴らがどこへ消えたのかは 分からないが、 我らが来ると聞いて 逃げ出したのだろう。 いずれにせよ、 今や奴らの遺物をあさって 有用な秘密を手に 入れられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorStudies_Name</Label>
+    <String>プリカーサー研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorStudies_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorStudies_Dec</Label>
+    <String>プリカーサーの アーティファクトの研究を 任せた研究奴隷どもが、 その秘密を 解き明かすにはもっと 資源が必要だと 報告してきた。 それだけの 価値があるのだろうな、 研究奴隷ども。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus1_Name</Label>
+    <String>プリカーサー技術者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus1_ShortDec</Label>
+    <String>プリカーサーの遺物の 研究を無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus1_Dec</Label>
+    <String>プリカーサーの アーティファクトは 使い方が分かりにくく、 そのほとんどは 我らとまったく違う 体のつくりを 前提にしている。 この問題に対処するため、 研究奴隷どもに外科手術を 施すよう命じた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus2_Name</Label>
+    <String>プリカーサー文化研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus2_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る文化的な 恩恵を無理やり増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus2_Dec</Label>
+    <String>奴隷どもは、 我らより強大な 種族がいたという 考えそのものに 夢中になっているようだ。 救い出される夢でも 見ているのだろう。 士気を高めるため、 今のところはその夢を 後押ししてやることにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus3_Name</Label>
+    <String>プリカーサーの商業化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus3_ShortDec</Label>
+    <String>プリカーサーの 遺物から得る経済的な 恩恵を無理やり増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus3_Dec</Label>
+    <String>プリカーサーの遺物の 一部はどうやら役に 立たないらしいが、 奇妙な光で輝き、 きらめいてはいる。 この破片は、 気の散りやすい連中に 売りつけるとしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorExploitation_Name</Label>
+    <String>プリカーサー資源の活用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorExploitation_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorExploitation_Dec</Label>
+    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備と、 非常に専門的な研究奴隷が 必要だ。 目が少しばかり小さすぎる 奴隷が、 この仕事に最も 向いているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorEngineering_Name</Label>
+    <String>プリカーサー工学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorEngineering_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorEngineering_Dec</Label>
+    <String>研究奴隷どもは プリカーサーの技術を 再現しようとしたが、 ときおり悲惨な結果を 招いた。 たとえば、 何匹かは 跡形もなく 消えてしまった。 それでも、 これを続ければ、 我らが得る恩恵は 計り知れないだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorUnderstanding_Name</Label>
+    <String>プリカーサーの理解</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorUnderstanding_ShortDec</Label>
+    <String>プリカーサーの研究を 無理やり進める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorUnderstanding_Dec</Label>
+    <String>今や我らはプリカーサーの 遺物を 余すところなく略奪でき、 おそらくは プリカーサー自身と 同じくらい強大になった。 奴らにとっては、 我らに 味見される 前にいなくなっていて 幸いだったな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupport_Name</Label>
+    <String>生命維持装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupport_ShortDec</Label>
+    <String>生命維持装置の改良で、 艦船がもっと遠くまで 行ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupport_Dec</Label>
+    <String>生命維持装置を 改良すれば、 艦船の航続距離が延び、 宇宙で窒息した乗員の 家族のめそめそした 泣き言も減るだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization1_Name</Label>
+    <String>改良型生命維持装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization1_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization1_Dec</Label>
+    <String>なんと、 工場から出荷される 生命維持装置は、 空気再生装置のスイッチが 入っていなかった! まったく、 製造奴隷どもはしょうがない。 すでに修正し、 艦船の航続距離は待望の 向上を果たした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization2_Name</Label>
+    <String>生命維持装置製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization2_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置を安い部品で 作るようにした。 誰が我らを 止められるというのだ?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization3_Name</Label>
+    <String>生命維持装置の小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization3_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization3_Dec</Label>
+    <String>「この部品は本当に 全部必要なのか?」と、 我らは生命維持装置担当の 研究奴隷どもに尋ねた。 必要だったが、 いくつか取り 外してやった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldGeneration_Name</Label>
+    <String>支援フィールド生成</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldGeneration_ShortDec</Label>
+    <String>高度な生命維持装置で、 クルーに 少ない物資でより多く 働かせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldGeneration_Dec</Label>
+    <String>生命維持のコツは、 何をいつ食べるかを乗員に 決めさせないことだ。 乗員には濃厚などろどろを 食べさせる。 フィールドを使って口に 直接流し込むのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus1_Name</Label>
+    <String>支援範囲重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus1_ShortDec</Label>
+    <String>艦船を無理やりもっと 遠くまで飛ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus1_Dec</Label>
+    <String>食料を流し込むときに口を 閉じてしまう乗員がいて、 食料が飛び散って 無駄になっていた。 そこで乗員のあごの筋肉を 取り除くことにしたところ、 効率が向上した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus2_Name</Label>
+    <String>支援装置製造重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus2_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus2_Dec</Label>
+    <String>研究奴隷の何匹かが、 栄養スラッジの味を 良くする方法を見つけた。 「金はかかるのか?」と 我らは尋ねた。 かからなかった。 「味を悪くすれば 安くなるのか?」なるという。 そこで、 そちらを採用した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus3_Name</Label>
+    <String>低質量支援システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus3_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus3_Dec</Label>
+    <String>生命維持装置のダイヤルの 一つを下げるだけで、 食料の消費が減り、 かつてないほど軽くなる。 ついでに、 宇宙から戻ってくる 乗員もかなり軽くなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPromethionSupportSystems_Name</Label>
+    <String>プロメシオン支援システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPromethionSupportSystems_ShortDec</Label>
+    <String>特殊な生命維持装置で、 クルーへの 食事をかつてないほど 減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン生命維持 システムは、 我らの 生命維持フィールドの 手法を論理的な結論まで 推し進めたものだ。 今や栄養は乗員の首へ 直接流し込まれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery1_Name</Label>
+    <String>支援システム組立</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery1_ShortDec</Label>
+    <String>生命維持装置を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery1_Dec</Label>
+    <String>生命維持装置を 安くするため、 研究奴隷どもには、 お前たち自身で 試験させるぞと脅し 続けている。 奴らがアイデアを 出す速さときたら、 信じられないほどだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery2_Name</Label>
+    <String>支援装置の質量削減</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery2_ShortDec</Label>
+    <String>生命維持装置を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery2_Dec</Label>
+    <String>艦船の乗員にこれ 以上食べる量を 減らさせることはできない。 死んでしまうし、 我らにはまだ 一応必要だからだ。 だが、 食料を届けるシステムを 軽く、 もろくすることならできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessSupportSystems_Name</Label>
+    <String>無損失支援システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessSupportSystems_ShortDec</Label>
+    <String>ロスのない 生命維持装置で、 クルーをかつてないほど 辱める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessSupportSystems_Dec</Label>
+    <String>乗員に自分の排泄物を 食べさせるというのは 天才的なひらめきだった。 これを思いついた 研究奴隷どもは、 心の底から忌み 嫌われることだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldMastery_Name</Label>
+    <String>支援フィールドの熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldMastery_ShortDec</Label>
+    <String>サポートフィールドで 艦隊全体の航続距離を 延ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldMastery_Dec</Label>
+    <String>必要なのがスラッジと、 それを 運ぶフィールドだけなら、 生命維持を外部の艦船に 任せられない理由はない。 そして、 適切な設備を備えた 施設から送り出すスラッジ 配達探査機があれば、 航続距離はさらに 延びるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExplorationExtention_Name</Label>
+    <String>探索範囲の拡大</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExplorationExtention_ShortDec</Label>
+    <String>高度な サポートフィールドで 艦隊の航続距離をさらに 延ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginExplorationExtention_Dec</Label>
+    <String>今や遠く離れた 場所から乗員の首に プロメシオン生命維持 フィールドを 生成できるようになり、 艦隊支援艦に作業の大半を 任せられる。 また、 宇宙基地の 生命維持拡張 モジュールは、 かつてないほど遠くまで スラッジ探査機を 撃ち出せるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalManufacturing_Name</Label>
+    <String>軌道上での製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalManufacturing_ShortDec</Label>
+    <String>軌道上で、 もっと大きく凶悪な艦船を 作れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalManufacturing_Dec</Label>
+    <String>奴隷が軌道上で物を 組み立てられるようになるには特別な訓練が必要だ。 そして、 後で分かったことだが、 ヘルメットも必要だ。 だが、 これだけ 金をかけたのだから、 これまでより大きな艦船を 建造できるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization1_Name</Label>
+    <String>熟練宇宙船建造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization1_ShortDec</Label>
+    <String>宇宙港を無理やりもっと 働かせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization1_Dec</Label>
+    <String>艦船の 建造がうまくなってきた。 結構なことだ。 大量に 必要になるのだからな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization3_Name</Label>
+    <String>兵站の改良</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization3_ShortDec</Label>
+    <String>インフラを 無理やり効率的にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization3_Dec</Label>
+    <String>軌道上で物を動かすのは 複雑で、 非常に 賢い奴隷どもによる非常に 大がかりな計算が必要だ。 我らは、 もっとましな計算をしろと 奴らを怒鳴りつけ始めた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization2_Name</Label>
+    <String>格納の最大化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization2_Dec</Label>
+    <String>我らには星々に 授けるべき苦痛が 山ほどある。 だから艦船に 詰め込める苦痛は多ければ 多いほどいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityConstruction_Name</Label>
+    <String>無重力建造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityConstruction_ShortDec</Label>
+    <String>中型船体を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityConstruction_Dec</Label>
+    <String>軌道上での艦船建造は 厄介だ。 建設作業員が足を 滑らせると、 永遠に落ち続けるからだ。 だが、 それで大きな艦船を 建造できるなら、 知ったことではない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization1_Name</Label>
+    <String>船体補強</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization1_ShortDec</Label>
+    <String>艦船を 無理やり頑丈にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization1_Dec</Label>
+    <String>奴隷どもが船体を 強化する案をいくつか 出してきたので、 黙るまで鞭で 打ってやった。 だが少し考えてから、 話を聞いてみることにした。 これは良い判断だった。 我ながら誇らしい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization3_Name</Label>
+    <String>造船所の効率化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization3_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization3_Dec</Label>
+    <String>強力な切断トーチを 持っている奴隷を 脅すのは、 はるかに難しい。 だが我らは方法を 見つけた。 これで我らの宇宙港は、 艦船の建造がほんの 少しだけ効率的になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization2_Name</Label>
+    <String>大容量船体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization2_Dec</Label>
+    <String>艦船のスペースは 貴重なので、 乗員自身のスペースを 削らせた。 これからは、 寝る場所で働き、 その場所で食べて 排泄もすることになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLargeScaleConstruction_Name</Label>
+    <String>大規模建造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLargeScaleConstruction_ShortDec</Label>
+    <String>大型船体を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLargeScaleConstruction_Dec</Label>
+    <String>多大な労力と、 いくつかの崩壊した 船体と、 大勢の行方不明の奴隷を 費やしたが、 ついに大型船体を 建造できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus1_Name</Label>
+    <String>強化船体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus1_ShortDec</Label>
+    <String>艦船を 無理やり頑丈にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus1_Dec</Label>
+    <String>研究奴隷どもによれば、 船体の構造に微小な空洞を 設ければ、 予測どおりの形で 崩れるようになり、 頑丈になるという。 ごまかしに聞こえたが、 たっぷり鞭で打った後も、 ごまかしではないと奴らは 言い張っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus3_Name</Label>
+    <String>宇宙船製造重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus3_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus3_Dec</Label>
+    <String>建設奴隷どもの ヘルメットの空気を 減らすだけで、 はるかに速く効率的に 働かせることができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus2_Name</Label>
+    <String>船体容量重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus2_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus2_Dec</Label>
+    <String>もっと強く押し込めば、 艦船にもっと多くの物を 詰め込めることが 分かった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassiveScaleConstruction_Name</Label>
+    <String>超大規模建造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassiveScaleConstruction_ShortDec</Label>
+    <String>巨大船体を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassiveScaleConstruction_Dec</Label>
+    <String>今や我らは巨大な艦船を 建造できる。 恒星ですら、 分別があれば 震え上がるほどの艦船だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery2_Name</Label>
+    <String>熟練の造船工</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery2_ShortDec</Label>
+    <String>艦船を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery2_Dec</Label>
+    <String>我らが 作っているほど大きな 艦船なら、 手を抜ける 箇所はいくらでもある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery1_Name</Label>
+    <String>船体の最大化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery1_ShortDec</Label>
+    <String>艦船に無理やりもっと 詰め込む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery1_Dec</Label>
+    <String>我らの艦船には、 かつてないほど死が 詰め込まれている。 それ以外の何を 詰め込むというのだ?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullStrengthening_Name</Label>
+    <String>船体の強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullStrengthening_ShortDec</Label>
+    <String>船体を 無理やり頑丈にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullStrengthening_Dec</Label>
+    <String>艦船の船体に 強化フィールドを 詰め込む方法を見つけた。 これで船体は頑丈に、 少なくとも 噛みごたえのあるものになるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullRepairSystems_Name</Label>
+    <String>船体修理システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullRepairSystems_ShortDec</Label>
+    <String>船体サポートモジュールと 修理モジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullRepairSystems_Dec</Label>
+    <String>笑える 産業事故のおかげで、 建設奴隷どもは、 艦船の強化に使うのと 同じフィールド技術で、 損傷した梁をまっすぐに 戻し、 部分的に修理できることに 気づいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSelfHealingHulls_Name</Label>
+    <String>自己治癒船体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSelfHealingHulls_ShortDec</Label>
+    <String>戦術修理モジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSelfHealingHulls_Dec</Label>
+    <String>研究奴隷どもがついに 自分たちの友達を 発明した。 当然、 我らはその友達を 取り上げて戦場に 送り込む。 この小さな自己複製 ロボットは、 戦闘中に損傷を 修理できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierTech_Name</Label>
+    <String>空母</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierTech_ShortDec</Label>
+    <String>空母モジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierTech_Dec</Label>
+    <String>空母による戦闘は ドレンジンにとってごく 自然なものだ。 撃つドレンジンは 多いほど良いと誰もが 分かっているからだ。 たとえ、 そのドレンジンの一部が、 めったに 戻ってこない非常に 小さく、 非常にもろい艦に 乗っていたとしてもだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus1_Name</Label>
+    <String>迎撃ドローン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus1_ShortDec</Label>
+    <String>安価で 軽量な迎撃ドローンの 建造が可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus1_Dec</Label>
+    <String>この小型ドローンは高速で 強力、 そして何より安価だ。 乗組員を 必要としないので、 人命も 守れるという利点もある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus2_Name</Label>
+    <String>守護ドローン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus2_ShortDec</Label>
+    <String>安価で 軽量な守護ドローンの 建造が可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus2_Dec</Label>
+    <String>この頑丈な小型 ドローンは、 支援艦と主力艦を最後まで 守り抜く。 そして破壊されても、 失われる命はない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighCapacityCarriers_Name</Label>
+    <String>大容量空母</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighCapacityCarriers_ShortDec</Label>
+    <String>大容量の空母モジュールを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighCapacityCarriers_Dec</Label>
+    <String>より小型で コンパクトな次世代の 戦闘機を設計し、 より小柄で コンパクトなパイロットを 選抜し始めれば、 同じスペースにもっと 多くを積み込めるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarLogistics_Name</Label>
+    <String>恒星間兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarLogistics_ShortDec</Label>
+    <String>兵站を無理やり高める。 採掘施設を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarLogistics_Dec</Label>
+    <String>兵站はひどく退屈だ。 罰として 課したいところだが、 担当者が愚か者だと 何もかもが悪くなる。 そこで、 最も退屈な奴隷どもに 任せることにした。 うまくいっているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization1_Name</Label>
+    <String>高度な兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization1_ShortDec</Label>
+    <String>兵站を無理やり高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization1_Dec</Label>
+    <String>目と目の間が少し 近すぎる奴隷どもが兵站に 最も向いていることが 分かった。 そこで、 奴らを穴蔵からえり分けて 宇宙へ送り出し始めた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization2_Name</Label>
+    <String>高出力採掘</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization2_ShortDec</Label>
+    <String>鉱山を無理やりもっと 生産的にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization2_Dec</Label>
+    <String>小惑星採掘は 素晴らしく聞こえる。 何かを木っ端みじんに 吹き飛ばすからだ。 だが実際には細かいことが 山ほどあって、 ものすごく退屈だと 分かった。 とにかく、 細かいことは 退屈な奴隷どもに任せた。 それでうまくいっているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization3_Name</Label>
+    <String>持続可能な宇宙港</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization3_ShortDec</Label>
+    <String>宇宙港の劣化を 無理やり抑える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization3_Dec</Label>
+    <String>宇宙港は、 宇宙港のまま 放っておいてもそこにあり 続けるわけではない。 しょっちゅう壊れる。 最悪だ。 そうならないよう退屈な 奴隷どもに任せたら、 少しはましになったようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFleetLogisticsTech_Name</Label>
+    <String>艦隊兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFleetLogisticsTech_ShortDec</Label>
+    <String>兵站を無理やりずっと 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFleetLogisticsTech_Dec</Label>
+    <String>ほとんどの種族と違い、 ドレンジンには兵站の 才能が実はあることが 分かった。 ただし、 大艦隊の軍艦を 展開するという文脈で 語られればの話だ。 銀河よ、 我らの整然たる力に 震えるがいい!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeepSpaceLogistics_Name</Label>
+    <String>深宇宙兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeepSpaceLogistics_ShortDec</Label>
+    <String>兵站を無理やりさらに 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDeepSpaceLogistics_Dec</Label>
+    <String>兵站が 支配にどれほど役立つか 分かった今、 兵站奴隷は我らの 文化全体で 称えられている。 皆が、 奴らを鞭打ってもっと 上手に兵站させる栄誉を 競い合っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticLogistics_Name</Label>
+    <String>銀河兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticLogistics_ShortDec</Label>
+    <String>兵站を 無理やり最高にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticLogistics_Dec</Label>
+    <String>これまで以上に多くの 艦船を、 銀河のより多くの場所に 送り込めるようになった。 その艦船が何に 使われるかは誰にも 分からない。 ただし早めに 見当をつけたほうがいい。 その艦船はいまにも 撃ってくるのだから。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarMining_Name</Label>
+    <String>恒星間採掘</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarMining_ShortDec</Label>
+    <String>採掘施設を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarMining_Dec</Label>
+    <String>小惑星を吹き飛ばすのは 簡単だが、 役に立つものを 取り出すために 吹き飛ばすのは 簡単ではない。 考えることが 多すぎるので、 専門の 採掘奴隷どもにやらせている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEfficiencyMining_Name</Label>
+    <String>高効率採掘</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEfficiencyMining_ShortDec</Label>
+    <String>採掘施設を 無理やり改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEfficiencyMining_Dec</Label>
+    <String>採掘奴隷どもは仕事が 上達した。 たぶん、 仕事がものすごく危険で、 死に続けていたからだろう。 今では 死なないだけでなく、 かつてないほど多くの 資源を掘り出している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResourceExtraction_Name</Label>
+    <String>資源抽出</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResourceExtraction_ShortDec</Label>
+    <String>高効率の抽出機を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResourceExtraction_Dec</Label>
+    <String>研究奴隷どもが、 多くの採掘奴隷を 失業させる発明を 考え出した。 自律して資源を 採掘できるドローンだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessMining_Name</Label>
+    <String>ロスレス採掘</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessMining_ShortDec</Label>
+    <String>標的型の資源抽出機を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLosslessMining_Dec</Label>
+    <String>適切な探知装置と、 狙いを定めた ナノスケールの 抽出ヘッドがあれば、 最も希少な資源でさえ 現実的に抽出の 対象にできる。 とはいえ、 作業するのは相変わらず 狭苦しい地獄のような 環境の採掘奴隷どもだが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarfareTech_Name</Label>
+    <String>戦争</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarfareTech_ShortDec</Label>
+    <String>我々が得意なのは 戦争だけではない。 だが、 戦争は本当に得意だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarfareTech_Dec</Label>
+    <String>兵器研究に投資し 始めなければ、 銀河に我らの意志を 押しつけ、 最も食べ応えのある種族を 食らうことなど不可能だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSystemsTech_Name</Label>
+    <String>兵器システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSystemsTech_ShortDec</Label>
+    <String>基本的な銃を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSystemsTech_Dec</Label>
+    <String>ほかの艦船を 宇宙から撃ち 落とせないなら、 艦船を宇宙に 出す意味はない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech1_Name</Label>
+    <String>照準の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech1_ShortDec</Label>
+    <String>すべての兵器システムの 命中率が増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech1_Dec</Label>
+    <String>既存の兵器の 照準システムを大幅に 向上させた。 ここで得た知見は、 将来の兵器システムにも 応用できるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech2_Name</Label>
+    <String>小型化の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech2_ShortDec</Label>
+    <String>すべての兵器システムの 質量が減少する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech2_Dec</Label>
+    <String>既存の兵器システムの 質量を減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech3_Name</Label>
+    <String>生産の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech3_ShortDec</Label>
+    <String>すべての兵器システムの コストが減少する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecializationTech3_Dec</Label>
+    <String>既存の兵器システムの コストを減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeapons_Name</Label>
+    <String>ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeapons_ShortDec</Label>
+    <String>より強力なビーム兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeapons_Dec</Label>
+    <String>ビーム兵器は物を 切れるし、 燃やせるし、 見た目もきれいだ。 とにかく最高で、 大好きだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization1_Name</Label>
+    <String>集束ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization1_ShortDec</Label>
+    <String>ビーム兵器のダメージを 無理やり増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization1_Dec</Label>
+    <String>研究奴隷どもが、 ビーム兵器の威力をさらに 高める新型の 集束クリスタルを 作り出した。 よくやった研究奴隷ども、 よくやった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization2_Name</Label>
+    <String>低コストビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器に 欠点があるとすれば (どちらにせよ 大好きなのは 変わらないが)、 それはコストだ。 研究奴隷どもを着実に 鞭打って、 何とかできないか 試している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization3_Name</Label>
+    <String>ビーム兵器の小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization3_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization3_Dec</Label>
+    <String>ビーム兵器のまわりには 不要なシールドが 山ほどあったので、 奴隷どもに 取り外すよう命じた。 どうせ発射時にあれの 近くに 立っている 者などいないはずなのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMatterDisruption_Name</Label>
+    <String>物質崩壊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMatterDisruption_ShortDec</Label>
+    <String>高度なビーム兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMatterDisruption_Dec</Label>
+    <String>ドレンジンは、 苦痛を 与えることにかけての 高度な能力ゆえに、 何世紀も 前から単純な 物質崩壊兵器を 使ってきた。 これを艦載兵器に 応用するのは 造作もなかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus1_Name</Label>
+    <String>ビーム増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus1_ShortDec</Label>
+    <String>ビーム兵器のダメージを 無理やり増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus1_Dec</Label>
+    <String>研究奴隷どもは結晶学の 最新の 進歩にひどく 興奮しているようで、 近いうちに ビーム兵器にもっと多くの エネルギーを 注ぎ込めるようになると 言っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus2_Name</Label>
+    <String>ビーム製造重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus2_Dec</Label>
+    <String>兵器奴隷どもは、 兵器を作るたびに 一つずつ調整するのに 長い時間が必要だといつも 言い張ってきた。 ただ怠けているだけではないかと疑っていた。 やはりそうだった。 今後、 兵器はより速く、 より安く作られる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus3_Name</Label>
+    <String>低質量ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus3_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus3_Dec</Label>
+    <String>兵器奴隷どもが、 ビーム兵器の 充電コイルをもっとうまく 巻く方法を見つけた。 これで効率が上がり、 もっと 多く積めるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlasmaProjection_Name</Label>
+    <String>プラズマ投射</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlasmaProjection_ShortDec</Label>
+    <String>格別に凶悪なビーム兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlasmaProjection_Dec</Label>
+    <String>プラズマは危険な代物で、 まずどう封じ込めるか、 次にどう使用者から 逸らして撃つかを 突き止めるまでに、 多くの奴隷を使い潰した。 彼らの犠牲はもう忘れ 去られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery1_Name</Label>
+    <String>ビーム組立の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery1_ShortDec</Label>
+    <String>ビーム兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ兵器の 封じ込め室を作るのは、 時間がかかる危険な 仕事だ。 だから危険を 最小限にするため、 奴隷どもにもっと 手早くやるよう命じた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery2_Name</Label>
+    <String>高密度ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery2_ShortDec</Label>
+    <String>ビーム兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery2_Dec</Label>
+    <String>兵器奴隷どもが、 ビーム兵器をさらに 軽くする方法を見つけた。 「研究奴隷がこれをやらなかったのは妙です」と奴らは言う。 「罰するべきです」。 まったく、 油断ならない奴隷どもだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyPhasing_Name</Label>
+    <String>エネルギー位相制御</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyPhasing_ShortDec</Label>
+    <String>顔が溶けるほど強力な ビーム兵器を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyPhasing_Dec</Label>
+    <String>研究奴隷どもは今回、 自らを超えてみせた。 敵艦を 跡形もなく蒸発させる 兵器を発明したのだ。 研究奴隷どもは、 少し力をつけすぎているかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDoomRayTech_Name</Label>
+    <String>ドゥーム・レイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDoomRayTech_ShortDec</Label>
+    <String>究極のビーム兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDoomRayTech_Dec</Label>
+    <String>研究奴隷どもが 恐ろしくなってきた。 ドゥーム・レイは、 もとになった フェイザーよりさらに 強力で、 宇宙の無視できない部分を 消し去ることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponAugmentation_Name</Label>
+    <String>ビーム兵器の強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponAugmentation_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponAugmentation_Dec</Label>
+    <String>ビーム兵器はドレンジンの 感性にとても 魅力的なので、 我らは 弱い種族よりはるかに 先んじてその扱いを 極めた。 たとえば、 外部フィールドで 蓄電システムを 強化することで、 艦隊全体のビーム出力を 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyTransfer_Name</Label>
+    <String>高エネルギー伝達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyTransfer_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyTransfer_Dec</Label>
+    <String>研究奴隷どもが、 敵のシールドの効果を 弱め、 我らの艦に向けられた敵の ビーム攻撃を 吸収する方法を見つけた。 研究奴隷どもには、 その努力をたたえて祝いの 殴打を与えよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyMagnification_Name</Label>
+    <String>高エネルギー増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyMagnification_ShortDec</Label>
+    <String>艦隊のビーム兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyMagnification_Dec</Label>
+    <String>艦隊の ビーム支援 システムをさらに 良くする方法を見つけた。 命じるまでもなかった。 我らがビーム兵器を 好きなことを、 研究奴隷どもはそれほどよく分かっているのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileWeapons_Name</Label>
+    <String>ミサイル兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileWeapons_ShortDec</Label>
+    <String>より優れたミサイルを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileWeapons_Dec</Label>
+    <String>ミサイル兵器は単純だが、 それで何も問題はない。 物を破壊するのに、 いつも 大げさな話にする 必要はない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization1_Name</Label>
+    <String>速射ミサイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization1_ShortDec</Label>
+    <String>ミサイルランチャーを 無理やり速く撃たせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization1_Dec</Label>
+    <String>兵器奴隷どもが、 ミサイルランチャーにもっと多くのミサイルを詰め込む方法を見つけた。 つまり、 もっと 速く撃てるようになったということだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization2_Name</Label>
+    <String>低コストミサイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization2_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization2_Dec</Label>
+    <String>これで、 より安くより多くの ミサイルを作れる。 ひ弱な異星人の 艦船にお裾分けするのにうってつけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization3_Name</Label>
+    <String>ミサイル小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization3_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization3_Dec</Label>
+    <String>ミサイルランチャーを 軽くすれば、 艦船にもっと多くの ミサイルランチャーを 積める。 艦船にもっと多くの ミサイルランチャーを 積めば、 敵艦は減る。 数学は楽しい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHarpoonTech_Name</Label>
+    <String>ハープーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHarpoonTech_ShortDec</Label>
+    <String>もっと凶暴なミサイルを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHarpoonTech_Dec</Label>
+    <String>ドレンジンは ドカンといくものの 達人で、 ミサイルも例外ではない。 銀河のほかの連中を 吹き飛ばす能力で、 我らは銀河のほかの 連中をはるかに 引き離した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus1_Name</Label>
+    <String>弾頭加速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus1_ShortDec</Label>
+    <String>ミサイルランチャーを 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus1_Dec</Label>
+    <String>兵器奴隷どもは、 加速と慣性航行を交互に 繰り返せば、 ミサイルでもっと 遠くから物を 吹き飛ばせると 考えているらしい。 間違っていたら、 奴らを 至近距離から吹き 飛ばしてやる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus2_Name</Label>
+    <String>弾頭製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus2_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus2_Dec</Label>
+    <String>多くの兵器奴隷が煙の中に 謎の失踪を遂げた末、 ついに最新世代の爆薬を 使いこなせるようになった。 これで、 すべてのミサイルがずっと 安く作れるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus3_Name</Label>
+    <String>低質量弾頭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus3_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus3_Dec</Label>
+    <String>成形炸薬弾頭のおかげで、 ミサイル1発ごとの重量を 減らせる。 空いた場所には、 ほかの ミサイルランチャーでも 何でも好きなものを 積める。 正直に言えば、 たぶん ミサイルランチャーをもっと積むことになるだろうが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonicWarheads_Name</Label>
+    <String>光子弾頭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonicWarheads_ShortDec</Label>
+    <String>特殊なミサイルを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonicWarheads_Dec</Label>
+    <String>研究奴隷どもが、 着弾の瞬間に 高エネルギーの光子を 放って敵の船体を 貫く弾頭の作り方を 見つけた。 我らのミサイルははるかに 危険になった。 それに、 きれいだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery1_Name</Label>
+    <String>ミサイル組立の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery1_ShortDec</Label>
+    <String>ミサイルを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery1_Dec</Label>
+    <String>反抗的な奴隷どもへの 度重なる殴打と、 見せしめの 「ミサイル乗り」を経て、 我らの ミサイル製造工程はほぼ 完璧な効率に達した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery2_Name</Label>
+    <String>高密度弾頭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery2_ShortDec</Label>
+    <String>ミサイルを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery2_Dec</Label>
+    <String>研究奴隷どもが、 弾頭をもっと 効率よくできることを 発見した。 「もっと 強力になるのか?」と 聞いた。 だが違った。 軽くなるだけだ。 それも良いことだが、 どのみち奴らは 殴っておいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonTorpedos_ShortDec</Label>
+    <String>とんでもなく危険な ミサイルを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPhotonTorpedos_Dec</Label>
+    <String>奴らは 広域スペクトルだの、 光子封入だの、 ドカンだのと難しい言葉を 並べ立てたが、 研究奴隷どもが 伝えようとしていた 要点は、 超強力な新型 ミサイルができたということだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNightmareTorpedoTech_Name</Label>
+    <String>ナイトメア魚雷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNightmareTorpedoTech_ShortDec</Label>
+    <String>世界を 終わらせるミサイルを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginNightmareTorpedoTech_Dec</Label>
+    <String>研究奴隷どもは、 今回は 少しやりすぎたかもしれない。 小さな特異点を内蔵した ミサイル? 　おっかない。 それでも、 ちゃんと動くか試しに、 どこかの弱小種族に 何発か撃ち込んでみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileAugmentation_Name</Label>
+    <String>ミサイル増強</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileAugmentation_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileAugmentation_Dec</Label>
+    <String>物にミサイルを 撃ち込み始めたら、 気に入ってしまった。 それはもう、 とても。 ドレンジンの 創意工夫により、 軍の技術者たちは ミサイルの追尾性能と 射程を高める方法を 見つけ、 ひ弱な種族に対して 大きな優位を得た。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedMissileGuidance_Name</Label>
+    <String>高度ミサイル誘導</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedMissileGuidance_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedMissileGuidance_Dec</Label>
+    <String>研究奴隷どもが、 ポイントディフェンスの 陰に隠れる臆病な 異星人にもっとよく効く ミサイルの作り方を 考えついた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligentWarheads_Name</Label>
+    <String>インテリジェント弾頭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligentWarheads_ShortDec</Label>
+    <String>艦隊のミサイル兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIntelligentWarheads_Dec</Label>
+    <String>研究奴隷どもが、 敵のポイントディフェンスを完全に無力化する方法を見つけた。 よろしい。 あれは本当に 嫌いになりかけていたところだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticWeapons_Name</Label>
+    <String>キネティック兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticWeapons_ShortDec</Label>
+    <String>より優れた キネティック兵器を 建造できる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticWeapons_Dec</Label>
+    <String>キネティック兵器は、 ドレンジンの力の前に 立ちはだかる者たちの 艦船と顔に穴を開ける。 そのすぐ後ろに 立っている者にも。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization1_Dec</Label>
+    <String>研究奴隷どもが、 より小さな弾体、 より大きな磁石、 そして 小難しい計算によって、 キネティック兵器の射程を 延ばす方法を見つけた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization2_Name</Label>
+    <String>キネティック兵器製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization2_Dec</Label>
+    <String>兵器作りを 担当する奴隷どもが、 電磁石に押しつぶされずに 電磁石を作る方法を 見つけた。 今では製造中に 使い潰す奴隷がずっと 少なくて済む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization3_Name</Label>
+    <String>キネティック小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization3_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization3_Dec</Label>
+    <String>さんざん鞭打った末、 研究奴隷どもは キネティック兵器を 軽量化する方法をいくつも 見つけた。 最初からそうすべきだったので、 その不遜さゆえに 鞭打っておいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPulseCannonTech_Name</Label>
+    <String>パルスキャノン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPulseCannonTech_ShortDec</Label>
+    <String>より凶悪なキネティック 兵器を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPulseCannonTech_Dec</Label>
+    <String>パルスキャノンは、 物をより小さな物にする 最新の手段だ。 諜報奴隷どもの 報告によれば、 我らはこの重要な分野で 銀河のほかの 連中をはるかに 引き離しているという。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus1_Name</Label>
+    <String>無摩擦加速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり遠くまで 撃たせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus1_Dec</Label>
+    <String>弾体を 小さくするというのは 悪いことに聞こえるし、 それを提案した 研究奴隷どもの多くが 鞭打たれた。 だが、 より速く飛び、 より遠くまで届くなら、 それは良いことだ。 これを説明した 研究奴隷どもの多くも 鞭打たれた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus2_Name</Label>
+    <String>低コスト加速器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus2_Dec</Label>
+    <String>あまりに頑丈で、 無能な製造奴隷どもでさえ 壊せない部品の供給源を 見つけた。 これでキネティック兵器を 安く作れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus3_Name</Label>
+    <String>低質量加速器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus3_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus3_Dec</Label>
+    <String>研究奴隷どもが 新しい低抵抗の電磁石を 発明した。 これでキネティック兵器の 重さあたりの 「痛さ」がぐんと増す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitonThrower_Name</Label>
+    <String>グラビトン投射機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitonThrower_ShortDec</Label>
+    <String>非常に 危険なキネティック兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitonThrower_Dec</Label>
+    <String>最新の銃は、 気に入らないものに 重力子のパルスを 撃ち込み、 内側から引き 裂くことができる。 これで奴らも、 もっと好かれるように 努力するだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery1_Name</Label>
+    <String>加速器組立の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery1_ShortDec</Label>
+    <String>キネティック兵器を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery1_Dec</Label>
+    <String>最近わかったことだが、 兵器製造奴隷どもの作業が 遅かったのは、 巨大な電磁石のそばでの 作業が危険で、 奴らが 生き延びたがっていたからだった。 そんなことはやめさせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery2_Name</Label>
+    <String>高密度加速器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery2_ShortDec</Label>
+    <String>キネティック兵器を 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery2_Dec</Label>
+    <String>さんざん鞭打ち、 怒鳴りつけ、 合間に冷たいおやつ休憩を 与えて、 研究奴隷どもに キネティック兵器の 重量をもう少し削らせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumDrivers_Name</Label>
+    <String>量子ドライバー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumDrivers_ShortDec</Label>
+    <String>ありえないほど凶悪な キネティック兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginQuantumDrivers_Dec</Label>
+    <String>量子ドライバーを使えば、 未来の食料源に、 まだ存在すらしていない 質量を 撃ち込めるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSingularityDrivers_Name</Label>
+    <String>シンギュラリティ・ドライバー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSingularityDrivers_ShortDec</Label>
+    <String>究極のキネティック兵器を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSingularityDrivers_Dec</Label>
+    <String>研究奴隷どもがどうやって 微小特異点を 作っているのかはよくわからない。 奴らが知っていて我々が 知らないというのは少し 心配だ。 だが今のところ奴らは 成果を差し出しているし、 憎い相手を 撃つのにうってつけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAugmentation_Name</Label>
+    <String>キネティック強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAugmentation_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAugmentation_Dec</Label>
+    <String>この発明によって、 我々は他の 食料種族どもよりはるかに 先を行く。 艦隊のすべての キネティック兵器がより 危険になるのだ。 思い知ったか、 食料種族ども。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassManipulation_Name</Label>
+    <String>質量操作</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassManipulation_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やりもっと強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMassManipulation_Dec</Label>
+    <String>研究奴隷どもが、 艦隊支援システムをさらに 良くする方法を見つけた。 それに弾体が 装甲をよりよく 貫通するようになり、 食料種族どもの隠れ場所が 減った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInertialMagnification_Name</Label>
+    <String>慣性増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInertialMagnification_ShortDec</Label>
+    <String>艦隊のキネティック兵器を 無理やりもっともっと 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInertialMagnification_Dec</Label>
+    <String>キネティック兵器で装甲を 完全に 砕けるようになった。 食料種族どもはまったく 無力となり、 柔らかく 下ごしらえされる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarizationTech_Name</Label>
+    <String>軍事化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarizationTech_ShortDec</Label>
+    <String>軍事造船所と 防衛プラットフォームを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarizationTech_Dec</Label>
+    <String>戦いの中で、 戦いのために、 戦いの上で 使えないものなど、 造る意味がない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization1_Name</Label>
+    <String>強化訓練</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization1_ShortDec</Label>
+    <String>兵士を無理やり鍛える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization1_Dec</Label>
+    <String>ドレンジン同士が 戦ったり食い 合ったりするのを 止めるには、 大変な労力と大量の鎖が 必要だ。 だがその 鎖をつけ終えたいま、 兵士たちは 食料種族にいっそう 飢えているはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization2_Name</Label>
+    <String>防衛要塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization2_ShortDec</Label>
+    <String>惑星の防衛を 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization2_Dec</Label>
+    <String>万が一、 食料種族が 攻めてきたとしても、 ドレンジンの最下級の 奴隷兵ですら 彼らのもっとも 勇敢な戦士に引けを 取らないとすぐに 思い知るだろう。 それに、 奴隷兵にはあまり 食わせていないから、 腹を空かせている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization3_Name</Label>
+    <String>抵抗部隊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization3_ShortDec</Label>
+    <String>コロニーが侵攻者に 抵抗する力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization3_Dec</Label>
+    <String>住民に基本的な抵抗戦術を 訓練すれば、 あらゆる事態に 備えさせられる。 侵攻を受けたとき、 備えのある住民が勝敗を 分けることは多い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarMachine_Name</Label>
+    <String>戦争機械</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarMachine_ShortDec</Label>
+    <String>駐屯地を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarMachine_Dec</Label>
+    <String>ドレンジン 兵がそこにいるだけで、 製造奴隷どもは怯えて銃を 早く作るようになる。 もちろん兵たちは、 惑星に降り立った食料を 殺して食べるのにも 役立つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryInvasion_Name</Label>
+    <String>惑星侵攻</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryInvasion_ShortDec</Label>
+    <String>惑星侵攻用の輸送艦を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetaryInvasion_Dec</Label>
+    <String>何千年もの間、 ドレンジンは星々を 見上げ、 そこにあるものを 食べる夢を見てきた。 その夢がいま 現実となった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization1_Name</Label>
+    <String>惑星爆撃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization1_ShortDec</Label>
+    <String>侵攻時に惑星爆撃を 行えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization1_Dec</Label>
+    <String>重いものを何かの上に 落とすのは、 昔からドレンジンの 子供たちのお気に入りの 遊びだ。 宇宙に持ち出しても、 その楽しさは少しも 減っていない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization2_Name</Label>
+    <String>情報戦</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization2_ShortDec</Label>
+    <String>侵攻時に情報戦の戦術を 使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization2_Dec</Label>
+    <String>情報戦は 退屈でくだらなそうに 聞こえる。 だが着陸前に食料種族の 防衛を麻痺させられれば、 奴らはずっと簡単に 食料になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization3_Name</Label>
+    <String>生物兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization3_ShortDec</Label>
+    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization3_Dec</Label>
+    <String>生物兵器は冷酷で凶悪で、 とんでもなく不道徳だ。 だが欠点もある。 たとえば、 食料種族が毒に 変わってしまうことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStallerMarines_Name</Label>
+    <String>星間海軍</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStallerMarines_ShortDec</Label>
+    <String>兵士の能力と輸送力が 向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStallerMarines_Dec</Label>
+    <String>効果的な地上戦に 必要な戦術と訓練への 理解が深まり、 敵対的な重力井戸に 橋頭堡を築くことに 特化した新たな軍事部隊が 生まれた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus1_Name</Label>
+    <String>潮汐破壊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus1_ShortDec</Label>
+    <String>侵攻時に潮汐破壊の戦術を 使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus1_Dec</Label>
+    <String>ドレンジン帝国はあまりに 恐ろしく、 進軍する我らが輸送艦を 見ただけで海さえも 震え上がる!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus2_Name</Label>
+    <String>コア・デトネーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus2_ShortDec</Label>
+    <String>侵攻時に コア・デトネーションの 戦術を使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus2_Dec</Label>
+    <String>惑星全体で、 突如として 大規模な火山活動を 起こせるようになった。 とても 楽しいことになるだろう。 写真もたくさん撮ると 約束する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSoldiers_Name</Label>
+    <String>ドローン兵士</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSoldiers_ShortDec</Label>
+    <String>兵士を無理やり有能にし、 輸送艦に無理やりもっと 積ませる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSoldiers_Dec</Label>
+    <String>ドローン兵士を 使うのはずるをしているような気がする。 生粋のドレンジンが 自ら敵の首を 引きちぎる機会を 奪うからだ。 だが、 この新しいドローンの 首引きちぎり能力は 否定しようがない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedInvasionTactics_Name</Label>
+    <String>高度侵攻戦術</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedInvasionTactics_ShortDec</Label>
+    <String>兵士を無理やり有能にし、 輸送艦に無理やりもっと 積ませる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAdvancedInvasionTactics_Dec</Label>
+    <String>研究奴隷どもが、 銃のように兵士を 撃ち出せる新型の輸送艦を 考え出した。 これで 兵士をこれまでになく 速く、 しかも愉快に展開できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFortification_Name</Label>
+    <String>爆撃シェルター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFortification_ShortDec</Label>
+    <String>惑星爆撃に対する防御を 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFortification_Dec</Label>
+    <String>隠れるのはまったく ドレンジンらしくない 行為だ。 だが、 秒速数キロメートルで 頭めがけて 飛んでくるものから 隠れるのなら、 多少の道理はある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus1_Name</Label>
+    <String>情報システムの強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus1_ShortDec</Label>
+    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus1_Dec</Label>
+    <String>情報戦は臆病者の 戦い方だ。 我々にそれを 仕掛けてくる 食料種族がいても、 たいしたことはできまい。 正面からかかってこい、 食料種族よ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus2_Name</Label>
+    <String>適応型ワクチン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus2_ShortDec</Label>
+    <String>すべてのコロニーが 情報戦の影響を 受けなくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus2_Dec</Label>
+    <String>入植者に適切なワクチンを 打てば、 まもなく異星の細菌や ウイルスでさえ、 ドレンジンの免疫系の力に 震え上がるだろう!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus3_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus3_ShortDec</Label>
+    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus3_Dec</Label>
+    <String>食料種族が惑星に 降り立つ前に 殺してしまうのは、 本来なら食料の無駄だ。 だが食料が十分に 行き渡っているなら、 検討の 価値はあるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalDefencePlatform_ShortDec</Label>
+    <String>惑星防衛ドームが 建設可能になり、 [BR]惑星の防衛を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalDefencePlatform_Dec</Label>
+    <String>研究用の奴隷たちが半球の 特性を利用して、 もっとも貴重な建物を 強力なシールドで覆い、 軌道爆撃から 守れるようにした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefenseSystemTech_Name</Label>
+    <String>防衛システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefenseSystemTech_ShortDec</Label>
+    <String>艦船用の防御システムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefenseSystemTech_Dec</Label>
+    <String>食料種族どもが、 自分が食料だと知って 喜ぶとは思えない。 多くは 反撃してくるだろう。 それも楽しみのうちだ! 我々としては、 そうされたときに死なずに 済めばいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization1_Name</Label>
+    <String>シールド専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization1_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization1_Dec</Label>
+    <String>艦船のクルーを 生かしておきたいのはやまやまだが、 そこに 大金をかける理由はない。 甘やかす必要はないのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization2_Name</Label>
+    <String>ポイントディフェンス 専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization2_ShortDec</Label>
+    <String>ポイントディフェンスの コストを下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスが ミサイルをうまく撃ち 落とせるようになった。 標的の「未来位置を 狙う」ことの大切さを、 誰かがようやく 研究奴隷どもに 説明したからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization3_Name</Label>
+    <String>装甲専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization3_Dec</Label>
+    <String>乗組員居住区の上にうんと 安物を張ることで、 装甲システムの重量を 大きく減らせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSystems_Name</Label>
+    <String>シールドシステム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSystems_ShortDec</Label>
+    <String>より優れた シールドシステムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSystems_Dec</Label>
+    <String>シールドは 偏向フィールドよりもさらにうまく敵の攻撃を防ぐ。 これで艦長どもに、 死んだことの 言い訳はできなくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization1_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization1_ShortDec</Label>
+    <String>シールドを 無理やり強くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization1_Dec</Label>
+    <String>艦船のクルーどもが、 シールドを強くすれば 死ににくくなると 言ってきた。 「それで?」と我々は 言った。 すると、 もっと 多く殺せるようになると 言う。 「それでいい」と我々は 言った。 ともかく、 シールドは少し 強くなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization2_Name</Label>
+    <String>低コストシールドシステム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization2_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization2_Dec</Label>
+    <String>シールドにかける金が 減るのは良いことだ。 その分、 他のものに金を回せる。 要するに兵器だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization3_Name</Label>
+    <String>シールド小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization3_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization3_Dec</Label>
+    <String>まったくの偶然から、 製造奴隷の一人が シールド用のより効率的な フィールドジェネレーターを発明した。 そいつは研究奴隷に 昇格し、 祝いの鞭打ちを受けた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierFieldGeneration_Name</Label>
+    <String>障壁フィールド生成</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierFieldGeneration_ShortDec</Label>
+    <String>実に素晴らしい シールドシステムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierFieldGeneration_Dec</Label>
+    <String>バリアフィールドは、 兵器の攻撃のエネルギーの 一部を吸収できる。 これで食料種族どもが 我々を殺そうとしても、 シールドが強くなり、 我々がもっと怒るだけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus1_Name</Label>
+    <String>高出力シールド発生装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus1_ShortDec</Label>
+    <String>シールドを 無理やり強くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus1_Dec</Label>
+    <String>初期の バリアフィールドシステムは、 ときどき激しく爆発した。 研究奴隷どものいたずらのせいだと我々は考えている。 それはもう直したし、 研究奴隷どもも 叱っておいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus2_Name</Label>
+    <String>低コストシールド発生装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus2_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus2_Dec</Label>
+    <String>製造奴隷どもが、 シールドシステムをかつてないほど安く作る方法をいくつか見つけた。 その優秀さを讃えて、 奴らを 打ちのめしてやろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus3_Name</Label>
+    <String>低質量シールド発生装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus3_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus3_Dec</Label>
+    <String>超伝導体という 新発明のおかげで、 シールドシステムはかつてないほど軽くなった。 研究奴隷どもは、 こんなものはもっと前に 発明しておくべきだった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginForceFieldTech_Name</Label>
+    <String>フォースフィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginForceFieldTech_ShortDec</Label>
+    <String>特殊なシールドシステムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginForceFieldTech_Dec</Label>
+    <String>最新のシールドは、 敵の攻撃が当たる一点に エネルギーを集中でき、 以前よりはるかに 強くなった。 愚かな食料種族どもには、 もう我々を 傷つけられない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery1_Name</Label>
+    <String>シールド組立の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery1_ShortDec</Label>
+    <String>シールドを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery1_Dec</Label>
+    <String>製造奴隷どもは仕事が 上達し、 より少ない人数で同じ数の シールドを 作れるようになった。 余った奴隷どもは休暇に 送り出す。 鉱山へ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery2_Name</Label>
+    <String>高密度シールド発生装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery2_ShortDec</Label>
+    <String>シールドを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery2_Dec</Label>
+    <String>研究奴隷どもによれば、 シールドはもうこれ 以上軽くならないそうだ。 奴らはよくそう言うが、 さらに鞭打つといつも 考えを変える。 では、 いつもどおり進めよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvulnerabilityTech_Name</Label>
+    <String>難攻不落</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvulnerabilityTech_ShortDec</Label>
+    <String>最高のシールドシステムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvulnerabilityTech_Dec</Label>
+    <String>研究奴隷どもは、 この新しいシールドで 艦船が 「ほぼ無敵」になると 約束している。 このシールドを積んで 死んだ艦船が出たら、 その分研究奴隷どもをたっぷり罰してやる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSupportSystems_Name</Label>
+    <String>シールド支援システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSupportSystems_ShortDec</Label>
+    <String>シールドサポートシステムを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldSupportSystems_Dec</Label>
+    <String>艦隊全体のシールドを 強化できる システムができた。 ドレンジン艦隊は、 食料種族どもにとってますます悪い知らせとなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldAugmentation_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldAugmentation_ShortDec</Label>
+    <String>より優れた シールドサポートシステムを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldAugmentation_Dec</Label>
+    <String>艦隊シールド支援をさらに 良くする方法を見つけた。 我々は戦争が 上手になりすぎて、 もはや本気を 出す必要もないほどだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenses_Name</Label>
+    <String>ポイントディフェンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenses_ShortDec</Label>
+    <String>より優れた ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenses_Dec</Label>
+    <String>銃を増やすのは 素晴らしい考えに 聞こえる。 だがこの銃は他の銃を 撃つためだけのものとわかった。 それならまあまあの 考えにすぎない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization1_Name</Label>
+    <String>スマート・ポイントディフェンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization1_Dec</Label>
+    <String>ポイントディフェンスシステムにいちばん安いレールガンを使うのをやめた途端、 性能が上がった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization2_Name</Label>
+    <String>低コスト・ポイントディフェンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization2_Dec</Label>
+    <String>艦船のクルーを 生かしておくのに 大金をかける理由はない。 艦船を 生かしておくのはまあいいとしても、 それでもやりすぎは 禁物だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization3_Name</Label>
+    <String>ポイントディフェンスの 小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization3_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization3_Dec</Label>
+    <String>研究奴隷どもは、 ポイントディフェンスにもっと小さな弾体を使っても、 悪者どものミサイルを 撃ち落とせることに 気づいた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasures_Name</Label>
+    <String>対抗手段</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasures_ShortDec</Label>
+    <String>さらに優れた ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasures_Dec</Label>
+    <String>敵のミサイルを 惑わすなど 臆病者のやることに 聞こえる。 だが研究奴隷どもは、 実は賢いやり方で、 艦船を 撃沈されにくくすると 約束している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus1_Name</Label>
+    <String>適応型対抗手段</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus1_Dec</Label>
+    <String>卑劣な食料種族どもは、 いつも我々を撃つ方法を 探している。 ポイントディフェンスを 強化すれば、 それを 防ぐ助けになるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus2_Name</Label>
+    <String>対抗手段製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus2_Dec</Label>
+    <String>初期の対抗手段システムは 不格好で、 作るのに金がかかった。 製造奴隷どもがその作業に 慣れた今では、 ずっと安く作れる。 そうでなくては困る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus3_Name</Label>
+    <String>低質量対抗手段</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus3_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus3_Dec</Label>
+    <String>製造奴隷どもは、 この対抗手段システムの 重量を削る方法を 見つけるのがとてもうまくなった。 奴らが自分たちの惨めで 屈辱的な仕事に誇りを 持っているのを見るのは 良いものだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSentrySystems_Name</Label>
+    <String>ドローン哨戒システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSentrySystems_ShortDec</Label>
+    <String>特殊な ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSentrySystems_Dec</Label>
+    <String>ポイントディフェンスシステムをドローンに載せてみた。 ドローンに銃を与えるのは 気分が良くないが、 少なくとも撃つのも 爆発するのも、 すべて我々の 艦船から安全な 距離でやってくれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery1_Name</Label>
+    <String>ポイントディフェンス 組立の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery1_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery1_Dec</Label>
+    <String>戦闘任務にドローンを 使う良い点は、 持たせる装備で手を 抜いても文句を 言わないことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery2_Name</Label>
+    <String>高密度 ポイントディフェンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery2_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery2_Dec</Label>
+    <String>製造奴隷どものミスで、 ポイントディフェンス・ドローンが部品を大量に欠いたまま出荷された。 だが性能にはまったく何の 差もなかった。 製造奴隷どもは、 そのミスについて罰と 褒美の両方を受けた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArreonMissileDefenseTech_Name</Label>
+    <String>エアリオン・ミサイル防衛</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArreonMissileDefenseTech_ShortDec</Label>
+    <String>究極の ポイントディフェンスを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArreonMissileDefenseTech_Dec</Label>
+    <String>研究奴隷どもは、 縮こまって身を 守ることについて 知るすべてを注ぎ込み、 新型の エアレオン・ドローンに 最新のレールガン、 ECM、 スマートチャフを 搭載した。 今や敵のミサイルは、 ドレンジンの艦を 見ただけで震え上がる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseSupportSystem_Name</Label>
+    <String>ポイントディフェンス支援</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseSupportSystem_ShortDec</Label>
+    <String>艦隊用の ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseSupportSystem_Dec</Label>
+    <String>この新しい長距離ミサイル 追跡システムがあれば、 艦隊のすべての艦船は、 これまで以上に敵の ミサイルを恐れずに 済むはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseAugmentation_Name</Label>
+    <String>ポイントディフェンス強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseAugmentation_ShortDec</Label>
+    <String>さらに優れた 艦隊用 ポイントディフェンスシステムを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseAugmentation_Dec</Label>
+    <String>最新の ポイントディフェンス 攻撃技術によって、 ドレンジン艦隊全体を 守れるようになった。 食料種族どもは、 別の種類の銃を 用意しておいたほうがいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSystems_Name</Label>
+    <String>装甲システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSystems_ShortDec</Label>
+    <String>より頑丈な装甲を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSystems_Dec</Label>
+    <String>装甲は単純で、 我々はそこが好きだ。 我々と悪者の間に 重いものを置いて、 悪者を笑ってやる。 単純。 良い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization1_Name</Label>
+    <String>強化装甲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization1_ShortDec</Label>
+    <String>装甲を無理やり強くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization1_Dec</Label>
+    <String>奴隷どもが装甲板を 新しいやり方で ボルト 留めしてみたところ、 艦船が少し 頑丈になったようだ。 何よりパネルが 外れることがずっと 減った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization2_Name</Label>
+    <String>低コスト装甲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization2_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization2_Dec</Label>
+    <String>装甲作業にはいちばん強い 奴隷だけを使えばいいと 気づくまでに、 かなりの数の奴隷を 使い潰した。 だが気づいた今は、 装甲パネルをずっと 安く製造できるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization3_Name</Label>
+    <String>装甲の小型化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization3_Dec</Label>
+    <String>奴隷どもが、 装甲パネルをほんの 少しだけぴったり合わせる 方法を見つけた。 つまり使う量を減らせる。 装甲パネルの話だ。 奴隷どもは、 これまでどおりたくさん 使い潰していく。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDurantiumCompositeTech_Name</Label>
+    <String>デュランティウム複合材</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDurantiumCompositeTech_ShortDec</Label>
+    <String>はるかに頑丈な装甲を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDurantiumCompositeTech_Dec</Label>
+    <String>ある種の素材を 重ね合わせると、 ただのまぬけな 金属よりずっと硬くなる。 研究担当の奴隷どもはこの 新しい複合材を デュランティウムと呼び、 これで艦船がずっと 爆発しにくくなると 請け合っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus1_Name</Label>
+    <String>装甲積層</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus1_ShortDec</Label>
+    <String>装甲を無理やり強くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus1_Dec</Label>
+    <String>奴隷の一匹が装甲の 鍛造炉に落ち、 その残骸が装甲の2層の 間に面白い外皮を作って、 装甲が多少強くなった。 次に我々が何をしたかは 言うまでもない。 ヒントが 欲しいなら言っておくが、 奴隷が 残り少なくなっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus2_Name</Label>
+    <String>装甲製造重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus2_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus2_Dec</Label>
+    <String>複合材で装甲を 作るようになったので、 下準備の積層作業の 多くを、 弱くて 安い奴隷どもにやらせられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus3_Name</Label>
+    <String>装甲の質量削減</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus3_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus3_Dec</Label>
+    <String>研究担当の奴隷どもに、 最新の デュランティウム複合材で 軽量化できた分は 食わせてやると約束した。 奴らはいくらか軽量化を 見つけたが、 我々が奴らの餌皿に 装甲板を載せて 笑ってやると、 うれしそうではなかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKanviumLaminateTech_Name</Label>
+    <String>カンヴィウム・ラミネート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKanviumLaminateTech_ShortDec</Label>
+    <String>特殊な装甲を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKanviumLaminateTech_Dec</Label>
+    <String>カンビウム装甲は衝撃を 受けると部分的に 液状化し、 飛んでくる弾体を猛烈に 抱きしめて、 怖がらせて止める。 少なくとも、 我々はそういうことが 起きていると思いたい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery1_Name</Label>
+    <String>熟練装甲工</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery1_ShortDec</Label>
+    <String>装甲を無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery1_Dec</Label>
+    <String>装甲の製造工程を少し 安くする方法を見つけた。 奴隷どもを 有害な 化学物質にさらすだけでよかった。 とうの昔に 気づいているべきことのような気がする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery2_Name</Label>
+    <String>高密度装甲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery2_ShortDec</Label>
+    <String>装甲を無理やり軽くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery2_Dec</Label>
+    <String>製造担当の 奴隷どもによれば、 艦船の設計を少し 変えれば、 装甲をずっと 付けやすくなるそうだ。 「それに見た目も 凶悪になります」と奴らは 付け加えた。 ならば、 よかろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroPointArmorTech_Name</Label>
+    <String>ゼロポイント装甲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroPointArmorTech_ShortDec</Label>
+    <String>究極の装甲を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は狂気の 産物だ。 研究担当の奴隷どもがその 仕組みを説明するときは、 まず間違いなく 嘘をついている。 だが、 とにかく頑丈なのは 否定しようがない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSupportSystems_Name</Label>
+    <String>装甲支援システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSupportSystems_ShortDec</Label>
+    <String>艦隊用の 装甲サポートフィールドを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorSupportSystems_Dec</Label>
+    <String>奴隷どもが装甲板を 作るのに 使うフォースフィールドを 利用して、 離れた場所からほかの艦を 硬化させる艦載 エミッターを作れる。 ドレンジンの艦隊はずっと 噛み砕きにくくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorEnhancement_Name</Label>
+    <String>装甲強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorEnhancement_ShortDec</Label>
+    <String>より優れた艦隊用の 装甲サポートフィールドを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorEnhancement_Dec</Label>
+    <String>研究担当の奴隷どもは、 「極」と「科学」で 何かをすることで、 硬化フィールドを 改良する方法を見つけた。 何をしたにせよ、 我々の 艦はかつてなく 屈強になった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommunicationsTech_Name</Label>
+    <String>脅迫</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommunicationsTech_ShortDec</Label>
+    <String>食料を威圧するための テクノロジーを 研究できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommunicationsTech_Dec</Label>
+    <String>この銀河のほかの種族は、 いずれすべて我々の 奴隷か食料になる。 だがその日が来るまでは、 奴らに 怒鳴りつける 必要があるかもしれない。 そのための道具が要る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTranslatorTech_Name</Label>
+    <String>ユニバーサル翻訳機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTranslatorTech_ShortDec</Label>
+    <String>食料と 意思疎通ができるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTranslatorTech_Dec</Label>
+    <String>十分な数の種族と 出会ったので、 奴らがあの気色悪い動きで 口の部品をぱたぱたさせているのが何を意味するのか、 ようやく分かった。 命乞いをしていたのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization1_Name</Label>
+    <String>外交的推論</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization1_ShortDec</Label>
+    <String>外交官を 無理やり有能にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization1_Dec</Label>
+    <String>外交官に恐ろしい異星人の 顔をかたどった ゴムマスクを与え、 食料種族をもっとよく 理解するため、 奴らになりきる演技を 始めるよう命じた。 結果は爆笑ものだが、 意外なほど効果がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization2_Name</Label>
+    <String>有力な声</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization2_ShortDec</Label>
+    <String>ドレンジンの栄光をさらに 遠くまで広める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization2_Dec</Label>
+    <String>ドレンジンの文化を 食料種族に伝えることで、 帝国における奴らの 新たな役割に 備えさせ始められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization3_Name</Label>
+    <String>効率的な行政官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization3_ShortDec</Label>
+    <String>文明が抱えられる行政官の 数を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization3_Dec</Label>
+    <String>文明が成長するにつれ、 遠く散らばった宇宙基地を 監督するために、 ますます多くの行政官が 必要になっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarGovernance_Name</Label>
+    <String>星間統治</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarGovernance_ShortDec</Label>
+    <String>ステラー・エンパイアの 政府形態を 使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarGovernance_Dec</Label>
+    <String>これほど大きな文明では 秩序の維持は難しく、 首都から遠く離れると 奴隷監督どもでさえ 少々手に負えなくなる。 鞭打つ者を誰が 鞭打つのか? ステラー・エンパイアとは、 要するに鞭打ちの ピラミッドを 作り上げるものだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization1_Name</Label>
+    <String>奴隷主党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization1_ShortDec</Label>
+    <String>フェデラリスト党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization1_Dec</Label>
+    <String>権力の大半を地方の 監督官に 任せる弱い中央政府にも、 それなりの利点がある。 たとえば、 経済発展を促すには現地の 現場監督がもっとも 適しているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization2_Name</Label>
+    <String>甘やかし党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization2_ShortDec</Label>
+    <String>ポピュリスト党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization2_Dec</Label>
+    <String>奴隷どもに優しくするのは 不自然で、 我々の力を削ぐ。 とはいえ、 奴隷の反乱が 起きる可能性は下がる。 それに、 銀河の食料種族どもは 我々がこうするのを大いに 喜び、 外交関係も良くなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization3_Name</Label>
+    <String>支配党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization3_ShortDec</Label>
+    <String>ユニバーサリスト党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization3_Dec</Label>
+    <String>ドミニオン政府は統治に バランスの取れた 手法をとり、 すべての市民を 等しく支配し、 辱め、 怒らせようとする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticGovernance_Name</Label>
+    <String>銀河統治</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticGovernance_ShortDec</Label>
+    <String>ギャラクティック・リパブリックの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticGovernance_Dec</Label>
+    <String>政府の運営について全員に 発言権を与え、 その発言権をとことん 限られたものにすれば、 実際の権力を 何ひとつ手放すことなく、 文明の全員をより幸せで 生産的にできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus1_Name</Label>
+    <String>略奪党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus1_ShortDec</Label>
+    <String>インダストリアリスト党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus1_Dec</Label>
+    <String>資源を 剥ぎ取られないなら、 銀河に何の価値がある? この統治の哲学は 帝国全体を生産へと 向かわせ、 結果などどうでもいいと 言い放つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus2_Name</Label>
+    <String>盗賊党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus2_ShortDec</Label>
+    <String>マーカンタイル党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus2_Dec</Label>
+    <String>文明を貿易に、 特に不公正な貿易に 向かわせれば、 取引相手の 臆病な食料種族から大きな 利益を得られる。 それに、 食料種族と接することで、 トレーダーどもは優れた 諜報員にもなるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus3_Name</Label>
+    <String>知恵者党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus3_ShortDec</Label>
+    <String>テクノロジスト党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus3_Dec</Label>
+    <String>研究担当の奴隷どもは 愛すべき悪ガキだ。 奴らの仕事を支えるのに 必要な殴打を与えることに 文明のすべてを捧げれば、 食料種族に対して 圧倒的な技術的優位を 築ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarDemocracyTech_Name</Label>
+    <String>星間民主主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarDemocracyTech_ShortDec</Label>
+    <String>インターステラー・デモクラシーの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarDemocracyTech_Dec</Label>
+    <String>民主主義は ドレンジンにとって 落ち着かない考えだが、 同じ利点を 得られる程度にはうまく 見せかけられるだろう。 奴隷どもの幸福度の上昇と 市場の活性化は、 その手間に見合う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery1_Name</Label>
+    <String>主戦党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery1_ShortDec</Label>
+    <String>主戦党を選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery1_Dec</Label>
+    <String>これこそ我々が 目指してきたもの、 すべてのドレンジンが 生涯ひそかに 望んできたものだ。 ほかの文明を食らうことに 全身全霊を捧げる文明。 よだれが出てくる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery2_Name</Label>
+    <String>開戦前夜党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery2_ShortDec</Label>
+    <String>平和主義党を 選択可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery2_Dec</Label>
+    <String>理論上は、 戦争をせず、 隣人を 食おうともしない 文明もありうる。 いわゆる「戦前」政党は、 文化や社会福祉といった、 たわごとを推し 進めるのかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStarFederationTech_Name</Label>
+    <String>スター・フェデレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStarFederationTech_ShortDec</Label>
+    <String>スター・フェデレーションの政府形態を使えるようにし、 行政能力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStarFederationTech_Dec</Label>
+    <String>スター・フェデレーションは、 ドレンジンも奴隷も 捕らえた食料種族も、 全員をできる限り幸せで 生産的にするよう 作られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomacyTech_Name</Label>
+    <String>外交</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomacyTech_ShortDec</Label>
+    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomacyTech_Dec</Label>
+    <String>ある種族を食いたくても、 まだその 準備ができていないことがある。 そういう場合、 食料種族に武器を 作らないよう 納得させられれば、 いずれ食らうときに 楽になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization1_Name</Label>
+    <String>経済条約</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization1_ShortDec</Label>
+    <String>経済条約の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization1_Dec</Label>
+    <String>我々を豊かにするものは 良さそうに聞こえる。 食料種族を 豊かにするものは悪そうに 聞こえる。 条約とはややこしいものだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization2_Name</Label>
+    <String>文化条約</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization2_ShortDec</Label>
+    <String>文化条約の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization2_Dec</Label>
+    <String>ドレンジンの文化をほかの 種族の喉に押し込めれば、 隣人への影響力を 高められる。 いずれ征服するときに、 奴らをより良い 奴隷にもできるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization3_Name</Label>
+    <String>研究条約</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization3_ShortDec</Label>
+    <String>研究条約の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization3_Dec</Label>
+    <String>食料種族と研究データを 共有するのは、 見返りが何であれ 危険な商売だ。 奴らはその知識を我々に 向けて使うかもしれない。 もっとも、 我々も奴らの知識を奴らに 向けて使えるのだが。 悩ましい決断だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarAlliances_Name</Label>
+    <String>星間同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarAlliances_ShortDec</Label>
+    <String>改良型の外交施設を 建造できる。 外交が上昇する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarAlliances_Dec</Label>
+    <String>食料種族を 同盟相手にするというのは、 なかなか飲み込みにくい 考えだ。 だが、 それでほかの食料種族を 処理しやすくなるなら、 それなりの 価値はあるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus1_Name</Label>
+    <String>軍事同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus1_ShortDec</Label>
+    <String>軍事同盟の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 友好的な食料種族をほかの 食料種族と戦わせられる。 急に外交がそれほど 悪くないものに 思えてきた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus2_Name</Label>
+    <String>技術同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus2_ShortDec</Label>
+    <String>技術同盟の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus2_Dec</Label>
+    <String>食料種族と研究の秘密を 共有するのは、 考えるのもつらいことだ。 だが、 しばらく奴らを食わないと 本当に確信しているなら、 何かしらの 得があるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus3_Name</Label>
+    <String>文化同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus3_ShortDec</Label>
+    <String>文化同盟の締結が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus3_Dec</Label>
+    <String>友好的な食料種族に我々の 考えをもっと 飲み込ませられれば、 奴らを ドレンジンにそっくりにして、 結局は食わずに 済むかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEminenceTech_Name</Label>
+    <String>エミネンス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEminenceTech_ShortDec</Label>
+    <String>高度な外交施設を 建造できる。 外交が上昇する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEminenceTech_Dec</Label>
+    <String>ドレンジンが 銀河でもっとも尊敬され、 もっとも公正な者たちと 見なされていると知って、 誰よりも驚いたのは 我々自身だった。 いまや皆が我々の言葉に 耳を傾ける。 我々の言葉に!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsLobbyist_Name</Label>
+    <String>惑星連合のロビイスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsLobbyist_ShortDec</Label>
+    <String>追加の決議を 提案可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsLobbyist_Dec</Label>
+    <String>選び抜いた言葉と、 きわめて力強い握手と、 一度の 激しいにらめっこのおかげで、 惑星連合での我々の権力は 以前よりはるかに 大きくなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsClout_Name</Label>
+    <String>惑星連合での影響力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsClout_ShortDec</Label>
+    <String>より強力な決議を 提案可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginUnitedPlanetsClout_Dec</Label>
+    <String>我々の同盟相手となった 食料種族は、 これから 惑星連合のあらゆる議案で 我々と同じように 投票するようになる。 よしよし、 いいペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalInfluence_Name</Label>
+    <String>文化の影響力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalInfluence_ShortDec</Label>
+    <String>退屈な民間施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalInfluence_Dec</Label>
+    <String>人々を幸せにするのは 不愉快だが、 悲しいことに、 帝国を築くうえで時には 必要な側面でもある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization1_Name</Label>
+    <String>熱心な代表活動</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization1_ShortDec</Label>
+    <String>他者に無理やり我々を 好きにならせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization1_Dec</Label>
+    <String>気づくまでに 長い時間がかかったが、 銀河には我々を 嫌っていない 者たちがいる。 奴らは...... 我々が好き? そして今や、 どれほど奇妙で 間違っているように 感じても、 我々を好きな者を 増やす手が打てる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization2_Name</Label>
+    <String>効率的な代表活動</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization2_ShortDec</Label>
+    <String>文化施設を 無理やり安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization2_Dec</Label>
+    <String>文化に金を使うのは クズみたいな考えで、 我々は大嫌いだ。 文化的な産物を 収める建物をできるだけ 安く建てるのは、 我々の軽蔑を示す一つの 方法だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization3_Name</Label>
+    <String>自立した代表権</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization3_ShortDec</Label>
+    <String>文化施設の維持費を 無理やり減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization3_Dec</Label>
+    <String>芸術担当の奴隷どもは、 もっと 物資をよこせとひっきりなしに泣き言を言う。 だから物資を 減らしてやる。 ねだればどうなるか思い 知るだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOutreach_Name</Label>
+    <String>文化交流</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOutreach_ShortDec</Label>
+    <String>改良型の退屈な民間施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOutreach_Dec</Label>
+    <String>本当に、 文化の向上にこれほどの 労力を注ぎたいのか? 間違っていて 危険な気がする。 我らの祖先も、 きっと怒りと困惑で 胸当てを 叩いていることだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus1_Name</Label>
+    <String>研究重視の文化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus1_ShortDec</Label>
+    <String>研究惑星の影響力が 増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus1_Dec</Label>
+    <String>研究担当の奴隷どもに 次々と 起きる滑稽な災難をあざ 笑う娯楽番組を作れば、 研究に力を 入れている惑星の 影響力をもっと 広められるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus2_Name</Label>
+    <String>支持率重視の文化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus2_ShortDec</Label>
+    <String>支持率の高い惑星の 影響力が増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus2_Dec</Label>
+    <String>ドレンジンの 指導者がいかに偉大かを 見せつける文化とは、 素晴らしい考えに思える。 我々はかなり偉大だろう? 楽しい料理番組や 刑罰番組が満載のこの 文化によって、 支持率が高い惑星の 影響力が上がるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus3_Name</Label>
+    <String>富重視の文化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus3_ShortDec</Label>
+    <String>裕福な惑星の影響力が 増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus3_Dec</Label>
+    <String>富裕層がいかに偉大か、 どれほど華麗に優雅に物を 食らい、 鞭打つかを 見せつける文化は、 我らの富裕層に 大人気となり、 彼らの影響力を広めるのに 役立つだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarEmigration_Name</Label>
+    <String>星間移住</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarEmigration_ShortDec</Label>
+    <String>高度な文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginStellarEmigration_Dec</Label>
+    <String>銀河には、 ドレンジンの生き方を 好む者たちがいる。 「本気か?」と我々は 問う。 だが本当だ。 ともかく、 より多くのドレンジンが 星々を旅して我々の栄光を 広めるよう促せば、 影響力を高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAssimilation_Name</Label>
+    <String>文化的同化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAssimilation_ShortDec</Label>
+    <String>特殊な文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAssimilation_Dec</Label>
+    <String>食料種族からやって 来る者たちは、 クズみたいな考えで 頭がいっぱいだ。 奴らにドレンジンの 文化をたたき込めば、 我々の文化と影響力の 浸透をかつてなく 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalDomination_Name</Label>
+    <String>文化による支配</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalDomination_ShortDec</Label>
+    <String>究極の文化施設を 建造できる。 影響力が上昇する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalDomination_Dec</Label>
+    <String>銀河で考慮に値する文化は 我々のものだけだ。 劣った道を歩む者はみな、 まもなく我らの大勢の 信奉者に 殴られるか 食われるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAffinity_Name</Label>
+    <String>文化の親和性</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAffinity_ShortDec</Label>
+    <String>文明にアセンションの 準備をさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalAffinity_Dec</Label>
+    <String>この宇宙の外には、 ドレンジンの顎に首を 挟まれる喜びをまだ 味わったことのない 宇宙がほかにもある。 研究と哲学担当の 奴隷どもが、 それを変える方法を 探っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoCommerce_Name</Label>
+    <String>異星通商</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoCommerce_ShortDec</Label>
+    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoCommerce_Dec</Label>
+    <String>金を稼ぐために金を 使うというのは 厄介な考え方だ。 その金は マスドライバーにも 使えるし、 そちらのほうがすぐに 役立ちそうに見える。 だが頭のでかい 奴隷どもは、 これがいずれ帝国を 強くすると 言い張っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization1_Name</Label>
+    <String>裕福な人口</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization1_ShortDec</Label>
+    <String>惑星を 無理やり豊かにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization1_Dec</Label>
+    <String>我々の惑星はもっと金を 稼がねばならない。 そこで、 裕福でない者には死を 約束する看板を 立てたところ、 まさにその効果があると 分かった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization2_Name</Label>
+    <String>協力的な人口</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization2_ShortDec</Label>
+    <String>惑星を 無理やり幸せにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization2_Dec</Label>
+    <String>人々に我々を 好きにさせるのは 厄介な仕事だ。 我々の優れた強制手段は、 どれも実際には好感度を 下げてしまう。 だが強制手段を一度に 全部使えば、 どうやらうまくいくらしい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization3_Name</Label>
+    <String>指定交易相手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization3_ShortDec</Label>
+    <String>惑星に無理やりもっと 取引させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization3_Dec</Label>
+    <String>奴隷どもに、 余暇を使って取引用の 小さな装身具を 作らせれば、 特定の惑星の貿易収入を 増やせるはずだ。 もっとも、 まずは奴隷どもに余暇を 与える必要があるが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoEconomics_Name</Label>
+    <String>異星経済学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoEconomics_ShortDec</Label>
+    <String>改良型の経済施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginXenoEconomics_Dec</Label>
+    <String>金を稼ぐためにもっと 大きく豪華な建物を 建てれば、 いずれ金を 奪うためのもっと 大きく豪華な銃を 買えるようになる。 経済学も、 分かる言葉で言い換えれば 楽しいものだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBlackMarketTech_Name</Label>
+    <String>ブラックマーケット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBlackMarketTech_ShortDec</Label>
+    <String>ブラックマーケットを [BR]建設できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBlackMarketTech_Dec</Label>
+    <String>我々の 努力にもかかわらず、 奴隷どもはしばしば小銭を 手に入れる。 取引の場を与えてやれば 奴隷どもの生産性が 上がり、 製造と研究が向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarBanking_Name</Label>
+    <String>星間銀行</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarBanking_ShortDec</Label>
+    <String>高度な経済施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarBanking_Dec</Label>
+    <String>我々の経済を 担うドレンジンと 賢い奴隷どもは、 ときに少々賢すぎる。 銀行制度に 秩序をもたらすには、 規制と残忍な公開処罰が 必要かもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus1_Name</Label>
+    <String>貿易経済</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus1_ShortDec</Label>
+    <String>貿易ルートに 無理やりもっと稼がせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus1_Dec</Label>
+    <String>トレーダーにもっと 大きな銃を持たせ、 目つきをもっと 神経質にさせれば、 交渉力が大幅に高まり、 我々の取り分が増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus2_Name</Label>
+    <String>巧みな条約</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus2_ShortDec</Label>
+    <String>外交による貿易収入が 増加する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus2_Dec</Label>
+    <String>交渉中にまばたきをやめるだけで、 向かいに 座る相手からはるかに 有利な条件を引き出せると 分かった。 今まさに、 交渉人たちのまぶたを 切除しているところだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus3_Name</Label>
+    <String>観光局</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus3_ShortDec</Label>
+    <String>観光客に無理やりもっと 金を使わせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus3_Dec</Label>
+    <String>我々の領域を 通過する異文明の 観光客全員に、 入国料、 出国税、 重力関税、 強制生存料を課せば、 より多くの金を 置いていかせることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFinancialSectorsTech_Name</Label>
+    <String>金融セクター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFinancialSectorsTech_ShortDec</Label>
+    <String>特殊な経済施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFinancialSectorsTech_Dec</Label>
+    <String>一部のドレンジンが 金儲けに 没頭する度合いは、 少々気がかりだ。 彼らはあくまで ドレンジンであり、 救いようもなく 堕落しているのだから。 さらに風変わりな規制と 処罰が 必要になるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticStockMarket_Name</Label>
+    <String>銀河株式市場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticStockMarket_ShortDec</Label>
+    <String>究極の経済施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticStockMarket_Dec</Label>
+    <String>首根っこを踏みつけずとも 何かを所有できると 考えるドレンジンどもは、 理解に苦しむ連中だ。 だが彼らは、 この「株式市場」なる 考えで、 これまでになく速く富を 生み出せると 言い張っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTrade_Name</Label>
+    <String>星間貿易</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTrade_ShortDec</Label>
+    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarTrade_Dec</Label>
+    <String>多くのドレンジンを他の 惑星へ送り込む。 ただし銃ではなく、 素晴らしい品物を 持たせてだ。 奇妙に聞こえるが、 試す価値はある。 銃もいくらかは 持たせておいてよいだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization1_ShortDec</Label>
+    <String>貿易ルート全体の価値を 高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization1_Dec</Label>
+    <String>貿易ルートの送り手側と 受け手側の両方を 最適化したことで、 関係者全員にささやかながら利益をもたらすことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization2_Name</Label>
+    <String>貿易拡大</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization2_Dec</Label>
+    <String>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと我々は 考えている。 少し努力した結果、 資源をやりくりして、 もう1本開設できるようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticTrade_Name</Label>
+    <String>市場恐喝</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticTrade_ShortDec</Label>
+    <String>改良型の貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticTrade_Dec</Label>
+    <String>トレーダーに、 ここに品物を 保管する固定拠点を 設けるよう要求すれば、 彼らを脅してその品物を 奪うのがずっと楽になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus1_Name</Label>
+    <String>関税ステーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus1_ShortDec</Label>
+    <String>すべての宇宙基地が、 効果範囲内のコロニーの 貿易収入を 大きく引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus1_Dec</Label>
+    <String>宇宙基地に 関税ステーションを 設けたことで、 貿易ルートの 利益から我々が 得る取り分を増やせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus2_Name</Label>
+    <String>交易ルート重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus2_ShortDec</Label>
+    <String>貿易ルートを1本追加で 開設できるようになる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus2_Dec</Label>
+    <String>貿易ルートが増えれば、 貿易収入も増える。 関税も 「贅沢品」もいらない。 基本に忠実なのが 一番のときもあるのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticFacilitation_Name</Label>
+    <String>銀河流通促進</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticFacilitation_ShortDec</Label>
+    <String>高度な貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticFacilitation_Dec</Label>
+    <String>荷役の奴隷どもの消耗が 少々早すぎたので、 クレーンや安全柵などを 備えた 新しい高度な交易施設を 開発した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFightingPits_Name</Label>
+    <String>闘技場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFightingPits_ShortDec</Label>
+    <String>闘技場を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFightingPits_Dec</Label>
+    <String>他の生き物2体が 死ぬまで、 あるいは「ひどい重傷を 負う」まで戦うのを 眺めることほど、 くつろげるものはそうない。 新しい闘技場は、 建てた場所どこでも 支持率を高めるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTournamentTech_Name</Label>
+    <String>トーナメント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTournamentTech_ShortDec</Label>
+    <String>アリーナを建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTournamentTech_Dec</Label>
+    <String>各地の闘技場を トーナメント 形式にまとめ、 近隣の惑星から最も優秀で 最も堕落した闘士を 招けば、 アリーナは家族全員で 楽しめる場になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSaughtertoriumTech_Name</Label>
+    <String>スロータートリウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSaughtertoriumTech_ShortDec</Label>
+    <String>スロータートリウムを 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSaughtertoriumTech_Dec</Label>
+    <String>屠殺場は地元住民を 楽しませる 手段にとどまらない。 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を、 銀河中から呼び 寄せることにもなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus1_Name</Label>
+    <String>満足しやすい民</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus1_ShortDec</Label>
+    <String>コロニーの士気を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus1_Dec</Label>
+    <String>人々をより自信に満ちた 幸せな 気分にできることがわかった。 適切なメッセージを 発信すれば、 高価なインフラがなくても 市民を幸せにしておける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus2_Name</Label>
+    <String>気が散りやすい民</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus2_ShortDec</Label>
+    <String>娯楽施設の建設コストを 大幅に下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus2_Dec</Label>
+    <String>我々の民の 気をそらしておく努力が 実を結んだことがわかった。 いまや何を建てても、 民はそれを楽しいものだと 思ってくれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus3_Name</Label>
+    <String>喜ばせ上手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus3_ShortDec</Label>
+    <String>娯楽施設の維持費を 大きく減らす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus3_Dec</Label>
+    <String>我々の民は 満足しやすくなっただけでなく、 自分たちの気晴らしに 必要な作業の大半を、 無償で 自ら行うようになった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSuperiorHunting_Name</Label>
+    <String>狩猟場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSuperiorHunting_ShortDec</Label>
+    <String>狩猟場を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSuperiorHunting_Dec</Label>
+    <String>狩猟場は、 特に裕福な者たちに、 銀河中のもっとも 美しく繊細な動物を狩って 殺す機会を与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticCruseLines_Name</Label>
+    <String>銀河クルーズライン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticCruseLines_ShortDec</Label>
+    <String>観光施設を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGalacticCruseLines_Dec</Label>
+    <String>人々をドレンジンの惑星に 招くというのは、 実においしそうな計画だ。 ただ、 どうやらこの連中は 食べてはいけないらしい? この奇妙な考え方で金が 稼げるのだそうだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWondersoftheGalaxy_Name</Label>
+    <String>銀河の驚異</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWondersoftheGalaxy_ShortDec</Label>
+    <String>高度な観光施設を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWondersoftheGalaxy_Dec</Label>
+    <String>ドレンジンがいかに 偉大か、 そしてここでは顔を 食われる心配がいかに 少ないかを銀河が 知ったいま、 かつてないほど多くの 観光客が訪れている。 顔を食べないことがこれほど得になるとは、 誰が思っただろう?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHomageTech_Name</Label>
+    <String>敬意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHomageTech_ShortDec</Label>
+    <String>力の神殿を建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHomageTech_Dec</Label>
+    <String>力の神殿は、 各地のドレンジンを 鼓舞し、 何事にも少しばかり強く、 凶悪に臨ませる。 特に兵士と育児の働き手が 恩恵を受けるだろう。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization_Name</Label>
+    <String>搾取の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization_ShortDec</Label>
+    <String>労働力を搾取する能力が 向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIndustrialSpecialization_Dec</Label>
+    <String>住民に無理やり言うことを 聞かせるのが、 常に最善のやり方とは 限らない。 だが、 ほぼ常に 最速のやり方ではある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization_Name</Label>
+    <String>労働管理</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization_ShortDec</Label>
+    <String>奴隷の無駄遣いをやめる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginConstructionOptimization_Dec</Label>
+    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus_Name</Label>
+    <String>奴隷制への注力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus_ShortDec</Label>
+    <String>奴隷を最も得意な仕事に 就かせ始める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginManufacturingFocus_Dec</Label>
+    <String>奴隷を最も得意な仕事に 使い始めれば、 あるいはそういうふうに 繁殖させれば、 何もかもがより 効率的になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization_Name</Label>
+    <String>研究者の動機付け</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization_ShortDec</Label>
+    <String>賢い奴隷をもっと 賢くする。 あるいは安くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginResearchOptimization_Dec</Label>
+    <String>賢い奴隷からもっと知恵を 絞り出すのは難しい。 とても壊れやすいからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus_Name</Label>
+    <String>搾り取りへの注力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus_ShortDec</Label>
+    <String>賢い奴隷をもっともっと 賢くさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTechnologicalFocus_Dec</Label>
+    <String>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization_Name</Label>
+    <String>惑星の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization_ShortDec</Label>
+    <String>惑星をむりやり良くする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPlanetarySpecialization_Dec</Label>
+    <String>惑星をより良く、 より生産的にするのは、 征服するよりずっとつまらない。 だが、 かなり 重要なことでもある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization_Name</Label>
+    <String>農業の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization_ShortDec</Label>
+    <String>惑星にむりやり食料を 増産させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalOptimization_Dec</Label>
+    <String>肉用作物と植物作物を 異星でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus_Name</Label>
+    <String>農業への集中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus_ShortDec</Label>
+    <String>惑星にむりやり効率よく 食料を作らせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginFarmingFocus_Dec</Label>
+    <String>肉用作物の仕事は臭くて 不快だ。 だが、 それを誇りに 思わない 理由にはならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery_Name</Label>
+    <String>農業の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery_ShortDec</Label>
+    <String>惑星にむりやり食料の 成長を最大化させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAgriculturalMastery_Dec</Label>
+    <String>今や食料をあまりに 効率よく作れるので、 惑星は余ったドレンジンと 奴隷であふれ返っている。 ついに奴らの悪臭が、 肉用作物の悪臭を 上回った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus_Name</Label>
+    <String>コロニー化への集中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus_ShortDec</Label>
+    <String>奴隷どもを過酷な世界に 完全に適応させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginColonizationFocus_Dec</Label>
+    <String>研究奴隷どもが、 過酷な世界の住人の 暮らしを快適にする方法を 見つけた。 快適にするなど 我々らしくない。 どうしてこんな手違いが 起きたのかわからない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection_Name</Label>
+    <String>生物圏の完成</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection_ShortDec</Label>
+    <String>奴隷どもを、 もっとも過酷な世界に 完全に適応させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBiospherePerfection_Dec</Label>
+    <String>もっとも過酷な世界に 住む者たちも、 もはやそのために 苦しまずに済む。 今後、 すべての苦しみは 意図的なものとする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization_Name</Label>
+    <String>星間の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization_ShortDec</Label>
+    <String>艦船をさまざまな面で 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInterstellarSpecialization_Dec</Label>
+    <String>軍艦を宇宙に送り出すのは 実に楽しい。 研究奴隷どもは、 それをもっとうまくやる 方法をいくつか考え 出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization_Name</Label>
+    <String>イオンの最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization_ShortDec</Label>
+    <String>イオンドライブを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginIonOptimization_Dec</Label>
+    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもによる 面倒な作業が大量に要る。 もしそれ(エンジン)を 少しでも効率化できれば、 それ(奴隷ども)は 少なくて済む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus_ShortDec</Label>
+    <String>ワープエンジンを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarpFieldFocus_Dec</Label>
+    <String>我々が何か新しいものを 作るたびに、 奴隷どもは決まって 後から改良の方法を 見つける。 なぜ奴隷どもが一度で 正しくできないのかは、 大いなる困惑と鞭打ちの 種だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery_Name</Label>
+    <String>ハイパーワープの極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery_ShortDec</Label>
+    <String>ハイパーワープドライブを 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHyperwarpMastery_Dec</Label>
+    <String>研究奴隷どもは、 エンジンはもう 十分強力だと泣き言を 言い、 これで満足かと 尋ねてきた。 そこで確かめてみた。 満足していなかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization_Name</Label>
+    <String>センサーの最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorOptimization_Dec</Label>
+    <String>研究奴隷の一部は、 仕事が 安全そうだという理由で センサーの 研究にことさら興味を 示している。 やる気を保たせるため、 安全でなくしておこう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus_Name</Label>
+    <String>エネルギー場重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEnergyFieldFocus_Dec</Label>
+    <String>センサーシステムに 研究奴隷どもをもっと 投げ込めば、 効率はきっと 上がるだろう。 文字どおり投げ 込むわけではないが、 いや...... よし、 文字どおり投げ 込んでみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery_Name</Label>
+    <String>センサーの極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery_ShortDec</Label>
+    <String>センサーを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSensorMastery_Dec</Label>
+    <String>研究奴隷どもは、 この宇宙の 性質のせいでこれ 以上遠くは見えないと 文句を言っている。 宇宙を 鞭打つよう命じたが、 その間にも、 実行できる 効率化をいくつか 見つけた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus_Name</Label>
+    <String>プリカーサー遺物重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus_ShortDec</Label>
+    <String>プリカーサーの遺物を 力ずくで役立たせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPrecursorRelicFocus_Dec</Label>
+    <String>このプリカーサーの 遺物は、 我々の社会に 不可解な 恩恵をいくつももたらしている。 どういう 仕組みなのかはよく 分からないが、 もっとうまくやるよう 強制すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization_Name</Label>
+    <String>生命維持の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportOptimization_Dec</Label>
+    <String>生命維持装置の改良は、 不要に聞こえて 実はそうでないものの 一つだ。 生命削減装置を目的地まで 届けるには、 この生命維持装置が 必要なのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus_Name</Label>
+    <String>支援フィールド重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginSupportFieldFocus_Dec</Label>
+    <String>研究所に斧を持った巨漢の ドレンジンを一人、 何も言わずにただ 立たせておいた。 研究者どもはほとんど 即座に、 センサーの 改良点をいくつも 見つけた。 なんと幸運な偶然だろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery_Name</Label>
+    <String>生命維持の熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery_ShortDec</Label>
+    <String>生命維持装置を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLifeSupportMastery_Dec</Label>
+    <String>生命維持装置を良くすれば 艦船も良くなる。 だがもっと重要なのは、 艦船のクルーに屈辱を 与えるのにも 役立つことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization_Name</Label>
+    <String>軌道の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization_ShortDec</Label>
+    <String>奴隷どもを軌道上の作業に 力ずくで熟達させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalSpecialization_Dec</Label>
+    <String>軌道上の奴隷どもを何かに 縛りつけておくと、 そう簡単には 漂っていかないとわかった。 この「ひも」技術は、 さまざまな改良への扉を 開くはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization_Name</Label>
+    <String>無重力の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginZeroGravityOptimization_Dec</Label>
+    <String>宇宙で物を作るときに 使い潰す奴隷どもが 減ったおかげで、 年老いた賢い奴隷どもが 良いアイデアをたくさん 持っていることがわかった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus_Name</Label>
+    <String>軌道建造重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginOrbitalConstructionFocus_Dec</Label>
+    <String>超巨大な艦船を造るのは 超楽しくて興奮する。 考えれば 考えるほど巧妙な アイデアが浮かび、 ますます興奮してしまう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery_Name</Label>
+    <String>船体の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery_ShortDec</Label>
+    <String>艦船を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHullMastery_Dec</Label>
+    <String>我々の艦船はとても 大きいので、 建造でいちばんの難題は、 たいてい奴隷どもを 迷子にさせないことだ。 新しい「二人一組制度」によって、 建造の効率がさらに 上がるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus_Name</Label>
+    <String>空母への集中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus_ShortDec</Label>
+    <String>空母を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCarrierFocus_Dec</Label>
+    <String>問題にドレンジンをもっと 投げつけるのは、 その問題を解決する、 少なくとも消し 去る良い方法だ。 まさにそのために空母を 改良すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization_Name</Label>
+    <String>兵站の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization_ShortDec</Label>
+    <String>さまざまな兵站業務を 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginLogisticalOptimization_Dec</Label>
+    <String>宇宙で物を撃つのは 最高だ。 だがそのためには、 まず大量の物を 運ばなければならない。 本当に大量にだ。 退屈だ。 だがこれが上達しなければ 撃たせてもらえない。 だから逃げられない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecialization_Name</Label>
+    <String>兵器の専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecialization_ShortDec</Label>
+    <String>兵器を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWeaponsSpecialization_Dec</Label>
+    <String>宇宙に惨禍と 破壊をまき散らす特定の 方法に研究を絞れば、 たぶんもっと 速くまき散らせるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization_Name</Label>
+    <String>ビーム兵器の最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponOptimization_Dec</Label>
+    <String>研究奴隷どもは、 最新世代のマテリアルを 使えばビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus_Name</Label>
+    <String>高エネルギー重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginHighEnergyFocus_Dec</Label>
+    <String>ビーム兵器をより良く、 少なくともより 明るくすることは、 ドレンジンの発明の 才という朗報を銀河の他の 種族に 広める素晴らしい方法だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery_Name</Label>
+    <String>ビーム兵器の熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery_ShortDec</Label>
+    <String>ビーム兵器を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBeamWeaponMastery_Dec</Label>
+    <String>ちっぽけな 研究奴隷どもは、 物理法則のせいで ビーム兵器はこれ 以上効率化できないと 言う。 「なら新しい物理法則を 発明しろ!」と 怒鳴ってやった。 奴らはいま取り 組んでいる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization_Name</Label>
+    <String>ミサイルの最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMissileOptimization_Dec</Label>
+    <String>何千もの小惑星や 標的ドローン、 そしてうっかり射撃場の 奴隷どもを消し飛ばした 結果、 ミサイルの 改良案がいくつも 得られた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus_Name</Label>
+    <String>弾頭への集中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginWarheadFocus_Dec</Label>
+    <String>研究奴隷どもは、 ミサイルシステムの弾頭に 気を配れば、 もっといい爆発が 得られると 考えているらしい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery_Name</Label>
+    <String>ペイロード熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery_ShortDec</Label>
+    <String>ミサイルシステムを 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPayloadMastery_Dec</Label>
+    <String>ミサイルはもう少し安く、 軽くできると思う。 研究奴隷どもの時間は 相当食われるだろうが、 奴らに 趣味などないようにしてあるから、 準備は万端だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization_Name</Label>
+    <String>キネティック最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticOptimization_Dec</Label>
+    <String>キネティック兵器を 改良すれば、 食料種族をより速く食料に 変えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus_Name</Label>
+    <String>キネティック加速重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticAccelerationFocus_Dec</Label>
+    <String>研究奴隷どもは最新の 超伝導体にとても 興奮している。 すぐ興奮する連中なのだ。 そのうえ超伝導体で キネティック兵器が 良くなると言う。 これで皆が興奮している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery_Name</Label>
+    <String>キネティック熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery_ShortDec</Label>
+    <String>キネティック兵器を 力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginKineticMastery_Dec</Label>
+    <String>研究奴隷どもは正気を 失う寸前まで鞭打たれ、 キネティック兵器はほぼ 限界まで良くなったと 報告してきた。 念のため、 もうちょっとだけ 鞭打っておこう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization_Name</Label>
+    <String>軍事専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization_ShortDec</Label>
+    <String>軍隊を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginMilitarySpecialization_Dec</Label>
+    <String>兵士と銃は良いものだし、 我々は大好きだ。 もっと増やすべきだ。 もっと良いものも! そしてさらに増やすのだ!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization_Name</Label>
+    <String>侵攻最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization_ShortDec</Label>
+    <String>独創的な侵攻戦術を 使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginInvasionOptimization_Dec</Label>
+    <String>臆病な食料種族を 宇宙から追い払っても、 地上まで 追いかけなければならない。 追いかけさせられたことに 怒ってやるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus_Name</Label>
+    <String>重力重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus_ShortDec</Label>
+    <String>危険なほど独創的な 侵攻戦術を 使えるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginGravitationalFocus_Dec</Label>
+    <String>非倫理的な行為の 進歩のおかげで、 どんな食料種族の 地上部隊でも 柔らかく下ごしらえできる 新しい手がいくつか手に 入った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus_Name</Label>
+    <String>防御重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus_ShortDec</Label>
+    <String>防衛を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveFocus_Dec</Label>
+    <String>食料種族が我々の故郷を 攻撃しようなどとしたら、 奴らの 小賢しい小細工もろとも 迎え撃てるようにしておくべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization_Name</Label>
+    <String>防御専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization_ShortDec</Label>
+    <String>艦船を力ずくで 死ににくくする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDefensiveSpecialization_Dec</Label>
+    <String>艦船に銃でないものを 与えるというのは、 わけのわからない考えだ。 だが、 それで銃をもっと 使えるようになるのなら、 まあ良いのだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization_Name</Label>
+    <String>シールド最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldOptimization_Dec</Label>
+    <String>研究奴隷どもが、 戦闘での シールドシステムの 挙動についての報告を 見直し、 可能な改良点をいくつか 考え出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus_Name</Label>
+    <String>障壁システム重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginBarrierSystemFocus_Dec</Label>
+    <String>新しい研究奴隷どもを 連れてきた。 奴らは 古い連中より シールドをうまく 扱えるし、 古い連中は 打ちのめすべきだと 言っている。 奴隷どもの間に 情けはない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery_Name</Label>
+    <String>シールド熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery_ShortDec</Label>
+    <String>シールドを力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginShieldMastery_Dec</Label>
+    <String>古い研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization_Name</Label>
+    <String>ポイントディフェンスの 最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンスシステムを最適化する方法はまだいくつもある。 もっとも、 臆病な防御技術に労力を 割く気があればの話だが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus_Name</Label>
+    <String>対抗手段重視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCounterMeasureFocus_Dec</Label>
+    <String>強力な送信機と一緒に 部屋に 数日閉じ込めたところ、 研究奴隷どもは皆頭痛を 抱えたが、 同時にECMシステムを 改良する巧妙な 方法もいくつか見つけた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery_Name</Label>
+    <String>ドローンシステムの熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery_ShortDec</Label>
+    <String>ポイントディフェンスを 無理やり強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムを 少しでも効率化できれば、 コストや重量を 大きく削れるはずだ。 新しい銃の 研究とほぼ同じくらい 良いことだろう、 たぶん。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization_Name</Label>
+    <String>装甲最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorOptimization_Dec</Label>
+    <String>装甲は良いものだし、 正直者だ。 我々は大好きだ。 もっと良くするべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus_Name</Label>
+    <String>装甲重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorFocus_Dec</Label>
+    <String>装甲が複雑になってきた。 ややこしくて良くない。 だが我々を 長生きさせてくれるので、 やはり良いものだ。 改良は難しくなったが、 それでもやるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery_Name</Label>
+    <String>装甲熟達</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery_ShortDec</Label>
+    <String>装甲を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginArmorMastery_Dec</Label>
+    <String>我々の装甲は、 よほど凶暴な 食料種族でもない限り 傷つけられないほど厚い。 だが、 まだ少しは軽く、 安くできるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization_Name</Label>
+    <String>外交専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization_ShortDec</Label>
+    <String>言葉を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticSpecialization_Dec</Label>
+    <String>自分の話す言葉に気を 配るなど、 この上なく 退屈なくだらない作業だ。 だが上達すれば、 食料種族を説得して 自ら柔らかく 下ごしらえさせられるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization_Name</Label>
+    <String>政治専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalSpecialization_Dec</Label>
+    <String>すべてのドレンジンと 奴隷どもを、 いかに効率的な征服軍へと 組織するかは、 とても、 とても重要だ。 退屈な意味でだが。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus_Name</Label>
+    <String>政治重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalFocus_Dec</Label>
+    <String>いちばん弱くて 青白い奴隷どもが、 我々の民を 組織する新しい 方法をいくつか考え 出した。 これで 食料種族をもっとうまく 食べられるようになるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery_Name</Label>
+    <String>ドレンジン化 - 政治の極意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery_ShortDec</Label>
+    <String>政治家を力ずくで 改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginPoliticalMastery_Dec</Label>
+    <String>適切な技術さえあれば、 我々の政治体制を人々の 顔に直接注入できるようになる。 これで政治というもの 全体がずっと楽になり、 正直に言えば、 もっと楽しくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization_Name</Label>
+    <String>外交最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization_ShortDec</Label>
+    <String>条約を力ずくで改良する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginDiplomaticOptimization_Dec</Label>
+    <String>外交条約は、 食料種族に物を差し 出させるのにうってつけの 方法だ。 その物を使えば、 食料種族を食べに 行く艦船を作れる。 外交もなかなか 楽しいではないか。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus_Name</Label>
+    <String>同盟重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus_ShortDec</Label>
+    <String>同盟を無理やり改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginAllianceFocus_Dec</Label>
+    <String>同盟とは奇妙な概念だが、 要するに、 食べるとしても最後に 回す食料種族のことだ。 気に食わない考えだが、 筋ばかりの食料種族が 相手なら 理にかなうかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization_Name</Label>
+    <String>文化最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization_ShortDec</Label>
+    <String>文化を無理やり改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalOptimization_Dec</Label>
+    <String>芸術品作りに時間と エネルギーを費やすのは 不愉快だ。 せめて芸術品を 効率よく 作るくらいはしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus_Name</Label>
+    <String>文化のフォーカス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus_ShortDec</Label>
+    <String>文化を 無理やり集中させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCulturalFocus_Dec</Label>
+    <String>芸術品を特定の者たちに 好まれるように作れば、 その者たちは我々をもっと 好きになる。 選択の余地は与えない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization_Name</Label>
+    <String>商業専門化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization_ShortDec</Label>
+    <String>経済を無理やり改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginCommerceSpecialization_Dec</Label>
+    <String>「標的型」経済政策と 言うと、 実に刺激的で軍事的に 聞こえる。 だが中身は違う。 相変わらず退屈な表計算の ゴミだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus_Name</Label>
+    <String>経済重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus_ShortDec</Label>
+    <String>経済を無理やり改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginEconomicFocus_Dec</Label>
+    <String>金を稼ぐ役目の ドレンジンと奴隷どもは、 さらに稼ぐための 巧妙な手口をいくらでも 思いつく。 少々みっともないくらいだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization_Name</Label>
+    <String>取引最適化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization_ShortDec</Label>
+    <String>トレーダーに特定の市場を 狙わせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeOptimization_Dec</Label>
+    <String>トレーダーどもを 説き伏せ、 お得さと 大きな価値という脅しで 特定の市場を 威嚇させれば、 収入を増やせるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus_Name</Label>
+    <String>貿易重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus_ShortDec</Label>
+    <String>トレーダーに特定の市場を 狙わせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginTradeFocus_Dec</Label>
+    <String>蹂躙したい特定の 経済分野に、 ドレンジンの トレーダーという脅威を 引き続き浴びせるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus_Name</Label>
+    <String>支持率重点化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus_ShortDec</Label>
+    <String>さまざまな惑星を 無理やり幸せにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_DenginApprovalFocus_Dec</Label>
+    <String>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</String>
+  </StringTable>
+ 
+</StringTableList>

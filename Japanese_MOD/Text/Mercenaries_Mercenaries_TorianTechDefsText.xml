@@ -1,0 +1,2472 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_TorianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_TorianTechTree_Name</Label>
+    <String>トリアン技術ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechTree_ShortDec</Label>
+    <String>水生種族に特化した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianColonizationTech_Dec</Label>
+    <String>何世代にもわたり、 トリアンは他の惑星に足と ヒレを踏み入れることを 夢見てきた。 その夢はいま 現実となった。 他の惑星に足が 踏み入れられ、 ヒレが浸されつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInfrastructureTech_Name</Label>
+    <String>水陸両用インフラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInfrastructureTech_Dec</Label>
+    <String>異星の地表では何もかもが 難しい。 手持ちの機械はすべて 重力や大気の違いに 合わせて 調整しなければならず、 これまでの定数や 経験則はすべて捨てて 書き直す必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization1_Dec</Label>
+    <String>異星の環境でものを 作るのに「最低限の 能力」で 満足する理由はない。 たとえば、 いまだに 繰り返している数々の 失敗から学ぶべきだろう。 製造能力を 高めるためだけだとしてもだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization2_Dec</Label>
+    <String>急速に 広がる辺境のおかげで、 顕微鏡でのぞくべき 新しいものが何千何万と 手に入った。 研究能力を拡大すれば、 科学者たちもそれに 追いつけるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization3_Dec</Label>
+    <String>異星で何がうまくいき、 何がうまくいかないかが 分かってきたので、 建物の 建設手法をある程度標準化 ・モジュール化できた。 文明全体で建設コストが 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedConstruction_Name</Label>
+    <String>水陸両用建設</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedConstruction_Dec</Label>
+    <String>材料科学の進歩により、 より大きく大胆なものを 建てる手段が手に入った。 建築家たちのとっぴな 構想にも、 ようやく追いつけそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization1_Dec</Label>
+    <String>製造の規模を 広げるたびに、 失敗の規模も広がる。 それを取り除くには時間と 労力がかかるが、 製造の真の潜在力を 引き出したいならやるしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization2_Dec</Label>
+    <String>会計士を製造センターに 入れることには 長らく抵抗してきた。 作業が危険だからであり、 誰も彼らを 好きではないからでもある。 だが、 こっそり入り込む方法を 見つけた彼らは、 確かに製造コストを 削減する方法をいくつも 見つけてくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization3_Dec</Label>
+    <String>工場や製造プラントは、 処分に 費用のかかる有毒な 副産物を大量に出す。 製造工程の無駄を少しでも 減らせば、 プラントの稼働期間を 通じて幅広いコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianXenoManufacturingMethods_Name</Label>
+    <String>水陸両用製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianXenoManufacturingMethods_Dec</Label>
+    <String>精密な製造工程の一部は、 さらされる環境の幅の 広さに苦しみ、 地球外への 移転がなかなか 進まなかった。 もう大丈夫だと思うが、 念のため延長保証への 加入をおすすめする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus1_Dec</Label>
+    <String>製造センターの設備を 軍事生産に特化させれば、 こちらを 注視している者には 相当な敵意の メッセージとして伝わる。 とはいえ、 迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus2_Dec</Label>
+    <String>これほどの規模の文明を 運営して初めて分かった 副作用の一つは、 これだけの 人々にやることを 見つけてやらねばならないことだ。 人々を満足させるのは、 安全を守るのと 同じくらい重要だが、 それがなかなか難しい 場合もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus3_Dec</Label>
+    <String>前回で追い出したと 思っていたが、 また会計士が 何人か製造センターに 入り込んだ。 それとも、 もう壁の中に 住み着いているのか。 いずれにせよ、 製造の間接費を 減らす方法をさらに 見つけてくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialExpertise_Dec</Label>
+    <String>物質を原子レベルで 操作することで、 比類のない精度でものを 作れるようになった。 これにより産業能力は 大幅に拡大したが、 まったく新しい種類の、 かなり恐ろしい 労働安全上の問題も 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialMastery1_Dec</Label>
+    <String>軍事の製造工程から、 最後に残された効率を 少しずつ絞り出している。 我々の文明そのものが、 徐々に戦争機械と 化しつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialMastery2_Dec</Label>
+    <String>生きるために 頼っている農場や病院、 娯楽施設の 建設がどれほど大変か、 気づいている 市民はほとんどいないようだ。 しかも、 いまはどれほどうまくやっているかを伝えようとするたびに、 彼らはあくびをして 立ち去ってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHydromechanicalMining_Name</Label>
+    <String>流体機械式採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHydromechanicalMining_ShortDec</Label>
+    <String>コロニーごとに セントラル鉱山を 1つ建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHydromechanicalMining_Dec</Label>
+    <String>面倒な排水作業なしに 地下水面より下を 掘れるため、 ほとんどの 大気呼吸種族には 不可能なほど深く、 大きな鉱山を作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPracticalFusion_Name</Label>
+    <String>実用核融合</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPracticalFusion_Dec</Label>
+    <String>多段式の核融合炉を、 頑丈で改ざんされにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianQuantumPower_Dec</Label>
+    <String>真空の 量子ゼロ点エネルギーを 利用することで、 膨大な動力源が手に 入ったと物理学者たちは 主張する。 無限ではないが、 とにかく量は多い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEducationalResearch_Name</Label>
+    <String>水陸両用教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEducationalResearch_ShortDec</Label>
+    <String>高度な大学を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEducationalResearch_Dec</Label>
+    <String>もっとも 優秀な者たちには、 教育を、 そして何より研究を 続ける場が必要だ。 大学は、 この貴重な研究を 促すための最高の、 そしてもっとも湿った 環境を提供するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization1_Name</Label>
+    <String>最適化された学校教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization1_Dec</Label>
+    <String>トリアンの教育方法を 改め、 もっとも頭の回転が 速いトリアンたちが一緒に 学び始められるようにした。 これで 新しいテクノロジーの 開発が速まり、 頭の回転が 速いトリアンがいじめられることも減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization2_Name</Label>
+    <String>費用対効果の高い教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization2_Dec</Label>
+    <String>トリアンは昔から、 教育用 プールにはいくらでも 金をかけてきた。 そのせいで、 費用対効果の 高い支出とはとても 言えなかった。 もっとも賢く、 もっとも 若くみずみずしい トリアンたちに予算を 任せれば、 研究校の効率を 上げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization3_Name</Label>
+    <String>持続可能な学校教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization3_Dec</Label>
+    <String>学校には、 トリアンをより賢い トリアンにするために 必要な高価な 研究設備があふれている。 授業のたびに 捨てるのではなく一部を 再利用すれば、 維持費を大幅に 削減できる見込みだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCities_Name</Label>
+    <String>学術都市</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCities_ShortDec</Label>
+    <String>学問専用の学術都市を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCities_Dec</Label>
+    <String>民への教育は引き続き実を 結んでいる。 いまや独立した学者たちの 大きな集団があり、 彼らは専門の共同体で共に 暮らし、 働くことを望んでいる。 この流れを後押しすれば、 テクノロジーの進歩は 今後も確実に続くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus1_Name</Label>
+    <String>重点大学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus1_Dec</Label>
+    <String>トリアンの教育制度の 幅広さは、 我々の文化の 大切な一部であり、 トリアンは知的関心の 赴くままに 漂うことができる。 だが純粋研究にもう 少しだけ力を注げば、 新しいテクノロジーを 発見する速さを 上げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus2_Name</Label>
+    <String>大学生産重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus2_Dec</Label>
+    <String>トリアンの学者に自らの 施設を建てさせるという、 トリアン教育の 新たな方式により、 新しい研究施設の 建設コストを 下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus3_Name</Label>
+    <String>経済的な大学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus3_Dec</Label>
+    <String>トリアンの学者は 賢くなればなるほど 浪費家になるらしい。 かわいいヒレに免じて 許してやろう。 だが学問活動の 必要性をもう 少しだけきちんと 説明させれば、 研究施設の維持費を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCommunes_Name</Label>
+    <String>研究コミューン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCommunes_ShortDec</Label>
+    <String>研究コミューンを 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchCommunes_Dec</Label>
+    <String>もっとも 偉大な学者たちは、 知識の共有に基づく独自の 文化を築いた。 これらの共同体は、 志を同じくする学者たちで 満ちた 活気あるコミューンへと 成長し、 あらゆる知識の発展に身を 捧げている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDeeperKnowledge_Dec</Label>
+    <String>宇宙に対する我々の理解は 飛躍的に深まった。 歩みを緩めてこれらの 発見が意味するところを 考察してきたチームが、 いま現実の構造に潜む、 より深いパターンを 明らかにしつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianQuantumUnderstanding_Dec</Label>
+    <String>最新の施設は、 もはや亜原子の世界の端を 手探りしているわけではない。 まず端は20か所あり、 それは 端というよりトーラスに 近く、 しかも実際には今や ゼロ個になっている。 現実というのは実に 複雑なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeyondMortality_Dec</Label>
+    <String>アセンションは我々を 不死にし、 この世界を超えた現実へと 導くだろう。 その先に何があるのかは 謎のままだが、 我々はこれまで 謎から逃げたことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianPlanetaryImprovement_Name</Label>
+    <String>惑星への定住</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianPlanetaryImprovement_ShortDec</Label>
+    <String>民間施設を 建設できるようになり、 コロニーの質が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianPlanetaryImprovement_Dec</Label>
+    <String>新しいプールに 移り住む楽しみの半分は、 自分好みに整えることだ。 プールが異星の 惑星にあり、 水がちょっぴり 酸性すぎるとそれも 難しくなるが、 ついにそうした問題を 克服する道具と技術を 開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization1_Name</Label>
+    <String>水産養殖の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization1_Dec</Label>
+    <String>農業技術が飛躍的に 向上し、 その成果として収穫量が 増え始めている。 イソギンチャクはまだ妙な 味がするが、 改善に取り組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization2_Dec</Label>
+    <String>食事によって、 異星の環境が繁殖力に 与える影響を 調整できるようになり、 人口の成長率が 上向き始めた。 今は赤ん坊が 増えるだけだが、 いずれ労働者も増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization3_Dec</Label>
+    <String>我々はもはや 新世界でただ生き 延びているのではなく、 繁栄している。 栄養の摂取量と保存技術が 向上したおかげで、 労働者はより長く、 より懸命に 働けるようになり、 文明全体の生産能力が 高まった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHydroponicFarming_Name</Label>
+    <String>水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHydroponicFarming_Dec</Label>
+    <String>我々の農業の 知見をさまざまな異星の 環境に適応させるのは 難しく、 水、 養殖科学、 藻類についての理解を 同時にいくつも 進める必要があった。 こうした取り組みを 管理された施設に移せば、 食料生産は 大きく伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization1_Name</Label>
+    <String>促進水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization1_Dec</Label>
+    <String>母星の海藻、 藻類その他の食料を、 異星の水質の違いに 合わせて適応させるのは 大変な労力を要する。 だがそれを成し遂げた今、 水耕栽培施設からより 多くの収穫が期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization2_Name</Label>
+    <String>効率的水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization2_Dec</Label>
+    <String>養殖エンジニアたちは、 コロニーができる前に、 そのコロニーに 必要な水質調整機器を 予測できるようになった。 これで立ち上げの費用が 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization3_Name</Label>
+    <String>持続可能な水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization3_Dec</Label>
+    <String>適応力を 高めるよう品種改良した 新世代の作物によって、 水耕栽培施設の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedHydroponicFarming_Name</Label>
+    <String>先進水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedHydroponicFarming_Dec</Label>
+    <String>乾いた陸地で食料を 育てるのは 不愉快な考えだが、 最新の 高度な 水耕栽培施設のおかげで、 平均的なトリアンの 食卓では違いに 気づくことはないはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus1_Name</Label>
+    <String>水耕栽培の重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus1_Dec</Label>
+    <String>異星の水に 含まれる微生物は、 トリアンの作物に 予測のつかない反応を 示す。 この小さな獣たちに 大切な食料を 食べられないよう守る 方法を、 ようやく学んだところだ。 これで食料生産が 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus2_Name</Label>
+    <String>水耕適応性重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus2_Dec</Label>
+    <String>トリアンの学者たちは、 もっとも幅広い異星の 水環境に適応する植物の 品種をついに選び出した。 トリアンの入植者に、 本当に 食べたいものではなくこの 作物を食べさせれば、 水耕農場の立ち上げ費用を 下げられる。 コロニー化が楽だなどと 言った覚えはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus3_Name</Label>
+    <String>水耕管理重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus3_Dec</Label>
+    <String>養殖を営むトリアンは 昔から秘密主義で、 経験を隣人よりも自分の 子らに伝えたがる。 少しでも 協力的にさせられれば、 特にほかの惑星の トリアンと 協力させられれば、 最良の手法を広めて農場の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAutomatedHydroponicFarming_Name</Label>
+    <String>自動水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAutomatedHydroponicFarming_Dec</Label>
+    <String>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 湿らせる必要すらなく、 むしろそのことに 少々気取るようになっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery1_Name</Label>
+    <String>熟練の養殖家</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery1_Dec</Label>
+    <String>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまでイソギンチャクの 養殖に多くの容量を 無駄にしてきたが、 トリアンが 再び食べるようになったことで、 実質的な食料生産は 大きく伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery2_Name</Label>
+    <String>水の恵み</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery2_Dec</Label>
+    <String>水耕農場は今や完璧に 効率的で、 完璧にトリアンらしく、 多くの入植者が農場に 住みたがるほどだ。 産地から食卓までの指標は 桁外れで、 人口の 成長率はかつてないほど 高い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianXenoBiology_Dec</Label>
+    <String>星々を コロニー化するうえで 生き延びられるかどうかは、 我々の体が異星の水の 微生物環境にどう 適応するかを 理解できるかにかかっている。 破滅的な下痢でコロニーを 失うことなど、 到底許されない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPopulationEnhancement_Name</Label>
+    <String>産卵池の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPopulationEnhancement_Dec</Label>
+    <String>ロマンはずいぶん 失われるが、 コロニーが成功するには トリアンの赤ん坊が 必要で、 しかもすぐに必要だ。 繁殖力の強化と ムード音楽により多くの 資源を注げば、 助けになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBioReplication_Dec</Label>
+    <String>繁殖から楽しい 部分をすべて 取り除いたところ、 成長率を劇的に 高められた。 確かに、 生体複製は我々を 悪夢のような世界へ 導いているのかもしれないが、 きっと何とかなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnvironmentalEngineering_Name</Label>
+    <String>水文工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnvironmentalEngineering_Dec</Label>
+    <String>活動する環境を 改善・強化する能力は、 コロニー化のほぼすべての 面に恩恵をもたらし、 屋外の散歩も少しは 命がけでなくなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianExtremeWorldColonization_Dec</Label>
+    <String>もはや銀河の惑星のうち、 手の届きやすいものだけに 縛られることはない。 新たな惑星で 暮らす者にとって 楽な生活ではないだろうが、 それでも生きてはいける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianColonizationFocus2_Dec</Label>
+    <String>雪玉のような惑星での 生活にすっかり慣れ、 多くの入植者が何日も 手袋なしで過ごしている。 ほんの数年前なら、 無謀きわまりない 行為とみなされただろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianColonizationFocus3_Dec</Label>
+    <String>不毛型惑星は我々の 種族にとって悪夢だった。 だが、 高価でとんでもなく無駄の 多い造水技術のおかげで、 不毛型惑星での暮らしも トリアンにとって 耐えられるものになり、 ほかの 場所とほぼ同じくらい 生産的になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAtmosphericCleansing_Dec</Label>
+    <String>どれほど汚れて 有毒な惑星環境でも、 我々は コロニー 化できるようになった。 そこへ 向かう哀れな者たちの 幸運を祈るばかりだが、 少なくとも 生き延びる 見込みはできた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBiospherePerfection1_Dec</Label>
+    <String>放射性惑星の初期の 入植者にとって 避けられなかった 突然変異や遺伝的欠陥は、 もはや過去のものだ。 今後の突然変異は、 見た目のためだけに 残される。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBiospherePerfection2_Dec</Label>
+    <String>最も有毒な惑星での生活の 困難さえ克服した。 ヘルメットなしで外に 出たいとは今も 思わないだろうが、 行く価値のある 場所はほとんど屋内に 移しておいた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTerraformingTech_Dec</Label>
+    <String>テラフォーミングは 厄介な仕事だ。 惑星を我々にとって 住みやすくしつつ、 その生物圏全体を 破壊しないよう、 微妙な均衡を 保たねばならない。 しかも、 やり直しはきかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHabitatImprovement_Dec</Label>
+    <String>生物圏を操る能力が 向上し、 大陸全体を キャンバスのように 扱って、 思いどおりに運河や池を 張り巡らせられるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSoilReclamation_Name</Label>
+    <String>惑星湿潤化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSoilReclamation_Dec</Label>
+    <String>多くの惑星は、 コロニーとして 使える地形をほとんど 用意してくれない。 自然がしくじったところに 我々が手を入れ、 かつてはごく条件の 悪かった場所も 開発できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnvironmentalResequencing_Dec</Label>
+    <String>今や我々は、 かつてない規模で惑星の 地形を操れる強大な力を 手にしている。 この力を賢く使うこと、 少なくとも積極的に 悪用しないことを 心がけねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianEngineeringTech_Dec</Label>
+    <String>何世代にもわたり、 我々は星を見上げて 「もしも」と 思いをはせてきた。 さあ、 シートベルトを締めよう。 その「もしも」が 現実になったのだ。 艦船の周囲の空間を 曲げることで、 通常空間のポケットの中で 従来の推進機関を 使いつつ、 驚異的な速度で 加速できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianInterstellarTravel_Dec</Label>
+    <String>今の驚異的な 速度をもってしても、 近くの恒星より先へ 旅したいなら、 航法システムと 生命維持システムを 大きく改良する 必要がある。 ハイパードライブを 洗練させるのも 悪くないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization1_Dec</Label>
+    <String>第一世代の ハイパードライブがどう 機能したか(そしてどう 機能しなかったか)を 分析し、 艦船の速度を 上げる方法をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization2_Dec</Label>
+    <String>大型の サポートモジュールを 宇宙で運ぶのは本質的に 無駄が多い。 大きな部品を 小型化・最適化すれば、 1隻により多くを 積めるようになり、 かつてないほど遠く、 速く航行できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization3_Dec</Label>
+    <String>帰還した乗組員たちの 不満と咳に耳を傾け、 艦船の 生命維持用再循環 システムを改良した。 これで 実質的な 航続距離がわずかに 伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonDriveTech_Dec</Label>
+    <String>ハイパードライブ航行中に 磁場で 星間物質からイオンを 捕らえ、 その追加の質量を エンジンの排気に 送り込むことで、 全体の速度を上げられる。 イオンドライブと 呼ばれるこの装置は、 要するに 我々をより 速くしてくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization1_Dec</Label>
+    <String>イオンドライブの イオン捕捉技術には 途方もない量の調整が 必要で、 艦のエンジニアたちはその 自動化をようやく学び 始めたところだ。 この作業が終われば、 艦隊全体の速度がわずかに 上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization2_Dec</Label>
+    <String>ハイパーフィールド 発生装置は、 もはやかつてのような 希少な機器ではない。 規模の経済が働き始め、 1基あたりのコストが 下がっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization3_Dec</Label>
+    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldTheory_Dec</Label>
+    <String>学者たちは、 ハイパードライブの空間を 曲げるフィールドを 「積み重ね」て、 加速効果を 増幅できるようになった。 この積み重ねた構成を 「ワープフィールド」と 呼び、 はるかに強力なエンジンの 製造に使っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus1_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 配置をさまざまな次元で 調整することで、 ワープドライブの速度を 上げる意外なほど安価な 方法をいくつか見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus2_Dec</Label>
+    <String>積み重ねたフィールドと 多重フィールド発生装置を 使っている今、 コスト効率をほんのわずか 改善するだけでも、 大きな節約につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus3_Dec</Label>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpWaves_Dec</Label>
+    <String>ハイパーワープ波は、 艦の前方に連なって 広がる ワープフィールドからなり、 ワープドライブがすでに 圧縮された空間をさらに 圧縮できるようにする。 複雑な 数学的問題をいくつも 省いた説明だが、 結果として ドライブはさらに 速くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpMastery1_Dec</Label>
+    <String>ドライブを 建造する容易さと効率で、 銀河に我々に 並ぶ文明はない。 それでもなお、 トリアンの 創意工夫はさらに 安くする方法を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpMastery2_Dec</Label>
+    <String>我々は ハイパーフィールド 技術をほぼ完全に習得し、 最も小さな エンジンからでも 可能な限りの速度を 引き出せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianStellarFoldingTech_Dec</Label>
+    <String>恒星折りたたみは、 かつてない規模で空間を 曲げる。 そのハイパーフィールドは 恒星の直径に迫るほどだ。 我々の艦船は今や 銀河最速であり、 おそらく銀河の歴史上でも 最速だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperfieldProjection_Dec</Label>
+    <String>艦船が編隊を組んで 航行する際の ハイパーフィールド波の 相互作用を慎重に分析した 結果、 艦隊全体のドライブ効率を 高められる、 より大型の フィールドジェネレーターを建造できる可能性が明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravityFieldManipulation_Dec</Label>
+    <String>重力子を見つけるまでには 長い時間がかかった。 結局、 それはずっと我々の 内側にあったのだ。 だが今やそれを使って 巨大な人工重力場を 発生させられる。 これにより、 戦闘時の艦船の機動性と 戦術の選択肢が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperfieldDisruption_Dec</Label>
+    <String>近接して航行する複数の 艦船の ハイパー波フィールドの 干渉効果を 分析することで、 適切な装備を備えた 宇宙基地の 範囲内にいる敵艦の速度を 制限できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianStellarFieldProjection_Dec</Label>
+    <String>ステラーフィールド・プロジェクターを使えば、 適切な装備を持つ艦船が、 ドライブ性能の劣る艦船を 実質的に「牽引」できる。 同じ技術により、 サポートモジュールの ハイパーフィールド 強化能力も 向上させられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSurvey_Dec</Label>
+    <String>「跳ぶ前に見よ」は、 人生のあらゆる面、 そして銀河文明の 構築においても優れた 助言だ。 今ようやく、 艦船がまさにそれを 実践するためのセンサーと 調査装置が手に入った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization1_Dec</Label>
+    <String>最新世代の ナノプロセッサーにより、 センサーが 返す膨大な情報をより速く 処理できるようになり、 センサーシステム全体の 効果が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization2_Dec</Label>
+    <String>我々のセンサーが 使うハイパーフィールド 探知機は、 もともと余ったドライブの 部品を寄せ集めて 作られていた。 センサー専用の製造設備を 手に入れた今、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization3_Dec</Label>
+    <String>初期のセンサーは 粗雑な間に合わせの 代物だった。 その部品をセンサー専用の 装置に置き換えていけば、 大幅な軽量化が 見込めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldSensors_Dec</Label>
+    <String>空間折り畳みの効果への 理解が深まり、 ハイパードライブはこれまで考えられていたよりはるかに遠くから探知できることが明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus1_Dec</Label>
+    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus2_Dec</Label>
+    <String>センサーシステムには 冗長な 部品がいくつもあった。 それらを 取り除いたことで、 より安く効率的な システムを 生産できるようになった。 経理担当者たちは 大喜びだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus3_Dec</Label>
+    <String>高密度の フィールド探知部品を 作れるようになれば、 センサーはより 小型になり、 艦船設計者は砲を 積む余裕が増える。 誰もが得をする。 砲を向けられる者を 除けば。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 我々の宇宙と直角に 交わり、 少しだけ後ろにずれて 存在する12次元の 空間である。 それを観測する方法を 突き止めるには、 非常に 長い時間がかかった。 その結果、 非常に強力な新世代の センサーを 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorMastery1_Dec</Label>
+    <String>寄せ集めの 科学者兼会計士たちが、 最先端の センサーシステムの コスト削減策を 見つけようと手を 組んだとき、 成功すると信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑い、 つばを 吐きかける者さえいた。 だが、 彼らはどうにかやり 遂げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorMastery2_Dec</Label>
+    <String>最新のセンサーシステムを 入念に分析した結果、 その部品のいくつかは、 厳密にはこの宇宙に 存在する必要がないことが 分かった。 その処理を別の次元に 移せば、 こちらで持ち運ぶ質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTargetingAssistTech_Dec</Label>
+    <String>戦闘における艦船の働きを 研究した結果、 戦術照準 システムにいくつもの 改良を 加えることができた。 同時に、 敵のセンサーを 混乱させるシステムも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を 支援モジュールに 応用した。 これにより、 1隻の艦船で艦隊全体に 命中率と妨害の恩恵を 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianXenoArcheology_Dec</Label>
+    <String>我々はしばらく前から、 プリカーサーと呼ばれる、 はるか昔に滅んだ異星人の 種族(あるいは複数の 種族)の存在を 知っていた。 彼らの遺物を 識別できるよう調査 システムを改修するには 時間がかかったが、 それが済んだ今、 彼らの 秘密をいくつか解き 明かせるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorStudies_Dec</Label>
+    <String>プリカーサーの 遺物をいくつか研究する 機会を得て、 そこにパターンを 見いだすことができた。 これをもとに築いた 枠組みは、 今後のプリカーサー研究を 大いに助けるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus1_Dec</Label>
+    <String>プリカーサーの アーティファクトを 理解するには、 技術に関する先入観の 多くを捨て 去る必要がある。 そのインターフェイスは、 我々と体のつくりが 違うことを 前提にしているだけではない。 考え方そのものがまったく 違うことを 前提にしているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus2_Dec</Label>
+    <String>人々はプリカーサーに 夢中になっているようで、 発見した遺物は社会に 驚くほどの影響を 与えている。 この文化的な恩恵を 活用してみよう。 土産物、 おかしな流行語、 そういったものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus3_Dec</Label>
+    <String>発見したプリカーサーの 遺物のほとんどは 謎のままで、 きれいな光の模様を 作り出す以外にほとんど 何もしない。 ところが、 きれいな光には 巨大な 消費者市場があることが 分かった。 これを 利用しない手はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorExploitation_Dec</Label>
+    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorEngineering_Dec</Label>
+    <String>プリカーサーの技術の 一部を再現する試みが [BR]今、 可能になる。 この作業を継続するには [BR]極めて高度な製造設備が 必要になるが、 [BR]他の研究プログラムへの メリットは [BR]計り 知れないものとなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorUnderstanding_Dec</Label>
+    <String>今やプリカーサーの 遺物はたやすくその秘密を 明かし、 我々は自らの手で遺物を 作る一歩手前まで 来ている。 プリカーサーの 技術について、 プリカーサー自身とほぼ 同じくらい深く 理解しているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAquaticSupportSystems_Name</Label>
+    <String>水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAquaticSupportSystems_ShortDec</Label>
+    <String>改良型水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAquaticSupportSystems_Dec</Label>
+    <String>水棲支援システムは、 高度なろ過・リサイクル 技術を用いて、 トリアンのクルーが宇宙で 生きるのに必要な水、 空気、 食料を効率よく供給する。 これにより、 大気だけを 呼吸する種族よりも 遠くまで旅できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization1_Name</Label>
+    <String>改良型水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization1_Dec</Label>
+    <String>新世代のろ過システムと 小さな泡立て ポンプによって 水棲支援システムの性能が 上がり、 艦の航続距離がさらに 伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization2_Name</Label>
+    <String>水棲支援製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の 水そのものは安いが、 水質を保つのに 必要なこまごまとした 化学薬品はかなり 高くつくことがある。 より効率的な点滴式の 供給装置を使うことで、 生命維持装置の全体の コストを下げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization3_Name</Label>
+    <String>水棲支援の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization3_Dec</Label>
+    <String>水は重い。 加速させるにも エネルギーが要り、 止めるにもエネルギーが 要る。 我々は水の使い方と水の 中での暮らし方を 変えねばならず、 トリアンの クルーにより少ない水で 我慢するよう説得した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianRecyclingAquaticSupportSystems_Name</Label>
+    <String>循環型水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianRecyclingAquaticSupportSystems_ShortDec</Label>
+    <String>高度な水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianRecyclingAquaticSupportSystems_Dec</Label>
+    <String>水棲支援システムを、 ほぼ自給自足できるほどまで最適化できた。 これでかつてなく銀河の 遠くまで旅でき、 小型の艦でさえ、 システムを補充するまでに 銀河の広い範囲を 横断できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus1_Dec</Label>
+    <String>現在、 水棲生命維持装置の最大の 障害は排泄物の処理だ。 簡単に言えば、 トリアンはどこででも 「して」しまう。 大も小も、 そしてその次のものも 専用の 容器でさせるようにすれば、 艦の生命維持装置はより 効果的になり、 航続距離も伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus2_Dec</Label>
+    <String>小さな薄片状の新世代の 食料は、 驚異的に効率が良い。 この愉快な新しい フレークは、 従来品より70%まずいだけで、 生命維持システムの 費用対効果を劇的に 高めた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus3_Dec</Label>
+    <String>簡単なエアレーション 装置と、 水を模倣する フィールドジェネレーターによって、 トリアンが水を 用いる実用的・文化的な 用途のほとんどを 再現できる。 これで艦船は、 以前に比べてごく一部の 水の質量だけで 航行できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLosslessAquaticSupportSystems_Name</Label>
+    <String>無損失水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLosslessAquaticSupportSystems_ShortDec</Label>
+    <String>無損失水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLosslessAquaticSupportSystems_Dec</Label>
+    <String>最新の プロメシオン・フィールド 作用装置で水を 模倣することで、 水棲支援システムを 完成させ、 実際の水の必要量を ゼロにした。 艦船はもはや水を 補充する必要がなく、 航続距離はほぼ無限に 伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery1_Name</Label>
+    <String>水棲支援システム組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery1_Dec</Label>
+    <String>超高効率で超乾燥の 生命維持装置を 組み立てる トリアンたちは、 それを 使わされるクルーをひどく 気の毒に思い、 同情から一段と懸命に 働くようになった。 艦のクルーの 助けにはならないが、 製造コストは下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery2_Name</Label>
+    <String>水棲支援の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery2_Dec</Label>
+    <String>新世代の プロメシオン・フィールド 作用装置は 少しだけ軽くなった。 もちろん、 文化的には相変わらず 忌まわしい代物だ。 だが、 それが戦争の 代償というものだ。 良い面もある。 多くのトリアンの クルーが、 家族の水を専用の袋に 入れて胸部に巻いて 持ち歩くようになった。 少し胸を打つ光景だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldMastery_Dec</Label>
+    <String>フィールド式の 生命維持装置に 切り替えたことで、 物資の一部を他の艦船に 分担させられるようになった。 さらに、 適切な設備を備えた 施設から無人の 補給探査機を発射し、 艦隊を 補給できるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianExplorationExtention_Dec</Label>
+    <String>最新の プロメシオン生命維持 フィールド技術を 艦隊支援艦に転用し、 艦隊全体の航続距離を 延ばした。 さらに、 宇宙基地の 生命維持拡張モジュールも 大幅に改良した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalManufacturing_Dec</Label>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出す最初の 一歩が常に最大の 一歩なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization1_Dec</Label>
+    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではない。 どうやら、 ほとんどの人は軌道とは 何かを 理解していないらしい。 訓練プログラムを 改善すれば、 軌道上での製造能力は 劇的に向上するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization3_Dec</Label>
+    <String>適切な時に適切な軌道へ 資材を届けることに、 我々はようやく慣れ 始めたところだ。 軌道面を変える機動には 莫大な コストがかかることが 分かった。 だが規模を拡大すれば、 兵站能力は 大きく向上するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization2_Dec</Label>
+    <String>皮肉なことに、 宇宙では空間が貴重だ。 少なくとも船体の中では。 積載効率のわずかな 改善でも、 探し出す価値はある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityConstruction_Dec</Label>
+    <String>微小重力下での建造の 初期の試みは、 地上の 技術をぎこちなく 応用したもので、 石を打ち合わせるのと 大差なかった。 経験を少し積んだいま、 はるかに大きな規模で 建造できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization1_Dec</Label>
+    <String>数隻の船体を射撃訓練の 標的に差し出し、 受けた構造的損傷を 調べた。 その結果、 各艦船を大幅に 頑丈にする構造補強を 突き止めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization3_Dec</Label>
+    <String>軌道上での作業現場の 計画は実に複雑な仕事だ。 だがコツをつかんだいま、 建造する船体ごとに 大きなコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization2_Dec</Label>
+    <String>非常に高い圧縮荷重に 耐えられる中空の構造材を 造れるようになった。 これを最大限に使い、 その空洞に艦内の 各種補助システムを 通すことで、 任務に 欠かせない装備のための 空間を確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLargeScaleConstruction_Dec</Label>
+    <String>より大きな船体を 建造するのは、 単に材料を足せば 済むものではない。 加速時に 崩壊しないようにするのは 深刻な課題だ。 乗組員が加速時に 潰れないようにする 座席もまた、 意外な難題である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus1_Dec</Label>
+    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を設けることで、 制御された形で 変形させることができ、 船体の 耐久性がかなり高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus3_Dec</Label>
+    <String>最新世代の 自走式製造設備により、 作業員は船体の 内部をはるかに楽に 動き回れるようになる。 建造の難しさとコストが 軽減されるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus2_Dec</Label>
+    <String>船体が 大きくなり続けるにつれ、 先人たちが持っていた 積み込みの 技をいくらか 失ってしまった。 だがいまや艦船の 規模のおかげで、 積み込みのごくわずかな 改善でも、 ほかのすべてのための 空間が広がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMassiveScaleConstruction_Dec</Label>
+    <String>我々は星々を 覆い隠すほどの 巨大な艦船を造っている。 もちろん、 どんな艦船でも十分に 近づけば星を覆い隠す。 ただこの艦船の場合は、 それほど近づく 必要がないのだ。 近づきたいとも 思わないだろうが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullMastery2_Dec</Label>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullMastery1_Dec</Label>
+    <String>針山化技術の分野の 進歩のおかげで、 我々の 艦船はかつてないほど 兵器で 針山のようになった。 兵器以外のもので 針山にすることもできるだろう、 たぶん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullStrengthening_Dec</Label>
+    <String>新しい力場技術を使い、 艦船の構造に 強化フィールドを 埋め込むことに成功した。 これで損傷への耐性が 大幅に高まった。 なお、 なめると ピリピリするようにもなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullRepairSystems_Dec</Label>
+    <String>艦船の強化に 使うフィールド技術は、 部分的な修理にも 使えるようになった。 戦闘で損傷した 構造材をまっすぐにし、 補強する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSelfHealingHulls_Dec</Label>
+    <String>自己複製する極小の ナノボットは、 あれこれ 詮索しないかぎり、 ほとんど何でもこなせる。 艦船と宇宙基地に ナノボット修理 モジュールを積めば、 戦闘中に損傷を 修理できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierTech_Dec</Label>
+    <String>空母による戦闘なら、 主力艦を 危険から遠ざけたまま 戦力を投射できる。 戦闘機は 代わりがききやすく、 操縦を志願する者にも 事欠かない。 とても小さな船で 死ぬことには、 どうやら何か 華やかなものがあるらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierFocus1_Dec</Label>
+    <String>この小型ドローンは高速で 強力、 そして何より安価だ。 乗組員を 必要としないので、 人命も 守れるという利点もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierFocus2_Dec</Label>
+    <String>この頑丈な小型 ドローンは、 支援艦と主力艦を最後まで 守り抜く。 破壊されても、 命が失われることはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighCapacityCarriers_Dec</Label>
+    <String>よりコンパクトで 積み込みやすく設計された 最新世代の戦闘機と、 それに合わせて改良された 修理・再装填・ 回収設備のおかげで、 大容量の空母を 配備できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarLogistics_Dec</Label>
+    <String>艦船を造ることと、 それを動かし続けることは 別の話だ。 もちろん、 どれも 面白いことではない。 兵站担当の士官は、 およそ 出会うなかでもっとも 退屈な人々だ。 だが必要悪である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization1_Dec</Label>
+    <String>相対論的な航行が 時間管理や事務に 生じさせる 問題のいくつかを 解決したことで、 兵站能力を大幅に 向上させることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization2_Dec</Label>
+    <String>小惑星の採掘作業は、 掘削機、 鉱石運搬船、 修理ドローンが 小惑星のまわりを群れ 飛ぶ、 活動のバレエだ。 これらを動かし続けるのは 難しく、 組織化を改善すれば確実に 産出量が上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 ある意味では トリアンがこれまでに 作り上げた中で最も 複雑な構造物だ。 この巨獣の管理と運営を 少しでも改善できれば、 大幅なコスト 削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFleetLogisticsTech_Dec</Label>
+    <String>海軍作戦を複数の 艦艇からなる大艦隊にまで 拡大したことで、 兵站上の 新たな課題がいくつも 生じたが、 ようやく 対処できるようになってきた。 少なくとも、 酸素を積まずに艦船を 送り出すことはもうないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDeepSpaceLogistics_Dec</Label>
+    <String>無人探査機、 深宇宙の補給貯蔵所、 商船のネットワーク。 手段は何であれ、 文明が拡大するなかで 艦隊の物資を十分に 保つことは、 途方もない、 それでいてやはり退屈な 課題であることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticLogistics_Dec</Label>
+    <String>大規模兵站における我々の 熟達ぶりは、 銀河の羨望の的だ。 まあ、 兵站に熱を上げる一部の 銀河の、 だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarMining_Dec</Label>
+    <String>艦船を造るための 資源がなければ、 艦船は持てない。 実のところ、 多くのものについて 同じことが言える。 採掘技術の向上は、 文明のあらゆる面に 恩恵をもたらすだろう。 少なくとも、 何かを 造る必要がある面には。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEfficiencyMining_Dec</Label>
+    <String>採掘作業は、 かつてないほど多くの 資源を生み出しながら、 失う採掘者は 少なくなった。 採掘者たちは 歓喜している! 　いや、 歓喜とまではいかない。 いつもより 不機嫌でないように 見える。 それでも、 何もないよりはましだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResourceExtraction_Name</Label>
+    <String>資源吸い上げ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResourceExtraction_Dec</Label>
+    <String>貴重な資源は、 ほとんどの 小惑星にきわめて 低い濃度で含まれている。 地中を自律航行して 中のお宝を 集められる探査機が 開発されるまで、 それを抽出するのは 現実的ではなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLosslessMining_Dec</Label>
+    <String>資源抽出用の探査機を ナノスケールまで 小型化したことで、 ほぼ損失のない資源抽出が 可能になった。 さらに、 希少資源の 中でもとりわけ 希少なものも、 現実的に抽出の 対象にできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarfareTech_Name</Label>
+    <String>防護</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarfareTech_Dec</Label>
+    <String>ドレンジンはまだどこかにいる。 さらに 悪い異星人がいるかもしれない。 今後、 我々の艦船は 武装しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSystemsTech_Dec</Label>
+    <String>攻撃は最大の防御だ。 興味深いことに、 攻撃は最大の 攻撃でもある。 それを念頭に、 宇宙での防衛に非常に 適した兵器システムを 開発した。 そして、 先に述べたとおり、 攻撃にも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecializationTech1_Dec</Label>
+    <String>既存の兵器の 照準システムを大幅に 向上させた。 ここで得た知見は、 将来の兵器システムにも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecializationTech2_Dec</Label>
+    <String>既存の兵器システムの 質量を減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecializationTech3_Dec</Label>
+    <String>既存の兵器システムの コストを減らした。 ここで得た知見は、 将来の兵器にも 応用できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeapons_Dec</Label>
+    <String>光であれ、 粒子であれ、 その両方であれ、 大量のものを一か所へ 突然送り込むことには、 実にすさまじい 破壊力がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization1_Dec</Label>
+    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器の ダメージ出力を 高められるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器が 安くなることは 決してないだろう。 だが規模の経済が働き、 これらの兵器に 欠かせない拡大・ 集束装置の価格は 下がりつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization3_Dec</Label>
+    <String>弾薬庫を 必要としないビーム 兵器は、 もともと質量効率に 優れている。 そして研究所の皆の 努力によって、 さらに少しだけ効率が 上がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMatterDisruption_Dec</Label>
+    <String>学者たちは、 強い核力を乱して原子核を 結びつける結合を 断ち切り、 物質をより小さな物質の 塊に変える、 平行な粒子ビームを 兵器化することに 成功した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus1_Dec</Label>
+    <String>結晶学の進歩により、 はるかに大量の エネルギーを扱っても 割れない新世代の 集束クリスタルが 生まれた。 我々のビーム兵器は、 どれも 少しだけ凶悪になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus2_Dec</Label>
+    <String>ビーム兵器の製造は 科学であると同時に 芸術でもあり、 高度な訓練を受けた 技術者が 一基ずつ調整する 必要がある。 だがこの 工程をある程度標準化し、 一部を自動化できれば、 一基あたりのコストを 下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus3_Dec</Label>
+    <String>ビーム兵器でもっとも 重い部分は、 昔から チャージコイルとその 冷却装置だった。 だが最新世代の超伝導体を 使えば、 これまでになく小型で コンパクトに作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlasmaProjection_Dec</Label>
+    <String>平行化した プラズマ封じ込め場を、 とてつもない距離で 生成できるようになった。 要するに、 あまり好ましくない 相手がいる方向へ、 大量のプラズマを 相対論的な速度で 送り込めるということだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め場を 作るための サプライチェーンには 解決すべき 問題がいくつかあったが、 それも片づいた。 これで ビーム兵器をはるかに 安く作れるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponMastery2_Dec</Label>
+    <String>ビーム兵器を、 物理法則が 許すエネルギー密度の 限界まで 高められるようになった。 質量あたりの威力をこれ 以上求めるなら、 別の宇宙に 引っ越すしかないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は、 高度な学位をいくつも 持ち、 できれば 脳がもう一つないと 理解するのはほぼ 不可能だ。 要するに、 この粒子は敵を ニュートリノにまで 分解する連鎖反応を 引き起こし、 事実上蒸発させてしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDoomRayTech_Dec</Label>
+    <String>フェイザー粒子放射器を 改良した結果、 誘発される物質分解反応が 大幅に強化された。 また特筆すべきこととして、 この反応が宇宙全体を 飲み込むことはまずないだろうと科学者たちは考えている。 良い知らせだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponAugmentation_Dec</Label>
+    <String>ビームの エネルギー貯蔵システムの 容量は、 外部からの場によって 増強できることがわかった。 これによりビームの出力を 高められる。 この場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyTransfer_Dec</Label>
+    <String>ビーム兵器が シールドシステムや船体と 亜原子レベルでどう作用し 合うかを入念に研究した 結果、 敵のシールドの効果を 下げたり、 自軍の艦船への敵の ビーム攻撃を 吸収したりできる システムを開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyMagnification_Dec</Label>
+    <String>ビーム増強場の効果への 理解が深まったことで、 さらに高いビーム出力が 見込めるようになった。 加えて、 敵のシールドを 無力化するビームも 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileWeapons_Dec</Label>
+    <String>ミサイル兵器は 概念としては単純だ。 だが恥じることはない。 コストの割に 絶大な打撃力を発揮する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization1_Dec</Label>
+    <String>兵器エンジニアたちは、 ミサイルを 多く撃ち込むほど標的が 早く吹き飛ぶことを 突き止めた。 振り返れば 当たり前のことに思える。 ともかく、 ミサイルランチャーの 発射数が増えた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization2_Dec</Label>
+    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 それが今、 さらに 少しだけ高くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization3_Dec</Label>
+    <String>訓練データと交戦記録を 見直すと、 現場からの最優先の要望が 一つ浮かび上がった。 「ミサイルをもっとくれ。 ミサイルを 増やしてくれ」。 ランチャーと弾薬架の 質量を減らしたことで、 まさにそれが 可能になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHarpoonTech_Dec</Label>
+    <String>ハープーン級ミサイルは、 速度、 射程、 追尾性能、 弾頭威力の各面で多くの 改良を取り入れている。 その結果、 我々にとって過去最強の 通常ミサイルシステムとなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus1_Dec</Label>
+    <String>我々の栄光のために、 さらに多くの 標的ドローンが命を 捧げた。 その最期を入念に 分析したところ、 成形炸薬の分野で 興味深い可能性が 見つかった。 弾頭の破壊力が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus2_Dec</Label>
+    <String>ミサイル製造でもっとも 繊細な部品は、 言うまでもなく 弾頭だった。 だが最新世代の 超安定爆薬を使えば、 製造コストも作業中の 事故も大幅に 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus3_Dec</Label>
+    <String>最新世代の成形炸薬弾頭を 使えば、 破壊力を落とさずに ミサイル一発ごとの重量を 減らせる。 これにより、 ミサイルランチャーを 全体としてより多く 搭載できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPhotonicWarheads_Dec</Label>
+    <String>着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく貫通できる。 弾頭の破壊力は大幅に 増す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPayloadMastery1_Dec</Label>
+    <String>ミサイル製造施設はほぼ 完璧な効率に達し、 材料をまったく 無駄にしなくなった。 破壊がこれほど安く手に 入っていいはずはないのだが、 現にそうなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPayloadMastery2_Dec</Label>
+    <String>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPhotonTorpedos_Dec</Label>
+    <String>光子被覆による 装甲貫通技術の 広帯域版を、 最新の反物質弾頭と 組み合わせることで、 まさに桁外れの破壊力を 持つ兵器が生まれた。 光る色も新しくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷には、 ポケット宇宙に 閉じ込められた 微小な特異点が 収められている。 解放されると、 我々が 「ナイトメア 魚雷」なるものを 撃ち込んでいる 場所のそばに愚かにも 居合わせたあらゆるものに、 恐ろしい損害を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileAugmentation_Dec</Label>
+    <String>兵器を 研究する学者たちが、 ミサイルの追尾能力を 高め、 ひいては射程を 伸ばす艦船用・ 宇宙基地用の モジュールをいくつも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedMissileGuidance_Dec</Label>
+    <String>おとりと迷彩のシステムが 改良され、 ポイントディフェンスに 対するミサイルの生存率が 大きく上がる。 さらに ミサイル支援 モジュールには 予測システムがいくつも 組み込まれ、 ミサイルの 射程がいっそう 伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIntelligentWarheads_Dec</Label>
+    <String>クラスター弾頭は、 敵のポイントディフェンスシステムを狙い撃ちして無力化できる。 さらに ミサイル支援システムは、 情報を 共有する「パイロット」ミサイルを利用できるようになった。 誘導の効率が上がり、 射程も伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticWeapons_Dec</Label>
+    <String>実体弾には、 どこか素朴で 誠実なところがあると 思わないか? しかも巨大な電磁石の 一団の助けを借りて、 極めて高速な弾体を 扱えるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization1_Dec</Label>
+    <String>弾体をわずかに小さくし、 エネルギー供給システムを 改良したことで、 弾体一つひとつの速度が 大きく向上した。 それにより各兵器の 有効射程も伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization2_Dec</Label>
+    <String>これほど大量の 電磁コイルを作る必要に 迫られたことはかつてなく、 キネティック兵器の 黎明期は供給問題に 悩まされていた。 だがそれもようやく 解決し、 すべての キネティック兵器計画で コストを 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization3_Dec</Label>
+    <String>電磁コイルの巻き方を 実験したところ、 利用できる微妙な 相乗効果がいくつも 見つかった。 これによりコイルをより 密でコンパクトにでき、 最終的に兵器の質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPulseCannonTech_Dec</Label>
+    <String>粒子の密な塊を高速で 放出することで、 実体弾式の マスドライバーが 抱える実用上の制約の 一部を回避できる。 このパルスキャノンの 戦術的な特性は従来の キネティック兵器と 似ている。 単に、 より強力なだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus1_Dec</Label>
+    <String>最新の超伝導体と、 それによって 可能になる急峻な エネルギー 供給曲線により、 弾体が小さくなる代わりに 砲口初速が上がるはずだ。 これらの兵器は、 破壊力を落とさずに 有効射程が伸びるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus2_Dec</Label>
+    <String>最新世代の 超伝導電磁コイルは冷却の 要求が緩く、 取り扱い時に 壊れにくくなった。 製造中に壊す数が 減るので、 大幅なコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus3_Dec</Label>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitonThrower_Dec</Label>
+    <String>グラビトンのパルスを 放つことで、 命中した敵艦の局所重力を 大きく変動させられる。 これは凄まじいダメージを 与え、 近くに 立っている者はおそらく 死の直前にひどいめまいを 覚えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticMastery1_Dec</Label>
+    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 考えた トリアンたちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticMastery2_Dec</Label>
+    <String>科学者たちは キネティック兵器をほぼ 極め、 理論上可能な限り 質量効率を高めた。 これで最小の艦でさえ、 とてつもない一撃を 放てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianQuantumDrivers_Dec</Label>
+    <String>量子ドライバーが 撃ち出す砲弾には 小さな量子場が 封じられており、 着弾時に 隣接する次元から膨大な 質量を引き込む。 どの次元なのかはよく 分からない。 その質量が向こうで 必要とされていないことを 祈るばかりだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSingularityDrivers_Dec</Label>
+    <String>キネティック兵器技術の 頂点。 着弾の直後に崩壊して 出現するマイクロ特異点を 撃ち出す。 避けられない者にとっては 悪い知らせーーいや、 最悪の知らせだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAugmentation_Dec</Label>
+    <String>慣性制御はこの宇宙では 不可能なはずで、 だからこそ 実現できたときは 少々驚いた。 この幸運を利用して、 キネティック兵器の速度と 有効射程を 高めるシステムを 作り上げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMassManipulation_Dec</Label>
+    <String>慣性制御技術を弾体に 組み込めるようになった。 これにより弾体は 短時間だけ超高密度の 外殻を生成し、 装甲貫通力を高める。 キネティック強化 システムも少し性能が 上がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInertialMagnification_Dec</Label>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarizationTech_Name</Label>
+    <String>防衛準備</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarizationTech_Dec</Label>
+    <String>軌道上にも地上にもすでに 多くの構造物があり、 どれもわずかな追加投資と 新しい制服で 軍事化できる。 トリアンが武装して宇宙へ 出ていくのを見るのは 悲しいが、 二度と 奴隷になってはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization1_Dec</Label>
+    <String>軍の定期的な訓練の成果が 出始めた。 今後、 地上作戦で 兵士たちははるかに 高い能力を 発揮するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization2_Dec</Label>
+    <String>宇宙の防衛が常に 有効だとは限らない。 地上の要塞を強化し、 必要に応じてコロニーの 民兵を 素早く編成する計画を 用意すれば、 我々の惑星ははるかに 安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization3_Name</Label>
+    <String>水陸両用抵抗</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization3_Dec</Label>
+    <String>住民に基本的な抵抗戦術を 訓練すれば、 あらゆる事態に 備えさせられる。 侵攻を受けたとき、 備えのある住民が勝敗を 分けることは多い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetaryInvasion_Dec</Label>
+    <String>惑星に降下し、 力ずくで奪うための装備と 戦術を開発した。 トリアンが今や異星の 侵略者だとは 想像しにくいが、 この銀河が 我々をこう変えたことを 受け入れなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization1_Dec</Label>
+    <String>質量の性質のおかげで、 何かを 鎮圧するいちばん簡単な 方法は、 その上に何かを 落とすことだと分かった。 うまくやるには少し練習が 要るが、 練習そのものが楽しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization2_Dec</Label>
+    <String>情報戦には肉体に 訴える魅力が欠けている。 だが、 EMPや標的を絞った ハッキング攻撃は、 我々の肉体を 危険にさらすことなく、 敵の連携を麻痺させ防衛の 効果を下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization3_Dec</Label>
+    <String>正直に言おう。 我々が今や異星の 侵略者なら、 善人のふりをする 理由はない。 確かに生物兵器を使った 結果は 背負わねばならない。 だが少なくとも、 生き残るのは我々の方だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianStallerMarines_Dec</Label>
+    <String>効果的な地上戦に 必要な戦術と訓練への 理解が深まり、 敵対的な重力井戸に 橋頭堡を築くことに 特化した新たな軍事部隊が 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitationalFocus1_Dec</Label>
+    <String>強力な重力場を敵の 地上防衛に向ければ、 洪水や 地殻変動さえ引き 起こせる。 波が敵の頭上に 襲いかかるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitationalFocus2_Dec</Label>
+    <String>惑星全体で突如として 大規模な火山活動を 起こさせるのは、 かなり極端な手段だ。 とはいえ、 敵対勢力は確実に 鎮圧できる。 ついでに溶かしもする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSoldiers_Dec</Label>
+    <String>部隊が命令に必ず 従うよう プログラムされていれば、 信頼性と連携の面で 大きな利点がある。 それに、 この部隊を失っても、 それほど心を痛めずに 済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAdvancedInvasionTactics_Dec</Label>
+    <String>新世代の侵攻用輸送艦と、 二枚貝のように 詰め込まれても 気にしない新世代の 兵士たちのおかげで、 これまでになく速く地上に 部隊を送り込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFortification_Dec</Label>
+    <String>自らの 防衛をおろそかにしてはならない。 最新世代の 防衛要塞があれば、 我々の惑星と 宇宙基地ははるかに 粘り強く戦える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus1_Dec</Label>
+    <String>最も重要な施設を海底に 移し、 民間人と部隊にも同様の 避難所を用意すれば、 ほとんどの軌道爆撃の 効果を劇的に抑えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus2_Dec</Label>
+    <String>防衛の専門家たちが地上の 指揮統制(C&amp;C)システムにいくつもの脆弱性を見つけ、 早急に 強化するよう強く 勧めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus3_Dec</Label>
+    <String>未知の生物攻撃に対して 従来の方法でワクチンを 作ることはできない。 適応型ワクチンは 休眠状態で 待機する人工生命体で、 新たな感染が現れた瞬間に 免疫系を素早く助ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalDefencePlatform_Dec</Label>
+    <String>専用の 軌道防衛 プラットフォームは 惑星系の防衛に新たな層を 加え、 宇宙基地が担う防衛の 責任の一部を 肩代わりする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetaryDefenseDome_Dec</Label>
+    <String>利用可能な資源と エネルギーを地上の [BR]構造物に使用して、 非常に多くの冗長層を [BR]備えた シールド・ドームを 建設できるように[BR]なる。 これにより、 軌道上のあらゆる爆撃に [BR]対して実質的に 無敵になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianUnbrokenSpirt_Name</Label>
+    <String>不屈の精神</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianUnbrokenSpirt_ShortDec</Label>
+    <String>艦船のHPを ブーストする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianUnbrokenSpirt_Dec</Label>
+    <String>我々の乗組員は奴隷制の 鞭を味わったが、 [BR]決して屈しなかった。 今や彼らとその艦船は [BR]最も過酷な攻撃にも 耐えうる力を備える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveDiscipline_Name</Label>
+    <String>防衛の規律</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveDiscipline_ShortDec</Label>
+    <String>防御機動中の艦船クルーの 能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveDiscipline_Dec</Label>
+    <String>パイロットたちは艦船と 精神をつなぐ術を 身につけた。 鍛えられた思考によって、 通常の手動操縦をはるかに 超える身軽さで艦船を 操れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveTrance_Name</Label>
+    <String>防衛トランス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveTrance_ShortDec</Label>
+    <String>艦船のダメージ耐性が 大幅に[BR]向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveTrance_Dec</Label>
+    <String>特に才能ある パイロットたちは、 防衛の規律を新たな段階へ 高めた。 トランス状態に入って 艦船と一体になり、 自分の体のように艦船を 操れるのだ。 その結果、 激しい砲火の 中でもひるむことなく 進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefenseSystemTech_Dec</Label>
+    <String>トリアンは柔らかい体で 知られ、 ただでさえ真空中で 活動する艦船の中では 守りにくい。 だが何か手を 打たなければ、 誰も艦船に 乗らなくなってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization1_Dec</Label>
+    <String>飛来する攻撃をそらしたり 拡散させたりするのは 非常に難しく、 十分に 理解するにはほど遠い。 最新の研究でも、 既存のシールドシステムを 少し安く 作れるようになっただけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスに 艦の周囲へもっと ガラクタをばらまかせるのは、 複雑な問題への 単純な答えだ。 それでも 意外なほど効果がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization3_Dec</Label>
+    <String>装甲板の大きさと配置を 調整して重なりなどの 無駄を最小限にした。 これで艦に同じ防御力を、 より軽い総重量で 与えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldSystems_Dec</Label>
+    <String>もはや艦が 粗末な偏向フィールドの 陰で縮こまる必要はない。 最新世代のシールドは 高価だが、 攻撃をそらしたり 拡散させたりするだけでなく、 完全に止められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization1_Dec</Label>
+    <String>シールドシステムの 改良について 現場から寄せられた提案の 中で、 いちばん多かったのは 「もっと 大きくしてくれ」だった。 なので、 そうした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization2_Dec</Label>
+    <String>シールドシステムを 安くする取り 組みについては、 たとえ全員にシールドが 行き渡ることになるとしても、 兵士たちの前で 話さないほうがいいだろう。 彼らはそうは 受け取らないからだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization3_Dec</Label>
+    <String>我々のシールドシステムに 使われた初期の フィールド放射器は、 驚くほどかさばり 扱いにくかった。 正直に言えば今もそうだ。 少しましになっただけである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierFieldGeneration_Dec</Label>
+    <String>最新世代のシールド、 いわゆる バリアフィールドは、 命中したエネルギーの 一部を吸収できる。 これによりシステムの エネルギー効率が劇的に 向上し、 最終的にははるかに 強力なシールドが 実現する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus1_Dec</Label>
+    <String>バリアフィールドシステムの初代エネルギー吸収装置には、 ときおり激しく爆発する コンデンサーが 使われていた。 クルーの受け止め方は実に 複雑だったため、 もう少し頑丈な型に 交換した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus2_Dec</Label>
+    <String>最初のシールド放射器が 出荷されて以来、 我々はこのシステムの 製造で少しずつ規模の 経済を実現してきた。 今後の設置コストはすべて 下がるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus3_Dec</Label>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianForceFieldTech_Dec</Label>
+    <String>最新世代のシールドは、 被弾の 瞬間からナノ秒以内に、 膨大な追加エネルギーを シールドの特定の区画へ 振り向けることができる。 重量に比べてはるかに 強いシールドが実現する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldMastery1_Dec</Label>
+    <String>安いシールドが性能の 低いシールドを 意味したことは 一度もない。 クルーがようやくそれを 理解するのに 数十年しかかからなかった。 ありがたいことだ。 我々のシールドは今や 驚くほど安いのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldMastery2_Dec</Label>
+    <String>エンジニアによれば、 シールドの エネルギー放射器をこれ 以上高密度にするのは 不可能だという。 彼らはこの手の 主張をよくしては後で 撤回するのだが、 今回はかなり 自信があるようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvulnerabilityTech_Dec</Label>
+    <String>「難攻不落」は 少々大げさかもしれない。 学者たちも、 理論上はこのシールドを 貫通できる 兵器がありうると 認めている。 だがそれはかなり恐ろしい 兵器になるだろうし、 その場合でも、 このシールドの 内側にいるほうがましだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldSupportSystems_Dec</Label>
+    <String>シールドジェネレーターの 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldAugmentation_Dec</Label>
+    <String>離れた場所にシールドを 生成するのに使ってきた 技術を、 バリアフィールドシステムでも使えるようになった。 艦隊の生存性がさらに 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldManipulation_Dec</Label>
+    <String>シールドの生成と維持に 必要なエネルギー場を 極めたことで、 いくつか興味深い新技術が 生まれた。 敵のシールドシステムを 妨害したり、 範囲内の友軍ユニットを 強力なシールドで 守ったりできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenses_Dec</Label>
+    <String>コンピューター制御の 小型レールガンを並べ、 飛来するミサイルを 追尾して破壊する。 ミサイル攻撃から艦船と 宇宙基地を 守ることにかけては 比類がないが、 他の種類の 兵器にはあまり役に 立たない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization1_Dec</Label>
+    <String>さまざまなミサイルの 性能限界を入念に分析し、 ポイントディフェンス・システムの射撃パターンを調整した。 これで少し効果が上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization2_Dec</Label>
+    <String>ポイントディフェンス・システムが使うセンサー機器はかなり特殊なもので、 当初は希少で高価だった。 ポイントディフェンスを 大量に 作るようになった今、 価格が下がり始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization3_Dec</Label>
+    <String>ポイントディフェンスが 撃ち出す弾は 大きくなくてよいのだが、 これ以上小さな レールガンを 作れないことが 制約になっていた。 よりコンパクトな ユニットを 作れるようになった今、 すべての ポイントディフェンス・システムで大幅な軽量化が見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasures_Dec</Label>
+    <String>飛来するミサイル攻撃を 妨害・攪乱する 電子対抗手段を 配備したことで、 艦船と宇宙基地の生存性が 大きく向上した。 少なくともミサイルに 対しては。 レーザーを攪乱するのは 今も難しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus1_Dec</Label>
+    <String>ミサイルの設計者と ECMの設計者の間では、 世代ごとに 抜きつ抜かれつの争いが 続いている。 だが最新の アルゴリズムで、 今回は我々が敵の一歩先を 行ったと考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus2_Dec</Label>
+    <String>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus3_Dec</Label>
+    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSentrySystems_Dec</Label>
+    <String>艦船の周囲を離れて 周回する ドローン・プラットフォームにポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層を 一枚増やせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSystemMastery1_Dec</Label>
+    <String>公平を期して言えば、 戦闘中にドローン同士が 実際に撃ち合ったことは 数えるほどしかない。 だがそれをもう少し 減らせば、 ポイントディフェンスの 費用対効果を少し 高められるはずだ。 少し面白みは減るが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSystemMastery2_Dec</Label>
+    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArreonMissileDefenseTech_Dec</Label>
+    <String>ポイントディフェンス 技術の極致。 レールガン、 ECM、 スマート・チャフを備えた 最新世代の マイクロドローンを 搭載する。 エアリオン・システムは 艦の周囲を濃密な破片の 雲で満たし、 敵のミサイルはまず 生き残れない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseSupportSystem_Dec</Label>
+    <String>小規模な ポイントディフェンスの 運用経験から、 長距離ミサイル追跡 システムが生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseAugmentation_Dec</Label>
+    <String>広域ミサイル・ディスラプターは既存の対抗手段の効果を高め、 艦隊に必要だった ミサイル防御の 層をもう一枚加える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseManipulation_Dec</Label>
+    <String>艦隊規模の ドローン・システムは、 艦隊全体に 強力なミサイル 防御をもたらす。 さらに、 一種の対抗手段への 対抗手段である ポイントディフェンス・ディスラプターも装備できるようになった。 これで我々の ミサイル攻撃の効果が 高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorSystems_Name</Label>
+    <String>甲殻システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorSystems_Dec</Label>
+    <String>超高密度素材の 大きな塊は、 洗練されてはいないが、 現代の宇宙兵器から身を 守る有効な手段であり 続けている。 もっとも、 洗練など 過大評価されているものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization1_Name</Label>
+    <String>強化甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization1_Dec</Label>
+    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で 回復力のある装甲パネルが 生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 沈みにくくなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization2_Name</Label>
+    <String>低コスト甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization2_Dec</Label>
+    <String>装甲製造の最大の課題の 一つは、 希少で重い資源や素材を 運ぶ兵站そのものだった。 サプライチェーンが 整った今、 かなりのコスト削減が 期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization3_Name</Label>
+    <String>甲殻の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization3_Dec</Label>
+    <String>装甲はその性質上、 どうしても 質量のかさむ 防御手段である。 とはいえ、 装甲板の 精度とはめ合わせを 改善する 余地はいくらかあり、 それで重量を少し 削れるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDurantiumCompositeTech_Dec</Label>
+    <String>ある種の素材は、 特定の配置で重ねると、 圧縮力を受けたときに 隣り合う素材の強度を 相乗的に高める。 我々はこの新しい複合材を デュランティウムと 呼んでいる。 艦船の生存性を飛躍的に 高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus1_Name</Label>
+    <String>甲殻積層</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus1_Dec</Label>
+    <String>戦闘で損傷した艦船を 入念に調べた結果、 装甲システムにこれまで 知られていなかった弱点が 見つかった。 要するに、 一部の艦が真っ二つに 割れていた理由が 分かったのだ。 すぐに対策を講じる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus2_Name</Label>
+    <String>甲殻製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus2_Dec</Label>
+    <String>クルーに聞かれたら、 装甲が安物なのではなく、 より効率的な製造方法を 見つけたのだと答えよう。 とはいえ、 確かにかなり安い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus3_Name</Label>
+    <String>甲殻の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus3_Dec</Label>
+    <String>デュランティウム複合材の 配置を実験した結果、 特定の層では装甲の効果を 損なわずに、 やや低密度の素材で 済ませられることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKanviumLaminateTech_Dec</Label>
+    <String>カンヴィウム装甲は 新しい積層方式を 採用しており、 被弾すると周囲の素材が 部分的に流動化し、 元に戻れる形で変形する。 衝撃ははるかに広い範囲に 分散され、 その後素材は元の形へ流れ 戻る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery1_Dec</Label>
+    <String>現代の装甲システムでは、 装甲の設計が艦の形を 決めるのと同じくらい、 艦の形が装甲の設計を 決める。 艦に適切な装甲を施すには 複雑なトレードオフが 絡むが、 それをうまくこなせば、 はるかに安く艦を守れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery2_Name</Label>
+    <String>高密度甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery2_Dec</Label>
+    <String>重量当たりで見れば、 我々の装甲システムは今や 可能な限り 効率的になった。 搭載質量全体の 99.3%が 攻撃エネルギーの 吸収または分散に 充てられている。 学者たちによれば、 これは本当に、 本当に 優秀な数字だそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroPointArmorTech_Name</Label>
+    <String>零点甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は、 その存在を 証明することすら難しい。 わかっているのは、 それがもたらす 効果だけだ。 量子真空の ゼロ点エネルギーを 利用して、 飛来するエネルギーを 跳ね返しているらしい。 ほぼありえないほど 頑丈だということだけは 証明できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorSupportSystems_Name</Label>
+    <String>甲殻支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorSupportSystems_Dec</Label>
+    <String>工場では、 さまざまな フォースフィールド技術を 応用した装甲板の生産が 始まっている。 このフィールドを 艦船モジュールに 組み込めば、 離れた位置から硬化効果を 与え、 艦隊のすべての艦船の 耐久力を 大きく高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorEnhancement_Name</Label>
+    <String>甲殻の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorEnhancement_Dec</Label>
+    <String>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の物質内での 硬化効果の向きを 変えられる。 その結果、 はるかに強く、 回復力のある素材が 生まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIntegrityFieldProjection_Dec</Label>
+    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい インテグリティ・フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommunicationsTech_Dec</Label>
+    <String>この銀河に 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTranslatorTech_Dec</Label>
+    <String>卑劣なドレンジンの言葉に 接した経験と、 他の異星人の言語の 分析から、 出会う新たな種族すべてと 意思疎通できる ユニバーサル翻訳機を 作り出すことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization1_Dec</Label>
+    <String>異星人と 交渉する際のさまざまな 話術や外交手法の シミュレーションを 始めた。 その結果、 相手の我々への態度を 改善する方法がいくつも 見つかった。 要するに、 ロールプレイのおかげで 口がうまくなったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization2_Dec</Label>
+    <String>我々の文化には、 外交官にも 伝えられないことを 伝える力がある。 他文明が我々の文化に 触れやすくすれば、 交渉の 席につく前から人々の 心をつかめる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization3_Dec</Label>
+    <String>我々の宇宙の見方は、 我々だけのものである 必要はない。 考えを外部の 者にはっきり伝えれば、 彼らも我々と 同じ見方をするようになるかもしれない。 そうなれば、 我々の イデオロギーがもたらす 効果はさらに高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarGovernance_Dec</Label>
+    <String>これほどの規模の文明を 統治するのは、 数百年前に我々自身の海を 探検した経験と似ている。 その歴史を急いで 学び直したほうがよさそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization1_Dec</Label>
+    <String>フェデラリスト党は 比較的弱い中央政府を 支持し、 その責任の多くを下位の 地方行政組織に委ねる。 地方による規制を 重んじるこの傾向は、 経済発展を促すようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization2_Dec</Label>
+    <String>ポピュリスト型の政府は、 経済力を犠牲にしてでも 人々を 満足させるよう 設計されている。 他者を喜ばせることへの 飽くなき関心の 副作用として、 ポピュリスト 政府はたいてい外交が 非常に得意だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization3_Dec</Label>
+    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticGovernance_Dec</Label>
+    <String>最も重要な機能は 中央政府に残しつつ、 社会のさまざまな集団に 限定的な自治権を 与えることで、 民衆の満足度が上がり、 それに伴うあらゆる恩恵が 得られると見込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus1_Dec</Label>
+    <String>インダストリアリスト 政府は、 市民を生産性だけに 基づいて報いることで、 産業能力を 最大化しようとする。 社会は上から下まで、 勤勉を奨励し、 楽しまないように 組織されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus2_Dec</Label>
+    <String>重商主義者は、 慎重な交渉、 容赦なく不公平な関税、 そしてあからさまな 諜報活動を駆使し、 貿易を通じて自らの文明の 繁栄を確保しようとする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus3_Dec</Label>
+    <String>2つの文明が出会うと、 技術的に劣る側が必ず 痛い目を見てきた。 テクノロジストは、 自分たちが決してその 劣った 文明にならないよう、 政府のあらゆる資源を 注ぎ込む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarDemocracyTech_Dec</Label>
+    <String>人々が自分で統治者を 選べる、 あるいは少なくとも 選んでいると 思える制度には、 支持率と生産性の面で 明らかな利点がある。 ただ、 これほど巨大な 文明にそれを適用するのは 難しいことがわかっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalMastery1_Dec</Label>
+    <String>他のあらゆる文明を 劣ったものと 見なすにせよ、 単に恐ろしいと 見なすにせよ、 主戦党の党員は、 それに 対処するためなら 文明全体を戦時体制に 置くこともいとわない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalMastery2_Dec</Label>
+    <String>平和主義の政府は、 攻撃と軍事化の言葉を 捨て、 文化と社会福祉の振興に 全力を注ぐ。 そのため銀河社会で 好かれ、 その言葉は遠くまで届く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianStarFederationTech_Dec</Label>
+    <String>宇宙における統治の 究極形。 理想的な市民生活を 形作るあらゆる自由、 責任、 そしておいしい調味料が、 理想的に調和している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomacyTech_Dec</Label>
+    <String>近隣の文明との 同盟がもたらす利益の 可能性は、 常に考慮すべきものだ。 それがかなわなくとも、 対話の費用は、 戦争の費用や奴隷化を 避ける費用のほんの一部で 済む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization2_Dec</Label>
+    <String>文化的な産物の交流を 増やし、 民間人が境界を 越えやすくすることで、 近隣文明への影響力を 高められると期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization3_Dec</Label>
+    <String>他の文明と 正式な情報共有協定を 結べば、 学者たちは、 現代の研究が 必要とすることの 多い膨大なデータをより 簡単に集められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarAlliances_Dec</Label>
+    <String>友好的な種族を 正式な同盟相手に 変えるのは、 きわめて繊細な過程だ。 交渉がうまくいく 道はひとつしかなく、 失敗する道は千もある。 異星人との握手の 作法だけでも危険に 満ちている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 敵にとって我々の民との 戦争はそれだけ 手ごわいものになる。 その代わり、 望まない戦争に 引きずり込まれる 危険もある。 友を持つのは 安上がりだが、 同盟国は実に 高くつくことがある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus2_Dec</Label>
+    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus3_Dec</Label>
+    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEminenceTech_Dec</Label>
+    <String>外交を真剣に受け止め、 公正な取引を 長く積み重ねてきた 文明は、 交渉の席で 常により大きな発言力を 持つ。 我々の民はいま、 その評判を築きつつあり、 それによって 強くなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMajestyTech_Dec</Label>
+    <String>銀河は我々の言葉をすべて 信じたがっている。 我々の 評判はそれほど輝かしく、 外交官たちは、 我々の文化に加わりたいと 懇願する惑星にしばしば 出会う。 ペンは剣に 勝っただけではない。 剣に恥をかかせたのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianUnitedPlanetsLobbyist_Dec</Label>
+    <String>惑星連合の表舞台の 裏では、 驚くほど多くの裏取引が 行われている。 だが、 物事とはそうして 作られるものだ。 敵より、 そして 同盟相手よりもうまく立ち 回れれば、 我々は優位に立てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianUnitedPlanetsClout_Dec</Label>
+    <String>同盟国は以前から、 我々との友好の利点を 確信している。 そして今、 我々の英知と指導力の 利点も理解した。 惑星連合のあらゆる 案件で、 彼らの揺るぎない支持を 当てにできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalInfluence_Name</Label>
+    <String>潤いの影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalInfluence_Dec</Label>
+    <String>我々の惑星と近隣の惑星で 強い文化的存在感を 持つことには、 長期的に 途方もない可能性がある。 新型の マスドライバーほどの 直感的な魅力はないが、 長い目で見れば、 トリアン・レジームの 未来を守るのにはるかに 効果的かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization1_Dec</Label>
+    <String>我々の文化が近隣の惑星に 浸透し始めた今、 人気スターたちに 定期的にそこを訪れて 休暇を過ごしてもらい、 我々の生き方を 伝える 大使になってもらえば、 この影響力を 確かなものにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization2_Dec</Label>
+    <String>芸術家や デザイナーはもともとお金のことを考えるのが得意ではない。 だが、 何人かを会計士と 一緒にしばらく部屋に 閉じ込めてみたところ、 仕事をもっと 効率よく進める 方法をいくつも 見つけ出してくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization3_Dec</Label>
+    <String>文化施設の維持には 相当な費用がかかる。 芸術家や監督たちに、 素材や小道具、 オチまで、 できるかぎり使い回すよう 促せば、 こうした事業の運営費を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOutreach_Dec</Label>
+    <String>我々の文化的な業績を 民間人や近隣の文明に 広めることに重点を置いた 施設を建てれば、 この宙域での 影響力はさらに 高まるだろう。 少なくとも、 芸術界からの賞は 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus1_Dec</Label>
+    <String>我々の文化作品を、 科学者や 学者をより好意的に 描くよう改めれば、 研究者の間で 好意的な観客を 得られるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus2_Dec</Label>
+    <String>リーダーに焦点を当てた 文化は、 リーダーがよい 仕事をしているときにはすばらしいものだ。 だがリーダーがよい 仕事をしていないときには、 辛辣な風刺や 手厳しい モノマネであふれかえる。 そこは 気をつけたほうがいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus3_Dec</Label>
+    <String>お金を持っている人々に、 それを 恥じさせるのはやめよう。 これ見よがしの消費や富を 称える文化を奨励すれば、 豊かな暮らしを送る人々に 対して大きな影響力を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianStellarEmigration_Dec</Label>
+    <String>トリアンは銀河中で 称賛されている。 それは我々の文明の成功の 表れだ。 移住の手続きを 簡単にすれば、 我々の影響力をさらに 広められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalAssimilation_Dec</Label>
+    <String>異文明の 文化はひどく遅れた 考え方をしているので、 新しく来た者たちを 速やかに同化させ、 その文化的な装いを 取り払うことには 大きな価値がある。 そうすれば、 我々の文化の浸透と 受容をさらに進められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalDomination_Dec</Label>
+    <String>銀河に我々以外の 文化など存在しない。 そうでないと言う者は 異端者だ。 あるいは単に 愚かなだけだ。 正気の者はみな、 まもなく我々の有名人や 思想家の前にひれ 伏すだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalAffinity_Dec</Label>
+    <String>他の世界も、 トリアンの英知と文化の 恩恵を受けるに値する。 実際、 彼らがまだそれに 気づいていないのは 少々心外だ。 思想家たちは、 次の惑星、 そしてその先を我々の光で 照らす計画を 練り始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTorianXenoCommerce_Dec</Label>
+    <String>星々にまたがる 経済というのは、 かなり複雑な怪物だ。 もちろん、 すべてを 理解する必要はない。 施設とゆるやかな規制を 用意して、 自由市場が最も 得意なことをできるようにすればいいだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization1_Dec</Label>
+    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization2_Dec</Label>
+    <String>経済政策を労働者や 民間人全般の支援に 向ければ、 文明を築くための、 はるかに幅広い支持の 基盤を確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization3_Dec</Label>
+    <String>貿易を奨励し 支援することは、 追加の収入をもたらすと 同時に、 近隣の文明との絆を 深めるすばらしい方法だ。 お金を稼いでいるときは 誰もが幸せなのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianXenoEconomics_Dec</Label>
+    <String>この経済では買い手と 売り手の距離があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 あらゆる複雑な問題に 対処するには、 新たな銀行・経済の 仕組みが 必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarBanking_Dec</Label>
+    <String>資本を瞬時に 移動できるようになった。 これによってさまざまな 巧妙な裁定取引の機会が 生まれたため、 それを抑え込むには 新たな規制と銀行理論が 必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus1_Dec</Label>
+    <String>対外貿易を 優先する経済は、 広く銀河社会の富を 利用するのに向いている。 あるいは、 単に銀河社会そのものを 利用するのにも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus2_Dec</Label>
+    <String>条約の 文面づくりにはある種の 技術がある。 対等な者どうしの 合意であっても、 一方がもう一方より「より 対等」になれるのだ。 我々がその 「より対等」な 側になろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus3_Dec</Label>
+    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFinancialSectorsTech_Dec</Label>
+    <String>金融専用のセクターは、 文明全体での資本の流れを 促し、 必要な場所でより 多くのものが 建てられるようにするはずだ。 言い換えれば財産の 創出であり、 それはさまざまな目的に 活用できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticStockMarket_Dec</Label>
+    <String>この銀河で証券取引所を 設立するのは 驚くほど難しかった。 通信技術と規制能力の 最新の進歩によって、 ようやく 実現できるようになったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarTrade_Dec</Label>
+    <String>近隣の文明と物資を 交換すれば、 理論上は双方が 豊かになる。 それだけでも 追求する価値がある。 それに、 うまく立ち回れば、 相手よりもずっと 多く儲けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeOptimization1_Dec</Label>
+    <String>貿易ルートの送り手側と 受け手側の両方を 最適化したことで、 関係者全員にささやかながら利益をもたらすことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeOptimization2_Dec</Label>
+    <String>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと 考えている。 多少の努力で 資源をやりくりし、 もう1本開設できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticTrade_Dec</Label>
+    <String>固定の貿易ハブを設け、 その周りに発展する市場を 奨励すれば、 銀河社会全体の富が我々の 手を通って 流れるようになる。 ほんの少しだけ、 べたつく我々の手を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeFocus1_Dec</Label>
+    <String>宇宙基地に 関税ステーションを 設けたことで、 貿易ルートの 利益から我々が 得る取り分を増やせた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeFocus2_Dec</Label>
+    <String>貿易ルートが増えれば、 貿易収入も増える。 関税も 「贅沢品」もいらない。 ときには基本に忠実なのが 一番だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticFacilitation_Dec</Label>
+    <String>貿易港を通過する物資の 量は膨大で、 その流れを円滑に 管理するには新たな施設が 必要になる。 それも安全に、 だ。 大きな積み荷で 港湾作業員がぺしゃんこになる事故が、 これまでにいくつも 起きている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeMasters_Dec</Label>
+    <String>我々の文明は富と貿易の 代名詞であり、 知的生命なら誰もが、 我々の市場こそ商品を 披露できる唯一の場所だと 知っている。 そしてもちろん、 そうした独占の 持ち主には、 ある種の特典が 転がり込んでくる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHealingWatersTech_Name</Label>
+    <String>癒やしの水</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHealingWatersTech_ShortDec</Label>
+    <String>癒やしの水の施設を 建造できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHealingWatersTech_Dec</Label>
+    <String>空気を呼吸する惑星でも 暮らせるようになったが、 我々は今も祖先の癒やしの 水を永遠に 恋い焦がれている。 今やその水を 新たな惑星へもたらし、 民が浸かって英気を 養えるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarTourism_Dec</Label>
+    <String>娯楽で自分たちの市民の 気をそらせるだけでなく、 銀河の 近隣文明から友好的な 訪問者を 呼び込むこともできる。 関係の改善に 役立つだけでなく、 追加の 収入にもつながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWellnessFallsTech_Name</Label>
+    <String>ウェルネスの滝</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWellnessFallsTech_ShortDec</Label>
+    <String>ウェルネス・フォールズの 施設を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWellnessFallsTech_Dec</Label>
+    <String>ウェルネス・フォールズは 民の士気を回復させ活力を 与えるだけでなく、 日常生活に戻ったときの 生産性も高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus1_Dec</Label>
+    <String>流れる水の音さえあれば、 通常必要とされる高価な インフラがなくても、 人々をより自信に満ちた 幸せな気分にできることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus2_Dec</Label>
+    <String>民の気をそらしておく取り 組みが実を結んだことが 分かった。 今や彼らが望むものを 何でも建てれば、 彼らはそれを楽しくて 素晴らしいものだと 思ってくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus3_Dec</Label>
+    <String>我々の民は 満足しやすくなっただけでなく、 自分たちの気晴らしに 必要な作業の大半を、 無償で 自ら行うようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCleansingTideTech_Name</Label>
+    <String>浄化の潮</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCleansingTideTech_ShortDec</Label>
+    <String>浄化の潮の施設を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCleansingTideTech_Dec</Label>
+    <String>母星の水を、 どんな惑星でも 再現する方法を習得した。 この技術により、 市民は 母星からどれほど 離れていても、 トリアの浄化の潮で心身を 回復できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGalacticCruseLines_Dec</Label>
+    <String>日々の文明建設に 関わっていない 者にとって、 宇宙は 恐ろしく退屈な場所だ。 しかも、 まだ少々危険でもある。 だが少し手を加えて 見栄えを良くすれば、 観光客を送り込んで利益を 得られるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWondersoftheGalaxy_Dec</Label>
+    <String>銀河社会は、 トリアンがどれほど 素晴らしいかに 気づき始めている。 気づいていないなら、 それを 教えるターゲット 広告をまもなく流す 予定だ。 観光収入の 増加はうれしい ボーナスになると 見込まれている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPilgrimageTech_Dec</Label>
+    <String>この銀河で、 トリアンの宙域を 訪れたいと思わない存在は 一つもいない。 多くの者にとって、 それは宗教上の 義務でもある。 我々の故郷は、 知的生命がかつて知った 中で最も 重要な目的地となった。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization_Name</Label>
+    <String>産業の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization_ShortDec</Label>
+    <String>コロニーの建物を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialSpecialization_Dec</Label>
+    <String>惑星外での 産業がもたらす 課題にようやく向き 合えるようになるまで、 悲惨な事故がほんの数件で 済んだ。 向き合えるようになったいま、 我々の産業能力を改良し、 専門化していく 方法がいくつも 見えてきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization_Name</Label>
+    <String>建設の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization_ShortDec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianConstructionOptimization_Dec</Label>
+    <String>一見小さな改良でも、 大規模なプロジェクトに 適用すれば大きな効果を 生む。 そして我々はいま、 まさに非常に 大規模なプロジェクトに 取り組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus_Name</Label>
+    <String>製造にフォーカス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus_ShortDec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianManufacturingFocus_Dec</Label>
+    <String>どうあがいても、 「製造技術の 漸進的な改良」では大した 見出しにならない。 そこから見込める恩恵を 考えると、 残念なことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialMastery_Name</Label>
+    <String>産業の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialMastery_ShortDec</Label>
+    <String>製造施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIndustrialMastery_Dec</Label>
+    <String>思い描けるものなら、 我々は何でも作れる。 実際、 多くの経済学者はいまや、 我々の産業能力を 制限しているのは 我々自身の想像力だと 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization_Name</Label>
+    <String>教育の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization_ShortDec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianResearchOptimization_Dec</Label>
+    <String>教育行政官たちが、 教育制度の 改善にあたってどこに力を 注ぐべきか、 指示を求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus_Name</Label>
+    <String>教育の重点</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus_ShortDec</Label>
+    <String>研究施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTechnologicalFocus_Dec</Label>
+    <String>トリアンの学者は 賢明だが、 ときに研究が 迷走する癖がある。 彼らの取り組みを特定の 方向へ向け直すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization_Name</Label>
+    <String>惑星の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPlanetarySpecialization_Dec</Label>
+    <String>星々へ到達して以来、 我々の水耕栽培事業は 大きく進歩した。 そろそろ改善したい特定の 分野を検討し始められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization_Name</Label>
+    <String>農業の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalOptimization_Dec</Label>
+    <String>水産養殖の工程を 最適化すれば、 我々の文明を非常に 長い間助ける数多くの 恩恵がもたらされる。 実のところ、 トリアンが食料を 必要としなくなるまでは。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus_Name</Label>
+    <String>農業への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianFarmingFocus_Dec</Label>
+    <String>新しい養殖工程は、 しばしばトリアンの 伝統主義者を怒らせる。 だが陸に上がったときも、 宇宙に 出たときもそうだった。 それが我々に 何をもたらしたか 見てほしい。 我々は前進し、 水耕農場をさらに 効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery_Name</Label>
+    <String>農業の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery_ShortDec</Label>
+    <String>農場を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAgriculturalMastery_Dec</Label>
+    <String>我々の水耕施設は 今やほぼ無尽蔵の 恵みをもたらしており、 スーパーケルプがほとんどの収穫を自ら行っている。 それでも 養殖技術者たちは、 まだできることがあると 言い張っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianColonizationFocus_Name</Label>
+    <String>コロニー化への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianColonizationFocus_Dec</Label>
+    <String>過酷な惑星での生活を 極めれば、 そこに志願した気の 毒な愚か者たちの 暮らしは、 ずっと 耐えやすいものになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBiospherePerfection_Name</Label>
+    <String>生物圏の完成</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBiospherePerfection_Dec</Label>
+    <String>我々の入植者が 理由もなく死ぬことは、 もうない。 最も過酷な惑星でさえ、 いまや我々にとっては 完全に生存可能だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization_Name</Label>
+    <String>星間の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization_ShortDec</Label>
+    <String>艦船のシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInterstellarSpecialization_Dec</Label>
+    <String>艦船を暗闇の中へ 送り出し、 そのほとんどを 帰還させる経験を 多少なりとも積んだいま、 装備と航法技術を 改良する方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization_Name</Label>
+    <String>イオンの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianIonOptimization_Dec</Label>
+    <String>新しい イオンドライブ・システムが広く使われるのを見てきたいま、 その効率を 高める方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus_Name</Label>
+    <String>ワープフィールド重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarpFieldFocus_Dec</Label>
+    <String>ワープフィールド技術は 信じられないほど複雑で、 学者の脳を少し 溶かしてしまったことも 一度や二度ではない。 だが扱った経験を 積んだ今、 設計を 改善する方法をいくつも 見いだした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpMastery_Name</Label>
+    <String>ハイパーワープの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpMastery_ShortDec</Label>
+    <String>ドライブを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHyperwarpMastery_Dec</Label>
+    <String>我々の艦船はすでに 銀河最速であり、 エンジニアはどこへ 行っても英雄として 称えられる。 幸いなことに、 彼らはあまり外出を 好まず、 大切なエンジンにさらなる 改良を加える方法を探し 続けるほうを選ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization_Name</Label>
+    <String>センサーの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorOptimization_Dec</Label>
+    <String>センサー・システムの 最適化に力を集中すれば、 さまざまな改良や 効率化につながる 可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus_Name</Label>
+    <String>エネルギー場重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEnergyFieldFocus_Dec</Label>
+    <String>装備を現場に 送り出したときにはよくあることだが、 実際にセンサーを 使う技術者たちが、 その効率と効果を 高めるさまざまな 方法をすぐに考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorMastery_Name</Label>
+    <String>センサーの極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorMastery_ShortDec</Label>
+    <String>センサーを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSensorMastery_Dec</Label>
+    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus_Name</Label>
+    <String>プリカーサー遺物重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus_ShortDec</Label>
+    <String>プリカーサーの遺物の 恩恵を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPrecursorRelicFocus_Dec</Label>
+    <String>プリカーサーの 遺物をいくつか確保し、 それが我々の研究と文化に 与える影響を 観察してきた。 今後はプリカーサー研究を 調整し、 文明の特定の分野に 恩恵をもたらすよう 試みることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization_Name</Label>
+    <String>水棲支援の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization_ShortDec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportOptimization_Dec</Label>
+    <String>海軍の誰もが、 我々が生命維持システムの 最適化に 取り組んでいることに 大喜びしている。 どうやら彼らの水が少し 臭い始めているらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus_Name</Label>
+    <String>水棲支援システム重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus_ShortDec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianSupportFieldFocus_Dec</Label>
+    <String>フィールド方式の 生命維持システムの 実験には大きな利点の 可能性があるが、 このシステムの水を模した 効果をクルーが気に 入るかどうかはまだ 分からない。 とはいえ、 請求書を払うのは 彼らではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery_Name</Label>
+    <String>水棲支援の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery_ShortDec</Label>
+    <String>生命維持装置を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLifeSupportMastery_Dec</Label>
+    <String>トリアンの 生命維持システムは銀河に 並ぶものがなく、 わずかな費用でクルーを 潤いのある幸せな状態に 保っている。 このシステムから絞り 出せる効率は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization_Name</Label>
+    <String>軌道の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization_ShortDec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalSpecialization_Dec</Label>
+    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization_Name</Label>
+    <String>無重力の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianZeroGravityOptimization_Dec</Label>
+    <String>真の無重力建造手法を 最近取り入れたことで、 我々は大きな一歩を 踏み出した。 そしていま、 何度かの試運転と、 ほんのちょっとした事故を 一つ経て、 エンジニアはさらなる 改良点を見いだした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus_Name</Label>
+    <String>軌道建造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianOrbitalConstructionFocus_Dec</Label>
+    <String>我々は日を追うごとに 大規模建造の腕を 上げており、 エンジニアの 製図台にはより効率的な 設計手法がいくつも現れ 始めている。 昔からそこにある下品な 落書きとともに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullMastery_Name</Label>
+    <String>船体の極意</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullMastery_ShortDec</Label>
+    <String>船体を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHullMastery_Dec</Label>
+    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierFocus_Name</Label>
+    <String>空母への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierFocus_ShortDec</Label>
+    <String>空母を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCarrierFocus_Dec</Label>
+    <String>何事も 何度かやってみれば、 自分がいかに 下手かがよくわかる。 何度か笑える失敗を経て、 空母の運用を 改良する方法がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization_Name</Label>
+    <String>兵站の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization_ShortDec</Label>
+    <String>兵站を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianLogisticalOptimization_Dec</Label>
+    <String>新世代の 宇宙会計士たちが、 まさにいま訓練を 受けている。 彼らは、 普通の人なら退屈すぎて 気づきもしない兵站の 効率を改善できるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecialization_Name</Label>
+    <String>兵器の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecialization_ShortDec</Label>
+    <String>兵器システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWeaponsSpecialization_Dec</Label>
+    <String>兵器技術の特定の分野に 努力を集中すれば、 より効率的な兵器 システムをいくつも 生み出せると学者たちは 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization_Name</Label>
+    <String>ビーム兵器の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization_ShortDec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponOptimization_Dec</Label>
+    <String>兵器の学者たちは、 発明を最大限に 生かすため、 他の多くの分野の進歩にも 遅れずについていかなければならない。 今は材料科学の最近の 進歩が、 より効率的な新世代の 兵器への扉を 開きつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus_Name</Label>
+    <String>高エネルギー重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus_ShortDec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianHighEnergyFocus_Dec</Label>
+    <String>現場から送られてきた データを慎重に分析した 結果、 次世代の ビーム・システムで 対処できる 非効率がいくつも 明らかになった。 あの変なにおいも、 ようやく 消せるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponMastery_Name</Label>
+    <String>ビーム兵器の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponMastery_ShortDec</Label>
+    <String>ビーム兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBeamWeaponMastery_Dec</Label>
+    <String>我々のビーム兵器は 今やとてつもなく強力で、 トリアンの軍艦を敵に 回す愚か者にとっては 恐怖の的だ。 それでも 兵器科学者たちは、 さらに改良する方法を 見つけ出している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization_Name</Label>
+    <String>ミサイルの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization_ShortDec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMissileOptimization_Dec</Label>
+    <String>標的ドローン数千機と、 不運な小惑星一つを 吹き飛ばした末に、 兵器エンジニアは ミサイル・プラットフォームに施せる改良点をいくつも考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus_Name</Label>
+    <String>弾頭への集中</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus_ShortDec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianWarheadFocus_Dec</Label>
+    <String>我々はこれまで、 ミサイルシステムの 弾頭部品の 研究にはさほど時間を 割いてこなかった。 だが、 この問題に目を向けた今、 少しの努力でいくつもの 効率化が 実現できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPayloadMastery_Name</Label>
+    <String>ペイロード熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPayloadMastery_ShortDec</Label>
+    <String>ミサイル兵器を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPayloadMastery_Dec</Label>
+    <String>この宇宙の 物理的な限界により、 この世代の弾頭からこれ 以上の破壊力を 引き出すことはできない。 だが、 より安く、 より軽くすることは 間違いなくできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization_Name</Label>
+    <String>キネティック最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization_ShortDec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticOptimization_Dec</Label>
+    <String>キネティック兵器の エネルギー伝達 システムにささやかな 改良を加えれば、 各ユニットのコスト、 質量、 射程を改善できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus_Name</Label>
+    <String>キネティック加速重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus_ShortDec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticAccelerationFocus_Dec</Label>
+    <String>超伝導技術の近年の 進歩により、 キネティック兵器の 要であるエネルギー伝達 システムが 改良されるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticMastery_Name</Label>
+    <String>キネティック熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticMastery_ShortDec</Label>
+    <String>キネティック兵器を 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianKineticMastery_Dec</Label>
+    <String>物体をほかの物体に向けて 全力で投げつけることを 何世代も続けた結果、 我々の 科学者はすっかりその道の 達人になった。 この分野で 絞り出せる効率化は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization_Name</Label>
+    <String>軍事専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization_ShortDec</Label>
+    <String>軍の効率を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianMilitarySpecialization_Dec</Label>
+    <String>監督業務は常備軍の 維持においてもっとも 地味な部分だ。 それがもたらす恩恵を 考えると、 残念なことである。 軍の管理体制を 改善すれば、 戦術面で確かな利益が 得られるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization_Name</Label>
+    <String>侵攻最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization_ShortDec</Label>
+    <String>高度な侵攻戦術を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianInvasionOptimization_Dec</Label>
+    <String>朗報だ! 敵の地上部隊を 鎮圧するための、 新しい技術をいくつか 開発した。 道徳的には 問題があるかもしれないが、 効果は確かだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitationalFocus_Name</Label>
+    <String>重力重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitationalFocus_ShortDec</Label>
+    <String>高度な侵攻戦術を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianGravitationalFocus_Dec</Label>
+    <String>重力場を操る能力は、 地上部隊にいくつもの 独特な戦術の 可能性をもたらす。 かなり頭の固い連中に 強力な兵器を 持たせることになるので、 目を離さないよう肝に 銘じておくべきだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus_Name</Label>
+    <String>防御重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus_ShortDec</Label>
+    <String>高度な侵攻防御を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveFocus_Dec</Label>
+    <String>我が軍の理論家たちは、 銀河で使われている最新の 侵攻戦術の報告を分析し、 それに対抗する洗練された 方法をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization_Name</Label>
+    <String>防御専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization_ShortDec</Label>
+    <String>防御システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDefensiveSpecialization_Dec</Label>
+    <String>戦闘で失った数隻の艦の 残骸を調べた結果、 我々のエンジニアは 防御技術に 加えられる 改良案をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization_Name</Label>
+    <String>シールド最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization_ShortDec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldOptimization_Dec</Label>
+    <String>実戦での シールドシステムの 性能について 有用なデータが大量に 集まり、 すぐに 着手できる 改良案がいくつか 考案された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus_Name</Label>
+    <String>障壁システム重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus_ShortDec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianBarrierSystemFocus_Dec</Label>
+    <String>バリアフィールド・システムの初期実装を設計面から入念に見直したところ、 さらなる改良の 道筋がいくつも 見つかった。 設計の見直しが 退屈だなどと、 誰が言ったのか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldMastery_Name</Label>
+    <String>シールド熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldMastery_ShortDec</Label>
+    <String>シールドシステムを 改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianShieldMastery_Dec</Label>
+    <String>我々のシールド技術は 完成の域に近づいており、 エンジニアは シールドシステムの能力を 理論上の限界まで押し 上げている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization_Name</Label>
+    <String>ポイントディフェンスの 最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization_ShortDec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンス・システムを最適化すれば、 さまざまな面で性能が 向上するはずだ。 たとえば、 爆発する艦が 減るかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus_Name</Label>
+    <String>対抗手段重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus_ShortDec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCounterMeasureFocus_Dec</Label>
+    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSystemMastery_Name</Label>
+    <String>ドローンシステムの熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSystemMastery_ShortDec</Label>
+    <String>ポイントディフェンス・システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization_Name</Label>
+    <String>装甲最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization_ShortDec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorOptimization_Dec</Label>
+    <String>試験場で 数え切れないほどの 装甲板を吹き飛ばした 結果、 装甲システムに 加えられる 改良案がいくつか 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus_Name</Label>
+    <String>装甲重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus_ShortDec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorFocus_Dec</Label>
+    <String>我々の装甲システムは 格段に複雑になったが、 着弾時のふるまいを 再現するモデルの 研究がようやく 追いついてきた。 この研究は、 より効果的で 効率的な 設計につながるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery_Name</Label>
+    <String>装甲熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery_ShortDec</Label>
+    <String>装甲システムを改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianArmorMastery_Dec</Label>
+    <String>我々の 硬化技術はほぼ完成に 達し、 銀河は我が艦の分厚さに 震え上がっている。 だが、 完璧であってもまだ改良の 余地はあるようだ。 もう少し努力すれば、 より安価で 効率的な装甲システムが 得られるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization_Name</Label>
+    <String>外交専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization_ShortDec</Label>
+    <String>外交効果を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticSpecialization_Dec</Label>
+    <String>我々が使う言葉は、 我々の考え方にある程度の 影響を与える。 近隣の文明が使う語彙を 研究すれば、 彼らの考え方について 貴重な洞察が 得られるかもしれない。 そして、 彼らを 操る方法さえ 見つかるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization_Name</Label>
+    <String>政治専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalSpecialization_Dec</Label>
+    <String>宇宙を航行する文明の 政府を組織するには、 大まかにいくつかの 方法があり、 どれにもはっきりとした 長所と短所がある。 安心してほしい。 ここに正解はない。 何を選んでも、 誰もが間違った 選択だったと言うだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus_Name</Label>
+    <String>政治重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalFocus_Dec</Label>
+    <String>我々が国事を運営し、 そしてしばしば誤った 運営をするうちに、 これまで実現性がないと 考えていた 政治理論のいくつかが、 銀河規模で実践すれば 実はきわめて 実用的かもしれないことが 明らかになってきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalMastery_Name</Label>
+    <String>政治熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalMastery_ShortDec</Label>
+    <String>政党をアンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianPoliticalMastery_Dec</Label>
+    <String>銀河文明全体の 方向性をまとめ 上げるのは、 とてつもなく難しい。 だが、 欺瞞と脳内注入技術の 進歩のおかげで、 この一大興行全体を 戦時体制に移すことも、 望むならその 正反対にすることも、 今では可能になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization_Name</Label>
+    <String>外交最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization_ShortDec</Label>
+    <String>高度な条約を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianDiplomaticOptimization_Dec</Label>
+    <String>文明の現状によって、 ある種の条約からはほかの 条約よりも大きな利益が 得られる。 我々はただちに、 外交姿勢をそちらの方向へ 傾けはじめるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus_Name</Label>
+    <String>同盟重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus_ShortDec</Label>
+    <String>高度な同盟を アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianAllianceFocus_Dec</Label>
+    <String>同盟にはさまざまな 種類があり、 我々にとってより 有利なものもある。 そうした交渉に入る前に、 我が文明の優先事項と、 新しい同盟相手が実際に 何の役に立つのかを 検討すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization_Name</Label>
+    <String>文化最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization_ShortDec</Label>
+    <String>文化施設を改良する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalOptimization_Dec</Label>
+    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus_Name</Label>
+    <String>文化のフォーカス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus_ShortDec</Label>
+    <String>特定の惑星の影響力を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCulturalFocus_Dec</Label>
+    <String>幅広い層に 受け入れられる芸術作品や 文化的な 品はほとんどなく、 ある程度は対象を 絞ることが 必要になることが多い。 文化的な産物の作風と 内容を微調整すれば、 我々にとって特に 価値のある層に 訴えかけられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization_Name</Label>
+    <String>商業専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization_ShortDec</Label>
+    <String>経済的な利益を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianCommerceSpecialization_Dec</Label>
+    <String>大規模な市場を 管理・規制する経験をある 程度積んだ今、 我々は望む経済的な改善を 狙って 実現できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus_Name</Label>
+    <String>経済重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus_ShortDec</Label>
+    <String>収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianEconomicFocus_Dec</Label>
+    <String>銀河規模の経済の 癖をよりよく理解した今、 特定の産業や地域で 非効率の 原因となっているらしい 規制や政策を 削りはじめることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeOptimization_Name</Label>
+    <String>取引最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeOptimization_ShortDec</Label>
+    <String>貿易収入を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeOptimization_Dec</Label>
+    <String>取引は科学であると同時に 芸術でもある。 だが、 トレーダーたちにほんの 少しだけ科学を多めに 使わせれば、 特定の取引相手との取引で 利益を 最大化できるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeFocus_Name</Label>
+    <String>貿易重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeFocus_ShortDec</Label>
+    <String>高度な貿易ルートを アンロックする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianTradeFocus_Dec</Label>
+    <String>公正な取引相手、 そして市場の 作り手としての評判を 得た今、 特定の経済部門を 後押しするように 取引活動の対象を 絞ることができるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus_Name</Label>
+    <String>支持率重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus_ShortDec</Label>
+    <String>特定の惑星の支持率を 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_TorianApprovalFocus_Dec</Label>
+    <String>我々の 文化エンジニアによれば、 文化的な素材をよく 計画して操作すれば、 我々の民がすでに 持っているものにもっと 満足するようになるという。 見逃すにはあまりに 惜しい好機に思える。</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Breakthrough_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>独立した研究者たちが 画期的な発見を成し遂げ、 独力で{TECHNAME:2}のテクノロジーを 発見したようです。 あいにく、 彼らはそれを 我々だけでなく 銀河のほかの者たちにも 公開しているようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これほど気前よく分け 与えるとは、 気高い者たちだ。 この発見を活かして、 銀河をより良い 場所にしなければならない。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この思わぬ収穫を、 できるだけ早く 活用できないか 検討しよう。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Breakthrough_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テクノロジーをただで 手放すほど愚かなら、 ありがたく 利用させてもらおう。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

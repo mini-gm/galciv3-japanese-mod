@@ -1,0 +1,1119 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ColonizeEventText.xml -->
+ 
+  <StringTable>
+    <Label>PodsEvent_Name</Label>
+    <String>ポッド</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Dec</Label>
+    <String>スカウトの報告によると、 この惑星のかなりの 部分に、 知性を持つさや状の生物が 棲んでいます。 このさやは他の知的生命と 結合します。 結合した者は絶えず 激しい肉体的苦痛を 味わいますが、 知能が高まります。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Benevolent_Bonus_Name</Label>
+    <String>そんなものは 市民から遠ざけよう。 [BR]誰も苦痛の中で 生きるべきではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Neutral_Bonus_Name</Label>
+    <String>さやの利用を民に勧めよ。 ただし誰にも 強制はするな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Merciless_Bonus_Name</Label>
+    <String>素晴らしい! 入植者は全員、 このさやに 「紹介」させろ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>PodsEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SentientPlanetEvent_Name</Label>
+    <String>知覚を持つ惑星</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Dec</Label>
+    <String>科学者たちが、 この惑星には 何か奇妙なところがあると 報告してきました。 「話しかけてくるんです。 おかしいでしょう。 惑星はそんなことをしないはずです」とのことです。 惑星はこちらの日々の 営みには 関心がないようですが、 さらに意思疎通を 図ることはできるかもしれません。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Benevolent_Bonus_Name</Label>
+    <String>(惑星との対話を始める。 分かったのは、 この惑星がひどく退屈で、 話は土のことばかり、 しかも語り終えるまで 延々とかかるということだった。 それでも研究者たちは 土について多くを学んだ)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Neutral_Bonus_Name</Label>
+    <String>誰にも 迷惑をかけない限り、 惑星の好きにさせておけ。 いや、 これを 観光名所にする 方法がないか 探ってみよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +25% 観光収入</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Merciless_Bonus_Name</Label>
+    <String>何十億年も 存在してきたのなら、 多くのことを 知っているはずだ。 貴重な惑星の秘密を 明かさなければ 深層コア採掘を行うと、 惑星を脅迫しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SentientPlanetEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +20% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EarthquakesEvent_Name</Label>
+    <String>地震</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Dec</Label>
+    <String>この1年で、 惑星の地殻活動が大幅に 活発化し、 地震や火山の噴火が頻繁に 起きています。 良い面としては、 貴重な鉱物が大量に 地表近くまで押し 上げられ、 ずっと 採掘しやすくなっています。 悪い面としては、 多くの人々が溶岩で命を 落としています。 エンジニアたちは地殻を 安定させて地震を 止められると 考えていますが、 実施するかどうかはまだ 決まっていません。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Benevolent_Bonus_Name</Label>
+    <String>民の安全を 脅かすようなことはできない。 地殻を安定させ、 この地を元の状態に戻せ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 修理費として -100 クレジット</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Neutral_Bonus_Name</Label>
+    <String>何も安定させるな。 人々を最も頑丈な建物へ 移し始めろ。 それが済んだら、 採掘作業を増強していけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -10% 人口増加、 +10% 経済、 +10% 生産力</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Merciless_Bonus_Name</Label>
+    <String>なぜわざわざ聞く? 建物は建て直せる。 人は増やせる。 このコロニーは 今から採掘キャンプだ。 皆どうにかやっていけばいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EarthquakesEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 -10% 人口増加、 +10% 経済、 +10% 生産力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwampedEvent_Name</Label>
+    <String>浸水</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Dec</Label>
+    <String>この惑星に 降り立ってすぐ、 かつて誰かが 住んでいたことが 分かりました。 北方の氷の下で、 探検隊が古代の宇宙船を 発見したのです。 氷から船を 掘り出せるとのことですが、 その際に溶けた水で惑星の 耕作地の多くが水没し、 気候の変化で固有の 在来種の大半が 死滅するでしょう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Benevolent_Bonus_Name</Label>
+    <String>船は埋もれたままにして、 使えるタイルを 1つ増やせ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 惑星タイルを1つ獲得。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Neutral_Bonus_Name</Label>
+    <String>内陸の土地を在来種の 保護区として確保しろ。 船は埋もれたままにするが、 その技術は研究しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Merciless_Bonus_Name</Label>
+    <String>宇宙には 生命があり余っているが、 ただで手に 入る船はめったにない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwampedEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 -10% 人口上限、 無料のプリカーサー艦、 惑星の大部分が水没する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RuinsEvent_Name</Label>
+    <String>遺跡</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Dec</Label>
+    <String>この惑星に住む未開の 種族は、 かつてははるかに 高度な技術を 持っていましたが、 数百年前に何らかの 核戦争で自らの文明を 誤って 滅ぼしてしまいました。 惑星のあちこちに廃墟と 化した都市が 点在しており、 容易に 再利用できる貴重な資源が 眠っていそうです。 しかし先住民はこの廃墟を 神聖なものと 見なしており、 近づかないよう強く 求めています。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Benevolent_Bonus_Name</Label>
+    <String>他人の墓地を 踏み荒らすつもりはない。 この人々の死者には 当然敬意を払う。 都市を開発禁止区域に 指定し、 1つか2つは 野外博物館として残して、 彼らの 過ちから 学べるようにしろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Neutral_Bonus_Name</Label>
+    <String>地元の人々と協力して最も 神聖な場所の境界を定め、 それ以外は発掘して 再利用する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Merciless_Bonus_Name</Label>
+    <String>それは実に残念だ。 何もかもリサイクル機に 放り込むときには、 ちゃんと心を痛めると 約束しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RuinsEvent_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmartPlants_Name</Label>
+    <String>スマート・プラント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Dec</Label>
+    <String>この惑星の植物の多くが フェロモンで互いに意思を 伝え合っており、 知性を 持っている 可能性があるという有力な 証拠があります。 困ったことに、 最も知能の高い植物は最も 肥沃な土地を好むようで、 そこは我々が 農地にする予定だった 場所です。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Benevolent_Bonus_Name</Label>
+    <String>知性の兆しが 少しでもあるなら、 自分たちのためにそれを 切り刻むことはしない。 植物を避けて開発し、 彼らとの意思疎通を 試み始めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 食料生産、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Neutral_Bonus_Name</Label>
+    <String>入植者の必要が最優先だ。 植物が彼らの面倒を 見てくれるわけではない。 それでも 被害はできるだけ抑え、 植物が我々に邪魔されずに 生きられる保護区を 設けろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Merciless_Bonus_Name</Label>
+    <String>植物に良い土なら、 我々にも良い土だ。 根こそぎ引き抜け。 必要なら焼き払え。 それを 止められるほど賢いか 見てやろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SmartPlants_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +20% 食料生産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Worms_Name</Label>
+    <String>ワーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Dec</Label>
+    <String>この惑星の我々の コロニーがある場所は、 建物ほどもある巨大な ワームの一種にとって、 格好の狩り場のようです。 ここは惑星で群を抜いて 肥沃な土地なので、 できれば 移転したくはありません。 しかし一方で、 相手は 建物ほどもある巨大な ワームです。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Benevolent_Bonus_Name</Label>
+    <String>ワームのほうが 先にここにいた。 コロニーをもう少し 住みやすい場所へ移そう。 厚い岩盤の 上がよさそうだ。 その間にワームを 研究しろ。 これほどの規模の 巨大動物は珍しい。 何か学べることがあるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 食料生産、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Neutral_Bonus_Name</Label>
+    <String>ワームのほうが 先にいたかもしれないが、 こちらにはもっと 大きな銃がある。 建物を最も 無防備な土地から移し、 ワームの襲撃から身を 守る防衛設備と 警報システムを 整え始めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 食料生産</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Merciless_Bonus_Name</Label>
+    <String>銀河に出れば、 ワームよりはるかに 恐ろしいものに 出くわすことになる。 ここで 遠慮している 場合ではない。 ワームに宣戦布告し、 ワームの財宝をすべて 奪え。 財宝がなければ、 皮でも何でも売ればいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Worms_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +20% 食料生産、 +10% 経済</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Disease_Name</Label>
+    <String>疫病</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Dec</Label>
+    <String>この惑星の奇妙な菌類が、 入植者たちに謎の病を 感染させ始めました。 ワクチンでは 予防できないようです。 医師たちは 症状なら難なく 治療できますが、 治療法が 見つかる見込みはなく、 感染の危険も 高いままです。 この病に 苦しめられている限り、 コロニーが成長の可能性を 十分に 発揮することはないでしょう。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Benevolent_Bonus_Name</Label>
+    <String>誰かを間引くなど論外だ。 症状の治療と病気の研究を 続けろ。 治療法が 見つからなくても、 我々自身が 怪物になるつもりはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 人口の成長、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Neutral_Bonus_Name</Label>
+    <String>感染者は隔離し、 気の毒だが子を持つことも 禁じるしかない。 コロニーの残りの 者はこれまでどおりでいい。 家族が束の 間再会できるよう、 分厚いガラスの 壁がある部屋を 用意しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -5% 人口の成長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Merciless_Bonus_Name</Label>
+    <String>難しい決断というのは、 下したあとならいつも 簡単に見えるものだ。 子孫たちは、 これをやり遂げた我々の 勇気に感謝するだろう。 気休めになるなら、 先に全員を酔わせておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Disease_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>High-GAnimalRacing_Name</Label>
+    <String>高重力動物レース</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Dec</Label>
+    <String>この惑星の入植者たちは、 現地のずんぐりした 四足動物を繁殖させて レースをするようになりました。 しかし、 この星の 過酷な重力のせいで レースは非常に過酷で、 負傷した動物の映像を見た 銀河中の 動物愛護活動家たちが、 この野蛮な 慣習をやめるよう 求めています。 とはいえ、 レースは現地の文化の 大きな一部となっており、 やめさせれば入植者たちは 不満を抱くでしょう。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Benevolent_Bonus_Name</Label>
+    <String>他の生命への残酷さを 少しでもうかがわせるものは、 当然やめさせなければならない。 ただちにレースを 中止させろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Neutral_Bonus_Name</Label>
+    <String>完全に中止しなくても 済むくらいには、 この競技の危険を 減らす 方法がきっとあるはずだ。 コースにクッションを 敷く、 黙とうの時間を設ける、 といったようにな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Merciless_Bonus_Name</Label>
+    <String>この惑星の人々は、 なかなかいいところに 目をつけたかもしれない。 このレースの映像を 文明全体に配信して、 皆にこの興奮を 楽しんでもらおう。 地元の観光業の 後押しにもなるかもしれん。</String>
+  </StringTable>
+  <StringTable>
+    <Label>High-GAnimalRacing_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +30% 観光</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AlienCulturalTrash_Name</Label>
+    <String>異文化のゴミ</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Dec</Label>
+    <String>この惑星には、 かつて千年前に姿を消した 異星文明が 住んでいました。 彼らの技術に 目新しいものはありませんが、 娯楽作品の多くが無傷で 残っており、 入植者たちの大きな関心を 集めています。 残念ながら、 そうした 番組のほぼすべてがひどく 幼稚で低俗で、 体の穴にまつわる冗談が 困ったほど多く 含まれています。 おかげでコロニーの 職場はいたずらであふれ、 生産性が落ちています。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Benevolent_Bonus_Name</Label>
+    <String>放っておけ。 彼らは自分で物事を 決められる大人だ。 それに、 少なくとも士気は上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 支持率、 -10% 生産力</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Neutral_Bonus_Name</Label>
+    <String>ここで人気があるなら、 よそでも 受けるかもしれない。 せめてこのくだらない 番組を、 自由市場で 流通させてみよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 支持率、 -10% 生産力、 +10% 経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Merciless_Bonus_Name</Label>
+    <String>生産性を妨げるものなど、 あってはならない。 このくだらない番組を 画面から締め出し、 次に画面そのものをすべて 禁止しろ。 皆への教訓として、 しばらくは笑うことも 禁止だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AlienCulturalTrash_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 -10% 支持率、 +10% 生産力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AggressiveNatives_Name</Label>
+    <String>攻撃的な原住民</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Dec</Label>
+    <String>この惑星の森林や 丘陵には、 知性を 持つ攻撃的な四足種族が 暮らしています。 彼らは意思疎通の 試みをすべて拒み、 我々が到着して以来、 執拗にコロニーを 襲撃しています。 軍事的な 脅威にはなりませんが、 護衛のない民間人に 嫌がらせをしたり、 たやすく 殺したりできます。 殺される 危険がわずかでもあれば 当然そうなるように、 入植者たちの士気は 落ちています。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Benevolent_Bonus_Name</Label>
+    <String>原住民への働きかけを 強化しろ。 そのために 何人か 犠牲になったとしても、 この取り組みによって 我々のコロニーは、 我々の文化の優しさと 思いやりを銀河に 示す広告塔になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 人口増加、 +20% 影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Neutral_Bonus_Name</Label>
+    <String>入植者たちを常に 防御施設の 内側にとどめておけ。 彼らは嫌がるだろうが、 楽しめる屋外がなければ、 少なくとも 仕事ははかどるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -10% 支持率、 +10% 生産性</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Merciless_Bonus_Name</Label>
+    <String>この惑星には奴隷が 付いてくるだと? 素晴らしい!</String>
+  </StringTable>
+  <StringTable>
+    <Label>AggressiveNatives_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 20% 生産性</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haunted_Name</Label>
+    <String>幽霊が出る</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Dec</Label>
+    <String>入植者たちから、 さまざまな怪現象が 報告されています。 ひとりでに開閉する扉。 夜中に見える奇妙な光。 悲鳴をあげる謎の 地面の穴。 科学者たちは、 コロニーが 呪われているのではないかと考えているようです。 彼らはこう言っています。 「以前に失敗した コロニーの廃墟の上に 建てたのは、 まずかったかもしれません。 それに、 そのコロニーの下にも別の 失敗した コロニーがありました。 しかも墓地の上に 建てられていたんです」。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Benevolent_Bonus_Name</Label>
+    <String>コロニーを、 もう少し 呪われていない場所に移し 始めろ。 莫大な費用がかかり、 何年も生産に支障が 出るだろうが、 ほかにどうしようもないだろう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 製造、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Neutral_Bonus_Name</Label>
+    <String>幽霊など存在しない。 扉を直し、 照明を直し、 悲鳴をあげる穴は 板でふさげ。 全員仕事に 戻るよう伝えろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +5% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Merciless_Bonus_Name</Label>
+    <String>せめて幽霊を何かに 役立てよう。 兵士たちに恐怖を 制する術を教える訓練に 使うんだ。 あるいは、 言うことを 聞かない労働者を幽霊と 一緒に部屋に閉じ込めて、 怖がらせて 働かせてもいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Haunted_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 生産力、 -10% 支持率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerfulDrug_Name</Label>
+    <String>強力な薬</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Dec</Label>
+    <String>この惑星に 生えるある植物の花は、 すり潰したり、 煙にして吸ったり、 あちこちに 挿入したりすると 強力な 酩酊作用をもたらす。 この麻薬を摂取した 者は皆、 強烈な満足感を覚えるが、 中には満ち足りた 様子のまま強力な機械に 自ら歩み入ってしまった 者もいる。 いかが致しますか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Benevolent_Bonus_Name</Label>
+    <String>人々の幸福を 踏みにじりたくはないが、 機械に 歩み入るのはよろしくない。 希望者には 治療プログラムを 用意しよう。 それと、 そこら中に手すりを 設置しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Neutral_Bonus_Name</Label>
+    <String>この好機を素人の手に 委ねておく理由はない。 麻薬は違法とするが、 その薬効を活用し、 市場での用途を 見出す研究を開始せよ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -5% 支持率、 +10% 経済、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Merciless_Bonus_Name</Label>
+    <String>何にでも満足すると 言うのか? 仕事が増えてもか? もっと働くよう麻薬を 与えろ。 その植物は 豊富にあるのか? あるのか? 素晴らしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>PowerfulDrug_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 生産性</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Comet_Name</Label>
+    <String>彗星</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Dec</Label>
+    <String>50年ぶりに彗星が星系に 戻ってきたことで、 現地の原始的な種族が 熱狂しています。 彼らは定期的に訪れるこの 来訪者を神として 崇めているようです。 しかし 科学者たちによると、 この彗星は少なくとも 一部が人工物で、 高度な種族がオールトの 雲に残していった 遺物のようです。 回収すれば役に 立つものがあるかもしれません。 もちろん、 そのために神を 殺す覚悟があればですが。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Benevolent_Bonus_Name</Label>
+    <String>我々の存在がすでに 引き起こした以上の 混乱に、 この気の毒な人々を 陥れるつもりはない。 彗星は遠隔で調査し、 物体を乱すようなことは 一切するな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Neutral_Bonus_Name</Label>
+    <String>今回は彗星には手を 出さず、 星系を通過させよう。 だが地上から 見えなくなったら、 遠慮なく回収しろ。 それから、 オールトの雲から別の 彗星を引っ張ってきて、 同じ軌道に乗せておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究、 -100 クレジット</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Merciless_Bonus_Name</Label>
+    <String>神を殺し、 それから我々がやったと 伝えろ。 ついでに彗星の一部を、 コロニーの外に杭で 掲げておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Comet_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 研究、 -20% 支持率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Thunderstorms_Name</Label>
+    <String>雷雨</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Dec</Label>
+    <String>この惑星では、 激しい雷雨が 続いています。 その影響でコロニー近くの 古代遺跡が活性化し、 不活性だと思われていた 石が、 膨大なエネルギーを 導くことのできる強力な エイリアンアーティファクトであることが判明しました。 ときおり、 このエネルギーが近くに 立っている者の体に流れ 込み、 予想どおり悲惨な結果を 招いています。 この遺跡の研究は非常に 価値あるものになるかもしれませんが、 研究にあたる者にとっては 危険でもあります。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Benevolent_Bonus_Name</Label>
+    <String>あれには誰も近づけるな。 この遺跡は、 自動探査機以外の 立ち入りを禁止する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Neutral_Bonus_Name</Label>
+    <String>研究者が志願するなら、 問題はないはずだ。 あれに近づく者全員に 危険を理解させ、 費用はいくらかかっても、 必要な安全装備をすべて 支給しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +30% 研究、 -5% 製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Merciless_Bonus_Name</Label>
+    <String>この社会に生まれた 時点で、 自分たちがどうなるかはわかっていたはずだ。 科学オタクどもを 送り込め。 手袋か何かでも 持たせておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Thunderstorms_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 研究、 -10% 支持率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarFlare_Name</Label>
+    <String>太陽フレア</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Dec</Label>
+    <String>太陽活動が活発になった 影響で、 それまで休眠していた 昆虫の一種が 突然群れをなし始め、 コロニーの活動が 大きく制限されています。 科学者たちは昆虫を 殺せる音波スクリーンを 開発しましたが、 この技術を拡張すれば、 この星から群れを永久に 一掃できるかもしれないと 考えています。 それが 生態系にどんな影響を 及ぼすかは、 まだわかっていません。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Benevolent_Bonus_Name</Label>
+    <String>その技術が大量に命を 奪うなら、 使わなければいいだけだ。 しばらくはすべてを シャッターの内側に 入れておけ。 異星の惑星で暮らす以上、 こういうこともある。 それどころか、 この珍しい現象を 宣伝して、 観光客を呼び込むことも 考えてみろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 生産力、 -10% 支持率、 +10% 観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Neutral_Bonus_Name</Label>
+    <String>技術を使え。 ただし、 コロニーの活動を 滞りなく続けられる 程度にとどめろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Merciless_Bonus_Name</Label>
+    <String>虫けらを皆殺しにしろ。 大きいのも小さいのも、 とりわけ中くらいのもだ。 皆殺しにしたら、 どんな味がするか 試してみろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SolarFlare_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +20% 食料生産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeftoverRobots_Name</Label>
+    <String>残されたロボット</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Dec</Label>
+    <String>この惑星には、 かつてかなり高度な 異星種族が住んでおり、 きわめて 長持ちする 準知性AIシステムを 作り上げていました。 我々の何らかの行動がこの システムの 防衛プロトコルを 起動させてしまい、 いまではコロニーの外に 出た者は誰でも、 原始的なロボット生物に 襲われる危険があります。 いかがいたしましょう?</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Benevolent_Bonus_Name</Label>
+    <String>準知性にすぎないと 確かなら、 防御策を講じて コロニー周辺のロボットを 減らしても問題はない。 ただ、 少しは 後ろめたく 思うようにしよう。 研究のための博物館を 作ってもいいかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究、 +10% 影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Neutral_Bonus_Name</Label>
+    <String>遠慮することはない。 あれは害獣だ。 害獣として扱えばいい。 ロボットを皆殺しにして、 その中身をいただこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究、 +10% 生産力</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Merciless_Bonus_Name</Label>
+    <String>そうだ。 そうだとも! ロボットをただ 殺すだけではつまらない。 スポーツにしよう。 この惑星を、 ロボットを狩って トロフィーにする 銀河随一の 名所にするのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeftoverRobots_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +30% 観光</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SwarmLikeFish_Name</Label>
+    <String>魚の群れ</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Dec</Label>
+    <String>この惑星には、 ある種の集合知性を 持つらしい魚の一種が 生息しています。 この魚は群れが 大きくなるほど 賢くなるようで、 最大級の群れになると 我々と明確に 意思疎通ができ、 宇宙旅行や我々の 出身地といった 高度な概念さえ 理解しているようです。 また、 この魚たちは我々の コロニーの 建設方法について、 いくつか懸念を 抱いています。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Benevolent_Bonus_Name</Label>
+    <String>魚たちの 要望にはできるかぎり 応え、 今後の コロニー開発はすべて、 まず彼らに 確認してから 進めるようにしろ。 ここは彼らの故郷だ。 礼儀正しい 客人でいたほうが我々の 得にもなる。 その間に、 彼らの 集合知性をできるかぎり 研究するのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究、 -10% 生産力</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Neutral_Bonus_Name</Label>
+    <String>引き続き魚たちの指導と 助言を仰げ。 ただし、 自分たちの立場を 忘れるな。 実際に宇宙を旅できるのは 我々のほうなのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Merciless_Bonus_Name</Label>
+    <String>魚たちに警告してやれ。 この宙域で我々は嫌われ 者であり、 これからはお前たちもそうなるのだと。 彼らを防衛線の補強に 駆り出せ。 侵攻してくる者がいれば、 魚たちの死骸で敵の砲を 詰まらせてやるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SwarmLikeFish_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 抵抗力補正</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuperShark_Name</Label>
+    <String>スーパーシャーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Dec</Label>
+    <String>この惑星の海では、 牙と悪意に満ちた 途方もなく巨大な生物が 巡回しています。 この生物は我々の コロニーに特別な興味を 抱いたらしく、 すでにその牙と悪意で 多くの入植者が命を 落としました。 科学者たちはこの怪物を 倒す方法を考え出しました ーーとても 大きな大砲ですーーが、 頂点捕食者を 取り除くことが生態系や、 我々の 海藻農場にどのような 影響を 及ぼすかはわかっていません。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Benevolent_Bonus_Name</Label>
+    <String>ここで 無謀なことはできない。 何らかの受動的な防御策を 考え出せるまで、 科学者たちにあの生物の 研究を続けさせろ。 それまでは全員、 屋内にいるように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 食料、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Neutral_Bonus_Name</Label>
+    <String>あの怪物が我々の民を 脅かしているなら、 生かしておくわけにはいかない。 あの生物を始末して、 普段どおりの生活に戻れ。 現地の 生態系がおかしくなったら、 そのとき対処すればいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -10% 食料生産</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Merciless_Bonus_Name</Label>
+    <String>この動物の力を 利用する方法はないか? 科学者たちに檻を 発明させろ。 その檻で怪物を捕らえ、 我々を 攻撃しようとする者に 向けて解き放つのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>SuperShark_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 抵抗力補正、 -10% 食料生産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Animalstotame_Name</Label>
+    <String>飼いならせる動物</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Dec</Label>
+    <String>この惑星の地形は、 我々の通常の 地上車両にとって非常に 厄介であることがわかりました。 そこで一部の入植者が、 頑丈な現地の有袋類を 捕まえて飼いならし、 建物やコロニーの間を 跳ねて移動するのに 使い始めています。 この動物はこの仕事に 向いており、 苦しんでいる 様子もありませんが、 何件か事故が起きており、 銀河じゅうの 動物愛護活動家がこの 慣行の禁止を 求めています。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Benevolent_Bonus_Name</Label>
+    <String>あまりに原始的で、 この生き物たちが 本来持つ権利を 軽んじている。 それに見た目も 少々間抜けだ。 直ちにやめさせろ。 人に慣れすぎて野生に 戻れない動物は、 ペットとして飼えばいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Neutral_Bonus_Name</Label>
+    <String>動物たちがひどく 苦しんでいないなら、 何の害がある? 続けさせればいい。 ただし、 少なくとも監視と規制は 始めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Merciless_Bonus_Name</Label>
+    <String>苦しめれば、 動物たちはもっと 働くのではないか? 動物を 苦しめる方法がないか 探ってみろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Animalstotame_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +15% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CollapsingIceBridge_Name</Label>
+    <String>崩落する氷の橋</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Dec</Label>
+    <String>この惑星の2つの大陸は 巨大な氷の 橋でつながっていますが、 その橋が崩れ 始めています。 この橋ではいまも 原始的な部族がいくつか 暮らしており、 移住させなければ 1年以内に命を 落とすおそれがあります。 ただし氷の橋は 辺境にあるため、 救出には相応の 費用がかかります。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Benevolent_Bonus_Name</Label>
+    <String>知的生命が滅びるのを、 手をこまねいて 見ているわけにはいかない。 必要な資源をすべて回し、 原住民が安全な場所へ 逃れられるよう支援しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -5% 生産力、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Neutral_Bonus_Name</Label>
+    <String>ここでは自分たちの民を 生かしておくだけでも 精一杯だ。 それに、 原始的な種族に 干渉すると、 決まって 面倒なことになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Merciless_Bonus_Name</Label>
+    <String>そろそろこの原始人どもを 我々のために 働かせるときだ。 できるだけ多く救出し、 「安全キャンプ」に移せ。 借りを返し終えるまで、 そこでさまざまな作業を 手伝ってもらう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>CollapsingIceBridge_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WaterReclamation_Name</Label>
+    <String>水をまた使えるように</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Dec</Label>
+    <String>新たな地下水源が 発見されました。 これを利用できれば、 このコロニーは大いに 助かるでしょう。 この水は食料生産の増強に 使うことも、 単に人々の生活の質を 高めるのに 使うこともできます。 たとえば、 入浴が 再びできるようになるかもしれません。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Benevolent_Bonus_Name</Label>
+    <String>水の一部は食料生産に 回せ。 ただし、 コロニーの 厳しい給水制限の負担を 和らげるため、 できるだけ多くを人々が 使えるようにしろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +5% 食料生産、 +20% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Neutral_Bonus_Name</Label>
+    <String>この恵みを 無駄にはできない。 水はすべて食料生産に 回せ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 食料生産</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Merciless_Bonus_Name</Label>
+    <String>成果に応じた報酬として 追加の水を与えれば、 人々はもっと働くだろう。 それに、 これでようやく人々に 汗をかかせる 余裕もできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>WaterReclamation_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scorpions_Name</Label>
+    <String>サソリ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Dec</Label>
+    <String>この惑星には、 巨大な地下生活性の昆虫が 生息しています。 幸い、 普段は我々に 敵対的ではありません。 科学者たちの調べで、 彼らの巣の壁に 希少な鉱物が 張りついていることがわかりました。 採掘できる 可能性がありますが、 サソリたちは 喜ばないでしょう。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Benevolent_Bonus_Name</Label>
+    <String>巨大サソリには手を 出すな。 理由は言うまでもないが、 彼らはもはやこの コロニーの マスコットのような 存在になっている。 彼らを刺激すれば、 人々の不満が 高まるだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Neutral_Bonus_Name</Label>
+    <String>サソリとの全面戦争の 危険は冒さないが、 これはさらに 研究する価値がある。 巣を荒らさない方法で 研究を続け、 この生き物たちがなぜ、 どのようにしてこの 希少な鉱物を集め、 あるいは 生み出しているのかを 突き止めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Merciless_Bonus_Name</Label>
+    <String>虫けらどもを...... 虫けらのように 踏みつぶしてやれ。 貴重品を奪い取り、 コロニーの外に出る者には 全員、 ブーツを履くよう命じろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Scorpions_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +20% 製造</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MysteriousNatives_Name</Label>
+    <String>謎の原住民</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Dec</Label>
+    <String>この惑星には謎めいた 遊牧の原住民がいます。 彼らは、 その他の 技術水準よりはるかに 進んだ遺物を 携えています。 口伝の歴史によれば、 彼らは数百年前に長い旅を 経てここにたどり 着いたらしく、 科学者たちは、 彼らが失敗したコロニーの 末裔で、 産業化以前の水準まで 退化したのではないかと 考えています。 遺物の中には研究者の 関心を 引くものもあるかもしれませんが、 原住民にとっては非常に 大切なものです。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Benevolent_Bonus_Name</Label>
+    <String>原住民と彼らの宝には手を 出すな。 ただし、 彼らの興味深い口伝の 歴史を記録し始めろ。 我々の文化の他の者たちも 関心を持つかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Neutral_Bonus_Name</Label>
+    <String>原住民と彼らの宝には手を 出すな。 ただし、 彼らとの対話は続けろ。 この惑星で 生き延びるための秘訣を、 他にも 知っているかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 人口の成長</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Merciless_Bonus_Name</Label>
+    <String>あの愚か者どもは、 自分たちが 持っている小物の 力をわかっていない。 彼らの身の安全のために 取り上げろ。 それにまあ、 我々の利益のためにもな。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MysteriousNatives_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 研究</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Mutations_Name</Label>
+    <String>突然変異</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Dec</Label>
+    <String>この惑星の 強烈な放射線から身を 守るための装備や手順が 整えられているにもかかわらず、 ここに住む者にとって 突然変異は 避けられない現実です。 最も深刻で 危険な突然変異は手術で 対処していますが、 外見上の 変形はそのままにされることが多く、 入植者たちはそれと共に 生きることを 受け入れています。 しかし、 他の惑星からの 訪問者にとってこうした 突然変異の 姿はかなり衝撃的で、 貿易に影響が 出始めています。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Benevolent_Bonus_Name</Label>
+    <String>入植者たちはそっとしておけ。 我々の文明の他の者たちが 慣れるしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 支持率、 -10% 地域交易収入</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Neutral_Bonus_Name</Label>
+    <String>他の惑星の人々と 接するときは、 服装や振る舞いをもっと 控えめにするよう 入植者たちに促せ。 誰も喜ばないだろうが、 少なくとも皆にとっての 不利益は最小限に 抑えられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -5% 現地の支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Merciless_Bonus_Name</Label>
+    <String>おぞましい。 あの化け物どもには、 文明社会とうまくやっていく方法を学んでもらう。 目に見える突然変異のある 者は、 他の惑星の者と 接する役職に就くことを 禁じろ。 それから、 フードとマントの産業を 育てるよう奨励するのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mutations_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 -10% 地域支持率、 +10% 経済</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntelligentRadiation_Name</Label>
+    <String>知能宇宙線</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Dec</Label>
+    <String>この惑星の 強烈な背景放射線は、 ときおりコロニーじゅうの 表示画面に 奇妙な干渉パターンを 引き起こしてきましたが、 最近そのパターンに 知的思考の兆候が 見られるようになりました。 科学者たちがパターンの 発生源をたどったところ、 コロニー周辺の結晶の 露頭に行き着きました。 この新しい形の知性を 研究すれば、 生命の理解において 驚くべき ブレイクスルーへの扉が 開かれるかもしれません。 一方で、 その結晶はかなり 価値がありそうに 見えます。 ご命令を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Benevolent_Bonus_Name</Label>
+    <String>知性のかすかな 兆しでもあるものには、 当然ながら最大限の 敬意をもって接する。 対話を始めることを視野に 入れて、 結晶と放射線の研究を 開始しろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 研究、 +10% 影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Neutral_Bonus_Name</Label>
+    <String>静的な結晶の中に知性が 存在するとは 考えにくいが、 何か興味深いことが 起きている。 何が起きているのかを 突き止めるため、 結晶の集中的な研究を 始めろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Merciless_Bonus_Name</Label>
+    <String>結晶に価値があるのなら、 答えは簡単だ。 採掘して売れ。 そのほうが 高値がつくなら、 ああ、 知性があると 言い張ればいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntelligentRadiation_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 経済</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MiningAccidents_Name</Label>
+    <String>採掘事故</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Dec</Label>
+    <String>地質学者たちが、 希少鉱物の非常に 豊かな鉱脈を 発見しました。 このコロニーの経済出力を 劇的に 高められる 可能性があります。 しかし、 採掘は極めて 危険な作業になり、 自動化された機材を 使っても、 最終的にはコロニー全体が 放射性物質にさらされやすくなります。 ご命令は?</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Benevolent_Bonus_Name</Label>
+    <String>安全にできないのなら、 やるべきではない。 安全に 集められる資源だけを 回収し、 残りはそのままにしておけ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Neutral_Bonus_Name</Label>
+    <String>できる限り自動化された 手法を使い、 安全に 採掘できるよう最善を 尽くせ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 経済、 -5% 人口増加</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Merciless_Bonus_Name</Label>
+    <String>全て採掘しよう。 希少な鉱物は[BR]人民とは 違う意味で希少なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>MiningAccidents_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 経済、 -50% 人口増加</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FunnyTastingFood_Name</Label>
+    <String>面白い味の食料</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Dec</Label>
+    <String>この惑星で育てた食料は、 惑星全体に 染み込んだ微量の毒を 減らすために 徹底的な処理を 施す必要があり、 その工程で独特の 味がつきます。 地元の住民は何も 変わったところに 気づきませんが、 惑星外からの訪問者には 非常に奇妙で、 異国的な味とさえ 感じられます。 最近、 外の世界ではこの コロニーの食料が 一時的な流行となり、 輸出の需要が 高まっています。 このコロニーの食料が 不足しかねないほどです。 ご命令は?</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Benevolent_Bonus_Name</Label>
+    <String>食料はよそよりここで 必要だ。 ただ、 よそでも再現できるよう、 少なくとも製法は 共有してやろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 影響力、 +10% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Neutral_Bonus_Name</Label>
+    <String>では、 このコロニーの健康を 危険にさらすようなことはするな。 だがそれ以上の 余剰食料なら、 売っても問題はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 影響力、 +10% 経済</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Merciless_Bonus_Name</Label>
+    <String>よそのほうが価値が 高いなら、 よそへ送れ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FunnyTastingFood_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 経済、 -10% 支持率、 -10% 食料生産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LeakingSeals_Name</Label>
+    <String>密封漏れ</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Dec</Label>
+    <String>この惑星で嵐の活動が 急増し、 コロニーの建物の密閉材の 風化が劇的に 進んでいます。 新世代の 自己修復型密閉材を使えば 被害を最小限に 抑えられますが、 すべて 交換するとかなり 高くつきそうです。 ご命令は?</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Benevolent_Bonus_Name</Label>
+    <String>我々のけちのせいで 入植者を 苦しめるわけにはいかない。 費用がいくらかかろうと、 新しい密閉材を 取り付けろ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 -10% 製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Neutral_Bonus_Name</Label>
+    <String>古い密閉材が 壊れたものから順に、 新しいものへ 交換していこう。 けちに見えるとしても、 それで皆の安全は十分に 保てるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 -5% 支持率、 -5% 製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Merciless_Bonus_Name</Label>
+    <String>そんな余裕はない。 仮にあったとしても、 あの者たちを 甘やかしたくはない。 そんなことでは、 いつまでたっても毒への 耐性がつかないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>LeakingSeals_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 -10% 人口の成長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeautifulSunsets_Name</Label>
+    <String>美しい夕日</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Dec</Label>
+    <String>有毒な微粒子が 濃く立ち込めるこの惑星の 大気には、 美しく、 壮観とさえいえる夕焼けを 生むという副作用があり、 その美しさは銀河中に知れ 渡りました。 観光業が急成長し、 この惑星の危険を知らずに 咳き込む観光客が 大勢やってきています。 入植者たちは、 倒れた観光客をまたいで 歩くのにうんざりしています。 ご命令は?</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Title</Label>
+    <String>コロニー化イベント</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Benevolent_Bonus_Name</Label>
+    <String>この新しい産業を 厳しく規制し始めろ。 最終的に訪れる観光客の 数が限られるとしても、 客を殺すという評判を 立てられるわけにはいかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Benevolent_Bonus_Dec</Label>
+    <String>+10 慈悲、 +10% 観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Neutral_Bonus_Name</Label>
+    <String>訪れる観光客全員に危険を 必ず知らせ、 必要な者には講習と 安全装備を提供しろ。 だが彼らは大人だ。 自分の身の危険は自分で 負える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Neutral_Bonus_Dec</Label>
+    <String>+10 実用主義、 +10% 観光、 -5% 支持率</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Merciless_Bonus_Name</Label>
+    <String>愚か者どもが夕焼けを 見ながら 窒息したいというなら、 止める理由がどこにある? 　いっそもっと 来るよう宣伝して、 咳税も 取り始めようじゃないか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BeautifulSunsets_Merciless_Bonus_Dec</Label>
+    <String>+10 悪意、 +10% 観光、 -10% 支持率</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

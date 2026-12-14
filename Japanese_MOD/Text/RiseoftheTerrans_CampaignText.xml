@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Name</Label>
+    <String>ライズ・オブ・ザ・テランズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_Name</Label>
+    <String>ヘイヴン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_Dec</Label>
+    <String>2178年1月。 地球が アルシアン帝国からの 連絡を受けなくなって 10年が過ぎた。 待つことに疲れた 人類は今、 銀河への第一歩を 踏み出そうとしている。 最初のコロニーを築き、 最初の試練に立ち向かい、 銀河の最初の 隣人ーーゼンダーと 出会う人類を導こう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_ShortDec</Label>
+    <String>2178年1月。 地球が アルシアン帝国からの 連絡を受けなくなって 10年が過ぎた。 待つことに疲れた 人類は今、 銀河への第一歩を 踏み出そうとしている。 最初のコロニーを築き、 最初の試練に立ち向かい、 ゼンダーと出会う人類を 導こう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_Haven_FACTION_TERRAN_Name</Label>
+    <String>地球連合</String>
+  </StringTable>
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_Haven_FACTION_GUILD_Name</Label>
+    <String>ステラー・ギルド</String>
+  </StringTable>
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_Haven_DLC_SPACEMONSTER_Name</Label>
+    <String>宇宙怪獣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_ColonizeBlue_AlphaCentauri_Message</Label>
+    <String>アルファ・ケンタウリを コロニー化する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_ColonizeBlue_ProximaUrsae_Message</Label>
+    <String>プロキシマ・ウルサエを コロニー化する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_ColonizeBlue_Haven_Message</Label>
+    <String>ヘイヴンをコロニー化する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_KillSpaceMonster_Message</Label>
+    <String>宇宙怪獣を倒す(任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Haven_DistroyStellerGuild_Message</Label>
+    <String>ステラー・ギルドと 対決する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Name</Label>
+    <String>ゼンダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Dec</Label>
+    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーとしか 知られていない種族がこの 惑星を奪い、 入植者は全員失われた。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_ShortDec</Label>
+    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーとしか 知られていない種族がこの 惑星を奪い、 入植者は全員失われた。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Xendar_FACTION_TERRAN_Name</Label>
+    <String>地球連合</String>
+  </StringTable>
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Xendar_Xendar_Faction_Name</Label>
+    <String>ゼンダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Retake_Haven_Message</Label>
+    <String>ヘイヴンを奪還する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_Destoy_Xender_Message</Label>
+    <String>ゼンダーの脅威を排除する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RiseoftheTerrans_Xendar_ProtectEarth_Message</Label>
+    <String>地球を守る</String>
+  </StringTable>
+ 
+</StringTableList>

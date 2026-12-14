@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetFeatureText.XML -->
+
+ 
+  <StringTable>
+    <Label>NaturalWonder_Name</Label>
+    <String>自然の驚異</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaturalWonder_Dec</Label>
+    <String>[COLOR=UIDefaultHot]ここにアトラクションを 建設すれば、 [BR]銀河の果てからも 観光客を 惹きつけるだろう。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientRuins_Name</Label>
+    <String>古代遺跡</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientRuins_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの 遺跡は、 彼らの エキゾチックな技術を 研究するのに絶好の 場所だ。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GeothermalSprings_Name</Label>
+    <String>地熱温泉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GeothermalSprings_Dec</Label>
+    <String>[COLOR=UIDefaultHot]製造工場に電力を 供給する。 温水プールにも。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cataract_Name</Label>
+    <String>大瀑布</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Cataract_Dec</Label>
+    <String>[COLOR=UIDefaultHot]巨大な滝が、 製造や研究に 使えるエネルギーをほぼ 無償で提供する。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Planetfall_Name</Label>
+    <String>プラネットフォール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Planetfall_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この惑星に足を 踏み入れた最初の [BR]偵察隊が報告された 場所。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientWonder_Name</Label>
+    <String>古代の驚異</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientWonder_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この古代の驚異の 名声は、 あなたの影響力を広め、 観光客を引きつける。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreciousMetals_Name</Label>
+    <String>貴金属</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreciousMetals_Dec</Label>
+    <String>[COLOR=UIDefaultHot]貴金属の鉱脈があり、 利益を上げるのに [BR]理想的な場所。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareStones_Name</Label>
+    <String>レアストーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareStones_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この場所で 見つかる希少な宝石は [BR]銀河全体で価値がある。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MineralRich_Name</Label>
+    <String>豊富な鉱物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MineralRich_Dec</Label>
+    <String>[COLOR=UIDefaultHot]ここで見つかる鉱物は、 宇宙船の建造に非常に 役立つ。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareEarth_Name</Label>
+    <String>希土類金属</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RareEarth_Dec</Label>
+    <String>[COLOR=UIDefaultHot]希土類金属を 使用すると、 より特殊な[BR]研究 メソッドが利用できる。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Floodplain_Name</Label>
+    <String>氾濫原</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Floodplain_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この 栄養豊富な氾濫原は、 より大きな都市を 支えることができる。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WildGrain_Name</Label>
+    <String>野生の穀物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WildGrain_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この肥沃な土地は、 通常よりはるかに 大きな都市を 支えることができる。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Wasteland_Name</Label>
+    <String>荒れ地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Wasteland_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この荒涼とした 地域はほとんど使い 物にならず、 物を爆破するのにうってつけだ。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Caverns_Name</Label>
+    <String>洞窟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Caverns_Dec</Label>
+    <String>[COLOR=UIDefaultHot]深い天然の洞窟。 ほぼあらゆる種類の攻撃に 備えた 要塞化にうってつけだ。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_Name</Label>
+    <String>ヘイヴン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Haven_Dec</Label>
+    <String>[COLOR=UIDefaultHot]とても美しく、 住む人々が [BR]幸せになる牧歌的な 地域。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Paradise_Name</Label>
+    <String>楽園</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Paradise_Dec</Label>
+    <String>[COLOR=UIDefaultHot]この楽園の一角は、 誰もが住みたい、 あるいは一生に一度は 訪れたいと願う場所だ。 [/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

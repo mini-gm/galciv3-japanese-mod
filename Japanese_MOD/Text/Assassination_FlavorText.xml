@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Assassination_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>{PLAYERFACTIONLONG:3}よ、 貴様らの裏切りは 暴かれた。 我々の諜報部は、 貴様らの哀れな文明に 派遣していた我々の大使の 暗殺に、 貴様らが 関与していたことを 突き止めた。 この瞬間から、 我々は戦争状態に入る。 {PLAYERFACTIONLONG:1}を裏切ったことを、 心底後悔させてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうか信じてほしい。 我々はこの残虐な行為とは 一切関係がない。 我々の目的は常に、 あなた方の民との絆を 深めることだった。 [COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>{PLAYERFACTION:3}が嘘つきの 種族であることは誰もが 知っている。 報いは必ず受けさせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そちらの諜報員は 間違っている。 我々はあなた方の民に 危害を 加えるつもりはないが、 必要とあれば自らを守る。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の諜報員が 間違っていると 証明できるまで、 我々は戦争状態にある。 コロニーの 備えをしておくことだ。 すぐに 我々のものになるのだからな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いずれ裏切るのは時間の 問題だった。 今がちょうどいい 頃合いだ。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination_Warning_Counter3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>貴様らが裏切り者の本性を 持つことは 警告されていた。 真実を知った今、 貴様らを銀河から完全に 消し去ってやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Assassination_Assassination__Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>c</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

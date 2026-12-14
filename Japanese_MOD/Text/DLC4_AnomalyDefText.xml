@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AnomalyDefText.xml -->
+ 
+ 
+  <StringTable>
+    <Label>PrecursorAnomaly_Name</Label>
+    <String>プリカーサー・アノマリー [COLOR=WarRed](厳重な防衛)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProductionAnomaly_Name</Label>
+    <String>プリカーサーの 生産アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorProductionAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]プリカーサーの アーティファクトを 確保した後、 我々の科学者が惑星の 原料生産量を大幅に 増やす新技術を 発見しました。 [/COLOR]
+
+[ICON=Stat_Raw_Productive_Icon] +1 原料生産量(全コロニー)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchAnomaly_Name</Label>
+    <String>プリカーサーの 研究アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]プリカーサーの アーティファクトを 確保した後、 我々の科学者が 驚くべき新技術をいくつか 発見しました。 現在の研究を容易に 進められるはずです。
+[/COLOR]
+[ICON=Stat_Research_Icon] + 300 研究ポイント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorCreditsAnomaly_Name</Label>
+    <String>プリカーサーの 財産アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorCreditsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトを調べた 調査船のクルーは大いに 興奮しています。 文明全体の収入を 増やす貴重な アーティファクトを 見つけたのです。 [/COLOR]
+
+[ICON=Stat_Credits_Icon] +10% 収入(全コロニー)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorInfluenceAnomaly_Name</Label>
+    <String>プリカーサーの 影響力アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorInfluenceAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]プリカーサーの アーティファクトを 確保した後、 プリカーサーの芸術品の 宝庫が見つかりました。 その見事さは、 銀河全体における我々の 影響力を 大きく高めるほどです。 [/COLOR]
+
+[ICON=InfluenceGrowth_Icon] +10% 影響力(全コロニー)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorHitPointsAnomaly_Name</Label>
+    <String>プリカーサーの HPアノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorHitPointsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトの デブリフィールドの中で、 艦船の耐久性を大幅に 高める驚くべき新合金が 見つかりました。 [/COLOR]
+
+[ICON=Hitpoints_Icon] +10% HP(全艦船)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMoraleAnomaly_Name</Label>
+    <String>プリカーサーの 士気アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMoraleAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトの 奥深くで、 調査船のクルーが 奇妙な装置を 見つけました。 同じ部屋にいる者すべてに 深い安らぎをもたらすものです。 この技術を大衆向けに 再現できると 考えています。 [/COLOR]
+
+[ICON=Stat_Morale_Icon] +1 士気(全コロニー)。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorManufacturingAnomaly_Name</Label>
+    <String>プリカーサーの 製造アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorManufacturingAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトは、 奇妙な新型の動力セルで 動いていたようです。 そこから、 すべてのコロニーの 製造能力の効率を 高める方法を学べると 考えています。 [/COLOR]
+
+[ICON=Stat_Manufacturing_Icon] +10% 製造(全コロニー)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRangeAnomaly_Name</Label>
+    <String>プリカーサーの 航続距離アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorRangeAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]驚いたことに、 このプリカーサーの アーティファクトの内部で 呼吸可能な大気が 見つかりました。 それを維持している装置は 数千年も稼働し 続けています。 この装置の研究は、 我々の エンジニアにとってきわめて有益であることがわかりました。 [/COLOR]
+
+[ICON=Stat_Temp_Icon] +10% 航続距離(全艦船)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEleriumAnomaly_Name</Label>
+    <String>プリカーサーの エレリウムアノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEleriumAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトは、 かつて一種の貯蔵庫として 使われていたようです。 精製済みですぐに 使えるエレリウムが大量に 見つかりました。 [/COLOR]
+
+[ICON=Stat_Elerium_Icon] +5 エレリウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAntimatterAnomaly_Name</Label>
+    <String>プリカーサーの 反物質アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAntimatterAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトの 内部で、 完全な状態の反物質を 収めた 巨大な封じ込め フィールドが 見つかりました。 すぐに使うことも、 敵に「お裾分け」することもできます。 [/COLOR]
+
+[ICON=Stat_Antimatter_Icon] +5 反物質</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLogisticsAnomaly_Name</Label>
+    <String>プリカーサーの 兵站アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLogisticsAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトが 数千年にわたって機能し 続けてきた仕組みを 調べるうちに、 大艦隊を維持する能力を 大きく高める新たな技法が 見つかりました。 [/COLOR]
+
+[ICON=ShipLogistics_Icon] +5 兵站</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMovesAnomaly_Name</Label>
+    <String>プリカーサーの 移動力アノマリー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorMovesAnomaly_Dec</Label>
+    <String>[COLOR=UIDefaultHot]このプリカーサーの アーティファクトは、 これまで 知られていなかった方法で ハイパードライブの フィールドを 封じ込めていたようです。 この方法は、 我々の現在のどの 技術よりもはるかに 効果的です。 この新技法を応用すれば、 すべての艦船の速度を 上げられるはずです。 [/COLOR]
+[ICON=Moves_Icon] +10% 移動力(全艦船)</String>
+  </StringTable>
+ 
+</StringTableList>

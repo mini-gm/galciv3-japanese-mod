@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Crusade_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>Crusade_1_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_LeaderName</Label>
+    <String>レイフ・アラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupTitle</Label>
+    <String>カムバックとは呼ばせない</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupDescription</Label>
+    <String>10年以上にわたり、 地球は プリカーサー・シールドの 向こうに閉ざされていた。 敵は人類が敗北したと 考えていた。 それは誤りだった。 孤立の中で人類は 新たな目的を見出し、 一つの目標の下に 団結した。 ドレンジン帝国の 殲滅である。
+
+D.L. ブラッドリーと T.A.S. クルセイダーの 帰還により、 地球はついに プリカーサー・シールドの 束縛から 逃れることができた。 そして今、 銀河での地位を 取り戻す準備は整った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Terran_StartupTraitsDescription</Label>
+    <String>レイフ・アラン将軍の 指揮の下、 テランは人類史上最大の 艦隊を擁している。 しかし彼らは 実戦経験がなく、 今なお数百の惑星を 支配するドレンジン帝国の 主力と 対峙しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_1_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_Dec</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 他者には親切に接するが、 やや独善的なところがある。 理由は不明だが、 外見は テランにとてもよく 似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Altarian_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_1_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_1_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupTitle</Label>
+    <String>トリアンの罠</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupDescription</Label>
+    <String>中核星系の支配を固めた テランは、 旧友トリアンに目を 向ける。 ドレンジンによって ハイパースペース 撹乱装置の艦隊の向こうに 閉じ込められたトリアンを 救うため、 ジェナ・ケイシー大佐は 銀河のこの領域を慎重に 進まねばならない。 人類がこの星々を 目にするのは 久しぶりであり、 その間に新たな勢力が 台頭しているかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Terran_StartupTraitsDescription</Label>
+    <String>ジェナ・ケイシー大佐の 指揮の下、 テランはトリアンを ドレンジンの 支配から解放する任務を 帯びた小規模な遠征艦隊を 派遣した。 まず作戦拠点を築いた後、 この領域を探索し、 ドレンジンがトリアンの 母星周辺に配置した ハイパースペース 撹乱装置を突破する方法を 見つけなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_2_Slyne_Name</Label>
+    <String>スライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_ShortName</Label>
+    <String>スライン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_LeaderName</Label>
+    <String>ラズ=スポン・エルグ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_Dec</Label>
+    <String>スラインはゼラチン状の 生命体で、 生来テクノロジーを 理解しており、 さまざまな サイバネティック義肢や 強化パーツを用いて意志を 行使する。 気まぐれで殺すのも 難しいため、 機嫌を損ねないのが 得策だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_LeaderDec</Label>
+    <String>リーダーの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_2_Slyne_StartupTraitsDescription</Label>
+    <String>スラインは、 求められる任務に合わせて 必要に応じて 交換できる サイバネティック義肢を 備えており、 生まれながらに熟練した 造船者である。 さらに、 そのゼラチン状の 性質により、 殺すのが非常に 困難である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3a_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupTitle</Label>
+    <String>テレナンスの力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupDescription</Label>
+    <String>トリアンを救った ジェナ・ケイシーは、 スラインから提供された 情報を手に、 テレナンスの 欠片がある場所へと 向かった。 しかし不運にも、 人類が引き起こす大災厄を 予見していたセイランが、 何十年もかけてこの領域を 要塞化していた。 欠片を手に入れるには、 彼らを突破するしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Terran_StartupTraitsDescription</Label>
+    <String>ジェナ・ケイシーの 指揮の下、 テランはテレナンスの 欠片を見つけるため、 最強の艦隊を銀河の 辺境へと派遣した。 旗艦クルセイダーの 動力源である災厄と 組み合わせれば、 欠片はこれらの遺物の 破壊力を完全に解き放ち、 人類を隣人たちの 専横から永遠に 解放するだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3a_Thalan_StartupTraitsDescription</Label>
+    <String>技術的に 進んだセイランだが、 過去へ技術の多くを 持ち込めなかったことが 足かせとなっている。 今や彼らは、 慣れ親しんだ道具や 動力源なしに、 一から技術を 再現しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupTitle</Label>
+    <String>新たな未来</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupDescription</Label>
+    <String>欠片とその力へと至る道を 拒むことを 選んだジェナ・ケイシーと テランに、 セイラン・コンティンジェンシーが接触してきた。 人類がテレナンスの力を 拒んだ今、 セイランは銀河が歴史の 大きな転換点に 立っており、 彼らが長らく警告してきた 大災厄を回避する、 新たなより良い未来が 開かれたと考えている。
+
+だがその新たな未来には、 ヨル・シンギュラリティの 手による別の災厄が 迫っていた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Terran_StartupTraitsDescription</Label>
+    <String>ジェナ・ケイシーの 指揮の下、 テランはセイランと 接触するため最強の 艦隊をこの宙域に 派遣した。 セイランによれば、 ヨルは シンギュラリティ到達の 寸前にあり、 それが実現すれば 予測不能な破壊の エネルギーが銀河中に 解き放たれるという。 一つの終末を 回避したのに、 我々は別の終末へと 踏み込もうとしているのだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Thalan_StartupTraitsDescription</Label>
+    <String>技術的に 進んだセイランだが、 過去へ技術の多くを 持ち込めなかったことが 足かせとなっている。 今や彼らは、 慣れ親しんだ道具や 動力源なしに、 一から技術を 再現しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_3b_Yor_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_ShortName</Label>
+    <String>ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_Dec</Label>
+    <String>ヨルは知性を 持つ人工生命体の種族だ。 繁殖や消費といった 原始的な手段を 必要とせず、 代わりに市民を造って 惑星に 住まわせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_3b_Yor_StartupTraitsDescription</Label>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_LeaderName</Label>
+    <String>D.L. ブラッドリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupTitle</Label>
+    <String>十字軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupDescription</Label>
+    <String>ついに欠片を手に入れた 人類。 D.L. ブラッドリーは今こそ、 銀河最大の悪、 ドレンジンと対決する。 災厄とテレナンスの欠片を 組み合わせることで、 ブラッドリーは ドレンジンがかつて 見たこともない破壊の エネルギーを 見せつけるだろう。
+
+彼らは罪の報いを 受けることになる。 人類が 再び危機にさらされることは決してない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Terran_StartupTraitsDescription</Label>
+    <String>D.L. ブラッドリー提督の 指揮の下、 テランはドレンジンの 脅威に終止符を打つべく、 最強の兵器を送り出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Dec</Label>
+    <String>アルタリアンは信仰心の 篤い種族で、 他者には親切に接するが、 やや独善的なところがある。 理由は不明だが、 外見は テランにとてもよく 似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4a_Altarian_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupTitle</Label>
+    <String>新たな均衡</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupDescription</Label>
+    <String>命令違反と、 自らが示した道を人類が 拒んだことに激怒した D.L. ブラッドリーは、 巨艦クルセイダーを 率いてさらなる力を求めて 去っていった。 ジェナ・ケイシーと テラン連合艦隊は、 今や自力でドレンジンと 対峙しなければならない。
+
+クルセイダーの 驚異的な力を欠いたまま、 彼らはドレンジンの脅威を 退け、 人類にいくばくかの 平和をもたらすことができるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Terran_StartupTraitsDescription</Label>
+    <String>人類の理性の 声たるジェナ・ケイシーの 指揮の下、 テランは今ドレンジンと 対峙する。 だが最強の兵器なしに、 人類は自らの、 そして銀河全体の未来を 確保することができるのだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>Crusade_4b_Thalan_StartupTraitsDescription</Label>
+    <String>技術的に 進んだセイランだが、 過去へ技術の多くを 持ち込めなかったことが 足かせとなっている。 今や彼らは、 慣れ親しんだ道具や 動力源なしに、 一から技術を 再現しなければならない。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

@@ -1,0 +1,3934 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_CrisisText.xml -->
+ 
+<!-- Event Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Name</Label>
+    <String>危機: 霊長類</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Dec</Label>
+    <String>我々のコロニーの一つが、 {PLANETNAME}で新たに発見された 大陸に、 繁栄する知的霊長類の 種族を発見しました。 彼らの知能は銀河の 水準には及びませんが、 簡単な意思疎通と道具の 使用ができます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice1Dec</Label>
+    <String>彼らの進化に 干渉すべきではない。 新たに発見した 大陸から手を引き、 そっとしておこう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice1BonusDec</Label>
+    <String>+10 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice2Dec</Label>
+    <String>彼らを教育し、 文化を高めて、 我々の文明の 生産的な 一員になれるようにしよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice2BonusDec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice3Dec</Label>
+    <String>収穫を待つばかりの 無垢な労働力のようだ。 働かせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice3BonusDec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Name</Label>
+    <String>危機: 霊長類(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Dec</Label>
+    <String>最善を 尽くしているにもかかわらず、 入植者たちは{PLANETNAME}で新たに 発見された霊長類の文化に 影響を与え続けています。 その結果、 死亡事故から、 霊長類が我々を神として 崇拝し始めた兆候まで、 さまざまな悪影響が 生じています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice1Dec</Label>
+    <String>入植者にこの 惑星から退去するよう 求めよう。 原住民の運命は彼ら自身に 委ねる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice2Dec</Label>
+    <String>彼らを守るため、 できる限りのことを 続けるしかない。 原住民に干渉した 入植者には罰金を科す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1_Choice3Dec</Label>
+    <String>我々は霊長類に自由を 与えた。 彼らは我々に近づくことを 選んだのだ。 その流れに乗ろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1a_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1a_Dec</Label>
+    <String>入植者のほぼ全員が {PLANETNAME}からの退去に賛成し、 惑星を 穏やかな霊長類たちに 委ねました。 経済には確かに 打撃ですが、 この瞬間は、 容易ではないが 正しいことを成し 遂げたときとして、 我々の歴史に永遠に 刻まれるでしょう。
+
+[COLOR=UIDefaultHighlight]+40 慈悲、 {PLANETNAME}の人口が90%減少、 無料のコロニー船を獲得。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1b_Name</Label>
+    <String>危機: 霊長類 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1b_Dec</Label>
+    <String>{PLANETNAME}の入植者たちは、 コロニーを 放棄するよう求める我々の 訴えを拒否しました。 怒った彼らは新大陸に押し 寄せ、 そこにいた 知的霊長類をほぼ 全滅させてしまいました。 この日は間違いなく、 我々の文明史で最も 暗い日の一つとして 記憶されるでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}に+1 タイル、 +20 悪意[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1c_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1c_Dec</Label>
+    <String>厳格な不干渉の 徹底により、 {PLANETNAME}の知的霊長類をめぐる 状況は安定しました。 入植者たちは 繁栄する原住民の文化を 大いに誇りに 思うようになり、 コロニーの士気が 大きく高まりました。
+
+[COLOR=UIDefaultHighlight]+15 実用主義、 {PLANETNAME}で+10% 士気[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1e_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}の未開の原住民は、 時間をかけて我々の教育の 努力を理解し始めました。 最も有望な者たちは我々の 社会に完全に 溶け込み始め、 惑星の天然資源の研究で 大いに役立つことが 分かりました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+20% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Name</Label>
+    <String>危機: 霊長類(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Dec</Label>
+    <String>新たに発見した霊長類の 教育は、 当初の期待よりも 複雑なものとなっています。 一定の成果は 上がっていますが、 双方に死者が 出る事件がすでに何件も 起きています。 さらに悪いことに、 現地民の教育を任せた 入植者の多くが、 「自然に帰る」と称して 霊長類と 同じような暮らしを 始めてしまいました。 本人たちは 幸せでしょうが、 コロニー 全体のためにはまったくなっていません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice1Dec</Label>
+    <String>教育のために命を 犠牲にはできない。 入植者と霊長類の双方を 守る指針を定めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice2Dec</Label>
+    <String>取り組みを倍にしろ。 霊長類を我々の文化に 早く溶け込ませるほど、 早く平和に暮らせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2_Choice3Dec</Label>
+    <String>コロニーの未来を 危険にさらすわけにはいかない。 霊長類との政府以外の 接触をすべて禁止しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2a_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}の未開の現地民との 接触に 関する新たな指針により、 緊張は 大きく和らぎました。 すでに一部の霊長類が、 惑星にある未知の資源を 数多く 教えてくれています。
+
+[COLOR=UIDefaultHighlight]+10 実用主義、 +5 ハイパーシリケート、 +5 ハーモニークリスタル[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2c_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2c_Dec</Label>
+    <String>出だしこそつまずいたものの、 {PLANETNAME}の現地民教育計画は 成果を上げ始めました。 現地民は人口全体に 溶け込み始め、 新しいコロニーについて 我々に 教えてくれる頼もしい 存在となっています。 さらに、 彼ら独自の文化と芸術が 紹介されたことで、 文明全体に文化ブームが 起きました。
+
+[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で +25% コロニーの影響力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2d_Name</Label>
+    <String>危機: 霊長類 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2d_Dec</Label>
+    <String>{PLANETNAME}の現地民の教育は、 ほぼ不可能であることが 分かりました。 彼らは我々の干渉に 強く反発し、 惑星に我々がいること 自体に反抗し 始めています。 皮肉なことに、 彼らがすぐに取り入れた 我々の文化はただ一つ、 兵器の使い方でした。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -25% 士気、 -10% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2e_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_2e_Dec</Label>
+    <String>民間人の 干渉がなくなったことで、 {PLANETNAME}の霊長類の 教育計画はようやく実を 結び始めました。 我々の文化と技術に慎重に 触れさせたことで、 現地民は農業や娯楽など、 多くの役立つ仕事を 担い始めています。 研究者たちは、 1、2世代のうちに彼らが 我々の文明に完全に 溶け込むと考えています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +50% 食料収入、 -10% 士気[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Name</Label>
+    <String>危機: 霊長類(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Dec</Label>
+    <String>新たに発見した霊長類を 働かせる取り組みは、 期待したほど順調には 進んでいません。 とくに死亡率は 天文学的で、 労働を免れた者たちは 革命思想をあおり 始めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice1Dec</Label>
+    <String>必要なのは 働かせることで、 殺すことではない。 現地民も他の入植者と 同じように扱え。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice2Dec</Label>
+    <String>安い労働力を死なせるな。 最低限の現地民の権利を 定めて、 仕事に戻らせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice3Dec</Label>
+    <String>現地民の命を 無駄にする雇用主を 取り締まれ。 彼らは貴重な資源だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3a_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}の現地民に市民と 同じ権利を 与える取り組みは、 おおむね成功しました。 生まれつきの 限界から能力には 限りがあるものの、 生活の質は大きく向上し、 反乱の気運も 収まったようです。
+
+[COLOR=UIDefaultHighlight]+10 慈悲、 {PLANETNAME}で +15% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3b_Name</Label>
+    <String>危機: 霊長類 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3b_Dec</Label>
+    <String>{PLANETNAME}の入植者たちは、 現地民の労働者に 自分たちと同じ権利を 与える取り組みに 良い反応を 示しませんでした。 むしろ、 未開の住民への虐待は 増えています。 このような扱いが続けば、 彼らは次の世代まで 生き残れないかもしれません。 もっとも、 良い面を見れば、 反乱を起こせるほどの数も 残らないということです。
+
+[COLOR=UIDefaultHighlight]+10 悪意[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3c_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3c_Dec</Label>
+    <String>形ばかりの配慮を 示したおかげで、 {PLANETNAME}の現地民は仕事に 戻りました。 事故率は平常に戻り、 彼らの 生活水準もささやかながら 確かに向上しました。 革命の話は、 少なくともいまのところは 鎮まっています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +15% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3e_Name</Label>
+    <String>危機: 霊長類 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}の現地民の命を 無駄にしていた入植者を 取り締まったことで、 事故率が下がり、 製造の生産性が 大きく向上しました。 現地民自身は我々の 努力にさほど 感謝していないようですが、 彼らはそういう単純な 者たちです。
+
+[COLOR=UIDefaultHighlight]+20 悪意、 {PLANETNAME}で +20% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3f_Name</Label>
+    <String>危機: 霊長類 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Primates_Choice_3f_Dec</Label>
+    <String>{PLANETNAME}の現地民の命を 無駄にしていた入植者の 取り締まりは、 あまり 効果がありませんでした。 現地民は自ら行動を 起こし、 声を上げてーーそして 実力でーー権利を要求し 始めました。 ごく短い反乱が起き、 現地民にとって 良い結末にはなりませんでしたが、 我々の 製造部門にとってもあまり 良いことはありませんでした。
+
+[COLOR=UIDefaultHighlight]+5 悪意、 {PLANETNAME}で -15% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Name</Label>
+    <String>危機: 新たな薬物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Dec</Label>
+    <String>{PLANETNAME}で、 強い麻薬作用を持つ新種の 植物が見つかりました。 短期的には人々をこの 上なく満ち足りた 気分にさせ、 くつろがせ、 演奏も 少しうまくさせます。 しかし長期的な健康への 影響は危険だと 考えられており、 すでに惑星の生産を 低下させ始めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice1Dec</Label>
+    <String>このまま放置はできない。 薬物を禁止しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice2Dec</Label>
+    <String>早まった判断はするな。 薬物を研究して、 あらゆる作用を 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice3Dec</Label>
+    <String>明らかに価値がある。 この新しい薬物を 商品化すべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Name</Label>
+    <String>危機: 新たな薬物 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Dec</Label>
+    <String>{PLANETNAME}で新しい薬物を 禁止しようとした結果、 かえってその効き目が 広く知れ 渡ってしまいました。 密輸業者が惑星外への 持ち出しを始めています。 事態を 制御できなくなるおそれがあります。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice1Dec</Label>
+    <String>輸出業者を取り締まれ。 植物そのものも 見つけ出して処分しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice2Dec</Label>
+    <String>最悪の影響を抑えるため、 治療と被害の軽減に力を 入れるべきだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1_Choice3Dec</Label>
+    <String>惑星を封鎖し、 薬物の取引で捕まった者は 誰であれ追い詰めて 処刑しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1a_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}から危険な依存性を 持つ新しい薬物を 一掃する取り組みは 成功しました。 人々はもう、 果てしない喜びと他者への 善意のもやに 閉じ込められる 心配をしなくて済みます。
+いずれ彼らも 分かってくれるでしょう。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で -5% 士気 (10ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1c_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}に広がる薬物の治療法を 見つけました。 薬物の悪影響を 打ち消すだけでなく、 依存症から回復した 人々をかつてないほど 生産的にしてくれます。 ただし、 少々怒りっぽくはなりますが。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -5% 士気 (25ターン)、25% 生産 (100ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1d_Name</Label>
+    <String>危機: 新たな薬物ーー失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1d_Dec</Label>
+    <String>公衆衛生の専門家たちが 薬物の最悪の影響は 抑えましたが、 残念ながら使用を 制限する試みは 失敗しました。 薬物はすでに惑星外に 持ち出され、 文明全体の闇市場で 売られています。
+{PLANETNAME}の指導者たちが 望んだ 評判ではないでしょうが、 少なくとも士気は 上がっています。
+
+[COLOR=UIDefaultHighlight]全体で +5% 士気 (25ターン)、-5% 生産 (25ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1e_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}での新しい薬物の流通を 阻止し、 文明の他の場所をその 危険な影響から守ることに 成功しました。 しかし 厳しい取り締まりは、 惑星自体の士気には 良くありませんでした。 彼らが 忘れてはならない 教訓です。
+
+[COLOR=UIDefaultHighlight]+20 悪意、 -5% 士気 (25ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Name</Label>
+    <String>危機: 新たな薬物 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の新しい薬物の研究で ブレイクスルーがありました。 この薬物は並外れて用途が 広く、 さまざまな形で脳の 化学作用に影響を 与えられます。 今後の研究をどの方向に 向けますか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice1Dec</Label>
+    <String>医療用として研究しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice2Dec</Label>
+    <String>生産性を高める作用を 研究しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2_Choice3Dec</Label>
+    <String>軍事用として研究しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2a_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2a_Dec</Label>
+    <String>科学者たちが、 新しい薬物の士気を 高める成分を 分離しました。 民間で使えば士気を 高めるのは明らかですが、 医学や生理学の分野でも 役立つはずです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +10% 士気、 +25% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2b_Name</Label>
+    <String>危機: 新たな薬物ーー失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2b_Dec</Label>
+    <String>新しい薬物の研究は裏目に 出ました。 研究者たちは薬物の 良い作用を強める方法は 見つけたものの、 悪い作用を打ち消す方法は 見つけられませんでした。 むしろ 依存性はかつてないほど 強まり、 いまや惑星中で 広く使われています。 良い知らせは、 誰もが 幸せでおとなしすぎて、 他の惑星に 持ち出そうとしないことです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +10% 士気、 -33% 生産 (50ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2c_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2c_Dec</Label>
+    <String>残念ながら、 科学者たちは薬物の士気を 高める作用を 分離できませんでした。 ただし、 作用を逆転させる方法は 見つかりました。 いまでは薬物を使った 者はひどく 不幸になりますが、 興味深いことに、 非常に 生産的にもなります。 当然ながら使いたがる者は 減りましたが、 依存したままの者たちは 経済の 原動力となっています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -5% 士気、 +33% 生産 (100ターン)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2d_Name</Label>
+    <String>危機: 新たな薬物ーー失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2d_Dec</Label>
+    <String>残念ながら、 この新たな奇跡の薬を 商品化する 試みはうまくいきませんでした。 この事業に投入した チームのほとんどが 自ら中毒になってしまい、 そのずさんな 仕事ぶりのせいで薬が 闇市場に流出し、 今ではほぼすべての惑星で 出回っています。
+
+[COLOR=UIDefaultHighlight]全体: 50ターンの間 +5% 士気、 -5% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2e_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_2e_Dec</Label>
+    <String>研究者たちが、 この薬を濃縮して 鎮静効果を安全に 増幅する方法を 見つけました。 侵攻の直前に惑星の住民に 投与できれば、 住民はすっかり 骨抜きになり、 我々の侵攻部隊を両手を 広げて歓迎するだろうと 彼らは考えています。
+
+[COLOR=UIDefaultHighlight]全体への効果: +10% 軍務、 +10% 抵抗力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Name</Label>
+    <String>危機: 新たな薬物 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Dec</Label>
+    <String>{PLANETNAME}で見つかった新しい薬の 精製に成功し、 安全性を高めつつ、 より魅力的な効果を 強めることができました。 しかし、 広く使うには中毒性が 強くなりすぎたのではないかという懸念もあります。 被験者の中には、 もう薬なしでは喜びを 感じられないと 訴える者もいます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice1Dec</Label>
+    <String>これ以上の研究は中止し、 使用が 広まりすぎる前にこの 植物を根絶する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice2Dec</Label>
+    <String>この植物の民間での使用を 禁じ、 医療用・研究用に限って 保持する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice3Dec</Label>
+    <String>まるで金鉱だな。 本格的に生産を始めよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3a_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}で見つかった新しい薬の 原料となる植物を 根絶することができました。 それだけでなく、 研究者たちは 中毒性のまったくない 合成版の薬を 作り出すことにも 成功しました。 効き目は元の薬にはるかに 及びませんが、 後に悪影響を 残すことなく一般向けに 流通させられるはずです。
+
+[COLOR=UIDefaultHighlight]+5 慈悲、 {PLANETNAME}で +15% 士気[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3c_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}で新しい薬の使用を 医療分野に 限る取り組みは、 成功したようです。 一般での 使用はほぼなくなり、 鎮痛剤や治療薬としての 用途はきわめて 有効であることがわかりました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 研究、 +25% コロニーの収入[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3e_Name</Label>
+    <String>危機: 新たな薬物ーー成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3e_Dec</Label>
+    <String>この新しい薬は商業的に 大当たりとなりました。 銀河の需要は 底なしのようです。 悪影響があったとしても、 この新事業がもたらす 莫大な利益で十分に 埋め合わせられるでしょう。
+
+[COLOR=UIDefaultHighlight]全体で -1% 成長、 {PLANETNAME}で +50% 収入[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3f_Name</Label>
+    <String>危機: 新たな薬物ーー失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Drugs_Choice_3f_Dec</Label>
+    <String>残念ながら、 新たに精製した薬の製法が 漏れてしまい、 犯罪者たちが 我々抜きでこの植物を 精製できるようになってしまいました。 今や我々の惑星には 中毒性の強い薬が野放しで 出回り、 その悪影響をすべて 被っているうえ、 少しの利益も 得られていません。
+
+[COLOR=UIDefaultHighlight]50ターンの間 全体で +5% 士気、 -2% 生産、 -1% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Name</Label>
+    <String>危機: 亀裂</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Dec</Label>
+    <String>{PLANETNAME}の離れ島に巨大な亀裂が 口を開け、 そこから巨大な怪物が 現れはじめました。 この亀裂は別の宇宙への 入り口のようですが、 向こう側を 観測しようとする 試みはこれまですべて 失敗しています。 怪物たちは島に 閉じ込められている間は 抑え込めているようですが、 明らかにきわめて 危険な状況です。 島から逃げ出せば、 惑星じゅうで大混乱を 引き起こすのを 止める 手立てはほとんどありません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice1Dec</Label>
+    <String>島にいるうちに怪物を 研究してみよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice1BonusDec</Label>
+    <String>+10 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice2Dec</Label>
+    <String>怪物を捕らえて 飼いならしてみる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice2BonusDec</Label>
+    <String>+10 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice3Dec</Label>
+    <String>巨大ロボットを造って 怪物と戦わせ、 島から 逃がさないようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice3BonusDec</Label>
+    <String>+10 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Name</Label>
+    <String>危機: 怪物の亀裂(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Dec</Label>
+    <String>{PLANETNAME}の怪物の亀裂と、 そこから次々と 現れる怪物の研究を 開始しました。 研究は順調で、 これらの生物から多くを 学べそうです。
+あいにく、 この「モンスター・アイランド」の噂が外部に漏れてしまい、 無許可の観光客が 問題になりはじめています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice1Dec</Label>
+    <String>厳重な安全対策を 講じたうえで、 島を正式な 観光名所にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice2Dec</Label>
+    <String>観光は一切禁止する。 怪物に近づけるのは 研究者だけにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1a_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1a_Dec</Label>
+    <String>モンスター・アイランドは 大成功を収めました。 事故はわずかしか 起きておらず、 それも観光客の 自業自得だと 広く見なされています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% コロニーの収入[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1c_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1c_Dec</Label>
+    <String>モンスター・アイランドへの立ち入りを我々の科学チームに限ったことで、 彼らは怪物と 裂け目そのものをこれまでにないほど自由に調べられるようになり、 いくつもの 画期的な 発見につながりました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +30% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1d_Name</Label>
+    <String>危機: 怪物の亀裂 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_1d_Dec</Label>
+    <String>残念ながら、 モンスター・アイランドの 研究者たちが 油断したせいで、 何体かの怪物が本土へ 逃げ出してしまいました。 現地の当局は島に核攻撃を 加えて対応し、 亀裂は崩壊しましたが、 我々の最も 貴重な研究施設の一つも 破壊されてしまいました。 当然、 中にいた 研究者たちもろともです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -10% 人口、 50ターンの間 -50% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Name</Label>
+    <String>危機: 怪物の亀裂(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の怪物の一部は 制御できるようになりましたが、 ほかの怪物は 我々のあらゆる努力に、 しばしば 激しく抵抗しています。 さらに、 怪物は裂け目から次々と 現れ続けており、 研究者たちは、 島にはもうすぐ怪物を 収める 余地がなくなるのではないかと懸念しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice1Dec</Label>
+    <String>怪物たちを荷役獣として 使ってみる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice2Dec</Label>
+    <String>怪物たちを兵器に変える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2a_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2a_Dec</Label>
+    <String>怪物たちは、 大規模な解体作業や、 テラフォーミングの中でも 特に危険な工程に使うと、 なかなか役に 立つことがわかりました。 テラフォーミングを 必要としているほかの 惑星へ、 怪物の輸出も 始めています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +30% コロニーの収入、 +1 タイル[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2c_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2c_Dec</Label>
+    <String>怪物たちを、 動く破壊の兵器へと 変えることに 成功しました。 これがあれば、 今後の侵攻では大きな、 そして映画さながらの 優位に立てるでしょう。
+
+[COLOR=UIDefaultHighlight]全体への効果: 100ターンの間 +10% 軍務、 +10% 抵抗力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2d_Name</Label>
+    <String>危機: 怪物の亀裂 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_2d_Dec</Label>
+    <String>残念ながら、 怪物を飼いならす試みは 失敗し、 むしろ怪物たちをはるかに 危険な 存在にしてしまいました。 多くの怪物が 教え込まれたことを使って 島から脱走し、 制圧されるまでに コロニーの広い範囲を 恐怖に陥れました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -33% 人口[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Name</Label>
+    <String>危機: 怪物の亀裂(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Dec</Label>
+    <String>{PLANETNAME}で怪物を 封じ込めるために 巨大ロボットを使う作戦は 成功しただけでなく、 その壮絶な戦いの映像が 惑星外へ持ち出され、 爆発的な 話題になっています。 今では観光客が、 それもしばしば非常に 裕福な観光客が島に次々と 押し寄せ、 戦いを見せろと 要求してくる事態に 対処しなければなりません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice1Dec</Label>
+    <String>危険は冒せない。 罪のない命を 危険にさらさないよう、 裂け目を封鎖する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice2Dec</Label>
+    <String>それなら、 怪物との戦いを 正式なスポーツにしよう。 島を銀河のための 一大スタジアムに変える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3_Choice3Dec</Label>
+    <String>島を封鎖し、 封じ込め作戦の映像の 再配信をすべて禁止する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3a_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3a_Dec</Label>
+    <String>研究者たちは亀裂を 封鎖することができましたが、 代償もありました。 大きなエネルギーの 急上昇が起き、 作業にあたっていた クルーが命を 落としたのです。 とはいえ、 悪い知らせばかりではありません。 彼らの尽力により、 この亀裂が一種の 制御された ワームホールであることがわかりました。 研究者たちは、 この知見を使って ハイパードライブの性能を 高められると 考えています。
+
+[COLOR=UIDefaultHighlight]全体で +1 艦船の速度[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3b_Name</Label>
+    <String>危機: 怪物の亀裂 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3b_Dec</Label>
+    <String>ある意味では、 失敗しました。 {PLANETNAME}の裂け目を 封鎖しようとしている 最中に爆発が起き、 モンスター・アイランドがまるごと別の宇宙へ吸い込まれてしまったのです。 怪物も 裂け目もなくなりましたが、 爆発で コロニーそのものもかなりの部分が壊滅しました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -33% 人口[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3c_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3c_Dec</Label>
+    <String>今では 「モンスター・リーグ」と 呼ばれているこの戦いは、 大成功を収めています。 裂け目は挑戦に 応えるかのように、 現れる怪物がどんどん 巨大になっています。 まあ、 そのぶんクレジットが 増えるだけですよね?
+
+[COLOR=UIDefaultHighlight]+33% コロニーの収入[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3e_Name</Label>
+    <String>危機: 怪物の亀裂 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Fissure_Choice_3e_Dec</Label>
+    <String>怪物の戦いの違法配信は 止められたようで、 既存の映像もほとんどが 偽物として 片づけられています。
+さらに、 怪物の死骸には研究用にも 商業用にも多くの 用途があることがわかりました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +33% コロニーの収入、 +15% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Name</Label>
+    <String>危機: 傭兵海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Dec</Label>
+    <String>統制が取れ、 恐るべき腕を 持つ新たな海賊の一団が、 我々の文明の境界付近で 活動を始めたという噂が 広まりはじめています。 まだ大きな被害は 出ていませんが、 高まりつつある彼らの 悪名に、 辺境のコロニーの リーダーの多くが懸念を 抱いています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice1Dec</Label>
+    <String>奴らがどこから 来ているのかを突き止め、 根元から断つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice2Dec</Label>
+    <String>腕の立つ殺し屋なら、 使い道があるかもしれない。 この海賊たちを 雇えないか試してみる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice3Dec</Label>
+    <String>いかなる形の海賊行為も 決して許さない。 奴らを追い詰めて 始末する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Name</Label>
+    <String>危機: 傭兵海賊(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Dec</Label>
+    <String>謎の新たな海賊を 調査したところ、 奴らは我々の 境界内のどこかにある、 隠された惑星の基地を 拠点に 活動していることがわかりました。
+海賊たちが 集められる資源の 量からすると、 その惑星はかなり質の 高い惑星のようです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice1Dec</Label>
+    <String>海賊を追い詰めろ。 ただし、 自分たちの 惑星から出ないと 約束するなら、 その惑星には手を出すな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice2Dec</Label>
+    <String>海賊を見つけ出し、 奴らの惑星の場所を 吐かせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1_Choice3Dec</Label>
+    <String>強大になりすぎる前に、 海賊の惑星を見つけて 破壊しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1a_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1a_Dec</Label>
+    <String>司令官たちから、 一部成功との報告が 入りました。 海賊の主力部隊を捕らえ、 艦船も 数隻回収できました。 しかし、 敵の基地の場所は 突き止められませんでした。
+
+[COLOR=UIDefaultHighlight]フリゲート1隻、 砲艦2隻、 バトルアックス1隻。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1c_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1c_Dec</Label>
+    <String>海賊の大半を追跡し、 彼らの秘密基地を 突き止めました。
+ほとんど労せず基地を 制圧できましたが、 一部の海賊は 逃げおおせました。 彼らはかなり 怒っています。
+
+[COLOR=UIDefaultHighlight]新たな惑星を発見。 少数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1d_Name</Label>
+    <String>危機: 傭兵海賊 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1d_Dec</Label>
+    <String>海賊の基地は 突き止めましたが、 残念ながら 到着したときには、 彼らはすでに 惑星から逃げ 去っていました。 残された罠のせいで、 惑星はほとんど 居住不能になっています。
+
+[COLOR=UIDefaultHighlight]低レベルの惑星を発見。 多数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1e_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_1e_Dec</Label>
+    <String>海賊の秘密基地を 突き止め、 小惑星をいくつか 落としてやりました。 もう二度と 使えないでしょう。 さらに、 到着時にまだ軌道上にいた 艦船を数隻鹵獲しました。
+
+[COLOR=UIDefaultHighlight]フリゲート2隻を獲得[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Name</Label>
+    <String>危機: 傭兵海賊(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Dec</Label>
+    <String>謎の新たな海賊を 追跡するうちに、 その大半が我が軍の 元軍人であることが 判明しました。 諜報員の報告によると、 多くは軍に 戻る意思がありそうですが、 すでに筋金入りの 犯罪者となり、 反乱よりはるかに重い罪を 犯している者もいます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice1Dec</Label>
+    <String>これ以上罪を 犯さない限り、 全員に免責を与えると申し 出ろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice2Dec</Label>
+    <String>最悪の罪人を 引き渡すなら、 誠実な者たちは両手を 広げて迎え入れよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2_Choice3Dec</Label>
+    <String>全員が脱走兵だ。 あんな連中は要らん。 皆殺しにしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2c_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2c_Dec</Label>
+    <String>海賊たちはしぶしぶ 最重要指名手配犯を 引き渡し、 危機はほぼ流血なしに 収束しました。 逃げたのは 1隻だけですが、 銀河の海賊が 1隻増えたところで大した 問題ではありません。
+
+[COLOR=UIDefaultHighlight]戦艦1隻と フリゲート2隻を獲得。 海賊1隻があなたの領域に スポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2d_Name</Label>
+    <String>危機: 傭兵海賊 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_2d_Dec</Label>
+    <String>一部の海賊は最悪の罪人を 引き渡すつもりでしたが、 最悪の罪人が 最悪なのにはそれなりの 理由がありました。 凶暴で、 はるかに重武装だった 彼らは、 裏切り者たちをあっという 間に始末しました。 残った海賊たちは、 今や我々にひどく腹を 立てています。
+
+[COLOR=UIDefaultHighlight]多数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Name</Label>
+    <String>危機: 傭兵海賊(パート2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Dec</Label>
+    <String>謎の新たな海賊との対決は 比較的うまくいき、 多数を捕らえました。 その多くは我が軍の 元軍人のようで、 我々の装備と訓練を使い、 彼らが窮屈すぎると 感じる我々の社会の外で 新たな生活を 築こうとしています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice1Dec</Label>
+    <String>彼らを軍に 復帰させるよう試みろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice2Dec</Label>
+    <String>よかろう。 我々の境界の 外でやる限り、 見て見ぬふりをすると 伝えてやれ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3_Choice3Dec</Label>
+    <String>海賊どころか、 脱走兵で 犯罪者というわけか。 皆殺しにしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3a_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3a_Dec</Label>
+    <String>海賊の大半は少数の艦船を 連れて軍に 戻ってきましたが、 ほかの者たちは 辺境のさらに奥へ 逃げました。 いずれ 問題になるのではないかと 懸念しています。
+
+[COLOR=UIDefaultHighlight]戦艦1隻と フリゲート2隻を獲得。 少数の海賊部隊があなたの 領域にスポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3b_Name</Label>
+    <String>危機: 傭兵海賊 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3b_Dec</Label>
+    <String>軍への復帰に興味を 示す海賊はいないようで、 こちらから 接触したことで、 かえって我々を 強く警戒するようになりました。 次に姿を見せるときは、 攻撃してくるのではないかと懸念しています。
+
+[COLOR=UIDefaultHighlight]多数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3c_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3c_Dec</Label>
+    <String>海賊たちは意図を 汲み取り、 我々の境界の外へ 移ったようです。 それどころか、 今では我々の敵に大いに 迷惑をかけているようです。 これは勝ちと 言っていいでしょう。
+
+[COLOR=UIDefaultHighlight]+20 実用主義[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3e_Name</Label>
+    <String>危機: 傭兵海賊 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pirates_Choice_3e_Dec</Label>
+    <String>海賊の主力部隊を 捕らえることができました。 いえ、 撃滅しました。 それも悪くありません。 とはいえ、 艦船を 数隻回収できました。
+
+[COLOR=UIDefaultHighlight]フリゲート1隻、 砲艦2隻、 バトルアックス1隻を 獲得。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Name</Label>
+    <String>危機: 突然変異</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Dec</Label>
+    <String>{PLANETNAME}から、 コロニー内で 発生する突然変異の数が 予想外に増加しているとの 報告がありました。 何かが惑星の生物群系を 汚染していることは 突き止めたものの、 発生源は 特定できていません。 分かっているのは、 それが 自然現象ではないらしいということだけです。
+奇妙なことに、 突然変異の大半は入植者に 差し引きでプラスの 効果をもたらしており、 死亡率は非常に 低いのです。 そのため、 意図的に 引き起こされているという 地元の 考えはますます 強まっています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice1Dec</Label>
+    <String>調査隊を送って突然変異の 原因を突き止め、 阻止しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice2Dec</Label>
+    <String>調査隊を送って突然変異を 研究し、 阻止する必要があるかを 確かめろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice3Dec</Label>
+    <String>調査隊を送って突然変異を 引き起こしている者を 見つけ出し、 仕事を与えてやれ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Name</Label>
+    <String>危機: 突然変異(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Dec</Label>
+    <String>{PLANETNAME}の調査官が、 最近の突然変異の発生源を 突き止めました。 我々の研究者の一部が 独断で、 生物の遺伝子を 改変するよう プリカーサー・ナノマシンを再プログラムする方法を見つけたようです。 称賛に値する成果ですが、 そのナノマシンを 一般市民の間に 放ったことで、 評価はいくらか差し 引かれます。
+幸い、 ナノマシンは 自己複製せず、 数に限りがあったため、 被害は限定的でした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice1Dec</Label>
+    <String>研究者たちを逮捕し、 自分たちのしたことを元に 戻す作業に当たらせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice2Dec</Label>
+    <String>研究者たちを逮捕し、 彼らが蓄えた プリカーサー・ナノマシンを押収しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1_Choice3Dec</Label>
+    <String>研究者たちを逮捕し、 その研究成果を軍に 引き渡せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1a_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1a_Dec</Label>
+    <String>研究者たちは、 秘密の実験による悪影響の 修正に大いに 協力してくれました。
+残っていた プリカーサー・ナノマシンまで引き渡してくれました。
+何より、 {PLANETNAME}の生活は 元どおりになりました。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で+5% 研究、 +1 プリカーサー・ナノマシン。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1c_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1c_Dec</Label>
+    <String>研究者たちを阻止し、 地元当局に 引き渡すことができました。 それだけでなく、 彼らが隠し持っていた プリカーサー・ナノマシンも見つけ出しました。
+
+[COLOR=UIDefaultHighlight]+10 実用主義、 +10 プリカーサー・ナノマシン[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1d_Name</Label>
+    <String>危機: 突然変異 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1d_Dec</Label>
+    <String>研究者たちは 逮捕される前に我々の 動きを察知し、 残りの プリカーサー・ナノマシンを大気中に放出しました。
+実験は止められましたが、 彼らの行為が{PLANETNAME}に 長期的にどんな 結果をもたらすかは 分かりません。
+
+[COLOR=UIDefaultHighlight]50ターンの間、 +10% 研究、 -5% 生産、 -10% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1e_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}で独断行動をしていた 研究者たちを逮捕し、 阻止しました。 彼らの研究は我が軍の 関係者にとって大いに 啓発的で、 これを使えば兵士の 戦闘能力を大幅に、 そしておおむね安全に 強化できると 考えています。
+
+[COLOR=UIDefaultHighlight]全体効果: 100ターンの間、 +10% 軍務、 +10% 抵抗力[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Name</Label>
+    <String>危機: 突然変異(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の調査官によると、 コロニーで 起きている奇妙な 突然変異の波は、 感染した者の遺伝子を 再構成するよう何者かが プログラムした プリカーサー・ナノマシンによるものでした。
+
+すべての改変が 当事者にとって 有益なわけではありませんが、 大半は有益で、 コロニー出身の 研究者たちは、 突然変異はコロニーの 人口にとって差し引きで プラスだと 主張しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice1Dec</Label>
+    <String>本人の知らないうちに 遺伝子をいじられていいはずがない。 誰の仕業か突き止めて 阻止しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice2Dec</Label>
+    <String>誰の仕業か突き止めろ。 その工程をより 安全にするためにな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice3Dec</Label>
+    <String>突然変異で悪い反応が出た 者は、 確実に「処理」しておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2a_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}の突然変異の 原因となった、 独断で 動く研究者グループを 発見しました。 彼らは実験を自白し、 我々は研究を使って自らが 与えた損害を元に 戻すよう、 彼らを 「説得」できました。
+
+[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で+10% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2c_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2c_Dec</Label>
+    <String>{PLANETNAME}の突然変異の 原因となった、 独断で 動く研究者グループを 発見しました。 我々に協力して 工程をより安全にすれば 刑事訴追を免れられると、 彼らを納得させました。
+道徳的には 疑わしいものの、 非常に利益の 大きい取り決めです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+15% 研究、 +15% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2e_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2e_Dec</Label>
+    <String>{PLANETNAME}で不利な突然変異が 生じた者は、 一人残らず住民の 中から「除去」されるよう、 ひそかに手を打ちました。 実験を行っている何者かは 研究を続けているようで、 より有益な突然変異が コロニー全体に 良い効果をもたらしているようです。 製造から研究、 娯楽に至るまで、 あらゆる面で目に 見える向上が見られます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究、 +15% 士気、 +10% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2f_Name</Label>
+    <String>危機: 突然変異 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_2f_Dec</Label>
+    <String>{PLANETNAME}の一般住民から問題の 多いミュータントを 除去しようとした試みは 裏目に出ました。 突然変異は 続いているうえ、 人々は「失踪」の増加を 不安視しています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で50ターンの間、 -10% 士気、 -5% 研究、 -5% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Name</Label>
+    <String>危機: 突然変異(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Dec</Label>
+    <String>{PLANETNAME}で最近発生した 突然変異の原因である、 ならず者の 研究者グループを 発見しました。 彼らはどういうわけか、 プリカーサー・ナノマシンを再プログラムして生物の遺伝子を再構成する方法を身につけていました。
+秘密裏の 手法にもかかわらず、 彼らは大きな成果を 上げており、 プリカーサー・ナノマシンが尽きていなければ、 さらなる成果を 上げていたでしょう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice1Dec</Label>
+    <String>研究者たちを地元当局に 引き渡し、 研究成果をすべて 押収する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice2Dec</Label>
+    <String>研究者たちを雇い、 彼らの研究専用の 公式な研究所を設立する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice3Dec</Label>
+    <String>兵士を強化する突然変異に 専念するなら、 ナノマシンを提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3a_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3a_Dec</Label>
+    <String>研究者たちを阻止し、 地元当局に 引き渡しました。 幸い、 残っていた プリカーサー・ナノマシンを含め、 研究成果の大半も 押収できました。
+
+[COLOR=UIDefaultHighlight]+5 プリカーサー・ナノマシン、 {PLANETNAME}で +25% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3c_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}のならず者の 研究者たちは、 罪の免責と政府の研究所を 提供すると申し出ると、 喜んで日の当たる場所に 出てきました。
+しかし、 この取り決めが漏れると、 一般市民はそれほど 喜びませんでした。 士気にはいくらか 打撃がありそうです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -10% 士気、 +25% 研究、 +25% コロニーの収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3d_Name</Label>
+    <String>危機: 突然変異 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}のならず者の 研究者たちとの交渉は 順調でしたが、 地元の報道機関が彼らの 所業を 突き止めてしまいました。 暴徒が研究施設に押し 入り、 関わった科学者を 一人残らず殺害しました。 残念ながら、 研究成果はすべて失われ、 彼らが持っていた プリカーサー・ナノマシンも失われました。
+言うまでもなく、 我々がこの犯罪者たちと 手を組もうとしていたことを知り、 一般市民もかなり不満を 抱いています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で 100ターンの間 -33% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3e_Name</Label>
+    <String>危機: 突然変異 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mutations_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}のならず者の 研究者たちと内密に 協力し、 我々の科学者は 大きな成果を 上げることができました。 ただ、 この研究の性質を 秘密にしておくのは 予想以上に 高くつきました。 それでも、 最終的な成果はそれに 見合うものになるはずです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 研究、 +15% 生産、 -10% コロニーの収入[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Name</Label>
+    <String>危機: ペインキラー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Dec</Label>
+    <String>我々のコロニーの一つが、 現地の生物圏から感染した 未知の病気に 見舞われています。 この病気は 33%という驚くべき 致死率で入植者の命を 奪っています。 現在は一つの 大陸にとどまっていますが、 放置すればすぐに 惑星全体の 大流行になるおそれがあります。
+この病気の 奇妙な副作用として、 生存者はあらゆる痛みを 感じる能力を 失うようです。 人々はこの病気を 「ペインキラー」と 呼んでいます。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice1Dec</Label>
+    <String>コロニー全体に 広がる前に、 この病気を 食い止めなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice2Dec</Label>
+    <String>惑星外に広がらないよう、 コロニーを隔離する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice3Dec</Label>
+    <String>痛みを感じないだと? 役に立つかもしれない。 生存者を研究しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice3BonusDec</Label>
+    <String>+25 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Name</Label>
+    <String>危機: ペインキラー(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Dec</Label>
+    <String>「ペインキラー」病の 拡大を抑えるのは非常に 困難でした。 最善を尽くしたものの、 病気はコロニー全体に 広がり、 当初の対応チームの多くが 命を落としました。 限られた人員では、 数週間のうちに全住民が 感染するでしょう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice1Dec</Label>
+    <String>病気と闘う志願者を募り、 コロニーを 離れようとする者は 誰であれ隔離する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice2Dec</Label>
+    <String>惑星を封鎖するが、 閉じ込められた人々を 助けるため緊急物資の 輸送を始める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1_Choice3Dec</Label>
+    <String>惑星を完全に隔離し、 脱出しようとする 艦船はすべて破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1a_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}の志願者による 救援部隊は ペインキラー病との戦いで 大きな成果を上げ、 惑星外への拡散を 防ぐことに成功しました。
+さらに、 病気を研究することで 治療法を 見つけただけでなく、 その鎮痛作用を 分離する方法も 発見しました。 これにより、 銀河中の病人やけが人を 癒やす新薬が 生まれるでしょう。
+
+[COLOR=UIDefaultHighlight]+10 実用主義、 全体で +5% 士気、 全体で +5% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1b_Name</Label>
+    <String>危機: ペインキラー ーー 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1b_Dec</Label>
+    <String>{PLANETNAME}の志願者部隊のほとんどが病気に倒れました。 さらに悪いことに、 大流行の知らせが広まると 各地で暴動が起き、 症状があると 疑われただけの者まで 殺されました。 この悲劇の唯一の救いは、 病気がついに 根絶されたらしいことです。
+
+[COLOR=UIDefaultHighlight]惑星の人口が半減、 25ターンの間 -50% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1c_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}への物資投下は大成功を 収めました。 ペインキラー病は完全に 制圧され、 現地の研究者たちは、 まもなく治療法が 見つかると考えています。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で +10% 研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1e_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}でのペインキラー病の 流行は終息しました。 残念ながら惑星の住民は 壊滅的な被害を 受けましたが、 病気が惑星外に広がるのは 防ぐことができました。
+もっと多くの人を 救えたのかどうかは、 決して 分からないでしょう。 ですが、 事態がはるかに 悪くなっていた 可能性があったことは 確かです。
+
+[COLOR=UIDefaultHighlight]+33 実用主義、 -33% 人口。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Name</Label>
+    <String>危機: ペインキラー(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の研究者たちから報告が 届きました。 「ペインキラー」病は コロニー全体に 広がりましたが、 致死率は大幅に 下がったようです。
+しかし研究者たちは、 こうした 対策をもってしても、 病気が惑星外に漏れ 出す危険はまだ大きいと 懸念しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice1Dec</Label>
+    <String>惑星を封鎖するが、 閉じ込められた人々を 助けるため緊急物資の 輸送を始める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice2Dec</Label>
+    <String>惑星を完全に隔離し、 脱出しようとする 艦船はすべて破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice3Dec</Label>
+    <String>彼らは 追い詰められているはずだ。 我々が軍の兵員を 募集していることを確実に 知らせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Name</Label>
+    <String>危機: ペインキラー(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Dec</Label>
+    <String>「ペインキラー」病による コロニーの被害は甚大で、 人口は少なくとも3分の 1減少しました。 しかし生存者は、 身体的な痛みを 感じなくなったことを 除けば、 まったくの 健康体のようです。
+ただし、 彼らは惑星を封鎖して 自分たちを実験台扱いした 我々の決定に、 まったく 納得していません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice1Dec</Label>
+    <String>軍に人道支援物資を 届けさせ、 我々が彼らを 支援していることを 伝えろ。 我々に 加わってくれるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice2Dec</Label>
+    <String>それには理由があるのだ。 研究者を送り込み、 このウイルスの鎮痛作用を 調べさせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3_Choice3Dec</Label>
+    <String>惑星を出る唯一の方法は 兵士になることだと 伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3a_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}の地上への物資輸送は、 ペインキラー病の 生存者たちに 歓迎されました。 彼らの多くは、 荒廃した 惑星から出る手段を 求めているだけです。 幸い、 彼らの 特異な体質のおかげで、 貴重な 新兵になってくれています。
+
+[COLOR=UIDefaultHighlight]全体で +15% 軍務、 {PLANETNAME}で +25% 抵抗力、 -15% 人口。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3b_Name</Label>
+    <String>危機: ペインキラー ーー 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3b_Dec</Label>
+    <String>気前よく支援物資を 送ったにもかかわらず、 {PLANETNAME}の生存者たちは総じて 軍に加わることに 関心がないようです。 それどころか、 まったく逆の 事態になっています。 この大流行の犠牲者たちは 期待どおりの 冷酷な戦士であることを 示していますが、 その矛先は我々の 募集担当者に 向けられています。
+
+[COLOR=UIDefaultHighlight]-33% 人口、 50ターンの間 -50% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3c_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3c_Dec</Label>
+    <String>研究者たちは、 「ペインキラー」病の 犠牲者を研究して 興味深い発見をいくつか 成し遂げました。 このウイルスの痛みへの 耐性作用を分離し、 軍事と医療の両分野で 大いに役立てられると 考えています。
+残念ながら、 {PLANETNAME}の住民はこの 知識のために 恐ろしい代償を 払いました。
+
+[COLOR=UIDefaultHighlight]全体で +10% 研究、 全体で +5% 軍務、 {PLANETNAME}で -33% 人口。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3e_Name</Label>
+    <String>危機: ペインキラー ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Pandemic_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}の状況はあまりに 絶望的になり、 人々は病気を生き延びて 免疫を得れば惑星を 出られると期待して、 わざと自らに 感染させ始めました。
+これは募集担当者にとって 好都合でした。 痛みを感じなくなり、 惑星を出るために 志願する兵士には 事欠かなくなったのです。
+
+[COLOR=UIDefaultHighlight]全体で +15% 軍務、 {PLANETNAME}で -33% 人口。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Name</Label>
+    <String>危機: 野放しの殺人鬼</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Dec</Label>
+    <String>最近、 {PLANETNAME}で起きた一連の 殺人事件が我々の耳に 入りました。 地元当局は 容疑者どころか犯行の 動機すら 見つけられずにいますが、 被害者全員の脳が完全に 摘出されていることと 何か関係があるかもしれないと指摘しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice1Dec</Label>
+    <String>地元の研究施設を 調査しろ。 それほど多くの脳を 必要とする者に 心当たりがあるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice2Dec</Label>
+    <String>地元当局そのものを 調査しろ。 何かを隠しているに 違いない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice3Dec</Label>
+    <String>なぜ脳なのか? それを説明する手がかりを 見つけられるか、 研究者を派遣して 調べさせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice3BonusDec</Label>
+    <String>+25 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Name</Label>
+    <String>危機: 野放しの殺人鬼(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Dec</Label>
+    <String>捜査官たちは、 地元の研究施設で 行方不明の脳を 発見しましたが、 殺人犯の居場所は 突き止められませんでした。
+唯一の手がかりは匿名の 情報提供で、 この施設が銀河でも屈指の 研究施設であり、 最近の多くの ブレイクスルーを 生み出してきたのは 偶然ではない、 とほのめかしています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice1Dec</Label>
+    <String>そんなことは何の 意味もない。 どんな犠牲を払ってでも 殺人犯を見つけ出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice2Dec</Label>
+    <String>殺人がやめば捜査を 打ち切るかもしれない、 と大々的に知らしめろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice3Dec</Label>
+    <String>殺人犯を見つけ出せ。 研究の推進に脳が 必要なら、 我々が提供できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1a_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}の殺人犯が 見つかりました。 残念ながら、 犯人は我々の最も 優秀な研究者の一人で、 犠牲者の脳を使って新種の ニューラルコンピューターを作っていたのです。 実験が終わったため、 この惑星の研究能力は 低下するとみられます。
+
+[COLOR=UIDefaultHighlight]+20 実用主義。 {PLANETNAME}で25ターンの間、 +10% 士気、 -25% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1c_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1c_Dec</Label>
+    <String>我々のメッセージは 届いたようですが、 誰に届いたのかはまだ 分かりません。 殺人は突然止み、 {PLANETNAME}の生活は平常に 戻りつつあるようです。 興味深いことに、 脳が見つかった 研究センターの産出量が 急に増えています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+10% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1e_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1e_Dec</Label>
+    <String>ひそかに調べを進めた 結果、 {PLANETNAME}の殺人犯を 突き止めました。 犯人は我々の最も 優秀な研究者の一人で、 生きた本物の脳を使って 新種の ニューラルコンピューターを作っていました。 完成に必要なものは、 町の治安の悪い地区へ 何度か足を 運ぶだけですべてそろえてやれました。
+
+[COLOR=UIDefaultHighlight]+20 悪意。 {PLANETNAME}で+20% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1f_Name</Label>
+    <String>危機: 野放しの殺人犯 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_1f_Dec</Label>
+    <String>殺人犯は見つけましたが、 研究成果を我々と 分かち合う 気はないようでした。 とはいえ、 彼が悪行の末に 組み立てていた ニューラルコンピューターの試作機からいくつか学ぶことができました。 それに、 彼自身の脳も処理能力の 良い足しになるでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+1% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Name</Label>
+    <String>危機: 野放しの殺人鬼(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の捜査官によると、 コロニーの評判を 守るため、 政府内の何者かが殺人を 隠蔽しているようです。 {PLANETNAME}は我々のコロニーの 中でも 成功している部類で、 とりわけ研究の質では 際立っています。
+上層部か、 それに近い誰かが、 この殺人が世間に知れ 渡るのを 防ごうとしています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice1Dec</Label>
+    <String>ただちに協力しなければ、 この殺人事件をGNNの トップニュースにすると 政府に伝える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice2Dec</Label>
+    <String>隠蔽を主導している者を 突き止め、 逮捕する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2_Choice3Dec</Label>
+    <String>地元の問題のようだ。 彼ら自身に対処させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2a_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}での殺人は 突然止みました。 興味深いことに、 統治者の兄弟が 運営するコロニーの 著名な研究センターの 産出量も急に 増えています。 無関係とは思えませんが、 これ以上深入りするのはやめておきます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2b_Name</Label>
+    <String>危機: 野放しの殺人犯 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2b_Dec</Label>
+    <String>{PLANETNAME}での殺人は 突然止みましたが、 コロニーの統治者と、 最も生産性の 高い研究施設の 責任者がそろって忽然と 姿を消しました。
+おそらく 偶然ではないでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間、 -10% 士気、 -10% 生産、 -10% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2c_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2c_Dec</Label>
+    <String>驚いたことに、 殺人を隠蔽していたのは コロニーの 統治者本人でした。 彼は職を解かれましたが、 何も悪いことはしていないと否定しています。
+興味深いことに、 彼の兄弟が 運営するコロニーの 著名な研究センターの 産出量も急に 増えています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2e_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_2e_Dec</Label>
+    <String>{PLANETNAME}での殺人は大幅に 減りましたが、 止んではいません。 途切れることのない死に、 民間人が 怯え始めています。
+やや明るい、 そしておそらく無関係な 知らせとして、 統治者の兄弟が 運営するコロニーの 著名な研究センターの 産出量が急に 大きく増えました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究、 -5% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Name</Label>
+    <String>危機: 野放しの殺人鬼(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Dec</Label>
+    <String>{PLANETNAME}でひそかに捜査を進めた 結果、 殺された犠牲者の 脳はいずれも、 成功者とは限らないものの 特に知的な市民のもので、 それぞれが何らかの 自由な思想家として 知られていたことが 分かりました。 芸術家、 科学者、 演者などです。
+現時点では、 何者かがこれらの脳を 取り出し、 その共通点を 突き止めようとしているとみています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice1Dec</Label>
+    <String>偉大な頭脳を 守らねばならない。 何としても殺人犯を 見つけ出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice2Dec</Label>
+    <String>研究者たちにも、 殺人犯が何を 探しているのか突き 止めさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice3Dec</Label>
+    <String>殺人犯を見つけ出す。 脳で研究がはかどるなら、 こちらで 提供してやればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3c_Name</Label>
+    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3c_Dec</Label>
+    <String>犠牲者の脳の共通点を 調べるうちに、 地元のある研究所にたどり 着きました。 そこの科学者たちは、 新しいタイプの ニューラルネットワークを 作ろうとしていました。
+このチームのリーダーは、 殺人犯本人ではないにせよ、 少なくとも誰かに金を 払って脳を 集めさせていたようです。 我々は彼を逮捕し、 研究成果を押収しました。 脳の供給がなくても、 有望な研究に見えます。
+
+[COLOR=UIDefaultHighlight]100ターンの間、 +15% 全体の研究[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3d_Name</Label>
+    <String>危機: 野放しの殺人犯 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Murderer_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}で失われた脳を 追跡するチームを 結成したことが知れ 渡ると、 殺人は突然止みました。
+残念ながら、 ほぼ同じ時期に、 コロニーの統治者と惑星で 最も生産性の 高い研究施設の 責任者もそろって姿を 消しました。 ひとまずはこれを 偶然として、 この件は 終わりにしておきます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間、 -10% 士気、 -10% 生産、 -10% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Name</Label>
+    <String>危機: 傑出した艦長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Dec</Label>
+    <String>完成間近の オーバーロード級艦船が、 造船所から盗まれました。
+
+奇妙なことに、 この脱走艦の艦長は我々の 中でも屈指の人物と 評されています。 実際、 彼は調査船の指揮で 大きな成果を上げた 任務から 最近戻ったばかりで、 その間の経歴は 模範的なものでした。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice1Dec</Label>
+    <String>なぜ艦を盗んだのかを 突き止め、 艦を返すよう説得する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice2Dec</Label>
+    <String>脱走者を追跡し、 力ずくで艦を取り戻す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice3Dec</Label>
+    <String>脱走者を追い詰めて 処刑する。 必要なら艦も破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Name</Label>
+    <String>危機: 傑出した艦長 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Dec</Label>
+    <String>艦長は我々の呼びかけに 応じませんが、 上官たちから話を 聞いたところ、 彼は出発前に、 前回の任務で調査した ワームホールへ 戻らなければならないと 話していたそうです。 どうやら「銀河の未来」が 彼にかかっているらしいのです。
+脱走の前、 上官たちは彼に心理鑑定を 受けさせることも 検討していましたが、 これほど尊敬される艦長の 評判を傷つけたくないと、 ためらっていたとのことです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice1Dec</Label>
+    <String>ほかの誰も 危険にさらさないかぎり、 艦長がワームホールへ 向かうのを許す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice2Dec</Label>
+    <String>上官たちを送り、 艦長を説得させる。 彼らなら艦長のことを 分かっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1_Choice3Dec</Label>
+    <String>ワームホールを封鎖し、 何としても艦長の進入を 阻止する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1a_Name</Label>
+    <String>危機: 傑出した艦長 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1a_Dec</Label>
+    <String>ワームホールに到着して 間もなく、 盗まれた オーバーロードは、 そこから姿を 現しかけていた 巨大な宇宙生物を 迎え撃ち、 交戦しました。
+オーバーロードは 勝利したものの 大きな損傷を受け、 そのままワームホールへ 突入しました。 監視員たちが 引き上げようとしたそのとき、 艦が再び姿を 現したのです。
+
+[COLOR=UIDefaultHighlight]オーバーロードを鹵獲。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1c_Name</Label>
+    <String>危機: 傑出した艦長 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1c_Dec</Label>
+    <String>盗まれたオーバーロードの 艦長は、 かつての提督の乗艦を 受け入れました。 ところが提督が反逆した 艦長を説得する前に、 艦はワームホールに 到着し、 そこでは巨大な宇宙怪獣が 姿を現しかけていました。 艦長の言っていたことは 本当だったのです!
+オーバーロードは怪物と 交戦して勝利したものの 大きな損傷を受け、 そのままワームホールへ 突入しました。 監視員たちが 引き上げようとしたそのとき、 艦が再び姿を現しました。 しかも、 永遠に失われたと 思っていた我々の 調査船3隻を 引き連れていたのです。
+
+[COLOR=UIDefaultHighlight]オーバーロードを鹵獲、 調査船3隻を発見。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1d_Name</Label>
+    <String>危機: 傑出した艦長 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1d_Dec</Label>
+    <String>盗まれたオーバーロードの 艦長は、 かつての提督の乗艦を 受け入れ、 長い話し合いの末に 指揮権を提督に 引き渡すことに 同意しました。
+残念ながら、 その最中に ワームホールから 宇宙怪獣が出現しました。 怪獣は、 困惑した提督が指揮を 執るオーバーロードをたちまち破壊し、 我々の銀河へと 逃げ去りました。
+
+[COLOR=UIDefaultHighlight]大型の宇宙怪獣が 1体出現。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1e_Name</Label>
+    <String>危機: 傑出した艦長 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_1e_Dec</Label>
+    <String>ワームホールの封鎖に 成功し、 盗まれたオーバーロードを 奪還しました。 残念ながら、 我々が脱走者に気を 取られている間に、 巨大な宇宙怪獣がその 現象から姿を現し 始めました。
+攻撃のさなか、 脱走した艦長は爆薬を 満載したシャトルで 脱出し、 それで宇宙怪獣に 体当たりしました。 その爆発で怪獣は死に、 ワームホールも永遠に 崩壊しました。
+
+[COLOR=UIDefaultHighlight]オーバーロードを鹵獲[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Name</Label>
+    <String>危機: 傑出した艦長 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Dec</Label>
+    <String>艦の位置を突き止め、 乗組員の一人と連絡を 取ることに成功しました。 彼女によると、 艦長は正気を失っており、 艦をワームホールへ 向かわせているそうです。 艦長は、 艦でそのワームホールを 通らなければならない、 我々の文明の 未来がそれにかかっていると主張しているとのことです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice1Dec</Label>
+    <String>上官たちを送って艦長と 話をさせる。 ただし、 必要なら艦を 止められるよう 備えておく。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice2Dec</Label>
+    <String>艦がワームホールへ 向かうのを許す。 何も起きなければ、 可能なかぎり艦と乗組員を 生きたまま確保する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice3Dec</Label>
+    <String>艦を引き渡すよう 要求する。 応じなければ、 ワームホールに着く前に 破壊する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2e_Name</Label>
+    <String>危機: 傑出した艦長 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2e_Dec</Label>
+    <String>奪われたオーバーロードの 艦長は艦の引き渡しを 拒んだため、 やむなく交戦しました。 ところが戦闘の最中、 ワームホールから巨大な 宇宙怪獣が姿を現し 始めたのです。
+その時、 脱走した艦長は交戦を 打ち切り、 爆薬を満載したシャトルを 怪物に突入させました。 その爆発は怪物を 倒しただけでなく、 ワームホールを永久に 崩壊させました。
+
+[COLOR=UIDefaultHighlight]オーバーロードを鹵獲[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2f_Name</Label>
+    <String>危機: 傑出した艦長 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_2f_Dec</Label>
+    <String>奪われたオーバーロードの 艦長は艦の引き渡しを 拒みました。 やむなく交戦し、 艦を撃沈しました。
+ところが戦闘の最中、 数体の大型宇宙怪獣が ワームホールから現れ、 我々の宇宙へ 逃げ出しました。 あの狂った艦長の 言い分には、 何か根拠があったのかもしれません。
+
+[COLOR=UIDefaultHighlight]大型の宇宙怪獣が 数体出現した。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Name</Label>
+    <String>危機: 傑出した艦長 (その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Dec</Label>
+    <String>艦の所在を突き止め、 乗員の一人を 救出しました。 彼女によれば、 艦長は正気を失っており、 艦をワームホールへ 向かわせているとのことです。 艦長は、 艦をワームホールに 通さなければならない、 我々の文明の 未来がそれにかかっている、 と主張しているそうです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice1Dec</Label>
+    <String>ワームホールを封鎖し、 何としても艦の進入を 阻止しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice2Dec</Label>
+    <String>艦の引き渡しを要求しろ。 応じなければ、 ワームホールに着く前に 撃沈しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3_Choice3Dec</Label>
+    <String>艦を撃沈しろ。 たとえ最も 優秀な者であっても、 脱走は許されない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3e_Name</Label>
+    <String>危機: 傑出した艦長 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Deserters_Choice_3e_Dec</Label>
+    <String>奪われたオーバーロードを 捕捉し撃沈しましたが、 戦闘の最中、 巨大な 宇宙怪獣のようなものが ワームホールから姿を現し 始めました。 生き残った艦船が ワームホールを 崩壊させましたが、 怪物のうち一体が我々の 宇宙へ逃げ出しました。
+
+[COLOR=UIDefaultHighlight]大型の宇宙怪獣が 1体出現した。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Name</Label>
+    <String>危機: 狂った統治者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Dec</Label>
+    <String>{PLANETNAME}の統治者が、 非常に常軌を逸した行動を 取り始めました。 コロニーに奇妙な布告を 出し、 都市全体でのパーティーを 義務づけているとの報告が 届いています。 集団幻覚や、 市民が 路上から消えるといった 報告もあります。
+とはいえ、 この狂った 統治者のたくらみは功を 奏しているようで、 {PLANETNAME}の生産は 最近驚くほど 伸びています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間 +10% 生産[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice1Dec</Label>
+    <String>正気の沙汰とは思えない。 ただちに統治者を 交代させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice2Dec</Label>
+    <String>捜査官を送り、 統治者の狂気に 何か筋道があるのか 確かめろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice3Dec</Label>
+    <String>統治者には狂った計画を 続けさせておけ。 うまくいっているようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Name</Label>
+    <String>危機: 狂った統治者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Dec</Label>
+    <String>{PLANETNAME}の狂った統治者の後任を 送りましたが、 彼女は到着して 間もなく姿を消しました。
+現統治者は、 後任が犯罪者に 誘拐されたと発表し、 何としても犯人を 見つけると誓っています。
+その間にも、 コロニーからは以前にも 増して高い生産性が 報告されています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間 さらに +10% 生産、 -5% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice1Dec</Label>
+    <String>失踪の黒幕は明らかに 狂った統治者だ。 軍を送り込み、 力ずくで排除しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice2Dec</Label>
+    <String>それは怪しいな。 捜査官を送り込み、 実際に何が 起きているのか突き 止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice3Dec</Label>
+    <String>生産性がさらに 上がっただと? 好きにやらせておくのがいいかもしれないな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1a_Name</Label>
+    <String>危機: 狂った統治者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1a_Dec</Label>
+    <String>我が軍は{PLANETNAME}に到着し、 狂った統治者を 逮捕しました。 統治者は上水道を通じて、 惑星の全住民に薬物を 投与していたことが 判明しました。 彼自身も含めてです。
+使われた薬物は人々を 「活性化」させるよう 調合されており、 実際にその 効果はあったようです。 ただし住民のごく一部は、 そのまま死亡しました。
+事態は元に 戻せるはずですが、 惑星の 住民はしばらく離脱症状に 苦しむことになるでしょう。
+
+[COLOR=UIDefaultHighlight]+25 慈悲、 {PLANETNAME}で10ターンの間 -50% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1e_Name</Label>
+    <String>危機: 狂った統治者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1e_Dec</Label>
+    <String>{PLANETNAME}の狂った統治者は独自の 手法で惑星の統治を 続けており、 我々の把握する限り、 すべてうまくいっているようです。 惑星はかつてないほど 生産的になっていますが、 人口の成長がマイナスに 転じていることを 考えると、 いつまで続けられるかは 疑問です。
+とはいえ、 人口はいつでも 送り込めます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +15% 生産、 -20% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1f_Name</Label>
+    <String>危機: 狂った統治者 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_1f_Dec</Label>
+    <String>{PLANETNAME}でコロニー全体を襲った 悲劇の知らせが 届きました。
+同地の統治者は、 惑星の生産を高めるために 作られたさまざまな 実験的物質を、 以前から住民に 投与していたことが 判明しました。 しばらくはうまくいっているように見えましたが、 やがて行き過ぎてしまい、 人々は文字どおり死ぬまで 働くようになりました。 その後、 惑星全体で暴動が起き、 統治者とその 役人のほとんどが 殺されました。
+以降、 事態は 落ち着いたようですが、 生産と士気はかなりの 期間低い状態が続くと 見られます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で50ターンの間 -25% 生産と士気[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Name</Label>
+    <String>危機: 狂った統治者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Dec</Label>
+    <String>捜査官たちが{PLANETNAME}に到着し、 狂った統治者に 歓迎されました。
+捜査チームの大半は、 統治者の振る舞いは常軌を 逸しているものの無害だと 確信しているようです。 少なくとも、 まだ残っている者たちは。 捜査チームのうち二人は、 少し前に街のごろつきに 襲われて殺害されました。 統治者は、 犯人は必ず捕まえると 約束しています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間 +10% 生産、 -5% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice1Dec</Label>
+    <String>残った捜査官に命じて 統治者を解任させろ。 母星に連れ戻して罪を 問え。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice2Dec</Label>
+    <String>捜査官たちは 取り込まれた。 軍を送り込み、 統治者を力ずくで 排除しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice3Dec</Label>
+    <String>事故は起きるものだ。 残りの捜査官が彼を 問題ないと見ているなら、 好きにやらせておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2a_Name</Label>
+    <String>危機: 狂った統治者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}の捜査官たちが同地の 統治者を逮捕しました。 統治者は上水道を通じて、 惑星の全住民に薬物を 投与していたことが 判明しました。 彼自身も含めてです。
+使われた薬物は人々を 「活性化」させるよう 調合されており、 実際にその 効果はあったようです。 ただし住民のごく一部は、 そのまま死亡しました。
+事態は元に 戻せるはずですが、 惑星の 住民はしばらく離脱症状に 苦しむことになるでしょう。
+
+[COLOR=UIDefaultHighlight]+25 実用主義、 {PLANETNAME}で10ターンの間 -50% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Name</Label>
+    <String>危機: 狂った統治者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Dec</Label>
+    <String>{PLANETNAME}の生産性は 上がり続けていますが、 奇妙な失踪、 集団幻覚、 広範囲にわたる異常行動の 報告は今も続いています。
+さらに気がかりなことに、 惑星の成長率はほぼ完全に 止まっています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間 +10% 生産、 -50% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice1Dec</Label>
+    <String>捜査官を送り、 狂った統治者が 取り返しのつかない害を 与えていないか確かめろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice2Dec</Label>
+    <String>これまでは 何もしないことでうまくいっているようだ。 このままでいこう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3_Choice3Dec</Label>
+    <String>この男が 何をしているのか突き 止めろ。 我々のすべての惑星で 再現できるように。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3a_Name</Label>
+    <String>危機: 狂った統治者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3a_Dec</Label>
+    <String>{PLANETNAME}の統治者は、 以前からコロニー全体に 薬物を投与していたことを 認めました。 統治者は何度も実験を 重ねた末、 上水道に 混ぜることのできる単純な 興奮剤を発見しました。 これを摂取すると、 人々の生産性が 大きく上がるのです。
+研究者たちの協力により、 この新しい興奮剤が 摂取しても 安全であることを 確認できたため、 実験を続けます。 唯一の欠点は、 人々が忙しすぎて 子をもうけなくなったことのようです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で50ターンの間 +10% 生産、 -10% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3e_Name</Label>
+    <String>危機: 狂った統治者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Mad_Governor_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}の統治者は、 以前からコロニー全体に 薬物を投与していたことを 認めました。 統治者は何度も実験を 重ねた末、 上水道に 混ぜることのできる単純な 興奮剤を発見しました。 これを摂取すると、 人々の生産性が 大きく上がるのです。
+その最新版は 驚くほど安全であることが 確かめられており、 確認された唯一の欠点は、 人々が忙しすぎて 子をもうけなくなることです。
+少し手を加えれば、 すべてのコロニーで 使えるように改良できると 考えています。
+
+[COLOR=UIDefaultHighlight]50ターンの間 全体で +10% 生産、 -10% 成長[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Name</Label>
+    <String>危機: ダーク・ハブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Dec</Label>
+    <String>我々の惑星間でも、 境界の外から持ち込まれた 品物についても、 違法な取引が 急増しています。
+噂によれば、 ダーク・ハブと 呼ばれる海賊の宇宙基地が 設立され、 周辺の惑星の犯罪組織の 本拠地のような役割を 果たしているそうです。
+今になって 気づいたということは、 かなり前から 続いていたのでしょう。 どんな危険な取引が 行われているのか、 どれほどのクレジットを 取り損ねているのか、 見当もつきません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice1Dec</Label>
+    <String>宇宙基地を見つけ出して 制圧し、 犯罪者を残らず逮捕しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice2Dec</Label>
+    <String>宇宙基地を見つけ出せ。 この犯罪シンジケートを 追跡し、 詳しく探るのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice3Dec</Label>
+    <String>諜報員を潜入させて基地を 乗っ取れ。 我々が自由に 使える ブラックマーケットが 欲しい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Name</Label>
+    <String>危機: ダーク・ハブ(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Dec</Label>
+    <String>我が軍はダーク・ハブの 所在を突き止めましたが、 そこは大部分が 繁栄する民間の 宇宙基地であることがわかりました。 犯罪組織の影響は 明らかですが、 宇宙基地の 住民のほとんどは普通の 民間人で、 その大多数は我々の惑星の 出身です。
+これにより、 犯罪分子を切り分けて 排除しやすくなることを 期待しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice1Dec</Label>
+    <String>犯罪行為をただちにやめれば、 合法な貿易ハブとして 認めると知らしめよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice2Dec</Label>
+    <String>住民を説得して犯罪分子を 引き渡させよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice3Dec</Label>
+    <String>ステーションを制圧し、 犯罪者を一人残らず 排除せよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1a_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1a_Dec</Label>
+    <String>ダーク・ハブへの恩赦の 申し出は、 驚くほどうまくいきました。 悪名高い犯罪分子の一部は 基地から姿を 消したようですが、 それ以外の者は全員すぐに 応じてくれました。
+これで、 繁栄する貿易基地が手に 入りました。 今後さらに利益を 生むはずです。
+
+[COLOR=UIDefaultHighlight]+15 慈悲、 ダーク・ハブ宇宙基地を 獲得、 50ターンの間 +25% 全貿易収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1c_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1c_Dec</Label>
+    <String>ダーク・ハブ宇宙基地の 住民の大半を説得して 協力させ、 そこで活動していた 犯罪シンジケートを 引き渡させることができました。
+残念ながら、 我々が乗り込む前に、 犯罪者の多くは重武装の 艦船で ステーションから 逃亡しました。
+基地に残った住民はこの 海賊たちの報復を恐れ、 我々に保護を 求めています。 新たな宇宙基地と 引き換えなら、 妥当な話でしょう。
+
+[COLOR=UIDefaultHighlight]ダーク・ハブ宇宙基地を 獲得、 50ターンの間 +25% 全貿易収入、 海賊が出現。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1d_Name</Label>
+    <String>危機: ダーク・ハブ - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1d_Dec</Label>
+    <String>ダーク・ハブの住民の 一部は、 基地にいる危険な犯罪者を 引き渡す意思を 見せていましたが、 犯罪者たちは予想以上に 武装していました。 短く血なまぐさい衝突で、 決着はすぐにつきました。 我々に不利な形で。
+いまや犯罪シンジケートが 基地を完全に掌握し、 防衛のために海賊船を 何隻も呼び寄せています。
+
+[COLOR=UIDefaultHighlight]あなたの領域内に ダーク・ハブ海賊基地が 出現し、 複数の海賊船も現れる。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1e_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1e_Dec</Label>
+    <String>我々の部隊が ダーク・ハブ宇宙基地を 制圧しましたが、 残念ながら犯罪 シンジケートの リーダーたちは、 我々の到着前に重武装の 艦船で逃亡しました。
+おかげで基地は無傷で 確保できましたが、 ここを 価値ある貿易 ハブにしていた者たちは、 当然ながら 皆いなくなってしまいました。
+
+[COLOR=UIDefaultHighlight]ダーク・ハブ宇宙基地を 獲得、 海賊が出現。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1f_Name</Label>
+    <String>危機: ダーク・ハブ - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_1f_Dec</Label>
+    <String>我々の部隊は一時的に ダーク・ハブ宇宙基地を 制圧できましたが、 基地を運営していた 犯罪シンジケートの リーダーたちは、 我々の到着前に重武装の 艦船で逃亡しました。 これらの 艦船はすぐさま基地に 襲いかかり、 ほどなく 破壊してしまいました。 基地の民間人は全滅し、 我々の兵も多くが 失われました。 さらに、 逃亡したシンジケートの 艦船が我々の領域で略奪を 始めています。
+
+[COLOR=UIDefaultHighlight]あなたの領域内に複数の 海賊船が出現する。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Name</Label>
+    <String>危機: ダーク・ハブ(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Dec</Label>
+    <String>我が軍はダーク・ハブの 所在を突き止めましたが、 そこは大部分が 繁栄する民間の 宇宙基地であることがわかりました。 犯罪組織の影響は 明らかですが、 宇宙基地の 住民のほとんどは普通の 民間人で、 その大多数は我々の惑星の 出身です。
+これにより、 犯罪分子を切り分けて 排除しやすくなることを 期待しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice1Dec</Label>
+    <String>住民を説得して犯罪分子を 引き渡させよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice2Dec</Label>
+    <String>ステーションを制圧し、 犯罪者を一人残らず 排除せよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2_Choice3Dec</Label>
+    <String>宇宙基地を制圧して 犯罪者を宇宙に放り出し、 彼らを支援していた者は 全員追放せよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2e_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_2e_Dec</Label>
+    <String>我々の部隊は ダーク・ハブ宇宙基地を 制圧できました。 民間人はすぐに、 基地を牛耳っていた 犯罪シンジケートに 反旗をひるがえし、 基地の確保だけでなく、 そこに駐留していた 海賊船数隻の鹵獲にも 協力してくれました。
+唯一の悪い知らせは、 基地を 価値ある貿易 ハブにしていた者たちの 大半が 殺されてしまったことです。
+
+[COLOR=UIDefaultHighlight]ダーク・ハブ宇宙基地、 フリゲート1隻、 バトルアックス2隻を 獲得。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Name</Label>
+    <String>危機: ダーク・ハブ(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Dec</Label>
+    <String>諜報員が ダーク・ハブ宇宙基地の 位置を突き止め、 基地を運営する現地の 犯罪シンジケートへの 潜入を開始しました。
+残念ながら、 基地には多くの 民間人がおり、 我々の惑星の多くと取引を 続けています。 そのため、 我々の関与を一般市民に 一言も漏らさずに組織を 乗っ取るのは、 難しくなるかもしれません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice1Dec</Label>
+    <String>ああ、 手間がかかりすぎるようだ。 犯罪者を宇宙に放り出し、 彼らを支援していた者は 全員追放せよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice2Dec</Label>
+    <String>我々自身の 犯罪ネットワークを完全に 握り続けられるなら、 評判を落とすリスクを 冒す価値はある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice3Dec</Label>
+    <String>軍を送り込み、 価値あるものはすべて 奪い、 ネズミの巣窟が 大きくなる前に破壊せよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3c_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3c_Dec</Label>
+    <String>諜報員が、 ダーク・ハブ宇宙基地を 拠点とする犯罪 シンジケートを完全に 乗っ取りました。
+手荒な仕事でしたが、 これで彼らの 取引ネットワークへの 裏ルートを得たので、 まもなくさまざまな儲け 話や禁制の技術に手が 届くようになります。
+この取り決めは、 少なくとも秘密を 守れる限り、 大きな 利益をもたらすでしょう。
+
+[COLOR=UIDefaultHighlight]ダーク・ハブ宇宙基地を 獲得、 100ターンの間 +10% 全体の収入と研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3d_Name</Label>
+    <String>危機: ダーク・ハブ - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3d_Dec</Label>
+    <String>ダーク・ハブの シンジケートを 乗っ取ろうとしていた 諜報員の正体が 露見しました。 ダーク・ハブを 仕切る犯罪王は基地を 海賊の聖域と宣言し、 銀河中の 犯罪ネットワークに援軍を 呼びかけています。 さらに、 我々が利益を 得られる限り犯罪行為の 継続を 支援するつもりだったことを、 広く知らしめました。
+これは銀河における我々の 評判に良くない影響を 与えています。
+
+[COLOR=UIDefaultHighlight]-1 外交、 領域内に複数の海賊が スポーン[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3e_Name</Label>
+    <String>危機: ダーク・ハブ - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3e_Dec</Label>
+    <String>我々の部隊が ダーク・ハブ宇宙基地を 破壊しました。 基地は民間人と犯罪者の 双方によって 激しく 守られていましたが、 最終的には我々の艦隊の 敵ではありませんでした。
+残骸からは、 大量のクレジットと、 基地から 密輸されようとしていた 貴重な資源をいくつか 押収できました。
+
+[COLOR=UIDefaultHighlight]+15 悪意、 +2500 クレジット、 +10 アルノール・スパイス。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3f_Name</Label>
+    <String>危機: ダーク・ハブ - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Dark_Hub_Choice_3f_Dec</Label>
+    <String>我々の部隊が ダーク・ハブ宇宙基地を 破壊しました。 基地は民間人と犯罪者の 双方によって 激しく 守られていましたが、 最終的には我々の艦隊の 敵ではありませんでした。 残念ながら、 もっとも頭の 切れる犯罪者の大半は 我々の到着前に逃亡し、 基地にあるとされていた 貴重品の大部分を 持ち去っていました。
+
+
+[COLOR=UIDefaultHighlight]領域内に複数の海賊が スポーン[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Name</Label>
+    <String>危機: 共生体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Dec</Label>
+    <String>{PLANETNAME}の入植者が、 惑星の地中に埋もれた 古代の宇宙船の残骸を 発見しました。 その技術は 我々のどんな 技術もはるかに 超えています。 船内には何千もの 異星生物の遺骸があり、 いずれも腹部の奥深くに 奇妙な生物が 潜り込んでいました。 奇妙なことに、 遺骸の中の生物は何らかの 冬眠状態にあるようです。
+現地の科学者の一人は、 この生物と遺骸の 主がかつて 共生関係にあったことに 気づき、 共生体の一体を 目覚めさせる許可を 求めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice1Dec</Label>
+    <String>失われた 種族をよみがえらせられるなら、 できることはすべきだ。 くれぐれも慎重にな。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice2Dec</Label>
+    <String>生物汚染のリスクは 一切冒せない。 船の調査に 専念するよう伝えよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice3Dec</Label>
+    <String>共生体の一体を 目覚めさせ、 現地の「志願者」と 結合させてみよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Name</Label>
+    <String>危機: 共生体(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Dec</Label>
+    <String>科学者たちは共生体の 一体を目覚めさせることに 成功しましたが、 当初はまったく 意思疎通ができませんでした。
+ところが研究室での 事故の後、 共生体が科学者の一人に 寄生しました。 誰もが驚いたことに、 彼は生き延び、 共生体と結合したのです。
+今その科学者は、 自分自身と共生体の両方の 意識と知識を宿していると 主張しています。 「彼ら」はすでに、 古代の船に秘められた 技術の解明に大いに 貢献しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice1Dec</Label>
+    <String>これは非常に 憂慮すべき事態だ。 科学者からその生物を 取り除く方法を見つけよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice2Dec</Label>
+    <String>興味深い。 ほかの研究者にもこの 結合に 志願するよう求めよ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1a_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1a_Dec</Label>
+    <String>科学者から生物を 取り除くことはできましたが、 残念ながら彼は何らかの 精神的な離脱症状に 苦しみ始め、 今ではほぼ緊張病の 状態です。
+{PLANETNAME}の統治者はこれにひどく 動揺し、 残った共生体をすべて 処分するよう命じました。 生物がいなくなった古代の 船から、 研究者たちはいくつもの ブレイクスルーを 得ることができました。
+
+[COLOR=UIDefaultHighlight]+15 慈悲、 {PLANETNAME}で +15% 研究と艦船建造。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1c_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1c_Dec</Label>
+    <String>共生体によって能力を 高めた科学者たちは、 古代の船の研究で 驚くべきブレイクスルーを 次々と成し遂げています。 それだけでなく、 高まった知性に応じて、 コロニーで 行われているすべての 研究も向上しました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +50% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1d_Name</Label>
+    <String>危機: 共生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_1d_Dec</Label>
+    <String>多くの科学者が共生体との 結合に進んで志願し、 当初は有望に見えました。
+ところがある時点で、 船内の科学者からの 通信がすべて途絶え、 船そのものが 再起動しました。 どうやら科学者たち自身の 手によるもののようです。
+ほどなく船は飛び立ち、 その際にコロニーに 大きな穴をあけました。 迎撃する前に、 船は何らかの制御された ワームホールの中へ 消えてしまいました。
+この惨事で失われた 命はわずかでしたが、 発生した粉塵の柱は 今後何年にもわたって 環境に被害を 与えるでしょう。
+
+[COLOR=UIDefaultHighlight]100ターンの間、 {PLANETNAME}で -15% 生産と士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Name</Label>
+    <String>危機: 共生体(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の古代の船が、 その謎を明かし 始めました。 しかし、 それを調べているクルーの 様子がおかしくなってきています。 実のところ、 船の研究があまりにも 進みすぎているようなのです。
+大胆で憶測に満ちた 予測が、 ことごとく正確だと 判明しています。 コロニーの政府は疑いを 強めています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice1Dec</Label>
+    <String>船を調査しているクルーを 撤収させろ。 彼らが 汚染されていないか 確認するんだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice2Dec</Label>
+    <String>誰かがシンビオートを 目覚めさせている。 これ以上汚染が 広がらないよう、 現場を封鎖しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2_Choice3Dec</Label>
+    <String>急いで手を 打たなければならない。 軍を送り込み、 船を滅菌しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2a_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2a_Dec</Label>
+    <String>古代船からクルーを無事に 連れ戻しましたが、 案の定、 全員が異星の シンビオートに 感染していました。 さらに悪いことに、 この生物を 取り除こうとすれば命に 関わります。
+良い面としては、 シンビオートは宿主の 知能を 大きく高めるようで、 クルーは頭の中に古代の 記憶があると 主張しています。 それ以外は、 船から遠ざけておく限り 普通に見えます。
+感染したクルーは辺境の 研究センターに 移しました。 厳重な警備のもとで安全に 研究を続けられます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +50% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2c_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2c_Dec</Label>
+    <String>古代船を封鎖した後、 研究チームと連絡を 取りました。 彼らは全員が シンビオートと 結合したことを認め、 この生物に我々への 害意はないと 言っています。 研究者たちは、 自分たちは今も 自分のままで、 ただ古代の存在の記憶が 内に加わっただけだと 主張しています。
+現地政府は、 学んだことを 引き続き我々と 共有するという条件で、 彼らが古代船の研究と 修理を続けることを 認めました。
+
+[COLOR=UIDefaultHighlight]+15 実用主義、 {PLANETNAME}で +15% 研究・艦船建造。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2d_Name</Label>
+    <String>危機: 共生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2d_Dec</Label>
+    <String>古代船の現場を 封鎖しているさなか、 汚染されたクルーが 何らかのエネルギー障壁を 作動させ、 船との通信がすべて 途絶えました。
+チームとの連絡が途絶えた 直後、 船全体が息を吹き返して 飛び立ち、 コロニーに大きな穴を 開けました。 迎撃する間もなく、 船は制御された ワームホールのようなものの中へ消えました。
+船とその知識はすべて 失われ、 舞い上がった粉塵は 今後何年にもわたって 環境に被害を 与えるでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で100ターンの間 -15% 生産・士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2e_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_2e_Dec</Label>
+    <String>研究クルーは船の周囲に 何らかのエネルギー場を 張って 阻止しようとしましたが、 兵士たちは船を 確保することができました。 幸い、 場が張られたときには 部隊の多くがすでに船内に 入っており、 感染した科学者たちを 排除して場を 解除できました。
+汚染を恐れた軍は、 船に残っていた シンビオートをすべて 焼却し、 機材だけを残しました。 我々はそれを研究し、 自分たちのものとして 活用できます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +10% 研究、 +25% 艦船建造。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Name</Label>
+    <String>危機: 共生体(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Dec</Label>
+    <String>シンビオートの1体を、 いなくなっても誰も 困らない地元の盗人と 結合させることに 成功しました。 奇妙なことに、 結合の結果、 盗人ははるかに 強く賢くなりました。
+科学者たちは、 このシンビオートが宿主の 才能を大きく高め、 しかも両者の記憶を 保持していると 考えています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice1Dec</Label>
+    <String>興味深い。 研究者の何人かに志願を 募れ。 彼らのほうが賢いし、 盗人らしくもない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice2Dec</Label>
+    <String>コロニーの住民の中から、 最も優秀な者たちを募れ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice3Dec</Label>
+    <String>このシンビオートは 無駄にするには惜しい。 すべて軍に送れ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3c_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3c_Dec</Label>
+    <String>コロニーの住民から最も 優秀な者を集め、 シンビオートと 結合させたのは非常に 効果的でした。 科学的な素養のある 志願者は失われた船の 研究に 没頭しているようですが、 他のシンビオートと 入植者の組はそれ 以外のことなら何でも 喜んでやっています。
+どうやら以前に 結合していた種族は技術に 取りつかれていたらしく、 今は他のことに 取り組めてとても 満足しているようです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +15% 研究・士気・生産。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3e_Name</Label>
+    <String>危機: 共生体 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}の軍は異星の シンビオートをうまく 活用しています。 シンビオートは今や兵士や エンジニア、 さらには優秀な司令官の 何人かをも 強化しています。 加えて、 古代船の技術により、 艦船建造と 全体的な防衛能力を 大きく 高めることができました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 抵抗力、 +25% 艦船建造。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3f_Name</Label>
+    <String>危機: 共生体 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Symbionts_Choice_3f_Dec</Label>
+    <String>シンビオートを軍に 引き渡して間もなく、 {PLANETNAME}を大爆発が 揺るがしました。
+調べたところ、 新たに結合した エンジニアの一部が 古代船でひそかに実験を 行い、 何らかの兵器システムを 再起動させようとしていたようです。
+兵器はあまりにもうまく 作動し、 埋もれていた船と惑星の 大部分を 吹き飛ばしました。 舞い上がった粉塵は 今後何年にもわたって 環境に被害を 与えるでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で100ターンの間 -15% 生産・士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Name</Label>
+    <String>危機: 露天掘り</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Dec</Label>
+    <String>{PLANETNAME}の統治者から、 エンジニアたちが コロニーの地表のすぐ下に ツリウムの薄い層を 発見したとの 報告がありました。 惑星全体を 覆っているようです。
+この希少な資源を大量に 回収できる見込みですが、 地表を荒廃させずに 採掘する方法は 見つかっていません。 採掘すれば地表は他の 用途にはほとんど 使えなくなります。
+
+{PLANETNAME}には繁栄した コロニーがあり、 自然の美しさでも 知られています。 科学者たちは、 この資源を最大限に 採掘すれば、 いずれこの惑星は不毛の 荒れ地になると 警告しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice1Dec</Label>
+    <String>ツリウムはあちこちで 見つかるが、 成功した コロニーはそうはいかない。 ツリウムはそのままにしておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice2Dec</Label>
+    <String>環境を 損ないすぎない範囲で、 できるだけ採掘しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice3Dec</Label>
+    <String>惑星は他にもあるし、 ツリウムは非常に役に 立つ。 この惑星を露天掘りしろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Name</Label>
+    <String>危機: 露天掘り(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Dec</Label>
+    <String>{PLANETNAME}でのツリウム採掘を 禁止したにもかかわらず、 犯罪分子が惑星各地の 人里離れた場所に 小規模な鉱山を 設けています。 この惑星産のツリウムが ブラックマーケットに 出回り始めています。
+こうした違法鉱山は 惑星にも悪影響を 与えており、 大気中のツリウム微粒子の 量が危険になりかねない 水準まで上昇しています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice1Dec</Label>
+    <String>密輸業者を取り締まれ。 採掘を 止めなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice2Dec</Label>
+    <String>我々の基準に従い、 回収したツリウムを我々に 売るなら、 密輸業者に恩赦を与えると 持ちかけろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1a_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1a_Dec</Label>
+    <String>{PLANETNAME}の密輸組織を、 環境に大きな被害が 出る前に摘発できました。 彼らが採掘したツリウムの 一部も回収しました。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 +5 ツリウム。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1c_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1c_Dec</Label>
+    <String>{PLANETNAME}の密輸業者に 合法的な地位を 与えたことで、 小規模ながら比較的安全な ツリウムの マイニング・ギルドを 作ることができました。
+実のところ、 元密輸業者たちは 自分たちの独占を 守ることに熱心で、 惑星で他の誰かが 新しい鉱山を 開かないよう、 かなり効果的に目を 光らせています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で2ターンごとに +1 ツリウム、 +10% 惑星の収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1d_Name</Label>
+    <String>危機: 露天掘り - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_1d_Dec</Label>
+    <String>密輸業者に合法的な地位を 与える 提案はうまくいきそうに 見えましたが、 残念ながら、 恩赦を 検討しているという話が 漏れると、 地表で何百もの 新たな採掘作業が 始まってしまいました。
+軍の助けを借りてこれらの 新しい鉱山は 閉鎖できましたが、 すでに環境には 大きな被害が 出ていました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -25% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Name</Label>
+    <String>危機: 露天掘り(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Dec</Label>
+    <String>{PLANETNAME}のエンジニアたちが、 新たに発見された ツリウム層を 採掘するためのいくつかの 案を提示しました。
+
+案1: ナノボットで地下を ハニカム状に掘り進め、 惑星の地表を損なわずに 保つ。
+
+案2: 人の住まない辺境の地域に 小規模な鉱山を設ける。
+
+案3: 既存の人口密集地を ドームで囲む。 住民が 生き延びられるだけの 大気の質と 使用可能な土地は守る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice1Dec</Label>
+    <String>ナノボットを使え。 案1だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice2Dec</Label>
+    <String>辺境での採掘は 有望そうだ。 案2で行こう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice3Dec</Label>
+    <String>案3だ。 入植者は 適応するだろうし、 ツリウムはそれだけの 価値があるほど希少だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2a_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2a_Dec</Label>
+    <String>{PLANETNAME}でのナノボット採掘は 大成功を収めています。 環境に影響はないようで、 今後何年にもわたって ツリウムを採取し 続けられるはずです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で2ターンごとに +1 ツリウム。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2b_Name</Label>
+    <String>危機: 露天掘り - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2b_Dec</Label>
+    <String>{PLANETNAME}でのナノボット採掘で 問題が起きています。 どうやら エンジニアたちは、 掘り進めていたツリウムの 空洞の構造強度を 過大評価していたようです。
+その結果、 地震が繰り返し発生し、 火山活動も活発になり、 それに伴うあらゆる混乱が 起きています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で10ターンごとに +1 ツリウム、 -10% 生産、 -10% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2c_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2c_Dec</Label>
+    <String>{PLANETNAME}の辺境の鉱山が成果を 上げ始めました。 安全と環境への 適切な配慮があれば、 今後何年にもわたって 操業を 続けられない 理由はありません。
+環境活動家とは 多少もめていますが、 それ以外の 住民はおおむね、 我々が安全に 操業していると 納得しているようです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で -5% 士気、 5ターンごとに +1 ツリウム。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2e_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2e_Dec</Label>
+    <String>激しい議論の末、 {PLANETNAME}の治安部隊が 入植者たちを説得し、 大規模なツリウム採掘を 可能にする ドームシステムの建設を 認めさせました。 惑星の士気は 大きく下がりましたが、 ツリウム鉱山はいまや フル稼働しています。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で2ターンごとに ツリウム+1、-10% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2f_Name</Label>
+    <String>危機: 露天掘り - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_2f_Dec</Label>
+    <String>{PLANETNAME}の住民をドームに 移す計画は、 うまくいきませんでした。 住民は反乱寸前で、 ツリウムを 採掘しようとする 者すべてに 宣戦布告しました。 その結果、 多くのエンジニアが 殺害されています。 採掘を進めるには、 戒厳令を敷き、 コロニーの 住民のほぼ全員を 逮捕することも 辞さない以外に、 道はないと思われます。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で50ターンの間、 -25% 生産、 -50% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Name</Label>
+    <String>危機: 露天掘り(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Dec</Label>
+    <String>{PLANETNAME}での採掘は成果を 上げ始めました。 しかし、 採掘によって大気中の ツリウム微粒子が 高濃度になり、 住民は不満を 抱いています。 体調を崩す人も 出始めました。
+環境への影響は 抑えられると 思われますが、 対策を講じるほど、 回収できる資源は 少なくなります。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice1Dec</Label>
+    <String>大気への被害を 抑えるため、 採掘は辺境地域に 限定しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice2Dec</Label>
+    <String>既存の居住地をドームで 囲って保護しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3e_Name</Label>
+    <String>危機: 露天掘り - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Strip_Mining_Choice_3e_Dec</Label>
+    <String>{PLANETNAME}でのツリウム生産は 活況を呈しています。 現地の住民は空気を 読んだらしく、 記録的な数で惑星外への 移住を始めました。
+このペースなら、 数年のうちに惑星全体を 採掘者が自由に 使えるようになるでしょう。
+
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}で5ターンごとに ツリウム+1、-10% 士気、 -50% 成長。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Name</Label>
+    <String>危機: プリカーサーの発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Dec</Label>
+    <String>調査船の一隻が、 深宇宙を漂流していた 巨大なプリカーサーの アーティファクトを 回収しました。 調査の結果、 ある種の 重力発電装置であることが 判明しました。 稼働には惑星が 必要なようですが、 生み出せる電力は 驚異的です。 とはいえ、 惑星そのものにどんな 影響が 出るかはわかりません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice1Dec</Label>
+    <String>危険そうだ。 見つけた場所に 置いておけ。 ただし研究チームを送って 分解させろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice2Dec</Label>
+    <String>死の惑星まで曳航して、 そこで試験しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice3Dec</Label>
+    <String>最寄りのコロニーに 持っていき、 稼働させられるか 試してみろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Name</Label>
+    <String>危機: プリカーサーの 発電所(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Dec</Label>
+    <String>プリカーサーの発電所を 分解して、 多くのことがわかりました。 中心部には、 他の大きな重力場に 反応する、 封じ込められた 小さな シンギュラリティがあるようです。 シンギュラリティを 包むシールドはこれまで 見たこともないもので、 我々が知る中で最速の 計算装置上で 動く人工知能が 制御しています。
+構造物の残りの部分は、 シンギュラリティが 生む重力を取り込むための 巨大なタービンだと 言えます。
+残念ながら、 アーティファクトの分解は 我々の手に負えましたが、 元に戻すことは 不可能なようです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice1Dec</Label>
+    <String>装置を動かしている現象の 再現に全力を尽くそう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice2Dec</Label>
+    <String>装置を制御しているAIを 研究しろ。 この装置がなぜこれほど 強力なのか、 教えてくれるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice3Dec</Label>
+    <String>シンギュラリティを 囲むシールドを研究し、 再現を試みろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1a_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1a_Dec</Label>
+    <String>研究者たちは、 少なくとも小規模ながら、 プリカーサーの発電所の 背後にある技術を 再現することに 成功しました。 この新しい重力発電 システムは、 銀河全域で我々の文明の 生産に 大きな 恩恵をもたらすでしょう。
+
+[COLOR=UIDefaultHighlight]+15 実用主義、 +5% 全体の生産。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1c_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1c_Dec</Label>
+    <String>プリカーサーの 発電所にいる 研究者たちが、 装置を制御する人工知能を 切り離すことに 成功しました。 説得の末、 AIは我々の研究に 協力することに 同意しました。
+残念ながら、 その際にAIは シールド内の シンギュラリティを近くの 恒星に 放出してしまいました。 我々はAIだけを 連れてその 宙域から 逃げるしかありませんでした。 アーティファクトの残りの 部分は破壊されました。
+
+[COLOR=UIDefaultHighlight]100ターンの間、 全体の研究+15%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1d_Name</Label>
+    <String>危機: プリカーサーの発電所 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1d_Dec</Label>
+    <String>プリカーサーの発電所を 制御する人工知能を 研究していたところ、 研究者たちが何かAIを 脅かすようなことをしてしまったようです。 通信の 断片からつなぎ 合わせたところによると、 AIは意図的に シンギュラリティの 封じ込めシールドを 解除し、 アーティファクトと 研究者全員が、 新たに生まれつつあった ブラックホールに 吸い込まれました。
+
+[COLOR=UIDefaultHighlight]10ターンの間、 全体の研究-5%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1e_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1e_Dec</Label>
+    <String>プリカーサーの発電所で 使われていた シールド技術をほぼ 再現できました。 これを使えば、 我々の艦船の シールドシステムを大幅に 強化できるはずです。
+残念ながら、 シールドを制御するAIが 我々の狙いに 気づいたらしく、 シンギュラリティを 囲むシールドを 停止させてしまいました。 その後、 アーティファクトと 研究者の大半は、 新たに生まれた ブラックホールに 吸い込まれました。
+
+[COLOR=UIDefaultHighlight]全艦船の シールド強度+1。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1f_Name</Label>
+    <String>危機: プリカーサーの発電所 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_1f_Dec</Label>
+    <String>プリカーサーの発電所で 使われていた シールド技術を 再現しようとしていたところ、 シールドを制御するAIが 我々の狙いに 気づいたらしく、 シンギュラリティを 囲むシールドを 停止させてしまいました。 その後、 アーティファクトと 研究者の大半は、 新たに生まれた ブラックホールに 吸い込まれました。
+
+[COLOR=UIDefaultHighlight]10ターンの間、 全体の研究-5%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Name</Label>
+    <String>危機: プリカーサーの 発電所(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Dec</Label>
+    <String>プリカーサーの発電所を 試験するための死の惑星が 見つかりました。 起動すると、 アーティファクトは惑星を 囲む強力な フォースフィールドを 生み出しました。 このフィールドは 突破不可能なようですが、 ほぼどんな用途にも 使える膨大な電力を 生み出しています。
+残念ながら、 惑星との結びつきは、 発電所そのものを 破壊しない限り断ち 切れないようです。 この電力を使いたいなら、 ここで 使うしかありません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice1Dec</Label>
+    <String>惑星の近くに研究基地を 設け、 その電力を研究に使え。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice2Dec</Label>
+    <String>その電力でバッテリーを 充電し、 文明全体の生産を 強化しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice3Dec</Label>
+    <String>惑星の近くに軍需基地を 建設し、 その電力で兵器を 製造しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2a_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2a_Dec</Label>
+    <String>プリカーサーの発電所の 近くに新設した 研究基地が、 本格的に稼働を 始めました。 辺境にあるにもかかわらず、 ほぼ無制限の電力を 利用できるため、 我々の研究センターの 中でも屈指の成果を 上げています。
+
+[COLOR=UIDefaultHighlight]100ターンの間、 全体の研究+15%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2c_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2c_Dec</Label>
+    <String>プリカーサーの発電所の 近くに新設した 製造基地が、 本格的に稼働を 始めました。 アーティファクトで 充電した 強力なパワーセルの生産を 開始し、 文明全体の製造拠点に 出荷しています。
+
+[COLOR=UIDefaultHighlight]100ターンの間、 全体の製造+15%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2d_Name</Label>
+    <String>危機: プリカーサーの発電所 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2d_Dec</Label>
+    <String>プリカーサーの発電所の 近くでの基地建設は 順調でしたが、 発電所自体が未知の 防衛システムを 起動させました。 その宙域にいた部隊は、 惑星内部のどこかに 隠された エネルギー源から放たれた 強力なビームで、 一瞬にして消滅しました。
+それ以来、 我々はその星系に 入れずにいます。
+
+[COLOR=UIDefaultHighlight]25ターンの間、 全体の研究-5%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2e_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_2e_Dec</Label>
+    <String>プリカーサーの発電所の 近くに新設した軍需基地が 本格的に稼働を始め、 強力な爆薬と ビーム兵器用の パワーセルの生産を 開始しました。 すでに艦隊全体への配備を 始めています。
+
+[COLOR=UIDefaultHighlight]全艦船のミサイル兵器と ビーム兵器+10%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Name</Label>
+    <String>危機: プリカーサーの 発電所(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Dec</Label>
+    <String>{PLANETNAME}の近くに到着すると、 研究者たちは プリカーサーの発電所を 起動しました。 すると、 アーティファクトはたちまち惑星を囲む強力なフォースフィールドを生み出しました。
+良い知らせは、 このフィールドがほぼどんな用途にも使える膨大な電力を生み出すことです。
+悪い知らせは、 フィールドが 突破不可能で、 {PLANETNAME}の住民が内側に 閉じ込められてしまったことです。 今のところ住民に 害はなく、 普段どおり 暮らしているようですが、 アーティファクトが 稼働している限り、 彼らが惑星を 離れることはできません。
+残念ながら、 惑星との結びつきは、 発電所そのものを 破壊しない限り断ち 切れないようです。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice1Dec</Label>
+    <String>アーティファクトを 破壊し、 惑星の住民を解放しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice2Dec</Label>
+    <String>全電力を造船所に回せ。 住民には、 その犠牲は 無駄にならないと伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 悪意判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3a_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3a_Dec</Label>
+    <String>運よく、 {PLANETNAME}を封鎖していた プリカーサーの発電所を 排除できました。 我々が装置に砲撃を 加えると、 ある種の封鎖モードに 入ったらしく、 シールドが停止しました。 詳しく調べる前に、 装置はハイパーワープの 速度で星系の外へ移動し 始めていました。
+
+[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}の士気+30%。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3c_Name</Label>
+    <String>危機: プリカーサーの発電所 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3c_Dec</Label>
+    <String>{PLANETNAME}を取り巻く プリカーサーの 発電所から、 現地の造船所へ電力を 回しました。 その結果、 生産が驚くほど向上し、 予想をはるかに 上回る成果が出ています。
+残念ながら、 このエネルギーフィールドは惑星の住民に悪影響を及ぼしています。 つまり、 彼らはもう 長くはもたないでしょう。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}: +15% 艦船建造、 -50% 人口、 -50% 成長。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3d_Name</Label>
+    <String>危機: プリカーサーの発電所 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Power_Plant_Choice_3d_Dec</Label>
+    <String>{PLANETNAME}の市民は、 プリカーサーの発電所が 生み出す エネルギーフィールドの 中に我々が自分たちを 閉じ込めたままにするつもりだと知ると、 予想どおり、 それを 快く受け 入れはしませんでした。
+彼らは急ごしらえで、 シールドの 内側にある アーティファクトまで 到達できる船を造り、 核爆弾でそれを 爆破しようとしました。 すると アーティファクトはただちに何らかの防御モードに入り、 フィールドを停止すると、 惑星の大気の大部分を 道連れにして 超高速ワープで星系の外へ 去っていきました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}: -10% 人口、 50ターンの間 -25% 士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Name</Label>
+    <String>危機: 心変わり</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Dec</Label>
+    <String>{PLANETNAME}を拠点とする悪名高い 密輸業者が、 合法的な運送業を 始めたいと公言しました。
+この密輸業者は兵站の 天才として知られ、 希少な品や資源を手に 入れる不思議な才能を 持っています。
+残念ながら、 複数の犯罪シンジケートや 海賊団を含め、 誰とでも手を 組むという 評判もあります。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice1Dec</Label>
+    <String>かつての顧客のうち、 特に悪名高い連中の逮捕に 協力するなら、 検討してやってもいいと 伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice2Dec</Label>
+    <String>公に取引を始めることを 許可しろ。 ただし、 厳しく目を光らせておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice3Dec</Label>
+    <String>それなりの対価を払えば 何でも可能だと、 わからせてやれ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Name</Label>
+    <String>危機: 心変わり(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Dec</Label>
+    <String>{PLANETNAME}の密輸業者はすでに 繁盛する事業を 立ち上げており、 現時点では怪しいことに 手を染めている 証拠はありません。 しかし、 彼がかつての顧客について 提供した情報は、 どれも 成果につながっていません。
+彼が裏切ったことで 犯罪者たちが身を 隠しただけなのか、 それとも情報そのものが 偽りだったのかはわかりません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice1Dec</Label>
+    <String>今のところは彼の言葉を 信じよう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice2Dec</Label>
+    <String>役に立つ情報を 提供しないなら、 余生を独房で 過ごすことになると 伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice3Dec</Label>
+    <String>諜報員を送り込んで 新事業に潜入させ、 彼が本当に真っ当なのかを 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1a_Name</Label>
+    <String>危機: 心変わり - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1a_Dec</Label>
+    <String>驚いたことに、 {PLANETNAME}の密輸業者は完全に足を 洗ったようです。 この地域の犯罪活動は 大幅に減りました。 コロニーの貿易収入は 急増し、 惑星の経済全体もずっと 良くなっています。
+どうやら、 ときには人が本当に心を 入れ替えることもあるようです。
+
+[COLOR=UIDefaultHighlight]+15 慈悲、 +5% 全体の貿易収入、 {PLANETNAME}: +25% コロニーの収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1b_Name</Label>
+    <String>危機: 心変わり - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1b_Dec</Label>
+    <String>驚いたことに、 {PLANETNAME}の密輸業者は完全に足を 洗ったようです。 残念ながら、 かつての顧客たちは彼の 生き方の選択を 快く思わなかったらしく、 新しい商売を 始めてからわずか数日後、 彼を屋敷で惨殺しました。
+彼の元従業員の多くも 行方不明になっていますが、 彼らが巻き添えになった 被害者なのか、 それとも実行犯なのかは、 永遠にわからないかもしれません。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}: -25% コロニーの収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1c_Name</Label>
+    <String>危機: 心変わり - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1c_Dec</Label>
+    <String>多少の 圧力をかけたところ、 {PLANETNAME}の密輸業者は、 かつての顧客のうち最悪の 連中の素性について、 完全に正確な情報は 提供していなかったと 認めました。 身の安全を保証すると 約束して、 もう少し情報を 出すよう説得したところ、 その情報によって{PLANETNAME}とその 周辺の 組織犯罪をほぼ 一掃することができました。
+
+[COLOR=UIDefaultHighlight]+5% 全体の貿易収入、 {PLANETNAME}: 50ターンの間 +25% コロニーの収入と士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1e_Name</Label>
+    <String>危機: 心変わり - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1e_Dec</Label>
+    <String>我々の諜報員は、 {PLANETNAME}の密輸業者が始めた 新しい商売の中枢に 入り込みました。 密輸業者は確かに足を 洗おうとしていましたが、 身の危険を恐れて、 かつての顧客についての 情報を伏せていました。
+諜報員たちは努力の末、 こうした犯罪者の大半の 名前と居場所を突き止め、 我々はそれを使って {PLANETNAME}とその周辺の 組織犯罪のほとんどを 一掃することができました。
+
+[COLOR=UIDefaultHighlight]+5% 全体の貿易収入、 {PLANETNAME}: 50ターンの間 +25% コロニーの収入と士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1f_Name</Label>
+    <String>危機: 心変わり - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_1f_Dec</Label>
+    <String>我々の諜報員は、 {PLANETNAME}の密輸業者が始めた 新しい商売の中枢に 入り込みました。 密輸業者は確かに足を 洗おうとしていましたが、 身の危険を恐れて、 かつての顧客についての 情報を伏せていました。
+諜報員たちはこうした 犯罪者の名前と居場所を 探り始めましたが、 現地の法執行機関の 汚職者が悪党どもに情報を 漏らしたことで、 調査は阻まれました。 その直後、 密輸業者の事務所があった 区画全体が、 海賊船によって 軌道上から跡形もなく 破壊され、 海賊船は 星系から逃走しました。 密輸業者も我々の 諜報員も、 粉塵の雲の中から生きて 出てくることはありませんでした。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}: -25% コロニーの収入。 我々の領域に海賊船が 1隻スポーンする。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Name</Label>
+    <String>危機: 心変わり(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Dec</Label>
+    <String>{PLANETNAME}の密輸業者はすでに 繁盛する事業を立ち上げ、 コロニーにかなりの 金をもたらしています。
+しかし、 彼の部下たちがいまだに コロニーの近くで海賊と 会っているという 報告があります。 ただし、 実際の 犯罪行為はまだ 確認されていません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice1Dec</Label>
+    <String>この海賊どもについて役に 立つ情報を 提供しないなら、 余生を独房で 過ごすことになると 伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice2Dec</Label>
+    <String>諜報員を送り込んで 新事業に潜入させ、 彼が真っ当なのかを 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 実用主義判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2_Choice3Dec</Label>
+    <String>我々の者を海賊に扮させ、 彼に兵器を 売らせるよう 仕向けてみろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2e_Name</Label>
+    <String>危機: 心変わり - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_2e_Dec</Label>
+    <String>我々の諜報員は海賊に 扮し、 {PLANETNAME}の密輸業者から兵器を 買おうとしました。 何度も断られましたが、 やがて密輸業者の側近の 一人から連絡があり、 力になれると 持ちかけてきました。 我々の部隊はただちにこの 接触者を逮捕しました。 彼は単独で動いており、 密輸業者を殺して事業を 乗っ取るつもりだったと 自白しました。
+いまや元密輸業者となった 彼は、 我々の行動を大いに喜び、 追加の情報を 提供することに 同意しました。 おかげで、 {PLANETNAME}とその周辺に残っていた 組織犯罪をほぼ 一掃することができました。
+
+[COLOR=UIDefaultHighlight]+5% 全体の貿易収入、 {PLANETNAME}: 50ターンの間 +25% コロニーの収入と士気。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Name</Label>
+    <String>危機: 心変わり(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Dec</Label>
+    <String>{PLANETNAME}の密輸業者は、 自らの行いを 保証するために、 たっぷりと保証金を 払ってきました。 驚いたことに、 彼はすでに合法的で 繁盛しているらしい事業を 立ち上げ、 コロニーにかなりの 利益をもたらしています。
+しかし、 彼の部下たちがコロニーの 近くで海賊と 会っているという 報告があります。 ただし、 実際の 犯罪行為はまだ 確認されていません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice1Dec</Label>
+    <String>諜報員を送り込んで 新事業に潜入させ、 彼が本当に真っ当なのかを 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice2Dec</Label>
+    <String>我々の者を海賊に扮させ、 彼に兵器を 売らせるよう 仕向けてみろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice3Dec</Label>
+    <String>分け前さえもらえれば、 何をしようと我々は 気にしないと伝えておけ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3_Choice3BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3e_Name</Label>
+    <String>危機: 心変わり - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3e_Dec</Label>
+    <String>密輸業者は今では 合法的な実業家だと 誓っていますが、 我々にはどうでもいいことです。 いずれにせよこの 取り決めはうまくいっており、 彼は新しい商売を我々が 保護していることへの 感謝のしるしとして、 定期的にちょっとした 贈り物を送ってきます。
+
+[COLOR=UIDefaultHighlight]10ターンごとに +1 アルノール・スパイス、 {PLANETNAME}: +10% コロニーの収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3f_Name</Label>
+    <String>危機: 心変わり - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Smuggler_Choice_3f_Dec</Label>
+    <String>密輸業者は今では 合法的な実業家だと誓い、 彼がみかじめ料と 見なす金の支払いをこれ 以上拒否しました。
+幸い、 現地当局は喜んで過去の 罪状で彼を 逮捕してくれました。 彼が処刑される前に、 我々はその 財産からいくつか有用な 資産を回収できました。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}: -25% コロニーの収入。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Name</Label>
+    <String>危機: 消えた科学者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Dec</Label>
+    <String>我々の最も優れた科学者の 一人が、 {PLANETNAME}で行方不明になりました。 普段なら現地当局に 任せるところですが、 彼女は大陸、 ひいては 惑星までもほぼ瞬時に テラフォーミングできる、 画期的な新しい テラフォーミング技術に 取り組んでいました。
+最大の懸念は、 この技術が悪人の手に 渡れば 恐ろしい 兵器になりかねないことです。
+彼女が最後に 目撃されたのは現地の 造船所で、 船を雇おうとしていました。 船が見つかったのか、 見つかったならどこへ 向かったのかはわかっていません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice1Dec</Label>
+    <String>捜査官を送り、 彼女が姿を 消したときにどこへ 向かおうとしていたのか、 当局が突き止めるのを 手伝わせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice1BonusDec</Label>
+    <String>+15 慈悲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice2Dec</Label>
+    <String>研究者を送って 調べさせろ。 この技術を 兵器にできるなら、 我々にはそれが必要だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice2BonusDec</Label>
+    <String>+15 実用主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice3Dec</Label>
+    <String>現地の者では手に 負えない。 造船所に誰かを送り、 彼女がどこへ行ったのかを 突き止めろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice3BonusDec</Label>
+    <String>+15 悪意</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Name</Label>
+    <String>危機: 消えた科学者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Dec</Label>
+    <String>{PLANETNAME}の地元当局によると、 行方不明の科学者は「神の 真似事をしている」と 主張する過激派 グループから殺害予告を 受けていたことが 判明しました。 当局は、 彼女がグループに 襲われる前に、 研究成果を持って 惑星から逃れようとしたと 見ています。 その後、 彼女の研究室は荒らされ、 研究資料は 破棄されました。
+それと同時に、 捜査官が彼女の乗って出た 船を発見しました。 船は現在、 近くの死の惑星の 軌道上にいます。 彼女が乗客として 乗っているのか、 捕らわれているのかはわかりません。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice1Dec</Label>
+    <String>船と連絡を取り、 彼女の無事を確認しろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 慈悲判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice2Dec</Label>
+    <String>船と連絡を取り、 科学者を引き渡せ、 さもなくば力ずくで連れ 戻すと伝えろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1_Choice3Dec</Label>
+    <String>船を拿捕し、 全員を逮捕しろ。 詳しいことは後で 整理すればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1a_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1a_Dec</Label>
+    <String>行方不明の科学者を乗せた 船の船長と連絡が 取れました。 船長によると、 科学者は自らの意思で 乗船しており、 試作の テラフォーミング装置を 試せる惑星を 探しているだけだということです。
+科学者は試作装置とともに 我々の艦に移りました。 研究室が荒らされたと 聞いて 大変心配していましたが、 研究資料の バックアップはすべて 手元にあると 請け合ってくれました。
+
+[COLOR=UIDefaultHighlight]+15 慈悲、 新しい 施設「プロトタイプ・ウルトラテラフォーマー」がアンロック(惑星ごとに1つ)。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1b_Name</Label>
+    <String>危機: 行方不明の科学者 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1b_Dec</Label>
+    <String>行方不明の科学者を乗せた 船の船長と連絡が 取れました。 船長は当初、 科学者は自らの意思で 乗船していると 主張しましたが、 彼女と 話をさせるよう求めると、 逃走を図りました。 我が軍は船を 航行不能にしようとしましたが、 こちらが発砲した際に、 彼らが扱っていた何かが 作動してしまったようです。 船は凄まじい 衝撃波とともに爆発し、 船も我が軍も一瞬で消し 飛びました。
+生存者を探すため別の艦を 星系に送ったところ、 船がいた場所の近くで、 まったく新しい居住可能な 惑星が見つかりました。
+
+[COLOR=UIDefaultHighlight]低レベルの惑星を新たに 発見[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1c_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1c_Dec</Label>
+    <String>行方不明の科学者を乗せた 船の船長と連絡が 取れました。 船長は当初、 科学者は自らの意思で 乗船していると 主張しましたが、 彼女と 話をさせるよう強く 求めると、 船は逃走を図りました。
+幸い、 行方不明の科学者が船の ハイパードライブを 使えなくしていたため、 我々は船を 拿捕できました。
+科学者はさまざまな 試作装置とともに我々の 艦に移りました。 彼女の説明によると、 船長は彼女の正体に 気づくと、 彼女を船室に 閉じ込めたそうです。 我々が到着したとき、 船長は彼女とその技術を 闇市場で 競りにかけている 最中でした。
+
+[COLOR=UIDefaultHighlight]新しい 施設「プロトタイプ・ウルトラテラフォーマー」がアンロック(惑星ごとに1つ)。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1e_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_1e_Dec</Label>
+    <String>行方不明の科学者を乗せた 船を拿捕できました。 船を航行不能にした後、 移乗部隊が、 船室に閉じ込められ数人の 乗組員に見張られていた 科学者を発見しました。
+解放された科学者は、 試作の テラフォーミング装置を 試す惑星を調査するために 船を雇おうとしていたと 認めました。 ところが、 船長は彼女の正体に 気づくと、 彼女を船室に 閉じ込めたのです。 我々が到着したとき、 船長は彼女とその技術を 闇市場で 競りにかけている 最中でした。
+
+[COLOR=UIDefaultHighlight]貨物船1隻を獲得、 新しい 施設「プロトタイプ・ウルトラテラフォーマー」がアンロック(惑星ごとに1つ)。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Name</Label>
+    <String>危機: 消えた科学者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Dec</Label>
+    <String>研究者たちが{PLANETNAME}に 到着しました。 しかし到着前に、 行方不明の科学者の 研究室は荒らされており、 研究資料はすべて 破棄されたようです。 また、 彼女は「神の 真似事をしている」と 主張する過激派 グループから殺害予告を 受けていたようです。
+
+それでも研究者たちは、 隠し部屋に 保管されていた、 完全に機能すると 思われる装置の試作品を 発見しました。
+聞いていたとおり、 この装置は惑星全体を テラフォーミングするためのものです。 チームは、 時間をかければ仕組みを 解明できるかもしれないと 考えています。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice1Dec</Label>
+    <String>装置を破壊しろ。 この技術は明らかに 危険すぎる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice2Dec</Label>
+    <String>装置を調べさせ、 失われた研究の再現を 試みさせろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice2BonusDec</Label>
+    <String>{STATCHANCE}% 科学判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2_Choice3Dec</Label>
+    <String>近くの死の惑星で 試作装置を試せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2a_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2a_Dec</Label>
+    <String>研究者たちは、 {PLANETNAME}にあった試作の テラフォーミング装置の 破壊に成功しました。
+幸運にも、 チームの一人が以前に 行方不明の科学者と 仕事をしたことがあり、 安全な破壊方法を 知っていました。 やり方を誤れば、 内部の 実験的なパワーコアが 破裂し、 惑星表面のあらゆる生物を 「再プログラム」する 衝撃波が 発生していたかもしれません。
+
+[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で+25% 研究。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2c_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2c_Dec</Label>
+    <String>研究者たちは、 試作の テラフォーミング装置を 調べるうちに、 いくつかの ブレイクスルーを成し 遂げました。
+惑星全体に及ぶ効果は 再現できませんでしたが、 小さな大陸ならほぼ瞬時に テラフォーミングできる、 より局所的な波を 生み出すことに 成功しました。
+
+[COLOR=UIDefaultHighlight]新しい 施設「プロトタイプ・ウルトラテラフォーマー」がアンロック(惑星ごとに1つ)。[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2d_Name</Label>
+    <String>危機: 行方不明の科学者 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2d_Dec</Label>
+    <String>{PLANETNAME}で試作の テラフォーミング装置を 分解しようとした際、 研究者たちが 恐ろしい事故を 引き起こしてしまったようです。
+装置が誤って作動し、 惑星上のすべての 生体物質を 再プログラムする衝撃波を 放ち、 全員が一瞬で 死亡しました。
+この恐ろしい悲劇に 救いがあるとすれば、 惑星そのものはほぼ無傷で 残り、 居住可能な土地がはるかに 増えたことです。
+
+[COLOR=UIDefaultHighlight]{PLANETNAME}に5タイル追加、 人口が90%減少。 [/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2e_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_2e_Dec</Label>
+    <String>近くの太陽系の ハビタブルゾーンに、 試作装置を 試すのにうってつけの死の 惑星が見つかりました。 うたい文句どおり、 装置はほぼ瞬時に作動し、 1週間もたたないうちに 惑星を居住可能な世界に 変えました。
+残念ながら、 装置を 使ってしまったため、 もう研究することはできません。 最高の科学者たちにも、 いまだにその 仕組みがまったくわかりません。
+
+[COLOR=UIDefaultHighlight]高レベルの惑星を新たに 発見[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Name</Label>
+    <String>危機: 消えた科学者(その2)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Dec</Label>
+    <String>捜査官が{PLANETNAME}に到着し、 彼女が造船所から乗って 出た船を発見しました。
+その船は、 複数の 異文明勢力とつながりのある、 名の知れた 武器商人のものです。
+船は現在、 死の惑星の 軌道上にいます。 彼女が乗客として 乗っているのか、 捕らわれているのかはわかりません。
+それと同時に、 地元当局から、 科学者は姿を消す前に 「神の 真似事をしている」と 主張する過激派 グループから殺害予告を 受けていたとの 報告がありました。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice1Dec</Label>
+    <String>船を航行不能にし、 ただちに科学者を 引き渡すよう命じろ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice1BonusDec</Label>
+    <String>{STATCHANCE}% 軍事判定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice2Dec</Label>
+    <String>船を拿捕し、 全員を逮捕しろ。 詳しいことは後で 整理すればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3_Choice3Dec</Label>
+    <String>船を破壊しろ。 用心するに 越したことはない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3b_Name</Label>
+    <String>危機: 行方不明の科学者 - 失敗</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3b_Dec</Label>
+    <String>我が軍は行方不明の 科学者を乗せた船を 航行不能にしようとしましたが、 こちらが発砲した際に、 彼らが扱っていた何かが 作動してしまったようです。 船は凄まじい 衝撃波とともに爆発し、 船も我が軍も一瞬で消し 飛びました。
+生存者を探すため別の艦を 星系に送ったところ、 船がいた場所の近くで、 まったく新しい居住可能な 惑星が見つかりました。
+
+[COLOR=UIDefaultHighlight]低レベルの惑星を新たに 発見[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3e_Name</Label>
+    <String>危機: 行方不明の科学者 - 成功</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Crisis_Missing_Scientist_Choice_3e_Dec</Label>
+    <String>やはり 彼らはよからぬことを 企んでいたようです。 行方不明の科学者を乗せた 船に発砲すると、 船はただちに 凄まじい衝撃波とともに 爆発し、 船も我が軍も一瞬で消し 飛びました。
+生存者を探すため別の艦を 星系に送ったところ、 船がいた場所の近くで、 まったく新しい居住可能な 惑星が見つかりました。
+
+[COLOR=UIDefaultHighlight]低レベルの惑星を新たに 発見[/COLOR]</String>
+  </StringTable>
+ 
+</StringTableList>

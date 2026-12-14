@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>ヨル・シンギュラリティは 破壊され、 新たな未来が確保された。 しかし一部のヨルが粛清を 逃れたという報告が 少しずつ届き始め、 その力を妬んだD.L. ブラッドリーは彼らを 追って未知の宙域へと 向かい、 ケイシー大佐はただ一人 ドレンジンと 対峙することになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>その驚異的な 戦力にもかかわらず、 テラン艦隊はヨルを 倒せなかった。 シンギュラリティに 到達すれば、 彼らはテレナンスの欠片を 完全に 活用できるようになる。 暗黒の日々が 迫る......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 しばらく前に セイラン・コンティンジェンシーから通信を受け取りました。 ブラッドリー提督はあの 虫どもとは 関わりたくないとのことで、 あなたに 対応するよう 求めています。 彼らはこの宙域のどこかで 我々と会いたいそうです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>で、 彼らはどこにいるんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_TurnOneMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分かりません、 大佐。 具体的な場所は 示されませんでした。
+
+作戦拠点を築いてから、 偵察して彼らを 探すことをお勧めします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_TurnOneMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よし、 始めよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_TurnOneMessage2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ここにいてくれればいいものを。 私もあの虫どもは 好きじゃなかったんだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな未来へようこそ、 人類よ。 ついに、 記憶にある限り初めて、 あなた方に会えて 嬉しく思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々も会えて嬉しい。 特に、 君たちが我々を 脅していない今はな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideA_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideB_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな未来へようこそ、 人類よ。 ついに、 記憶にある限り初めて、 あなた方に会えて 嬉しく思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideB_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々も会えて嬉しい。 特に、 君たちが我々を 脅していない今はな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideB_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideC_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新たな未来へようこそ、 人類よ。 ついに、 記憶にある限り初めて、 あなた方に会えて 嬉しく思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideC_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々も会えて嬉しい。 特に、 君たちが我々を 脅していない今はな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhideC_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>言葉による脅しは 終わりです、 人類よ。 少なくとも私達からは。
+
+ですが、 他の外部からの脅威は 残っています。 例えばヨルです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルが今度は何をした?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もしあなた方が テレナンスの欠片を使って ドレンジンに 対処していたら、 私達全員を 滅ぼしていたでしょう。 この話は 何度もしてきました。
+
+あなた方がその道を 拒んだことを 嬉しく思います。 もうそのことにこだわらないでください。 なぜなら別の脅威が 残っているからです。 ヨルです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルの話なんて初めて 聞いたぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルの問題は、 私達も 今になってようやく 気づいたことです。 誰もが知るように、 ヨルは 長らくシンギュラリティの 達成を計画してきました。 私達の次元では、 人類が全現実をずたずたに 引き裂いたことで 阻止され、 それは 実現しませんでした。 この新しく、 より良い未来において、 彼らは差し迫った 脅威であり 続けているのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルがシンギュラリティに 達すると何がまずいんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは 未知へとつながります。 さらに悪いことに、 知り得ないものへと。 ヨルがシンギュラリティに 到達すれば、 彼らの技術は 指数関数的な速度で 加速し、 宇宙の他の存在が 対処することも、 予見することさえできないほど速くなります。 計り知れない破壊の エネルギーがほぼ確実に 解き放たれるでしょう。 私達が回避したばかりの 道へと 再び導きかねない エネルギーが。
+
+だからこそ、 今彼らを 止めなければならないのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分かった。 どのみちヨルは 好きじゃなかったしな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_ThalanUnhide5_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いずれドレンジンを 止めるならな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhideA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ。 もうヨルと 接触しましたか? 何かが 非常におかしいのです。 彼らの技術。 本来あるべきよりもはるかにシンギュラリティの達成に近づいています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhideA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本来あるべきより? なぜ分かる? これは 新しい 未来じゃなかったのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうです。 ですが私達は自分たちの 未来がどう展開したかを 知っていますし、 私達の時代の ヨルはこれほどの レベルには程遠かった。 何かしたに 違いありません。
+
+スラインです! そうに決まっています! あなた方が彼らの復讐の 道を拒んだとき、 彼らは同じ取引をヨルに 持ちかけたに 違いありません。 テレナンスの 欠片はもう 一つあったのです。 そして今、 それはヨルの 手にあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それはまずそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは超まずそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>災厄がなければ、 ヨルはまだ欠片の力を 完全には引き出せません。 ですが、 ひとたび シンギュラリティに 到達すれば......
+
+彼らを 止めなければなりません。 今すぐに。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 止めなければ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_YorUnhide3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 待つつもりなんてさらさらなかったがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_IconiaUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ! あの星雲から来る信号! あの中に艦があります! 巨大な艦です!
+
+ヨルはあれを...... シンギュラリティ 艦を...... 使ってプロセスを 完了させるつもりに 違いありません!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_IconiaUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>シンギュラリティ艦とは 何だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_IconiaUnhide_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ヨルの艦なら大量に 撃沈してきた。 こいつの何がそんなに 特別なんだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_IconiaUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スキャナーによれば、 あなた方のクルセイダーに 匹敵する力を 持っているようです。 それがあれば、 ヨルはもはや惑星を 必要としません。 プロセスを完了させるのに 必要なものはすべて、 その忌まわしい船体の中に 収められているのです。
+
+それを 止められる 可能性があるのは、 あなた方とプリカーサーの 力で動くあなた方の 艦だけです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_IconiaUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今すぐブラッドリー提督に 連絡する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_CrusaderArrives_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐か? 今度は何の用で 邪魔をする? 虫の友達にもう 裏切られたか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_CrusaderArrives_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いいえ、 提督。 ヨルです。 彼らは...... 何かを作り出しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_CrusaderArrives2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>なるほど。 彼らが追い求めているその 力...... 私は誰よりもよく 理解している。
+
+彼らを 止めなければならない。 今すぐ クルセイダーをそちらの 宙域に向かわせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_CrusaderArrives2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとうございます、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やりましたね。 あの艦を破壊したことで、 私達が恐れていた終末は 確実に 回避できたはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>良い知らせだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうであってほしいものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>未来を救うのがあなた方の 習慣になりつつありますね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お待ちください。 ブラッドリー提督から 通信が入っています</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐? あの艦が破壊された時、 クルセイダーが信号を 探知した。 スキャナーが、 別のヨル艦隊が高速で 宙域から脱出している 痕跡を捉えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一度追い詰めたんです。 もう一度やれますよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君ではない、 大佐。 ヨルは君には 理解できない力を 追い求めている。 私がクルセイダーで単独で 追跡する。 奴らを 捕らえれば...... 君の過ちを 正せるかもしれん。
+
+災厄の力なしで人類を 守れると思うなら、 証明してみせろ。 ドレンギへ行け。 ドレンジンを止めろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission3b_SingularityShipKilled4_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>止めてみせます。 ですが根絶はしません、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

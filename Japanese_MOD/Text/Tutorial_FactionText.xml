@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Name</Label>
+    <String>テラン・レムナント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_LeaderName</Label>
+    <String>コリー司令官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Dec</Label>
+    <String>生き残ったテランの艦船の 小さな一団。 小規模な艦隊を組み、 新たな故郷を探す旅に 出た。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_Callsign</Label>
+    <String>T.A.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupTitle</Label>
+    <String>安息の地を求めて</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupDescription</Label>
+    <String>フリゲート艦T.A.S. リベンジとその 艦長マーカス・コリーのもとに集まった小規模な艦船の一団は、 かつての惑星が ドレンジンに占領された 後に逃げ延びた。 今、 彼らは態勢を立て直し、 いずれはかつて偉大だった テラン同盟を 再建するための 安全な場所を探している。
+
+彼らがたどり着いたのは、 星雲と宇宙嵐によって 長く孤立してきた銀河の 辺境だった。 彼らはこの広大な虚空に 安息の地を見いだしたいと 願っている。
+
+だが、 そこにいるのは 彼らだけではない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_TERRAN_StartupTraitsDescription</Label>
+    <String>テラン・レムナントに 残されているのは、 傷だらけで 旧式になりかけた軍艦の 小艦隊と、 貴重なコロニー 船1隻だけだ。 唯一の希望は、 物資が尽きる前にこの コロニー船を新たな惑星に 送り届けることだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_Callsign</Label>
+    <String>D.E.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupDescription</Label>
+    <String>ドレンジンは、 銀河でも古い種族の 一つだ。 その歴史は征服と流血、 そして母星の劣った 種族たちを 支配してきたことに 彩られている。
+
+残酷だが創意に富み、 その犠牲者の多くが 知ったように、 ドレンジンは決して何も 考えない愚か者ではなく、 悪の実践においてはきわめて独創的にすらなれる。 奴隷の食べ方で ドレンジンが 考えつかなかったものはほとんどないが、 ほとんどのドレンジンは、 ただ殴るほうがたいてい 経済的に賢明だと 認めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_DRENGIN_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Name</Label>
+    <String>アイコニアン・レフュージ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_ShortName</Label>
+    <String>アイコニアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_LeaderName</Label>
+    <String>アイソ・ザ・ワイズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Dec</Label>
+    <String>仮</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_LeaderDec</Label>
+    <String>リーダーの説明をここに 記入します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_Callsign</Label>
+    <String>I.R.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupTitle</Label>
+    <String>アイコニアンの遺産</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupDescription</Label>
+    <String>アイコニアンは、 若い種族の中でもっとも 古い種族であり、 かつてはプリカーサーの 従者だった。 ヨルの 創造主である彼らは、 その被造物が ドレッドロードによって 知覚を与えられたとき、 ほぼ滅ぼされかけた。 わずかな アイコニアンだけが 生き延び、 遠く離れたコロニーに身を 潜めていた。
+
+きわめて用心深い彼らは、 それも 無理からぬことだが、 強い宿命論を抱いている。 それでも祖先の故郷を 取り戻すことを 諦めたことはなかった。 ただ、 その用心深さゆえに、 この夢を 追い求めることはこれまで 一度もなかった。 おそらく、 今までは。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_ICONIAN_StartupTraitsDescription</Label>
+    <String>何世代にもわたって隠れ 住んできた結果、 アイコニアンは過度に 用心深く、 疑心暗鬼でさえある。 とはいえ、 限られた資源で 生きてきたことで、 彼らは優れた農家となり、 修理の名手となり、 そして 驚くほど正確な 射手となった。 その文化全体が、 むだを最小限に 抑えることを中心に 築かれているのだ。 また、 厳しい人口統制のもとで 暮らしてきたことが、 肥沃さについての 理解をいっそう 深めている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Name</Label>
+    <String>宇宙海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_ShortName</Label>
+    <String>海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_LeaderName</Label>
+    <String>カーグ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Dec</Label>
+    <String>多くの種族から集まった、 追い詰められた者たち。 生き延びるために 必要なものは奪い取り、 それについて話し 合うつもりはない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_Callsign</Label>
+    <String>海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_FACTION_PIRATES_StartupTraitsDescription</Label>
+    <String>海賊の勢力は分散し、 かつ残忍である。 [BR]他の種族ほど資源を 持っていないため勢力の [BR]増強は遅いものの、 放置すればやがて 強力な[BR]脅威となり得る。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SurveyShipStaticBlueprint_Name</Label>
+    <String>ディスカバリー</String>
+  </StringTable>
+
+</StringTableList>

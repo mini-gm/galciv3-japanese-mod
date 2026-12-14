@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+   <!-- Scryve -->	
+<StringTable>
+<Label>Planet_Scryve_Name</Label>
+<String>スクライヴェノ・シート</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Hork_Name</Label>
+<String>ホーク</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Yartz_Name</Label>
+<String>ヤーツ</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Skrelpt_Name</Label>
+<String>スクレルプト</String>
+</StringTable>
+
+  <!-- Phamysht -->	
+  
+<StringTable>	 
+<Label>Planet_ElaRise_Name</Label>
+<String>エラ・ライズ</String>
+</StringTable>
+
+<StringTable>	 
+<Label>Planet_BetaIshikawaAIV_Name</Label>
+<String>ベータ・イシカワ A IV</String>
+</StringTable> 
+	 
+<StringTable>
+<Label>Planet_BetaIshikawaAIII_Name</Label>
+<String>ベータ・イシカワ A III</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_BetaIshikawaAII_Name</Label>
+<String>ベータ・イシカワ A II</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_BetaIshikawaAI_Name</Label>
+<String>ベータ・イシカワ A I</String>
+</StringTable>
+
+  <!-- Measured -->	
+<StringTable>
+<Label>Planet_DeltaDomosIV_Name</Label>
+<String>デルタ・ドモス IV</String>
+</StringTable>	 
+	 
+<StringTable>
+<Label>Planet_DeltaDomosIII_Name</Label>
+<String>デルタ・ドモス III</String>
+</StringTable>
+	 
+<StringTable>
+<Label>Planet_DeltaDomosII_Name</Label>
+<String>デルタ・ドモス II</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_DeltaDomosI_Name</Label>
+<String>デルタ・ドモス I</String>
+</StringTable>
+
+  <!-- Xraki -->	
+	 
+<StringTable>
+<Label>Planet_Xalx_Name</Label>
+<String>アルファ・サトリ A II</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Alxian_Name</Label>
+<String>アルファ・サトリ A III</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Iokulan_Name</Label>
+<String>アルファ・サトリ A IV</String>
+</StringTable>
+
+<StringTable>
+<Label>Planet_Yialkaln_Name</Label>
+<String>アルファ・サトリ A I</String>
+</StringTable>
+
+</StringTableList>

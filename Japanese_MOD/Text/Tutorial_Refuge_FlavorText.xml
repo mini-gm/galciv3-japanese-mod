@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Tutorial_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Refuge_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テラン同盟の最後の 生き残りの一つが、 再建のための安全な場所を 見つけた。 地球にさらなる脅威が 及んでも、 少なくとも人類にはここに 聖域がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Refuge_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>テラン同盟の最後の 生き残りの一つが、 ドレンジンの 支配する銀河で 安全な場所を 見つけられず、 失われた。
+
+人類に残された 希望はただ一つ。 母星・地球は今も プリカーサーのシールドの 向こうで安全だ。 だが、 それもいつまで 続くだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereToHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦隊司令長官から、 できる限りあなたを 支援するよう指示を 受けています。 新しい惑星をすぐに軌道に 乗せるお手伝いができるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereToHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よし。 始めよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GettingStarted_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ここには 大したものはありません。 あるのは 惑星そのものだけです。 まずはそこから 始めることをお勧めします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GettingStarted_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星を見てみよう。 [COLOR=UIDefaultHighlight] [ICON=Video_Icon] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GettingStarted_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーの管理は 簡単です。
+
+[ICON=Bullet] 管理したいコロニーを ダブルクリックするか、 惑星コンテキストウィンドウで選択します。
+[ICON=Bullet] 施設や惑星資源に マウスカーソルを 合わせると、 その効果を確認できます。
+[ICON=Bullet] アクション一覧から新しい 施設を選び、 建設するタイルを選ぶと 建設できます。
+[ICON=Bullet] 必要な資源があれば、 プロジェクトや施設を 即時完成させることもできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GettingStarted_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まずは周辺を確認したい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SurveyShip_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦船は 1隻しかありませんが、 少なくとも役に 立つ船です。
+
+周辺の調査に 送り出すことをお勧めします。 センサー範囲の端近くに 有望そうな 遺物があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SurveyShip_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アノマリーはどうやって 調査するんだ? [ICON=Video_Icon] [COLOR=UIDefaultHighlight]解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SurveyShip_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アノマリーは、 貴重な資源やクレジット、 さらには艦船そのものを 手に入れる手軽な 手段となりえます。 ただし注意が必要です。 守られている アノマリーもあります。
+
+[ICON=Bullet] アノマリーを 調査するには、 [COLOR=UIDefaultHighlight]アノマリー調査[/COLOR]が 可能な艦船を選び、 アノマリーを 右クリックするだけです。
+[ICON=Bullet] どの艦船も目標のタイルを 右クリックすれば 移動できます。
+[ICON=Bullet] 経路プレビューで 目的地への到着までの 所要時間を確認できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SurveyShip_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>任せてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しいコロニーで最初に 何を建てるかは、 いつも難しい選択です。 造船所があれば艦船の 建造を始められます。 コンピューター・コアは 研究の立ち上げに 役立ちます。 宇宙エレベーターは生産を 軌道に乗せるのに 役立ちます。 資金は十分にあるので、 これらのどれでも 即時完成させて1週間で 建設できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>軌道上に造船所がある方が 安心だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自前の造船所があれば 非常に助かります。
+
+造船所の艦船建造を 速めるには、 スターポートや工場など、 コロニーの [COLOR=UIDefaultHighlight]艦船建造力[/COLOR]を 高める惑星施設を 建設しましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙エレベーターは 素晴らしい案だと思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーそのものへの 投資は常に堅実です。
+
+コロニーでの施設建設や プロジェクト完了を 速めるには、 工場や発電所など、 [COLOR=UIDefaultHighlight]社会生産力[/COLOR]を 高める惑星施設を 建設しましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WhatToBuild_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>好きなものを建てるさ。 コロニーは 初めてじゃない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearhHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究チーム全員が仕事に 取りかかりたくてうずうずしています。 研究には複数の 分野があり、 技術を一つ習得するごとに 次の技術のコストが少し 上がります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearhHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助言が欲しい。 [ICON=Video_Icon] [COLOR=UIDefaultHighlight]解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearhHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究画面では、 現在研究可能な全技術から 簡単に 選ぶことができます。
+
+[ICON=Bullet] 研究可能技術の 一覧から研究分野を 選ぶと、 研究を開始します。
+[ICON=Bullet] 各技術の 下部にあるアイコンは、 その技術で 解放されるものを 示しています。
+[ICON=Bullet] 一覧上部のアイコンを 使えば、 技術をカテゴリ別に 並べ替えられます。
+[ICON=Bullet] 技術ツリー全体を 見るには、 技術ツリーボタンを クリックします。
+[ICON=Bullet] ツリーの先にある技術を 選ぶと、 必要な前提技術が自動的に 研究キューに 追加されます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearhHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やり方は分かった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ディスカバリー号が 先ほど探知した アノマリーに到達し、 非常に価値あるものを 発見したと 報告しています。
+
+また、 ディスカバリー号の 艦長から、 細かく指示されなくとも 完璧に周辺調査ができる、 とお伝えするよう 頼まれました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分たちだけで 調査させろと言うのか? [ICON=Video_Icon] [COLOR=UIDefaultHighlight]解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船は、 艦船コンテキストウィンドウのコマンドメニューから[COLOR=UIDefaultHighlight]調査[/COLOR]を選ぶと自動化できます。
+
+[ICON=Bullet] 自動調査中の艦船は、 新しいアノマリーを 見つけられる限り調査を 続けます。 ただし、 危険そうなアノマリーには 近づきません。
+[ICON=Bullet] 艦船を選んで 新しい目的地を 指定すれば、 いつでも自動調査を 解除できます。
+[ICON=Bullet] ほとんどの艦船には探索や 護衛などの 自動行動 オプションがあるので、 艦船ごとの コマンドメニューを 確認しておきましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurvey_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ディスカバリー号に 伝えろ。 私の望む時に、 私の望む場所へ 行くのだと。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurveyAlt_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ディスカバリー号が 先ほど探知した アノマリーに到達し、 非常に価値あるものを 発見したと 報告しています。
+
+また、 ディスカバリー号の 艦長から、 細かく指示されなくとも 完璧に周辺調査ができる、 とお伝えするよう 頼まれました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurveyAlt_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分たちだけで 調査させろと言うのか? [ICON=Video_Icon] [COLOR=UIDefaultHighlight]解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurveyAlt_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船は、 艦船コンテキストウィンドウのコマンドメニューから[COLOR=UIDefaultHighlight]調査[/COLOR]を選ぶと自動化できます。
+
+[ICON=Bullet] 自動調査中の艦船は、 新しいアノマリーを 見つけられる限り調査を 続けます。 ただし、 危険そうなアノマリーには 近づきません。
+[ICON=Bullet] 艦船を選んで 新しい目的地を 指定すれば、 いつでも自動調査を 解除できます。
+[ICON=Bullet] ほとんどの艦船には探索や 護衛などの 自動行動 オプションがあるので、 艦船ごとの コマンドメニューを 確認しておきましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_AutoSurveyAlt_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ディスカバリー号に 伝えろ。 私の望む時に、 私の望む場所へ 行くのだと。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_JennaMessageFrozenFriends_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 我々が宙域を離れる際、 非常に 古い救難 ビーコンらしきものを センサーが捉えました。 そちらの 近くにある ブラックホールの事象の 地平面から 発信されています。
+
+できるだけ早く 確認すべきです。 そちらの惑星を 選んだのは、 ひとえに 安全そうだったからです。 念を入れるに 越したことはありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_JennaMessageFrozenFriends_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>知らせてくれて感謝する。 すぐに確認しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortunateColony_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 救難信号の正体は 行方不明のコロニー船で、 完璧に冷凍保存された 入植者たちが 乗っていました。 これは幸運な発見です。 コロニー船は 高価ですから。
+
+さらに良いことに、 船の航法記録から植民に 最適な近くの惑星が 特定されました。
+
+判断はあなたにお任せしますが、 私には惑星は 一つより二つの方が 良いように思えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortunateColony_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>冷え切った 新しい仲間たちも、 快適な新居を 歓迎してくれるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortunateColony_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助言はありがたいが、 提督、 新しいコロニー船は私の 好きにさせてもらう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizeFortune_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私の助言を 聞き入れてくださって 嬉しく思います。 フォーチュンは 素晴らしい惑星です。 先に偵察していれば、 間違いなくそこにあなたの コロニーを 築いていたでしょう。
+
+これほど速く 拡大できたことを 嬉しく思いますが、 手を広げすぎないよう 注意してください。 あなたが注力すべきは 宙域の防備強化であって、 半端に居住可能な岩の 塊すべてに 植民することではありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizeFortune_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まったく同感だ。 だが二つの惑星の 資源があれば、 ずっと楽になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortuneIdologyEvent_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 フォーチュンで 厄介な思想上の問題が 発生しました。
+
+解凍されたばかりの 入植者たちが、 自分たちは独立した コロニーであるべきだと 考えているのです。
+
+私達の監督がなければ ブラックホールの縁に 取り残されると 説明したのですが、 一部の者は道理に耳を 貸そうとしません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortuneIdologyEvent_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々と協力してこの宙域の 安全を確保すれば、 ケイシー提督が戻った時に コロニーの統治権を 与えると伝えろ。 [COLOR=BenevolentBlue](慈悲+15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortuneIdologyEvent_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>言い争っている暇はない。 問題を起こす者は 逮捕しろ。 そうでなければ 放っておけ。 [COLOR=PragmaticGold](実用主義+15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FortuneIdologyEvent_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>厄介者どもを 一網打尽にして投獄しろ。 必要なら、 何人か船なしで ブラックホールへ 送ってやれ。 [COLOR=WarRed](悪意+15)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GummyBears_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 宙域の 反対側から奇妙な 無線通信の痕跡が 観測されています。
+
+この宙域は 調査チームによって無人と 見なされていたため、 未知の種族の 兆候かもしれません。 予期せぬ隣人に出くわした 場合に備え、 [COLOR=UIDefaultHighlight]万能翻訳機[/COLOR]技術の 研究を優先するのが 賢明かもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GummyBears_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まったくだ。 これ以上の驚きは 要らない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachUniversalTranslator_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究チームが万能翻訳機を 最新技術で更新し 終えました。
+
+万能翻訳機が稼働した今、 他文明との交流や交易に 役立つ技術を 研究できるようになりました。
+
+また、 研究者たちが 新たな経済理論や 政治理論を考案しており、 それを追究したいと 言っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachUniversalTranslator_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その新しい理論について 詳しく聞かせてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachUniversalTranslator_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 異星通商の系統は、 他種族との交易や 自国経済の活性化によって 貴重なクレジットを 稼ぐことに重点を置いた 技術につながります。
+[ICON=Bullet] 外交専門化は、 新たな政府や、 銀河中に影響力を 広める巧妙な 方法につながります。
+[ICON=Bullet] 外交技術は、 他種族との関係改善に 役立ち、 新たな条約を解放します。
+[ICON=Bullet] 諜報技術は、 戦争をせずに他種族を 監視するのに役立ち、 相手の惑星を 妨害したり技術を 盗んだりできる諜報員を 訓練できるようになります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetings_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご挨拶申し上げます、 固い者よ! この宙域であなた 方のような種族を見るのは 初めてです。
+
+私はスライン・スウォームのラズ=スポン・エルグ。 あなた方の民のことは、 私達が長く技術と情報を 交換してきた アイコニアンから 聞いています。
+
+特にあなた方の ハイパードライブは 私達にとって 大きな恩恵となり、 スラインが自らの星系の 外へ広がることを 可能にしてくれました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetings_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スラインの 皆さんにお会いできて 大変光栄です。 平和に共存できることを 願っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetings_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>失礼ですが、 あなた方が 巨大なグミベアに 見えるのがどうしても 気になってしまって。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetingsR2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い。 翻訳機によると、 「ベア」とはあなた方の 母星に住む偉大で 強力な獣だそうですね。 「グミ」は適度かつ非常に 柔軟な物質の 状態のようです。
+
+これは私達の種族を実に 的確かつ詩的に 表現しています。 お褒めの言葉に 感謝します。
+
+私達はスライン。 あなた方の 新しいグミベアの 友となりましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetingsR2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええ。 まさにそういう意味です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetingsR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方がこの宙域への 植民を始めたことは 承知していますが、 それに 異議はないとお伝えしておきます。 スラインはもはや岩の球の 上で暮らすことに 執着していません。 採掘には今でも 役立ちますけどね。
+
+ただ一つお願いしたいのは、 私達の惑星近くの資源には 手を出さないでいただきたいということです。 その代わり、 何か貴重なものが不足した 際には、 喜んで取引に 応じましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetingsR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私達はこの宙域に 来たばかりで、 まだ現地の資源を 集め始める 時間もありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGreetingsR1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方の星系の資源に 手を出さない限り、 きっと 何とかなるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGift_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい。
+
+私達はあなた方の 巧妙なハイパードライブ 技術を少々いじって、 より効率的にすることに 成功しました。 これをあなた方と 共有するのが 筋というものでしょう。 今後何か取引が 必要になった時のための、 私達の技術の 品質見本とお考えください。 (贈り物:[COLOR=UIDefaultHighlight]  星間航行[/COLOR])</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneGift_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 実に寛大な申し出だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneResourceHelp1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スラインは優れた 技術者です。 一見役に立たない資源にも 多くの用途を 見出してきました。 私自身、 肩にスナグラーの 脳から作った インプラントを 入れています。 これのおかげで、 ほとんどの種族が 存在すら知らない匂いを 嗅ぎ分けられるのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneResourceHelp1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは...... 興味深い。 他に何か助言はあるか? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneResourceHelp1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 資源を利用するには、 近くに宇宙基地を建設し、 採掘リングを 装備するだけです。
+[ICON=Bullet] デュランティウムは 小惑星帯で 見つかる一般的な 資源です。 大型艦の建造に非常に 役立ちます。
+[ICON=Bullet] エレリウムは星雲で 見つかり、 強力なビーム兵器の建造に 役立ちます。
+[ICON=Bullet] 反物質ノードは ブラックホールの事象の 地平面で見つかり、 驚異的な威力の ミサイル兵器の製造に 使えます。
+[ICON=Bullet] ツリウムは恒星近くの 高密度惑星から 採掘できます。 強力なマスドライバー 兵器の製造に最適です。
+[ICON=Bullet] プロメシオンガスは一部の ガス惑星で見つかり、 研究実験に非常に 役立ちます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SlyneResourceHelp1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その件はまた後で 連絡するよ。 もう行かないと。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_YouMetTheSlyne_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 通信士官から、 あなたがスラインと 接触したと報告を 受けました。
+
+彼らがこの 宙域にいることは 知っていましたが、 接触は 避けようとしていたのです。
+
+聞くところでは、 彼らはあからさまに 敵対的ではないようですが、 それでも友好関係を 保つためにできることは 何でもすることをお勧めします。 新たな同盟者を 探しているわけではありませんが、 これ以上敵を 増やしたくもありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_YouMetTheSlyne_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らと交易関係を結ぼうと 考えていたんだ。 何か助言はあるか? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_YouMetTheSlyne_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 貨物船を建造して異星の 惑星へ送ると、 交易ルートを 確立できます。 クレジットをもたらすだけでなく、 種族間の友好も築けます。
+[ICON=Bullet] 相手の惑星をクリックし、 コンテキストウィンドウで 「会話する」を選べば 直接話せます。 外交画面から会話を 始めることもできます。
+[ICON=Bullet] 種族と直接取引する際は、 相手が欲しがるものを 持っている限り、 資源、 技術、 さらには艦船の取引を 持ちかけられます。
+[ICON=Bullet] 異星種族と話す際には、 交易協定や条約を 結ぶこともできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_YouMetTheSlyne_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>心配するな。 できるだけ 無視するつもりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_RelicReminder_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 偵察隊が宙域の中心付近で プリカーサーの遺物の 位置を突き止めました。 研究チームは非常に 価値ある資産になると 考えていますが、 ドレンジンのコロニーに 近いことを 懸念しています。
+
+先に手に入れられることを 願って、 彼らはあなたのために 建設船船を 1隻組み上げました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_RelicReminder_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その積極性には 報いるべきだな。 詳しく聞かせてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_RelicReminder_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プリカーサーの遺物は、 希少な古代の技術の 驚異です。 研究すれば文明全体に 恩恵をもたらしえます。
+
+[ICON=Bullet] プリカーサーの遺物を 研究するには、 近くの宇宙基地に [COLOR=UIDefaultHighlight]異星人類学[/COLOR]研究所を 建設するだけです。
+[ICON=Bullet] プリカーサーの遺物を 研究すると、 さまざまな全体ボーナスが 得られます。
+[ICON=Bullet] プリカーサーの遺物には、 研究、 経済、 生産、 文化、 支持率の 5種類があります。
+[ICON=Bullet] [COLOR=UIDefaultHighlight]プリカーサー 研究[/COLOR]技術で、 これらのボーナスを大幅に 高める新たな宇宙基地 モジュールが 解放されます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_RelicReminder_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分で何とかする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_JennaDrenginWarning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 悪い知らせがあります。 あなたの宙域の反対側で、 新たに築かれた ドレンジンのコロニーを 探知しました。
+
+まだそれほど時間は 経っていないようですが、 彼らが惑星を 要塞化する前に 片付けておくのが最善だと 思います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_JennaDrenginWarning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>警戒はしておくが、 我々も自分の星系の 防備強化を 始めたばかりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_JennaDrenginWarning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>警告に感謝する。 ドレンジンの コロニー一つくらい、 黙らせてみせるさ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SendingReinforcments_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>完全に単独で 行うわけではありません。 将軍の一人を、 輸送船とその護衛の 艦船数隻と共にそちらへ 送り返します。
+
+到着までしばらくかかりますが、 私の命令と同様にあなたの 命令に 従うよう 指示してあります。
+
+賢く使ってください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_SendingReinforcments_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 提督。 到着を心待ちにしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereComesTheCalvary_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 ケイシー提督が約束した 援軍が到着しました。 必要に応じて輸送船を 追加建造するための技術も 送ってくれました。
+
+これらの艦船で 直接ドレンジンの惑星を 攻撃したいところかもしれませんが、 きっと彼らも追加の火力の 援護があった方が 喜ぶでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereComesTheCalvary_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>侵攻を指揮するのは 久しぶりだ。 何か助言はあるか? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereComesTheCalvary_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>植民済みの惑星に 侵攻するには、 3つのものが必要です。 輸送船、 軍団、 そして鋼の神経です。
+
+[ICON=Bullet] 輸送船の建造には 惑星侵攻の技術が 必要です。
+[ICON=Bullet] 輸送船は防衛された惑星を 攻撃できないため、 侵攻前に軌道上の 防衛艦船を 排除してください。
+[ICON=Bullet] 輸送船は惑星まで 運ぶだけで、 戦うのは軍団です。 新たな軍団を 採用する最善の方法は、 市民を将軍に 訓練することです。
+[ICON=Bullet] 新たな侵攻戦術を 習得すれば、 成功率が上がり、 軍団の生存にも 役立ちます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HereComesTheCalvary_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい! 直ちにドレンジンの コロニーを排除しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildSpaceElevator_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 宇宙エレベーターの完成に 皆とても 喜んでいるようです。
+
+宇宙エレベーターはあらゆる種類の生産に役立ちます。 工場や発電所も生産に 貢献します。
+
+同じ種類の施設を 密集させると、 隣接効果によって効率が 上がることがよくあります。 発電所のように、 これに特に適した 施設もあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildSpaceElevator_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>隣接効果について 詳しく教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildSpaceElevator_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星のどこに施設を 配置するかで、 施設のレベルは 大きく変わります。
+
+[ICON=Bullet] 特定の種類の施設の レベルを 高める特殊な惑星地形を 持つタイルもあります。
+[ICON=Bullet] コロニー首都のように、 あらゆる施設のレベルを 高める施設もあります。
+[ICON=Bullet] 建設したいタイルを選び、 アクション一覧から施設を 選ぶと、 その施設の隣接効果を プレビューできます。
+[ICON=Bullet] アクション一覧の施設に マウスカーソルを 合わせると、 レベルボーナスを 確認できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildSpaceElevator_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>なるべく工場は工場の隣に 建てる。 分かった。 もう下がっていい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildXenoLab_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい異星研究所が 完成し、 科学者たちはさらなる 研究所を求めています。
+
+研究所や コンピューター・コアなどの施設が多いほど、 新技術を 速く研究できることを 改めてお伝えしたいそうです。
+
+彼らの機嫌を 取っておくことをお勧めします。 新技術は役に 立つだけでなく、 他種族との取引にも 使えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildXenoLab_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もっともだな。 研究について他に 何か助言はあるか? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildXenoLab_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>技術の研究は、 銀河の隣人たちに後れを 取らないための 鍵となりえます。
+
+[ICON=Bullet] 惑星の研究産出量を 高める施設を建設すれば、 研究能力は 大きく向上します。
+[ICON=Bullet] 科学者などの市民は、 惑星の研究能力をさらに 高められます。
+[ICON=Bullet] 市民の昇進や 惑星プロジェクトを 使えば、 緊急時に大量の 研究ポイントを一気に 得られます。
+[ICON=Bullet] 一部のイデオロギー特性、 遺物、 技術は、 全惑星の研究能力を 高めます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildXenoLab_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究施設を増やせば技術も 増える。 当たり前だな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachPlanetology_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星学を研究した今、 今後の取り組みの 重点をどこに 置くか 決めなければなりません。
+
+この奇妙な新天地で食料を 育てる新たな方法を 追究することもできます。 しかし、 コロニーの潜在能力を 引き出すもっと良い方法を 見つけられると 考える者もいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachPlanetology_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>他にどんな案を 売り込みたいんだ? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachPlanetology_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 人口を養う新たな方法を 見つけるには、 異星農業に 注力しましょう。 特定の資源を 活用してこれを補う方法も 習得できます。
+[ICON=Bullet] 環境工学は、 既存の惑星をさらに テラフォームする新たな 方法を見つけるのに 役立ちます。 最も住みにくい岩の 塊さえ、 住む価値のある場所に 変えられます。
+[ICON=Bullet] 異星適応は、 民をより 強靭にするだけでなく、 最も過酷な環境でさえ 暮らせるようにする 新技術につながります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachPlanetology_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今はこれで十分だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PopulationHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニーが 成長するにつれ、 より多くの人口を 支える方法を 見つける必要があります。
+
+人口を増やすには、 より多くの都市を 建設する必要があります。
+
+より多くの都市を 建設するには、 より多くの食料が 必要です。 農場用に土地を 確保しておくとよいでしょう。 余った食料は、 いつでも他のコロニーでの 都市建設に使えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PopulationHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人口を 増やすことについて、 他に何か助言はあるか? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PopulationHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 余地がある限り人口は 増加します。 コロニーの人口を 増やすには、 都市を増やしましょう。
+[ICON=Bullet] 農場は都市の建設に 必要な食料を生産します。 農業に特化した惑星を 作れば、 その食料を他の惑星での 都市建設に使えます。
+[ICON=Bullet] 病院などの施設で 人口増加速度を 高められます。
+[ICON=Bullet] 人口が多くなりすぎると、 そこから得られる生産量は 逓減します。
+[ICON=Bullet] コロニーに 娯楽センターなどの 士気向上施設を 建設すれば、 人口の満足度を保てます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PopulationHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分かった。 都市には食料が必要で、 人には都市が必要だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_TrainCitizen_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>市民は、 あらゆる文明が 持ちうる最も貴重で 強力な資源です。
+
+ほぼどんな役割にも 訓練できます。 どの部署も新しい市民を チームに 迎えたがっています。
+
+各種の 市民がもたらす 利点をいくつかご説明するよう頼まれています。 概要をお伝えしましょうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_TrainCitizen_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もちろん、 要点を教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_TrainCitizen_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 労働者や科学者などの 市民は、 惑星に配置すると 大きな惑星 ボーナスをもたらします。
+[ICON=Bullet] 軍事向きの市民もいます。 指揮官は艦隊の 大きな助けとなり、 将軍は自国惑星の防衛や 他惑星の征服に 必要な軍団の採用に 欠かせません。
+[ICON=Bullet] 市民は諜報員に 訓練できます。 他種族を偵察し、 その惑星を 妨害することさえできます。
+[ICON=Bullet] ほとんどの市民は、 特定の惑星に 配置されていない時は 全惑星にボーナスを 与えます。
+[ICON=Bullet] 専門職の市民は費用を 払って 昇進させることができ、 文明でさらに多くの役割を 担えるようになります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_TrainCitizen_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解した。 市民は素晴らしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 すでにご存じかもしれませんが、 デザイナーでは艦船設計の 管理、 変更、 さらには 新規作成ができます。
+
+技術者たちは、 我々の技術で 実現できる最先端だと 考える艦船を 用意しています。 ですが彼らの仕事に 不満があれば、 喜んでさらに 助言いたします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何を教えてくれるんだ? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 新しい技術を解放すると、 新しい艦船設計が 追加され、 古い設計は更新されます。
+[ICON=Bullet] すぐに 見つけたい設計はお気に 入りに登録できます。
+[ICON=Bullet] 建造に 必要な資源がなくても、 解放済みの全設計の詳細を 確認できます。
+[ICON=Bullet] 新しい艦船を設計するには 「新規設計」ボタンを、 既存の設計を変更するには 「設計を使用」ボタンを クリックします。
+[ICON=Bullet] 設計モードでは、 武器の追加などの 簡単な変更から、 ゼロからの新規設計まで 行えます。
+[ICON=Bullet] 「艦船設計を 入手」ボタンを クリックすると、 Steamで 公開されている何千もの 素晴らしい設計から 選べます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DesignerHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今は結構。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お役に 立てるかもしれません。
+
+文明画面では、 文明全体を監督するのに 必要なものがすべて 揃っています。 全体的な優先事項を 管理したり、 コロニーや艦隊に 文明全体での命令を 出したりできます。
+
+詳しくお知りになりたいですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ。 それについて少し 助言をもらえるとありがたい。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 文明タブでは、 文明の資産の全体概要を 確認できます。
+[ICON=Bullet] 惑星に 配置されていない専門職の 市民は、 それぞれ文明全体の生産を 高めます。
+[ICON=Bullet] リーダーは特別な市民で、 訓練してさまざまな 生産重点に 直接割り当てられます。
+[ICON=Bullet] コロニー一覧で、 各惑星の状況を簡単に 確認できます。
+[ICON=Bullet] コマンドでは、 艦隊、 造船所、 惑星に全体指令を 出せます。
+[ICON=Bullet] レポートとグラフで、 文明の成長と銀河での 地位を把握できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GovernHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分で何とかなると思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河の隣人たちとの 関係をより分かりやすく 示すため、 このシミュレーションを 作成しました。
+
+誰と友好を結ぶべきか、 誰を恐れるのが賢明かを 判断する際に非常に 役立ちます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い。 詳しく教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 我々の文明は常に シミュレーションの 中心にあります。
+[ICON=Bullet] 右上で種族の銀河内順位を 確認し、 外交官を 割り当てられます。
+[ICON=Bullet] 関係が普通の種族は、 灰色の円盤上で我々を 囲むように表示されます。
+[ICON=Bullet] 戦争中の種族は、 シミュレーション外側の 赤いリングに 配置されます。
+[ICON=Bullet] 同盟国は中央の青い円盤に 表示されます。
+[ICON=Bullet] 種族をクリックすると、 その種族の交易相手、 同盟相手、 戦争相手を確認できます。
+[ICON=Bullet] 各種族との関係の詳細は、 マウスカーソルを 合わせるだけで 確認できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_DiplomacyHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>異星人の扱い方は 心得ている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>建造に必要な技術と 資源がある 艦船はすべてここに 表示されます。 資金があれば、 即時購入してすぐに 使えるようにすることもできます。
+
+また、 民間部門からは、 民間遠征用の艦船を 建造してほしいという 要望が絶えず 寄せられています。
+
+造船所管理の 細かな 点についてご説明しましょうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おさらいしておいた 方がいいかもしれないな。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] デザイナーウィンドウの 全艦船設計が造船所に 表示されます。 必要な資源がない場合は グレーアウトされます。
+[ICON=Bullet] 全ての造船所には、 艦船建造ポイントを 送る支援惑星が少なくとも 1つ必要です。 支援惑星が多いほど、 造船所の艦船生産は 速くなります。
+[ICON=Bullet] 建造できる艦船がない 場合は、 民間任務に資金を出すと 文明に 大きな 利益をもたらすことがあります。
+[ICON=Bullet] 造船所は固定を解除して マップ上をゆっくり 移動させ、 支援惑星に 近づけることができます。
+[ICON=Bullet] 緊急時には、 建設船で 新しい造船所をすばやく 建設できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>造船所は艦船を 建造するためのものだろ、 当然だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_StarbaseHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宇宙基地工学における 最近の 飛躍的進歩のおかげで、 宇宙基地を強化するたびに 建設船を丸ごと 1隻送る 必要はなくなりました。
+
+必要な資源さえあれば、 宇宙基地自体がいつでも 新しいモジュールを 建造できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_StarbaseHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは管理がずっと 楽になるな。 詳しく教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_StarbaseHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 宇宙基地の専門化に 費用はかかりませんが、 今後追加できる モジュールが決まります。
+[ICON=Bullet] 経済宇宙基地は、 効果範囲内のコロニーの 産出量を高めます。
+[ICON=Bullet] 採掘宇宙基地は、 星間資源の利用に 使われます。
+[ICON=Bullet] 軍事宇宙基地は、 惑星や国境の防備を固め、 近くの全艦船にボーナスを 与えます。
+[ICON=Bullet] 文化宇宙基地は、 影響力の拡大を助け、 異星の惑星を我々の文明に 加わるよう 説得することさえできます。
+[ICON=Bullet] 全ての宇宙基地は種類を 問わず異星考古学研究所を 装備でき、 プリカーサーの遺物や アセンションクリスタルを 研究できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_StarbaseHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ここからは自分で 何とかなると思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_IdeologyHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>銀河を進むにつれ、 我々は多くの イデオロギー上の選択を 迫られます。
+
+これらの選択は イデオロギー 特性につながり、 我々の文明や銀河の他の 勢力からの見られ方に 大きな影響を与えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_IdeologyHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>イデオロギーについて 詳しく教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_IdeologyHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 慈悲の特性は、 影響力と外交によって 成長したいプレイヤーに 報います。
+[ICON=Bullet] 実用主義の特性は、 交易によって拡大しつつ、 必要とあらば戦争も 辞さない種族に有利です。
+[ICON=Bullet] 悪意の特性は、 邪魔する者を 根絶することも含め、 勝つためには 何でもすべきだと 考える種族に有利です。
+[ICON=Bullet] イデオロギーは 固定されたものではありませんが、 一つのイデオロギーを 支持する決定を 重ねるほど、 方針転換のコストは 高くなります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_IdeologyHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロボットにイデオロギーを 説明してもらう 必要はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachColonialSettlements_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 コロニー開拓を 習得した今、 研究チームの意見は 大きく割れています。
+
+多くの者は、 艦船や コロニーインフラをより 速く建設するのに 役立つ技術に注力したいと 考えています。
+
+他の者は、 研究能力を 高める異星実験に 注力すべきだと 主張しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachColonialSettlements_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どちらも一理あるな。 君はどう思う? [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachColonialSettlements_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニー開拓の技術は、 コロニーをより有用にする 方法に重点を 置いています。
+
+[ICON=Bullet] 異星製造は、 コロニーの総生産力を 大幅に 高める 技術につながります。 より優れた工場や発電所を 想像してください。
+[ICON=Bullet] 高度な資源採掘技術も、 技術ツリーの 異星製造系統で 見つかります。
+[ICON=Bullet] 異星実験は、 より高度な研究所や 宇宙基地 モジュールにつながります。
+[ICON=Bullet] 技術勝利を目指すなら、 異星実験系統は必須です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachColonialSettlements_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究の 判断くらい自分でできる。 結構だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachArtificialGravity_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人工重力の研究が 完了しました。
+
+研究者たちは、 この新技術が 宇宙関連のほぼあらゆる 研究分野で 飛躍的進歩につながると 確信しており、 大いに興奮しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachArtificialGravity_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その飛躍的進歩の 可能性について 詳しく教えてくれ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachArtificialGravity_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人工重力は、 より高度な推進 モジュール/システムと、 より優れた 軌道製造技術への鍵です。
+
+[ICON=Bullet] 星間航行は、 より高速な推進装置や、 深宇宙で 生き延び 活用するためのより良い 方法につながります。
+[ICON=Bullet] 軌道製造は、 より大きく優れた宇宙船を 建造する鍵です。
+[ICON=Bullet] 兵站を研究すれば、 より大規模な艦隊を 管理し、 星間資源をより効率的に 採掘する方法を 習得できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachArtificialGravity_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それ以上の説明は不要だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachMilitarization_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>軍事化を研究した今、 この宙域の安全確保に 本格的に乗り出せます。
+
+軍事化は、 艦隊の武装と防衛、 そして市民にそれを 指揮させる訓練の鍵です。
+
+また、 自国の惑星を守り、 他の惑星を 征服したいのであれば 不可欠です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachMilitarization_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>物を吹き飛ばす新しい 方法があるのはいいことだ。 [ICON=Video_Icon][COLOR=UIDefaultHighlight] 解説を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachMilitarization_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 異星戦闘技術は、 将軍と軍団を 訓練する新たな 方法につながります。 新たな侵攻戦術や 惑星防衛システムへの 鍵でもあります。
+[ICON=Bullet] 宇宙艦動員は、 艦船と艦隊の武装と防衛を 強化する新たな 方法につながります。
+[ICON=Bullet] どの武器や防御を 研究するかは、 利用できる資源に 大きく左右されます。
+[ICON=Bullet] 敵の艦船を観察して何を 研究しているか把握し、 可能なら戦略に 対抗できるようにしましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ReseachMilitarization_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前が プログラムされるずっと 前から物を 吹き飛ばしてきたんだ。 やるべきことは 分かっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>宙域からドレンジンを 排除したこと、 おめでとうございます、 准将。 価値ある新コロニーの 建設は順調に 進んでいますね。
+
+我々の 艦隊はまもなく地球に 到着します。 この小さな予備計画が 必要だったかはまだ 分かりませんが、 いずれにせよあなたの 尽力は報われるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お役に立てて何よりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>早くこれを片付けて本当の 戦いに戻りたいものだ、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FinalMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 退屈する心配はないと 思いますよ。 いずれにせよ、 この十字軍はまだ 始まったばかりでしょうから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_FinalMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それを聞いて安心した、 提督。 共に戦おう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+
+  <!-- merged from other versions -->
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 テランの者よ。 我々は アイコニアン・レフュージだ。 銀河のこの静かな片隅は、 のさばるドレンジン帝国に 気づかれずに住み着くのに 打ってつけの場所だと 分かった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々も、 傷を癒やして 再建するための 安全な場所を探している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は、 ドレンジンを存在ごと 完全に消し去りに 行く前に、 時機をうかがっているところだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_Greetings_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アイコニアンの臆病者め! お前たちがもっとまともな 同盟者だったら、 ドレンジンに我々の民が 食い物にされることはなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちの艦隊はやつれ、 民も疲れているようだ。 近くに、 我々がまだコロニー 化していない居住可能な 惑星がある。 新たな故郷として、 喜んで提供しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 だが、 その、 惑星はどうやって コロニー化するんだ? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星レフュージを コロニー化するには、 コロニー船T.A.S. ラストホープを選択し、 惑星レフュージを 右クリックするだけです。
+
+[ICON=Bullet] 艦船の移動は、 距離にかかわらず、 すべて目的地を 右クリックして行います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 その申し出を喜んで 受けよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse1_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それくらいはしてもらって 当然だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>復讐が目的なら、 まずは力を立て 直さねばならない。 近くに、 我々がまだコロニー 化していない居住可能な 惑星がある。 新たな拠点として 使うといい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 だが、 その、 惑星はどうやって コロニー化するんだ? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星レフュージを コロニー化するには、 コロニー船T.A.S. ラストホープを選択し、 惑星レフュージを 右クリックするだけです。
+
+[ICON=Bullet] 艦船の移動は、 距離にかかわらず、 すべて目的地を 右クリックして行います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 その申し出を喜んで 受けよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse2_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それくらいはしてもらって 当然だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>再建することは 臆病ではない。 お前たちも同じことを 望むなら、 まだコロニー化していない 近くの惑星を提供しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 だが、 その、 惑星はどうやって コロニー化するんだ? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星レフュージを コロニー化するには、 コロニー船T.A.S. ラストホープを選択し、 惑星レフュージを 右クリックするだけです。
+
+[ICON=Bullet] 艦船の移動は、 距離にかかわらず、 すべて目的地を 右クリックして行います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 その申し出を喜んで 受けよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GreetingResponse3_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それくらいはしてもらって 当然だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 この新しい惑星は コロニー化に 理想的ですが、 インフラをいくらか整える 必要があります。
+
+まずは工場の 建設から 始めることをお勧めします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>工場があれば役に立つな。 どうやって建てればいい? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>[ICON=Bullet] 施設は互いに隣接させて 建てると、 より強力になります。
+[ICON=Bullet] 施設のレベルをさらに 高められる惑星の特徴に 注目しましょう。
+[ICON=Bullet] 都市は人口上限を 増やしますが、 建設には 食料(異星農場などの 施設から得られます)が 必要です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ColonizePlanet_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助言はありがたいが、 この惑星の 計画はもう立ててある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい惑星を手に 入れた今、 それを発展させる方法の 研究を始めるべきです。 「テクノロジー」ボタンを クリックすれば 研究できます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい テクノロジーはどうやって 研究するんだ? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しいテクノロジーを 研究するには、 画面上部の 「テクノロジー」ボタンを クリックし、 文明に 追求させたい テクノロジーを 選択するだけです。 研究は4つの 分野から選べます。
+  [ICON=Bullet] コロニー化: コロニーの発展に重点を 置きます。
+  [ICON=Bullet] 工学: 艦船と探索に重点を 置きます。
+  [ICON=Bullet] 戦争: 敵対的な銀河で 生き残るために 必要な兵器と防衛に重点を 置きます。
+[ICON=Bullet] 統治: 民の幸福と、 他の種族との交流に重点を 置きます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchPrompt_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>民にはもう研究を 始めさせている。 私をわずらわせるより、 彼らを手伝ったらどうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>さまざまなテクノロジーを 研究すると、 新しい惑星施設や船種が アンロックされたり、 文明の繁栄に 役立つボーナスが 得られたりします。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究を 速める方法はあるか? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>統治画面で研究への支出を 調整すれば、 惑星が行う研究の量を 調整できます。 惑星の研究を速める施設や 宇宙基地モジュールを 建造することもできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ResearchHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>分かった。 いろいろ研究して、 いろいろ建てて、 もっと大きく、 強く、 賢くなるわけだな!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>安全な港を手に入れた今、 残った艦船が今後の 行動について命令を 求めています。 T.A.S. ストライダーは周辺の アノマリーの調査を、 T.A.S. フォーサイトはこの宙域の 脅威の偵察を 希望しています。
+また、 T.A.S. リベンジを新たな故郷の 護衛に回すのも 賢明かもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやって目的地を 設定するんだ? [COLOR=White] [ICON=Video_Icon] やり方を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦船の目的地を 設定するには、 艦船を選択し、 移動させたいタイルを 右クリックするだけです。 1ターン以上かかる場所の 場合、 新しい命令を 出さないかぎり、 艦船はその目的地へ 向かって移動し続けます。
+惑星や宇宙基地を 目的地にした場合は、 可能であればそこに 駐留します。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GiveShipsOrders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ただちに新しい命令を 出す。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>T.A.S. ストライダーの艦長が、 周辺宙域の調査の許可を 求めています。 銀河のこの辺境では、 興味深いアノマリーが 報告されています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よし。 アノマリーはどうやって 調査するのだ? [COLOR=White] [ICON=Video_Icon] 手順を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船は、 あらゆる種類の 奇妙なアノマリーを 調査する能力を 持っています。 まず調査船T.A.S. ストライダーを選択し、 近くのアノマリーを 右クリックして目的地に 設定してください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_GoSurvey_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私の命令を 待つよう伝えてくれ。 すぐに対応する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この「レフュージ」に 加わってくれたからには、 その防衛に力を 貸してもらえるとありがたい。 艦隊を増強するには、 新しい造船所が 必要になるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>喜んで協力しよう。 最優先で取り組む。 [COLOR=White] [ICON=Video_Icon] 手順を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>造船所では、 あらゆる種類の艦船を 建造できます。 造船所は、 コロニー化したどの 惑星でも建設できます。 施設リストで造船所を 選択し、 生産キューに 追加するだけです。 完成すると、 惑星の軌道上に現れます。
+
+  [ICON=Bullet] 1つの造船所を 支援できる惑星は 最大5つです。
+  [ICON=Bullet] 支援元の惑星が遠いと、 造船所にペナルティが 生じます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_BuildShipyard_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今は新しい故郷の建設で 手一杯だが、 近いうちに造船所を 建造する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>造船所ができたので、 コロニー船や 建設船から軍艦まで、 あらゆる種類の艦船の 建造を始められます。 何を最初に 建造すべきかについては、 顧問たちの 優先事項がそれぞれ 異なります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>意見を聞こう。 [COLOR=White] [ICON=Video_Icon] 手順を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>民は、 事態が悪化してもここに 閉じ込められないよう、 新しいコロニー船の建造を 求めています。
+エンジニアたちは、 インフラの整備に役立ち、 近くの資源の採掘も 始められるよう、 建設船を建造したいと 考えています。
+軍事顧問たちは、 新しい惑星をよりよく 守るため、 防衛用の艦船の建造を 始めたいと考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_ShipyardComplete_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>優先順位は私が決める。 ただちに造船所へ命令を 送る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の偵察船の一隻が、 貴殿らの近くの宙域で 海賊に撃破された。 連絡が途絶える前に、 海賊基地の位置は 報告してくれた。 貴殿らは十分に武装した フリゲートを 持っているようだな。 この宙域からこの脅威を 取り除いてくれるなら、 感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>貴殿らには 寛大にしてもらった。 喜んでその害虫どもを 追い詰め、 殲滅しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>感謝する。 奴らがいなくなれば、 貴殿らを信頼できると 分かる。 そうなれば、 共有してもよい貴重な 技術がいくつかあるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どれほど 感謝してくれるのだ? 　見返りもなしに命を 懸けるつもりはない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_HelpWithPirates_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>海賊を排除して信頼に 足ることを 証明してくれたら、 いくつかの技術を 共有してもよいと 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの海賊の脅威を 取り除いてくれて 感謝する。 奴らの悪行のせいで、 多くの偵察船と哨戒艦を 失ってきた。
+
+感謝のしるしとして、 我々の 高度なテラフォーミング 技術の秘密を提供したい。 これを使えば、 貴殿らの新しい故郷の クラスを 大きく高められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 力になれてうれしい。 共に力を合わせれば、 銀河のこの一角を本当に 安全な場所にできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PirateBaseDestroyed_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>くれぐれも 気をつけてくれ。 海賊の残党がまだどこかに 潜んでいるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本当の意味で 隣人となった今、 互いの領域を自由に 通行できるよう、 正式な条約を結ぶべきだ。
+
+不測の事態を避けるため、 境界開放条約を結ぶことを 提案する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>喜んで同意する。 長い友好関係の 始まりになることを願う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アイコニアンと 境界開放条約を 結んでいるかぎり、 彼らを 刺激することなくその 領域を通行できます。
+
+  [ICON=Bullet] 条約はいずれ 期限切れになり、 再交渉が 必要になることがあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>気を悪くしないでほしいが、 我々の安全に確信が 持てるまで、 そちらには我々の領域に 立ち入らないでもらいたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_OpenBorders_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アイコニアンと 境界開放条約を 結んでいなければ、 彼らを刺激せずにその 領域を 通行することはできません。
+
+  [ICON=Bullet] 条約はいずれ 期限切れになり、 再交渉が 必要になることがあります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ほかの種族との取引は 利益になることがあり、 技術面での前進にも 役立ちます。 ただし外交官たちは、 ほかの種族と 取引する際には 注意するよう 求めています。 どれほど気前の良い申し 出にも、 思惑が隠れていることが 多いのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>取引について 助言がほしい。 [COLOR=White] [ICON=Video_Icon] 手順を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ほかの種族と 取引するには、 画面右側の相手の リストから品目を要求し、 左側の自分の 手持ちから品目を 提示します。
+ [ICON=Bullet] 要求が多いほど、 相手が受け入れる可能性は 低くなります。
+ [ICON=Bullet] 種族ごとに資産の評価が 異なるため、 ある種族から買って別の 種族に 売れることもよくあります。
+ [ICON=Bullet] 条約など、 一部の取引には 期間があります。 受け入れる前に、 それに 縛られてもよいか 確認してください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_InteractionWnd_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>注意はするが、 交渉なら 自分でうまくやれると 思う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>偵察船が、 レフュージの外れに 高クラスの 居住可能な惑星を 発見した。 残念ながら、 ドレンジンの 小さなコロニーの 近くにある。 我々はそこを コロニー化して注意を 引くことには気が 進まない。 だが、 貴殿らが興味を持つなら、 位置を教えよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>関心がある。 場所を教えてほしい。 ドレンジンには我々自身で 対処する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_PrecipiceNotification_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう。 だが我々は新しい故郷に 満足しているし、 安全を 危険にさらす 覚悟はまだない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>幸い、 近くにあるドレンジンの 惑星は一つだけです。 協力できるようになった今、 ドレンジンのコロニーが 我々の安全にとってさらに 大きな脅威となる前に、 それを 排除する 時かもしれません。 あなた方の力を 借りたいのです。 見返りとして、 我々の侵攻技術を 共有する用意があります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>関心がある。 その侵攻技術について、 もっと 詳しく 教えてもらえないか? [COLOR=White] [ICON=Video_Icon] 説明を見る[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>侵攻技術があれば、 輸送艦を 建造できるようになります。 惑星に侵攻するには、 輸送艦を建造し、 防衛されていない敵の 惑星へ送り込みます。
+ [ICON=Bullet] 輸送艦に多くの兵を 乗せるほど、 成功の可能性が 高まります。
+ [ICON=Bullet] 輸送艦で艦隊を組めば、 人口の多い惑星も 攻撃できます。
+ [ICON=Bullet] 新しい種類の侵攻を アンロックすれば、 さまざまな惑星の防衛に 対して有利に戦えます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_EliminateDrenginThreat_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンには、 我々の都合のいいときに 対処する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_KilledTheIconians_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方は本当に 救いようがありません。 再建のためにあれほど力を 貸したというのに、 我々に牙をむくとは。 せめてもの慰めは、 あなた 方がまもなくドレンジン 帝国の腹に 収まる 食料になることです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_KilledTheIconians_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テラン同盟は、 もはやいかなる異星人の 干渉も許さない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Tutorial_Refuge_WipeOutDrengin_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちら第1艦隊のD.L. ブラッドリー。 残存するすべての テラン部隊に告ぐ。 アルシア星系での合流を 求める。 我々は ポケット宇宙から帰還し、 ドレンジンへの 手土産をいくつか 持ってきた。 地球を取り戻すぞ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+</FlavorTextDefs>

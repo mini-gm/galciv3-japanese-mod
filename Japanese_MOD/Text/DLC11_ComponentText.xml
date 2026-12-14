@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  
+  <StringTable>
+    <Label>JeffComponent_Name</Label>
+    <String>ジェフ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JeffComponent_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究+25%。
+
+  [ICON=ApprovalStatIcon] 駐留している惑星の 士気+25%。</String>
+  </StringTable>
+  </StringTableList>

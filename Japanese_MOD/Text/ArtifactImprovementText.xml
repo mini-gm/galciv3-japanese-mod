@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- ArtifactImprovementText.xml -->
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact_Name</Label>
+    <String>プリカーサー・アーカイブ</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact_ShortDec</Label>
+    <String>このアーティファクトを [BR]アップグレードすると、 現在の[BR]研究を即座に 完了するチャージが [BR]アンロックされる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact01_Name</Label>
+    <String>プリカーサー・アーカイブを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact01_ShortDec</Label>
+    <String>現在の研究を即座に 完了させるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact02_Name</Label>
+    <String>プリカーサー・アーカイブ・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact02_ShortDec</Label>
+    <String>現在の研究を即座に 完了させるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorLibraryArtifact03_Name</Label>
+    <String>プリカーサー・アーカイブを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorLibraryArtifact03_ShortDec</Label>
+    <String>現在の研究を即座に 完了させるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact_Name</Label>
+    <String>ナノファブリケーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した惑星の生産を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact01_Name</Label>
+    <String>ナノファブリケーターを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact01_ShortDec</Label>
+    <String>選択した惑星の生産を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact02_Name</Label>
+    <String>ナノファブリケーター・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact02_ShortDec</Label>
+    <String>選択した惑星の生産を 高めるチャージを追加で 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NanoFabricatorArtifact03_Name</Label>
+    <String>ナノファブリケーターを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>NanoFabricatorArtifact03_ShortDec</Label>
+    <String>選択した惑星の生産を 高めるチャージを追加で 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact_Name</Label>
+    <String>モチベーション・ヘリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した造船所の 軍事生産を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact01_Name</Label>
+    <String>モチベーション・ヘリックスを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact01_ShortDec</Label>
+    <String>選択した造船所の 軍事生産を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact02_Name</Label>
+    <String>モチベーション・ヘリックス・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact02_ShortDec</Label>
+    <String>選択した造船所の 軍事生産を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AcientShipyardArtifact03_Name</Label>
+    <String>モチベーション・ヘリックスを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>AcientShipyardArtifact03_ShortDec</Label>
+    <String>選択した造船所の 軍事生産を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact_Name</Label>
+    <String>エコーイング・ハートストーン</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した惑星の影響力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact01_Name</Label>
+    <String>エコーイング・ハートストーンを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact01_ShortDec</Label>
+    <String>選択した惑星の影響力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact02_Name</Label>
+    <String>共鳴する ハートストーン・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact02_ShortDec</Label>
+    <String>選択した惑星の影響力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTempleArtifact03_Name</Label>
+    <String>共鳴する ハートストーンを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTempleArtifact03_ShortDec</Label>
+    <String>選択した惑星の影響力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact_Name</Label>
+    <String>キメラ・バイオマス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した惑星のタイルを テラフォームする チャージが解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact01_Name</Label>
+    <String>キメラ・バイオマスを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact01_ShortDec</Label>
+    <String>選択した惑星のタイルを テラフォームする チャージを1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact02_Name</Label>
+    <String>キメラ・バイオマス・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact02_ShortDec</Label>
+    <String>選択した惑星のタイルを テラフォームする チャージを2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact03_Name</Label>
+    <String>キメラ・バイオマス・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorTerraformerArtifact03_ShortDec</Label>
+    <String>選択した惑星のタイルを テラフォームする チャージを4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact_Name</Label>
+    <String>無限アストロコンパス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した艦隊の移動力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact01_Name</Label>
+    <String>無限アストロコンパス研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact01_ShortDec</Label>
+    <String>選択した艦隊の移動力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact02_Name</Label>
+    <String>無限アストロコンパス・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact02_ShortDec</Label>
+    <String>選択した艦隊の移動力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetMovesArtifact03_Name</Label>
+    <String>無限アストロコンパス・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetMovesArtifact03_ShortDec</Label>
+    <String>選択した艦隊の移動力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact_Name</Label>
+    <String>アルノール・エンバース</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した艦隊の攻撃力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact01_Name</Label>
+    <String>アルノール・エンバーズ研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact01_ShortDec</Label>
+    <String>選択した艦隊の攻撃力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact02_Name</Label>
+    <String>アルノール・エンバーズ・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact02_ShortDec</Label>
+    <String>選択した艦隊の攻撃力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetAttackArtifact03_Name</Label>
+    <String>アルノール・エンバーズ・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetAttackArtifact03_ShortDec</Label>
+    <String>選択した艦隊の攻撃力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact_Name</Label>
+    <String>マトリョーシカ・フォージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した艦隊の防御力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact01_Name</Label>
+    <String>マトリョーシカ・フォージ研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact01_ShortDec</Label>
+    <String>選択した艦隊の防御力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact02_Name</Label>
+    <String>マトリョーシカ・フォージ・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact02_ShortDec</Label>
+    <String>選択した艦隊の防御力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FleetDefenseArtifact03_Name</Label>
+    <String>マトリョーシカ・フォージ・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>FleetDefenseArtifact03_ShortDec</Label>
+    <String>選択した艦隊の防御力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact_Name</Label>
+    <String>アルノール・ヘイロー</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した艦隊の耐久値を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact01_Name</Label>
+    <String>アルノール・ヘイロー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact01_ShortDec</Label>
+    <String>選択した艦隊の耐久値を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact02_Name</Label>
+    <String>アルノール・ヘイロー・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact02_ShortDec</Label>
+    <String>選択した艦隊の耐久値を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointArtifact03_Name</Label>
+    <String>アルノール・ヘイロー・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>HitPointArtifact03_ShortDec</Label>
+    <String>選択した艦隊の耐久値を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact_Name</Label>
+    <String>ワームホール・ジェネレーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 艦隊を銀河の ランダムな地点へ 送るチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact01_Name</Label>
+    <String>ワームホール・ジェネレーターを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact01_ShortDec</Label>
+    <String>艦隊を銀河の ランダムな地点へ 送るチャージを遺物に 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact02_Name</Label>
+    <String>ワームホール・ジェネレーター・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact02_ShortDec</Label>
+    <String>艦隊を銀河の ランダムな地点へ 送る追加使用回数を遺物に チャージする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeArtifact03_Name</Label>
+    <String>ワームホール・ジェネレーターを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>WormholeArtifact03_ShortDec</Label>
+    <String>艦隊を銀河の ランダムな地点へ 送るチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact_Name</Label>
+    <String>次元鏡</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 銀河の一部を 明らかにするチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact01_Name</Label>
+    <String>次元鏡を研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact01_ShortDec</Label>
+    <String>銀河の一部を 明らかにするチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact02_Name</Label>
+    <String>次元の鏡センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact02_ShortDec</Label>
+    <String>銀河の一部を 明らかにするチャージを 3つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DimensionalMirrorArtifact03_Name</Label>
+    <String>鏡のコンプレックスを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>DimensionalMirrorArtifact03_ShortDec</Label>
+    <String>鏡のコンプレックス遺物に 追加使用回数を チャージする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact_Name</Label>
+    <String>ベータトロン・コライダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 敵艦隊に損害を 与えるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact01_Name</Label>
+    <String>ベータトロン・コライダーを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact01_ShortDec</Label>
+    <String>敵艦隊に損害を 与えるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact02_Name</Label>
+    <String>ベータトロン・コライダー・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact02_ShortDec</Label>
+    <String>敵艦隊に損害を 与えるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BetatronColliderArtifact03_Name</Label>
+    <String>ベータトロン・コライダー・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>BetatronColliderArtifact03_ShortDec</Label>
+    <String>敵艦隊に損害を 与えるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact_Name</Label>
+    <String>ナノマシン・トランスミッター</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 軍艦を生み出すチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact01_Name</Label>
+    <String>ナノマシン・トランスミッターを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact01_ShortDec</Label>
+    <String>軍艦を生み出すチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact02_Name</Label>
+    <String>ナナイト・トランスミッター・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact02_ShortDec</Label>
+    <String>軍艦を生み出すチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NaniteTransmitterArtifact03_Name</Label>
+    <String>ナナイト・トランスミッター・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>NaniteTransmitterArtifact03_ShortDec</Label>
+    <String>軍艦を生み出すチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact_Name</Label>
+    <String>プレアンブラル・ビーコン</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 宇宙から生物を 召喚するチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact01_Name</Label>
+    <String>プレアンブラル・ビーコン研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact01_ShortDec</Label>
+    <String>宇宙から生物を 出現させるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact02_Name</Label>
+    <String>プレアンブラル・ビーコン・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact02_ShortDec</Label>
+    <String>宇宙から生物を 出現させるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SpaceMonsterArtifact03_Name</Label>
+    <String>プレアンブラル・ビーコン・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>SpaceMonsterArtifact03_ShortDec</Label>
+    <String>宇宙から生物を 出現させるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact_Name</Label>
+    <String>ベルナル・スフィア</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した惑星の 人口収容力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact01_Name</Label>
+    <String>ベルナル・スフィアを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact01_ShortDec</Label>
+    <String>選択した惑星の 人口収容力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact02_Name</Label>
+    <String>バナール球センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact02_ShortDec</Label>
+    <String>選択した惑星の 人口収容力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetPopulationArtifact03_Name</Label>
+    <String>バナール球コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetPopulationArtifact03_ShortDec</Label>
+    <String>選択した惑星の 人口収容力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact_Name</Label>
+    <String>共感エンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 勢力の士気を一時的に 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact01_Name</Label>
+    <String>共感エンジンを研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact01_ShortDec</Label>
+    <String>勢力の士気を一時的に 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact02_Name</Label>
+    <String>エンパシー・エンジン・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact02_ShortDec</Label>
+    <String>勢力の士気を一時的に 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GlobalApprovalArtifact03_Name</Label>
+    <String>エンパシー・エンジン・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>GlobalApprovalArtifact03_ShortDec</Label>
+    <String>勢力の士気を一時的に 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact_Name</Label>
+    <String>予知センサー</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 選択した惑星の抵抗力を 高めるチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact01_Name</Label>
+    <String>予知センサー研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact01_ShortDec</Label>
+    <String>選択した惑星の抵抗力を 高めるチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact02_Name</Label>
+    <String>予知センサー・センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact02_ShortDec</Label>
+    <String>選択した惑星の抵抗力を 高めるチャージを 2つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetResistanceArtifact03_Name</Label>
+    <String>予知センサー・コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlanetResistanceArtifact03_ShortDec</Label>
+    <String>選択した惑星の抵抗力を 高めるチャージを 4つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact_Name</Label>
+    <String>惑星の窯</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact_ShortDec</Label>
+    <String>この遺物を強化すると、 死の惑星に 生命をもたらすチャージが 解放される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact01_Name</Label>
+    <String>世界の窯研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact01_ShortDec</Label>
+    <String>死の惑星に 生命をもたらすチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact02_Name</Label>
+    <String>世界の窯センター</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact02_ShortDec</Label>
+    <String>死の惑星に 生命をもたらすチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact03_Name</Label>
+    <String>世界の窯コンプレックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConvertDeadWorldArtifact03_ShortDec</Label>
+    <String>死の惑星に 生命をもたらすチャージを 1つ提供する。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

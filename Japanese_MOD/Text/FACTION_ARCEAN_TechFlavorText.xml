@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_ARCEAN_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアン・ツリー</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々は宇宙の理解を 大きく前進させた。 そして今、 そのヴェールをさらにめくるのに必要な学際的研究のため、 より大きな学術機関を 必要としている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンの民は、 二度と 奴隷になってはならないことを知っている。 我々の種族が他のすべての 上に立つ正当な地位を 取り戻すため、 文明全体での協力は 義務である。 まずは研究者から始める。 彼らは労力の重複を 最小限に抑え、 近隣の施設の研究生産性を 高めなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NeroLinking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンの 研究者たちは、 研究の協調能力をさらに 高めるため、 自らの脳を直接リンクの ネットワークに 接続するよう命じられた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>民間施設の事前要塞化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンには、 奪った惑星に住む場所が 必要だ。 だが、 異星の惑星に建物を 造るのは難しく、 その知識の多くは 失われてしまった。 我々はいま、 そのための道具と技術を 学び直しているところだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々の食料生産能力はまた 一歩前進した。 アルシアンの戦士と 入植者が飢えを知ることは 二度とない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FoodDistributionTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと 容赦のない割当制度が、 それを確実にするだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoBiology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンが異星の 微生物環境にどう 適応するかを 理解することは、 星々をコロニー化する際の 生存の可能性を左右する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BioReplication_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>生殖から楽しい 部分をすべて 取り除いたことで、 我々は成長率を劇的に 高めることができた。 生体複製は、 銀河がもっと 必要としているものを 生み出す。 つまり、 より多くのアルシアンだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExtremeWorldColonization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>長年の囚われの日々も、 我々の生まれ持った 頑健さを 損なうことはなかった。 我々は他の劣った 種族よりも単純に 頑丈であり、 我々の入植者は、 より過酷な惑星にも常に 手が届くだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TerraformingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々の帝国は 何千年もの間、 ほんの一握りの惑星だけで 存続してきた。 そのおかげで、 テラフォーミングの秘密を 学ぶ時間は十分にあった。 大地さえも、 我々の意志に従うことを 学んだのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HabitatImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>生物圏を操作する能力は 向上し、 大陸全体を キャンバスのように 扱えるまでになった。 我々は勇敢で 思慮深い文明の肖像を 描くのだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々は今、 かつてない規模で惑星の 地形を 操作できる強大な力を 扱っている。 この力は賢明に 使わなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>センサーシステムには 冗長な 部品がいくつもあった。 それを取り除いたことで、 より安く効率的な システムを 生産できるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEfficiencyMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々の採掘作業は、 かつてないほど多くの 資源を生み出し、 失う採掘者も 少なくなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NightmareTorpedoTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さなシンギュラリティが 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>惑星に降下し、 力ずくで奪い取るのに 必要な装備と戦術を 開発した。 銀河はアルシアンの足音を 恐れることを学ぶだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Fortification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンは二度と惑星を 奪われはしない。 最新世代の 防衛施設により、 我々の惑星と 宇宙基地ははるかに 粘り強く 戦えるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefenseSystemTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンほど頑健な 生物でも、 真空中で活動する艦船の 中で守るのは難しい。 だが、 何か手を 打たねばならない。 再び奴隷にされたくないなら、 こうした艦船が 必要なのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommunicationsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>この銀河にいるのは 我々だけではない。 怪物が存在することも 分かっている。 そうした怪物と 意思疎通できる技術の 開発に 着手しなければならない。 時間を稼ぎ、 出し抜き、 時には味方に 引き込むために。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>これほどの規模の文明を 統治することは、 数千年前に自らの惑星を 探検した経験に 通じるものがある。 単純な帝国の体制が、 アルシアンの力と知恵を 銀河の隅々まで 広めるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalInfluence_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々の惑星と近隣の惑星に アルシアンの文化を 根付かせる構想には、 見込みがある。 単純な戦闘ほど 分かりやすい 魅力はないが、 長い目で見れば、 帝国の未来を 確かなものにするうえではるかに効果的かもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>アルシアンは銀河中で 称賛されている。 それは我々の文明の成功の 表れだ。 移住の手続きを 簡単にできれば、 我々の影響力をさらに 広げられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>再コロニー化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>何世代にもわたる 幽閉の末、 アルシアンの民はついに 自由を得た。 正当に 我々のものである惑星を 取り戻し始めるときだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々はコロニー化について 知っていたことをすべて 学び直さねばならなかった。 異なる惑星で 機能するよう装備を 改良する方法もそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
+      </Requirements>
+      <Text>我々はコロニー化について 知っていたことをすべて 学び直さねばならなかった。 異なる惑星で 機能するよう装備を 改良する方法もそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

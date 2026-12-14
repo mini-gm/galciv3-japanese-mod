@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AbilityText.xml -->
+ 
+<!-- Abilities Traits -->
+ 
+  <StringTable>
+    <Label>EXP1_Ability_Place_Holder_Name</Label>
+    <String>これはコアゲームの 文字列を 上書きするためのものです。</String>
+  </StringTable>
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>WarriorsAbility_Name</Label>
+    <String>戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_ShortName</Label>
+    <String>戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_Dec</Label>
+    <String>自軍艦船への全ダメージの 10%を無視する。 全兵器の射程が 10%伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_Name</Label>
+    <String>用心深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_ShortName</Label>
+    <String>用心深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_Dec</Label>
+    <String>宇宙基地の効果範囲が 広がる。 宇宙基地の 効果範囲内では、 敵艦船の速度が落ち、 自軍艦船に攻撃ボーナスが 付く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_Name</Label>
+    <String>両生</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_ShortName</Label>
+    <String>両生</String>
+  </StringTable>
+  <StringTable>
+    <Label>AmphibiousAbility_Dec</Label>
+    <String>序盤から海洋惑星を ペナルティなしで コロニー化できる。 テクノロジーの 時代ごとに、 水のタイルを追加で 1つテラフォームできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_Name</Label>
+    <String>隠密</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_ShortName</Label>
+    <String>隠密</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_Dec</Label>
+    <String>毎ゲーム、 初めてバザーに 出会ったときに、 ランダムなティア1の 傭兵を無償で1体得る。</String>
+  </StringTable>
+
+  </StringTableList>

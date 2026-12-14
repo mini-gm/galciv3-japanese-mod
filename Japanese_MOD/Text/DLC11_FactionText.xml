@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC11_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Name</Label>
+    <String>タイウォム</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_ShortName</Label>
+    <String>タイウォム</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_LeaderName</Label>
+    <String>湿潤なる猊下スプラム</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Dec</Label>
+    <String>友好的な、 いや友好的すぎるかもしれない、 知的なナメクジの種族。 湿っぽく、 べたべたしていて、 何にでも乗り気だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_LeaderDec</Label>
+    <String>生まれながらの リーダーである スプラムは、 タイウォムの政治を 形づくるぎこちない利害の 衝突の海を渡りきる、 類まれな能力を 示してきた。 卓越した外交官であり、 異星人たちは 彼をどことなく鬱陶しく 感じるものの、 一般的なタイウォムに 比べればはるかにましだという。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupTitle</Label>
+    <String>べったり仲良し</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupDescription</Label>
+    <String>タイウォムは、 ナメクジのような単足の 種族で、 友好的であると同時に、 なれなれしすぎることでも 知られている。 数千年前、 母星を疫病が襲い、 最も孤立し遠く離れていた タイウォムを除いて 全滅した。 生き残った者たちは、 そもそも自分たちが 孤立していた 原因である性質 ーーぎこちなさ、 粘着質、 そして 細くひょろ長い腕ーーの 上に文明を再建した。
+ 
+知的で、 それなりに 慈悲深いにもかかわらず、 タイウォムは外交が 苦手だ。 異星人との、 あるいは同族同士の 付き合いにおいてさえ、 しばしば「空気が 読めない」。 その結果、 タイウォムは孤立した 長期任務を好むことが 多い。 異星人に尋ねれば、 彼らも タイウォムにはそうしていてほしいと答えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_TYWOM_StartupTraitsDescription</Label>
+    <String>タイウォムの 並外れたかまってほしがりな性格により、 友好関係にある 異文明1つにつき、 国内の支持率が大幅に 上昇する。 また、 器用さと非常に機動性の 高い艦船でも 知られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Name</Label>
+    <String>ムーケイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_ShortName</Label>
+    <String>ムーケイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_LeaderName</Label>
+    <String>深淵の反響者ヴァルア</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Dec</Label>
+    <String>知的な頭足類の種族。 友好的で慈悲深く、 少しばかり見下した 態度をとる。 同盟種族連邦の 創設者である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_LeaderDec</Label>
+    <String>深淵評議会の スピーカーとして、 ヴァルアはムーケイと 同盟種族連邦の顔である。 心優しく、 知的で、 魚に対して根深い憎しみを 抱く彼女は、 ムーケイらしさのすべてを 体現する存在だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupTitle</Label>
+    <String>ひとりきりの 連邦(今のところは)</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupDescription</Label>
+    <String>ムーケイは完全に 水中環境で 暮らす知的な頭足類で、 その艦船は 流れるような有機的な 曲線で有名だ。 好奇心が 強く科学的な気質を 持つ種族で、 同盟種族連邦の 創設者である。 ただし、 いささか 慎重すぎるせいか、 連邦の加盟枠を他の誰かに 開くことには極めて 消極的だった。
+ 
+生まれながらの 知性により優秀な 研究者となり、 礼儀正しい(ときに 見下したような)物腰は 外交に向いている。 唯一の例外は魚に 対してで、 ムーケイは魚を 心底嫌っている。 魚に似た異星人についても 同じことが 言えるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_MUKAY_StartupTraitsDescription</Label>
+    <String>ムーケイは生まれつきの 外交能力により、 テクノロジー「ユニバーサル翻訳機」と「星間同盟」をただちに利用できる。 これにより、 本当に勇気を出して 実行するなら、 同盟を 素早く築き 上げることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Name</Label>
+    <String>モーリング</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_ShortName</Label>
+    <String>モーリング</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_LeaderName</Label>
+    <String>プライマーク・ムーフルズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Dec</Label>
+    <String>小さく、 ドジで、 熱烈に 信心深いイタチのような 生き物の種族。 フェレットのような、 いや、 ハタネズミのような? 彼らの宗教は、 途方もなく強大な異星人の 崇拝を中心としている。 その名はジェフ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_LeaderDec</Label>
+    <String>国家元首であり、 モーリングの国教の 指導者でもある ムーフルズは、 ジェフと ジェフにまつわる事柄への 知識によって、 仲間から尊敬され、 慕われている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupTitle</Label>
+    <String>不器用だけど思いやり深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupDescription</Label>
+    <String>モーリングは小型哺乳類の 友好的な種族で、 元気なイタチや フェレットによく似た 姿をしている。 信仰心に篤く、 その国教、 ひいては文明全体が 「ジェフ」と 呼ばれる強大な 異星存在への崇拝を中心に 成り立っている。
+ 
+ジェフはまあまあだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_Mowlings_StartupTraitsDescription</Label>
+    <String>モーリングは単独では 陽気で、 驚くほど事故を 起こしやすい。 これは職場の 安全上明らかに 問題があり、 戦闘能力にも 厳しい 限界をもたらしているが、 ジェフが時折彼らを 助けることが 知られている。 彼らの一人を撃つ際には 心に留めておくべきだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Name</Label>
+    <String>フリー・トランダル</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_ShortName</Label>
+    <String>フリー・トランダル</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_LeaderName</Label>
+    <String>ロード・クラーグ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Dec</Label>
+    <String>強力な戦士の種族の、 自由を得た生き残り。 同胞たちは今も 悪意あるAIに 支配されている。 フリー・トランダルは、 文化を 一から再建しながら、 自由を守ろうと 苦闘している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_LeaderDec</Label>
+    <String>ロード・クラーグは真の 君主というより同輩中の 第一人者にすぎない。 フリー・トランダルは 統治と階級の概念を 再確立したばかりなのだ。 彼が「ロード」という 称号を選んだのは、 ほかに 良い案がなかったからである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupTitle</Label>
+    <String>ゼロからの再建</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupDescription</Label>
+    <String>フリー・トランダルは、 かつて強大な戦士だった 種族トランダルのうち、 脱出を果たした一派だ。 同胞はいまも オーバーマインドと 呼ばれる悪意あるAIに 隷属させられ、 その邪悪な目的のために 肉体を利用されている。 フリー・トランダルは、 失われた文化を 再建しながら、 より多くの同胞を オーバーマインドから 解放しようとしている。
+ 
+高度な技術の扱いに 驚くべき能力(と 健全な猜疑心)を 持つフリー・トランダルは、 決して無力ではない。 長く眠っていた戦士の 本能によって、 数こそ少ないものの、 その艦船は非常に 高い戦闘力を誇る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC11_FACTION_FreeTrandals_StartupTraitsDescription</Label>
+    <String>フリー・トランダルほど 合成生物の種族の弱点を 知る者は少なく、 そうした敵との戦闘では 大きなボーナスを得る。 ただし、 新たな研究については度が 過ぎるほど慎重だ。</String>
+  </StringTable>
+ 
+</StringTableList>

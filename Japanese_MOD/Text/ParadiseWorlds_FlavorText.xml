@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ParadiseWorlds_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>クラス25の 貴重な惑星がいくつか 発見されたといううわさが 届きました。 情報源は惑星の場所を 明かしてくれませんが、 この報告は事実だと 考えられます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これらの惑星が、 悪用しようとする者たちの 手に渡る前に、 全力で探し 出さなければならない。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スカウトを 送り出してこれらの惑星を 探させ、 必要に応じて 新たなコロニー船を 建造しなければならない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>ParadiseWorlds_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これらの惑星を 見つけ出し、 我々のものにするまで、 他の文明を決して 近づけないようにするのだ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

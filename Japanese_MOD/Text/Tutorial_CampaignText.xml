@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>Tutorial_Name</Label>
+    <String>予備計画(チュートリアル)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_Name</Label>
+    <String>予備計画(チュートリアル)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_Dec</Label>
+    <String>あなたは辺境の惑星に 派遣された。 目的はコロニーを 発展させ、 敵軍に立ち向かう準備を 整えることだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_ShortDec</Label>
+    <String>あなたは辺境の惑星に 派遣された。 目的はコロニーを 発展させ、 敵軍に立ち向かう準備を 整えることだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_RESISTANCE_Name</Label>
+    <String>テラン・レジスタンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_SYLNE_Name</Label>
+    <String>スラインの大群</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_PIRATES_Name</Label>
+    <String>海賊</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_BuildOutColony_Message</Label>
+    <String>新たな施設を建設する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_ReseachNewTechs_Message</Label>
+    <String>新たな技術を研究する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_SurveyAnomolies_Message</Label>
+    <String>近隣宙域を調査する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_TrainCitizen_Message</Label>
+    <String>市民を訓練</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_IncounterNewRace_Message</Label>
+    <String>新たな種族と遭遇する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tutorial_Refuge_KillDrengin_Message</Label>
+    <String>ドレンジンのコロニーを 排除する</String>
+  </StringTable>
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>Tutorial_Refuge_Tutorial_FACTION_TERRAN_Name</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_Tutorial_FACTION_ICONIAN_Name</Label>
+    <String>アイコニアン・レフュージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_Tutorial_FACTION_DRENGIN_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_Tutorial_FACTION_PIRATES_Name</Label>
+    <String>海賊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_ColonizePlanet_Message</Label>
+    <String>惑星レフュージを コロニー化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_StartResearching_Message</Label>
+    <String>新しいテクノロジーを 研究する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_HelpWithPirates_Message</Label>
+    <String>海賊の宇宙基地を破壊する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_InteractionWnd_Message</Label>
+    <String>他の種族と取引する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_PrecipiceNotification_Message</Label>
+    <String>プレシピスを コロニー化する(任意)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_Refuge_WipeOutDrengin_Message</Label>
+    <String>ドレンジンの脅威を 排除する</String>
+  </StringTable>
+
+  </StringTableList>

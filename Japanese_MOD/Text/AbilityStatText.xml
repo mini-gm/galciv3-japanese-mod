@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>HitPointAugment_AbilityName</Label>
+    <String>[ICON=Hitpoints_Icon] 船体強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Targeting_AbilityName</Label>
+    <String>[ICON=Stat_Temp_Icon] ターゲットスキャナー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jamming_AbilityName</Label>
+    <String>[ICON=Stat_Temp_Icon] ジャマー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Repair_AbilityName</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 構造強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamAugment1_AbilityName</Label>
+    <String>[ICON=BeamCooldownIcon] 急速リチャージャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamAugment2_AbilityName</Label>
+    <String>[ICON=BeamRangeIcon] エネルギー・アクセラレータ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamAugment3_AbilityName</Label>
+    <String>[ICON=ShieldDamageIcon] シールドリーチ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileAugment1_AbilityName</Label>
+    <String>[ICON=MissileCooldownIcon] ミサイル支援</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileAugment2_AbilityName</Label>
+    <String>[ICON=MissileRangeIcon] スリングショットブースター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileAugment3_AbilityName</Label>
+    <String>[ICON=PointDamageIcon] クラスター弾頭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticAugment1_AbilityName</Label>
+    <String>[ICON=KineticCooldownIcon] 高速リロード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticAugment2_AbilityName</Label>
+    <String>[ICON=KineticRangeIcon] キネティック・アクセラレータ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticAugment3_AbilityName</Label>
+    <String>[ICON=ArmorDamageIcon] 装甲貫通</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldProjection_AbilityName</Label>
+    <String>[ICON=ShieldStrengthIcon] フィールドジェネレーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldSupport_AbilityName</Label>
+    <String>[ICON=ShieldStrengthIcon] フィールド強化アレイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldDegradation_AbilityName</Label>
+    <String>[ICON=ShieldDamageIcon] 浸出フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointProjection_AbilityName</Label>
+    <String>[ICON=PointDefenseIcon] ミサイル・ディスラプター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointSupport_AbilityName</Label>
+    <String>[ICON=PointDefenseIcon] ポイント強化アレイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PointDegradation_AbilityName</Label>
+    <String>[ICON=PointDamageIcon] ポイント・ディスラプション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArmorSupport_AbilityName</Label>
+    <String>[ICON=ArmorRateingIcon] インテグリティ・フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArmorDegradation_AbilityName</Label>
+    <String>[ICON=ArmorRateingIcon] インテグリティ・ディスラプター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepairSupport_AbilityName</Label>
+    <String>[ICON=ArmorDamageIcon] 構造強化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamSupport1_AbilityName</Label>
+    <String>[ICON=BeamCooldownIcon] ビームアシスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeamSupport2_AbilityName</Label>
+    <String>[ICON=BeamAttackIcon] ビーム増幅</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileSupport1_AbilityName</Label>
+    <String>[ICON=MissileAttackIcon] ミサイル誘導</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissileSupport2_AbilityName</Label>
+    <String>[ICON=MissileAttackIcon] ミサイル誘導アレイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticSupport1_AbilityName</Label>
+    <String>[ICON=KineticAttackIcon] 慣性ダンパー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KineticSupport2_AbilityName</Label>
+    <String>[ICON=KineticRangeIcon] アクセラレーション・フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TargetingSupport_AbilityName</Label>
+    <String>[ICON=Stat_Temp_Icon] ターゲティング・アレイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JammingSupport_AbilityName</Label>
+    <String>[ICON=Stat_Temp_Icon] ジャミングフィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SublightSupport_AbilityName</Label>
+    <String>[ICON=TacticalSpeed_Icon] ウェイク・ジェネレーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SublightSuppression_AbilityName</Label>
+    <String>[ICON=TacticalSpeed_Icon] リパルサー・フィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MovesSupport_AbilityName</Label>
+    <String>[ICON=Moves_Icon] ステラーアクセラレータ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RangeSupport_AbilityName</Label>
+    <String>[ICON=Shiprange_Icon] 環境シールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HitPointSupport_AbilityName</Label>
+    <String>[ICON=Hitpoints_Icon] HPサポート</String>
+  </StringTable>
+ 
+</StringTableList>

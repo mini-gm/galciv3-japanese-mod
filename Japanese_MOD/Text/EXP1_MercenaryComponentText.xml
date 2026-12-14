@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipComponentText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tier0Mercenary00_Name</Label>
+    <String>傭兵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier0Mercenary00_Dec</Label>
+    <String>テストメッセージのため省略</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent01_Name</Label>
+    <String>ボリック・ザ・クイック</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent01_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent02_Name</Label>
+    <String>アドラストス・ヴァーニャ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent02_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 航続距離が極めて長い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent03_Name</Label>
+    <String>ケイン・ルーイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent03_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 艦隊と航続距離を共有</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent04_Name</Label>
+    <String>ミラズ・イセン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent04_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Stat_Credits_Icon] アノマリーを 1つ調査するごとに25 クレジットを獲得。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent05_Name</Label>
+    <String>ランソ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent05_Dec</Label>
+    <String>[ICON=ImmuneToNebula] 星雲の影響を受けない
+[ICON=Stat_Special_Icon] 海賊に無視される</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent06_Name</Label>
+    <String>アラティック・ケン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent06_Dec</Label>
+    <String>[ICON=Shiprange_Icon] 非常に速い
+[ICON=Shiprange_Icon] 航続距離が極めて長い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent07_Name</Label>
+    <String>シザー・セイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent07_Dec</Label>
+    <String>[ICON=SensorRange_Icon] センサー範囲が極めて広い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent08_Name</Label>
+    <String>ブランドン・シュテ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent08_Dec</Label>
+    <String>[ICON=Mining_Icon] 駐留している 採掘宇宙基地の資源の 収量+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent09_Name</Label>
+    <String>ピッツォタ・オブ・カーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent09_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している宇宙基地の 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent10_Name</Label>
+    <String>レトゥイオ3世</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent10_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+3。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent11_Name</Label>
+    <String>アンゲキオ・ジー博士</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent11_Dec</Label>
+    <String>[ICON=CanColonizeIcon] より多くの入植者を運べる
+[ICON=Stat_Manufacturing_Icon] この船で建設した コロニーの 原料生産量+20%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent12_Name</Label>
+    <String>ビン・ビーボ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent12_Dec</Label>
+    <String>[ICON=CanColonizeIcon] 水生惑星、 氷結型惑星、 砂漠型の極限惑星を コロニー化できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent13_Name</Label>
+    <String>利用可能スロット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent13_Dec</Label>
+    <String>[ICON=CanInvadeIcon] 戦争時代前の惑星に 侵攻可能</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent14_Name</Label>
+    <String>ドラディリク・ザ・ビルダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent14_Dec</Label>
+    <String>[ICON=StarbaseSupport] 宇宙基地を建造すると [BR]無料モジュールが 5つ利用可能</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent15_Name</Label>
+    <String>アバター278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent15_Dec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent16_Name</Label>
+    <String>T'y't'n'lp</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent16_Dec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+15%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent17_Name</Label>
+    <String>クレーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent17_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent18_Name</Label>
+    <String>アンジャネット・シル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent18_Dec</Label>
+    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 士気ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent19_Name</Label>
+    <String>フレンドリーマイク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent19_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent20_Name</Label>
+    <String>シルヴァンヌート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent20_Dec</Label>
+    <String>[ICON=Stat_Military_Power_Icon] +75% 回避率
+[ICON=KineticRangeIcon] 強力なマスドライバー攻撃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent21_Name</Label>
+    <String>クアレン・ドッグ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent21_Dec</Label>
+    <String>[ICON=Hitpoints_Icon] 中型艦並みのHPを持つ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent22_Name</Label>
+    <String>ヴィトゥリアン王子</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent22_Dec</Label>
+    <String>[ICON=BeamRangeIcon] +50% ビームの射程
+[ICON=ShieldStrengthIcon] ビームのダメージを 75%無効化。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent23_Name</Label>
+    <String>ジーク・ザ・ミーク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent23_Dec</Label>
+    <String>[ICON=Stat_Special_Icon] 受けたダメージをすべて 30%無効化。
+[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent24_Name</Label>
+    <String>タッド・ストームブリンガー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent24_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なプロトタイプの ミサイル。
+[ICON=Stat_Handy_Icon] 戦闘終了時に即時修理</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent25_Name</Label>
+    <String>レイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent25_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器
+[ICON=Shiprange_Icon] 長い航続距離
+[ICON=Moves_Icon] プロトタイプの ハイパードライブ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent26_Name</Label>
+    <String>カウルのサー・マンクス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1MercenaryComponent26_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 自艦と艦隊の全艦船の ビーム攻撃+50%。
+[ICON=Stat_Planetary_Defense_Icon] 防御とHPが高い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent01_Name</Label>
+    <String>リーフ・ファーシーア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent01_Dec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 長い航続距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent02_Name</Label>
+    <String>利用可能スロット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent02_Dec</Label>
+    <String>没データにつき省略</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent03_Name</Label>
+    <String>利用可能スロット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent03_Dec</Label>
+    <String>没データにつき省略</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent04_Name</Label>
+    <String>アンタルゼアのイシュア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent04_Dec</Label>
+    <String>[ICON=StarbaseSupport] 建造時に即座に 影響力ポイント+100。
+[ICON=InfluenceGrowth_Icon] 以後、 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent05_Name</Label>
+    <String>フィトリオス・ポンパドス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent05_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 通常の2倍の収益を 生む貿易ルートを 開設する。
+[ICON=Stat_Special_Icon] 破壊されると母星で 再スポーンする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent06_Name</Label>
+    <String>ジョンディ・イアンズ博士</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent06_Dec</Label>
+    <String>[ICON=AscensionPointsStatIcon] プリカーサー研究で 得られるボーナスが 2倍になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent07_Name</Label>
+    <String>審問官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent07_Dec</Label>
+    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 支持率+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent08_Name</Label>
+    <String>カリ・ダトゥン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent08_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent09_Name</Label>
+    <String>メルキウル・サヴァンテ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent09_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent10_Name</Label>
+    <String>グースク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent10_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent11_Name</Label>
+    <String>マスター・オブ・タン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent11_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 艦船が 駐留している[BR]コロニーの 基本影響力+150</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent12_Name</Label>
+    <String>LL-88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent12_Dec</Label>
+    <String>[ICON=Malevolent_Icon] この艦、 またはこの艦が 属する艦隊が戦闘に 勝利するたびに、 +5 悪意イデオロギーポイント。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent13_Name</Label>
+    <String>キプリアトのラッシュ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent13_Dec</Label>
+    <String>[ICON=BeamRangeIcon] +50% ビームの射程
+[ICON=BeamAccuracyIcon] +50% ビームの命中率
+[ICON=Stat_Military_Power_Icon] +50% 回避率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent14_Name</Label>
+    <String>バジリスク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent14_Dec</Label>
+    <String>[ICON=KineticAugmentIcon] プロトタイプの マスドライバー
+[ICON=Moves_Icon] 高速
+[ICON=Shiprange_Icon] 航続距離が極めて長い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent15_Name</Label>
+    <String>スピン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent15_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 迎撃ドローンを5機搭載</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent16_Name</Label>
+    <String>ワロ提督</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent16_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なプロトタイプの ミサイル兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent17_Name</Label>
+    <String>ナイト・フィスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent17_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent18_Name</Label>
+    <String>ワターソン・ビット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent18_Dec</Label>
+    <String>[ICON=Moves_Icon] 艦隊の全艦船の 移動力+50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent19_Name</Label>
+    <String>クルーガー・フォン・トラント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent19_Dec</Label>
+    <String>[ICON=ShieldStrengthIcon] 艦隊の全艦船の シールド 防御+10(無償)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent20_Name</Label>
+    <String>ホロパイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent20_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 艦隊の全兵器の 射程+30%
+[ICON=AllWeaponsIcon] 艦隊の全兵器の 発射速度+30%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent21_Name</Label>
+    <String>ストラフォード・リート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent21_Dec</Label>
+    <String>[ICON=BeamAugmentIcon]  艦隊の全艦船の 回避率+30%
+[ICON=BeamAugmentIcon]  艦隊の全兵器の 命中率+30%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent22_Name</Label>
+    <String>イリアのバン・ソールト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent22_Dec</Label>
+    <String>[ICON=KineticAttackIcon] 艦隊内の全艦船が [BR]マスドライバーによる[BR]被ダメージ75%無視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent23_Name</Label>
+    <String>イーイーズ・ツィイー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent23_Dec</Label>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] 駐留している惑星の 軍事生産+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent24_Name</Label>
+    <String>エヴェロン・マーシャ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2MercenaryComponent24_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避[BR]戦闘で 生存すると クレジット+250</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent01_Name</Label>
+    <String>ラクト・リーチャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent01_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent02_Name</Label>
+    <String>最後のボヤール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent02_Dec</Label>
+    <String>[ICON=CanColonizeIcon] 死の惑星1つを [BR]クラス16の 居住可能な惑星に変える</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent03_Name</Label>
+    <String>ルイア・ポダック・ヌー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent03_Dec</Label>
+    <String>[ICON=AreaofEffectIcon] 効果範囲内の首都以外の 惑星を即座に寝返らせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent04_Name</Label>
+    <String>ダック・タット・サム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent04_Dec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent05_Name</Label>
+    <String>マンセル・スレイダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent05_Dec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent06_Name</Label>
+    <String>ベルム選帝侯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent06_Dec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent07_Name</Label>
+    <String>LKシース</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent07_Dec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+10%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent08_Name</Label>
+    <String>アーチ・セイングレイブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent08_Dec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 基本影響力+250ポイント、 +100% 毎ターンの影響力。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent09_Name</Label>
+    <String>群長ジャット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent09_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 突撃ドローン4機
+[ICON=FightersCap_Icon] 護衛ドローン4機
+[ICON=FightersCap_Icon] 突撃戦闘機5機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent10_Name</Label>
+    <String>リゼット・デ・ウルト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent10_Dec</Label>
+    <String>[ICON=KineticAugmentIcon] 強力なプロトタイプの マスドライバー
+[ICON=Stat_Planetary_Defense_Icon] あらゆる種類の高い防御</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent11_Name</Label>
+    <String>ウラル・ストラテゴ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent11_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なビーム兵器
+[ICON=ShipLogistics_Icon] 兵站ポイントを 2しか消費しない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent12_Name</Label>
+    <String>ラズ・プリートソン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent12_Dec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なミサイル兵器
+[ICON=Shiprange_Icon] 長距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent13_Name</Label>
+    <String>ポエラッカ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent13_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] あらゆる種類の強力な兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent14_Name</Label>
+    <String>XRT80-DEF</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent14_Dec</Label>
+    <String>[ICON=FightersCap_Icon] 護衛ドローン6機
+[ICON=FightersCap_Icon] 突撃戦闘機10機
+[ICON=JammingIcon] 艦隊の全艦船に +50% 回避</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent15_Name</Label>
+    <String>エノプリウムタ・シュー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent15_Dec</Label>
+    <String>[ICON=KineticAugmentIcon] 強力なマスドライバー
+[ICON=KineticRangeIcon] +100% マスドライバーの射程</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent16_Name</Label>
+    <String>長老クリアト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent16_Dec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なビーム兵器
+[ICON=BeamAugmentIcon] ビームのダメージを 75%無効化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent17_Name</Label>
+    <String>レスマン神父</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent17_Dec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 艦隊のすべての防御に +50%
+[ICON=JammingIcon] 75% 回避
+[ICON=BeamAugmentIcon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent18_Name</Label>
+    <String>ホン・マルテウス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent18_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] 強力なプロトタイプ兵器
+[ICON=Shiprange_Icon] 長距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent19_Name</Label>
+    <String>ケルピー・ウィットク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent19_Dec</Label>
+    <String>[ICON=Moves_Icon] 艦隊の全艦船に +50% 移動力
+[ICON=Shiprange_Icon] 艦隊全体の航続距離が 350タイルになる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent20_Name</Label>
+    <String>ブルータス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent20_Dec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] 艦隊のすべての防御に +10
+[ICON=Stat_Special_Icon] すべてのダメージを 75%無効化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent21_Name</Label>
+    <String>シェード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent21_Dec</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 強力なマスドライバー
+[ICON=Stat_Ship_Maintenance_Icon] 艦隊全体の戦略修理と 戦術修理を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent22_Name</Label>
+    <String>利用可能スロット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3MercenaryComponent22_Dec</Label>
+    <String>没データにつき省略</String>
+  </StringTable>
+ 
+</StringTableList>

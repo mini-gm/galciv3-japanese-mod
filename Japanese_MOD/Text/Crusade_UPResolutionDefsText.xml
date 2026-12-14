@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  
+  <StringTable>
+    <Label>TechnologyOutreach_Name</Label>
+    <String>技術支援活動</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TechnologyOutreach_Dec</Label>
+    <String>全文明が協力することで、 各文明は現在の 研究プロジェクトを 完了できる</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>TechnologyOutreach_Question</Label>
+    <String>全員が現在の 研究プロジェクトを 完了すべきか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Name</Label>
+    <String>ゼンダーの母星</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Dec</Label>
+    <String>ゼンダーの母星は何年も 前に破壊された。 それ以来、 彼らは新たな世界を 求め続けてきた。 ついに、 彼らが 定住するのにふさわしい 惑星が見つかった。 彼らに母星を 与えるべきだろうか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ANewHomeWorld_Question</Label>
+    <String>ゼンダーに惑星を 与えるべきか?</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Name</Label>
+    <String>ツリウム不足</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Dec</Label>
+    <String>銀河ではツリウムが 明らかに不足している。 この提案は、 我々の全資源を使って 5つの死の惑星を ツリウムに転換することを 求めるものだ。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>ThuliumNeeded_Question</Label>
+    <String>5つの死の惑星を ツリウムに転換すべきか?</String>
+  </StringTable>
+  
+</StringTableList>

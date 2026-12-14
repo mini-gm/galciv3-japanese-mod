@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Return_KrynnTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Return_KrynnTechTree_Name</Label>
+    <String>帰還 クリン・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnCoordinationTempleTech_Name</Label>
+    <String>コーディネーション寺院</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnCoordinationTempleTech_ShortDec</Label>
+    <String>コーディネーション寺院が [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborMissionTech_Name</Label>
+    <String>労働伝道所</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborMissionTech_ShortDec</Label>
+    <String>労働伝道所の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborOracleTech_Name</Label>
+    <String>労働神託所</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnLaborOracleTech_ShortDec</Label>
+    <String>労働神託所の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadTech_Name</Label>
+    <String>ジハード</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadTech_ShortDec</Label>
+    <String>聖戦を許可する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus1_Name</Label>
+    <String>影の戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus1_ShortDec</Label>
+    <String>軍務能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus2_Name</Label>
+    <String>敬虔な防衛者</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus2_ShortDec</Label>
+    <String>惑星の防衛力を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus3_Name</Label>
+    <String>揺るがぬ信仰</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnJihadFocus3_ShortDec</Label>
+    <String>惑星が 文化による転向にはるかに 長く抵抗する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDevineFleets_Name</Label>
+    <String>神聖なる艦隊</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDevineFleets_ShortDec</Label>
+    <String>神殿モジュールが [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnUndauntedCrews_Name</Label>
+    <String>不屈のクルー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnUndauntedCrews_ShortDec</Label>
+    <String>全艦船のHPを増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnRighteousStrength_Name</Label>
+    <String>正義の力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnRighteousStrength_ShortDec</Label>
+    <String>全艦船の防御を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnConversionTech_Name</Label>
+    <String>改宗</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDiplomaticOptimization1_Name</Label>
+    <String>自由貿易条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnDiplomaticOptimization3_Name</Label>
+    <String>奴隷条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathTech_Name</Label>
+    <String>ザ・パス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathTech_ShortDec</Label>
+    <String>クリン・コンシュレートと 省を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization1_Name</Label>
+    <String>叡智の道</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization2_Name</Label>
+    <String>歓喜の道</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathSpecialization2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingTech_Name</Label>
+    <String>召命</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingTech_ShortDec</Label>
+    <String>クリニアック寺院を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization1_Name</Label>
+    <String>秩序の呼び声</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization2_Name</Label>
+    <String>平和の呼び声</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization3_Name</Label>
+    <String>行動への呼びかけ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheCallingOptimization3_ShortDec</Label>
+    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderTech_Name</Label>
+    <String>修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderTech_ShortDec</Label>
+    <String>クリニアック修道会と サンクチュアリを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus1_Name</Label>
+    <String>影響力の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus2_Name</Label>
+    <String>希望の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus3_Name</Label>
+    <String>奉仕の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheOrderFocus3_ShortDec</Label>
+    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayTech_Name</Label>
+    <String>ザ・ウェイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayTech_ShortDec</Label>
+    <String>クリニアック・オラクルが [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection1_Name</Label>
+    <String>統率の教え</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection2_Name</Label>
+    <String>至福の教え</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnTheWayPerfection2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathofShadows_Name</Label>
+    <String>ザ・パス・オブ・シャドウズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnThePathofShadows_ShortDec</Label>
+    <String>影の寺院を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowEnforcers_Name</Label>
+    <String>シャドウ・エンフォーサーズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowEnforcers_ShortDec</Label>
+    <String>執行寺院を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowTrade_Name</Label>
+    <String>影の貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnShadowTrade_ShortDec</Label>
+    <String>疑わしい商品の取引を 許可し、 [BR]貿易ルートの収入が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnTourismTech_Name</Label>
+    <String>天上の観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnTourismTech_ShortDec</Label>
+    <String>観光収入を 得られるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnWondersoftheGalaxy_Name</Label>
+    <String>銀河の驚異</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnWondersoftheGalaxy_ShortDec</Label>
+    <String>高度な観光施設の建設が 可能になる。 観光収入が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnPilgrimageTech_Name</Label>
+    <String>巡礼</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnPilgrimageTech_ShortDec</Label>
+    <String>エキゾチックな観光施設の 建設が可能になる。 観光収入が増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnConversionTech_Name</Label>
+    <String>クリニアック改宗</String>
+  </StringTable>
+  <StringTable>
+    <Label>Return_KrynnKrynnConversionTech_ShortDec</Label>
+    <String>全惑星の観光収入と 影響力を増やす。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

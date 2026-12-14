@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DLC5_ShipHullText.XML -->
+
+ 
+  <StringTable>
+    <Label>Scryve_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scryve_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Scryve_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Xraki_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Xraki_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Measured_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Measured_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Measured_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>Measured_Starbase_Hull_00_Dec</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>Phamysht_Starbase_Hull_00_Dec</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+
+</StringTableList>

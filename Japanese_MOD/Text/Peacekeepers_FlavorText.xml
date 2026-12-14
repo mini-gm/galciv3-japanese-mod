@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Peacekeepers_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スカウトから奇妙な 知らせが届きました。 深宇宙を 巡回する巨大な宇宙航行 ロボット艦を何隻も 発見したとのことです。
+彼らは「我々は平和を 守る」という一つの メッセージを絶えず発信し 続けています。 そして、 現在戦争中のあらゆる 種族の艦船を攻撃し 始めています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この事態を利用して、 現在の紛争を 解決するよう 努めなければならない。
+[COLOR=BenevolentBlue](+30 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らが平和を促すなら、 支持すべきだ。 だが我々を脅かすなら、 破壊する。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Peacekeepers_Peacekeepers_Warning_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この星間平和主義者どもの 気まぐれに 屈するつもりはない。 敵もろとも破壊してやる。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

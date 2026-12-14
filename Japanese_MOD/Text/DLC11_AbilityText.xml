@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+ 
+  <StringTable>
+    <Label>NeedyAbility_Name</Label>
+    <String>かまってほしがり</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeedyAbility_ShortName</Label>
+    <String>かまってほしがり</String>
+  </StringTable>
+  <StringTable>
+    <Label>NeedyAbility_Desc</Label>
+    <String>自分を 愛している プレイヤー1人につき +2 支持率。 最大 +10。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DivineGuardianAbility_Name</Label>
+    <String>神聖なる守護者</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineGuardianAbility_ShortName</Label>
+    <String>神聖なる守護者</String>
+  </StringTable>
+  <StringTable>
+    <Label>DivineGuardianAbility_Desc</Label>
+    <String>ジェフ軍艦を持って 開始し、 惑星施設「ジェフ神殿」が アンロックされる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationAbility_Name</Label>
+    <String>連邦制</String>
+  </StringTable>
+  <StringTable>
+    <Label>FederationAbility_ShortName</Label>
+    <String>連邦制</String>
+  </StringTable>
+  <StringTable>
+    <Label>FederationAbility_Desc</Label>
+    <String>テクノロジー「ユニバーサル翻訳機」と「星間同盟」がアンロックされた状態で開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnshackledAbility_Name</Label>
+    <String>解き放たれし者</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnshackledAbility_ShortName</Label>
+    <String>解き放たれし者</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnshackledAbility_Desc</Label>
+    <String>合成生物の艦隊と 戦うとき、 艦船のダメージ、 機動性、 命中率が+30%。</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- GoldRush_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査チームが 奇妙な亜空間の波を 感知しました。 その波は時空の裂け目を 開き、 銀河中に非常に 価値のある アーティファクトの アノマリーを 落としています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船には研究を 続けさせ、 報告を 絶やさないようにしろ。
+[COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査チームには、 何よりもこの アーティファクトの発見に 集中するよう伝えろ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GoldRush_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船に武装した 護衛をつけ、 他者が我々の調査に 干渉しないよう牽制しろ。
+[COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

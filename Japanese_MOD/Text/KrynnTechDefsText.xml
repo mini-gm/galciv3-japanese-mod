@@ -1,0 +1,1904 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- KrynnTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>KrynnTechTree_Name</Label>
+    <String>クリン・テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTechTree_ShortDec</Label>
+    <String>影響力と支持率を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTechTree_Dec</Label>
+    <String>影響力と支持率を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnColonizationTech_Dec</Label>
+    <String>銀河のすべての知的存在に 道を広めたいのなら、 いつまでも クリンにとどまっているわけにはいかない。 我々は 拡大しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoIndustrializationTech_Dec</Label>
+    <String>最も基本的な技術でさえ、 異星の惑星で 使えるよう適応させるのは 大変な難題だ。 だが、 内なる強さに満ちた我々の 民にとって、 乗り越えられない 難題などない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialSpecialization1_Dec</Label>
+    <String>宇宙へ 拡大していくにあたり、 製造能力は我々が 豊かになるために 欠かせないものとなる。 そしてもちろん、 力ずくで道を広める必要が 生じたときにも役に立つ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialSpecialization2_Dec</Label>
+    <String>新しい技術は常に利益の 機会をもたらす。 人為的な 品不足によってであれ、 単純な 模造品によってであれ。 長い目で見れば、 物質世界を極めることは、 道をより遠く、 より速く広める 助けとなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialSpecialization3_Dec</Label>
+    <String>道と影の道の両方を拒む、 我々の文明の 内なる冒涜者たちが、 長らく建設部門の力を 奪ってきた。 ついに彼らの影響力を 粉砕できれば、 国庫にはほかの用途に 回せる資金がより多く 残る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAdvancedConstruction_Dec</Label>
+    <String>高度な工場は製造能力を 高め、 我々の民が道を 歩み続けるのに 必要な道具を確実に 手にできるようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConstructionOptimization1_Dec</Label>
+    <String>適切な意欲向上の手法を 用いれば、 労働者ができる限り道に 身を捧げ、 道を広めるうえでの生産の 重要性を 理解するようにできる。 これで生産が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConstructionOptimization2_Dec</Label>
+    <String>秘密結社の同志を使って 冒涜者を特定し、 粛清すれば、 製造部門の管理者たちを 道に忠実に身を捧げ、 製造コストの削減に 必要なあらゆる犠牲を 払う覚悟のある 者にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConstructionOptimization3_Dec</Label>
+    <String>警備を強化すれば、 長らく製造部門を 苦しめてきたみかじめ料の 取り立てを 抑えられるはずだ。 これで、 製造に関するすべての 維持費が下がるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoManufacturingMethods_Dec</Label>
+    <String>研究者たちの啓発された 研究のおかげで、 新世代の エキゾチックな製造 センターを 建設できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnManufacturingFocus1_Dec</Label>
+    <String>まだ道を 見いだしていない クリンには、 軍隊の必要性が 必ずしもわかるとは 限らない。 だが、 すべての知的生命が道を 歩み始めるまで ーーたとえ 力ずくであっても ーーアセンションは 不可能なのだと 理解させれば、 その必要性ははっきりする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnManufacturingFocus2_Dec</Label>
+    <String>民生用の製造によって、 人々に道を示すのに 必要な文化的建造物や クリン教の施設を 建設できる。 種族やカースト、 氏族を問わず、 すべての クリンにそれがわかるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnManufacturingFocus3_Dec</Label>
+    <String>内部監査、 異端審問、 抜き打ちの ロッカー検査によって、 製造部門に残る異端者を 捕らえ、 製造コストをもう少し 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialExpertise_Dec</Label>
+    <String>研究者たちが、 物質を個々の原子の単位で 操作する方法を発見した。 道の荘厳さを 理解する者にとっては 粗雑なものだが、 この物質の支配により、 製造能力をさらに 高めることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialMastery1_Dec</Label>
+    <String>我々の軍事製造は、 いまや限界まで 効率化された。 道の輝きに 抗ってきたすべての者の 心に、 まもなく道を力ずくで 刻み込むことになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialMastery2_Dec</Label>
+    <String>民の生活の質を保証し、 道の普及を 助ける建造物を、 はるかに少ない資源で 作れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPracticalFusion_Dec</Label>
+    <String>連鎖核融合炉により、 製造工場の効率が高まる。 これは莫大な保安上の リスクとなるが、 どれほど凶悪な 異端者でも、 これに手を 出すほど 愚かではないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnQuantumPower_Dec</Label>
+    <String>量子のゼロ点状態に 蓄えられたエネルギーは、 製造工場にほぼ無尽蔵の 動力源を与えてくれる。 これは創造主からの 贈り物であり、 賢く使わなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInstitutionalResearch_Dec</Label>
+    <String>道を完全に 理解する我々にとって、 物質世界の 研究はささいなことに 思えるかもしれない。 だが道がすべての 知的生命に広まるまで、 我々はこの 物質世界にとどまらねばならない。 それにはしばらく 時間がかかるので、 研究に 長けておいたほうがよい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchOptimization1_Dec</Label>
+    <String>道は多くの人が 思っているより 柔軟であり、 適切に調整すれば、 信心深い研究者たちに、 道が求める霊的な務めを 果たしつつ研究を 行うための時間を 与えることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchOptimization2_Dec</Label>
+    <String>我々の研究者は、 研究とザ・パスへの献身の 両方に目を奪われている。 金のような世俗の些事に 注意を払えないのは 間違いない。 適切な管理者をつければ、 研究費をかなり 削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchOptimization3_Dec</Label>
+    <String>研究がいかに 重要であろうと、 秘密結社は政府が資源を 浪費することを許さない。 研究施設が 消費する資源をできる限り 少なくすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchCenters_Dec</Label>
+    <String>高度な研究施設は、 物質世界の闇のヴェールを 押し広げるのに 必要な手段を研究者に 与え、 この世界を、 ザ・ウェイという何にも 妨げられない光の 世界にほんの少し 近づけるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIntegratedResearch_Dec</Label>
+    <String>高度な学術院は、 より大規模で 複雑なプロジェクトに 取り組む研究者のチームを 受け入れ、 研究者一人ひとりが ザ・パスを 歩み続けるために 必要な精神的な支えを 与えることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchMatrixTech_Dec</Label>
+    <String>都市ほどの規模を 持つ巨大な 研究施設があれば、 研究者は最大の ブレイクスルーを成し 遂げるのに必要な時間を 得られる。 また、 一般の 人々から隔離すれば、 冒涜者の 悩ましい叫びから彼らを 守りやすくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDeeperKnowledge_Dec</Label>
+    <String>物質世界とザ・ウェイの 間には、 興味深い類似点がある。 この一致の研究に 専念する研究チームは、 驚くべきブレイクスルーを 成し遂げられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnQuantumUnderstanding_Dec</Label>
+    <String>驚くには 当たらないだろうが、 ザ・ウェイを 把握したことで、 我々は量子の世界について 驚くべき真実にたどり 着いた。 この次元も次の次元も、 我々の前に扉を 開きつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeyondMortality_Dec</Label>
+    <String>アセンションは我々を 不滅にし、 ザ・ウェイをこの次元の 先へと届けることを 可能にする。 秘密結社は喜ぶと同時に 恐れおののき、 この変化が自らの 支配にとって何を 意味するのかに 震えている。 だが、 もはやこの流れを 止めることはできない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchCoordination_Dec</Label>
+    <String>敬虔ではあるものの、 我々の研究者は 生来いささかぼんやりしている。 仕事を取りまとめ、 目の前の課題に 集中させる調整センターを 建設すれば、 彼らの力を最大限に 引き出せるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnNeroLinking_Dec</Label>
+    <String>脳と脳の直接通信は、 研究者の効率を大幅に 高めるとともに、 冒涜的な思考や外部の 影響がないか、 彼らを 監視することをはるかに 容易にするだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCoordinationTempleTech_Name</Label>
+    <String>コーディネーション寺院</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCoordinationTempleTech_ShortDec</Label>
+    <String>コーディネーション寺院が [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCoordinationTempleTech_Dec</Label>
+    <String>献身的な労働者たちの 労働の調整と精神の 健康は、 ザ・パスの 重要な側面をすでに 極めた、 特別な訓練を受けた 司祭たちに 任せることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborMissionTech_Name</Label>
+    <String>労働伝道所</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborMissionTech_ShortDec</Label>
+    <String>労働伝道所の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborMissionTech_Dec</Label>
+    <String>ザ・パスの目的は、 すべての者が自分なりの 幸福、 そしてやがては ザ・ウェイを見いだすのに 必要な規律と枠組みを 持てるようにすることだ。 この旅路を歩む労働者を 支える施設は、 彼らが 文明によりよく貢献する 助けとなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborOracleTech_Name</Label>
+    <String>労働神託所</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborOracleTech_ShortDec</Label>
+    <String>労働神託所の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLaborOracleTech_Dec</Label>
+    <String>ごくまれな夜、 他者の目をのぞき込み、 その真の可能性を 見極める力を持つクリンが 生まれる。 この天賦の才を 持つ者たちを適所に 配置すれば、 すべての労働者が 自分にふさわしい ザ・パスを 歩めるようにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetaryImprovement_Dec</Label>
+    <String>我々が入植する惑星には、 食料生産、 礼拝の場、 そして内部の 監視のために、 さまざまな施設が 必要になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetarySpecialization1_Dec</Label>
+    <String>我々の研究者が、 母星で忘れ去られていた 作物の一種を見つけた。 この作物は異星の 環境によく適応する。 その結果、 食料生産が増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetarySpecialization2_Dec</Label>
+    <String>ザ・パスの 該当する部分にいくつか 簡単な変更を加えれば、 食にまつわる儀式の 一部を、 子孫を増やすことの 大切さに結びつけられる。 うまく手を加え、 それとなく 目配せをすれば、 人口の成長率が 上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetarySpecialization3_Dec</Label>
+    <String>作物の一部を改良して 軽い興奮作用を 持たせれば、 労働者はより長く、 より懸命に 働けるようになる。 ザ・パスを歩むのに 必要な時間を 削ることなく、 生産能力を 高められるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoAgriculturalAdaptation_Dec</Label>
+    <String>我が文明の冒涜者たちが コロニーに 及ぼす影響力は、 母星に比べてはるかに 小さい。 農業のポテンシャルを 高めて コロニーをより速く 拡大すれば、 より多くのクリンを 正しく真なる ザ・パスにとどめておくことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalOptimization1_Dec</Label>
+    <String>各農場に忠実な司祭を 責任者として置き、 生産された食料を 「祝福」させれば、 生産の過程で 「行方不明」になる食料が 減り、 間接的に農場の生産が 増えるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalOptimization2_Dec</Label>
+    <String>ブラックマーケットの 不当につり上げられた 価格を農家に 押しつけるのではなく、 開業用の設備を 直接調達してやれば、 農場の 開設費用をいくらか 下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalOptimization3_Dec</Label>
+    <String>影の道の者たちを農場の 周りに配置するのは 悲しいことだ。 だが、 それで破壊行為や恐喝の 脅しが減るのなら、 農場の運営費は 安くなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIntensiveFarming_Dec</Label>
+    <String>多種族から成る我々は、 さまざまな食生活に 合わせて多種多様な作物を 育てることにすでに 慣れている。 必要な作物の多様さと、 それに要する土地の 広さによって、 我々の農家はもっとも 劣悪な条件でさえ作物を 育てられる 専門家になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFarmingFocus1_Dec</Label>
+    <String>研究者たちの 発見によれば、 農家に別の施肥法の規範を 実施させれば、 食料生産が 増えるはずだという。 ザ・パスのうち、 農家に関する部分を 改めるべきだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFarmingFocus2_Dec</Label>
+    <String>秘密結社がひそかに 提案してきた。 農場の開設費用を 下げるには、 農家に渡す金を 減らせばいいというのだ。 農家は不満そうだが、 それでも働く。 そうせざるを 得ないからだ。 秘密結社は賢明である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFarmingFocus3_Dec</Label>
+    <String>創造主は、 銀河中の惑星を我々が 食べられる植物で 祝福することをよしとされた。 もっとも幅広い環境に 適応する品種や種を 選べば、 農場をはるかに低コストで 運営できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLosslessFarming_Dec</Label>
+    <String>我々の研究者は、 生産された直後の食料に 在庫追跡装置を 埋め込む方法を開発した。 これによって、 異端者による 窃盗のせいだとされている 謎の損失が劇的に 減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalMastery1_Dec</Label>
+    <String>監視役の司祭を自動の 食料祝福システムに 置き換えれば、 食料生産能力を 抑えつけていた ボトルネックを 取り除くことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalMastery2_Dec</Label>
+    <String>我々の農家が示す模範は、 いまやクリンの子孫繁栄の 象徴となっている。 ザ・パスに適切な変更を 加えれば、 この象徴に法的な意味を 持たせることができる。 農場の近くにいるだけで、 我々の民はより多くの 子をもうけることが 義務づけられるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFoodDistributionTech_Dec</Label>
+    <String>クリンの多くの 種族にさまざまな種類の 食料を分配することは、 我々が千年も前に 習得したことだ。 その道具と技法を 新しい惑星に 適応させることなど、 これほど啓蒙された 民にとっては 小さな課題にすぎない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoIrrigation_Dec</Label>
+    <String>秘密結社の一員が、 自らの組織にコロニーの 大規模灌漑システムの 建設を始めさせてほしいと 願い出てきた。 ただでくれてやるには 大きな契約だが、 食料生産への恩恵は 否定できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBiomassResequencing_Dec</Label>
+    <String>バイオマス・リシーケンサーを使えば、 堆肥を食料に変えられる。 これは近隣の農場の生産を 増やすが、 同時に堆肥の ブラックマーケットも 生み出すだろう。 始める前に、 秘密結社がその商売に 一枚かめるようにしておこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoBiology_Dec</Label>
+    <String>独特の出自のおかげで、 クリンは 多種族にまたがる医療の 問題にすでに 精通している。 この考え方を異星の 生物圏がもたらす課題に 応用するのは 小さな一歩だが、 それでも 踏み出さねばならない 一歩だ。 我々の民は適切な医療を 受けるべきなのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPopulationEnhancement_Dec</Label>
+    <String>ザ・パスは、 ゆっくりとザ・ウェイに 近づいていく我々の 民がどのように 生きねばならないかを 定めている。 それは 不変のものではない。 賢明に調整すれば、 強固な人口を築くのに 必要な生殖医療院に 通うことを民に 義務づけることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBioReplication_Dec</Label>
+    <String>生体複製には 深刻な倫理的な 問題がある。 たとえ人口の成長率への 効果が 無視できないほど 大きいとしてもだ。 犯罪に悪用される恐れは 現実のものである。 秘密結社が 持ちかけている提案の 中には、 恐ろしいものもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnvironmentalEngineering_Dec</Label>
+    <String>研究者たちの 努力のおかげで、 いまや我々は、 民の心と精神を形作るのと 同じくらいたやすく、 惑星の地形を 操ることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnExtremeWorldColonization_Dec</Label>
+    <String>さまざまな環境で 生き延びられる多種多様な 種族から成ることで、 クリンは単一種族の 文明には難しすぎる惑星を コロニー化する、 独自の能力を持っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnColonizationFocus1_Dec</Label>
+    <String>環境研究と工学研究の 数多くの進歩が同時に 起きたおかげで、 水生惑星の生産が 減ることはなくなり、 クリンのすべての種族が 入植できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnColonizationFocus2_Dec</Label>
+    <String>氷結惑星で命を 落とす民はこれから 減るだろう。 もちろん、 影の道の審問官が必要だと 判断した場合は別だが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnColonizationFocus3_Dec</Label>
+    <String>献身的な 研究者たちのおかげで、 不毛惑星での 暮らしははるかに 耐えやすくなった。 そうした惑星に住む者に 対しては、 ザ・パスの 特別な定めにより、 祈りを通じてその 研究者たちに 感謝することが 義務づけられた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAtmosphericCleansing_Dec</Label>
+    <String>ザ・パスを構成し 解釈する文書を我々が 握っているおかげで、 クリンをもっとも汚れた、 もっとも 有毒な惑星環境にさえ 住まわせることができる。 秘密結社の敵は、 その理想的な候補者だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBiospherePerfection1_Dec</Label>
+    <String>ミュータントでも ザ・パスを 歩むことはできるし、 クリンの社会ではほかの 場所よりも 受け入れられやすい。 だが、 だからといって不必要に ミュータントを 生み出す 理由にはならない。 我々の技術によって、 放射性惑星は完全に 安全になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBiospherePerfection2_Dec</Label>
+    <String>最新の技術によって、 地獄のような有毒環境で クリンを 失うことはもうなくなる。 そうして失われた 者たちのために我々は 祈り、 ザ・ウェイがすべての者に 届くまで決して 休まないことを彼らに 誓う。 死後の世界で彼らと 再会できるように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTerraformingTech_Dec</Label>
+    <String>多くの 異なる種族から成る民は、 構成の多様性に 乏しい文明よりもはるかに 多様な生物群系を 活用することができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHabitatImprovement_Dec</Label>
+    <String>最も高度な テラフォーミング工程は、 冒涜者の手に 渡らぬよう確実に 守らなければならない。 秘密結社は、 この技術が何よりもまず 彼らの目的に 奉仕すべきだと 主張している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSoilReclamation_Dec</Label>
+    <String>ほぼ無から土地を 作り出せるようになった。 これにより、 クリンはかつて 使えなかった 地形でもそれぞれのパスを 歩めるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnvironmentalResequencing_Dec</Label>
+    <String>環境再配列は、 我々の 支配下にあるすべての 惑星に利用可能な土地を 加える。 これは定命の者の 手にあるべきではない 画期的な技術だ。 秘密結社がその力をかくも 賢明に 振るってくれることは 幸運である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEngineeringTech_Dec</Label>
+    <String>人間が発明したこの ハイパードライブは、 銀河の残りの地域を ザ・ウェイに 改宗させる我々の 取り組みを劇的に 加速させるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarTravel_Dec</Label>
+    <String>より速く、 より遠くを見通し、 より長持ちする優れた 艦船を作れれば、 ザ・ウェイをより速く 広められる。 また、 より快適な艦船は、 報いたいクリンに 与える重要な 恩恵にもなりうる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarSpecialization1_Dec</Label>
+    <String>人間の ハイパードライブには 非効率な 点がいくつもある。 「賢いが、 賢明ではない」というのが、 彼らを 表すのにうってつけの 言葉だろう。 今はドライブを改良し、 人間はあとで 改良するとしよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarSpecialization3_Dec</Label>
+    <String>生命維持の 再循環システムを 改良すれば、 艦船の実効航続距離が 伸びるだけでなく、 クルーがより快適になり、 ザ・パスにとどまりやすくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIonDriveTech_Dec</Label>
+    <String>研究者たちは、 ハイパードライブ航行中に イオンを捕獲し、 通常エンジンの排気に 加えることで、 より速く移動できることを 発見した。 秘密結社は、 この研究者たちの才能に 報いるべきだと 主張している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIonOptimization1_Dec</Label>
+    <String>磁場捕獲装置に手を 加えれば、 イオンの捕獲率が上がり、 艦船の速度も 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIonOptimization2_Dec</Label>
+    <String>イオンドライブの フィールドコイルは 過剰な仕様になっていた。 おそらく 秘密結社とつながる 納入業者においしい 取引をさせるためだろう。 我々はこれを 是正したので、 ドライブのコストは 下がるはずだ。 この件を影の 主たちにどう慎重に 切り出すかは 検討中である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIonOptimization3_Dec</Label>
+    <String>初期のハイパードライブは 非常に重かった。 製造したのは、 いささか能力に 欠ける秘密結社の 仲間だった。 多大な内部抗争の末、 その者から契約を 取り上げ、 より軽いドライブを 納入できる別の「友人」を 見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarpFieldTheory_Dec</Label>
+    <String>ハイパーフィールドを 「重ねる」ことで、 その加速効果を 増幅できる。 このワープフィールドにより、 銀河の遠い隅々まで、 はるかに速くザ・ウェイを 広められるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarpFieldFocus1_Dec</Label>
+    <String>常に敬虔な研究者たちが、 重ねた ハイパーフィールドの 新たな配置方法を見つけ、 すべてのワープドライブの 速度が向上した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarpFieldFocus2_Dec</Label>
+    <String>ハイパーフィールド 発生装置の重要部品を 製造していた業者が、 秘密結社の 友人たちによる何度かの 深夜の訪問の後、 価格を下げることに 同意してくれた。 彼の寛大さに祝福あれ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarpFieldFocus3_Dec</Label>
+    <String>発生装置を並列に 装備するようになった 現状に合わせて ハイパーフィールド 発生装置を再設計すれば、 システム全体の質量が 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperwarpWaves_Dec</Label>
+    <String>ハイパーワープは 連鎖する ワープフィールドを 用いて、 すでに圧縮された空間を ドライブでさらに 圧縮する。 研究者たちの心を 照らす光は、 ときに驚くべきものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperwarpMastery1_Dec</Label>
+    <String>ハイパードライブの 建造における 無駄をすべてなくしたわけではない。 ほとんどはなくしたのだが。 ただ、 残っている無駄はすべて、 しかるべき相手のもとへ 流れているというだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperwarpMastery2_Dec</Label>
+    <String>秘密結社は、 新しい低質量の プラズマ導管を 従来モデルと同じ価格で 納入してくれる業者を 見つけた。 これほど多くのクリンが、 ザ・ウェイを広めるために 自ら犠牲を 払ってくれるとは、 我々は何と幸運なことか。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnStellarFoldingTech_Dec</Label>
+    <String>恒星折り畳みドライブは、 かつてないほど艦船の 周囲の空間をゆがめる。 ザ・ウェイの栄光は、 我々が 選んだ場所へかつてない 速さで届くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperfieldProjection_Dec</Label>
+    <String>研究者たちは、 艦隊全体の速度に影響を 与える ハイパーフィールドを 生成する方法を見つけた。 この技術を託される艦船は 絶大な影響力を 持つことになるため、 最も忠実なクルーを 配置しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGravityFieldManipulation_Dec</Label>
+    <String>重力場操作装置は、 ザ・ウェイが 原始的な精神の 持ち主たちに 激しく拒まれるという 不幸な状況において、 艦船に高い機動性と 戦術的選択肢を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperfieldDisruption_Dec</Label>
+    <String>速度を高める技術の変種を 使って、 我々が選んだ艦船の速度を 制限できるようになった。 このような技術は犯罪に 悪用される恐れが高い。 秘密結社は、 厳重な監視下に 置くよう主張している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnStellarFieldProjection_Dec</Label>
+    <String>速度を 高めるモジュールで、 性能の劣るドライブを 持つ艦船を実質的に 「牽引」できるようになった。 これにより、 艦隊の戦力を 損なうことなく、 信仰心の薄いクルーには 性能の 劣る艦船をあてがえる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarSurvey_Dec</Label>
+    <String>我々のさまざまな民の 歴史を通じて、 成功の鍵は常に 敵より多くを 知ることにあった。 センサーと調査機器は 銀河を照らし出し、 我々に進むべき道を 示してくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorOptimization1_Dec</Label>
+    <String>研究者たちは、 センサーが返す情報を 処理する新たな アルゴリズムを開発し、 より遠距離からのデータを 使える情報に 変えられるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorOptimization2_Dec</Label>
+    <String>我々のセンサーは、 ハイパーフィールドが 発する摂動を感知して、 光速を超えて 移動する艦船を探知する。 そのための機器は 当初かなり高価だったが、 研究者たちが価格を少し 下げる方法を見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorOptimization3_Dec</Label>
+    <String>艦船に 詰め込めるセンサー機器は 多ければ多いほどいい。 研究者たちが開発したこの 新しい軽量センサー 機器は、 実に価値あるものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldSensors_Dec</Label>
+    <String>ハイパードライブで 航行する艦船が 発する空間折り畳みの 摂動は、 これまで 考えられていたよりはるかに遠くから探知できる。 研究者たちは、 この新たな手法を 利用できる新型センサーを 開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldFocus1_Dec</Label>
+    <String>搭載している艦船が 発するエネルギーから センサーを隔離する追加の シールドが、 センサーの能力を 向上させるようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldFocus2_Dec</Label>
+    <String>クルーたちは、 支給品と同じように 動作するがはるかに 安い市販の 処理ソフトウェアを 使っていた。 この変更を艦隊全体に 導入する。 ただし、 なぜ非効率な 業者があれほど旨みのある 契約を勝ち取ったのかは、 おそらく 調査しないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldFocus3_Dec</Label>
+    <String>センサー機器は メーカーから不要な 付属品が大量に付いた 状態で届き、 クルーたちはそれを 取り外していた。 艦隊全体でそうすれば、 すべての艦船のセンサーが 軽くなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSubspaceSensors_Dec</Label>
+    <String>亜空間とは、 この現実の 下にある現実である。 知覚を持つ生命が 存在しないため、 ザ・ウェイを 広める者たちの関心の 対象には通常ならない。 だが研究者たちによれば、 亜空間を利用すれば センサーでより遠くまで 見通せるはずだという。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorMastery1_Dec</Label>
+    <String>センサー部品の 納入業者網に潜んでいた 非常に巧妙な詐欺を 根絶した。 ある組織が 何十年にもわたって 過大請求をしていたのだ。 センサーは安くなり、 悪党どもはこれからより 詳細な 審問にかけられることになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorMastery2_Dec</Label>
+    <String>科学者たちは、 自分たちが選んだ業者で センサーを作るべきだと 主張している。 秘密結社の利益を 守るといった 世俗的な事情のために、 これは 長らく実現しなかった。 だが、 見込まれる重量削減は、 もはや無視するには 大きすぎるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTargetingAssistTech_Dec</Label>
+    <String>力によって異星種族に ザ・パスを 伝えなければならない 状況では、 改良された照準システムと ステルスシステムが、 艦船に 必要な 優位をもたらすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTargetingSupport_Dec</Label>
+    <String>戦術センサーと 回避モジュールの恩恵を、 艦隊全体が 受けられるようになった。 この装備の効果を最大限に 引き出すには協力が 欠かせないが、 それはクリンが常に 得意としてきた分野だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoArcheology_Dec</Label>
+    <String>プリカーサーは、 大いなるクリスタルが 砕けたことで生まれた 最初の存在だった。 彼らの知識の多くは 失われてしまったが、 その遺物を分析すれば、 彼らの 歴史をさらにつなぎ 合わせ、 ザ・ウェイにさらなる光を 当てられるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorStudies_Dec</Label>
+    <String>プリカーサーの技術は、 はるか昔に砕けた クリスタルの破片と、 あらゆる生命の両方に 存在する一種の 「ダークエネルギー」を 利用しているようだ。 この技術を 自ら再現するには、 まだ学ぶべきことが多い。 だが、 粘り強く 続けなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorRelicFocus1_Dec</Label>
+    <String>最も敬虔な研究者たちを 選んでプリカーサーの アーティファクトに 取り組ませれば、 研究が速まるだけでなく、 その秘密が我々の文化の 陰に潜む異端者たちに 漏れるのを防げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorRelicFocus2_Dec</Label>
+    <String>新たに発見された プリカーサーの アーティファクトと ザ・ウェイとの共通点を 強調すれば、 いまだに目を背ける銀河の 者たちに、 我々の道の 英知をより明らかに 示せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorRelicFocus3_Dec</Label>
+    <String>新たなプリカーサーの アーティファクトの 詳細ーーザ・パスのうち 産業と事業に関わる要素を 裏づける詳細ーーを慎重に 公表すれば、 これらの アーティファクトが 民にもたらすと 思われる経済的な効果を 高められるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorExploitation_Dec</Label>
+    <String>プリカーサーの 研究者たちには、 遺物が 必要とする ダークエネルギーの流れを 扱うための、 非常に特殊な機器が 必要だ。 この機器を備えた 専用施設があれば、 これらの アーティファクトの 研究能力が高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorEngineering_Dec</Label>
+    <String>我々は今、 プリカーサー自身の 驚異的な装置を 動かしていたのと 同じダークエネルギーを 使って、 彼らの技術の一部を 再現しようとしている。 信仰が揺らいでいた クリンも皆、 それを取り戻しつつある。 異端者でさえ、 我々が何か大きなものに 近づいていることを 理解している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorUnderstanding_Dec</Label>
+    <String>我々は完全に理解した。 プリカーサー、 彼らの堕落した創造主、 そして彼らの没落を。 我々はすべてを 知っている。 さらに、 アセンションへの 新たな道が見えた。 ザ・パスが我々を ザ・ウェイへと導くための 新たな経路が。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupport_Dec</Label>
+    <String>クリンを構成する多くの 種族を考えると、 生命維持は我々にとって 複雑な課題だ。 だが、 啓蒙されていない者たちに ザ・パスを 伝えたいのであれば、 真正面から取り 組まなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportOptimization1_Dec</Label>
+    <String>造船所で働く冒涜者たちが 生命維持システムを 妨害し、 艦船の航続距離を 縮めていた。 損傷は修復した。 これから徹底的な 異端審問を行い、 悪党どもを 根絶やしにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportOptimization2_Dec</Label>
+    <String>秘密結社の連絡役の一人に 生命維持の経費の問題を 話してから数日後、 生命維持用の 食料供給業者が 自ら値下げを申し 出てきた。 こういう偶然はいつでも 歓迎だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportOptimization3_Dec</Label>
+    <String>空気の 循環・ろ過システムの 質量を減らせば、 艦船はその分の重量を、 より精神的な別の目的に 使えるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldGeneration_Dec</Label>
+    <String>支援フィールドシステムは、 フォースフィールドを 使って栄養豊富な流動食を クルーに送り込む。 これにより艦船の 航続距離が伸びるうえ、 流動食の 供給という価値ある契約が 生まれる。 秘密結社が恩を 売りたい相手に 与えればよい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldFocus1_Dec</Label>
+    <String>利用者が 調整できる制御装置を 備えた、 より洗練された フォースフィールドによって、 支援フィールドシステムの 汚れと無駄が減った。 流動食の供給業者は昔の 無駄の多いやり方を 好んだかもしれないが、 これで艦船ははるかに 遠くまで航行できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldFocus2_Dec</Label>
+    <String>新しい フォースフィールドの 供給業者によれば、 より安価な銘柄の 放射装置でも 生命維持システムで 問題なく動くという。 ただし、 出どころについてあまり 詮索しないと約束すればの 話だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldFocus3_Dec</Label>
+    <String>生命維持システムの フォースフィールド 放射装置の出力を 下げれば、 貴重な重量を節約できる。 研究者たちによれば、 余分な出力はそもそも 必要なく、 むしろ多くの汚れの 原因になっていたという。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン技術によって 生命維持の 注入・リサイクル能力が 向上し、 廃棄物から直接少量の 新たな食料を 生み出せるようになった。 クルーは抵抗を 示しているが、 ザ・パスに少し手を 加えるだけで、 それは彼らの 道徳的義務となるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportMastery1_Dec</Label>
+    <String>信仰に訴えても 効果がないときは、 影の道の者たちが 絶妙な頃合いに 何度か訪問すれば、 たいてい供給業者は 値下げしてくれる。 文字どおり腕や 脚がかかっているのは気の 毒だが、 そうするしかないのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportMastery2_Dec</Label>
+    <String>研究者たちは、 栄養素に 直接埋め込める新型の プロメシオン・フィールド 発生器を考案した。 重い固定式の従来品に 比べ、 かなりの重量を 節約できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLosslessSupportSystems_Dec</Label>
+    <String>損失のない システムというのは 居心地の悪い概念だ。 無駄から生まれる 利益こそ、 クリン文化の影の部分が 栄えてきた 場所なのだから。 とはいえ、 長距離航行できる艦船が ザ・ウェイをかつてないほど遠くまで広めてくれるという事実は無視できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldMastery_Dec</Label>
+    <String>新たな技術によって、 生命維持に必要な負担の 一部を艦隊内の別の 艦船や、 近くの宇宙基地に 肩代わりさせられるようになる。 艦隊の航続距離を伸ばし、 信仰心の 薄いクルーをある 程度統制するための 見事な方法だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnExplorationExtention_Dec</Label>
+    <String>我々の プロメシオン支援技術は、 艦隊支援艦でも 使えるようになった。 こうした艦船は艦隊全体の 命運と福祉を握るため、 最も腐敗しにくいクルーを 配置しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalManufacturing_Dec</Label>
+    <String>艦船の建造を軌道上に 移せば、 より大きな船体を 造れるはずだ。 だがその前に、 この新しい産業で腐敗が 生じる可能性を 抑えるため、 秘密結社が自分たちの 人員を配置する機会を 確保しておくべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalSpecialization1_Dec</Label>
+    <String>造船学校の運営を最も 忠実な者だけに任せれば、 現場に出る労働者が 腐敗しないようにできる。 その結果、 製造は向上し、 冒涜ははるかに 減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalSpecialization3_Dec</Label>
+    <String>艦隊の兵站担当官に 広範な神学教育を 義務づければ、 その地位に就く者が 我々からしか影響を 受けないようにできる。 これにより腐敗が減り、 兵站の能力が 高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalSpecialization2_Dec</Label>
+    <String>怠惰でやる気のない 造船工は、 その怠慢によって艦船の 使用可能なスペースを 簡単に狭めてしまう。 彼らにきちんと動機を 与えれば、 艦船の 使用可能なスペースを 最大限に確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroGravityConstruction_Dec</Label>
+    <String>祝福された研究者たちが 軌道上での建造の新技術を 開発した。 これにより、 救済を 広めるのにふさわしい 装備を備えた、 より大きな艦船が 生まれるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroGravityOptimization1_Dec</Label>
+    <String>勤勉の美徳と、 ザ・ウェイを広める艦船の 成功をテーマにした、 毎日の新たな激励の 説教が、 労働者たちを鼓舞し、 より優れた、 より強い艦船を 造らせているようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroGravityOptimization3_Dec</Label>
+    <String>軌道上での建造が 複雑になるにつれ、 汚職や贈賄の機会も 増えていく。 管理者や計画担当者を 注意深く監視し、 腐敗の兆しが 見えたらすぐに 冒涜者として 追放しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroGravityOptimization2_Dec</Label>
+    <String>忠実な造船工の一人が、 中空の構造材の 中にさまざまな小型の 艦船システムを 収められることに気づき、 他の装備のための スペースを節約した。 適切に設計すれば、 艦船の 耐久性にはまったく 影響しない。 彼の才覚には十分に 報いるつもりだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLargeScaleConstruction_Dec</Label>
+    <String>より大きな船体があれば、 我々の民と文化、 そして ザ・ウェイをかつてない 速さで広められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalConstructionFocus1_Dec</Label>
+    <String>船体の分子レベルの弱点を 利用して制御された形で 変形させれば、 船体全体の強靭さを 高められるーーこれは 途方もない、 ほとんど奇跡的な 発見だった。 考案した研究者は今や 生ける伝説だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalConstructionFocus3_Dec</Label>
+    <String>労働者の多くが 冒涜者かもしれなかった 頃は、 重機を彼らに 任せる 気にはなれなかった。 適切な神学的監督体制が 整った今、 この装備によって 建造はより速く、 より安くなるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalConstructionFocus2_Dec</Label>
+    <String>スペースを 節約するアイデアを出した 労働者に、 ザ・パスが求める義務の 特別免除や賞金などの 褒美を与えることで、 すべての艦船の積載効率を 高めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMassiveScaleConstruction_Dec</Label>
+    <String>クリンの艦船は今や、 この銀河で見られた中でも 最大級であり、 プリカーサーの 艦船にさえ匹敵する。 もはや未開の者たちが ザ・ウェイを学ぶのを 止められるものはほとんどない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHullMastery2_Dec</Label>
+    <String>建造部門に残っていた 最後の腐敗を 根絶することができた。 わずかに残る無駄は、 秘密結社の必要に 見合う場所へと 回されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHullMastery1_Dec</Label>
+    <String>クリンの艦船は今や 可能な限り効率的に 設計されており、 我々が 課すどんな宗教的・ 世俗的な任務にも 対応できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHullStrengthening_Dec</Label>
+    <String>ザ・パスへの 献身によってすべての クリンが 持つ内なる強さは、 もはや 比喩にとどまらない。 艦船の船体に 強化フィールドを 埋め込み、 我々と 同じくらい 強靭にできるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHullRepairSystems_Dec</Label>
+    <String>船体の中には、 なおも 比喩があふれている。 最新技術では 矯正フィールドを使って 艦船の戦闘損傷を 修復する。 ちょうどザ・パスが、 無知を前にした我々の 目的意識を 取り戻させてくれるように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSelfHealingHulls_Dec</Label>
+    <String>ナノボットは、 戦闘中でさえ艦船や 宇宙基地を 修理できる自動機械だ。 犯罪に悪用される危険は 計り知れないため、 最も忠実な艦船にのみ 配備すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCarrierTech_Dec</Label>
+    <String>空母を使った戦闘では、 選ばれたクリンが 過剰な危険にさらされる 一方、 主力艦に残る者は 守られる。 パイロットがその危険を 理解している限り、 我々はこれを許可する。 同時に、 彼らの将来の救済を 確かなものにするため、 あらゆる努力を続けよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighCapacityCarriers_Dec</Label>
+    <String>新型の小型戦闘機と、 狭い居住区を 苦にしないパイロット 集団の増加によって、 大容量の空母モジュールの 配備を始められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarLogistics_Dec</Label>
+    <String>兵站部門で腐敗が 起こる危険は 途方もなく大きい。 少しでも成功の望みを 持つなら、 この部門は最も 敬虔なクリンで固め、 最も厳しい監視下に 置かなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLogisticalOptimization1_Dec</Label>
+    <String>相対論的な航行は、 信仰だけではほとんど 解決できない帳簿の悪夢を 生む。 これに対処するため、 我々は 新たな記録管理システムを 開発した。 これで兵站の能力が 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLogisticalOptimization2_Dec</Label>
+    <String>鉱山は常に腐敗の温床だ。 そこで働くことを 選ぶクリンは、 ほぼ例外なく救済の 望みがない。 それでも 適切な管理があれば、 最悪の詐欺や汚職を 抑え込み、 間接的に採掘の出力を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLogisticalOptimization3_Dec</Label>
+    <String>造船所は 途方もなく複雑な事業で、 非効率と腐敗の 原因になりうる人々や 集団であふれている。 造船所の管理者に最も 高潔な人物を据えれば、 無駄をいくらか 減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFleetLogisticsTech_Dec</Label>
+    <String>母星で数多くの 種族がそれぞれ知覚を 得たことから、 クリンは他の 文明にはまねできないほど 協調できる。 腐敗さえ抑えられれば、 我々の艦隊の兵站運用は 銀河の羨望の 的であり続けるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDeepSpaceLogistics_Dec</Label>
+    <String>艦隊が大きくなるにつれ、 その補給も難しくなる。 宇宙基地には忠実で 誠実なクリンが 配置されているが、 補給網の一部はいまだに 腐敗しやすい。 艦隊への補給を確実に 続けるため、 いっそう 努力しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGalacticLogistics_Dec</Label>
+    <String>兵站は今や、 我々の文明で最も 尊敬される 職業かもしれない。 その司祭たちはみな 敬虔さと清廉さで知られ、 我々(と秘密結社)の 命令にのみ従う。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarMining_Dec</Label>
+    <String>採掘技術の向上によって、 鉱山の産出量は 増えるだろう。 たとえその多くが、 そこで 働く邪悪な者たちによって 無駄にされるとしても。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEfficiencyMining_Dec</Label>
+    <String>適切な訓練(と防護服)を 与えたうえで、 忠実な聖職者を鉱山の 管理に送り込み始めた。 そこで 働くクズどもにいくらかの 救済をもたらすと同時に、 最終的に我々の手元に 届く物資の量を 増やすためだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResourceExtraction_Dec</Label>
+    <String>採掘者を資源抽出探査船に 置き換えれば、 盗みの機会が 減るだけでなく、 かつては手間に 見合わないほど低濃度だと 考えられていた鉱物も 抽出できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLosslessMining_Dec</Label>
+    <String>小型化した 資源抽出探査機により、 ほぼ損失のない資源抽出が 可能になった。 いまや、 もっとも 希少な資源でさえ抽出の 対象にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarfareTech_Dec</Label>
+    <String>銀河は閉ざされた 心であふれている。 言葉が通じないなら、 力ずくでこの異端者どもに ザ・パスを 示さねばならない。 我々自身の 救済がそれにかかっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWeaponsSystemsTech_Dec</Label>
+    <String>影の道に誓いを立てた 研究者たちには兵器設計の 才があり、 我々の艦船のための 基本的な兵器を開発した。 貴重な集団ではあるが、 道徳観が柔軟なため、 通常の研究者の 共同体からは 隔離しておかねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeapons_Dec</Label>
+    <String>ビーム兵器には純粋で、 美しくさえある 何かがある。 ザ・パスの入門者でさえ、 それが 激しく光り輝くさまに 寓意を見て取れる。 そして我々の 新しいビーム兵器は、 さらに光り輝くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponOptimization1_Dec</Label>
+    <String>新型の 集束クリスタルにより、 ビーム兵器が 突きつける主張は 少しばかり鋭くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponOptimization2_Dec</Label>
+    <String>ビーム兵器の 開発費にいら立った 兵器研究者たちは、 秘密結社の同輩に助けを 求めた。 すると突然、 多くの供給業者が ビーム兵器の部品を 値引きしてくれるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponOptimization3_Dec</Label>
+    <String>兵器研究者たちの 悩める頭脳が、 破壊力を一切損なわずに ビーム兵器の質量効率を 高める方法を考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMatterDisruption_Dec</Label>
+    <String>兵器研究者たちによると、 物質崩壊装置は強い核力を 乱すことのできる粒子を 使うという。 我々にはほとんど意味が 分からなかったが、 彼らは我々の艦船の 説得力がはるかに増すと 約束した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyFocus1_Dec</Label>
+    <String>知的な(ただし知覚は 持たない)結晶育成 プロセスを使うことで、 はるかに 大きなエネルギーを 通せる集束クリスタルを 作れる。 これで全ビーム兵器が少し 強くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyFocus2_Dec</Label>
+    <String>兵器研究者たちに、 ビーム兵器の 製造から 神秘主義をいくらか取り 除くよう指示した。 祝福の儀式を 短く簡素にし、 自動化を進めれば、 1基あたりのコストが 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyFocus3_Dec</Label>
+    <String>ビーム兵器の冷却装置の 質量を減らしたのは 見事な技だが、 兵器研究者たちはどうやって成し遂げたのか明かそうとしない。 何らかの 産業スパイがあったと 思われるが、 詮索はしないでおこう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlasmaProjection_Dec</Label>
+    <String>兵器研究者たちに、 これらの兵器の仕組みを 尋ねるのはもうやめにする。 今回の最新作はプラズマを 使う。 そこまでは解読できた。 この狂人たちが 味方であることを天に 感謝しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め フィールドの供給業者の 一人が、 最善の価格を 提示していなかった。 ところが不幸な事故の後、 彼は突然自らの過ちに 気づき、 値下げをして罪を 詫びてきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponMastery2_Dec</Label>
+    <String>我々のビーム兵器は、 この現実が許すかぎりの 質量効率に達した。 この限界を超えるには、 より高次の次元へ 昇華せねばならない。 だがその時には、 もはや 兵器など 必要なくなっているだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyPhasing_Dec</Label>
+    <String>フェイザー粒子は、 兵器研究者たちがこれまでに発明した中でもっとも不可解なものだ。 物理世界をこのようにねじ 曲げるのは、 冒涜すれすれの危うさを 感じる。 だがザ・ウェイは 広めねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDoomRayTech_Dec</Label>
+    <String>ドゥーム・レイは 恐るべき構造物で、 これまでに 見たどんなものよりも 強力だ。 いまや秘密結社でさえ、 兵器研究者たちの正気を 案じている。 近いうちに彼らについて 手を打たねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponAugmentation_Dec</Label>
+    <String>フォースフィールドを 基にした新たな儀式を 使い、 兵器研究者たちは 艦隊全体のビームの出力を 強化する方法を見つけた。 我々の民が生まれ 持つ協力の気質を 生かした、 祝福すべき成果である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyTransfer_Dec</Label>
+    <String>抜け目のない悪鬼である 兵器研究者たちが、 シールドに対するビームの 効果を高めるシステムを 開発した。 同様のシステムで、 不信心者のビーム攻撃を 吸収することもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyMagnification_Dec</Label>
+    <String>我々のビーム兵器は、 いまやシールドを完全に 切り裂ける。 不信心者どもに 隠れる場所はもうない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileWeapons_Dec</Label>
+    <String>この新型ミサイルは 破壊力が 増しただけでなく、 その自己誘導能力は、 単純な心にさえザ・パスが 導きを与えられることを 見事に象徴している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileOptimization1_Dec</Label>
+    <String>兵器研究者たちが、 より多くのミサイルを 撃てる新型発射機を 開発した。 焦点の 定まらないぎらついた 目で、 こうした暴力が ザ・パスをより多くの心に 届ける助けになると 力説している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileOptimization2_Dec</Label>
+    <String>秘密結社は、 費用対効果の 高いミサイルを 昔から高く評価してきた。 より多くの資源を使わずに 手元に残し、 自らの管理下に 置けるからだ。 そしていま、 ミサイルはまた少し 安くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileOptimization3_Dec</Label>
+    <String>弾薬保管ラックの設計を 少し見直しただけで、 ミサイル発射機の質量を 減らせた。 小さな一歩だが、 長い旅はいつも 小さな一歩から始まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHarpoonTech_Dec</Label>
+    <String>ハープーンミサイルは、 不信心者の船体に 命中するとより大きな 爆発を起こし、 ただの言葉以上の重みを 我々の主張に 与えてくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarheadFocus1_Dec</Label>
+    <String>最新世代の爆薬を使った 軽量弾頭により、 ミサイルの有効射程が 伸びるはずだ。 これで 艦船はより遠くから説法を 届けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarheadFocus2_Dec</Label>
+    <String>新型の超安定爆薬は 製造コストが 安くなるはずだ。 作業に携わる素朴で 誠実なクリンを守るための 安全策が少なくて 済むからである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarheadFocus3_Dec</Label>
+    <String>新しい軽量弾頭により、 強力な主張を届ける能力を 損なわずに、 ミサイル1発ごとの重量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPhotonicWarheads_Dec</Label>
+    <String>光子弾頭は光子の外殻を 使って標的のシールドと 装甲を貫き、 効果を高める。 練り上げられた主張が 不信心者の 防御をすり抜け、 ついに彼らの目を 開かせる ーーそれにふさわしいたとえである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPayloadMastery1_Dec</Label>
+    <String>ミサイルの製造は、 ついに秘密結社が 好む供給業者の 完全な管理下に置かれた。 全ミサイルのコストが 下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPayloadMastery2_Dec</Label>
+    <String>ある兵器研究者が、 弾薬保管ラックを フォースフィールドによる 封じ込めに 置き換えることを 思いついた。 これで各システムの質量が 減るはずだ。 彼女の才気は、 すでに影の 主人たちから報いを 受けている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPhotonTorpedos_Dec</Label>
+    <String>光子魚雷は、 何らかの科学を使って 従来の弾頭の貫通技術を 改良したものだ。 兵器研究者たちは 奇妙な言葉で話すので、 これのほうが 効果的だという彼らの 言葉を信じるしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷は、 兵器研究者たちが 行きすぎたことの証だ。 秘密結社でさえ、 その堕落ぶりに 青ざめている。 それでもこのねじれた 発明は使う。 ただし、 最後の手段としてのみだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileAugmentation_Dec</Label>
+    <String>祝福された 兵器研究者たちが、 艦船や宇宙基地が 艦隊全体の ミサイル追尾能力を 高められるシステムを 考案した。 このような協力は ザ・パスの多くの要素で 重視されている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAdvancedMissileGuidance_Dec</Label>
+    <String>我々の ミサイルシステムは、 不信心者の ポイントディフェンスをよりうまく突破できるようになるはずだ。 ミサイルの 協調・連携システムも 改良された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIntelligentWarheads_Dec</Label>
+    <String>協調する半知性の弾頭が、 ポイントディフェンス・システムを無力化できるようになった。 これで不信心者どもは 無防備になる。 ミサイルの 協調システムにも、 さらなる力が授けられた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticWeapons_Dec</Label>
+    <String>投射兵器は単純で、 ザ・パスの中にもその 正しい使い方についての 教義がすでに 数多く確立されている。 この新型はさらに強力で、 ザ・パスの美しさを 見ようとしない者たちへの 説得力ある最後の 主張となるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticOptimization1_Dec</Label>
+    <String>兵器研究者たちの 機知により、 弾体をわずかに小さくし、 より速く立ち上がる コイルを取り付ければ、 弾体を少し 速く撃ち出せることが 分かった。 これで各兵器の有効射程が 伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticOptimization2_Dec</Label>
+    <String>電磁石の供給業者が、 製品をより安く 提供することに決めた。 ザ・ウェイをより早く 広める助けになるためだと 言っているが、 何らかの 世俗的な 圧力もかけられたのだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticOptimization3_Dec</Label>
+    <String>電磁コイルの 奇妙な新しい巻き 方により、 以前と同じ効果を 保ちつつ、 より軽くコンパクトな コイルができた。 影の道が、 我々と同じ目的を 達するために独自の 奇妙な曲がりくねった 道をたどるのに似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPulseCannonTech_Dec</Label>
+    <String>粒子は一度に大量に 撃ち出せば、 弾体より 効果的になりうる。 このパルスキャノンは他の キネティック兵器と 戦術上の特性が 似ているため、 艦船の指揮に 関わるザ・パスの教えを 改める必要はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticAccelerationFocus1_Dec</Label>
+    <String>新しい超伝導体により、 兵器に エネルギーをより素早く 送り込める。 その結果、 弾速が上がり、 有効射程も大幅に伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticAccelerationFocus2_Dec</Label>
+    <String>新しい超伝導体により電磁 コイルの冷却が少なくて 済むので、 1基あたりのコストが 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticAccelerationFocus3_Dec</Label>
+    <String>兵器研究者たちは、 新しい超伝導体を使えば、 より小さくコンパクトな 加速コイルを造れると 自信を持っているようだ。 その結果、 質量あたりの説得力が 増す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGravitonThrower_Dec</Label>
+    <String>兵器研究者たちは、 グラビトンとは何かを 明かそうとしない。 我々の歩むザ・パスでは、 それを理解することは 許されないのだという。 気がかりな主張だが、 この新しい粒子を 使う兵器の効果は 否定できない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticMastery1_Dec</Label>
+    <String>超伝導体産業の大部分に、 いまや影の道を 歩むクリンが 入り込んでいる。 今後、 秘密結社が、 すべての キネティック兵器の部品を 最善の価格で 入手できるよう取り 計らってくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticMastery2_Dec</Label>
+    <String>キネティック兵器 システムの重量を 減らす兵器研究者たちの 努力のおかげで、 もっとも 小さな艦船でさえ 説得力のある 主張ができるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnQuantumDrivers_Dec</Label>
+    <String>量子ドライバーは、 この現実には 存在しない質量で 不信心者を打ち据える。 今や存在のあらゆる 次元が、 ザ・ウェイを広める我々の 戦いを支えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSingularityDrivers_Dec</Label>
+    <String>シンギュラリティ・ドライバーは極小のブラックホールで不信心者を攻撃し、 その中に囚われた魂を 滅ぼす。 なんと恐ろしいことか。 これは最後の 手段としてのみ 用いることとし、 この兵器の 研究者たちとそのゆがんだ 精神を抑えるため、 ただちに手を 打たねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticAugmentation_Dec</Label>
+    <String>慣性減衰システムにより、 適切なモジュールを 搭載したクリンの 艦船同士が連携し、 キネティック兵器の射程を 延ばせるようになる。 我々の主張は、 共にあることでより 強くなるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMassManipulation_Dec</Label>
+    <String>我々の キネティック兵器は、 超高密度の外殻を 生成できるようになり、 不信心者の装甲システムに 対してより効果を 発揮するようになった。 さらに、 艦隊の キネティック連携 システムも 再び改良された。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInertialMagnification_Dec</Label>
+    <String>今や我々は不信心者の 装甲を完全に打ち砕き、 我々の道理に対して 無防備にすることができる。 さらに、 連携を重んじる我々の 天性が、 艦隊の キネティック支援 システムを改良する方法を 見いだした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMilitarizationTech_Dec</Label>
+    <String>言葉が通じないときは、 ほかの手段に 頼らねばならない。 救済を得るには ザ・ウェイを 広めねばならず、 それに力が 必要だというのなら、 その試練に 正面から立ち向かい、 ただちにインフラを 軍事化せねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetaryInvasion_Dec</Label>
+    <String>不信心者が冒涜の言葉を 吐きながら惑星に 縮こまっているなら、 我々は間近まで迫って 彼らの過ちを 示さねばならない。 惑星に降り立ち、 力ずくで奪うための戦術と 装備が必要になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInvasionOptimization1_Dec</Label>
+    <String>非常に重いものを非常に 速く誰かの上に 落とすのは、 自らの正しさを説くうえで 最良の方法とは言えない。 だが、 それを目撃した生存者を 納得させるには 良い方法だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInvasionOptimization2_Dec</Label>
+    <String>情報戦によって、 不信心者は地上防衛を 連携させる力を奪われる。 それでもなおザ・ウェイの 真理を 見ようとしないなら、 どんな目に遭おうと 自業自得だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInvasionOptimization3_Dec</Label>
+    <String>曖昧な態度は許されない。 我々はあらゆる生命を ザ・ウェイに 改宗させねばならない。 それを拒む者に銀河での 居場所はなく、 生物兵器のような 戦術さえも ザ・パスによって 許される。 彼らの死が、 我々の 救済につながるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnStallerMarines_Dec</Label>
+    <String>最も敬虔な兵士を見極めて 選び出し、 特別な訓練と霊的な導きを 与えれば、 ザ・ウェイを 広めるという神聖な務めを 果たすうえで、 はるかに力を 発揮するようになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGravitationalFocus1_Dec</Label>
+    <String>洪水を引き起こせば、 我々自身の魂を 危険にさらすことなく、 不信心者を溺れさせ、 その防衛を打ち砕ける。 弱った愚か者どもは、 改宗への抵抗もずっと 弱まるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGravitationalFocus2_Dec</Label>
+    <String>火山活動と地殻変動を 引き起こすことで、 不信心者に明確な啓示を 示せる。 自然の力でさえ、 ザ・ウェイの栄光の 前にひれ伏すのだと。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDroneSoldiers_Dec</Label>
+    <String>賢い(だが知覚は 持たない)ドローン 兵士は、 従来の部隊よりも 強い説得力を発揮し、 しかもそのためにクリンの 魂を危険にさらす 必要もない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAdvancedInvasionTactics_Dec</Label>
+    <String>高密度の 兵員輸送艦があれば、 これまでにない速さで、 不信心者の 住処へより多くの説得力を 届けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadTech_Name</Label>
+    <String>ジハード</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadTech_ShortDec</Label>
+    <String>聖戦を許可する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadTech_Dec</Label>
+    <String>銀河にはザ・パスを拒み、 あるいは抵抗さえ[BR]する、 心を閉ざした 人々があふれている。 [BR]彼らには 厳しく 対処しなければならない。 [BR]我々自身の救いは、 彼らの改心にかかって [BR]いるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus1_Name</Label>
+    <String>影の戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus1_ShortDec</Label>
+    <String>軍務能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus1_Dec</Label>
+    <String>ザ・パス・オブ・シャドウズに従う者は、 力が求められるとき、 それは徹底的で、 圧倒的で、 止めようのないものでなければならないと理解している。 我々の影の戦士と 対峙したとき、 不信心者はザ・パスの 真理を身をもって 知ることになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus2_Name</Label>
+    <String>敬虔な防衛者</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus2_ShortDec</Label>
+    <String>惑星の防衛力を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus2_Dec</Label>
+    <String>ザ・パスは教える。 我々の命と救済が 脅かされるとき、 ザ・パスを歩む者は皆、 身分や氏族を問わず、 最後の息が尽きるまで ザ・ウェイを 守らねばならないと。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus3_Name</Label>
+    <String>揺るがぬ信仰</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus3_ShortDec</Label>
+    <String>惑星が 文化による転向にはるかに 長く抵抗する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus3_Dec</Label>
+    <String>ザ・パスは、 それこそが救済を 得る唯一の許された 道であり、 不信心者の慣習は ザ・ウェイにとって 忌むべきものゆえ 避けねばならないと 教えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineFleets_Name</Label>
+    <String>神聖なる艦隊</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineFleets_ShortDec</Label>
+    <String>神殿モジュールが [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineFleets_Dec</Label>
+    <String>神殿は適切に聖別された 艦船に設置可能で、 [BR]艦隊内の全艦船に、 正義のために 戦っている[BR]という確信を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnUndauntedCrews_Name</Label>
+    <String>不屈のクルー</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnUndauntedCrews_ShortDec</Label>
+    <String>全艦船のHPを増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnUndauntedCrews_Dec</Label>
+    <String>真にザ・パスを歩む者は、 この世が与える苦痛を 感じない。 艦船が周りで崩れ 落ちようとも 取り乱すことなく、 最後の息が尽きるまで 踏みとどまって 戦い続ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnRighteousStrength_Name</Label>
+    <String>正義の力</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnRighteousStrength_ShortDec</Label>
+    <String>全艦船の防御を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnRighteousStrength_Dec</Label>
+    <String>それがクルーの 創意工夫によるものか、 それとも高次の存在の 介入によるものかはわからない。 だが、 ザ・パスへの我々の 献身は、 艦船の防御に正しき強さを 与え、 最も壊滅的な攻撃からさえ 身を守る 助けとなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDefenseSystemTech_Dec</Label>
+    <String>我々の艦船に 乗り組むクリンの命を 守らねばならない。 ザ・ウェイを広める我々の 使命において、 彼らの任務は最も過酷で 最も重要なものであり、 それにふさわしい備えが 与えられてしかるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDefensiveSpecialization1_Dec</Label>
+    <String>防衛の研究者たちが、 シールドジェネレーターのより効率的な配置を見つけた。 これでシールドの組み立て コストが下がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンス・システムの発射速度を上げるのは、 単純だが 効果的な性能向上の 手段だ。 ザ・パスは、 単純な解決策こそしばしば 最善であると説いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDefensiveSpecialization3_Dec</Label>
+    <String>防衛の研究者たちが 装甲板の製法を改良した。 これにより艦船への 取り付けが容易になり、 装甲全体の重量が 減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldSystems_Dec</Label>
+    <String>シールドは以前の 偏向フィールドから大きく 進歩したもので、 最も激しい攻撃からも クルーを 守る聖域となるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldOptimization1_Dec</Label>
+    <String>設置の際に儀式によって 祝福された、 より大きく頑丈な フィールド放射器は、 シールドシステムの強度を 高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldOptimization2_Dec</Label>
+    <String>我々の シールドシステムはさまざまな供給業者によって作られているが、 その全員が 本来あるべきほど ザ・ウェイの布教に 熱心なわけではない。 そこで秘密結社の 協力者に、 もう少し世俗的な手段で 値下げを 納得させるよう 頼んでおいた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldOptimization3_Dec</Label>
+    <String>防衛の研究者たちが、 シールドシステムに 使われるフィールド 放射器を小型化する方法を 見つけ、 シールドの質量が減った。 これで艦船は追加の シールドを、 あるいは必要ならば、 より説得力のある装備を 積めるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBarrierFieldGeneration_Dec</Label>
+    <String>バリアフィールドは、 当たったエネルギーの 一部を吸収することで、 以前のシールドを 改良したものだ。 新たな種族を文明に 吸収する我々の能力と 重なり合う点が実に 喜ばしい。 我々のザ・ウェイこそが 唯一の真の 道であることの、 これ以上ない確かな証だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBarrierSystemFocus1_Dec</Label>
+    <String>初期の バリアフィールドでは、 エネルギー吸収システムに 仕様の誤った コンデンサーが 使われていた。 これを正しい型に 交換すれば、 シールドの耐久力は 大きく高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBarrierSystemFocus2_Dec</Label>
+    <String>防衛の研究者たちの 報告によれば、 シールドジェネレーターは 現在よりはるかに 安く作れるという。 秘密結社は業者に連絡を 取り、 この食い違いの原因を 調べると約束した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBarrierSystemFocus3_Dec</Label>
+    <String>兵器の研究者たちが 最近手に入れた新種の 超伝導体は、 冷却の必要が少ないため、 シールドを大幅に 小型化するのにも使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnForceFieldTech_Dec</Label>
+    <String>我々の最新のシールドは、 科学的な儀式によって、 シールドの中で最も エネルギーを 必要とする部分へ エネルギーを振り向ける。 ザ・パスが、 ザ・ウェイを最も 必要とする者たちの方へ 広めよと教えていることの 見事なたとえだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldMastery1_Dec</Label>
+    <String>我々の資源には 限りがあり、 それを必要とするものは 数多い。 シールドがいかに 重要であろうと、 そのコストを 下げられるなら 感謝すべきことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldMastery2_Dec</Label>
+    <String>より高密度で小型の シールドなら、 それを最も 必要とする艦船、 つまり最も心を閉ざした 者たちにザ・ウェイを 広める艦船に、 より多く搭載できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInvulnerabilityTech_Dec</Label>
+    <String>クリンの艦船は 今やほぼ無敵だ。 我々の 忠実なクルーはもとより 恐れを知らなかったが、 この新しい シールドがあれば、 この先も恐れを 知る必要はない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldSupportSystems_Dec</Label>
+    <String>離れた場所からシールドを 強化できる新技術により、 クリンの艦船は、 クリンが日々の暮らしで 協力し合うのと 同じように、 戦闘でも 連携できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldAugmentation_Dec</Label>
+    <String>シールドの 連携システムがさらに 改良され、 バリアフィールド・システムの吸収特性が取り入れられた。 今やクリンの艦隊をあえて 脅かそうとする 不信心者はほとんどいないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldManipulation_Dec</Label>
+    <String>敵のシールドシステムを 妨害できる新たな システムのおかげで、 もはやシールドは 不信心者にとって 聖域とはならない。 さらに、 我々自身の シールド支援 システムには、 より大きな力が 授けられた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenses_Dec</Label>
+    <String>ポイントディフェンスは 小型のレールガンを 使って、 不信心者が 放つミサイルから身を 守る。 ただし、 ほかの種類の 兵器にはあまり役に 立たないため、 すべての信頼を 寄せるべきではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseOptimization1_Dec</Label>
+    <String>新しい射撃 パターンにより、 ポイントディフェンスの 命中率が向上し、 勇敢なクルーたちの 命をより確実に 守れるようになる。 </String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseOptimization2_Dec</Label>
+    <String>防衛装備で供給業者が 我々に 法外な 値をつけることなど、 許されるはずがない。 兄弟を守ることは、 すべてのクリンの 道徳的な義務だ。 秘密結社に頼んで、 業者たちに市民としての、 そして道徳上の務めを 強く思い 出させるとしよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseOptimization3_Dec</Label>
+    <String>より小さな弾体と レールガンを使う新型の ポイントディフェンスは、 不信心者のミサイル攻撃に 対して同等の効果を 発揮しつつ、 重量を節約できるため、 艦船にほかの装備を 積む余裕が生まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCounterMeasures_Dec</Label>
+    <String>電子対抗手段は、 ミサイルを混乱させて 邪悪な目的からそらす、 目に見えない聖域となる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCounterMeasureFocus1_Dec</Label>
+    <String>ECM装置に 取り組む研究者たちが 新たな計算の儀式を 編み出した。 これでこれらのシステムの 性能が向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCounterMeasureFocus2_Dec</Label>
+    <String>防衛の研究者たちが、 ECMの儀式のうちどれが 最も効果的だったのかを 突き止めた。 効果のないモジュールを 装置から取り除けば、 その分コストを 下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCounterMeasureFocus3_Dec</Label>
+    <String>初期のECM装置は、 非常に非効率なやり方で 組み立てられていた。 努力と有能な仕事の 美徳についての 説教をいくつか 聞かせれば、 作業員たちも心を入れ 替え、 これらの重要な装備の 質量を減らせるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDroneSentrySystems_Dec</Label>
+    <String>特別に聖別された ポイントディフェンス 装備を与えられた ドローンは、 不信心者のミサイルが 我々の艦船を 脅かすはるか手前で、 それを 迎撃できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDroneSystemMastery1_Dec</Label>
+    <String>ドローンに新たな照準の 儀式を組み込めば、 命中率を損なわずに 必要な計算能力の総量を 減らせるはずだ。 大きなコスト 削減になるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDroneSystemMastery2_Dec</Label>
+    <String>新しい軽量複合材と フォースフィールドによる 封じ込めによって、 ドローンシステムは 軽くなり、 最も小さな艦にも容易に 搭載できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArreonMissileDefenseTech_Dec</Label>
+    <String>アエレオン・ドローンは、 我々の最も 高度なレールガン、 ECM、 チャフを用いて艦を守る。 心を閉ざした 種族のうち最も 攻撃的な者たちでさえ、 これを突破するのは 難しいだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseSupportSystem_Dec</Label>
+    <String>ポイントディフェンスの 追跡システムは、 別のクリンの艦が 搭載するモジュールで 補強できる。 いつものように、 クリンは 離れているより 共にあるほうが強いのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseAugmentation_Dec</Label>
+    <String>協調型 ポイントディフェンス・モジュールは、 広域の対抗手段を使って 不信心者のミサイルを 惑わせられるようになった。 不信心者たち 自身もこれほど簡単に 惑わせられればよいのだが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseManipulation_Dec</Label>
+    <String>艦隊規模の ドローンシステムは、 本来なら無防備なまま 残される艦船に ポイントディフェンスを 追加する。 そして 新しい対・対抗手段は、 不信心者の ポイントディフェンスシステムが示すもろい反論を、 より容易に 打ち破るだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorSystems_Dec</Label>
+    <String>装甲は複雑な問題に 対する単純な解決策だ。 それは、 ザ・パスを歩み始めた 者が、 人生のあらゆる複雑な 問題をはるかに 扱いやすく感じるのとよく 似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorOptimization1_Dec</Label>
+    <String>奇跡的なひらめきによって、 防衛研究者の一人が、 従来より高密度の 装甲パネルを考案した。 我々のすべての艦が、 少しだけ安全になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorOptimization2_Dec</Label>
+    <String>装甲を製造するクリンは 一般の者たちで、 ザ・パスを 外れずにいるのがやっとだ。 彼らの時間が 無駄にならず、 装甲ができる限り安く 作られるよう、 しっかりと 管理しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorOptimization3_Dec</Label>
+    <String>どれほどの信仰も、 装甲を本来の 姿以外のものにはできない。 重いのだ。 だが、 装甲パネルの取り付け方、 はめ込み、 配置を改善すれば、 重量をいくらか 抑えられると 防衛研究者たちは 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDurantiumCompositeTech_Dec</Label>
+    <String>デュランティウム 複合材は、 祝福された 防衛研究者たちが 我々にもたらした最新の 発明だ。 これで我々の艦船と 乗組員は、 不信心者に教えを 示す際に、 はるかに打たれ強くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorFocus1_Dec</Label>
+    <String>新たな積層技術によって、 装甲がはるかに 強靭になることが 分かった。 それは、 ザ・パスを短くとも 定期的に学ぶことで、 人生の試練に 備えられるのとよく 似ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorFocus2_Dec</Label>
+    <String>クリンの 命がかかっている以上、 装甲の生産で利益を 得る余地などない。 秘密結社の協力者に 依頼し、 汚職やその他の 冒涜によって装甲が 失われることのないよう 徹底させた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorFocus3_Dec</Label>
+    <String>優秀な若き研究者が、 従来より軽く、 それでいて 同じくらい強靭な デュランティウムの 新たな構造を発見した。 彼の才能はクリンの命を 救い、 救済をほんの少し 近づけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKanviumLaminateTech_Dec</Label>
+    <String>カンヴィウム積層材を 使えば、 装甲は不信心者の エネルギーを受けると 流体に変わる。 打撃を吸収してから形を 取り戻すその様は、 ザ・パスによってクリンが 人生のさまざまな試練に 順応できることを 思い起こさせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorMastery1_Dec</Label>
+    <String>艦船の 設計者たちとより緊密に 協力すればーー我々の 種族にとってはたやすいことだーー装甲を容易に取り付けられる艦船設計にでき、 コストをいくらか 削減できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorMastery2_Dec</Label>
+    <String>装甲から削れる質量には 限りがあり、 それを超えればもはや 装甲ではなくなる。 削れるものはすべて 削った。 ザ・パスが 止まることはないが、 少なくともこの分野では、 これから先の歩みは 遅々としたものになるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroPointArmorTech_Dec</Label>
+    <String>ゼロポイント装甲は、 量子真空そのものの エネルギーを使って 不信心者の攻撃を 跳ね返す。 ここでは奇妙な科学が 働いており、 敬虔な防衛研究者たち 以外の誰かが 提供したものであれば、 我々は 深く疑っていただろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorSupportSystems_Dec</Label>
+    <String>硬化効果を 生むフォースフィールドによって、 クリンの艦は仲間の 艦すべてを強化できる。 これは実に クリンらしい艦の働きだと 言えよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorEnhancement_Dec</Label>
+    <String>防衛研究者たちが 新たな強化の儀式を 発見した。 装甲支援システムはこれを 用いて硬化効果を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIntegrityFieldProjection_Dec</Label>
+    <String>装甲強化フィールドは、 不信心者に 対してまったく逆の 働きもできるようになった。 敵の装甲を弱め、 説得に 応じやすくするのだ。 そして同じひらめきが、 我々自身の艦船をさらに 強くした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConversionTech_Name</Label>
+    <String>改宗</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConversionTech_Dec</Label>
+    <String>クリン文明全体の ザ・パスはここから 始まる。 ザ・ウェイをすべての 知的生命に伝えたいなら、 それを伝える何らかの 手段が必要になる。 ここから、 我々の旅が始まるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTranslatorTech_Dec</Label>
+    <String>すべての知的生命に ザ・ウェイが 示されるまで、 我々が救済を 得ることはない。 ユニバーサル翻訳機は、 このザ・パスにおける 最初の、 そして最も重要な一歩だ。 これによって、 隣人たちを悟りへ 至る彼ら自身の ザ・パスへと 導くことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticSpecialization1_Dec</Label>
+    <String>平和的な関係は、 ザ・ウェイを広めるのに 理想的だ。 隣人たちが我々に心を 閉ざす前に、 健全な関係を 築くためにできる 限りのことをすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarGovernance_Dec</Label>
+    <String>遠く離れた前哨基地まで 何週間もかかる文明を 統治することは、 正面から取り 組まねばならない課題だ。 銀河全体を 勝ち取るつもりなら、 自らの民を 手放すわけにはいかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalSpecialization1_Dec</Label>
+    <String>連邦主義の政府は、 権力の多くを地方政府と 分かち合う。 これは経済発展を促し、 また秘密結社の同胞たちの 影響力のおかげで、 我々の 実質的な統制がほとんど 失われることもない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalSpecialization2_Dec</Label>
+    <String>大衆主義の政府は、 何よりも民を 幸せにすることを 重んじる。 気高い志ではあるが、 我々にはこの世で幸福を 確保するよりも 崇高な目標がある。 良い面としては、 こうした政府の代表者は 非常に 説得力のある 外交官になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalSpecialization3_Dec</Label>
+    <String>普遍主義の政府は、 統治においてバランスの 取れた手法をとり、 目立った長所も 弱点もない。 我々の歴史が、 母星の多様な種族同士の 協力の例に 満ちていることを 考えれば、 クリンにとっては 自然な形だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGalacticGovernance_Dec</Label>
+    <String>銀河共和制は効率と 満足度を高め、 ザ・ウェイをさらに 広めるための 理想的な基盤となる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalFocus1_Dec</Label>
+    <String>産業主義の政府は、 勤勉と品質に身を 捧げるザ・パスへと民を 導き、 文明全体の 生産ポテンシャルを 高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalFocus2_Dec</Label>
+    <String>重商主義による統治は、 公正なものも 不公正なものも含めた 取引によって国庫を潤す。 こうした取引が増えれば 諜報活動の機会も 増えるため、 秘密結社は 舌なめずりしている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalFocus3_Dec</Label>
+    <String>クリンは生来、 物質世界の研究には 向いていない。 だが、 この銀河の不信心者たちも 同じだと 思い込むわけにはいかない。 技術主義党があれば、 大きく後れを 取ることはないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarDemocracyTech_Dec</Label>
+    <String>恒星間民主制のもとでは、 民は一応、 自らのリーダーを 選ぶことができる。 そのリーダーがあらかじめ 秘密結社によって 選ばれているのは 些細なことであり、 この政府形態に 期待される恩恵が 損なわれることはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalMastery1_Dec</Label>
+    <String>銀河の不信心者たちが 我々に心を閉ざしたなら、 力ずくでザ・パスへと 改宗させるほかない。 その時が来たら、 すべてのクリンが我々を 支持していることを 確かめておかねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalMastery2_Dec</Label>
+    <String>人々に好かれれば、 我々の言葉はより遠くまで 届く。 そして平和的な関係と 社会福祉への献身は、 まさにそれをもたらす。 平和主義党は、 ほかに類を 見ないほど人々の 心をつかむことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnStarFederationTech_Dec</Label>
+    <String>スター・フェデレーションは完璧だ。 我々の民が 見いだしたあらゆる 組織戦略を駆使し、 無駄を最小限に抑えて 銀河文明を統治する。 少なくとも、 この世の定命の者が 到達しうる限り、 完璧に近い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomacyTech_Dec</Label>
+    <String>隣人たちとの関係が 深まるほど、 彼らをザ・パスへ導くのは 容易になる。 大使館と条約は、 これから続く多くの歩みの 最初の一歩だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization1_Name</Label>
+    <String>自由貿易条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization1_Dec</Label>
+    <String>経済条約は、 我々と隣人たちとの 経済活動を活発にする。 そしてその活動は、 秘密結社の同胞たちが 利用できるものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization2_Dec</Label>
+    <String>文化条約は我々の目的に 理想的だ。 我々と隣人たちの間で 聖典や思想の流れを 円滑にし、 彼らが自らの人生に ザ・パスを 受け入れやすくする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization3_Name</Label>
+    <String>奴隷条約</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization3_Dec</Label>
+    <String>正式な研究条約は、 我々自身の 研究ポテンシャルを 高める。 我々が隣人たちを精神的に 豊かにするのと 同じように、 彼らは物質世界の知識で 我々を 豊かにしてくれるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarAlliances_Dec</Label>
+    <String>正式な同盟は隣人たちとの 結びつきを強め、 我々のやり方を示して ザ・パスへと導く機会を 増やしてくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAllianceFocus1_Dec</Label>
+    <String>軍事同盟は、 不信心者に 光をもたらす際に、 我が軍にぜひとも 必要な優位を 与えてくれる。 同盟相手を操って汚れ 仕事をさせるのは、 クリンの歴史において 由緒ある伝統だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAllianceFocus2_Dec</Label>
+    <String>技術同盟により、 隣人の科学的知見を存分に 活用でき、 ザ・ウェイを広めるのに 必要な道具をすぐに手に 入れられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAllianceFocus3_Dec</Label>
+    <String>我々と文化同盟を 結ぶ賢明さを 持つ同盟相手は、 ザ・パスを 歩み始めたすべての者に 訪れる心の平安を、 まもなく見いだすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEminenceTech_Dec</Label>
+    <String>我々の賢明さの評判は 銀河中に広まった。 どの交渉の場についても、 ほどなく天秤は我々の側に 傾き始める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMajestyTech_Dec</Label>
+    <String>今やザ・ウェイはおのずと 広まっていく。 我々の民は実に 完璧な精神生活を 送っており、 銀河中の人々が自らも ザ・パスに加わりたいと 声を上げている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnUnitedPlanetsLobbyist_Dec</Label>
+    <String>惑星連合は 不信心者だらけだ。 だが、 我々の英知は徐々に彼らの 心を開き始めた。 今や我々は大いに 尊敬され、 我々の票は 以前より少しだけ重みを 持つようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnUnitedPlanetsClout_Dec</Label>
+    <String>同盟者たちは我々の英知と 誠実さを深く確信し、 今後は 惑星連合のあらゆる議案で 我々と同じ票を 投じるようになる。 この権限の委譲は 第一歩にすぎない。 ザ・パスが彼らを 招いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathTech_Name</Label>
+    <String>ザ・パス</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathTech_ShortDec</Label>
+    <String>クリン・コンシュレートと 省を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathTech_Dec</Label>
+    <String>ザ・パスは 古代クリニアック宗教の 根本[BR]教義である。 クリンが宇宙の真の道を [BR]学ぶために 従わなければならない 核となる[BR]教え、 理想、 そして法則の集合体だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization1_Name</Label>
+    <String>叡智の道</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization1_Dec</Label>
+    <String>ザ・パスを歩む者の姿は、 他者を引きつけ、 自らの旅を 始めるよう影響を 与えうる。 外部の者と 接するクリンに、 我々自身と我々の 流儀をより良く 体現するよう促せば、 他者をザ・パスに 導きやすくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization2_Name</Label>
+    <String>歓喜の道</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization2_Dec</Label>
+    <String>ザ・パスに完全に身を 捧げた者は内なる平静の 境地に至り、 世俗の 悩みがさほど 重要ではないと 感じるようになる。 民の間でこの献身を 奨励すれば、 文明全体の支持率が 高まるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingTech_Name</Label>
+    <String>召命</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingTech_ShortDec</Label>
+    <String>クリニアック寺院を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingTech_Dec</Label>
+    <String>クリンがザ・パスを 歩み始めたら、 次の段階は自らの召命を 見いだすことだ。 クリンは召命への奉仕を 通じて、 クリニアック・ウェイを 広めるという我々の民の 大いなる目標に貢献する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization1_Name</Label>
+    <String>秩序の呼び声</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization1_Dec</Label>
+    <String>秩序の召命を聞いた者は、 遠い星々へ旅して他者に ザ・パスを示し、 偏狭な生き方を捨てて クリンに 加わるよう説き 伏せたいという特別な 衝動に駆られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization2_Name</Label>
+    <String>平和の呼び声</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization2_Dec</Label>
+    <String>平和の召命を聞いた者は、 あふれんばかりの喜びに 満たされ、 それをすべての 同胞クリンと 分かち合おうと 倦むことなく働く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization3_Name</Label>
+    <String>行動への呼びかけ</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization3_ShortDec</Label>
+    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization3_Dec</Label>
+    <String>行動への召命を聞いた 者は、 敬虔な同胞たちの働きを 大いに誇りとし、 その働きを支えてウェイを 広めるため、 資産と労働を捧げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderTech_Name</Label>
+    <String>修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderTech_ShortDec</Label>
+    <String>クリニアック修道会と サンクチュアリを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderTech_Dec</Label>
+    <String>クリニアック教団は、 クリンがザ・パスの [BR]最後の一歩を踏み出し、 ザ・ウェイを [BR]見つけるのを 助けるために設立された。 [BR]この教団は クリンをひとつに 結びつける[BR]接着剤のような存在であり、 最終的に[BR]全ての人々が クリニアック・ウェイを [BR]見つけることを 確かなものにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus1_Name</Label>
+    <String>影響力の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus1_Dec</Label>
+    <String>影響力の修道会の会員は、 宣教師、 代弁者、 顧問として境界の外へ 赴き、 専門的な訓練を生かして、 ザ・パスに従うことの 利点を蒙昧な者たちに 説く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus2_Name</Label>
+    <String>希望の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus2_Dec</Label>
+    <String>希望の修道会の会員は、 悟りが 内側から始まることを 理解しており、 母星の必要に 奉仕することに力を注ぐ。 ザ・パスを歩む者が 誰一人、 無用な苦しみを 味わわないようにするためだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus3_Name</Label>
+    <String>奉仕の修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus3_ShortDec</Label>
+    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus3_Dec</Label>
+    <String>奉仕の修道会の会員は、 クリニアックのインフラの 建設と維持に身を捧げ、 誰もがザ・パスを 見いだせるようにする 施設のために生涯を 尽くす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayTech_Name</Label>
+    <String>ザ・ウェイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayTech_ShortDec</Label>
+    <String>クリニアック・オラクルが [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayTech_Dec</Label>
+    <String>ザ・パスの果てに、 ザ・ウェイがある。 [BR]ザ・ウェイは、 それを見る者に宇宙の 真理を[BR]明らかにし、 悟りを開いた者たちに、 他の[BR]人々がザ・ウェイを 歩むよう永遠に 助け[BR]続けなければならないことを教え、 遂には [BR]宇宙のあらゆる 存在がひとつとなって [BR]生きるようになるのである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection1_Name</Label>
+    <String>統率の教え</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection1_ShortDec</Label>
+    <String>文明全体の影響力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection1_Dec</Label>
+    <String>ウェイに従う者は、 迷える者を教え導き、 影響を 与えられなければならない。 選ばれたわずかな者は、 クリンとすべての 知的生命の未来を 守るための力を 身につけるため、 指導のウェイを歩むことを 選ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection2_Name</Label>
+    <String>至福の教え</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection2_ShortDec</Label>
+    <String>文明全体の支持率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection2_Dec</Label>
+    <String>至福のウェイの 教えによれば、 クリンがすべての 知的生命をザ・パスへ 導くには、 まず我々自身の文明の中で 完全な調和を 実現しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathofShadows_Name</Label>
+    <String>ザ・パス・オブ・シャドウズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathofShadows_ShortDec</Label>
+    <String>影の寺院を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathofShadows_Dec</Label>
+    <String>ザ・パスを 見つけられない者、 更には[BR]その存在を 脅かす者さえもが常に 存在[BR]してきた。 こうした影響に 対抗するため、 [BR]クリニアックの信仰は ザ・パス・オブ・[BR]シャドウズを確立し、 信奉者たちは[BR]それぞれの 方法でクリンの繁栄を 守るのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnStellarEmigration_Dec</Label>
+    <String>すべてのクリンは、 訓練の有無にかかわらず、 ザ・パスの歩み方を他者に 教えることの大切さを 理解している。 我々の民が銀河を旅して 真理を広められるよう、 全力を尽くすべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCulturalAssimilation_Dec</Label>
+    <String>コロニーに新たにやって 来た者には、 たとえ通りすがりの 者であっても、 最も受け入れやすい形で、 できるだけ早くザ・パスを 紹介しなければならない。 同化センターは、 この重要な務めを 担うクリンを育成する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCulturalDomination_Dec</Label>
+    <String>ザ・パスは救済に 至る唯一の手段であり、 異を唱える者はすべて 異端者だ。 この最新の 文化施設によって、 ザ・パスの光は 文明化された宇宙の 隅々まで 明るく照らすだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCulturalAffinity_Dec</Label>
+    <String>銀河中の文明化された 精神がザ・パスを歩む旅を 始め、 ウェイは我々をさらに 近くへと招いている。 地平線の彼方に、 救済の光が昇りつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoCommerce_Dec</Label>
+    <String>我々の経済は、 たいていのクリンにとって 世俗的すぎ、 秘密結社を除く誰もが 長らく関心を 払ってこなかった。 とはいえ、 信仰だけでウェイを 広めることはできない。 経済施設を改良すれば、 国庫を満たす助けになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCommerceSpecialization1_Dec</Label>
+    <String>秘密結社は、 彼らがおそらく利害関係を 持つ、 ごく特定の事業に 関わる規制を 調整するよう求めている。 ただ、 国庫の資金が増えると 約束しているので、 公正な取引と言えそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCommerceSpecialization3_Dec</Label>
+    <String>貿易ルートを増やせば 国庫の成長が速まり、 秘密結社には彼らなりの 利益を追求する新たな道が 開ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnXenoEconomics_Dec</Label>
+    <String>新しい経済施設は、 民間部門が取引を 行うために必要な市場を 提供し、 間接的には、 秘密結社の主たちに 上前をはねる取引をさらに 提供する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowEnforcers_Name</Label>
+    <String>シャドウ・エンフォーサーズ</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowEnforcers_ShortDec</Label>
+    <String>執行寺院を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowEnforcers_Dec</Label>
+    <String>ザ・パスは、 許可なき搾取を認めない。 許可は ザ・パス・オブ・シャドウズを歩む者に与えられる。 彼らは信心深い商人や 銀行家から自由に十分の 一税を徴収し、 その事業に災いが 降りかからないよう取り 計らう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarBanking_Dec</Label>
+    <String>広大な文明全体に 及ぶ通信速度の限界が、 新たな種類の詐欺の扉を 開いてしまった。 新しい経済施設は、 こうした詐欺を 排除するか、 少なくとも我々の管理下に 置き、 経済収入を 増やす助けになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEconomicFocus1_Dec</Label>
+    <String>秘密結社は、 取引活動を 増やすよう勧めている。 そうすれば国庫が潤うと 同時に、 彼ら自身の「取引」活動の 隠れみのにもなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEconomicFocus2_Dec</Label>
+    <String>我々が許可を出せば、 秘密結社は近隣文明の 惑星に会員を送り込み、 取引交渉で我々の優位に 使える情報を 集めることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEconomicFocus3_Dec</Label>
+    <String>我々の惑星を訪れる者は、 娯楽ではなく精神の悟りを 求めて来るべきだ。 だが、 偏狭な者たちが目の前の ザ・パスを 見ようとしないのなら、 せめて彼らの 訪問からできる限りの 利益を得てもよいだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFinancialSectorsTech_Dec</Label>
+    <String>世俗の金融部門の複雑さは 我々には理解しがたい。 だが秘密結社は、 それが我々をウェイへ 導き、 新しい金融施設がその 到達を早めると 請け合っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGalacticStockMarket_Dec</Label>
+    <String>銀河中の企業に、 我々の株式市場で自らの 一部を 売買させるというのは、 理解しがたい考えだ。 流れ込む利益は 相当なものだが、 これは本当に我々を救済へ 導いているのだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarTrade_Dec</Label>
+    <String>貿易は、 近隣文明が我々の商品を 欲しがる気持ちを 利用して、 我々を 富ませる機会をもたらす。 秘密結社はこうした貿易で 栄えており、 積極的に 追求するよう我々に 勧めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGalacticTrade_Dec</Label>
+    <String>固定された貿易ハブは、 我々の貿易能力を 高めるだけでなく、 より多くの商品が 秘密結社とそのねばつく 手の届く範囲を 通るようにする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGalacticFacilitation_Dec</Label>
+    <String>貿易港がますます 大きくなるにつれ、 我々は今ようやくこうした 貿易の賢明さを悟った。 不信心者の手にあれば 無駄になっていたはずの 資金を、 ザ・パスを彼らの戸口へ 送り届けるために 使えるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTradeMasters_Dec</Label>
+    <String>我々の 貿易帝国はほぼ完成し、 今や銀河の隅々まで、 影の道の会員たちが利益の 源として手を 伸ばしている。 最新の貿易施設は、 我々の指をさらに遠くへ 伸ばすだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowTrade_Name</Label>
+    <String>影の貿易</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowTrade_ShortDec</Label>
+    <String>疑わしい商品の取引を 許可し、 [BR]貿易ルートの収入が 増加する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShadowTrade_Dec</Label>
+    <String>ザ・パス・オブ・シャドウズは、 不信心者は[BR]最も 望むものを与えられれば 自らを滅ぼすと [BR]教えている。 適切な「商品」を適切に [BR]揃えれば、 トレーダーたちは顧客の 暴食から[BR]利益を 得られるのである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKrynnTourismTech_Name</Label>
+    <String>天上の観光</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKrynnTourismTech_ShortDec</Label>
+    <String>観光収入を 得られるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKrynnTourismTech_Dec</Label>
+    <String>クリニアックの 信仰とそれがもたらす 救済の噂は、 銀河中に広まった。 多くの新たな種族が、 ザ・パスに 最初のためらいがちな 一歩を踏み出すために 我々の惑星を訪れている。 彼らを迎える準備に全力を 尽くすべきだ。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>KrynnIndustrialSpecialization_Dec</Label>
+    <String>経験を積み、 ザ・パスがもたらす英知に 満たされた入植者たちは、 基本的なコロニー施設を 改良する方法をいくつも 見つけ出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnConstructionOptimization_Dec</Label>
+    <String>影の道に従うクリンは、 製造部門で資金を 横流しして邪な目的に 使う冒涜者たちと、 長く戦ってきた。 彼らを止めるため、 我々は全力を 尽くさなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnManufacturingFocus_Dec</Label>
+    <String>クリンの内なる心が 秩序立っているほど、 その者は周囲の世界を 秩序立てる。 最も悟りを開いた 製造労働者を優先的に 昇進させれば、 製造部門の改善が 期待できるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIndustrialMastery_Dec</Label>
+    <String>我々の民は、 ウェイへと至るザ・パスを 極めたのとほぼ 同じように、 製造を極めた。 だが我々は 死すべき存在であり、 完璧からはほど遠い。 まだ見つけるべき改善点が 残っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnResearchOptimization_Dec</Label>
+    <String>我々の研究者は、 他のほぼすべての クリンよりもザ・パスに 献身しているが、 世の中の仕組みには 疎いままだ。 適切な監督があれば、 彼らの研究が我々の必要に 最もかなう形でザ・パスを 広めるようにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTechnologicalFocus_Dec</Label>
+    <String>研究者たちは、 研究活動の専門化を 始めれば、 ザ・パスをより速く広める 助けとなる道具が 生まれると 請け合っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPlanetarySpecialization_Dec</Label>
+    <String>我々の農家は 素朴な人々で、 ザ・パスについては 初歩的な理解しか 持っていない。 彼らが気にかけるのは 土と、 それを耕す道具だけだ。 ならば、 より良い道具を与えよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalOptimization_Dec</Label>
+    <String>農場のような 単純なものでさえ、 無駄と 無縁ではいられない。 秘密結社は、 これに 対処するよう求めている。 いや、 要求している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnFarmingFocus_Dec</Label>
+    <String>我々の農家は 素朴な人々で、 簡略化されたザ・パスに 従っており、 我々が彼らに目を 向けることを時に 疎ましく思っている。 だが、 食料生産は 社会にとってあまりに 重要で、 すべてを彼らの手に 委ねてはおけない。 農場は 改善されなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAgriculturalMastery_Dec</Label>
+    <String>クリンの農場は銀河でも 屈指のものであり、 農家の技術と信仰と 勤勉さは我々全員の 手本だ。 それでも、 彼らのやり 方にはまだいくつか改善の 余地がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnColonizationFocus_Dec</Label>
+    <String>過酷な惑星に 住む哀れな愚か者たちの 生活環境を改善できれば、 彼らはきっと我々に 感謝するだろう。 秘密結社は、 恩を売ることが大好きだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBiospherePerfection_Dec</Label>
+    <String>最も過酷な惑星への 強制入植を罰として 用いることは、 異端審問の際に 振るう理想的な鞭だった。 だが銀河は 混み合いすぎており、 これらの惑星を 非生産的なままにしておくわけにはいかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInterstellarSpecialization_Dec</Label>
+    <String>信心深い研究者たちが、 装備と航法技術を 改良する方法をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnIonOptimization_Dec</Label>
+    <String>新しい イオンドライブシステムの 設計には、 修正が 必要な非効率な 点がいくつもあったらしい。 これが 正直な過ちであって、 研究者たちが異端の思想に 毒されている 兆候ではないことを祈る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarpFieldFocus_Dec</Label>
+    <String>新しいハイパードライブ 技術には、 常に改良の 余地があるようだ。 そしてそれは、 研究者たちの腐敗を 意味するものではまったくない。 そうであってほしいと 我々は祈っていた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHyperwarpMastery_Dec</Label>
+    <String>クリンの推進機関は 銀河でも屈指の強力さを 誇る。 研究者たちの才気は、 我々が示せるほかの何にも 劣らず、 道の正しさを確かに 示すものだ。 それでも、 その祝福された 頭脳はもっと良くできると 言い張っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorOptimization_Dec</Label>
+    <String>研究者たちは センサーシステムに絶えず 懸命に取り組み、 次のブレイクスルーを 追い求めながら、 細かな改良点も 探している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEnergyFieldFocus_Dec</Label>
+    <String>艦船の乗組員の多くは、 常日頃から道を冒涜し、 仕事のために支給された 装備をいじくり 回している。 普段は見て 見ぬふりをしているが、 その手直しが 改良につながるなら、 それを活かさないのは 愚か者のすることだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSensorMastery_Dec</Label>
+    <String>クリンが センサー 技術をこれほどたやすく 極めるのは、 驚くにはあたらない。 知識こそ、 我々のすべての礎なのだ。 最も賢明で 敬虔な科学者たちが今、 その傑作に最後の仕上げを 施している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPrecursorRelicFocus_Dec</Label>
+    <String>見つかったプリカーサーの 遺物は、 クリンに奇妙な影響を 与える。 驚嘆や興奮、 さらには 強欲さえ呼び起こすのだ。 感情を操る我々の 技をもってすれば、 望むなら特定の恩恵を 引き出せるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportOptimization_Dec</Label>
+    <String>我々は 死者にさえ 救済をもたらすことを 目指しているが、 クリンが理由もなく命を 落とすことは許されない。 生命維持装置は 改良されなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnSupportFieldFocus_Dec</Label>
+    <String>フィールドベースの 生命維持装置は、 少々散らかりやすい。 乗組員が我々の管理を 信頼しなくなる前に、 何とかする必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLifeSupportMastery_Dec</Label>
+    <String>今やクリンの乗組員は、 コロニーの住民と 同じくらい十分な食事と 世話を受けている。 少なくとも一部の 冷遇された入植者と 比べれば、 それ以上かもしれない。 だが、 このシステムにはまだいくつか改良の余地がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalSpecialization_Dec</Label>
+    <String>軌道上での建設は統制を 保つのが難しい。 買収しなければならない 関係者が多すぎるうえ、 作業員たちは裕福すぎて 宗教的な義務では 抑えがきかない。 もっと厳しい管理手法が 必要かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnZeroGravityOptimization_Dec</Label>
+    <String>軌道上での建設は 依然として危険な仕事で、 原因不明の事故が多発して 生産性を奪っている。 たとえ信心深い 作業員たちのためだけであっても、 このセクターにおける 非友好的な派閥の影響力を 抑えるため、 できるかぎりのことをしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnOrbitalConstructionFocus_Dec</Label>
+    <String>最悪の腐敗の元凶を 造船所から取り 除いたことで、 無垢な研究者たちを 安心して現場に送り込み、 建設を 改善する驚くべき魔法を 存分に 振るわせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHullMastery_Dec</Label>
+    <String>労働者と設計者はすでに 優秀だが、 適切な動機付けがあれば、 もっと良い艦船を 造れるはずだ。 そして信仰と金という、 知的生命に知られる最高の 動機付けの道具が、 我々の 手元にはそろっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCarrierFocus_Dec</Label>
+    <String>戦闘機 パイロットはきわめて 敬虔で、 ほかに類を見ないほど道に 身を捧げている。 そのため彼らは腐敗とは 無縁であるだけでなく、 信頼できる知恵の 源でもある。 空母を改良するための 彼らの意見に耳を 傾けるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnLogisticalOptimization_Dec</Label>
+    <String>新たに設立した 兵站神学校は、 新世代の兵站要員を 育てているだけでなく、 既存の業務に 取り入れられる意外な 改良案も生み出している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWeaponsSpecialization_Dec</Label>
+    <String>兵器研究者たちは、 特定の兵器技術の分野に 力を注ぐよう勧めている。 そうすれば、 より破壊的な兵器を 開発しやすくなるという。 影の道の信奉者たちは血に 飢えた連中だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponOptimization_Dec</Label>
+    <String>兵器研究者たちは、 より平和的な者なら 踏みとどまる一線を 常日頃から越えていく。 破壊力への渇望が、 材料科学に対する我々の 理解の限界を押し 広げているのだ。 とはいえ、 その成果に 文句のつけようはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnHighEnergyFocus_Dec</Label>
+    <String>兵器研究者たちは、 ビームシステムに 関する自らの 研究にいくつかの誤りを 見つけた。 彼らの自らを鞭打つ苦行は 我々が 認めるいかなる道にも 含まれないが、 それが 改良につながるなら見て 見ぬふりをするつもりだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBeamWeaponMastery_Dec</Label>
+    <String>兵器研究者たちは、 我々の兵器が完璧な効率に 近づきつつあると 警告している。 だが道は、 たとえ影の道であっても、 休むことを許さない。 彼らは 常により良くすることを 目指さねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnMissileOptimization_Dec</Label>
+    <String>兵器研究者たちは、 新しいおもちゃで小惑星を 壊すのに忙しい。 奇妙な連中だが、 彼らに疑問を差し挟むのは 我々の役目ではない。 それに秘密結社は、 彼らが見つけた ミサイルシステムの改良に 満足しているようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnWarheadFocus_Dec</Label>
+    <String>兵器研究者たちは、 爆発物の試験施設に 閉じこもっている。 これほど敬虔な 集団にふさわしいとは 言いがたいほど、 笑い声が漏れ 聞こえてくるが、 最終的には成果によって 評価されることになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPayloadMastery_Dec</Label>
+    <String>兵器研究者たちの才気は 厄介なもので、 謎に包まれた影の道が 定める限界によってのみ 抑えられている。 だが、 その成果には 文句のつけようがない。 クリンの弾頭は今や 銀河中で恐れられている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticOptimization_Dec</Label>
+    <String>兵器研究者たちは、 キネティック兵器の エネルギー供給システムに 対して、 奇妙な科学的儀式を 執り行っている。 これによってこの システムにいくつもの 改良がもたらされるかもしれないと、 彼らは約束している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticAccelerationFocus_Dec</Label>
+    <String>ある民間企業が新型の 超伝導体を開発した。 影の道の 構成員たちはすでにこの 技術を「入手」し、 キネティック兵器の改良に 役立てるよう 兵器研究者たちに 提供した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnKineticMastery_Dec</Label>
+    <String>クリンの艦船は今や、 不信心者に 啓蒙をもたらす速さと 力強さで銀河中に 名をとどろかせている。 だが兵器研究者たちの 仕事はまだ 終わっておらず、 さらなる改良がこれからも 続くと言っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnInvasionOptimization_Dec</Label>
+    <String>我々が救済に至るには、 すべての知的生命体に道を 受け入れさせなければならない。 それは説得と議論によって 成し遂げられる。 あるいは、 知的生命体を 減らすことによっても。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnGravitationalFocus_Dec</Label>
+    <String>兵器研究者たちは、 重力場を操る道具を 開発した。 この恐ろしい兵器は、 ほかのあらゆる説得の 手段が 尽きたときにのみ 使うべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus_Name</Label>
+    <String>クリニアック・ジハード</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus_ShortDec</Label>
+    <String>惑星の聖戦能力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnJihadFocus_Dec</Label>
+    <String>道に従う者は恐れを 知らない。 信仰が彼らを自信と力で 満たし、 その力はさまざまな形で 不信心者に対して 振るうことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineMastery_Name</Label>
+    <String>神聖なる熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineMastery_ShortDec</Label>
+    <String>艦船の聖戦能力が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDevineMastery_Dec</Label>
+    <String>道を完全に極め、 その美しさのすべてを 理解した乗組員と士官は、 不信心者の 兵器がさほど 脅威ではなくなったことに 気づくだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDefensiveSpecialization_Dec</Label>
+    <String>狡猾な兵器研究者たちが 考え出す兵器から身を 守る方法を 考案させるため、 献身的な研究者たちで別の チームを立ち上げた。 この祝福された 頭脳たちは、 すでに彼らの成果を 上回る方法を 見つけつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldOptimization_Dec</Label>
+    <String>防衛研究者たちの 勤勉な働きのおかげで、 シールドは絶えず 良くなっている。 彼らの仕事は、 道に従う頭脳に 何ができるかを 示す輝かしい手本だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnBarrierSystemFocus_Dec</Label>
+    <String>防衛研究者たちは、 バリアフィールドの 実装におけるいくつかの 見落としを恥じている。 自らを清める儀式を 終えたら、 すぐにこのシステムを アップグレードすると 約束している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnShieldMastery_Dec</Label>
+    <String>クリンの艦船のシールドは 銀河中で名高く、 不信心者でさえその効果を 否定できない。 だが道に終わりはなく、 防衛研究者たちはその 卓越した性能をさらに 高める方法を探し 続けている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンスはまだ原始的で、 改良の余地が大いにある。 防衛研究者たちがその 性能についての理解を 深めるにつれ、 良い変化が 見られるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCounterMeasureFocus_Dec</Label>
+    <String>防衛研究者たちは 対抗措置システムに 休みなく取り組んでいる。 自分たちの努力がほかの クリンの命を救うと 分かっているので、 その労苦もいくらか 楽になっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDroneSystemMastery_Dec</Label>
+    <String>ドローンは知覚を 持たないにもかかわらず、 我々の最も 忠実な戦士であり、 クリンの乗組員の命を 守るために 休みなく働いている。 防衛研究者たちは ドローンを溺愛しており、 その性能を高めるために ドローンに 負けないほど精力的に 働いている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorOptimization_Dec</Label>
+    <String>敵対的な不信心者がこの 銀河にいるかぎり、 装甲が十分ということは 決してない。 防衛研究者たちは、 自らの成果を 改良するために全力を 尽くさなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorFocus_Dec</Label>
+    <String>装甲システムが 複雑になるにつれ、 その科学についていけるのは、 最も啓蒙され、 最も敬虔な 研究者だけになった。 だがこのふるい 分けによって、 良い発想が頂点に 浮かび 上がりやすくなっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnArmorMastery_Dec</Label>
+    <String>クリンの艦船は銀河のどの 艦船にも劣らず頑丈で 信頼でき、 民全体の信仰が込められた 装甲に守られている。 それでも 勤勉な防衛研究者たちは、 さらに良くしようと 励んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticSpecialization_Dec</Label>
+    <String>我々を 取り巻く不信心者たちの 歴史と文化を研究すれば、 彼らをよりよく理解し、 道に加わるよう巧みに 説得できるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalSpecialization_Dec</Label>
+    <String>クリンは歴史を通じて、 多種多様な政府を 経験してきた。 目指す目標が 同じであるかぎり、 どれも 受け入れられるものだった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalFocus_Dec</Label>
+    <String>民に新しい政治理論を 植えつけるのはたやすいことだ。 我々が敷く道の 新たな分岐について、 信徒たちをどう導くのが 最善か、 聖職者たちに新しい指示を 届けるだけでよい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnPoliticalMastery_Dec</Label>
+    <String>我々の説得の力はあまりに 大きく、 今では民の心を 道徳のどちらの極端へも 驚くほどたやすく 導くことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnDiplomaticOptimization_Dec</Label>
+    <String>あらゆる条約は 平和的な関係を促し、 近隣の者たちの精神生活に 影響を 与えるのにうってつけだ。 だが条約の中には、 ほかの、 より世俗的な効果を 持つものもあり、 それも 考慮しておくとよい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnAllianceFocus_Dec</Label>
+    <String>近隣の文明と同盟を 結ぶ際には、 彼らが我々に 何をもたらせるかを 考えるべきだ。 彼らをザ・パスへ 導くことが 長期的な目標だが、 その途中にも多くの 中間目標がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization_Name</Label>
+    <String>クリニアックのパス</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization_ShortDec</Label>
+    <String>文明全体を啓蒙する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnThePathSpecialization_Dec</Label>
+    <String>すべてのクリンは ザ・パスに 従わねばならないが、 個性や自己表現の 余地もいくらかはある。 ザ・パスをどう 歩むかによって、 文明全体の影響力や内部の 支持率が 左右されるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization_Name</Label>
+    <String>クリニアックの天職</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization_ShortDec</Label>
+    <String>文明全体を啓蒙する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheCallingOptimization_Dec</Label>
+    <String>すべての天職が 等しく 生まれるわけではない。 文明が 直面する課題によっては、 特定の天職を 選んだ者たちを 支援したほうがよい 場合もある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus_Name</Label>
+    <String>クリニアック修道会</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus_ShortDec</Label>
+    <String>文明全体を啓蒙する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheOrderFocus_Dec</Label>
+    <String>クリニアック 修道会はどれも文明の 機能に欠かせないが、 状況によっては、 ある修道会を他よりも 強化するのが 得策なこともある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection_Name</Label>
+    <String>クリニアック・ウェイ</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection_ShortDec</Label>
+    <String>文明全体を啓蒙する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTheWayPerfection_Dec</Label>
+    <String>ザ・ウェイを見いだした 者たちは、 銀河全体を説得して共に ザ・パスを歩ませることの 重要性を理解している。 我々は彼らの働きを 支えるため、 できることは 何でもしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnCommerceSpecialization_Dec</Label>
+    <String>秘密結社の代表者が、 経済運営を改善するための 「提案」を携えて 接触してきた。 この筋からの提案は、 たいてい 提案などではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnEconomicFocus_Dec</Label>
+    <String>秘密結社が、 我々に 推進してほしい経済施策の 一覧を渡してきた。 一覧のすべてを 実行する必要はないが、 何を実行しても 損はさせないと彼らは 約束している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTradeOptimization_Dec</Label>
+    <String>交易は世俗の営みであり、 啓蒙された クリンにはほとんど 縁のないものだ。 だが秘密結社は、 交易活動を我々の 利益になるよう調整する 案をたくさん持っている。 そしてもちろん、 彼ら自身の 利益にもなるように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>KrynnTradeFocus_Dec</Label>
+    <String>いつもの利ざや稼ぎでは 満足できなくなった 秘密結社は、 特定の経済部門を狙って 交易活動を 再編するよう我々に 勧めている。</String>
+  </StringTable>
+ 
+</StringTableList>

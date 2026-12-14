@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CultureTraitText.xml -->
+ 
+<!-- Culture Trait Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_Name</Label>
+    <String>ボリック・ザ・クイック</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_Dec</Label>
+    <String>ボリック・ザ・クイックは、 プリカーサーの失われた 驚異を求めて銀河を巡り、 ちょっとした財産を 築いた。 価値あるものが 掘り出されると真っ先に 現れるが、 その宝が 危険すぎるとわかると、 たいてい真っ先に 退散するのも彼である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary01_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_Name</Label>
+    <String>アドラストス・ヴァーニャ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_Dec</Label>
+    <String>アドラストス・ヴァーニャは、 未知の惑星を恐れずに 探検することで 知られている。 彼の小型で軽武装の船は 惑星の調査には 優れているが、 自分の身を 守るのはあまり 得意ではない。 決して 戦いから逃げないという アドラストスの癖を 考えると、 困ったことである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary02_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 航続距離が極めて長い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_Name</Label>
+    <String>ケイン・ルーイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_Dec</Label>
+    <String>ケイン・ルーインの 魅力的な笑顔に誘われて、 多くの者が未知への 無謀な冒険に彼と共に 乗り出してきた。 彼の船は武装しているが、 本当の強みは、 航続距離の短い艦船の 艦隊を 支援できることにある。 名前もぴったりで、 彼の「護衛」の何隻かは、 航海のたびに決まって 交換が必要になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary03_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 艦隊と航続距離を共有</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_Name</Label>
+    <String>ミラズ・イセン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_Dec</Label>
+    <String>掘り出し物を決して 見逃さない ミラズ・イセンは、 調査遠征で発見した アノマリーを売るとき、 いつも最大の利益を 引き出す。 彼の軽武装の船は足が 速く、 調査のための装備も 充実している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary04_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Stat_Credits_Icon] アノマリーを 1つ調査するごとに25 クレジットを獲得。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_Name</Label>
+    <String>ランソ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_Dec</Label>
+    <String>ランソは、 あなたの知らない何かを 知っている。 どういうわけか、 銀河の海賊は 誰ひとりとして、 彼女にも彼女の 船セーブルにも 近づこうとしない。 彼女がかつての 仲間なのか、 古くからの敵なのか、 それとも海賊を 葬る強力な兵器を 持っているのか、 誰にもわからない。 結局のところ、 そのおかげで彼女は非常に 優秀な 偵察者となっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary05_ShortDec</Label>
+    <String>[ICON=ImmuneToNebula] 星雲の影響を受けない
+[ICON=Stat_Special_Icon] 海賊に無視される</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_Name</Label>
+    <String>アラティック・ケン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_Dec</Label>
+    <String>H12-スーパーは、 銀河じゅうの酒場や 麻薬窟で最も有名な船の 一つだ。 所有者であり パイロットでもある アラティック・ケンは 銀河最速の船だと 主張しているが、 誰もがそれに 同意しているわけではない。 もっとも、 彼が銀河で最も口が 達者な者の 一人だという点には、 誰もが同意している。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary06_ShortDec</Label>
+    <String>[ICON=Shiprange_Icon] 非常に速い
+[ICON=Shiprange_Icon] 航続距離が極めて長い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_Name</Label>
+    <String>シザー・セイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_Dec</Label>
+    <String>シザー・セインは 思索家である。 スカウトにはセンサーが 必要だ、 と彼は考える。 それも大量に。 だがスカウトはいつも 小型の船を使う。 シザー・セインの名案は、 貨物船体にセンサー機器を 詰め込むことだった。 シザー・セインはこの アイデアを 誇りにしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary07_ShortDec</Label>
+    <String>[ICON=SensorRange_Icon] センサー範囲が極めて広い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_Name</Label>
+    <String>ブランドン・シュテ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_Dec</Label>
+    <String>ブランドン・シュテは 24人きょうだいの家に 生まれたが、 その全員が戦死している。 一族に取りついた 呪いから逃れようと 必死だったブランドンは、 代わりに採掘の道に進み、 自分の船ゾーバートに 強力な採掘モジュールを 装備した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary08_ShortDec</Label>
+    <String>[ICON=Mining_Icon] 駐留している 採掘宇宙基地の資源の 収量+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_Name</Label>
+    <String>ピッツォタ・オブ・カーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_Dec</Label>
+    <String>カーンの人々は、 その魅力と社交術で 知られており、 ピッツォータはその技芸の 最も有名な使い手の 一人だ。 彼の船フェンサーは 銀河じゅうで歓迎され、 寄港する先々で政治や 文化の リーダーから温かく 迎えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary09_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している宇宙基地の 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_Name</Label>
+    <String>レトゥイオ3世</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_Dec</Label>
+    <String>レトゥイオ3世は、 恐るべき海賊だった 祖母レトゥイオの遺産に 恥じぬよう生涯もがき 続け、 有能な行政官となることで 自分だけの新たな道を 切り開こうとしてきた。 だが、 血筋から完全に 逃れることはできず、 企業勤めを拒んで フリーランスの道を 選んだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary10_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲 +3。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_Name</Label>
+    <String>アンゲキオ・ジー博士</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_Dec</Label>
+    <String>5,000歳を 超えるとうわさされる アンゲキオ・ジー博士は、 生物の長寿の専門家か、 さもなくばうわさを 広める 専門家のどちらかだ。 現在はコロニー化の支援に 力を貸しており、 彼のコロニー船ポルンは、 新たな惑星のコロニー化で 目覚ましい実績を誇る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary11_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] より多くの入植者を運べる
+[ICON=Stat_Manufacturing_Icon] この船で建設した コロニーの 原料生産量+20%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_Name</Label>
+    <String>ビン・ビーボ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_Dec</Label>
+    <String>難破から生還し、 サバイバル技術の 専門家となった ビン・ビーボは、 銀河で最も 過酷な惑星のいくつかを 訪れ、 生きて帰ってきた。 現在は、 厳しい惑星で新たな生活を 築こうとする入植者たちに 自らの技能を売っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary12_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] 極限の水生、 氷結、 砂漠の惑星を コロニー化できる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_Name</Label>
+    <String>アバター278</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_Dec</Label>
+    <String>知覚を 持つ収穫 ユニットRG-278の アバター。 RG-278は、 神学的な動機による 人工知能の粛清の際、 自らが造られた 惑星から逃げ出さざるを 得なかった。 何世紀も 星々をさまよった末、 RG-278は今、 かつて愛した 唯一のことをして、 ひっそりと生計を 立てようとしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary15_ShortDec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_Name</Label>
+    <String>T'y't'n'lp</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_Dec</Label>
+    <String>T'y't'n'lpは、 外縁部出身の、 母音を持たない謎の 種族だ。 強力な製造技術を備えた 船を与えられ、 彼女は同胞のために 新たな母音の供給源を 探す任務に送り出された。 今では故郷から遠く離れた 地で立ち往生し、 なんとか生計を 立てるために船の能力を 売っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary16_ShortDec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+15%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_Name</Label>
+    <String>クレーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_Dec</Label>
+    <String>戦争犯罪の 容疑がうわさされる中、 母星から逃亡した、 クレーンとだけ呼ばれる 謎の人物は、 自らが捨ててきた 過去について一切の 手がかりを 明かそうとしない。 最高値をつけた者に自らの 力と膨大な知性を 提供しており、 この道義的に怪しい道を 歩むのは 初めてではなさそうだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary17_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_Name</Label>
+    <String>アンジャネット・シル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_Dec</Label>
+    <String>アンジャネットのことは 誰もが知っているが、 悪名高いほどのよそよそしさのせいで、 彼女をよく知っていると 言える 者はほとんどいない。 文明化された銀河で 知られるあらゆる楽しみの 女主人である アンジャネット・シルと、 彼女の 悪名高いパーティー船 バッカナルは、 錨を下ろす港ごとに 士気(と、 ひどい頭痛に 見舞われる頻度)を 高めていく。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary18_ShortDec</Label>
+    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 士気ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_Name</Label>
+    <String>フレンドリーマイク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_Dec</Label>
+    <String>フレンドリーマイクが、 あなたにいい話を 持ってきた! 実のところ、 彼は誰にでもいい話を 持ちかけるのだが、 興味深いことに、 その取引に対する客の 満足はなぜか 長続きしないようだ。 要するにだね、 相棒、 彼は敵に 回すより 味方につけておいたほうがいいということだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary19_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_Name</Label>
+    <String>シルヴァンヌート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_Dec</Label>
+    <String>銀河の半分では、 シルヴァンヌートの 名前はほとんど悪態と 同じ意味で使われる。 彼のごく小さな船には、 攻撃をまず 当てられないのだ。 だが彼は 単なる厄介者ではない。 ラプターの充実した 兵器群によって、 シルヴァンヌートはどんな 機動部隊にとっても 貴重な戦力となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary20_ShortDec</Label>
+    <String>[ICON=Stat_Military_Power_Icon] +75% 回避率
+[ICON=KineticRangeIcon] 強力なマスドライバー攻撃</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_Name</Label>
+    <String>クアレン・ドッグ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_Dec</Label>
+    <String>資源の分布が極端に偏った 惑星の 出身である クアレン・ドッグの 一族は、 門の外にいる蛮族から富を 守ってきた長い経験を 持つ。 その専門知識を宇宙に 持ち込んだことは クアレンにとって大いに 役立ち、 防御の改良に 対する 偏執的なこだわりは、 驚くほど回復力の 高い小型軍艦を 生み出した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary21_ShortDec</Label>
+    <String>[ICON=Hitpoints_Icon] 中型艦並みのHPを持つ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_Name</Label>
+    <String>ヴィトゥリアン王子</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_Dec</Label>
+    <String>自らの名を冠する王位の 継承順位が68番目の ヴィトゥリアン王子は、 故郷では決して身を 立てられないと悟った。 持てるだけの財産を携えて 宇宙に出た彼は、 最新のビーム技術を備えた 軍艦を手に入れた。 栄光をつかむため、 必要とあれば力ずくで 奪い取るために。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary22_ShortDec</Label>
+    <String>[ICON=BeamRangeIcon] +50% ビームの射程
+[ICON=ShieldStrengthIcon] ビームのダメージを 75%無効化。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_Name</Label>
+    <String>ジーク・ザ・ミーク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_Dec</Label>
+    <String>怒りに満ち、 それを 隠そうともしない ジーク・ザ・ミーク(おとなしいジーク)は、 皮肉を 込めてこのあだ名をつけた 銀河に対し、 生涯ずっと 怒りをぶつけてきた。 彼の船ブラッジョンは 持ち主と 同じくらい好戦的で、 一風変わった 防御システムを 備えているため、 最も血なまぐさい戦いに 向いている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary23_ShortDec</Label>
+    <String>[ICON=Stat_Special_Icon] 受けたダメージを 30%無効化
+[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_Name</Label>
+    <String>タッド・ストームブリンガー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_Dec</Label>
+    <String>ピドルワース家の財産の 相続人、 タッド・ピドルワースとして生まれたタッドは、 安楽な生活から逃げ出し、 傭兵としてより生々しい 人生を求めた。 新しい名前を 名乗るようになってから ーー大半の者は 少々無理をしていると 思っているが ーータッド・ストームブリンガーは、 ミサイル兵器の扱いに 才能を持つ、 意外なほど有能な傭兵へと 生まれ変わった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary24_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なプロトタイプの ミサイル。
+[ICON=Stat_Handy_Icon] 戦闘終了時に即時修理</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_Name</Label>
+    <String>レイン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_Dec</Label>
+    <String>レインは、 ある武僧の修道会で最も 高位の者だ。 彼らの 厳しい肉体鍛錬によって、 その体は宇宙旅行の 過酷さに 驚くほど 適応できるようになっており、 生命維持装置の効率と 航続距離が高まっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary25_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器
+[ICON=Shiprange_Icon] 長い航続距離
+[ICON=Moves_Icon] プロトタイプの ハイパードライブ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_Name</Label>
+    <String>カウルのサー・マンクス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_Dec</Label>
+    <String>艦隊戦のあらゆる面に 精通したカウルの サー・マンクスは、 想像しうるあらゆる形で 宇宙船が爆発するのを 見てきた。 引退が近づいた今は 支援役を好んでいる。 彼の船エレンブリアルは、 艦隊全体のビーム性能を 高めるモジュールを 備えており、 この役割にぴったりだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier1Mercenary26_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 自身と艦隊の全艦船に +50% ビーム攻撃。
+[ICON=Stat_Planetary_Defense_Icon] 高い防御とHP。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_Name</Label>
+    <String>リーフ・ファーシーア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_Dec</Label>
+    <String>リーフ・ファーシーアの 名を聞いたことがある 者はほとんどいない。 調査の腕があまりにも 優れているため、 仕事を 引き受けられる 状態にあることがめったにないのだ。 期間限定で文明圏に 戻ってきており、 すでに 新たな任務をうずうずと 待ち望んでいる。 この機会を逃す手はない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary01_ShortDec</Label>
+    <String>[ICON=CanSurveyIcon] 調査船
+[ICON=Shiprange_Icon] 長い航続距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_Name</Label>
+    <String>アンタルゼアのイシュア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_Dec</Label>
+    <String>穏やかな 口調でありながら、 その声は遠くまで届く。 アンタルゼアのイシュアの 声を聞こうと、 すでに多くの信奉者が 集まっている。 公正な支配者であれ 暴君であれ、 彼とその建設船を自らの 領域に招いて定住させ、 彼の信奉者を自らの 民とするのが賢明だろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary04_ShortDec</Label>
+    <String>[ICON=StarbaseSupport] 建造時に即座に 影響力ポイント+100。
+[ICON=InfluenceGrowth_Icon] 以後、 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_Name</Label>
+    <String>フィトリオス・ポンパドス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_Dec</Label>
+    <String>名高き フィトリオス・ポンパドスは、 銀河史上でも指折りの 大取引と、 悪名高い 詐欺をいくつもやってのけてきた。 生まれついての 生存者であり、 企みや策略が 破綻したときでさえ、 彼と愛船 トライリムはいつも無傷で 切り抜けてくるようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary05_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 通常の2倍の収益を 生む貿易ルートを 開設する。
+[ICON=Stat_Special_Icon] 破壊されると母星で 再スポーンする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_Name</Label>
+    <String>ジョンディ・イアンズ博士</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_Dec</Label>
+    <String>プリカーサー考古学の 教授である ジョンディ・イアンズ 博士は、 現地調査を優先して 授業をおろそかにしすぎたため、 終身在職権を 失う瀬戸際にある。 彼の船コロナドは、 プリカーサーの遺物と アセンション・ゲートの 分析に比類なく適した 装備を備えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary06_ShortDec</Label>
+    <String>[ICON=AscensionPointsStatIcon] 宇宙基地に駐留させると、 プリカーサー研究の ボーナスが2倍になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_Name</Label>
+    <String>審問官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_Dec</Label>
+    <String>審問官が一言も 発しないうちに、 あらゆる種族の 異星人がその前で 取り乱し、 最も大切に守ってきた 秘密を自ら差し出す。 審問官がどうやってそれをやってのけるのか、 あえて尋ねる者はいない。 彼のそばにいたがる 者もほとんどいない。 だが、 群衆をおとなしくさせることにかけては、 確かに右に 出る者はいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary07_ShortDec</Label>
+    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 支持率+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_Name</Label>
+    <String>カリ・ダトゥン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_Dec</Label>
+    <String>同族の大半と同じく、 ひどく人口過密な 惑星出身の カリ・ダトゥンは、 効率化の専門家に 成長した。 銀河にははるかに無駄の 多い人々があふれていると 知った彼女は、 いまでは費用を払える者に 専門知識を売っており、 駐留した惑星の経済出力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary08_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_Name</Label>
+    <String>メルキウル・サヴァンテ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_Dec</Label>
+    <String>肉食植物が支配し、 知性ある者がその 餌にされる惑星から 逃れてきた メルキウル・サヴァンテは、 過去についてほとんど 語らない。 脱出の際に愛する者を 失ったとささやく 者もいる。 肉食植物の餌にしないと 約束してくれる者に自分の 腕を売ることで、 彼はいくらかの安らぎを 得ている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary09_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_Name</Label>
+    <String>グースク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_Dec</Label>
+    <String>グフフフフフフスクはとにかくクールだ。 誰もがそれを知っていて、 誰もが 彼のそばにいたがる。 グフフフフフフスクのそばにいる者は誰でも、 彼の存在によって クールになる。 ただし、 彼が去ると 決める日をずっと恐れ 続けることになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary10_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 毎ターンの 影響力+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_Name</Label>
+    <String>マスター・オブ・タン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_Dec</Label>
+    <String>マスター・オブ・タンが 提供するのは シンプルなサービスだ。 彼はあなたに話し方を 教える。 あなたの 知っている言葉ではない。 もっと良い言葉。 人々の耳に届く言葉だ。 彼は報酬と 引き換えにそれを行う。 その報酬は 百倍になってあなたに 返ってくる。 これをしないのは 愚か者だ。 さて、 あなたは愚か者か?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary11_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 艦船が 駐留している[BR]コロニーの 基本影響力+150</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_Name</Label>
+    <String>LL-88</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_Dec</Label>
+    <String>LL-88は 無慈悲な暗殺ロボットで、 戦闘で用いる残忍な手口で 知られている。 自らを作った発明者を 殺し、 雇い主のかなりの割合も 手にかけたとうわさされており、 LL-88を雇うのは 本当に追い詰められた 者だけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary12_ShortDec</Label>
+    <String>[ICON=Malevolent_Icon] この艦、 またはこの艦が 属する艦隊が戦闘に 勝利するたびに、 +5 悪意イデオロギーポイント。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_Name</Label>
+    <String>キプリアトのラッシュ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_Dec</Label>
+    <String>暴君クイーン・キプリアトの右腕だったザ・ラッシュは、 主の命で秘密任務に 送り出されたが、 戻ってみると女王は 殺され、 故郷は破壊されていた。 ザ・ラッシュは星々へと 逃れ、 いつか復讐を果たすために 必要な兵器を船に 積むべく、 傭兵稼業に身を投じた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary13_ShortDec</Label>
+    <String>[ICON=BeamRangeIcon] +50% ビームの射程
+[ICON=BeamAccuracyIcon] +50% ビームの命中率
+[ICON=Stat_Military_Power_Icon] +50% 回避率</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_Name</Label>
+    <String>バジリスク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_Dec</Label>
+    <String>銀河で最も危険な殺し屋の 一人とされる、 バジリスクとだけ呼ばれる 存在は、 あらゆる知的種族の血で 手を染めてきたと 豪語している。 それを 信じる 者はほとんどいないが、 面と向かって疑問を 口にした者もいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary14_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon] プロトタイプの マスドライバー
+[ICON=Moves_Icon] 高速
+[ICON=Shiprange_Icon] 航続距離が極めて長い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_Name</Label>
+    <String>スピン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_Dec</Label>
+    <String>身体に障害を持って 生まれたスピンは、 彼の種族が社会に 受け入れられるのに 最低限必要な手足の多くを 欠いていた。 世捨て人となった彼は、 二つの情熱に打ち込んだ。 ドローンの操作と、 世をすねることだ。 この二つの技能は、 いま彼が身を置く傭兵の 世界で驚くほど役に 立っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary15_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 迎撃ドローンを5機搭載</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_Name</Label>
+    <String>ワロ提督</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_Dec</Label>
+    <String>ウッテのワロ提督の 旗艦パースーツは、 レペキュラエIIIの 戦いを生き延びた ウッテ艦隊の唯一の 艦だった。 同胞の恥となったワロと 乗組員はウッテの 宙域から逃れ、 傭兵稼業でかろうじて 生計を立てている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary16_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なプロトタイプの ミサイル兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_Name</Label>
+    <String>ナイト・フィスト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_Dec</Label>
+    <String>銀河で最も名高い海賊の 一人である ナイト・フィストは、 最近、 無法者の生活を捨て、 ほぼまっとうといえる 傭兵の世界に 入ることにした。 この名うてのならず 者がなぜ自由を 捨てたのかは不明だが、 恋をしたのだとささやく 者もいる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary17_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_Name</Label>
+    <String>ワターソン・ビット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_Dec</Label>
+    <String>自らの名を冠した船を 発明したのか、 単に盗んだのか、 ワターソン・ビットは 語ろうとしない。 説明するまでもないのは、 その船が傭兵市場で人気を 博していることだ。 艦隊全体に ハイパーワープ・バブルを 広げられるためである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary18_ShortDec</Label>
+    <String>[ICON=Moves_Icon] 艦隊の全艦船の 移動力+50%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_Name</Label>
+    <String>クルーガー・フォン・トラント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_Dec</Label>
+    <String>裕福な家に生まれ、 怠惰になりがちな クルーガー・フォン・トラントは、 最近、 傭兵として少し 遊んでみることにした。 両親にねだって 強力なシールドを持つ船を 手に入れた彼は、 新しい仲間の間での人気を 高めるため、 試作のシールド投射装置も 取り付けさせた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary19_ShortDec</Label>
+    <String>[ICON=ShieldStrengthIcon] 艦隊の全艦船の シールド 防御+10(無償)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_Name</Label>
+    <String>ホロパイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_Dec</Label>
+    <String>独特な話し方と、 後頭部から垂れ 下がる配線のせいで、 ホロパイは一部が コンピューターなのではないかと多くの人が思っている。 確かなのは、 彼の船の ターゲティングコンピュータの有効性と、 ホロパイが同行する艦隊の 戦闘効率がそれによって 高まることだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary20_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] 艦隊の全兵器の 射程+30%
+[ICON=AllWeaponsIcon] 艦隊の全兵器の 発射速度+30%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_Name</Label>
+    <String>ストラフォード・リート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_Dec</Label>
+    <String>3人の コンピューター専門家の 魂を埋め込んだ 生体機械である ストラフォード・リートは、 怪物である。 彼/彼女/彼らの 船ゲシュタルトは、 回避モジュールと 照準モジュールの性能が 高いことで知られ、 艦隊全体の戦闘能力を 高めることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary21_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon]  艦隊の全艦船の 回避率+30%
+[ICON=BeamAugmentIcon]  艦隊の全兵器の 命中率+30%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_Name</Label>
+    <String>イリアのバン・ソールト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_Dec</Label>
+    <String>十数年前、 イリアのコロニーは、 マスドライバーを装備した 傭兵艦隊によって 宇宙から殲滅された。 復讐を誓った バン・ソートは、 船に試作の 慣性減衰フィールドを 取り付け、 悪党どもを 追い詰めるため傭兵の 世界に潜入した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary22_ShortDec</Label>
+    <String>[ICON=KineticAttackIcon] 艦隊内の全艦船が [BR]マスドライバーによる[BR]被ダメージ75%無視</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_Name</Label>
+    <String>イーイーズ・ツィイー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_Dec</Label>
+    <String>リーダーが 兵器にどれだけ金を 使っているかを民間人が 知れば、 そのリーダーは長くは リーダーでいられないだろう。 兵器請負業者の イーイーズ・ツィイーは、 この問題の解決策を 持っている。 帳簿を 極めていいかげんにつけるのだ。 おかげで、 彼を雇う政治家の間で 大人気となっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary23_ShortDec</Label>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] 駐留している惑星の 軍事生産+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_Name</Label>
+    <String>エヴェロン・マーシャ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_Dec</Label>
+    <String>話している相手が本物の エヴェロン・マーシャかどうかを見分けるのは難しい。 変装の達人であり、 おとりや影武者、 ドローンを身代わりに 使うことで 知られるマーシャの 慎重さは、 むしろ向こう見ずな 攻撃性で知られる傭兵の 世界では珍しい存在だ。 とはいえ人気は高い。 彼女の船スコウは、 戦闘の残骸を サルベージできるからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier2Mercenary24_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避[BR]戦闘で 生存すると クレジット+250</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_Name</Label>
+    <String>ラクト・リーチャー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_Dec</Label>
+    <String>ラクト・リーチャーは、 傭兵というよりは フリーランスの行政官だ。 ささいな身ぶり一つで人の 忠誠心を 勝ち取ることができ、 周りの誰もが急に、 もっとずっと懸命に 働きたいと 思うようになる。 宇宙基地に駐留させれば、 その効果ははっきりと 表れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary01_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+100%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_Name</Label>
+    <String>最後のボヤール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_Dec</Label>
+    <String>遠い昔の戦争で種族全体を 滅ぼされた最後の ボヤールは、 驚くべき能力を 持っている。 死の惑星に命を 吹き込む能力だ。 だが、 そこに 住むボヤールはもう他に 一人も残っていないため、 この能力は恵みであると 同時に呪いでもある。 彼は最も高い値をつけた 者に力を貸し、 その資金で同族の慰霊碑を 建てると誓った。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary02_ShortDec</Label>
+    <String>[ICON=CanColonizeIcon] 死の惑星1つを [BR]クラス16の 居住可能な惑星に変える</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_Name</Label>
+    <String>ルイア・ポダック・ヌー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_Dec</Label>
+    <String>物静かな ルイア・ポダック・ヌーは、 興味深い話を語る。 彼女は、 はるか遠くの存在の心をも 動かせる、 強力なプリカーサーの 建設船を発見したという。 そして、 それを使わせてもよいと 言う。 もちろん費用は 天文学的で、 まだ誰も彼女の申し出を 受けていない。 だが、 見返りの可能性は 計り知れない......</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary03_ShortDec</Label>
+    <String>[ICON=AreaofEffectIcon] 効果範囲内の首都以外の 惑星を即座に寝返らせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_Name</Label>
+    <String>ダック・タット・サム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_Dec</Label>
+    <String>ダック・タット・サムは、 知性を 持つ工場船エイペックスの 代理人を名乗っているが、 両者の本当の関係を正確に 知る者はいない。 エイペックスはどうやら 金を稼ぎたがっており、 そのために 働くつもりがあるらしい。 この船の能力は他の追随を 許さないが、 いまのところ、 この二人組を信頼して申し 出を受ける 顧客はほとんどいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary04_ShortDec</Label>
+    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_Name</Label>
+    <String>マンセル・スレイダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_Dec</Label>
+    <String>マンセル・スレイダーは、 少しだけ未来へ 移動できるプリカーサーの アーティファクトを 見つけたと主張している。 それが本当かどうかは 議論の余地があるが、 彼が愛船シドラットの 奥からたびたび奇妙な 装置を持って現れるのは 確かだ。 彼がいれば、 惑星の研究活動の効果が 劇的に 高まるかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary05_ShortDec</Label>
+    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_Name</Label>
+    <String>ベルム選帝侯</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_Dec</Label>
+    <String>ベルム選帝侯は物事の 進め方を心得ている。 才ある政治家を 輩出してきた長い家系の 最新の当主であり、 彼女が穏やかに 数言かけるだけで、 ほぼどんな当事者同士でも 互いに利益のある合意に 至る。 あるいは少なくとも、 彼女の利益になる合意に。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary06_ShortDec</Label>
+    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+25%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_Name</Label>
+    <String>LKシース</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_Dec</Label>
+    <String>古代のプリカーサーの ナノテクノロジーを用いた 強力な生産モジュールを 備えた船ストレイザーと、 その船長LKシースは、 とにかく早くもっと 多くを、 と事情を問わず 求める銀河の各地で 引っ張りだこだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary07_ShortDec</Label>
+    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+10%。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_Name</Label>
+    <String>アーチ・セイングレイブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_Dec</Label>
+    <String>アーチ・セイングレイブには、 静かな会話以外の武器は 必要ない。 銀河中に貸しがあり、 彼の船がある星系に 到着するだけで、 眼下の社会には 大きな波紋が広がる。 政治家や実業家、 その他の出世を 狙う者たちが、 我先にと立場を争うのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary08_ShortDec</Label>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 基本影響力+250ポイント、 +100% 毎ターンの影響力。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_Name</Label>
+    <String>群長ジャット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_Dec</Label>
+    <String>ジャットは、 共生ネットワーク・リンクを自らの体に組み込んだ傭兵部族の名目上のリーダーだ。 この処置によって彼らは 非常に 優秀な戦闘機 パイロットになっただけでなく、 互いにかなりうまくやっていけるようにもなった。 そのため群れ 長ジャットは、 空母リンクド・エリーにより多くの仲間を詰め込むことができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary09_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 突撃ドローン4機
+[ICON=FightersCap_Icon] 護衛ドローン4機
+[ICON=FightersCap_Icon] 突撃戦闘機5機</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_Name</Label>
+    <String>リゼット・デ・ウルト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_Dec</Label>
+    <String>戦乱の 絶えないケンタウルス腕の 軍閥の 長である リゼット・デ・ウルトは、 生涯で何十億もの魂が 消えるのを見てきた。 そしてその半数をはるかに 超える死をもたらしたのは 彼女自身だ。 彼女の 戦艦エクスクルーシエイターはバランスが良く、 強力な攻撃システムと 防衛システムを 備えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary10_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon] 強力なプロトタイプの マスドライバー
+[ICON=Stat_Planetary_Defense_Icon] あらゆる種類の高い防御</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_Name</Label>
+    <String>ウラル・ストラテゴ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_Dec</Label>
+    <String>子どものころに海賊に 捕らえられた ウラル・ストラテゴは、 生涯をアンダーワールドで 過ごし、 その中で成り上がって 銀河で最も 恐れられる傭兵の 一人となった。 傭兵の暮らしがいかに 切り詰めたものかを 熟知しており、 彼の船フィッシャーは 驚くほど効率的で、 必要最低限の 兵站支援しか 必要としない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary11_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なビーム兵器
+[ICON=ShipLogistics_Icon] 兵站ポイントを 2しか消費しない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_Name</Label>
+    <String>ラズ・プリートソン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_Dec</Label>
+    <String>ラズ・プリートソンは、 アコードとして 知られる社会主義的な 共同体の代表者だ。 傭兵としては 驚くほど有能で、 活動で得た利益をすべて、 争うことなく平等に 分け合っている。 彼らの艦シックルは、 その迅速な攻撃能力で 名高い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary12_ShortDec</Label>
+    <String>[ICON=MissileAugmentIcon] 強力なミサイル兵器
+[ICON=Shiprange_Icon] 長距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_Name</Label>
+    <String>ポエラッカ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_Dec</Label>
+    <String>コレクティブは、 ポエラッカという存在の クローンだけで乗組員が 構成された艦だ。 どれが本物の ポエラッカなのか、 それどころか本人がまだ 生きているのかさえ、 誰も知らない。 彼らはそれを 尋ねるのはいささか 失礼だと考えている。 もっとも、 出自をめぐる疑問は彼らの 有能さを 損なってはいないようで、 その艦はあらゆる形態の 戦闘で危険なことで 悪名高い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary13_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] あらゆる種類の強力な兵器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_Name</Label>
+    <String>XRT80-DEF</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_Dec</Label>
+    <String>XRT80-DEFは、 巨大な空母ヘルムダーに 搭載された 強力なコンピューターの アバターだ。 乗組員はすべて生身の 者たちだが、 なぜためらいもなくAIの 命令に従うのか、 誰一人として 説明しようとしない。 ヘルムダーは銀河の 変わり種だが、 きわめて 危険な存在でもある。 戦闘機の大艦隊を 展開でき、 その攻撃を 援護する回避モジュールも 備えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary14_ShortDec</Label>
+    <String>[ICON=FightersCap_Icon] 護衛ドローン6機
+[ICON=FightersCap_Icon] 突撃戦闘機10機
+[ICON=JammingIcon] 艦隊の全艦船に +50% 回避</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_Name</Label>
+    <String>エノプリウムタ・シュー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_Dec</Label>
+    <String>艦シャウトの 無慈悲な指揮官 エノプリウムタ・シューは、 乗組員全員の忠誠を 確実なものにするため、 一人残らずその近親者を 人質に取っている。 この動機付けの手法が 長期的に 有効かどうかはさておき、 シャウトは攻撃と防御の 力を兼ね備えた、 恐ろしく有能な ドレッドノートだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary15_ShortDec</Label>
+    <String>[ICON=KineticAugmentIcon] 強力なマスドライバー
+[ICON=KineticRangeIcon] +100% マスドライバーの射程</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_Name</Label>
+    <String>長老クリアト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_Dec</Label>
+    <String>宗教的な修行者の修道会の 長老であるクリアットは、 女性だけで構成された エルミタージュの乗組員を 指揮している。 彼女たちは汚れた部外者と 信仰の詳細を語ることを 拒んでいるが、 その信仰のもっとも 目立つ特徴は、 金と引き換えに殺しを 請け負うことをいとわない 点にあるようだ。 付け加えておくと、 彼女たちはその仕事に 非常に、 非常に長けている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary16_ShortDec</Label>
+    <String>[ICON=BeamAugmentIcon] 強力なビーム兵器
+[ICON=BeamAugmentIcon] ビームのダメージを 75%無効化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_Name</Label>
+    <String>レスマン神父</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_Dec</Label>
+    <String>レスマン神父は アンダーワールドの 有名人で、 争いの絶えないこの銀河で 家族を失った子供たちの 面倒を見ている。 ただし、 まったくの 利他心からというわけではないことは言っておかねばならない。 彼は子供たちを使って、 自らの艦ウィローの 艦隊シールド発生装置の 世話をさせているのだ。 戦争を 終わらせることはできなくとも、 傭兵として働くことで、 親を失って育つ子供がこれ 以上増えないようにすることはできる、 と彼らは考えている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary17_ShortDec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] +50% 防御(所属艦隊の全防御)
+[ICON=JammingIcon] 75% 回避
+[ICON=BeamAugmentIcon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_Name</Label>
+    <String>ホン・マルテウス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_Dec</Label>
+    <String>多作な発明家 ホン・マルテウスは、 最新の 発明である軍艦シクスマの 買い手を 見つけられなかった。 その性能を自ら銀河に 示してみせると誓った 彼は、 望みどおりの 長期的な兵器契約を 勝ち取るまで、 公開市場で自らの腕を 売っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary18_ShortDec</Label>
+    <String>[ICON=AllWeaponsIcon] 強力なプロトタイプ兵器
+[ICON=Shiprange_Icon] 長距離
+[ICON=Moves_Icon] 高速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_Name</Label>
+    <String>ケルピー・ウィットク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_Dec</Label>
+    <String>ほかの者が退屈を 見いだすところに、 ケルピー・ウィットクは 好機を見いだす。 牙の鋭い殺し屋だらけの 市場で、 彼女は艦隊支援に利益の 可能性を見て取った。 彼女の艦キャラバンは 強力なハイパーフィールド 増幅システムを 備えており、 艦隊の全艦の速度と 航続距離を 高めることができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary19_ShortDec</Label>
+    <String>[ICON=Moves_Icon] 艦隊の全艦船に +50% 移動力
+[ICON=Shiprange_Icon] 艦隊全体の航続距離が 350タイルになる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_Name</Label>
+    <String>ブルータス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_Dec</Label>
+    <String>ブルータスは賢くない。 だから、 彼がどうやって 全方位防御フィールド投射 モジュールを手に 入れたのか、 誰にもよくわからない。 暴力が 絡んでいそうではある。 いずれにせよ、 このモジュールを自分の 艦デールに 叩き込んだことで、 彼は艦隊の全艦の生存性を 高める、 非常に 価値ある存在となった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary20_ShortDec</Label>
+    <String>[ICON=Stat_Planetary_Defense_Icon] +10 防御(所属艦隊の全防御)
+[ICON=Stat_Special_Icon] 全ダメージの75%を 無効化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_Name</Label>
+    <String>シェード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_Dec</Label>
+    <String>シェードとして 知られる謎の人物は、 まったく未知の 設計による艦を 所有しており、 その艦は試作兵器と 損傷修理システムを 備えている。 レイスと呼ばれるその 艦は、 おそらくどこかの 兵器研究所から 盗まれたものだ。 シェードは本来の 持ち主から絶えず 逃げ回りながら、 この艦を傭兵稼業に 役立てている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Tier3Mercenary21_ShortDec</Label>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 強力なマスドライバー
+[ICON=Stat_Ship_Maintenance_Icon] 艦隊全体の戦略修理と 戦術修理を強化する。</String>
+  </StringTable>
+ 
+</StringTableList>

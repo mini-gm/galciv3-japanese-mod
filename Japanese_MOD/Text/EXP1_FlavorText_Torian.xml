@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+		  </Requirements>
+		    <Text>警戒しつつご挨拶します、 {PLAYERFACTION:2}。 トリアン・レジームはあなた方の存在を認めますが、 ほとんど 信用していません。 あなた方は ドレンジンのような 怪物ですか? それとも、 もっとましな何かですか?</Text>
+		  <PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>怪物、 ドレンジンか。 私達に何の用だ? 二度とお前たちの 奴隷にはならない。</Text>
+		 
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+   	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_TORIAN</ListenerFaction>
+		  </Requirements>
+		  <Text>ぷよぷよのトリアンか。 面白い。 我々がお前たちのじめじめした星をちょっと占領したことを、 まだ根に持っているのか? 残念だな。 水に流すべきだ。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+   
+	</FlavorTextDef>
+
+	
+	<!-- Peaceful-->
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+		  </Requirements>
+		  <Text>平和のうちにご挨拶します。 信頼はいずれ 築かれるでしょう、 トリアンの皆さん。</Text>
+		  <PreferenceWeight>50</PreferenceWeight>
+		</FlavorTextOption>
+		
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>まだそのことで 怒っているのですか? ああ、 トリアンの皆さん。 危害を 加えるつもりはありません。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+	<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_TORIAN</ListenerFaction>
+		  </Requirements>
+		  <Text>放っておいてくれ、 ドレンジン。 私達はただ平和を 望んでいるだけだ。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+		
+	</FlavorTextDef>
+
+		<!-- Neutral -->
+	  <FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+				<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+			<ListenerFaction>FACTION_TORIAN</ListenerFaction>
+		  </Requirements>
+		  <Text>この日を 待ち焦がれていたぞ、 ドレンジン。 真の復讐の意味を 教えてやろう。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+	
+		<FlavorTextOption>
+		  <Requirements>
+			<SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+			<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+		  </Requirements>
+		  <Text>奴隷。 食料。 焚き付け。 お前たちには 使い道がたくさんあるぞ、 トリアン。</Text>
+		  <PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+	</FlavorTextDef>
+	
+
+	<FlavorTextDef>
+    <InternalName>GENERIC_GREETING</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+      </Requirements>
+      <Text>こんにちは、 {PLAYERFACTION:2}。 今日はトリアンの民に 何をお持ちですか?</Text>
+      <PreferenceWeight>23</PreferenceWeight>
+    </FlavorTextOption>
+	
+	  <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
+		<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
+      </Requirements>
+      <Text>ドレンジンが口に食べ物を 詰め込む代わりに、 その口で話しているとは 驚きだ。 何の用だ、 {LEADERNAME:1}?</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	  <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
+		<ListenerFaction>FACTION_TORIAN</ListenerFaction>
+      </Requirements>
+      <Text>ああ、 {LEADERNAME:2}ではないか。 何の用だ、 トリアン? そんなに 激しく震えながら、 何をしに来た?</Text>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+	
+	</FlavorTextDef>
+	
+
+		
+	
+</FlavorTextDefs>

@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CosmeticComponentText.XML -->
+
+ 
+  <StringTable>
+    <Label>StarControlModel_001_Name</Label>
+    <String>タイウォム 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_001_Dec</Label>
+    <String>タイウォム 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_002_Name</Label>
+    <String>タイウォム 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_002_Dec</Label>
+    <String>タイウォム 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_003_Name</Label>
+    <String>タイウォム 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_003_Dec</Label>
+    <String>タイウォム 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_004_Name</Label>
+    <String>タイウォム 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_004_Dec</Label>
+    <String>タイウォム 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_005_Name</Label>
+    <String>タイウォム 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_005_Dec</Label>
+    <String>タイウォム 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_006_Name</Label>
+    <String>タイウォム 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_006_Dec</Label>
+    <String>タイウォム 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_007_Name</Label>
+    <String>タイウォム 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_007_Dec</Label>
+    <String>タイウォム 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_008_Name</Label>
+    <String>タイウォム 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_008_Dec</Label>
+    <String>タイウォム 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_010_Name</Label>
+    <String>ムケイ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_010_Dec</Label>
+    <String>ムケイ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_011_Name</Label>
+    <String>ムケイ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_011_Dec</Label>
+    <String>ムケイ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_012_Name</Label>
+    <String>ムケイ 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_012_Dec</Label>
+    <String>ムケイ 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_013_Name</Label>
+    <String>ムケイ 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_013_Dec</Label>
+    <String>ムケイ 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_014_Name</Label>
+    <String>ムケイ 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_014_Dec</Label>
+    <String>ムケイ 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_015_Name</Label>
+    <String>ムケイ 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_015_Dec</Label>
+    <String>ムケイ 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_016_Name</Label>
+    <String>ムケイ 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_016_Dec</Label>
+    <String>ムケイ 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_017_Name</Label>
+    <String>ムケイ 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_017_Dec</Label>
+    <String>ムケイ 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_018_Name</Label>
+    <String>ムケイ 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_018_Dec</Label>
+    <String>ムケイ 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_019_Name</Label>
+    <String>ムケイ 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_019_Dec</Label>
+    <String>ムケイ 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuKayTentacke01_9288866F91FB4A9F961307E564DB01BF_Name</Label>
+    <String>ムケイ 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuKayTentacke01_9288866F91FB4A9F961307E564DB01BF_Dec</Label>
+    <String>ムケイ 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuKayTentical02_ACB45F07ED2B46019BD3C934C52D3708_Name</Label>
+    <String>ムケイ 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuKayTentical02_ACB45F07ED2B46019BD3C934C52D3708_Dec</Label>
+    <String>ムケイ 012</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_020_Name</Label>
+    <String>モウリング 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_020_Dec</Label>
+    <String>モウリング 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_021_Name</Label>
+    <String>モウリング 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_021_Dec</Label>
+    <String>モウリング 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_022_Name</Label>
+    <String>モウリング 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_022_Dec</Label>
+    <String>モウリング 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_023_Name</Label>
+    <String>モウリング 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_023_Dec</Label>
+    <String>モウリング 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_024_Name</Label>
+    <String>モウリング 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_024_Dec</Label>
+    <String>モウリング 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_025_Name</Label>
+    <String>モウリング 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_025_Dec</Label>
+    <String>モウリング 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_026_Name</Label>
+    <String>モウリング 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarControlModel_026_Dec</Label>
+    <String>モウリング 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_020_Name</Label>
+    <String>ジェフ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_020_Dec</Label>
+    <String>ジェフ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_021_Name</Label>
+    <String>ジェフ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_021_Dec</Label>
+    <String>ジェフ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_022_Name</Label>
+    <String>ジェフ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_022_Dec</Label>
+    <String>ジェフ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_001_Name</Label>
+    <String>プリカーサー 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_001_Dec</Label>
+    <String>プリカーサー 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_002_Name</Label>
+    <String>プリカーサー 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_002_Dec</Label>
+    <String>プリカーサー 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_003_Name</Label>
+    <String>プリカーサー 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_003_Dec</Label>
+    <String>プリカーサー 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_004_Name</Label>
+    <String>プリカーサー 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_004_Dec</Label>
+    <String>プリカーサー 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_005_Name</Label>
+    <String>プリカーサー 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_005_Dec</Label>
+    <String>プリカーサー 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_006_Name</Label>
+    <String>プリカーサー 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_006_Dec</Label>
+    <String>プリカーサー 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_007_Name</Label>
+    <String>プリカーサー 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_007_Dec</Label>
+    <String>プリカーサー 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_008_Name</Label>
+    <String>プリカーサー 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_008_Dec</Label>
+    <String>プリカーサー 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_009_Name</Label>
+    <String>プリカーサー 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_009_Dec</Label>
+    <String>プリカーサー 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_010_Name</Label>
+    <String>プリカーサー 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_010_Dec</Label>
+    <String>プリカーサー 010</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_011_Name</Label>
+    <String>プリカーサー 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorModel_011_Dec</Label>
+    <String>プリカーサー 011</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_001_Name</Label>
+    <String>トランダルズ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_001_Dec</Label>
+    <String>トランダルズ 001</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_002_Name</Label>
+    <String>トランダルズ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_002_Dec</Label>
+    <String>トランダルズ 002</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_003_Name</Label>
+    <String>トランダルズ 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_003_Dec</Label>
+    <String>トランダルズ 003</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_004_Name</Label>
+    <String>トランダルズ 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_004_Dec</Label>
+    <String>トランダルズ 004</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_005_Name</Label>
+    <String>トランダルズ 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_005_Dec</Label>
+    <String>トランダルズ 005</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_006_Name</Label>
+    <String>トランダルズ 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_006_Dec</Label>
+    <String>トランダルズ 006</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_007_Name</Label>
+    <String>トランダルズ 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_007_Dec</Label>
+    <String>トランダルズ 007</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_008_Name</Label>
+    <String>トランダルズ 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_008_Dec</Label>
+    <String>トランダルズ 008</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_009_Name</Label>
+    <String>トランダルズ 009</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalsModel_009_Dec</Label>
+    <String>トランダルズ 009</String>
+  </StringTable>
+ 
+</StringTableList>

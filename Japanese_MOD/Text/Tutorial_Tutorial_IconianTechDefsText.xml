@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Tutorial_IconianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Tutorial_IconianTechTree_Name</Label>
+    <String>アイコニアン技術ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularFabricationTech_Name</Label>
+    <String>分子製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularFabricationTech_ShortDec</Label>
+    <String>分子製造機を 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization1_Name</Label>
+    <String>分子製造業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization1_ShortDec</Label>
+    <String>コロニーの製造を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization2_Name</Label>
+    <String>分子農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization2_ShortDec</Label>
+    <String>コロニーの食料供給を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization3_Name</Label>
+    <String>分子コンピューター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianMolecularSpecialization3_ShortDec</Label>
+    <String>コロニーの研究の出力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianIndustrialReplicationTech_Name</Label>
+    <String>産業レプリケーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianIndustrialReplicationTech_ShortDec</Label>
+    <String>産業レプリケーターを 作成できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorLegacy_Name</Label>
+    <String>プリカーサーの遺産</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorLegacy_ShortDec</Label>
+    <String>偉業「プリカーサー・アーカイブ」を建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianRoboticFarming_Name</Label>
+    <String>ロボット農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianRoboticFarming_ShortDec</Label>
+    <String>すべての農場と人口施設の レベルを上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianUltimateAdaptability_Name</Label>
+    <String>究極の適応力</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianUltimateAdaptability_ShortDec</Label>
+    <String>あらゆる種類の 過酷な惑星から ペナルティを取り除き、 生産ボーナスを与える</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditions_Name</Label>
+    <String>プリカーサーの伝統</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditions_ShortDec</Label>
+    <String>造船所の出力と品質が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization1_Name</Label>
+    <String>自己修復船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization1_ShortDec</Label>
+    <String>艦船が戦闘中に 自己修復する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization2_Name</Label>
+    <String>知的艦船</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization2_ShortDec</Label>
+    <String>艦船の兵站コストを 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization3_Name</Label>
+    <String>有機素材</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorTraditionSpecialization3_ShortDec</Label>
+    <String>艦船のHPを増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorMysteries_Name</Label>
+    <String>プリカーサーの謎</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorMysteries_ShortDec</Label>
+    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianLivingShipsTech_Name</Label>
+    <String>生物船</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianLivingShipsTech_ShortDec</Label>
+    <String>艦船の維持が不要になり、 自己修復するようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianShieldOptimization1_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianArreonMissileDefenseTech_Name</Label>
+    <String>アレオンミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianCommunicationsTech_Name</Label>
+    <String>通信</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianInterstellarGovernance_ShortDec</Label>
+    <String>政府形態「星間帝国」を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorSole_Name</Label>
+    <String>プリカーサーの魂</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tutorial_IconianPrecursorSole_ShortDec</Label>
+    <String>偉業「ドリーム・コンクラーベ」を建設できる</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

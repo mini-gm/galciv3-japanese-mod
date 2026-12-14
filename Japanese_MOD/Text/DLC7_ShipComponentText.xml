@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the GalCiv editor -->
+<!-- DLC7_ShipComponentText.xml -->
+ 
+  <StringTable>
+    <Label>HyperGateGeneratorP_Name</Label>
+    <String>ハイパーゲート・ジェネレーター-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperGateGeneratorP_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperGateGeneratorM_Name</Label>
+    <String>ハイパーゲート・ジェネレーター-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>HyperGateGeneratorM_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterB_Name</Label>
+    <String>亜空間スプリンター-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterB_Dec</Label>
+    <String>艦船の移動力を増やし、 敵の兵器を一部妨害する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterP_Name</Label>
+    <String>亜空間スプリンター-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterP_Dec</Label>
+    <String>艦船の移動力を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceSplinterM_Name</Label>
+    <String>亜空間スプリンター-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceSplinterM_Dec</Label>
+    <String>艦船の移動力を増やし、 艦隊の全艦船のビームの ダメージを強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorP_Name</Label>
+    <String>亜空間レゾネーター-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceResonatorP_Dec</Label>
+    <String>1隻の艦船の センサーパワーを 大きく強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorM_Name</Label>
+    <String>亜空間レゾネーター-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>SubspaceResonatorM_Dec</Label>
+    <String>1隻の艦船の センサーパワーを大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientPromethionCleanserP_Name</Label>
+    <String>古代プロメシオン・クレンザー-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientPromethionCleanserP_Dec</Label>
+    <String>1隻の艦船の航続距離を 大きく強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientPromethionCleanserM_Name</Label>
+    <String>古代プロメシオン・クレンザー-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientPromethionCleanserM_Dec</Label>
+    <String>1隻の艦船の航続距離を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderB_Name</Label>
+    <String>アトミック・ボンダー-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicBonderB_Dec</Label>
+    <String>1隻の艦船のHPを大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicBonderP_Name</Label>
+    <String>アトミック・ボンダー-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicBonderP_Dec</Label>
+    <String>艦船1隻のHPを大幅に 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcP_Name</Label>
+    <String>プラズマアーク-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaArcP_Dec</Label>
+    <String>非常に強力なビーム兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaArcM_Name</Label>
+    <String>プラズマアーク-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>PlasmaArcM_Dec</Label>
+    <String>きわめて 強力なビーム兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponB_Name</Label>
+    <String>プリカーサー・エネルギー 兵器-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponB_Dec</Label>
+    <String>複数の種類のダメージを 与える非常に強力な兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponP_Name</Label>
+    <String>プリカーサー・エネルギー 兵器-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponP_Dec</Label>
+    <String>複数の種類のダメージを 与える非常に強力な兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorEnergyWeaponM_Name</Label>
+    <String>プリカーサー・エネルギー 兵器-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>PrecursorEnergyWeaponM_Dec</Label>
+    <String>非常に強力なビーム兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleB_Name</Label>
+    <String>フォースバブル-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceBubbleB_Dec</Label>
+    <String>この部品を搭載した 艦船がいる艦隊の全艦船に シールドを与える。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForceBubbleM_Name</Label>
+    <String>フォースバブル-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>ForceBubbleM_Dec</Label>
+    <String>きわめて 強力なシールドシステム。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemP_Name</Label>
+    <String>古代の防衛システム-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientDefenseSystemP_Dec</Label>
+    <String>強力なミサイル兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientDefenseSystemM_Name</Label>
+    <String>古代の防衛システム-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientDefenseSystemM_Dec</Label>
+    <String>きわめて 強力なミサイル兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterWeaponEvent_Name</Label>
+    <String>反物質兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>AntimatterWeaponEvent_Dec</Label>
+    <String>きわめて 強力なミサイル兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodB_Name</Label>
+    <String>防衛ドローンポッド-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenceDronePodB_Dec</Label>
+    <String>きわめて 強力な ポイントディフェンス・システム。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefenceDronePodP_Name</Label>
+    <String>防衛ドローンポッド-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>DefenceDronePodP_Dec</Label>
+    <String>艦船にあらゆる種類の 防御を与える。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonB_Name</Label>
+    <String>古代の シンギュラリティ・キャノン-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonB_Dec</Label>
+    <String>きわめて 強力なキネティック兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonP_Name</Label>
+    <String>古代の シンギュラリティ・キャノン-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonP_Dec</Label>
+    <String>非常に 強力なキネティック兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientSingularityCannonM_Name</Label>
+    <String>古代の シンギュラリティ・キャノン-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientSingularityCannonM_Dec</Label>
+    <String>きわめて 強力なキネティック兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterB_Name</Label>
+    <String>古代の キネティック・オーグメンター-B</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterB_Dec</Label>
+    <String>艦隊の全艦船の キネティック攻撃を大幅に 高める。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterP_Name</Label>
+    <String>古代の キネティック・オーグメンター-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterP_Dec</Label>
+    <String>艦隊の全艦船の キネティック攻撃を 高める、 強力なキネティック兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientKineticAugmenterM_Name</Label>
+    <String>古代の キネティック・オーグメンター-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientKineticAugmenterM_Dec</Label>
+    <String>きわめて 強力なキネティック兵器。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerP_Name</Label>
+    <String>アトミック・ポラライザー-P</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicPolorizerP_Dec</Label>
+    <String>強力な装甲強化システム。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtomicPolorizerM_Name</Label>
+    <String>アトミック・ポラライザー-M</String>
+  </StringTable>
+  <StringTable>
+    <Label>AtomicPolorizerM_Dec</Label>
+    <String>きわめて 強力な装甲強化システム。 (プレイヤーごとに1つ)</String>
+  </StringTable>
+ 
+</StringTableList>

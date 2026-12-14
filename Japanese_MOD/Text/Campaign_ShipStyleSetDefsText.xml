@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- Campaign_ShipStyleSetDefsText.xml -->
+ 
+  <StringTable>
+    <Label>CampaignTerranShipStyleSet_Name</Label>
+    <String>テラン船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArceaDrenginShipStyleSet_Name</Label>
+    <String>ドレンジン艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Contingency_ThalanShipStyleSet_Name</Label>
+    <String>セイラン艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_AltarianShipStyleSet_Name</Label>
+    <String>アルタリアン艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_IridiumShipStyleSet_Name</Label>
+    <String>イリジウム艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_KrynnShipStyleSet_Name</Label>
+    <String>クリン艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Return_YorShipStyleSet_Name</Label>
+    <String>ヨル艦船スタイル</String>
+  </StringTable>
+ 
+</StringTableList>

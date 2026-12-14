@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ImprovementText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>SubspaceResonatorB_Name</Label>
+    <String>亜空間レゾネーター-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorB_ShortDec</Label>
+    <String>一つのコロニーの センサーパワーを大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SubspaceResonatorB_Dec</Label>
+    <String>一つのコロニーの センサーパワーを大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaFurnaceB_Name</Label>
+    <String>プラズマ炉-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaFurnaceB_ShortDec</Label>
+    <String>一つのコロニーの製造を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlasmaFurnaceB_Dec</Label>
+    <String>一つのコロニーの製造を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label> AncientDefenseSystem-B_Name</Label>
+    <String>古代防衛システム-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label> AncientDefenseSystem-B_ShortDec</Label>
+    <String>一つのコロニーを 惑星爆撃から守る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label> AncientDefenseSystem-B_Dec</Label>
+    <String>一つのコロニーを 惑星爆撃から守る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorB_Name</Label>
+    <String>プリカーサー・バイオレプリケーター-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorB_ShortDec</Label>
+    <String>一つのコロニーの 食料生産を大幅に増やし、 全コロニーの食料生産も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorB_Dec</Label>
+    <String>一つのコロニーの 食料生産を大幅に増やし、 全コロニーの食料生産も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorP_Name</Label>
+    <String>プリカーサー・バイオレプリケーター-P</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorP_ShortDec</Label>
+    <String>一つのコロニーの 食料生産と財産を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorP_Dec</Label>
+    <String>一つのコロニーの 食料生産と財産を増やす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorM_Name</Label>
+    <String>プリカーサー・バイオレプリケーター-M</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorM_ShortDec</Label>
+    <String>一つのコロニーの 食料生産を増やし、 全軍の軍務を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorBio-ReplicatorM_Dec</Label>
+    <String>一つのコロニーの 食料生産を増やし、 全軍の軍務を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorP_Name</Label>
+    <String>エレメンタル・エクストラクター-P</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorP_ShortDec</Label>
+    <String>一つのコロニーの財産を 増やし、 全コロニーの財産も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorP_Dec</Label>
+    <String>一つのコロニーの財産を 増やし、 全コロニーの財産も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorM_Name</Label>
+    <String>エレメンタル・エクストラクター-M</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorM_ShortDec</Label>
+    <String>一つのコロニーの財産を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElementalExtractorM_Dec</Label>
+    <String>一つのコロニーの財産を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorB_Name</Label>
+    <String>プリカーサー・ファブリケーター-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorB_ShortDec</Label>
+    <String>一つのコロニーの 製造能力を大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorB_Dec</Label>
+    <String>一つのコロニーの 製造能力を大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorP_Name</Label>
+    <String>プリカーサー・ファブリケーター-P</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorP_ShortDec</Label>
+    <String>一つのコロニーの 原料生産量を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorP_Dec</Label>
+    <String>一つのコロニーの 原料生産量を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorM_Name</Label>
+    <String>プリカーサー・ファブリケーター-M</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorM_ShortDec</Label>
+    <String>一つのコロニーの 軍事製造能力を大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFabricatorM_Dec</Label>
+    <String>一つのコロニーの 軍事製造能力を大幅に 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeB_Name</Label>
+    <String>プリカーサー研究 ノード-B</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeB_ShortDec</Label>
+    <String>一つのコロニーの 原料研究量を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeB_Dec</Label>
+    <String>一つのコロニーの 原料研究量を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeP_Name</Label>
+    <String>プリカーサー研究 ノード-P</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeP_ShortDec</Label>
+    <String>一つのコロニーの研究を 増やし、 コロニーの収入も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeP_Dec</Label>
+    <String>一つのコロニーの研究を 増やし、 コロニーの収入も 強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeM_Name</Label>
+    <String>プリカーサー研究 ノード-M</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeM_ShortDec</Label>
+    <String>一つのコロニーの研究を 大幅に増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchNodeM_Dec</Label>
+    <String>一つのコロニーの研究を 大幅に増やす。</String>
+  </StringTable>
+ 
+</StringTableList>

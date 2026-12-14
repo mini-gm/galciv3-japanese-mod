@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- AbilityText.xml -->
+ 
+  <StringTable>
+    <Label>ColonizersAbility_Name</Label>
+    <String>コロニー船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonizersAbility_ShortName</Label>
+    <String>コロニー船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonizersAbility_Dec</Label>
+    <String>コロニー船が新たな惑星に 植民すると、 使用した行政官ポイントが 返還される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevoutAbility_Name</Label>
+    <String>敬虔</String>
+  </StringTable>
+  <StringTable>
+    <Label>DevoutAbility_ShortName</Label>
+    <String>敬虔</String>
+  </StringTable>
+  <StringTable>
+    <Label>DevoutAbility_Dec</Label>
+    <String>聖職者を所持して開始し、 ジハードと道の技術を 利用可能。 イデオロギーポイントを 得るたびに影響力が 増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EngineersAbility_Name</Label>
+    <String>エンジニア</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineersAbility_ShortName</Label>
+    <String>エンジニア</String>
+  </StringTable>
+  <StringTable>
+    <Label>EngineersAbility_Dec</Label>
+    <String>造船所と小惑星の生産の 減衰が通常の半分になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenophobicAbility_Name</Label>
+    <String>異文明嫌悪</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenophobicAbility_ShortName</Label>
+    <String>異文明嫌悪</String>
+  </StringTable>
+  <StringTable>
+    <Label>XenophobicAbility_Dec</Label>
+    <String>研究と社会生産力が3倍、 軍事生産力が半減し、 偉業「夢の秘密会議」を 建設可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TimeTravelersAbility_Name</Label>
+    <String>タイムトラベラー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TimeTravelersAbility_ShortName</Label>
+    <String>タイムトラベラー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TimeTravelersAbility_Dec</Label>
+    <String>未来からこの時代へ 遡ってきた。 高度な技術を持つが インフラはない。 次元位相技術を利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeroicAbility_Name</Label>
+    <String>英雄的</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeroicAbility_ShortName</Label>
+    <String>英雄的</String>
+  </StringTable>
+  <StringTable>
+    <Label>HeroicAbility_Dec</Label>
+    <String>戦争大学のテクノロジーを 持って開始し、 惑星を防衛する軍隊に ボーナス。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ZealotsAbility_Name</Label>
+    <String>奴隷商人</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZealotsAbility_ShortName</Label>
+    <String>奴隷商人</String>
+  </StringTable>
+  <StringTable>
+    <Label>ZealotsAbility_Dec</Label>
+    <String>奴隷化技術を 利用可能になり、 惑星を征服するたびに 追加の イデオロギーポイントを 獲得する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnrelentingAbility_Name</Label>
+    <String>容赦なし</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnrelentingAbility_ShortName</Label>
+    <String>容赦なし</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnrelentingAbility_Dec</Label>
+    <String>侵攻にクレジットが 一切かからない。 惑星の影響力がターン毎に +1増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AncientAbility_Name</Label>
+    <String>古代</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientAbility_ShortName</Label>
+    <String>古代</String>
+  </StringTable>
+  <StringTable>
+    <Label>AncientAbility_Dec</Label>
+    <String>古代遺物と アノマリーから研究 ポイントを得る。 異星神秘学の技術を 利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnwaveringAbility_Name</Label>
+    <String>不動</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnwaveringAbility_ShortName</Label>
+    <String>不動</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnwaveringAbility_Dec</Label>
+    <String>コロニーが非常に 文化転向しにくくなる。 [BR]不屈の 精神テクノロジーへの アクセス権を[BR]獲得する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntrepreneursAbility_Name</Label>
+    <String>トレーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EntrepreneursAbility_ShortName</Label>
+    <String>トレーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EntrepreneursAbility_Dec</Label>
+    <String>貨物船を所持して開始し、 特殊な交易関連施設、 獲得とマーケティングの 技術を利用可能。 交易ライセンスを 5つ追加で受け取る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealthyAbility_Name</Label>
+    <String>裕福</String>
+  </StringTable>
+  <StringTable>
+    <Label>WealthyAbility_ShortName</Label>
+    <String>裕福</String>
+  </StringTable>
+  <StringTable>
+    <Label>WealthyAbility_Dec</Label>
+    <String>1000クレジット多く 所持して開始する。 惑星は生産力ポイントが 1追加された状態で 開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PatrioticAbility_Name</Label>
+    <String>官僚</String>
+  </StringTable>
+  <StringTable>
+    <Label>PatrioticAbility_ShortName</Label>
+    <String>官僚</String>
+  </StringTable>
+  <StringTable>
+    <Label>PatrioticAbility_Dec</Label>
+    <String>行政官ポイントが 10追加された状態で 開始し、 連携技術を利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProlificAbility_Name</Label>
+    <String>多産</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProlificAbility_ShortName</Label>
+    <String>多産</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProlificAbility_Dec</Label>
+    <String>惑星の初期人口が コロニー船で 運んだ 人数より50%多くなる。 人口の増加も非常に速い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptableAbility_Name</Label>
+    <String>適応力</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdaptableAbility_ShortName</Label>
+    <String>適応力</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdaptableAbility_Dec</Label>
+    <String>極限惑星植民技術を 所持して開始し、 偉業「プリカーサー・アーカイブ」を建設可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeterminedAbility_Name</Label>
+    <String>断固</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeterminedAbility_ShortName</Label>
+    <String>断固</String>
+  </StringTable>
+  <StringTable>
+    <Label>DeterminedAbility_Dec</Label>
+    <String>艦船の 航続距離+5タイル。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AngryAbility_Name</Label>
+    <String>怒り</String>
+  </StringTable>
+  <StringTable>
+    <Label>AngryAbility_ShortName</Label>
+    <String>怒り</String>
+  </StringTable>
+  <StringTable>
+    <Label>AngryAbility_Dec</Label>
+    <String>とにかく怒っている。 軍艦を1隻持って開始。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticAbility_Name</Label>
+    <String>外交的</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiplomaticAbility_ShortName</Label>
+    <String>外交的</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiplomaticAbility_Dec</Label>
+    <String>銀河評議会を建設でき、 全種族に対して 外交ボーナスを持って 開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConquerorAbility_Name</Label>
+    <String>征服者</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConquerorAbility_ShortName</Label>
+    <String>征服者</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConquerorAbility_Dec</Label>
+    <String>軍団の能力が他勢力の 2倍で開始する。 惑星を征服すると 2,500クレジットを 獲得する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HopefulAbility_Name</Label>
+    <String>ホープフル</String>
+  </StringTable>
+  <StringTable>
+    <Label>HopefulAbility_ShortName</Label>
+    <String>ホープフル</String>
+  </StringTable>
+  <StringTable>
+    <Label>HopefulAbility_Dec</Label>
+    <String>宇宙に 進出できる文明はすべて 友人になりうると 信じている。 惑星の士気が高い。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CertainAbility_Name</Label>
+    <String>確信</String>
+  </StringTable>
+  <StringTable>
+    <Label>CertainAbility_ShortName</Label>
+    <String>確信</String>
+  </StringTable>
+  <StringTable>
+    <Label>CertainAbility_Dec</Label>
+    <String>自らの哲学は 普遍であるべきだと 信じている。 影響力が増加(+2)し、 特別な惑星施設を持つ。 イデオロギー特性を アンロックするたびに、 惑星が研究100を得る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarfaringAbility_Name</Label>
+    <String>スターフェアリング</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarfaringAbility_ShortName</Label>
+    <String>スターフェアリング</String>
+  </StringTable>
+  <StringTable>
+    <Label>StarfaringAbility_Dec</Label>
+    <String>艦船が星雲の影響を 受けず、 特殊なハイペリオン施設を 利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ParanoidAbility_Name</Label>
+    <String>パラノイド</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParanoidAbility_ShortName</Label>
+    <String>パラノイド</String>
+  </StringTable>
+  <StringTable>
+    <Label>ParanoidAbility_Dec</Label>
+    <String>無料のドローンが惑星、 造船所、 宇宙基地を防衛し、 分子製造技術を利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntuitiveAbility_Name</Label>
+    <String>直感的</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntuitiveAbility_ShortName</Label>
+    <String>直感的</String>
+  </StringTable>
+  <StringTable>
+    <Label>IntuitiveAbility_Dec</Label>
+    <String>無料の研究を所持して 開始し、 異星人類学の技術を 利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KnowledgeableAbility_Name</Label>
+    <String>博識</String>
+  </StringTable>
+  <StringTable>
+    <Label>KnowledgeableAbility_ShortName</Label>
+    <String>博識</String>
+  </StringTable>
+  <StringTable>
+    <Label>KnowledgeableAbility_Dec</Label>
+    <String>他勢力の母星の位置を 把握した状態で開始し、 重力子技術ツリーを 利用可能。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CyberneticAbility_Name</Label>
+    <String>サイバネティック</String>
+  </StringTable>
+  <StringTable>
+    <Label>CyberneticAbility_ShortName</Label>
+    <String>サイバネティック</String>
+  </StringTable>
+  <StringTable>
+    <Label>CyberneticAbility_Dec</Label>
+    <String>優れたテクノロジーとの 接点を恐れない[BR]種族に、 より強力なテクノロジーと [BR]施設へのアクセスを 提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SneakyAbility_Name</Label>
+    <String>狡猾</String>
+  </StringTable>
+  <StringTable>
+    <Label>SneakyAbility_ShortName</Label>
+    <String>狡猾</String>
+  </StringTable>
+  <StringTable>
+    <Label>SneakyAbility_Dec</Label>
+    <String>諜報活動のテクノロジーを 持って開始。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InventiveAbility_Name</Label>
+    <String>発明好き</String>
+  </StringTable>
+  <StringTable>
+    <Label>InventiveAbility_ShortName</Label>
+    <String>発明好き</String>
+  </StringTable>
+  <StringTable>
+    <Label>InventiveAbility_Dec</Label>
+    <String>工学の市民タイプと 建設船を持って開始。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResourcefulAbility_Name</Label>
+    <String>リソースフル</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourcefulAbility_ShortName</Label>
+    <String>リソースフル</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResourcefulAbility_Dec</Label>
+    <String>いくつかの 便利なリソースを[BR]持った 状態で開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarriorsAbility_Name</Label>
+    <String>戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_ShortName</Label>
+    <String>戦士</String>
+  </StringTable>
+  <StringTable>
+    <Label>WarriorsAbility_Dec</Label>
+    <String>自軍艦船への全ダメージの 10%を無視する。 全兵器の射程が 10%伸びる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VigilantAbility_Name</Label>
+    <String>用心深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_ShortName</Label>
+    <String>用心深い</String>
+  </StringTable>
+  <StringTable>
+    <Label>VigilantAbility_Dec</Label>
+    <String>宇宙基地の効果範囲が 広がる。 宇宙基地の 効果範囲内では、 敵艦船の速度が落ち、 自軍艦船に攻撃ボーナスが 付く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AeroponicsAbility_Name</Label>
+    <String>エアロポニックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>AeroponicsAbility_ShortName</Label>
+    <String>エアロポニックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>AeroponicsAbility_Dec</Label>
+    <String>土を使わずに植物を 育てる伝統により、 異星適応の テクノロジーでどんな 地形にも エアロポニック農場を 建設できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SurveyStartingShip_Name</Label>
+    <String>[ICON=SurveyShip_Icon] 調査船</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveyStartingShip_ShortName</Label>
+    <String>調査船</String>
+  </StringTable>
+  <StringTable>
+    <Label>SurveyStartingShip_Dec</Label>
+    <String>銀河を探索し、 価値あるアノマリーを 調査する調査船を所持して 開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyStartingShip_Name</Label>
+    <String>[ICON=ColonyShip_Icon] コロニー船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonyStartingShip_ShortName</Label>
+    <String>コロニー船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ColonyStartingShip_Dec</Label>
+    <String>すぐに新たな惑星の探索を 始められるコロニー船を 所持して開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConstructorsStartingShip_Name</Label>
+    <String>[ICON=Constructor_Icon] 建設船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConstructorsStartingShip_ShortName</Label>
+    <String>建設船</String>
+  </StringTable>
+  <StringTable>
+    <Label>ConstructorsStartingShip_Dec</Label>
+    <String>建設船を2隻持った状態で 開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScoutsStartingShip_Name</Label>
+    <String>[ICON=Scout_Icon] スカウト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ScoutsStartingShip_ShortName</Label>
+    <String>スカウト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ScoutsStartingShip_Dec</Label>
+    <String>銀河をすばやく 探索する3隻の 超小型偵察艦を所持して 開始する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FuryStartingShip_Name</Label>
+    <String>[ICON=Fury_Icon] フューリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FuryStartingShip_ShortName</Label>
+    <String>フューリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>FuryStartingShip_Dec</Label>
+    <String>試作兵器と防御システムを 装備した2隻の 小型戦闘艦を所持して 開始する。</String>
+  </StringTable>
+ 
+</StringTableList>

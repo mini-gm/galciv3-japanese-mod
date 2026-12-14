@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ImprovementText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ 
+    <StringTable>
+    <Label>TempleOfJeff_Name</Label>
+    <String>ジェフの神殿</String>
+  </StringTable>
+  <StringTable>
+    <Label>TempleOfJeff_ShortDec</Label>
+    <String>地域の交流の場であると 同時に、 ジェフの言葉に耳を傾け、 より深く理解するための 静かな場所。 惑星の支持率と影響力を 高める。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

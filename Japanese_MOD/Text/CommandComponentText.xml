@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- CommandComponentText.xml -->
+ 
+  <StringTable>
+    <Label>Basic_Commander_Name</Label>
+    <String>コマンダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Basic_Commander_Dec</Label>
+    <String>[ICON=Moves_Icon] 艦隊の移動力が2倍
+[ICON=Hitpoints_Icon] 艦隊の耐久値+50%
+[ICON=ShipLogistics_Icon] 兵站+25%</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Admiral_Commander_Name</Label>
+    <String>アドミラル</String>
+  </StringTable>
+  <StringTable>
+    <Label>Admiral_Commander_Dec</Label>
+    <String>[ICON=AllWeaponsIcon] +25% 艦隊の全兵器[BR][ICON=ShipsDefendingWorldIcon] +25% 艦隊の全防御力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Navigator_Commander_Name</Label>
+    <String>ナビゲーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Navigator_Commander_Dec</Label>
+    <String>旗艦をスターサーファーに アップグレードする</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Martyr_Commander_Name</Label>
+    <String>マーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Martyr_Commander_Dec</Label>
+    <String>旗艦をマーター級に アップグレードする。 接触した敵艦隊を全て 破壊する(味方艦隊も 破壊する)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Intimidator_Commander_Name</Label>
+    <String>インティミデーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Intimidator_Commander_Dec</Label>
+    <String>旗艦を インティミデーター級に アップグレードする。 対象の敵艦隊のボーナスに 作用する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Sovereign_Commander_Name</Label>
+    <String>ソヴリン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Sovereign_Commander_Dec</Label>
+    <String>旗艦をソブリン級に アップグレードする。 対象の敵艦隊の所有権が 非同盟惑星連盟に移る。 ソブリン艦は犠牲となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Exterminator_Commander_Name</Label>
+    <String>エクスターミネーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>Exterminator_Commander_Dec</Label>
+    <String>指揮艦を胞子船に変換し、 [BR]防衛されていない惑星の [BR]全人口を一掃できます。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

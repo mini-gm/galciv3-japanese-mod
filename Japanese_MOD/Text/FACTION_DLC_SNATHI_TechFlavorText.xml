@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_DLC_SNATHI_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>スナティ・ツリー</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>異星人奴隷制</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>このひどい異星の惑星で 奴隷どもを健康に 生かしておくなど、 無意味な仕事に思える。 だが、 そうではない! 　物を作るには奴隷が 必要なのだから、 殺すのは 見栄えのためだけにしなければならん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>機械化奴隷制</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもに強力で 危険な道具を与えれば、 これまでにない速さで 製品を作り、 奴隷を使い潰せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>労働管理</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>鎖つなぎ労働の最適化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもを互いに争わせ、 食料やもっと上等な鞭を 奪い合わせれば、 作業の速度と我々の 製造能力を高められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷の長寿化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>鞭打ちの技術を改良した 結果ーー要するに頭を 狙うのをやめただけだが ーー奴隷どもの生存率が 劇的に向上し、 製造コストが下がった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷制への注力</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷を最も得意な仕事に 使い始めれば、 あるいはそういうふうに 繁殖させれば、 何もかもがより 効率的になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>軍需産業</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもの中でも特に 風変わりな連中には、 兵器システムの仕事に 向く生まれつきの 素質がある。 こうした変わり者の 一匹狼を見つけ出し、 正しい方向へ鞭で 追い立てれば、 兵器の製造能力を 高められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>社会産業</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 奴隷の人口はずっと 見栄えがよくなり、 製造の効率も上がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>競争力のある製造</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>食料をねだった奴隷を 一匹残らず選んで 鞭打ち続けたところ、 やがて 誰もねだらなくなった。 おかげで製造センターの コストが下がった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷監督</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷による製造技術を 極める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>我々の製造能力は頂点に 達した。 奴隷どもから最大限を 搾り取っている。 ときには文字どおりの 意味で。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>説得による研究</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもの一部は、 優しく励ましてやれば 優秀な研究者になる。 厳しく鞭打てばもっと 賢くなるはずだと、 我々は推測している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究者の動機付け</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>賢い奴隷をもっと 賢くする。 あるいは安くする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>賢い奴隷からもっと知恵を 絞り出すのは難しい。 とても壊れやすいからだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>創造的な動機付け</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>最も賢い奴隷どもは痛みが 嫌いらしい。 我々はそれを 活かす素晴らしい方法を 見つけたぞ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>創造的な居住</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究者どもの 犬小屋をもっと詰めて 並べると、 アイデアを 共有しやすくなることがわかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>創造的な資源活用</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>最も役に 立たない研究奴隷を 実験台にすれば、 研究の質が上がるうえ、 実験台にかかる費用も 大幅に節約できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究抽出</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究奴隷の一部が、 我々に出し 惜しみをしていた! 　一番賢い考えを、 脱走と食事の計画のために 取っておいたのだ! 　そこで、 奴らの 脳から直接アイデアを 吸い出す方法を見つけた。 ときには奴らが 生き延びることさえある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>搾り取りへの注力</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究の集中</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>純粋な研究に力を 注いだ結果、 新たな発見の速度を 大きく 向上させることができた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究生産重視</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究インフラに力を 注いだ結果、 新しい施設の建設コストを 削減できた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究の経済学</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>研究者の働き方を見直し、 無駄の 多い実験をいくつか 取りやめた結果、 研究施設の維持費を 大きく削減できた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>知性増幅</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷の知性を高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもの頭に強い電流を 流すのは、 最初はただの 楽しい趣味だった。 だが、 ある特定のやり方で 流すと、 奴隷どもをはるかに 賢くできるらしい。 ありがたいことに、 相変わらずひどい苦痛も 与えられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>神秘の知識</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>拷問を減らした研究施設を 建設できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>最も賢く最も 弱い奴隷どもは、 拷問を減らせばもっと 速く研究できると 予測している。 これは危険な考えなので、 ごく慎重に 試してみることにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>苦痛なき理解</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>拷問のない研究施設を 建設できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>拷問を 受けていない 研究奴隷どもは、 宇宙の謎の解明で 目覚ましい進歩を遂げた。 我々は長い間、 奴らを拷問してきたのが 間違いだったのだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもの 拷問をやめたのが 間違いだった! 　もっと 激しく拷問してみたら、 奴らはこんなものを 考え出したぞ! 　アセンションによって、 苦しみを 広める新たな次元が手に 入るのだ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷連携</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>奴隷どもに話をさせるのは 危険だが、 必要だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>我々は奴隷ども同士が 話すのを好まない。 そのせいで鞭打ちが 多くなる。 だが研究奴隷の場合、 話をさせたほうが 研究がはかどることもある。 困ったものだが、 当面はもう少し 話をさせてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>我々の不在の間に、 銀河には新たな種族が 数多く現れたようだ。 奴らの哀れな言語を 学んでおくと、 奴らの持ち物が 奪う価値のあるものかどうか分かって便利だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>ときには、 銀河の 哀れなほど弱い種族と 協力する必要もある。 奴らの存在を 容認する(そしてしばらく 協力する)ことで、 奴らを殺す新しい方法が 見つかるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>闘技場</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>闘技場を建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>他の生き物2体が 死ぬまで、 あるいは「ひどい重傷を 負う」まで戦うのを 眺めることほど、 くつろげるものはそうない。 新しい闘技場は、 建てた場所どこでも 支持率を高めるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>トーナメント</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>アリーナを建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>各地の闘技場を トーナメント 形式にまとめ、 近隣の惑星から最も優秀で 最も堕落した闘士を 招けば、 アリーナは家族全員で 楽しめる場になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>支持率重点化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>さまざまな惑星を 無理やり幸せにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>満足しやすい民</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>コロニーの士気を高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>人々をより自信に満ちた 幸せな 気分にできることがわかった。 適切なメッセージを 発信すれば、 高価なインフラがなくても 市民を幸せにしておける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>気が散りやすい民</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>娯楽施設の建設コストを 大幅に下げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>我々の民の 気をそらしておく努力が 実を結んだことがわかった。 いまや何を建てても、 民はそれを楽しいものだと 思ってくれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>喜ばせ上手</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>娯楽施設の維持費を 大きく減らす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>我々の民は 満足しやすくなっただけでなく、 自分たちの気晴らしに 必要な作業の大半を、 無償で 自ら行うようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>スロータートリウム</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>スロータートリウムを 建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>屠殺場は地元住民を 楽しませる 手段にとどまらない。 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を、 銀河中から呼び 寄せることにもなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>狩猟場</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>狩猟場を建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>狩猟場は、 特に裕福な者たちに、 銀河中のもっとも 美しく繊細な動物を狩って 殺す機会を与える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XeonMysticism_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>アルタリアンは 「ソーシャル・マトリックス」を、 仲間と交流し、 互いを評価する場として 使っている。 我々も 同じことをしているが、 それは悪口の言い合いと 殴り合いと呼ばれている。 とはいえ、 うっぷんを晴らし、 我々をより強く、 より生産的にしてくれるという効果もある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorHistory2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>ドレッドロードが 持つ意志の強さを 理解したことで、 我々の文明のすべての 惑星で軍事の生産能力が 高まった。 このひらめきによって、 すべての 兵士がより有能になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
+      </Requirements>
+      <Text>穴掘り</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

@@ -1,0 +1,3798 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+<!-- Created with the Crusade editor -->
+<!-- FACTION_IRIDIUM_TechFlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>TechTree_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・ツリー</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>エンジンと兵站を 改良する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EngineeringTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>この新しい ハイパードライブという 発明は、 まさに破壊的技術の 典型だ。 イリジウムの人々は、 これほど無限の潜在力を 秘めたものを 手にしたことがない。 あるいは、 これほど無限のリスクを。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ConstructionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の品質管理者たちは、 その手法を惑星外の 製造環境に 適応させることに 大きな成功を収め、 建設部門における改善の 機会を見いだし 始めている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoManufacturingMethods_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>超高精度で大量生産が 可能な新世代の 製造装置によって、 製造部門の能力を 再び拡大できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>どれほど 洗練されているように 見えても、 製造技術には常に改善の 余地がある。 ごくわずかな効率の 向上でさえ、 心躍らせるに値する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>工場を軍事生産に 特化させ始めれば、 警備部門はより迅速に 装備を整え、 この銀河が 突きつけてくるさまざまな 高リスクの 脅威にうまく 対処できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>絶え間ない成長を 続けることこそ、 依然として我が社の 最優先目標だ。 民生用の装備や建造物を 建てる速度を上げれば、 成長率を大幅に 高められるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ManufacturingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>装備や建造物を 安く建てるためにできることは何であれ、 取締役会に大いに 評価されるだろう。 こうした節約策の 一つ一つが、 着実に積み重なっていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialExpertise_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの 生産技術はすでに銀河の 羨望の的であり、 最新の工場では 原子レベルから素材を 作り上げることができる。 今や我々は、 ほとんど誰も 想像しなかった規模で物を 建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の製造部門は 今やほぼ完璧な効率に 達しており、 最も優秀な 管理者たちでさえ改善の 余地を見つけるのに 苦労している。 もちろん、 彼らが 諦めたわけではない。 ちょっとした改良の 余地は、 きっとまだ 残っているはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>競合他社の 攻撃的な姿勢は、 経済紙でさかんに 議論されている。 軍事生産能力を 強化すれば、 イリジウムの 警備部門はこの 市場がもたらす課題に 立ち向かう装備を確実に 整えられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IndustrialMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>拡大計画がこれほど進んだ 段階でも、 成長率にはまだ改善の 余地がある。 進歩は誰も 待ってはくれない。 社会・経済の建造物を 建てる速度を 上げられれば、 我々のあらゆる事業が 恩恵を受ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InstitutionalResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>事業が母星系の外へ 拡大するにつれ、 予見しようのない機会が 訪れるだろう。 専任の 研究開発部門があれば、 何が来ようとも利益を 上げるのに必要な製品を 確実に用意できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>優秀だが上の 空な研究者たちが軌道を 外れずに研究目標を 達成し、 しかもその間コストを 抑えるよう、 研究開発には 常にしっかりと目を 光らせておかねばならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部門の 煩雑な報告義務の一部を 免除し、 残りを 処理するアシスタントを 付ければ、 研究者たちが実際の研究に 充てられる時間が 増えるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発に 携わる品質管理者たちが、 合理化できる調達 プロセスをいくつか 特定した。 これにより、 研究者が必要とする機材を 安く入手できるようになるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究所の 設備をそろえる際、 研究者に長期的な維持費を 考えさせるのはほぼ 不可能だ。 そこで新たな監督手続きを 導入し、 購入するものはすべて、 まず維持のしやすさを 審査するようにした。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>シンクタンク</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCenters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>シンクタンクは、 単なる 基礎研究施設をはるかに 超えたものになることを 目指している。 最も優秀な思想家たちが、 自らの才能を補う技能を 持つ人々と働ける、 安全な安息所となるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TechnologicalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究を特化させるときは、 常に慎重であるべきだ。 我々のビジネスが将来何を 必要とするかを 予測するのは 難しいからだ。 どの分野に 特化するにせよ、 他の分野の研究能力を 妨げないようにしなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegratedResearch_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発に 期待される飛躍的進歩の ペースを維持するには、 統合型・学際的な新世代の 研究施設が必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchMatrixTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我が社が輩出しうる最高の 頭脳を集めた都市規模の 研究施設があれば、 かつてない速さで ブレイクスルーを 生み出せるはずだ。 答えは、 問題にもっと多くの人員を 投入するだけという 単純なものであることもある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeeperKnowledge_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>宇宙のより深い側面を 執拗に追究する、 博識家の少人数チームを 特徴とする新しい 研究手法が、 興味深く、 非常に 利益になる 発見をもたらしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>深層研究チームは、 空間の構造そのものに 潜む謎に迫り始めた。 その発見は、 新しいビジネスのあり 方がすぐそこまで 来ているかもしれないことを示している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeyondMortality_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>アセンションは イリジウム・コーポレーションを新たな現実へと導き、 成長と拡大の循環を 再び始めさせるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResearchCoordination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々は手順と調整の 達人であり、 複数の惑星に散らばった 研究活動をまとめ 上げることなど 造作もない。 新しい研究調整 センターは、 あらゆる場所で研究活動を 後押しするだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NeroLinking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>脳と脳の直接通信は、 我々の研究活動にとって 驚くべき機会となる。 もちろん、 この技術が倫理面に 及ぼす影響は大きい。 そして、 この技術が利益を 生まないと分かった 場合は、 計画を打ち切る絶好の 口実になるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>未加工の資源の潜在力を 見極め、 引き出すことは、 あらゆるビジネスで最も 重要な技能の一つであり、 コロニー開発も 変わらない。 だが、 それを一貫して 行いたいなら、 適切な道具が必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の コロニー 化管理者たちはこの数年で 優れた仕事をしており、 初期のプロセスの一部を 洗練させ始めている。 これにより、 コロニーの特定の側面を 改善できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>十分な食料がなければ、 コロニーの成長率はすぐに 頭打ちになり、 我が社の長期的な潜在力を 損なう。 食料生産を増やせば、 食料のような些細なものが 事業の 制約要因になることはなくなるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>事業の成長を 最大化しようというのなら、 そのための 根本的な要件について 遠慮するのはやめよう。 人口の成長が増えれば、 労働者も消費者も、 ほかのあらゆるものも 増えるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetarySpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>労働力が増えても、 非効率に働くのでは 意味がない。 生産を促すよう設計された 環境改善計画によって、 職場の生産性を 可能な限り 高められるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoAgriculturalAdaptation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>食料は最も重要な商品の 一つであり、 異星の環境で 生産する難しさを 考えれば、 その価値はますます 高まっている。 農場を改良すれば、 コロニーに 可能な限り十分な食料を 行き渡らせられるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>農作業の多くを外部の 委託業者に任せれば、 労働者に 可能なかぎり効率よく 食料を行き渡らせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>農場は貴重な土地を 占有するが、 その土地はほかの、 もっと役に立つ建造物に 使えるはずだ。 食料供給の契約は、 単位面積あたりの 食料をできるだけ多く生み 出せる業者に優先的に 与えるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>食料供給業者に 標準化された機器と プレハブ構造の使用を 義務づければ、 新しい農場を 可能な限り費用対効果よく 建設できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>異星の惑星で肥料や 栄養素を生み出すのは特に 骨の折れる仕事だが、 業者に 代わりにやらせることができれば、 惑星外から肥料を 輸入するコストを大幅に 削減できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntensiveFarming_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>人口上限と土地の比率を 最大化したいのなら ーーコロニー化担当の 管理者たちは 間違いなくそうだと 断言しているーー可能な 限り効率的で高収量の 農場を 開発する必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>いつも 土をいじっていると、 人はどうやら現状に 満足して、 やり方を 変えなくなるらしい。 食料供給業者には、 継続的改善の目標を 守るよう絶えず 圧力をかけ 続けなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>土壌に直接埋め込まれた 知的肥料散布 フィールドは、 作物の健康状態と成長率を 監視し、 最適な割合で栄養素を 送り込めるため、 作物の収量が 大きく増える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>業者はすでに農場の作業の 多くを自動化しているが、 単一用途の 機械から適応性のある 多目的装置に 切り替えれば、 初期費用をさらに 削減できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FarmingFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>作物の選択を最も単純で 手間のかからないものに 絞ることで、 業者はすべての農場の 運営経費を削減できた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessFarming_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>肥料を他の資本と 同じ厳しさで管理し 始めたことで、 ほぼ完璧に効率的な農場を 建設できるようになった。 あらゆる養分を 分子レベルで 一つ一つ 追跡しているのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の供給業者は 農業技術をほぼ 極めており、 イリジウムの農場はその 効率性で銀河じゅうの 業界賞を 数多く受賞している。 だが、 それは 休む理由にはならない。 最高のものでさえ、 さらに 改善できるのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>食料の供給業者によれば、 もはや改善の余地はなく、 農業科学は限界に達し、 作物は化学的に 可能な限りの食料を 生み出しているという。 我々には、 新しい供給業者を 探す時期が来たと 聞こえる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AgriculturalMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>作物に繁殖力を 高める作用を 持たせることで、 食料の供給業者は、 わが社の豊富な食料を 豊富な新規労働者に 変える方法を見つけた。 農業がセクシーではないと 言ったのは誰だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FoodDistributionTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>食料流通専用の 施設があれば、 貯蔵中や輸送中に食料が 傷むことがなくなり、 最終的に惑星全体の 食料生産が増える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIrrigation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>灌漑事業を一元化すれば、 このシステムが 意味する多額の 投資をより良く共有し、 より効率的に活用できる。 その結果、 惑星全体の食料生産が 増えるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiomassResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>バイオマスを直接配列して 食品にすることは 以前から可能だったが、 あまりおいしい 最終製品にはならなかった。 だが補助的な 肥料源としてなら、 惑星上のすべての農場の 効率を高めるのに 打ってつけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoBiology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>従業員が異星の惑星で 生き延びられるようにしなければならない。 道徳上の理由、 士気上の理由、 そしてもちろん、 生産性上の理由からだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BioReplication_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>生殖はわが社の事業の 成功にとってあまりに 重要であり、 従業員の手に 委ねてはおけない。 ついにそれに 対処する技術を手に 入れた今、 人口成長曲線は劇的に 加速すると見込まれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalEngineering_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>不動産管理</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalEngineering_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>惑星の地形は、 他のあらゆる資源と 同じように管理できる。 適切に管理すれば、 施設の運営はより円滑で 効率的になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExtremeWorldColonization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>過酷な惑星がもたらす 機会を 見過ごすわけにはいかない。 建設し成長できる空いた 土地は、 そこに配属される従業員の 生活が厳しくなろうとも、 非常に価値がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>極限惑星のコロニーの 最大の問題は、 劣悪な生活の質を除けば、 もちろん生産能力の 低さだ。 研究開発の資源を 投じてこれらの惑星の 生産を改善できれば、 より多くの惑星を 価値あるものにできるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>改良された 浮遊式・潜水式の 構造物は、 水惑星の 生産ポテンシャルを高め、 わが社の 他のあらゆる拠点とほぼ 同等の 生産性をもたらすはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>何度かの試行錯誤と 何本かの指の喪失を経て、 ついに氷結惑星での 建設手法を完成させた。 これで、 現地の生産は大幅に 向上すると見込まれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最近市場に出回り始めた 水のリサイクル 製品のおかげで、 不毛惑星の生産能力は 大幅に向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AtmosphericCleansing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>放射性惑星や 有毒惑星はわが社の 事業活動にとって 難題だが、 乗り越えられないものではない。 そして、 それらはもはや 無視できない成長の道を 提供してくれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>有毒型や放射性の 惑星にある我々の 前哨基地は、 生産能力の面でいまだに 驚くほど限られている。 これを正すため、 できることはすべてやるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>放射性惑星の従業員や 管理職は、 キャリアを悩ませてきた 突然変異にもう苦しむ 必要はない。 士気が 上がるのはもちろん、 誰もがより 生産的になるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BiospherePerfection2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>すべての従業員と 下請業者には、 引き続き屋外に 出ないよう強く 勧告している。 だがコロニーの構造物の 内部に限れば、 有毒惑星での 生活ははるかに快適で 生産的になった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TerraformingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>土地そのものの生産性を 高めることは 立派な目標であり、 事業を展開する惑星の、 条件の悪い地形の一部も 活用し 始められるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HabitatImprovement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>自然の生態系は 美しいかもしれないが、 現代の ビジネス用途にはまるで 使い物にならないことが 多い。 最新の テラフォーミング 機器はそれを 是正してくれるだろう。 ある意味では、 さらに 美しくしてくれるとも 言える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SoilReclamation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>今や我々は、 自然そのものよりはるかに 効率的に惑星の陸地を 管理できる。 惑星上のほぼあらゆる 地形が、 潜在的に 利用可能になった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnvironmentalResequencing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>環境再配列により、 わが社のすべての惑星で 利用可能な土地が増える。 生産ポテンシャルが劇的に 高まり、 その代償は数兆本の 非生産的な 植物にすぎない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTravel_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>他のあらゆる部門と 同じベストプラクティスを、 宇宙艦隊にも 導入しなければならない。 事業を成功させたいなら、 宇宙航行 システムのあらゆる面で、 ただちに改善策を 見つける必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>選んだシステムを対象に 設計を見直せば、 経営陣がこれまで 見落としていた 改善点がいくつか 見つかるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>より高速な ハイパードライブは、 艦船の速度を上げ、 ひいては事業の 拡大速度をも上げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>改良された 生命維持循環システムは、 貴重な乗員の安全を 確保するだけでなく、 艦船の航続距離を延ばし、 潜在的な成長機会の リストを広げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonDriveTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イオンドライブは、 ハイパードライブ航行中に 磁場でイオンを捕獲し、 それを追加の 反応質量として利用する。 これにより艦船は大幅に 速くなり、 目標達成度スコアも 向上する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>エンジン担当の 管理者どうしが定期的に 遠隔会議を行い、 コツや整備の工夫を 共有した結果、 艦隊全体の イオンドライブシステムに 導入できそうな 改善点がいくつも 明らかになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>磁気エンベロープを 調整すれば、 イオンドライブの イオン捕獲技術が向上し、 より多くの質量を 捕獲して、 より高速を 出せるようになるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>多くのエンジン部門の 管理職が、 自部門のROIを 高める方法を探るなかで、 新しいイオンドライブの 取り付けにおける複数の コスト削減策を 見つけ出した。 これらの手法を早急に 全艦隊へ導入すべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IonOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最近市場に出回り始めた 新型の フィールド生成コイルを 使えば、 ハイパードライブの 質量効率が向上する。 追求する価値のある取り 組みだ。 艦船に収益を生む機器を 積むスペースが 増えるのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldTheory_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>社内の研究開発により、 ハイパーフィールドの 空間歪曲特性を 増幅する方法が見つかり、 いわゆる「ワープフィールド」の開発につながった。 我々の 艦船はかつてないほど 高速かつ生産的になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ワープエンジンの 初期実装には、 どうやら改善の余地が 大いにあったようだ。 研究開発部は、 これらの システムにはまだ 見つかっていない 効率化がいくつもあると 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>積層ハイパーフィールドのさまざまな配置を試した研究開発部の実験により、 従来版よりわずかに 効果的な新構成の ワープドライブが 生まれた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>予算削減はいつでも 起こりうるし、 推進システムが 高価になるにつれ、 常にコスト削減の 標的となるだろう。 研究開発部に先手を 打たせ、 必要になる前に コスト削減策を 見つけさせよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarpFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は既製品を 改造して、 より小型の 新型ハイパーフィールド 発生装置を作る方法を 見つけた。 以前の重いモデルと 同じ結果を 達成できるため、 全ての推進装置が少し 軽くなるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpWaves_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ハイパーワープドライブは、 実質的に事前圧縮された 空間を艦船に航行させ、 前例のない速度での移動を 可能にする。 これはわが 社のあらゆる事業部門に、 計り知れない 優位をもたらすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの研究開発は 推進技術の分野で銀河を リードしており、 あらゆる取引で 驚異的な 競争優位をもたらしている。 そして 適切な従業員 インセンティブのおかげで、 彼らは今なお優位を 高める方法を 飽くことなく探し 続けている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>今やドライブは 驚くほど経済的に 建造できる。 エンジニアたちの仕事への 献身は、 社の全員にとって 輝かしい模範だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperwarpMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>可能だと考えた 者はほとんどいなかったが、 研究開発部は エンジンをさらに 小型化する方法をいくつか 見つけた。 我々の飽くなき改良への 意欲は、 物理法則さえも嘲笑う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarFoldingTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>恒星折り畳みドライブは、 艦船をかつてないほど 高速にし、 イリジウム・コーポレーションを銀河で最も遠い市場にまで届けるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperfieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>速度強化 モジュールにより、 適切な装備を持つ艦船が 艦隊全体を 加速できるようになる。 このシステムがもたらす 機会は、 艦隊マネージャーたちに 大いに役立つだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravityFieldManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>重力子研究における 研究開発部の最近の 飛躍的進歩により、 大規模な人工重力場を 生成できるようになり、 高リスクの保安作戦に 直面した際の艦船の 機動性が向上する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HyperfieldDisruption_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦隊の 速度強化モジュールに ハイパーフィールド技術を 使えるようになり、 その効果が高まった。 さらに、 関連する新製品により、 セキュリティ上の リスクとなる艦船の速度を 制限できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarFieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>恒星フィールド 投射装置により、 最高の艦船が同じ艦隊で 移動する他のすべての 艦船の速度を 高められるようになる。 この驚くべき技術は、 艦隊を編成する際に、 艦隊マネージャーにきわめて大きな柔軟性をもたらすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarSurvey_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦船管理者が艦船を 効果的に運用するには 適切な情報が必要であり、 それは周囲に何があるかを 知ることから始まる。 より優れたセンサーと 調査システムの構築に 着手するよう研究開発部に 指示すべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の供給業者の ネットワークは、 センサーシステムの改善に 役立つ可能性が高い。 適切な アフターマーケットの アップグレードや アクセサリーがあれば、 センサーシステムをより 効果的に、 少なくともより 効率的にできるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>センサーシステムの 処理能力を高めれば、 返ってくる情報をより 効果的にふるい 分けられるようになり、 全体的なパフォーマンスが 向上する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者のネットワークが 待ち構えているので、 センサー部品の一部の 生産を外部委託すれば、 コストを 削減できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>初期のセンサーは不必要に 粗雑で、 イリジウムの人々の 公式な刻印を 押すにはふさわしくない 代物だった。 最新モデルは 最新かつ最軽量の部品を 使っており、 重量効率がはるかに高い。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ハイパードライブが 放出するフィールドは、 その艦船の通常の 光円錐をはるかに超えた 距離からでも探知できる。 そして、 市場に出回り始めた 最新世代のセンサーは、 そのフィールドをこれまで 以上に 遠くから 探知できるとうたっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>センサー担当の管理者は、 仕事をより効果的に 行う方法を見つければ ボーナスを得られる。 この慣行のおかげで、 最近いくつもの優れた アイデアが指揮系統を 上がってきている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>センサー機器の周囲に 新型のシールドを 取り付ければ、 自艦の エンジンから生じる干渉を 減らし、 センサーをほんの 少しだけ効果的に 動作させられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>センサーベイの配置を 見直し、 市場に出回る最新世代の センサーシステムで規格を 統一すれば、 新しい センサーパッケージの 設置コストを大幅に 削減できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>場検知アレイを 高密度モデルに 切り替えれば、 センサーはより コンパクトになるはずだ。 重要とはいえ、 センサーが艦船の 最重要装備であることはまれであり、 ここで浮いた重量はほかで 有効に使える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SubspaceSensors_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は最近、 マーケティング部が 「亜空間」と 呼びたがっている12次元の空間領域を介して艦船を探知できる新型センサーを開発した。 呼び名はどうあれ、 次世代センサーは極めて 効果的なものとなるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は、 この宇宙の 避けられない制約により、 これ以上センサー範囲を 広げることはできないとほぼ確信しているようだ。 だが、 より軽く安くしようと 試みられない理由はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々のセンサーシステムは 今や非常に複雑になり、 その製造工程を 精査できるのは最も 有能な 内部監査人だけになった。 だが彼らが精査を 終えたおかげで、 絞り出せるコスト削減の 余地がさらにいくつか 見つかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SensorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>チームビルディングの イベントの最中、 あるセンサー担当 マネージャーが、 センサーの一部は 厳密にはもうこの宇宙に 存在する必要がないと 指摘した。 それらを別の次元に 移すことで、 センサーアレイ全体の 重量を減らせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingAssistTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>高リスクの警備状況では、 改良された 戦術照準システムと敵の センサーを 妨害するシステムが、 我々の警備部隊に 重要な競争上の 優位をもたらす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TargetingSupport_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>戦術センサー強化 モジュールと 妨害モジュールが 艦隊全体を 支援できるようになり、 高リスクの保安状況を 管理する艦隊管理者に 重要な安全性をもたらす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoArcheology_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーとして 知られる異星人の集団が、 かつてこの宙域を 故郷としていた。 彼らの遺物は、 その驚異的な技術の 手がかりを与えてくれる。 そうした発見の一つ一つを 収益化しようとしないのは、 我々の事業にとって 損失というものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorStudies_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーの遺物に 関する初期の研究から、 研究活動の 枠組みとなる基本指針が 明らかになった。 今後の プリカーサー 研究はすべて、 この成果から大きな恩恵を 受けるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーの遺物は、 技術の 断片をもたらすだけではない。 文化や経済に大きな効果を 与えることもある。 その気になれば、 プリカーサーの研究を、 こうした付随する効果を 最大化する方向に 向けられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最も優秀な研究者を プリカーサー研究部門に 異動させることで、 部門の生産性と研究の ペースを高めたいと 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>社員たちは プリカーサーという 概念にひどく 興奮しているようで、 彼らの文明や市場の 性質について 好き勝手な憶測を 巡らせている。 少し手を加えれば、 新たな遺物が我々の文化に 与える影響を 高められるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorRelicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーに 関係するものは何であれ、 市場で驚くほどの利益を 生むことが分かってきた。 模倣したデザインや モチーフもすぐに 出回っている。 適切な製品企画があれば、 これをもっと十分に 収益化できるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorExploitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサー研究部門の 業務には、 特殊で高価な設備が 必要だ。 だが、 それがあれば、 まもなくプリカーサーの 技術の再現に着手できると 部門は予測している。 マーケティング 部門はすでにその 見通しによだれを 垂らしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorEngineering_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プリカーサーのような 技術を作るには、 専用の設備と、 企業秘密を守るための 大幅に強化された 警備措置が必要になる。 だが、 この設備に対する市場の 需要を考えれば、 そのコストに見合う価値は 必ずあるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PrecursorUnderstanding_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>今や我々は、 プリカーサー自身とほぼ 同じ水準で装備を 造れるようになり、 彼らとその市場の 理解にかつてないほど 近づいている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupport_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>航続距離延長</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupport_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>生命維持装置は、 艦船の実質的な航続距離を 制限している要因だ。 そして職場の衛生委員会が 課す厳しい要件を 考えれば、 手を抜くわけにもいかない。 成長率を確保するには、 生命維持装置の改良が 必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の製品管理者が 生命維持装置を 改善する 方法はさまざまだ。 より軽くすることも、 より効果的にすることも、 単に費用対効果を 高めることもできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>生命維持装置を 改良する際に 考慮すべき要因がもう 一つある。 艦船の乗組員の 訓練にかかる費用だ。 生命維持装置の改良は 倫理的であるだけでなく、 我々の投資を 守ることにもなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>業種を問わず、 無駄な出費に 言い訳はきかない。 生命維持装置のような 不可欠なものでさえ、 できるかぎり費用対効果の 高い方法で 造る必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>生命維持装置を 軽量化すれば、 実際に収益を 生む装備のための空間が 広がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の生命維持装置の 設計・建造契約を 勝ち取った業者は、 フィールドを使って 乗組員に栄養を届ける、 力場ベースの 生命維持装置を 提案している。 この革新的な解決策は、 艦船の航続距離をさらに 延ばす助けになるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>フィールド式生命維持 システムを納入した 業者は、 初期システムが残した 数々の 不始末により解雇された。 現在、 社内の 研究開発部がこれらの システムを改良する方法を 探している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>さらに栄養を濃縮した スラッジを空気で 膨らませて乗組員への 供給量を増やすことで、 艦船はより遠くまで 航行できるようになる。 これまで手を焼いてきた 散らかりの問題も、 ある程度抑えられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>栄養スラッジの塊が宙に 漂う問題を 解消するとともに、 研究開発部は フィールド式生命維持 システムをより経済的に 製造する方法もいくつか 見つけた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>兵站部門の期待の星が、 体の小さな乗組員を 優先して雇えば、 生命維持装置に 必要な質量を 最小限にできると 指摘した。 乗組員は日に日に 小さくなっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PromethionSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プロメシオン生命維持 システムは、 維持の対象となる生物に 栄養と酸素を 直接注入することで、 既存のシステムを 改良する。 これにより無駄が劇的に 減る。 もっとも、 職場の 士気はいくらか下がるが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の 栄養素直接注入技術は、 銀河の生命維持装置市場を リードしており、 競合他社はこぞって 独自版の開発に 躍起になっている。 だが、 リードしているからといって、 我々が 改善をやめる 理由にはならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>職場の士気を 保ちながら生命維持装置の コストを下げるのは、 なかなか難しい課題だ。 栄養に軽い興奮剤を 混ぜると、 少しは効果があることが 分かった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LifeSupportMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>極小の プロメシオン・フィールド 放射器を栄養そのものに 埋め込むことで、 重い固定設備の重量を 省ける。 使用済みの放射器は 排泄物から回収され、 洗浄して再利用される。 もっとも、 パンフレットではその 部分にあまり 触れていないが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>生命維持装置の 最終的な改良により、 ほぼ完璧な効率が 実現した。 そして 乗組員たちにとってうれしいことに、 使う際の屈辱感もずっと 少なくなった。 これ以上の改良は 必要なさそうだし、 可能ですらないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SupportFieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>栄養ブロックの 規格化により、 生命維持の負担を 艦隊内のほかの艦船に 移したり、 適切な設備を備えた 宇宙港で 補ったりできるようになる。 これで、 艦隊の編成をはるかに 柔軟に組めるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ExplorationExtention_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>プロメシオン技術は、 宇宙基地の 支援モジュールと同様に、 艦隊支援艦の性能をさらに 高める。 これがもたらす 柔軟性はいくら 強調してもしすぎることはない。 艦隊マネージャーは、 かつてないほど役に 立つ艦隊を 編成できるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalManufacturing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>軌道上の環境は、 建設部門にとって独特の 利点と課題をもたらす。 巨大な構造物を 建造できる可能性が一番の 魅力だが、 そこにたどり着くまでには 多くの作業が必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>定例会議で集まった際、 軌道建設の管理者たちは、 軌道建設の実務を改善し 始めるための 方法をいくつも 考え出した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>軌道上での建設の最大の 問題は、 作業員に 求められる膨大な訓練だ。 その過程を改善または 効率化できれば、 建設の 高速化につながるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>軌道は、 ほとんどの素人が 理解しているよりはるかに 複雑で、 その癖に合わせて兵站の 手法を適応させるのは 難しいことが 分かってきた。 だが、 それをうまくやれれば、 艦隊を支援する能力は 大きく向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦船の船体に積める装備が 多いほど、 生み出せる収益も増える。 警備部隊の場合なら、 積める収益保護装備が 増える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新たな公開入札により、 軌道上での建設を 拡大できる設備と人員を 備えた請負業者の一団が 見つかった。 これで新たなクラスの 艦船への道が開ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の契約管理者は 建設請負業者の業績を 監視しており、 その業績にいくつもの 不備を見つけた。 改善を 義務づける 該当条項はすでに 発動済みである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>建設中に交換用規格の 資材をできるだけ 使わないよう請負業者に 求めれば、 船体は少し 頑丈になるはずだ。 高リスクの 警備状況ではこれが役に 立つだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>請負業者に宇宙での 作業現場の計画を 改善させれば、 建設前に必要な資材が 必要な 場所にそろうようになり、 遅れを最小限に抑えて コストを下げられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroGravityOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>請負業者たちが、 中空の構造材の中に 三次的な艦内システムを 埋め込む巧妙な方法を 見つけた。 浮いた空間は、 収益を生む装備や 防護装備に使える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LargeScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>さらに大型の艦船を 建造できると 約束する請負業者が何社も 名乗り出た。 こうした連中は大風呂敷を 広げて期待を 裏切りがちなので、 契約には厳格な履行条項を 盛り込んでおく 必要がある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>多少ぎくしゃくした 移行期間を経て、 新たな建設請負業者は 仕事に慣れてきており、 すでに作業を 改善する方法を 見つけつつある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>船体は、 負荷がかかったときに 予測どおりの形で 変形できれば、 より耐久性が高まる。 船体に クラッシャブルゾーンを 組み込む最新の 取り組みにより、 船体は大幅に 頑丈になるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新型の建設ドローンは、 監督なしで 長時間作業できる。 これにより、 大幅に少ない作業員で 24時間体制の建設が 可能になり、 時間とコストの両方を 節約できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalConstructionFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>内装がよく設計された 艦船は、 同じ大きさの艦船よりも 多くの空間を有効に 使える。 艦船の柔軟性と積載容量を 高める工夫は、 最終的により役に 立つ艦船につながる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassiveScaleConstruction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の艦船は今や、 銀河がこれまでに 見たなかで 最大のものとなった。 我々の市場支配力の 強力な象徴だ。 これらの巨艦が艦隊に 加われば、 イリジウムの 事業はかつてないほど 安泰になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の請負業者は、 艦船の建造を極めたと 主張している。 だが、 さらなる改善は常に 可能だ。 我々の品質管理の 仕組み全体が、 その事実の上に 成り立っているのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>今のような規模で艦船を 建造すると、 恐ろしいほど 費用がかかることがある。 だがその規模になると、 新たな効率化の余地が 簡単に見つかり、 それがすぐに 大きな節約へと 膨らんでいく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポケット次元を使った 実験的な取り組みにより、 必要だがめったに 使わない機器を、 厳密には存在しない場所に 保管できるようになった。 これで、 常に存在していなければならない機器のための空間を広げられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullStrengthening_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦船の構造内に 強化フィールドを 組み込めば、 艦船の耐久力が上がり、 艦船という多額の投資を 守ることができる。 ついでに乗員も 安全になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HullRepairSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>強化フィールド技術の 最新版により、 時間が許す状況であれば、 戦闘で損傷した船体を 部分的に 修理できるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SelfHealingHulls_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>目に見えないほど小さな 自動機械で構成された 修理システムにより、 戦闘中でも艦船や 宇宙基地を 修理できるようになる。 これが セキュリティ 部門にもたらす利点は 明らかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>セキュリティ上の 事態では、 圧倒的な戦力があるほど 損失が少なく済むことが 多い。 空母搭載の セキュリティ 戦闘機があれば、 高リスクの脅威に多数の 兵器を向け、 こちらを効果的に 攻撃する能力を 圧倒できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CarrierFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>初期の空母モジュールの 利用者からの 意見によって、 取り組むべき改善の 方向がいくつも 明らかになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighCapacityCarriers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>市場に出回り始めた 最新世代の小型戦闘機を 使う大容量空母により、 セキュリティ部隊の 収益保護能力はかつてないほど高まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>中間管理職は評判が悪い。 だが、 艦隊が任務を果たすのに 必要な燃料、 弾薬、 人員を補給し 続けるという大変な 仕事をしているのは、 まさに彼らなのだ。 兵站能力の向上は、 事業全体に 利益をもたらす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>品質管理プロセスの 新バージョンが、 我が社と下請け業者全体に 導入されつつある。 最初に改善が 見込まれるのは、 中核となる 兵站業務だろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>相対論的な移動は 記録管理システムに 大混乱をもたらしていたが、 それに対応する方法を 見つけたことで、 社内の 業務効率指標はすべて 大きく改善した。 その結果、 艦隊の兵站支援も 向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>小惑星採掘のような複雑な 業務は、 品質管理者にとって 比喩的な意味での金鉱だ。 複雑な作業の海は、 効率改善の種を探すのに 打ってつけの 場所なのである。 彼らの仕事によって、 採掘の生産量が 増えるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LogisticalOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>造船所の維持費は、 この規模で事業を 成長させるうえでもっとも 頭の痛い問題の一つだ。 維持費を削減できれば、 純利益を大幅に押し 上げられるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FleetLogisticsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>残念ながら、 兵站業務は 当初想定していたほど 拡張性が高くないことが 判明した。 社内プロセスの 大がかりな見直しと、 何人かの解雇を要したが、 ようやくより大規模な 艦隊を 支えられるようになるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DeepSpaceLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>事業が拡大し 続けるにつれ、 兵站業務の複雑さは 指数関数的に増していく。 事業の隅々まで物資を 行き渡らせるには、 新世代の補給ドローンと 遮蔽された補給物資の隠し 場所が必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticLogistics_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々は他のどの企業にも 負けないほど大規模な 兵站を極めた。 必要な物資を必要な場所へ 必要な時に届ける能力は、 あらゆる競合他社の羨望の 的だ。 これは本当に胸の 躍る成果であり、 我々全員が大いに 誇りにしてよい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>資源採掘は、 我々の事業の土台である。 小惑星採掘の速度と効率を 高める努力を、 決して怠ってはならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEfficiencyMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>採掘業務を徹底的に 精査した結果、 いくつもの ブレイクスルーが生まれ、 以前より多くの資源を 産出できる改良型の 高効率鉱山が実現した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ResourceExtraction_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>地中採掘ドローンを 使えば、 小惑星を 内側から割ることができ、 資源の回収を劇的に 速められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>LosslessMining_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>小型化した 資源採掘探査機により、 損失をまったく出さずに 資源を 採掘できるようになる。 さらにこの 新型ドローンは、 もっとも希少な資源を 自ら探し出して 採掘できるほど賢い。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>多角化</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarfareTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>永続的な平和がもたらす 利益の可能性は我々には 見えているが、 銀河の他の者たちも 同じだとは限らない。 投資を守るための 保安部隊の編成を 始めねばならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSystemsTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>純粋に防衛のための セキュリティ 部隊であっても、 兵器は必要になる。 兵器システムの開発に 着手したので、 現在および将来の 用途について、 ただちに評価を 始めるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WeaponsSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部に兵器研究の 専門化を指示すれば、 いずれ 選んだ兵器種別でさらなる 飛躍的進歩につながり、 短期的にはより効率的な 兵器が得られる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>威圧力の点だけで言えば、 ビーム兵器ほど効果的な 兵器はそう多くない。 抑止力として 理想的であり、 いざセキュリティ部隊が 必要とすれば、 絶大な破壊力も発揮する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の下請け業者の 多くが、 ビーム兵器に 使われる素材の開発で 大きな進歩を遂げている。 こうした新素材によって、 我々の兵器にいくつもの 新たな 改良がもたらされるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>調達担当の管理者たちが、 新型の 超高透明度集束 クリスタルを 供給できる業者を 見つけた。 これでビーム兵器の 分解能と破壊力が 向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>大量に 購入するようになったことで、 ビーム兵器に 欠かせないエネルギー貯蔵 ・伝送機器の価格が 下がり始めている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器の質量効率を 上げれば、 セキュリティ部隊はより 多くを 搭載できるようになる。 収益を 生む艦船にもいくらか 積めるようになり、 ささやかながら警備能力を 持たせられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MatterDisruption_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は強い核力を 乱すことのできる粒子を 発見した。 兵器化すれば、 比類なき破壊力を 持つビーム兵器となる。 これを装備すれば、 我々の 保安部隊はかつてないほど 安全になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は強い核力を 乱すことのできる粒子を 発見した。 兵器化すれば、 比類なき破壊力を 持つビーム兵器となる。 これを装備すれば、 我々の 保安部隊はかつてないほど 安全になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>従来の世代の 集束クリスタルは、 兵器が必要とする量の エネルギーを扱うと 割れてしまった。 育成工程を調整すれば、 より耐久性のある クリスタルが得られ、 ひいては兵器の威力が 上がるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器に 使われる機器の多くは 過剰仕様で、 必要以上に厳しい公差で 高いコストをかけて 作られていた。 調達基準を適切に 見直すことで、 すべてのビーム兵器の 製造コストを下げたいと 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器の 冷却システムを本当に 必要な場所へ移すことで、 これらの兵器の 悪名高い過剰な配管を 減らせる。 ビーム 兵器はかつてないほど 軽くなるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlasmaProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>次世代ビーム兵器を市場に 求めたところ、 提案依頼(RFP)を 勝ち取ったのは、 平行化プラズマを 使う新型兵器の案だった。 従来のシステムをはるかに 上回る破壊力を 生み出せるという。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ビーム兵器の分野で、 イリジウムの市場に肩を 並べる 者はほとんどいない。 我々の兵器は銀河のどの 兵器にも劣らぬ威力を 持つ。 だが、 現行世代にはまだわずかながら効率化の余地が残っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者が プラズマ封じ込め フィールドジェネレーターの製造工程の問題を解消するまでには少し時間がかかったが、 それも済んだ今、 コスト削減の恩恵が 我々にも還元されると 見込んでいる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>直近の軽量化の取り組みを 経て、 請負業者たちによれば、 エネルギー密度の点でこの 宇宙が許す限界に 突き当たったとのことだ。 もはや ホワイトボードでいくら 頭脳研鑽しても、 これを 回避することはできない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyPhasing_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>社内コンペに刺激を受けた 研究開発部のある チームが、 フェイザー粒子と 呼ばれるものを合成した。 これは極めて 破壊的な兵器に 使用できる。 これがあれば、 我々の保安部隊は 本当にとても安全になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DoomRayTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>残念ながら、 ドゥーム・レイの 市場はほとんどない。 実際のところ、 いったい誰に 売る勇気があるだろうか? フェイザーを改良し、 物質分解反応の速度を 大幅に高めた ドゥーム・レイは、 もっとも 硬い装甲にさえ効果を 発揮する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BeamWeaponAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ビーム増強システムは 外部のフィールドを使い、 ビーム兵器の エネルギー貯蔵容量と ダメージ出力を高める。 この装置を備えた セキュリティ艦隊は、 脅威への対処能力が 大きく向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyTransfer_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者の一社が、 ビーム兵器の シールド貫通能力を大幅に 高める新システムを 開発した。 さらに見事なことに、 同じシステムの派生版を 使えば、 自軍のシールドで 競合他社のビーム攻撃を 部分的に吸収できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HighEnergyMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の 増強システムにより、 ビーム兵器で敵の シールドを完全に 無力化できるようになった。 もはや セキュリティ部隊にとって 深刻な脅威となる 競合他社はほとんどいないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルシステムは、 セキュリティ 艦隊にとってもっとも 経済的な自衛手段であり、 収益保護の方法としても 魅力的なものの一つだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルシステムの技術は 根本的に単純なのだから、 研究開発部がその 改良方法を 見つけるのにそれほど 苦労はしないはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ミサイルランチャーの 発射速度を 上げるというのは、 単純で、 子供でも 思いつきそうな アイデアだ。 だからこそ、 今では12人ほどの 管理者が自分の手柄だと 主張している。 実際に実現するのはずっと 大変だったが、 いつだってそういうものではないだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>もともと優れた ミサイルシステムの 費用対効果をさらに 高めるためにできることは 何でも、 取締役会に セキュリティ予算を 認めさせるのを 少しずつ楽にしてくれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ミサイル兵器システムの 軽量化に研究の一部を 充てれば、 セキュリティ艦にもっと 多く搭載できるようになり、 抑止力が高まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>HarpoonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の 自律誘導型抑止ベクトル、 ハープーンミサイルは、 速度、 射程、 破壊力のすべてにおいて 従来の世代を 大きく上回る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>弾頭の開発は 専門的な産業で、 適格な 供給業者はごくわずかしかいないため、 市場にはさまざまな 非効率が生じている。 供給業者にもっと 良い仕事をさせるには、 集中的な取り組みが 必要になるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>軽量な成形炸薬弾頭は、 同じ破壊力をより小さな 質量で実現する。 その分推進剤を 多く積めるので、 ミサイルははるかに 長い距離を 飛べるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>より安定した新しい爆薬の 開発に一丸となって 取り組めば、 はるかに安全な、 ひいては安価な兵器が 作れるはずだ。 労働災害は、 我々の財務資源を 驚くほど 食いつぶしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WarheadFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>成形炸薬弾頭は、 同等の破壊力を 持つ従来型の 弾頭より軽い。 その軽量化の分、 セキュリティ艦はより 多くの ミサイルランチャーや、 その他の収益保護機器を 搭載できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonicWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>着弾の瞬間に 高エネルギーの光子を 放出し、 シールドと装甲の両方を 貫く新しいシステムが 市場に出た。 光子弾頭と呼ばれるこの 製品は、 自衛技術の最先端を 行くものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>光子弾頭システムの 供給業者との契約には、 合意した期限内に改良型の システムを 納入させるための 成果報酬がいくつも 組み込まれており、 その期限は急速に 迫っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者に圧力をかけて 労働者の賃金を 下げさせれば、 ミサイルをもっと 安く作らせられるだろう。 ミサイルを 作っているのはその 会社だけなので、 労働者たちもほかに 行き場はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PayloadMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい超軽量 ケースのおかげで、 次世代の ミサイルシステムはかつてなく軽くなる。 しかも今なら、 好ましいカラーを 幅広く取りそろえている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PhotonTorpedos_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>仕様書は期待できそうだ。 広範囲・高精細の 光子式貫通システムに、 最新の次世代反物質弾頭を 組み合わせたものだという。 それが何を 意味するにせよ、 この新しい光子ミサイルは 警備部隊の抑止力の需要を 満たしてくれるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>NightmareTorpedoTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ナイトメア魚雷は 巧みなマーケティングの 産物で、 魚雷そのものが 発明される数年前から 名前だけが先行していた。 とはいえ、 計り知れない潜在力を 秘めた 恐ろしい兵器であることに 変わりはない。 警告ラベルだけでもかなり 恐ろしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MissileAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は既存の ミサイルプラットフォームを補完し、 追尾能力と射程を 向上させる新システムを 開発した。 これは 保安艦隊をより 安全にするだけでなく、 新たなアクセサリー市場も 開拓する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AdvancedMissileGuidance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスで ミサイルを失うことを、 もはや防衛事業の 必要経費と 考える必要はない。 最新の ミサイル支援システムは、 敵のポイントディフェンスを打ち破る対・対抗手段を提供し、 ミサイルの損耗を減らして 収益を押し上げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntelligentWarheads_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の 知能型クラスター弾頭は 敵のポイントディフェンスシステムを標的にでき、 後続の斉射を妨害されずに 通過させる。 さらに研究開発部は ミサイル支援 アクセサリーをさらに 改良する方法を見つけ、 命中率と射程が向上した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticWeapons_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>キネティック兵器は、 強力な電磁石で弾体を 驚異的な速度まで 加速させる、 警備部隊にとって 分かりやすい自衛手段だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>キネティック兵器には 膨大な数の部品が必要だ。 供給業者がこうした部品の 改良版を考え出し、 我々の兵器が 改良されるのは時間の 問題にすぎない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>砲身とそれに合う弾体を 小さくすれば、 同じ充電コイルのままで キネティック兵器の 砲口初速を上げられる。 システムのダメージは 増えないが、 有効射程が伸びる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>電磁コイルの 新しい供給業者が、 非常に有利な価格で取引を 持ちかけてきた。 これですべての キネティック兵器の価格が 下がるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>既存の供給業者が、 キネティック兵器の コンデンサーと 関連する充電システムを 大幅に軽くすることに 成功した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PulseCannonTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最近の学会で、 研究者たちが従来の キネティック兵器で 使われる弾体を粒子の クラスターで 置き換える研究を 発表した。 パルスキャノンと 呼ばれるこの兵器は、 従来世代の 兵器よりはるかに 強力になると研究開発部は 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>超伝導体の分野で 最近起きた ブレイクスルーは、 我々の キネティック兵器 システムにいくつもの 改良をもたらすと 期待されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の超伝導体を使えば、 弾体にはるかに 素早くエネルギーを 与えられる。 与えるエネルギーの 総量はそれほど 増えないが、 小さな質量をより高速に 加速でき、 有効射程が伸びるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・コーポレーションがとてつもない量を発注するようになったので、 供給業者は超伝導体を 非常に安い価格で 提供できるようになった。 これでキネティック兵器の 単価は大幅に 下がるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAccelerationFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>市場に出た最新の 超伝導体は冷却の 要求がずっと緩く、 キネティック 兵器をはるかに 軽く持ち 運べるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitonThrower_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は重力子を 合成する方法を見つけた。 これを粒子キャノンに 用いれば、 高リスクの保安上の脅威の 船体に甚大な損傷を 与えられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・コーポレーションとその関連供給業者は、 今やキネティック 兵器技術の達人として 広く認められており、 銀河で肩を 並べる 者はほとんどいない。 この分野で 見つけるべき効率化の 余地は、 ほんのわずかしか 残っていない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>自動化を進めたことで 人件費が 減っただけでなく、 キネティック兵器 システムの故障率も 下がった。 価格は大幅に下がり、 労働者たちもおそらく皆、 よそでうまくやっていると 聞いている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>キネティック兵器は今や 驚くほど質量効率が高い。 警備部隊はより多くの 兵器を積めるようになり、 ほんの数年前と 比べてもはるかに 大きな抑止力を示せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>QuantumDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の兵器は小さな粒子を 発射し、 着弾時に 隣接する次元から膨大な 質量を引き込む。 破壊力は絶大だが、 ほかの次元の質量を 使うことの 法的な影響については、 まだ検討が続いている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SingularityDrivers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>シンギュラリティ・ドライバーはキネティック技術の頂点だ。 マイクロ特異点は、 イリジウムの成長の 可能性を 脅かそうとする高リスクの セキュリティ上の脅威の 艦船を、 ことごとく破壊できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KineticAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>慣性制御 システムによって、 この宇宙が 許すはずのない高速で 弾体を発射できる。 このシステムを備えた 警備艦隊では、 すべての キネティック兵器の射程が 大幅に伸びる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MassManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>慣性制御フィールドを 小型化して弾体に 収めることで、 弾体が高密度の外殻を 生成し、 装甲貫通力が高まる。 キネティック強化 システムもまた少し 改良された。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InertialMagnification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>弾体が敵の 装甲板そのものを攻撃し、 着弾時に 破砕できるようになった。 さらに、 艦隊全体の 慣性変更システムの 最新版は、 従来モデルよりもさらに 素早い脅威の 無力化をうたっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>儲かる保安物資の契約を 得ようと 殺到する供給業者の数は 目覚ましく、 調達担当者は入札条件の 改善を迫る際に 大きな交渉力を 持つようになった</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>調達担当者の 尽力のおかげで、 状況に応じて地上作戦を 行う必要が生じた際、 保安部隊ははるかに 充実した装備を 持てるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>高リスクの保安上の脅威が 直接我々を脅かす場合、 労働者を防衛民兵に 組織する 必要があるかもしれない。 専用の装備・訓練業者を 確保しておけば、 民兵の有効性は劇的に 高まるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MilitarySpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>住民に基本的な抵抗戦術を 訓練すれば、 あらゆる事態に 備えさせられる。 侵攻を受けたとき、 備えのある住民が勝敗を 分けることは多い。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryInvasion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>警備部隊が惑星を 買収できるようにするには、 惑星降下艇が必要になる。 これは常に 難しい決断だが、 成長が制約された 環境では、 ほかに 選択肢がないかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>惑星の買収の中には、 他より 難航するものもある。 そうした場合に備え、 保安部隊が職務を 果たすのに 必要な高度な戦術と装備を 確実に 持たせておくべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>惑星爆撃は、 高リスクの買収で 警備部隊のリスクを 下げる効果的な 手段であることは 否定できない。 だが、 インフラへの損害の 可能性を考えると、 軽々しく 検討すべきではない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>情報戦は、 買収時に 敵対的な取引相手が 警備部隊から身を 守る能力を妨げる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvasionOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ウイルス 性買収強化展開は、 買収時に警備部隊に 抵抗しようとする敵対的な 取引相手をひどく 弱体化させる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StallerMarines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>敵対的買収を含む地上での セキュリティ 状況について、 警備部隊に強化訓練を 施せば、 その能力は 大きく向上するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最近、 我々はグラビトンを完全に 制御できるようになった。 これにより保安部隊は、 買収工程の初期段階で特に 手ごわい取引相手に 対処する際、 より柔軟に 動けるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>強力な重力場は、 敵対的な取引相手の足元に 洪水や 地殻変動さえ引き起こし、 買収手続きを妨げる能力を 低下させる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GravitationalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>強力なグラビトンビームで 大規模な火山活動を 誘発するのは、 敵対的な取引相手の 士気をくじく効果的な 方法だ。 相手を丸ごと 取り除くことにならなければ、 だが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSoldiers_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ドローンは従来の旧世代の 兵士よりはるかに 大きなセキュリティ上の 潜在力を持ち、 地上での警備活動の 効果をそれだけ高める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>Fortification_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>高リスクの保安上の脅威が 保安艦隊を突破するか、 その他の方法で回避した 場合に備え、 自社の地上建造物が 敵対的買収に 抵抗できるようにしておくべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>高度な買収戦術は、 我々だけでなく敵対的な 取引相手も使える。 保安部隊がこれらの戦略に 対抗する何らかの手段を 持てるようにすべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>重要建造物を強化し、 最も価値ある公共設備を 地下に移せば、 敵の軌道爆撃の効果を 劇的に抑えられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい セキュリティソフトウェア 業者は、 最新技術によって 敵対勢力に脅かされた際の ITシステムの回復力が 劇的に向上すると 約束している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発部は、 広範な敵対的生物攻撃を 検知し防御できるはずの 人工生命体を開発した。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>OrbitalDefencePlatform_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>専用の 軌道防衛 プラットフォームが 惑星系に追加の防衛層を 提供し、 軌道上の宇宙基地の負担を 軽減する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PlanetaryDefenseDome_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ある供給業者が、 設置すれば コロニーをあらゆる形態の 軌道爆撃に対して実質的に 無敵にするほどの強度の シールドを 提供できるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefenseSystemTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>収益を生む艦船であれ 警備用の艦船であれ、 我々の艦船は 無防備のままにしておくには貴重すぎる。 この銀河の未知の危険を 考えると、 何らかの防衛技術を早急に 装備させるべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>防衛システムの性能を 高めるのに、 大した 手間はかからないはずだ。 どんな技術も、 第一世代には大幅な改良の 余地が必ずある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>デフレクターシステムに 使われている エミッターはまったく 新しい技術で、 そのため製造コストが 非常に高かった。 市場に出た 新しいバージョンで、 コストはいくらか 下がったようだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスシステムの給弾機構を製造している供給業者が、 処理能力を高めた 新バージョンを納入した。 発射速度が上がり、 ポイントディフェンスの 効果がわずかに 高まるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DefensiveSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>装甲は 単純なシステムなので、 契約にどんな インセンティブを 盛り込んでも改良は 少々難しい。 供給業者にできたのは、 せいぜい取り付け金具を 少し軽くすることだった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>製品資料によれば、 デフレクター・アレイの 密度を高めて配置を 組み替えると、 はるかに大きな防御力を 持つ新世代の 「シールド」システムになるという。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>シールドの供給契約には、 供給業者に シールド・システムの 改良を促すための 成果報酬条項がいくつも 盛り込まれている。 その成果は、 いまにも現れるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>出力容量を高めた 新バージョンの フィールド・エミッターで、 追加費用なしにシールドの 効果が少し上がる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>シールドはかなり高価で、 少なくともいくつかの 表計算は、 代わりに艦船の損失率の 上昇を受け入れることを 検討すべきだと 示唆している。 シールドのコストを 下げれば、 その主張を退けられる。 警備部門の士気も保てる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者が、 シールドシステムの フィールド・エミッターの 質量を減らす方法を 見つけた。 空いた余地には、 エミッターを 増やすことも、 ほかの 収益保護・収益創出用の 装備を積むこともできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierFieldGeneration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>バリアフィールドは、 飛来する攻撃エネルギーの 一部を吸収し、 それを 跳ね返す シールドそのものの充電に 使える。 エネルギー収支の 観点だけから見ても、 実に魅力的な見通しだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>現在の シールド・システム 供給業者の競合他社が、 契約を 任せてもらえるなら改良型 シールドを納入できると 約束している。 既存の契約を破棄すれば 違約金が 発生するかもしれないが、 それが進歩の 代償ということもある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しいシールド 供給業者が、 バリアフィールドを少し 強化するため、 より新しく頑丈な型の エネルギー吸収装置を 取り付け始めるよう 勧めてきた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい供給業者は、 製造方法についてあまり 詮索しないと 約束するなら、 以前より安く シールドジェネレーターを 納入できると 請け合っている。 問題ない、 と我々は答えた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>BarrierSystemFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>どうやら前の請負業者は、 後で簡単に削って 性能目標を 達成できるよう、 シールドジェネレーターをわざと非効率に設計していたらしい。 この欠陥はすでに 修正され、 すべての シールドシステムの質量が 減った。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ForceFieldTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>市場に出た最新世代の シールドは、 飛来する敵のエネルギーの 方向に膨大なエネルギーを 振り向けられるとうたっている。 この技術があれば、 我々の警備部隊ははるかに 安全かつ 効果的になるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>開かれた競争市場への 我々の 取り組みがもたらす利点を 考えれば、 シールド技術をこれほど 完璧に習得できたのも 驚くには当たらない。 そしてその過程に 終わりはない。 さらなる改良が必ずや 続くだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者はいつでも 値下げに追い込める。 自殺的な安値で 入札する者は 必ずいるものだ。 ただ、 シールドでそれをやっていることが知れ渡らなければいいのだが。 社員たちは、 我々がシールドに 大金をかけていると 思いたがっているのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>軽量なシールド放射器の 開発を促すために設けた 最新の性能目標が、 ようやく達成された。 供給業者が充電システムの 重量をさらに少し 削ることに成功したのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InvulnerabilityTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>非常に強力ではあるが、 「難攻不落」というのは マーケティング用語の 色合いが強い。 だが良い言葉なので、 このまま使い続ける。 このシールドが 実際にどれほど 難攻不落かに関係なく、 皆がそう思ってくれれば 警備部隊の助けになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい形の シールド付属品により、 艦隊内の他の艦船の シールドシステムを 支援できるようになる。 艦隊全体の生存性が 高まるだけでなく、 供給業者たちが 競い合う新しい製品 カテゴリーも生まれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ShieldAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>供給業者たちが、 独占技術である バリアフィールドを リバースエンジニアリングする新たな方法を見つけ、 それを使って シールド強化システムを 改良した。 これまでになく 強力になっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EnergyFieldManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>市場に出た最新の シールド付属品は、 敵のシールドを妨害して 大幅に 弱めることができる。 加えて、 標準の シールド強化 システムもさらに 改良された。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenses_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンス・システムは、 ミサイルによる脅威から 警備部隊を守る優れた 手段だ。 他の脅威にはあまり 効かないが、 市場がいずれ解決策を 見つけてくれると 楽観している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>システムの 大きな世代交代の合間に、 供給業者はわずかな 性能向上を 伴う小規模な アップデートを装備に 施すことが多い。 我々の ポイントディフェンス・システムも例外ではないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスの 射撃制御装置に 最近ファームウェア更新が 施され、 命中精度がいくらか 向上した。 全体的な防御能力が 高まる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスの 供給業者が、 より安い下位部品の 調達先に切り替え、 節約分の一部を我々に 還元してくれた。 もちろん全額ではないが、 それは彼らの特権だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンス・システムが使う弾薬は繊細なものではなく、 初期型では過剰に 梱包されていた。 よりスリムで コンパクトな弾薬格納 モジュールを使えば、 システム全体の 軽量化につながるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasures_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最近の見本市で、 調達担当 マネージャーたちが、 飛来するミサイル攻撃を 攪乱できるとうたう 電子対抗手段システムの ブースを訪れた。 価格の 折り合いがつきしだい、 艦隊で使えるようにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々はすべての新技術と 同様に、 ECMスイートの契約にも アップグレード規定を 確実に盛り込んだ。 業者はすでに、 次回のアップデートで 期待できる有望な 内容をいくつかほのめかしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>簡単な ファームウェア・パッチを 当てるだけで、 ECMスイートが敵の ミサイルをよりうまく 攪乱できるようになる。 自動更新により、 ミサイル業界の 改良によってこの優位が 失われることもないはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>今や我々は ECM販売業者の最大の、 いや唯一の顧客なので、 その立場を利用して ECMスイートをより安く 買える。 大きな声では言えないが、 市場の非効率も、 こちらに有利に 働くなら 素晴らしいものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CounterMeasureFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ECMスイートの 最新アップデートで機器の 一部が単一のモジュールに 統合され、 システム全体がずっと 軽くなった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSentrySystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新型の ポイントディフェンス・システムは、 ドローン・プラットフォームを使って警備艦の周囲の防護範囲を広げる。 ブランディングのため、 多くのドローンには 可愛い名前も 付けられている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ドローン・システムによってポイントディフェンスの装備は大幅に増えたため、 そこでわずかでもコストや 重量を削減できれば、 その効果は 大きく増幅される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ドローン供給業者が 新しい製造技術を 見つけた。 大きなスタンプの付いた ベルトコンベアのようなものだが、 これまでよりはるかに 安くドローンを 大量生産できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DroneSystemMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新版の ポイントディフェンス・ドローンは、 より立方体に 近い形になって 積み重ねやすくなり、 各種ドローンの 格納・発射システムの 重量を減らせる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArreonMissileDefenseTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>エアリオン・ドローンの パンフレットを読むと、 素晴らしいものに 思えてくる。 ナノドローン。 スマート・レールガン。 適応型ECM。 高精細チャフ。 これほど格好いい形容詞が 並ぶものが、 悪いはずがない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseSupportSystem_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンスの 長距離追跡能力を 高める センサーモジュールにより、 1隻の艦船で 警備艦隊全体の ポイントディフェンス 能力を 高められるようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseAugmentation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ポイントディフェンス付属 モジュールの最新版には 改良型の ミサイル・ディスラプターが加わり、 艦隊全体の対抗手段の 効果を高める。 警備部隊に 必要だったもう一層の 防御をもたらす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PointDefenseManipulation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦隊規模の ドローン・システムで、 防衛線をさらに 広げられる。 さらに最新の ポイントディフェンス・ディスラプターにより、 我々のミサイル攻撃が 危険度の高い脅威の ポイントディフェンスを 突破しやすくなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>装甲にはどこか魅力的な レトロさがあり、 市場には装飾用の リベットなどをあしらった ブランドがあふれている。 とはいえ、 この時代でも装甲は 驚くほど効果的なので、 警備部隊の要求を 満たすなら使ってみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>装甲は非常に シンプルなので、 我々のために製造を 引き受けてくれる 供給業者の 選択肢はかなり広い。 そしてどの業者も、 現行品を改良すると 約束している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい製造工程を 持つ供給業者が、 より高密度で 回復力のある装甲パネルを 納入できると 約束している。 危険度の高い脅威を 撃退する警備艦の能力が 少し高まるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい供給業者が 装甲パネルを割引価格で 提供できると 約束している。 どうやら前の業者は 労働者の 不要な安全衛生 プロトコルにお金をかけすぎていたらしい。 それが消費者に 転嫁されるのは 残念なことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>どうやら装飾用の リベットなどの飾りが、 もともとかさばる装甲 システムに不要な重量を 加えていたらしい。 本当に必要なものだけに 絞れば、 運ぶ荷が軽くなるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DurantiumCompositeTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>デュランティウムは、 我々のポリマー業界の コンソーシアムが 開発した。 さまざまな物質の 複合材である デュランティウムは、 従来の装甲板をはるかに 上回る、 途方もないダメージ 吸収能力を持つ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>完璧なシステムなど 存在しない。 装甲メーカーは、 いまの市場シェアを 維持したければ、 革新を絶えず 追い求めなければならないことを知っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>デュランティウム 複合材には、 寿命末期の通常の負荷で 真っ二つに 割れてしまうという珍しい 問題がある。 新しい アフターマーケットの 積層処理がこれに 対処するとうたっており、 我々の艦船を 少しだけ 頑丈にしてくれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>警備艦を 稼働させ続けることは 我々の事業にとって 大きな価値があり、 だからこそ喜んで装甲を 施している。 だが、 もっと安くできるなら、 まあ、 もう少し喜んで 施すだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>デュランティウムの 最新版は層の構成が少し 異なり、 破壊を 防ぐ能力はそのままに、 より軽い 製品になっている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>KanviumLaminateTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>カンヴィウムという 新製品は、 被弾すると部分的に 流動化して衝撃を 分散させる 積層装甲だとうたっている。 マーケティングのたわごとかどうかはともかく、 高速で飛んでくる物を 止めるのには確かに 効果がありそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの 警備艦はすでに銀河屈指の 耐久力を誇る。 だが、 彼らが 立ち向かう高リスクの 脅威は、 そのリスクを絶えず 高めている。 先を行くため、 装甲システムを継続的に 革新しなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>艦船設計の 早い段階から装甲の 必要性を考慮することで、 製品マネージャーたちは、 装甲をはるかに 減らしつつ同じ耐久性を 保つ艦船を設計できる。 装甲の供給業者には気の 毒だが、 それがビジネスだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>装甲の供給業者を 設計工程に参加させれば、 重複を最小限に 抑えるなど、 装甲配置の効率を 最大化する方法を 見つける 手助けをしてくれるかもしれない。 装甲の総質量が 減るだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ZeroPointArmorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>ゼロポイント装甲の 製造元によれば、 量子真空の ゼロ点エネルギーを 引き出し、 そのエネルギーで 飛来するエネルギーに 対抗できるという。 本当かどうか確かめる 手段はないが、 確かにずっと頑丈そうに 見える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorSupportSystems_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>新しい種類の装甲付属品が 市場に出た。 長距離硬化フィールドを 使い、 1隻の艦船で 艦隊のすべての装甲の 耐久性を大幅に 高められる。 艦隊マネージャーたちはこの知らせに大喜びだそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ArmorEnhancement_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>何やら「極性」装置のおかげで、 あるいは 単なる マーケティングのおかげかもしれないが、 艦隊規模の装甲付属品の 効果がさらに高まった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>IntegrityFieldProjection_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新型の装甲付属品は、 艦隊内の被弾した装甲に 素材の流動化と形状回復を 起こさせることができる。 製造元は、 これを積んだ艦船が 1隻いれば、 艦隊をほぼ 難攻不落にできると 約束している。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TranslatorTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>受信した異星の音声の 断片を クラウドソーシングで 分析した結果、 彼らの言語を完全に 理解できるようになった。 この取り組みと並行して 開発した ユニバーサル 翻訳機があれば、 未来の顧客と 意思疎通ができる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>隣人たちが使う言語を 慎重に研究すれば、 彼らの考え方について 貴重な知見が 得られるかもしれない。 これは外交の取り組みを 容易にするだけでなく、 我々の広告業界にとっても 大きな恵みとなるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>それが何なのかを 突き止めたいま、 外交官たちは、 さまざまな種族の 受けがよい手振りや喉を 鳴らす癖を 使いこなせるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>文字どおり星々にまたがる 事業をどう管理するかは、 興味深い課題だ。 組織図に階層を増やせば、 ひどい非効率を 招きかねない。 だが、 この事業規模を考えれば、 ほかにどんな 選択肢があるだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>銀河規模の 事業における 企業統治のあり 方については、 競合する 理念がいくつかある。 これらの選択肢の中から、 非常に慎重に選ぶべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>現地の経営陣に権限を 与えると、 企業全体の結束は 弱まりかねない。 だが、 現地の 管理者にしかできない 情報に基づく判断は、 地域経済を押し 上げるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>仕事への満足度を 高める方針は、 我々が 築こうとしている企業 イメージに 当然プラスになる。 社内の支持率が 上がるだけでなく、 このイメージは外交活動も 大きく後押しするはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>統治において中道を 選ぶことは、 何ら恥ずべきことではない。 目の前に広がる市場の 多様さを考えれば、 すべての 人々にとってのすべてであろうとすることで、 莫大な利益が 得られるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticGovernance_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>企業全体の方向性を 決めるにあたって、 労働者の発言権を 強めるのは斬新な考えだ。 だが、 見込まれる労働者の 満足度と生産性の向上を 考えれば、 その危険を 冒す価値はあるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>中核となる 経営方針でさえ、 継続的改善の 工程にかけなければならない。 近年、 新たな経営理念がいくつも 生まれており、 慎重に検討するのが 賢明だろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>産業能力の向上に 注力するということは、 意欲向上セミナー、 生産性表彰、 厳格な社内品質管理を 増やすということだ。 生産性こそ、 イリジウム・コーポレーションの合言葉となる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易収益の最大化を 基本とする経営理念は、 利益に直結することを 考えれば、 おそらく我々の民に 最もなじむものだろう。 我々の 「積極的な」市場調査活動も、 この方針の恩恵を 受けるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>研究開発への注力には、 社内コンペ、 内部からの迅速な昇進、 そして先進製品を 持つ下請け業者の 迅速な買収が伴う。 我々は業界の リーダーとして 知られるだろう。 あらゆる業界のな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarDemocracyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>従業員持株制度により、 労働者は利益の分配を 受けるだけでなく、 組織の経営陣に対して 直接発言できるようになる。 支持率と生産性は大幅に 向上すると見込まれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最先端の経営手法の 中には、 従業員の全面的な賛同を 必要とするものもある。 こうした手法の一部を 検討することすら、 新世代の潜在意識への 意欲向上脳波を導入して 初めて可能になった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・コーポレーション全体とその供給網を戦時体制に置くのは、 軽々しく 行うべきことではない。 だが、 積極的な買収が唯一の 現実的な成長の 道であるなら、 ほかに 選択肢はないかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PoliticalMastery2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>閉ざされた考えに成長の 見通しを阻まれない、 開かれた 市場のある環境では、 平和的な経営理念こそが、 我々の企業イメージを 最大限に 広く称賛されるものにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StarFederationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>数十年にわたって 社内プロセスを 絶え間なく改善してきた 結果、 ついにここに至った。 企業統治の頂点である。 他のあらゆる組織 モデルは、 我々のものと比べれば 色あせて見える。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomacyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>近隣文明と正式な条約を 結べば、 境界と市場の両方が我々に 開かれたままとなり、 苦痛のない成長への道が 開ける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>事業上の必要に応じて、 最も友好的な競合相手と 特定の種類の外交条約を 結ぶことを 目指してもよい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>経済条約は、 成長を妨げる関税や 輸入禁止を撤廃する。 双方に 利益があるはずだが、 それが無理なら、 少なくとも我々には 利益があるようにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>文化条約は、 近隣文明に対する我々の 影響力を高める。 トレーダーをはじめとする 企業の大使たちが、 市場への自由なアクセスに 身を捧げる文明の 素晴らしさに、 彼らの目を 開かせるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>DiplomaticOptimization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>近隣諸国との 情報共有協定は社内の 研究開発部門に 大きな利益をもたらし、 双方の研究活動を 加速させるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarAlliances_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>正式な同盟というのは 奇妙な発想だ。 自らの命運を異星の企業と 結びつけるのは、 異例なほど危険な行為に 思える。 だが、 危険度の高い脅威に満ちた 銀河では、 友人との関係を 固めることにも一定の 価値があるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の交渉人はこの銀河で 並ぶ者がなく、 同盟をどんな方向にでも 傾けることができる。 そうした交渉に臨む前に、 事業上の必要を慎重に 検討すべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>正式な軍事同盟は、 危機の際に我々の 治安部隊へ 貴重な 追加支援をもたらす。 ただし、 事業にほとんど利益のない 紛争に 引きずり込まれる 危険もある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>同盟相手との 情報共有プログラムの 範囲を広げれば、 双方の研究が飛躍的に 進むはずだ。 競争上の優位を 手放さない限り、 その利点は明らかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>AllianceFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>同盟相手との境界を越えて 人や思想が自由に 行き来すれば、 相手の市場は我々に 開かれたままとなり、 彼らの考え方に影響を 与える絶好の 機会にもなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EminenceTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の取引の手腕は非常に 高く評価されており、 いまや多くの者が問題の 解決を求めて我々を 頼ってくる。 我々の声は遠くまで届き、 事業はそこから利益を 得ている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>MajestyTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの市場に 根ざした生き方の 優位性はあまりに 明らかで、 いまや多くの文化が 先回りして我々に接触し、 きわめて寛大な条件で 自らの資産を 買収してほしいと 懇願してくる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>StellarEmigration_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの市場の恩恵は 誰の目にも明らかで、 我々のトレーダーは 行く先々で 称賛されている。 移住の手続きを 簡単にできれば、 イリジウムの 影響力はより速く銀河中に 広がるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAssimilation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の文化に新たに 加わった者たちは、 公共サービスや 公共施設について 時代遅れの 期待にしがみつきがちだ。 彼らを速やかに イリジウムの生き方に 同化させれば、 移行が円滑になり、 我々の 文化もより大きな影響力を 持つようになる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalDomination_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>開かれた思想の市場で 鍛えられた文化が優位に 立つのは、 完全に予想どおりだった。 いまや銀河中の 知的生命は、 我々の生き方の利点を 認めるしかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CulturalAffinity_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>成長が止まることはない。 現実と現実の境界など、 その単純な事実の前では 無に等しい。 製品担当者たちは、 文字どおり新次元の製品の 計画をすでに練っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>定例の市場調査によると、 顧客にはさまざまな独自の ニーズがあり、 急成長する我々の 経済がそれを 満たせることがわかった。 そうしたニーズの一部に 的を絞って 対応する 価値はありそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>満足した顧客層こそが、 我々の生き方全体の 基盤である。 とりわけ、 満足した 顧客はほぼ例外なく、 来年のモデルも 買ってくれる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>CommerceSpecialization3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易活動を拡大すれば、 我々の商品を最も 必要とする顧客に確実に 届けられる。 そして、 偶然ではないが、 最も高い金額を 払ってくれる顧客にも。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarBanking_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>星間金融</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarBanking_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>労働者が 個人向け投資相談 センターを 利用しやすくすれば、 資本が 眠ったままになることはなく、 最も速く成長できる 場所へすぐに 再投資される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・コーポレーションは複数の事業を手がけており、 収益源が バランスよく 分散している。 だが事業環境によっては、 特定の分野に特化し、 そこから得られる収入の 最大化を 図ることもできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>対外貿易がとりわけ利益を 上げているなら、 それを拡大するのが 合理的だ。 取引量を増やすにせよ、 利幅の大きい商品を 扱うよう品ぞろえを 変えるにせよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最も抜け目のない交渉人を 何人か対外条約部門に 配置換えすれば、 そこからの収入が少し 増えるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>EconomicFocus3_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>観光は非常に 魅力的な事業で、 外部の収益を我々の 経済にもたらす。 受け入れる インフラがあるなら、 観光客をさらに 呼び込むことは、 ほとんどタダでお金を 刷るようなものだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>遠方から運ばれてくる 場合など、 商品の供給が限られると、 その価格はゆがむ。 貿易活動を拡大すれば、 こうしたゆがみを最小限に 抑え、 より完全な市場に 近づけられる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>顧客が何を 必要としているかを 理解することは、 あらゆる事業の鍵であり、 対外貿易も例外ではない。 特定の種類の顧客に貿易を 集中させれば、 取り組みからより大きな 利益を得られるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易ルートの送り手側と 受け手側の両方を 最適化したことで、 関係者全員にささやかながら利益をもたらすことができた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeOptimization2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと我々は 考えている。 少し努力した結果、 資源をやりくりして、 もう1本開設できるようになった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticTrade_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>常設の貿易ハブがあれば、 より多くの 民間トレーダーが 我々にとって有利な場所を 拠点に 活動するようになる。 ネットワーク 効果によって、 彼らの仕事は我々自身の 貿易の収益性を高め、 その逆もまた然りである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々のあらゆる事業活動は 互いに補い合うべきだ。 貿易部門が事業の特定の 分野を 後押しできるのなら、 それを追求しないのは 愚かなことだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeFocus1_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>コロニーに貿易関税を 設けたことで、 貿易ルートの利益を大幅に 増やすことができた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeFocus2_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易ルートが増えれば、 貿易収入も増える。 関税も 「贅沢品」もいらない。 基本に忠実なのが 一番のときもあるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticFacilitation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>貿易収益を 最大化するには、 改良された マテリアルハンドリング 機器と ジャストインタイムの 物流能力が必要であり、 それを行う新たな施設も 必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>TradeMasters_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウム・コーポレーションは、 市場全体から銀河で最も 優れた、 最も誠実な取引相手と 見なされている。 我々のバザーは 単なる市場ではない。 我々の生き方が 優れていることを示す、 生きた証なのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoEntertainment_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>労働者が仕事に 冷めたり不満を 抱いたりすることがあってはならない。 我々の文化への影響で、 生産性が何年も 損なわれかねない。 労働者を楽しませる施設の 設置は、 ほんの第一歩にすぎない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PopulationDiversion_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>イリジウムの労働者は次の 流行を消費するのが 大好きであり、 我々の市場調査によれば、 既存の娯楽複合施設は 刷新が必要だ。 より大きく、 より良い娯楽は、 士気と生産性を 高く保つうえで大いに 役立つだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ApprovalFocus_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>市場調査によって、 我々の事業の中に、 特定の種類の 娯楽製品をより受け 入れやすい層がいくつも 見つかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>SuperiorRecreation_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の業界の悲しい皮肉の 一つは、 宇宙で過ごす時間の大半が 仕事に 費やされていることだ。 微小重力遊園地がそれを 解決し、 労働者たちが安全で 管理された環境で 壁から壁へと 跳ね回れるようにする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ContentmentTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>必要とする者の頭に幸福を 直接注入すれば、 前世代の幸福供給製品に 内在していた非効率の 多くが解消される。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>InterstellarTourism_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>銀河の人口を考えれば、 観光業には手つかずの 莫大な可能性がある。 惑星外からの客を 呼び込み、 楽しませるための施設を 改良すれば、 そこにある財産の一部を 引き出し 始められるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GalacticCruseLines_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>労働者や他惑星からの 観光客にイリジウム領の 魅力を 体験するよう 奨励するのは、 観光収入を 高める良い方法だ。 実際、 あの空間の多くは 使われていなかったのだから。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>WondersoftheGalaxy_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>最新の観光名所が銀河で 最も素晴らしい 驚異であると近隣諸国に 納得させるには、 本格的なマーケティング 活動が必要になるだろう。 だが、 本物の驚異を 建設するよりは 安上がりだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>PilgrimageTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>昼時の 混雑するイリジウムの 市場という驚異は、 文明宇宙の隅々まで 知られている。 今やあらゆる 知的生命体が、 我々のバザールを人生で 必ず訪れるべき最も 重要な目的地と 考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>拡張</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>ColonizationTech_FlavorText_ShortDescription</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>成長は、 企業にとっても 文明にとっても最も 根本的な要件だ。 停滞し、 事業を一つの惑星だけに 閉じ込めておくわけにはいかない。 イリジウム・コーポレーションは拡大か消滅かのどちらかだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_DisplayName</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>資本投資</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>XenoIndustrializationTech_FlavorText_Description</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
+      </Requirements>
+      <Text>我々の企業帝国は、 強固な土台の上に 築かねばならない。 初期のコロニー施設は、 できる限り有能で耐久性の 高いものにすべきだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+</FlavorTextDefs>

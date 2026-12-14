@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- TorianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>TorianTechTree_Name</Label>
+    <String>トリアン技術ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechTree_ShortDec</Label>
+    <String>水生種族に特化した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechTree_Dec</Label>
+    <String>水生種族に特化した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianColonizationTech_Dec</Label>
+    <String>何世代にもわたり、 トリアンは他の惑星に足と ヒレを踏み入れることを 夢見てきた。 その夢はいま 現実となった。 他の惑星に足が 踏み入れられ、 ヒレが浸されつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInfrastructureTech_Name</Label>
+    <String>水陸両用インフラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedConstruction_Name</Label>
+    <String>水陸両用建設</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianXenoManufacturingMethods_Name</Label>
+    <String>水陸両用製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_Name</Label>
+    <String>流体機械式採掘</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_ShortDec</Label>
+    <String>コロニーごとに セントラル鉱山を 1つ建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydromechanicalMining_Dec</Label>
+    <String>面倒な排水作業なしに 地下水面より下を 掘れるため、 ほとんどの 大気呼吸種族には 不可能なほど深く、 大きな鉱山を作れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_Name</Label>
+    <String>実用核融合</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPracticalFusion_Dec</Label>
+    <String>多段式の核融合炉を、 頑丈で改ざんされにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_Name</Label>
+    <String>水陸両用教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_ShortDec</Label>
+    <String>高度な大学を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEducationalResearch_Dec</Label>
+    <String>もっとも 優秀な者たちには、 教育を、 そして何より研究を 続ける場が必要だ。 大学は、 この貴重な研究を 促すための最高の、 そしてもっとも湿った 環境を提供するだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization1_Name</Label>
+    <String>最適化された学校教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization1_Dec</Label>
+    <String>トリアンの教育方法を 改め、 もっとも頭の回転が 速いトリアンたちが一緒に 学び始められるようにした。 これで 新しいテクノロジーの 開発が速まり、 頭の回転が 速いトリアンがいじめられることも減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization2_Name</Label>
+    <String>費用対効果の高い教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization2_Dec</Label>
+    <String>トリアンは昔から、 教育用 プールにはいくらでも 金をかけてきた。 そのせいで、 費用対効果の 高い支出とはとても 言えなかった。 もっとも賢く、 もっとも 若くみずみずしい トリアンたちに予算を 任せれば、 研究校の効率を 上げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization3_Name</Label>
+    <String>持続可能な学校教育</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization3_Dec</Label>
+    <String>学校には、 トリアンをより賢い トリアンにするために 必要な高価な 研究設備があふれている。 授業のたびに 捨てるのではなく一部を 再利用すれば、 維持費を大幅に 削減できる見込みだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_Name</Label>
+    <String>学術都市</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_ShortDec</Label>
+    <String>学問専用の学術都市を 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCities_Dec</Label>
+    <String>民への教育は引き続き実を 結んでいる。 いまや独立した学者たちの 大きな集団があり、 彼らは専門の共同体で共に 暮らし、 働くことを望んでいる。 この流れを後押しすれば、 テクノロジーの進歩は 今後も確実に続くだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus1_Name</Label>
+    <String>重点大学</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus1_Dec</Label>
+    <String>トリアンの教育制度の 幅広さは、 我々の文化の 大切な一部であり、 トリアンは知的関心の 赴くままに 漂うことができる。 だが純粋研究にもう 少しだけ力を注げば、 新しいテクノロジーを 発見する速さを 上げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus2_Name</Label>
+    <String>大学生産重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus2_Dec</Label>
+    <String>トリアンの学者に自らの 施設を建てさせるという、 トリアン教育の 新たな方式により、 新しい研究施設の 建設コストを 下げられるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus3_Name</Label>
+    <String>経済的な大学</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus3_Dec</Label>
+    <String>トリアンの学者は 賢くなればなるほど 浪費家になるらしい。 かわいいヒレに免じて 許してやろう。 だが学問活動の 必要性をもう 少しだけきちんと 説明させれば、 研究施設の維持費を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_Name</Label>
+    <String>研究コミューン</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_ShortDec</Label>
+    <String>研究コミューンを 建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchCommunes_Dec</Label>
+    <String>もっとも 偉大な学者たちは、 知識の共有に基づく独自の 文化を築いた。 これらの共同体は、 志を同じくする学者たちで 満ちた 活気あるコミューンへと 成長し、 あらゆる知識の発展に身を 捧げている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_Name</Label>
+    <String>惑星への定住</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_ShortDec</Label>
+    <String>民間施設を 建設できるようになり、 コロニーの質が向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTorianPlanetaryImprovement_Dec</Label>
+    <String>新しいプールに 移り住む楽しみの半分は、 自分好みに整えることだ。 プールが異星の 惑星にあり、 水がちょっぴり 酸性すぎるとそれも 難しくなるが、 ついにそうした問題を 克服する道具と技術を 開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization1_Name</Label>
+    <String>水産養殖の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization1_Dec</Label>
+    <String>農業技術が飛躍的に 向上し、 その成果として収穫量が 増え始めている。 イソギンチャクはまだ妙な 味がするが、 改善に取り組んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization2_Dec</Label>
+    <String>食事によって、 異星の環境が繁殖力に 与える影響を 調整できるようになり、 人口の成長率が 上向き始めた。 今は赤ん坊が 増えるだけだが、 いずれ労働者も増える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydroponicFarming_Name</Label>
+    <String>水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHydroponicFarming_Dec</Label>
+    <String>我々の農業の 知見をさまざまな異星の 環境に適応させるのは 難しく、 水、 養殖科学、 藻類についての理解を 同時にいくつも 進める必要があった。 こうした取り組みを 管理された施設に移せば、 食料生産は 大きく伸びるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization1_Name</Label>
+    <String>促進水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization1_Dec</Label>
+    <String>母星の海藻や藻類などの 食料を異星の水質の違いに 適応させるには、 大変な労力がかかる。 だがそれを成し遂げた今、 水耕栽培施設の収穫量の 増加が見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization2_Name</Label>
+    <String>効率的水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization2_Dec</Label>
+    <String>養殖エンジニアたちは、 コロニーができる前に、 そのコロニーに 必要な水質調整機器を 予測できるようになった。 これで立ち上げの費用が 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization3_Name</Label>
+    <String>持続可能な水耕栽培</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization3_Dec</Label>
+    <String>適応力を 高めるよう品種改良した 新世代の作物によって、 水耕栽培施設の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedHydroponicFarming_Name</Label>
+    <String>先進水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedHydroponicFarming_Dec</Label>
+    <String>乾いた陸地で食料を 育てるのは 不愉快な考えだが、 最新の 高度な 水耕栽培施設のおかげで、 平均的なトリアンの 食卓では違いに 気づくことはないはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus1_Name</Label>
+    <String>水耕栽培の重点化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus1_Dec</Label>
+    <String>異星の水に 含まれる微生物は、 トリアンの作物に 予測のつかない反応を 示す。 この小さな獣たちに 大切な食料を 食べられないよう守る 方法を、 ようやく学んだところだ。 これで食料生産が 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus2_Name</Label>
+    <String>水耕適応性重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus2_Dec</Label>
+    <String>トリアンの学者たちは、 もっとも幅広い異星の 水環境に適応する植物の 品種をついに選び出した。 トリアンの入植者に、 本当に 食べたいものではなくこの 作物を食べさせれば、 水耕農場の立ち上げ費用を 下げられる。 コロニー化が楽だなどと 言った覚えはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus3_Name</Label>
+    <String>水耕管理重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus3_Dec</Label>
+    <String>養殖を営むトリアンは 昔から秘密主義で、 経験を隣人よりも自分の 子らに伝えたがる。 少しでも 協力的にさせられれば、 特にほかの惑星の トリアンと 協力させられれば、 最良の手法を広めて農場の 運営コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAutomatedHydroponicFarming_Name</Label>
+    <String>自動水耕農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAutomatedHydroponicFarming_Dec</Label>
+    <String>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 湿らせる必要すらなく、 むしろそのことに 少々気取るようになっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery1_Name</Label>
+    <String>熟練の養殖家</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery1_Dec</Label>
+    <String>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまでイソギンチャクの 養殖に多くの容量を 無駄にしてきたが、 トリアンが 再び食べるようになったことで、 実質的な食料生産は 大きく伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery2_Name</Label>
+    <String>水の恵み</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery2_Dec</Label>
+    <String>水耕農場は今や完璧に 効率的で、 完璧にトリアンらしく、 多くの入植者が農場に 住みたがるほどだ。 産地から食卓までの指標は 桁外れで、 人口の 成長率はかつてないほど 高い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianXenoBiology_Dec</Label>
+    <String>星々を コロニー化するうえで 生き延びられるかどうかは、 我々の体が異星の水の 微生物環境にどう 適応するかを 理解できるかにかかっている。 破滅的な下痢でコロニーを 失うことなど、 到底許されない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPopulationEnhancement_Name</Label>
+    <String>産卵池の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPopulationEnhancement_Dec</Label>
+    <String>ロマンはずいぶん 失われるが、 コロニーが成功するには トリアンの赤ん坊が 必要で、 しかもすぐに必要だ。 繁殖力の強化と ムード音楽により多くの 資源を注げば、 助けになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBioReplication_Dec</Label>
+    <String>繁殖から楽しい 部分をすべて 取り除いたところ、 成長率を劇的に 高められた。 確かに、 生体複製は我々を 悪夢のような世界へ 導いているのかもしれないが、 きっと何とかなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianEnvironmentalEngineering_Name</Label>
+    <String>水文工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianColonizationFocus3_Dec</Label>
+    <String>不毛型惑星は我々の 種族にとって悪夢だった。 だが、 高価でとんでもなく無駄の 多い造水技術のおかげで、 不毛型惑星での暮らしも トリアンにとって 耐えられるものになり、 ほかの 場所とほぼ同じくらい 生産的になった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHabitatImprovement_Dec</Label>
+    <String>生物圏を操る能力が 向上し、 大陸全体を キャンバスのように 扱って、 思いどおりに運河や池を 張り巡らせられるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSoilReclamation_Name</Label>
+    <String>惑星湿潤化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarpFieldTheory_Dec</Label>
+    <String>学者たちは、 ハイパードライブの空間を 曲げるフィールドを 「積み重ね」て、 加速効果を 増幅できるようになった。 この積み重ねた構成を 「ワープフィールド」と 呼び、 はるかに強力なエンジンの 製造に使っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHyperwarpMastery1_Dec</Label>
+    <String>ドライブを 建造する容易さと効率で、 銀河に我々に 並ぶ文明はない。 それでもなお、 トリアンの 創意工夫はさらに 安くする方法を 見つけ出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_Name</Label>
+    <String>水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_ShortDec</Label>
+    <String>改良型水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAquaticSupportSystems_Dec</Label>
+    <String>水棲支援システムは、 高度なろ過・リサイクル 技術を用いて、 トリアンのクルーが宇宙で 生きるのに必要な水、 空気、 食料を効率よく供給する。 これにより、 大気だけを 呼吸する種族よりも 遠くまで旅できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization1_Name</Label>
+    <String>改良型水棲支援</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization1_Dec</Label>
+    <String>新世代のろ過システムと 小さな泡立て ポンプによって 水棲支援システムの性能が 上がり、 艦の航続距離がさらに 伸びた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization2_Name</Label>
+    <String>水棲支援製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の 水そのものは安いが、 水質を保つのに 必要なこまごまとした 化学薬品はかなり 高くつくことがある。 より効率的な点滴式の 供給装置を使うことで、 生命維持装置の全体の コストを下げた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization3_Name</Label>
+    <String>水棲支援の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization3_Dec</Label>
+    <String>水は重い。 加速させるにも エネルギーが要り、 止めるにもエネルギーが 要る。 我々は水の使い方と水の 中での暮らし方を 変えねばならず、 トリアンの クルーにより少ない水で 我慢するよう説得した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_Name</Label>
+    <String>循環型水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_ShortDec</Label>
+    <String>高度な水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianRecyclingAquaticSupportSystems_Dec</Label>
+    <String>水棲支援システムを、 ほぼ自給自足できるほどまで最適化できた。 これでかつてなく銀河の 遠くまで旅でき、 小型の艦でさえ、 システムを補充するまでに 銀河の広い範囲を 横断できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus1_Dec</Label>
+    <String>現在、 水棲生命維持装置の最大の 障害は排泄物の処理だ。 簡単に言えば、 トリアンはどこででも 「して」しまう。 大も小も、 そしてその次のものも 専用の 容器でさせるようにすれば、 艦の生命維持装置はより 効果的になり、 航続距離も伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus2_Dec</Label>
+    <String>小さな薄片でできた 新世代の食料は、 驚くほど効率的だ。 この素敵な新しい フレークは生命維持装置の 費用対効果を劇的に 高めた。 味は以前の 品種より70%落ちるだけで済んでいる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus3_Dec</Label>
+    <String>簡単なエアレーション 装置と、 水を模倣する フィールドジェネレーターによって、 トリアンが水を 用いる実用的・文化的な 用途のほとんどを 再現できる。 これで艦船は、 以前に比べてごく一部の 水の質量だけで 航行できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_Name</Label>
+    <String>無損失水棲支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_ShortDec</Label>
+    <String>無損失水棲支援システムの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLosslessAquaticSupportSystems_Dec</Label>
+    <String>最新の プロメシオン・フィールド 作用装置で水を 模倣することで、 水棲支援システムを 完成させ、 実際の水の必要量を ゼロにした。 艦船はもはや水を 補充する必要がなく、 航続距離はほぼ無限に 伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery1_Name</Label>
+    <String>水棲支援システム組立</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery1_Dec</Label>
+    <String>超高効率で超乾燥の 生命維持装置を 組み立てる トリアンたちは、 それを 使わされるクルーをひどく 気の毒に思い、 同情から一段と懸命に 働くようになった。 艦のクルーの 助けにはならないが、 製造コストは下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery2_Name</Label>
+    <String>水棲支援の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery2_Dec</Label>
+    <String>新世代の プロメシオン・フィールド 作用装置は 少しだけ軽くなった。 もちろん、 文化的には相変わらず 忌まわしい代物だ。 だが、 それが戦争の 代償というものだ。 良い面もある。 多くのトリアンの クルーが、 家族の水を専用の袋に 入れて胸部に巻いて 持ち歩くようになった。 少し胸を打つ光景だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHullStrengthening_Dec</Label>
+    <String>新しい力場技術を使い、 艦船の構造に 強化フィールドを 埋め込むことに成功した。 これで損傷への耐性が 大幅に高まった。 なお、 なめると ピリピリするようにもなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCarrierFocus2_Dec</Label>
+    <String>この頑丈な小型 ドローンは、 支援艦と主力艦を最後まで 守り抜く。 破壊されても、 命が失われることはない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 ある意味では トリアンがこれまでに 作り上げた中で最も 複雑な構造物だ。 この巨獣の管理と運営を 少しでも改善できれば、 大幅なコスト 削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResourceExtraction_Name</Label>
+    <String>資源吸い上げ</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarfareTech_Name</Label>
+    <String>防護</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarfareTech_Dec</Label>
+    <String>ドレンジンはまだどこかにいる。 さらに 悪い異星人がいるかもしれない。 今後、 我々の艦船は 武装しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMatterDisruption_Dec</Label>
+    <String>学者たちは、 強い核力を乱して原子核を 結びつける結合を 断ち切り、 物質をより小さな物質の 塊に変える、 平行な粒子ビームを 兵器化することに 成功した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMissileAugmentation_Dec</Label>
+    <String>兵器を 研究する学者たちが、 ミサイルの追尾能力を 高め、 ひいては射程を 伸ばす艦船用・ 宇宙基地用の モジュールをいくつも 考案した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianKineticMastery1_Dec</Label>
+    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 考えた トリアンたちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMilitarizationTech_Name</Label>
+    <String>防衛準備</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianMilitarizationTech_Dec</Label>
+    <String>軌道上にも地上にもすでに 多くの構造物があり、 どれもわずかな追加投資と 新しい制服で 軍事化できる。 トリアンが武装して宇宙へ 出ていくのを見るのは 悲しいが、 二度と 奴隷になってはならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetaryInvasion_Dec</Label>
+    <String>惑星に降下し、 力ずくで奪うための装備と 戦術を開発した。 トリアンが今や異星の 侵略者だとは 想像しにくいが、 この銀河が 我々をこう変えたことを 受け入れなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianGravitationalFocus1_Dec</Label>
+    <String>強力な重力場を敵の 地上防衛に向ければ、 洪水や 地殻変動さえ引き 起こせる。 波が敵の頭上に 襲いかかるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAdvancedInvasionTactics_Dec</Label>
+    <String>新世代の侵攻用輸送艦と、 二枚貝のように 詰め込まれても 気にしない新世代の 兵士たちのおかげで、 これまでになく速く地上に 部隊を送り込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_Name</Label>
+    <String>不屈の精神</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_ShortDec</Label>
+    <String>艦船のHPを ブーストする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnbrokenSpirt_Dec</Label>
+    <String>我々の乗組員は奴隷制の 鞭を味わったが、 [BR]決して屈しなかった。 今や彼らとその艦船は [BR]最も過酷な攻撃にも 耐えうる力を備える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_Name</Label>
+    <String>防衛の規律</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_ShortDec</Label>
+    <String>防御機動中の艦船クルーの 能力を高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveDiscipline_Dec</Label>
+    <String>パイロットたちは艦船と 精神をつなぐ術を 身につけた。 鍛えられた思考によって、 通常の手動操縦をはるかに 超える身軽さで艦船を 操れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_Name</Label>
+    <String>防衛トランス</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_ShortDec</Label>
+    <String>艦船のダメージ耐性が 大幅に[BR]向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefensiveTrance_Dec</Label>
+    <String>特に才能ある パイロットたちは、 防衛の規律を新たな段階へ 高めた。 トランス状態に入って 艦船と一体になり、 自分の体のように艦船を 操れるのだ。 その結果、 激しい砲火の 中でもひるむことなく 進める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDefenseSystemTech_Dec</Label>
+    <String>トリアンは柔らかい体で 知られ、 ただでさえ真空中で 活動する艦船の中では 守りにくい。 だが何か手を 打たなければ、 誰も艦船に 乗らなくなってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInvulnerabilityTech_Dec</Label>
+    <String>「難攻不落」は 少々大げさかもしれない。 学者たちも、 理論上はこのシールドを 貫通できる 兵器がありうると 認めている。 だがそれはかなり恐ろしい 兵器になるだろうし、 その場合でも、 このシールドの 内側にいるほうがましだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorSystems_Name</Label>
+    <String>甲殻システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization1_Name</Label>
+    <String>強化甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization2_Name</Label>
+    <String>低コスト甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorOptimization3_Name</Label>
+    <String>甲殻の小型化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus1_Name</Label>
+    <String>甲殻積層</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus2_Name</Label>
+    <String>甲殻製造重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorFocus3_Name</Label>
+    <String>甲殻の質量削減</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorMastery2_Name</Label>
+    <String>高密度甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorMastery2_Dec</Label>
+    <String>重量当たりで見れば、 我々の装甲システムは今や 可能な限り 効率的になった。 搭載質量全体の 99.3%が 攻撃エネルギーの 吸収または分散に 充てられている。 学者たちによれば、 これは本当に、 本当に 優秀な数字だそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianZeroPointArmorTech_Name</Label>
+    <String>零点甲殻</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorSupportSystems_Name</Label>
+    <String>甲殻支援システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianArmorEnhancement_Name</Label>
+    <String>甲殻の強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCommunicationsTech_Dec</Label>
+    <String>この銀河に 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTranslatorTech_Dec</Label>
+    <String>卑劣なドレンジンの言葉に 接した経験と、 他の異星人の言語の 分析から、 出会う新たな種族すべてと 意思疎通できる ユニバーサル翻訳機を 作り出すことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianInterstellarGovernance_Dec</Label>
+    <String>これほどの規模の文明を 統治するのは、 数百年前に我々自身の海を 探検した経験と似ている。 その歴史を急いで 学び直したほうがよさそうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDiplomacyTech_Dec</Label>
+    <String>近隣の文明との 同盟がもたらす利益の 可能性は、 常に考慮すべきものだ。 たとえ同盟に 至らなくとも、 対話にかかるコストは、 戦争にかかる コストのほんの 一部にすぎず、 奴隷にされるのを 避けるコストのほんの 一部にすぎない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianDiplomaticOptimization3_Dec</Label>
+    <String>他の文明と 正式な情報共有協定を 結べば、 学者たちは、 現代の研究が 必要とすることの 多い膨大なデータをより 簡単に集められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAllianceFocus1_Dec</Label>
+    <String>正式な軍事同盟を結べば、 敵にとって我々の民との 戦争はそれだけ 手ごわいものになる。 その代わり、 望まない戦争に 引きずり込まれる 危険もある。 友を持つのは 安上がりだが、 同盟国は実に 高くつくことがある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianUnitedPlanetsClout_Dec</Label>
+    <String>同盟国は以前から、 我々との友好の利点を 確信している。 そして今、 我々の英知と指導力の 利点も理解した。 惑星連合のあらゆる 案件で、 彼らの揺るぎない支持を 当てにできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalInfluence_Name</Label>
+    <String>潤いの影響力</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalInfluence_Dec</Label>
+    <String>我々の惑星と近隣の惑星で 強い文化的存在感を 持つことには、 長期的に 途方もない可能性がある。 新型の マスドライバーほどの 直感的な魅力はないが、 長い目で見れば、 トリアン・レジームの 未来を守るのにはるかに 効果的かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalFocus1_Dec</Label>
+    <String>我々の文化作品を、 科学者や 学者をより好意的に 描くよう改めれば、 研究者の間で 好意的な観客を 得られるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianStellarEmigration_Dec</Label>
+    <String>トリアンは銀河中で 称賛されている。 それは我々の文明の成功の 表れだ。 移住の手続きを 簡単にすれば、 我々の影響力をさらに 広められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianCulturalAffinity_Dec</Label>
+    <String>他の世界も、 トリアンの英知と文化の 恩恵を受けるに値する。 実際、 彼らがまだそれに 気づいていないのは 少々心外だ。 思想家たちは、 次の惑星、 そしてその先を我々の光で 照らす計画を 練り始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTradeOptimization2_Dec</Label>
+    <String>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと 考えている。 多少の努力で 資源をやりくりし、 もう1本開設できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTradeFocus2_Dec</Label>
+    <String>貿易ルートが増えれば、 貿易収入も増える。 関税も 「贅沢品」もいらない。 ときには基本に忠実なのが 一番だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_Name</Label>
+    <String>癒やしの水</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_ShortDec</Label>
+    <String>癒やしの水の施設を 建造できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianHealingWatersTech_Dec</Label>
+    <String>空気を呼吸する惑星でも 暮らせるようになったが、 我々は今も祖先の癒やしの 水を永遠に 恋い焦がれている。 今やその水を 新たな惑星へもたらし、 民が浸かって英気を 養えるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_Name</Label>
+    <String>ウェルネスの滝</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_ShortDec</Label>
+    <String>ウェルネス・フォールズの 施設を 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWellnessFallsTech_Dec</Label>
+    <String>ウェルネス・フォールズは 民の士気を回復させ活力を 与えるだけでなく、 日常生活に戻ったときの 生産性も高める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianApprovalFocus1_Dec</Label>
+    <String>流れる水の音さえあれば、 通常必要とされる高価な インフラがなくても、 人々をより自信に満ちた 幸せな気分にできることが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianApprovalFocus2_Dec</Label>
+    <String>民の気をそらしておく取り 組みが実を結んだことが 分かった。 今や彼らが望むものを 何でも建てれば、 彼らはそれを楽しくて 素晴らしいものだと 思ってくれる。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>TorianResearchOptimization_Name</Label>
+    <String>教育の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianResearchOptimization_Dec</Label>
+    <String>教育行政官たちが、 教育制度の 改善にあたってどこに力を 注ぐべきか、 指示を求めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus_Name</Label>
+    <String>教育の重点</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianTechnologicalFocus_Dec</Label>
+    <String>トリアンの学者は 賢明だが、 ときに研究が 迷走する癖がある。 彼らの取り組みを特定の 方向へ向け直すべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianPlanetarySpecialization_Dec</Label>
+    <String>星々へ到達して以来、 我々の水耕栽培事業は 大きく進歩した。 そろそろ改善したい特定の 分野を検討し始められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalOptimization_Dec</Label>
+    <String>水産養殖の工程を 最適化すれば、 我々の文明を非常に 長い間助ける数多くの 恩恵がもたらされる。 実のところ、 トリアンが食料を 必要としなくなるまでは。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianFarmingFocus_Dec</Label>
+    <String>新しい養殖工程は、 しばしばトリアンの 伝統主義者を怒らせる。 だが陸に上がったときも、 宇宙に 出たときもそうだった。 それが我々に 何をもたらしたか 見てほしい。 我々は前進し、 水耕農場をさらに 効率的にする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianAgriculturalMastery_Dec</Label>
+    <String>我々の水耕施設は 今やほぼ無尽蔵の 恵みをもたらしており、 スーパーケルプがほとんどの収穫を自ら行っている。 それでも 養殖技術者たちは、 まだできることがあると 言い張っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWarpFieldFocus_Dec</Label>
+    <String>ワープフィールド技術は 信じられないほど複雑で、 学者の脳を少し 溶かしてしまったことも 一度や二度ではない。 だが扱った経験を 積んだ今、 設計を 改善する方法をいくつも 見いだした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization_Name</Label>
+    <String>水棲支援の最適化</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportOptimization_Dec</Label>
+    <String>海軍の誰もが、 我々が生命維持システムの 最適化に 取り組んでいることに 大喜びしている。 どうやら彼らの水が少し 臭い始めているらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus_Name</Label>
+    <String>水棲支援システム重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianSupportFieldFocus_Dec</Label>
+    <String>フィールド方式の 生命維持システムの 実験には大きな利点の 可能性があるが、 このシステムの水を模した 効果をクルーが気に 入るかどうかはまだ 分からない。 とはいえ、 請求書を払うのは 彼らではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery_Name</Label>
+    <String>水棲支援の熟達</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianLifeSupportMastery_Dec</Label>
+    <String>トリアンの 生命維持システムは銀河に 並ぶものがなく、 わずかな費用でクルーを 潤いのある幸せな状態に 保っている。 このシステムから絞り 出せる効率は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianWeaponsSpecialization_Dec</Label>
+    <String>兵器技術の特定の分野に 努力を集中すれば、 より効率的な兵器 システムをいくつも 生み出せると学者たちは 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBeamWeaponOptimization_Dec</Label>
+    <String>兵器の学者たちは、 発明を最大限に 生かすため、 他の多くの分野の進歩にも 遅れずについていかなければならない。 今は材料科学の最近の 進歩が、 より効率的な新世代の 兵器への扉を 開きつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>TorianBeamWeaponMastery_Dec</Label>
+    <String>我々のビーム兵器は 今やとてつもなく強力で、 トリアンの軍艦を敵に 回す愚か者にとっては 恐怖の的だ。 それでも 兵器科学者たちは、 さらに改良する方法を 見つけ出している。</String>
+  </StringTable>
+ 
+</StringTableList>

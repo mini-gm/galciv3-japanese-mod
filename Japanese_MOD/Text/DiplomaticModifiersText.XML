@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade Editor -->
+<!-- DiplomaticModifiersText.XML -->
+
+ 
+  <StringTable>
+    <Label>DiplomacyStat_Dec</Label>
+    <String>外交スキルによる補正</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatBenevolent_Dec</Label>
+    <String>慈悲深い文明としての印象</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatNeutral_Dec</Label>
+    <String>実用主義的な 文明としての印象</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomacyStatMerciless_Dec</Label>
+    <String>邪悪な文明としての印象</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HaveDiplomats_Dec</Label>
+    <String>あなたの外交官が 保証してくれた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Alliance_Dec</Label>
+    <String>同盟関係</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SameCulture_Dec</Label>
+    <String>我々は同じ思想を 持っている</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>SameGovernment_Dec</Label>
+    <String>同じ政府を持っている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithOpposingCulture_Dec</Label>
+    <String>対立するイデオロギーと 戦争中だ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommonEnemy_Dec</Label>
+    <String>共通の敵がいる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpenBorders_Dec</Label>
+    <String>境界開放条約を 締結している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveTradeResource_Dec</Label>
+    <String>貿易資源を共有している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutsideOfRange_Dec</Label>
+    <String>あなた方は我々の 航行範囲外に居る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PayingTribute_Dec</Label>
+    <String>あなた方は我々に敬意を 払っている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCulturalTreaty_Dec</Label>
+    <String>文化条約を締結している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommonAlly_Dec</Label>
+    <String>共通の同盟が居る</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeRoute_Dec</Label>
+    <String>お互いに貿易をしている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeakerMilitary_Dec</Label>
+    <String>あなた方は脅威ではない</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SameVoteInUP_Dec</Label>
+    <String>あなた方は惑星連合で 我々に投票した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaveGift_Dec</Label>
+    <String>あなた方は我々に 贈り物をくれた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SupportedWarRequest_Dec</Label>
+    <String>要請に応じて戦争で 援助してくれた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedTechnology_Dec</Label>
+    <String>テクノロジーを取引した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedNonTechItem_Dec</Label>
+    <String>テクノロジーでない アイテムを取引した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmbargoOnRequest_Dec</Label>
+    <String>他の種族との禁輸の要請に 同意した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradedAtDiscount_Dec</Label>
+    <String>良い取引をしてくれた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KilledPirateInZOC_Dec</Label>
+    <String>我々の支配圏で海賊を 倒した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarOnOtherOnRequest_Dec</Label>
+    <String>戦争の要請に同意した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AtWar_Dec</Label>
+    <String>戦争中</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpposingCulture_Dec</Label>
+    <String>イデオロギーが 対立している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WithdrewFromUP_Dec</Label>
+    <String>惑星連合から脱退した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AllianceWithOpposingCulture_Dec</Label>
+    <String>あなたは異教徒と同盟を 結んでいる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StarbaseInZOCWithoutOpenBorders_Dec</Label>
+    <String>我々の支配圏に 宇宙基地がある</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CultureTreatyWithOpposingCulture_Dec</Label>
+    <String>異教徒と条約を結んでいる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipInZOCWithoutOpenBorders_Dec</Label>
+    <String>あなたの艦船が私達の 支配領域内にいる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryShipNearMyPlanet_Dec</Label>
+    <String>我々の惑星の近くに 軍用艦がある</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AllianceOrTradeWithEnemy_Dec</Label>
+    <String>我々の敵と貿易している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeWithOpposingCulture_Dec</Label>
+    <String>異教徒と貿易している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StrongerMilitary_Dec</Label>
+    <String>あなた方の軍備増強を 懸念している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SharedBorders_Dec</Label>
+    <String>境界を共有している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToInfluenceFlip_Dec</Label>
+    <String>我々の惑星を文化で 寝返らせようとしている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BuiltPlanetKiller_Dec</Label>
+    <String>プラネット・キラーを 建造した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithWarVictim_Dec</Label>
+    <String>あなた方は外交種族と 戦っている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnCrusade_Dec</Label>
+    <String>あなた方は我々に クルセイドを宣言した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EndedCrusade_Dec</Label>
+    <String>あなた方は我々に クルセイドを仕掛けた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SuccessfulInfluenceFlip_Dec</Label>
+    <String>コロニーが 影響力による 文化転向をされた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EndedWar_Dec</Label>
+    <String>過去に戦争をしていた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrokeTreaty_Dec</Label>
+    <String>条約を破った</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrokeAlliance_Dec</Label>
+    <String>同盟を破棄した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LargeFleetNearWorldOrStarbase_Dec</Label>
+    <String>大きな艦隊が近くにある</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedEmbargoRequest_Dec</Label>
+    <String>貿易禁輸を拒否した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OpposedUPVote_Dec</Label>
+    <String>あなた方は惑星連合で 我々に反対した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InvadedUPHQ_Dec</Label>
+    <String>あなた方は惑星連合の 本部に侵攻した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KilledFriendlyPlayer_Dec</Label>
+    <String>あなた方は我々の友人の 一人を撃破した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UsedPlanetKiller_Dec</Label>
+    <String>プラネット・キラーを 使用した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedWarSupportRequest_Dec</Label>
+    <String>戦争への協力を拒否された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonizedWithinZOC_Dec</Label>
+    <String>我々の支配圏内で惑星を コロニー化した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedTributeRequest_Dec</Label>
+    <String>貢物を払うことを 拒否された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarAgainstFriendlyPlayer_Dec</Label>
+    <String>あなた方は我々の友人の 一人に宣戦布告した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PriceGougedInTrade_Dec</Label>
+    <String>取引で価格を釣り上げた</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlacedAgent_Dec</Label>
+    <String>あなた方は我々に エージェントを配置した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedCreditsDemand_Dec</Label>
+    <String>クレジットを与えることを 拒否された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedTechDemand_Dec</Label>
+    <String>テクノロジーの提供を 拒否された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedWarOnOtherRequest_Dec</Label>
+    <String>戦争の要請を拒否された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RefusedRemoveStarbaseDemand_Dec</Label>
+    <String>我々が求めた宇宙基地の 破壊を拒否した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ConquestVictoryGoal_Dec</Label>
+    <String>我々が銀河を征服する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToAscensionVictory_Dec</Label>
+    <String>あなた方は アセンション勝利を 目指している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CloseToResearchVictory_Dec</Label>
+    <String>あなた方は研究勝利を 目指している</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HasArtifacts_Dec</Label>
+    <String>あなた方は アーティファクトを 持っている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EasyTarget_Dec</Label>
+    <String>あなた方は征服の 準備をしている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithFriend_Dec</Label>
+    <String>あなた方は我々の友人と 戦争をしている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouConqueredOurFriend_Dec</Label>
+    <String>あなた方は我々の友人を 征服した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouAreWarMonger_Dec</Label>
+    <String>あなた方は戦争屋だ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YourAlrightKid_Dec</Label>
+    <String>あなた方は我々を 強制徴募した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DontLikeYourFace_Dec</Label>
+    <String>あなた方は危険だ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Grudge_Dec</Label>
+    <String>自分が 何をしたか 分かっているはずだ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProclaimFriendship_Dec</Label>
+    <String>あなた方は我々との友情を 宣言した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProclaimFriendshipWithMyEnemy_Dec</Label>
+    <String>あなた方は敵との友情を 宣言した</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AskedToGetOffYourLawn_Dec</Label>
+    <String>領土から立ち去るよう 要求された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WarWithAlly_Dec</Label>
+    <String>あなた方は我々の同盟と 戦争をしている</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AskedForMoney_Dec</Label>
+    <String>金銭を要求された</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>YouTookUnwantedPityOnUs_Dec</Label>
+    <String>望まない同情をされた</String>
+  </StringTable>
+ 
+</StringTableList>

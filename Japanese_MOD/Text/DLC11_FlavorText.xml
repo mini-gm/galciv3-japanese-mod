@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+	<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+		    <Text>偉大なる滲み出る毛穴よ! 本当に私達と 話しているのか!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>ようこそ、 優しき異星人よ。 両手を広げ、 心からの 祝福をもってお迎えします。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>また友好的な訪問者を 遣わしてくださった ジェフに感謝を。 あなたは友好的... ですよね?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>同盟種族連合を代表して、 歓迎いたします。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+		</FlavorTextDef>
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+		    <Text>確かにお話ししていますよ。 そして今のところは、 おおむね楽しんでいます。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>こちらこそ光栄です、 自由トランダルの皆さん。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>私達は友好的であり、 共に平和で実りある関係を 築きたいと願っています。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>こちらこそ、 お知り合いになれて 光栄です。</Text>
+			<PreferenceWeight>1</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+		</FlavorTextDef>	
+		
+		<FlavorTextDef>
+		<InternalName>FIRST_CONTACT_RESPONSE_NEUTRAL</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			 <Text>言葉に気をつけろ、 ナメクジ。 我々は愚か者を許さん。 湿っていようがいまいがな。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>おやまあ、 大きくて 肉付きのいい方々ですね。 気をつけて 接することにします。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>友好的かどうかはこれから 見極める。 そちらが私達に 何をしてくれるか次第だ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>その触手をどこで 振り回すか気をつけろ、 イカ野郎。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+      </FlavorTextDef>
+		
+
+	<FlavorTextDef>
+		<InternalName>GENERIC_GREETING</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>ようこそ、 友よ!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+			<Text>ご機嫌よう、 優しき異星人よ。 今日のご気分はいかがですか?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>	
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>ようこそ、 異星人! ジェフについてもっと 知りに来たのですか?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>スクイック。 大きな喜びの 泡をたくさん、 友好的な異星人よ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>DECLARE_WAR_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>どう伝えればいいか 分からないので、 単刀直入に言います。 あなた方と戦争します。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>私達の関係が争いに 至ることを遺憾に 思います。 しかし、 あなた方は 凶暴な野良犬であり、 あなた方の同類に 通じるのは 力だけのようです。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>さて、 皆で話し合い、 ジェフならどうするかを 考えた結果、 ジェフならあなた方を 滅ぼすだろうという結論に 達しました。 というわけで、 今からそうします。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>深淵評議会はこの件を 深く検討したぞ、 異星人。 お前たちは魚のように 裏切り者であると 判断した。 今後はそのように扱う。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>ASK_FOR_PEACE_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>ねぇ~~~~~~相棒ぉ~~~~~~。 今やってるこの 戦争のことなんだけどさ。 やめにしない?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>お願いです、 優しき異星人よ。 この宇宙にはとても 広い空間があります。 私達双方が居場所を 持てるだけの余地は、 きっとあるはずでしょう?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>やあ、 友好的な異星人さん! 私達の戦争状態について 考え直したんだけど、 ジェフが 認めるようなことじゃないって結論になったの。 だからやめましょう!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>同盟種族連合は平和を 愛する組織であり、 私達の間のこの紛争を 終わらせることを 望んでいます。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>AI_CREATED_TRADE_OFFER</InternalName>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>贈り物を持って来たぞ、 友よ。 それと頼み事もな。 友よ。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+			</Requirements>
+		    <Text>知らせを 持ってまいりました、 優しき異星人よ。 そして申し出も。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>ジェフが見返りなしに 私達に 贈り物をくださるのとはまさに正反対に、 私達は見返りが 欲しい贈り物を 持ってきました。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>申し出を携えて 泳いでまいりました、 友好的な異星人よ。 対等な者同士の取引です。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>TRADE_OFFER_ACCEPT</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TYWOM_DECLARE_WAR_ON_PLAYER</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>喜んでお受けします! 私達、 どんどん 仲良くなってますね!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_FREETRANDALS</SpeakerFaction>
+			</Requirements>
+		    <Text>喜んでお受けします。 あなた方との取引は 喜びであり、 楽しみでもありました。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>条件を受け入れます! ジェフを讃えよ!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>スクイック! 喜んでお受けします!</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+	</FlavorTextDef>
+
+	<FlavorTextDef>
+		<InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+
+		<FlavorTextOption>
+			<ResponseTag>TALK_TYWOM_GENERAL</ResponseTag>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+			</Requirements>
+			<Text>それで、 調子はどう? 恋愛の方は? ごめんなさい、 答えなくていいです。 踏み込みすぎました。 世間話の本を新しく手に 入れて、 練習問題をこなしているところなんです。 難しいですね!</Text>
+			<Text>私の今日の一日について 聞きたいですか? たぶん聞きたくない? 賢明な判断です。 実に抜け目がない。</Text>
+			<Text>今日、 とても驚くべきことが 起きたんです。 いや、 驚くべきことではないか、 興味深いことです。 いや、 興味深くもない、 長い話です。 なんだか話す 気がなくなってきました。</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption>
+
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+			</Requirements>
+		    <Text>やあ、 たぶん友好的な 異星人さん! こんな所まで何の用? 商売? いいね!</Text>
+		    <Text>会えて嬉しいです! そうじゃないなら 別ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
+		    <Text>調子はどうだい、 異星人? あんた達の神様もあんた 達にうんざりして疲れ 果ててるのかい?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+
+		<FlavorTextOption>
+			<Requirements>
+				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+			</Requirements>
+		    <Text>スプリッシュ。 今日はいかがですか、 友好的な異星人よ? 水は穏やかで 澄んでいますか?</Text>
+		    <Text>豊漁を祈ります、 友好的な異星人よ。 この銀河を 共有する原始的な 獣たちについて、 何か知らせは 聞きましたか?</Text>
+		    <Text>ああ、 あの異星人か。 ちっぽけな文明を 持つ連中だ。 今日は何の用だ、 異星人?</Text>
+			<PreferenceWeight>100</PreferenceWeight>
+		</FlavorTextOption> 
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+      </Requirements>
+      <Text>私達は友好的であり、 共に平和で実りある関係を 築きたいと願っています。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
+      </Requirements>
+      <Text>友好的かどうかはこれから 見極める。 そちらが私達に 何をしてくれるか次第だ。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+      </Requirements>
+      <Text>確かにお話ししていますよ。 そして今のところは、 おおむね楽しんでいます。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
+      </Requirements>
+      <Text>言葉に気をつけろ、 ナメクジ。 我々は愚か者を許さん。 湿っていようがいまいがな。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+		<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+      </Requirements>
+      <Text>こちらこそ、 お知り合いになれて 光栄です。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
+      </Requirements>
+      <Text>その触手をどこで 振り回すか気をつけろ、 イカ野郎。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+			<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+      </Requirements>
+      <Text>こちらこそ光栄です、 自由トランダルの皆さん。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	
+	<FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
+      </Requirements>
+      <Text>おやまあ、 大きくて 肉付きのいい方々ですね。 気をつけて 接することにします。</Text>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+	</FlavorTextDef>
+	
+	
+	
+	
+</FlavorTextDefs>

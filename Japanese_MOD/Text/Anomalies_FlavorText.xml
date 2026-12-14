@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Anomalies_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査チームから、 発見されるアノマリーの 数が急増しているとの 報告がありました。 この傾向に最初に 気づいたのは自分たちだと 考えていますが、 他の種族もまもなく 気づくでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>同盟国にこのことを 知らせ、 これらの品が正しい者の 手に渡るようにしなければ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>素晴らしい! この状況を利用するため、 調査船の生産を 増やすべきだ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Anomalies_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アノマリーを 我々のものにするため、 敵の調査船を狙って 破壊すべきだ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

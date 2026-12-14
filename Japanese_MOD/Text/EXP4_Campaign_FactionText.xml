@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_Campaign_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>EXP4_M1_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_StartupTitle</Label>
+    <String>イーヴェンIIIの証拠</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_StartupDescription</Label>
+    <String>D.L. ブラッドリーは ポケット宇宙から帰還し、 地球を解放した。 だが戦争は 始まったばかりだ。 災厄の恐るべき力を 手にしたブラッドリーは、 ドレンジン帝国が 銀河から完全に消し 去られるまで 終わらない十字軍を 開始した。
+
+だが謎めいた セイラン・コンティンジェンシーが、 戦慄すべき予言を携えて 現れた。 この十字軍は銀河の 完全な 破滅をもたらすというのだ。 この警告にもかかわらず、 ブラッドリーは ドレンジン帝国の中枢への 攻撃を開始した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Terran_StartupTraitsDescription</Label>
+    <String>セイランは、 迫り来る終末の証拠が 古代プリカーサーの 監獄惑星で見つかると 主張している。 その証拠が具体的に 何なのかは 明らかにしなかったが、 さらに 調査する価値はある。
+
+D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 セイランの主張を 調査するため、 この辺鄙な宙域に 小規模な艦隊を派遣した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M1_Drath_Name</Label>
+    <String>ドラス・レギオン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_ShortName</Label>
+    <String>ドラス</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_LeaderName</Label>
+    <String>エンブリーズ・ドレイクン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_Dec</Label>
+    <String>影の中で動くことを 好む謎めいた生物、 ドラスは欺瞞と操作の 達人である。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 その噂を広めているのも 彼ら自身である可能性が 高い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_Callsign</Label>
+    <String>D.L.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_StartupTitle</Label>
+    <String>影の中を征く</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Drath_StartupTraitsDescription</Label>
+    <String>ドラスは外交と経済の 技能にボーナスを持つが、 自然出生率が 低いという欠点がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M1_Korath_Name</Label>
+    <String>コラス・クラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_ShortName</Label>
+    <String>コラス</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_LeaderName</Label>
+    <String>キンダー・アアゴール</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_Dec</Label>
+    <String>コラス・クランは、 かつてのドレンジンの 精鋭戦士たちで 構成されている。 彼らは非ドレンジン種族を 根絶したいという欲望の 激しさと、 実際にそれをやってのける 能力の両方によって、 同胞と一線を画していた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_Callsign</Label>
+    <String>K.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_StartupTitle</Label>
+    <String>弱者を粉砕せよ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M1_Korath_StartupTraitsDescription</Label>
+    <String>コラスは兵士能力と 艦船戦闘にボーナスを 持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M2_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_StartupTitle</Label>
+    <String>エレメンタル</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_StartupDescription</Label>
+    <String>イーヴェンIIIに最後の ドレッドロードが 現れたことで、 ケイシー大佐は 古代世界 エレメンタルとしても 知られる アルタリアへやって来た。 そこで彼女はテレナンスの 最後の欠片を見つけ、 D.L. ブラッドリーに 届けなければならない。 さもなくば全ては 失われる。 不運にも、 ヨルがアルタリアを 占領し、 ハイパードライブを 妨害する特殊な宇宙基地で 周辺宙域を 要塞化していた。 これにより、 欠片の迅速な回収は 不可能ではないにせよ 困難になるだろう。
+
+ケイシー大佐は、 D.L. ブラッドリーが ドレンジン領の中心に 到達し銀河の運命を 決してしまう前に、 ヨルの要塞を突破して 最後の欠片を 確保しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Terran_StartupTraitsDescription</Label>
+    <String>テラン同盟はアルタリアを 攻撃圏内に収める2つの コロニーを確保した。 2つの惑星の資源で、 ヨル・シンギュラリティを 打ち破れるだろうか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M2_Yor_Name</Label>
+    <String>ヨル・シンギュラリティ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_ShortName</Label>
+    <String>ヨル</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_LeaderName</Label>
+    <String>N-1</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_Dec</Label>
+    <String>ヨルは知性を 持つ人工生命体の種族だ。 繁殖や消費といった 原始的な手段を 必要とせず、 代わりに市民を造って 惑星に 住まわせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_Callsign</Label>
+    <String>Y.S.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_StartupTitle</Label>
+    <String>アイコニアンの遺産</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M2_Yor_StartupTraitsDescription</Label>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M3_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_StartupTitle</Label>
+    <String>時間は残り少ない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_StartupDescription</Label>
+    <String>最後のドレッドロードの 警告とアルタリアンの 予言により、 ジェナ・ケイシー大佐は、 D.L. ブラッドリーの ドレンジンに対する作戦と 災厄の継続使用がこの 宇宙の 完全な破滅をもたらすと 確信した。
+
+ドラジノールの循環を 終わらせる唯一の希望は、 テレナンスの最後の欠片を D.L. ブラッドリーに届け、 手遅れになる前に災厄を 無力化するよう 説得することだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Terran_StartupTraitsDescription</Label>
+    <String>割ける限り最速の艦船を 率いて、 ケイシー大佐はテラン領の 端へと急いだ。 だがそこで、 第一艦隊へと続く唯一の ハイパーゲートを、 セイラン・コンティンジェンシーが封鎖していることを知る。 その動機は 今のところ不明だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M3_Thalan_Name</Label>
+    <String>セイラン・コンティンジェンシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_ShortName</Label>
+    <String>セイラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_LeaderName</Label>
+    <String>ヒセシウス</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_Dec</Label>
+    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_StartupTitle</Label>
+    <String>別の時代から</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M3_Thalan_StartupTraitsDescription</Label>
+    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 肥沃さは限られている。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 ひどく好かれにくい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M4_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_LeaderName</Label>
+    <String>ジェナ・ケイシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_StartupTitle</Label>
+    <String>最終決戦が始まった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_StartupDescription</Label>
+    <String>ジェナ・ケイシー大佐は、 テレナンスの欠片を D.L. ブラッドリーに 届けるため、 ドレンジン帝国の中枢まで 戦い進んだ。 しかし、 彼女と第一艦隊の間には、 ドレンギと ドレンジン大艦隊の 壊滅的な火力が 立ちはだかっている。 ドレンギ周辺で戦いが 激化する中、 この宇宙を救う希望を 残すためには、 彼女はクルセイダーに 辿り着き、 その指揮官に史上最強の プリカーサー遺物の 使用をやめるよう 説得しなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Terran_StartupTraitsDescription</Label>
+    <String>拠点としてコロニーを 1つ確保したものの、 ケイシーの小部隊は数でも 火力でも劣っている。 残された唯一の希望は、 ドレンジンが第一艦隊の 阻止に手一杯で、 ヴァルキリーに 気づかないことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M4_Crusade_Name</Label>
+    <String>テランの十字軍</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_ShortName</Label>
+    <String>クルセイド</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_LeaderName</Label>
+    <String>DL ブラッドリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_Dec</Label>
+    <String>テランは ハイパードライブの 発明者であり、 銀河の舞台でもっとも 新しい種族だ。 熱心な外交家である一方、 テランには多くの者を 驚かせてきた 軍国的な一面がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_Callsign</Label>
+    <String>T.A.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_StartupTitle</Label>
+    <String>過酷な宇宙を探検せし者</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Crusade_StartupTraitsDescription</Label>
+    <String>テランは 生まれつき冒険好きで、 高速で航続距離の 長い艦船を持つ。 その生産能力と外交能力は 高く評価されている。 大艦隊を 展開する能力については、 もう少し警戒の目で 見られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EXP4_M4_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_Dec</Label>
+    <String>ドレンジンは極めて邪悪で 好戦的な[BR]文明である。 非常に賢く、 そして[BR]残忍であり、 ドレンジンに出会って [BR]餌食にならない 者はほとんどいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_StartupTitle</Label>
+    <String>征服すべきは全銀河</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4_M4_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+ 
+</StringTableList>

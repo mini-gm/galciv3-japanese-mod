@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- FactionText.xml -->
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_LeaderName</Label>
+    <String>グレゴリー・マシューズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupTitle</Label>
+    <String>アルタリアンの予言</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupDescription</Label>
+    <String>2190年8月。 新たに設立された テラン同盟は拡大を 続けている。 近隣の 5大種族すべてについて 情報を集めてきたが、 アルシアン以外とはまだ 直接顔を 合わせたことがない。
+
+そしていま、 最も遠いコロニーの 一つが、 これらの種族の 中でもおそらく最も謎に 包まれた 種族ーーアルタリアン・コンフェデレーションとの接触を報告してきた。
+
+この強力な隣人と友好を 結ぶことが、 人類の最優先課題の 一つとなった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Terran_StartupTraitsDescription</Label>
+    <String>銀河への 進出から10年余り、 人類は大きな進歩を遂げ、 自らが 招いたわけではない 脅威にも 立ち向かってきた。
+
+だが、 そのすべてが 変わろうとしている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_HomeworldName</Label>
+    <String>アルタリア星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Altarian_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Name</Label>
+    <String>コルクス・ドミニオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_ShortName</Label>
+    <String>コルクス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_LeaderName</Label>
+    <String>コルクスのクララックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_1_Korx_StartupTraitsDescription</Label>
+    <String>コルクスは究極の傭兵だ。 十分な金さえ積まれれば、 何でも売るし何でもする。 尋ねれば、 きっとあなただけの 「特別価格」を 用意してくれるだろう!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_LeaderName</Label>
+    <String>グレゴリー・マシューズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupTitle</Label>
+    <String>同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupDescription</Label>
+    <String>コルクス・ドミニオンを アルタリアンの 宙域から追い出した テラン同盟と アルタリアン・コンフェデレーションは、 ようやく外交に時間を 割けるようになった。
+正式な同盟が提案され、 恩義を 感じているアルタリアンは 同意する見込みが高い。
+
+だが、 アルタリアンとの 永続的な平和を築くには、 まだいくつもの脅威が 残っている。 コルクスは退却しつつも、 アルタリアンの 外縁コロニーへの襲撃を 続けている。 さらに懸念されるのは、 アルタリアンの古くからの 宿敵であるドレンジン 帝国が 介入しようとしていることだ。 コルクスがドレンジンを 戦争に引き込めば、 アルタリアンと テラン同盟の 連合軍でさえ 止められないかもしれない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Terran_StartupTraitsDescription</Label>
+    <String>テラン同盟の事務総長は、 若くも 優秀な司令官D.L. ブラッドリーを派遣し、 かつてのコルクスの 惑星ヴォルを確保させた。 彼の任務は、 アルタリアンによる コルクスとの戦争遂行を 助け、 ドレンジンの介入を 何としても防ぐことだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_HomeworldName</Label>
+    <String>アルタリア星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Altarian_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Name</Label>
+    <String>コルクス・ドミニオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_ShortName</Label>
+    <String>コルクス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_LeaderName</Label>
+    <String>コルクスのクララックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Korx_StartupTraitsDescription</Label>
+    <String>コルクスは究極の傭兵だ。 十分な金さえ積まれれば、 何でも売るし何でもする。 尋ねれば、 きっとあなただけの 「特別価格」を 用意してくれるだろう!</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_ShortName</Label>
+    <String>ドレンジン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_LeaderName</Label>
+    <String>ロード・コナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_HomeworldName</Label>
+    <String>ドレンギ星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_Callsign</Label>
+    <String>D.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_2_Drengin_StartupTraitsDescription</Label>
+    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_ShortName</Label>
+    <String>テラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_LeaderName</Label>
+    <String>グレゴリー・マシューズ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_HomeworldName</Label>
+    <String>太陽系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_Callsign</Label>
+    <String>U.E.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupTitle</Label>
+    <String>知らぬ間の駒</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupDescription</Label>
+    <String>新たに結成されたテランと アルタリアンの同盟は、 コルクスを降伏させた。 しかし彼らは、 コルクスがさらに強力で 古い種族、 ドラス・レギオンに 操られていたことを知る。
+
+ドラスは、 アルタリアこそ自分たちの 先祖代々の母星であり、 数千年前に アルタリアンによって 追放されたのだと 主張している。 ハイパードライブが 発見されてからの 数十年間、 彼らはコルクスを使って アルタリアンを 弱らせつつ自軍を増強し、 古の故郷を 取り戻す 機会をうかがっていたのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Terran_StartupTraitsDescription</Label>
+    <String>ドラスの領域の 端にいくつかの 新たなコロニーを獲得した テランとアルタリアンは、 戦争の準備を進めている。 両者は力を合わせて ドラスと対決し、 この古の確執に完全に 終止符を打つ方法を 見つけなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_ShortName</Label>
+    <String>アルタリアン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_LeaderName</Label>
+    <String>アカリ・マレイラ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_HomeworldName</Label>
+    <String>アルタリア星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_Callsign</Label>
+    <String>A.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Altarian_StartupTraitsDescription</Label>
+    <String>アルタリアンは 慎重な研究者で、 おおむね満ち足りており、 近隣に対して影響力を 持つ。 艦船は高速だが脆いことで 知られる。 ただし、 必要とあらば大艦隊を 編成できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Name</Label>
+    <String>ドラス・レギオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_ShortName</Label>
+    <String>ドラス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_LeaderName</Label>
+    <String>エンブリーズ・ドレイクン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Dec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_LeaderDec</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_HomeworldName</Label>
+    <String>アルシア星系</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_Callsign</Label>
+    <String>D.R.S.</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupTitle</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupDescription</Label>
+    <String>キャンペーン専用</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AP_3_Drath_StartupTraitsDescription</Label>
+    <String>ドラスは爬虫類の種族で、 もともとは 現在アルタリアとして 知られる惑星の 支配種族だった。 巨大な体躯を持ちながらも 影に潜むことを好み、 遠くから糸を引くことを 得意とする。</String>
+  </StringTable>
+ 
+</StringTableList>

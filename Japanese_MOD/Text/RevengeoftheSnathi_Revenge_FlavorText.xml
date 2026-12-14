@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- RevengeoftheSnathi_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Revenge_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>ついにスナティは、 銀河における正当な地位を 手にした。 愚かな種族のひしめく 広大な銀河に、 強固な足場を築いたのだ。 まもなく彼らは、 その種族すべてを 滅ぼすだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Revenge_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>強大なる スナティ・リベンジは 倒れた。 凶暴な 性質にもかかわらず、 銀河の他の文明から本気で 相手にされるには、 あまりに 小さく貧弱すぎたのだ。 彼らの運命は、 裏庭の靴箱の中に永遠に 葬られた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロード・スナーキー。
+小惑星帯に隠した 造船所で、 ようやく宇宙航行に 耐える艦船を寄せ集めで 完成させることができました。 ウォーデンを 振り切れるだけの 速さがあると 考えています。 残念ながら 航続距離はお粗末ですが、 周辺を調査し、 我々の敵が何を 残しているかを 突き止めることはできるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 長い不在の間に 何があったのか、 突き止めようではないか。 </Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンの配置について 何が分かっている?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調査船からはすでに、 この宙域でアルノーランの ウォーデンを発見したとの 報告が届いています。 少なくとも1つの 宇宙基地も含まれます。 我々が惑星の 近くにとどまっている 限り、 追ってくるつもりはないようです。
+
+やつらを倒せるものを 建造する前に、 造船所が 見つからないことを 祈るしかありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あのロボットの怪物どもを 破壊する方法が 見つかるのは、 時間の問題にすぎない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>近くに3つのウォーデンの 宇宙基地を発見しました。 ウォーデン自体はほとんど 無作為に宙域を 巡回しているようです。 しかし、 接近するたびに 悲惨な結果に 終わっています。
+
+やつらが我々の惑星を 奪うことには関心がなく、 我々をここに 閉じ込めておきたいだけのようなのが、 せめてもの救いです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>新しい造船所が全力で 稼働するようになったら、 やつらを一匹残らず 根絶やしにしてやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TheScout2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その前に、 やつらが新しい造船所を 破壊しなければの話です。 これまでの342か所と 同じように。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_DistressCall_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロード・スナーキー。
+
+スカウト船が、 近くの艦船からの 遭難信号を 受信しています。 記録にない 種族からのものです。 スキャンによると、 その艦船は 手ごわそうです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_DistressCall_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>遭難信号をこちらにつなげ。 急げ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Help_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>(音声のみ)
+誰か聞いていたら、 こちらはT.A.S. リベンジ III、 緊急の救援を 求めています。 巨大なロボット 艦のようなものに遭遇し、 エネルギーフィールドのようなものに捕らわれました。 艦は身動きが取れず、 クルーは 少しずつ 死んでいっています。 誰か聞こえたら、 助けてください......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Help_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 T.A.S. リベンジ。 どうやらウォーデンの 一体に 出くわしたようだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰かいるのですか? こちらは テラン同盟艦リベンジ III、 センサーがすべて 停止しています。 助けていただけますか? このエネルギーフィールドの中では、 救援がなければ 長くはもちません。
+
+こんな技術は ドレッドロードを倒して 以来、 見たことがありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレッドロードのことを 何か知っているような 口ぶりだな?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我らが創造主を冒涜した 以上、 ここで助けを得られると 思うな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1-1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ええ、 ドレッドロードです。 10年前、 テラン同盟とその同盟国に 倒されました。
+
+我々は故郷を 解放するためにこの宇宙へ 戻ってきたばかりですが、 この罠にかかってしまい、 地球への最終攻撃に 向かう本隊に 合流できずにいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1-1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者どもめ、 ドレッドロードは我らの 創造主だ。 彼らへの罪を 償わせてやる。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1-2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方の創造主? いったい誰なんです? 危害を 加えるつもりはありません。 ただ助けが必要なんです。 生命維持装置が 停止しかけています。 どうか助けてください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelpResponse1-2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助けるつもりなどない。 お前たちが 全員死んだあと、 その艦を有効に 使わせてもらう。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Vulnerable_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロード・スナーキー!
+
+捕らわれたテランの艦を スキャンしたところ、 エネルギーの罠が 消えかけていることが 分かりました。 スキャンによると、 クルーは死亡しています。
+
+この艦を サルベージすべきです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Vulnerable_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 この艦こそ、 我々が探し求めていた、 この監獄から 脱出するための 鍵かもしれん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_GetRevenge_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この艦はかなり 高度なもので、 そこら中に 転がっている奇妙なピンク 色の死体を除けば、 損傷はごくわずかです。
+
+死体を投棄すれば、 最強の ウォーデンにさえ立ち 向かえるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_GetRevenge_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ! 試運転として、 何か大物を仕留めてこい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Towers_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>星系を 取り囲むアルノーランの ウォーデンの基地を 発見しました。
+
+うまく立ち回れば、 今の火力でやつらを 破壊し、 ついにこの惨めな銀河の 片隅から 脱出できるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Towers_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ついにだ! 呪われた ウォーデンどもが、 自らの破滅の鍵を我々に 与えることになろうとは、 誰が想像しただろう?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Towers_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>用心しろ。 もっと強力なウォーデンの 艦がいるかもしれん。 それに、 あの艦を 失うわけにはいかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation1Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンの 宇宙ステーションの 残骸をあさっていたところ、 非常に 役立ちそうな興味深い 技術を 見つけることができました。
+
+(+1500 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation1Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 あとは侵攻する惑星を 見つけるだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation2Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>サルベージ班が、 ウォーデンの ステーションの 残骸からさらに 貴重な技術を 見つけました。 これがあれば、 数の力でウォーデンを 倒せるだけの大艦隊を 編成できると 考えています。
+
+(+2000 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation2Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 小さな艦船も群れになれば 恐ろしいということを、 やつらに教えてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation3Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>クルーから素晴らしい 知らせです。 このウォーデンの 宇宙ステーションをあさったところ、 製造システムの残骸を 発見しました。 これを調べたことで、 やつらがどうやってあれほど大きな艦船を建造していたのかが分かりました。
+
+(+2500 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation3Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ついに、 我らの 運命にふさわしい軍艦を 建造できるぞ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation4Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+
+(+1000 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation4Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>古き敵を滅ぼすことは、 それ自体が報酬だ。 技術も役に 立つだろうがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation5Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+
+(+1000 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation5Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>古き敵を滅ぼすことは、 それ自体が報酬だ。 技術も役に 立つだろうがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation6Destroyed_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+
+(+1000 研究ポイント)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_WardenStation6Destroyed_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>古き敵を滅ぼすことは、 それ自体が報酬だ。 技術も役に 立つだろうがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Stepstone_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンの艦船の 残骸をあさっていたところ、 近くの コロニー化可能な惑星の 座標を見つけました。
+
+今の技術でも到達できると 考えています。 この荒涼とした銀河の 片隅から抜け出す 足がかりになるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Stepstone_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 この地獄のような 辺獄からは、 早く抜け出すに 越したことはない。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Stepstone_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>最優先は、 ウォーデンを 銀河から確実に 一掃することだ。 新たな惑星を手に 入れる 心配はそのあとでいい。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ColonizeStepstone_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>惑星そのものは特に 変わったところはありません。 しかし、 ここを支配すれば、 さらにいくつもの星系が 射程に入ることが 分かりました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ColonizeStepstone_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ついに、 我らの 運命にふさわしい帝国を 築き始められる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Paradise_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロード・スナーキー、
+
+新たな惑星を コロニー化している 最中に、 異星の調査船の残骸を 発見しました。 航海日誌を 解読したところ、 驚くほどクラスの 高い惑星の位置が 分かりました。 現在地からそう 遠くありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Paradise_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>古き母星を取り戻すまで、 そこは我々の格好の 巣穴となるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ColonizeParadise_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下、
+
+この新たな惑星は豊かで、 戦略上の要所にあります。 ここからなら、 テランが 占拠している銀河の 領域にもたやすく 到達できるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ColonizeParadise_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 これで、 創造主 ドレッドロードにふさわしい艦隊を建造できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Pirates_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ウォーデンの 支配宙域にこれほど近い 場所にも、 まだ海賊がいるようです。 やつらの基地を 1つ破壊しました。 サルベージできたものは 多くありませんが、 かなりの貴重な装備を 見つけました。
+
+(+2500 クレジット)</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Pirates_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>変わらぬものもあるものだ。 盗人や 人殺しであり続ける輩は 必ずいる。 やつらは最後に 殺してやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おやおや、 これは何だ?
+
+どうやら我々の艦の 一隻に、 ネズミが 入り込んだらしいな!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ネズミだと! 愚か者どもめ!! 我々は スナティ・リベンジ、 ドレッドロードの 後継者だぞ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちがテラン同盟か。 これほど哀れな生き物が ドレッドロードを 倒せたとは、 とても思えんな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>本当か? そんなに偉大な存在なら、 もう少し 立派な姿をしていると 思っていたんだがな。
+
+お前たちを 見逃してやってもいい。 だが、 我々にはネズミ駆除の 長い歴史があるし、 お前たちは実に 醜い連中だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちを 生かしておくつもりはない。 冒涜の報いは必ず 受けさせる。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ああ、 聞いていたか。 我々はお前たちの 大切な創造主を 倒しただけでなく、 銀河から完全に消し 去ってやったんだ。
+
+これ以上面倒を 起こすなら、 そのかわいい ペットたちにも喜んで 同じことをしてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_Terrans2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やれるものならやってみろ。 お前たちの艦船と技術を 使って、 お前たちを滅ぼしてやる。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ByTheWay_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>また会ったな、 おちびさん。 そのかわいい鼻に 見覚えがあると思ったよ。 どうやら我々は、 お前たちのかつての母星を コロニーにしたようだ。
+
+だから、 奪った艦はくれてやる。 代わりにお前たちの祖先の 故郷をいただいて、 それで満足しておくよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ByTheWay_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者どもめ、 スナティ・プライムを 引き渡す機会を 一度だけくれてやる。 さもなくば奪いに行くぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_ByTheWay_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>毛なしのナメクジどもめ! スナティ・プライムは 取り返す。 そして貴様らの 哀れな種族をこの セクターから追い 出してやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ほほう、 誰かと思えば 勇猛なる スナティではないか。
+
+貴様らの獰猛さは 聞いていたが、 もう少しまずそうな見た 目だと思っていたぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おや、 ドレンジン帝国か。 どうやら今、 ちょっとした人間の問題を 抱えているようだな。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>貴様らがドレッドロードに 協力したことは 聞いている。 その礼に、 貴様らは最後に 殺してやろう。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らは少々厄介な害虫だと 分かったが、 じきに叩き潰す。
+
+賢明なら、 我々の 邪魔をしないことだ。 そうすれば、 奴らを片付けた後も 生かしておいてやるかもしれん。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らを滅ぼし、 故郷を取り戻す。 貴様らの相手はそれまで 待ってやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>貴様らの 要求になど興味はない。 テランを叩き潰したら、 次は貴様らの番だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はっ! 勇敢な 毛玉どもだということは 認めてやろう。 我々の惑星に近づけば 根絶やしにしてやる。
+
+邪魔をするな!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その無礼の報いを 受けさせてやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin1a_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はっ! 勇敢な 毛玉どもだということは 認めてやろう。 貴様らの母星は 人間どもから奪い取り、 燃えかすに変えてやる。 そして貴様らの種族を 一匹残らず狩り立て、 ペットにしてやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_HelloDrengin1a_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その無礼の報いを 受けさせ、 貴様らの 骨をかじってやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TerransSaphire_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これはこれは。
+
+小さなリスどもが 迷路から抜け 出してきたか。 我々がドレンジンに気を 取られている間に、 新しいコロニーのうち最も 弱いものを 一つ奪いさえしたようだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TerransSaphire_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テランのクズどもめ! 我々はもう目の前まで 来ている。 じきに母星を 取り返してやる!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TerransSaphire_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>引き際をわきまえたほうがいいぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_GoCaptureTucker_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スナーキー閣下。
+
+テランの施設の残骸を 調べていたところ、 近くの惑星からの 通信メッセージを 見つけました。 どうやら奴らの本部はこの セクターにあるようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_GoCaptureTucker_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ。 奴らの拠点を奪い取り、 ドレッドロードに 対する罪をテランに 償わせてやる。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_GoCaptureTucker_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スナティ・プライムの 奪還に 集中しなければならない。 残りのテランの惑星は後で 片付ける。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_CaptureTucker_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>閣下。
+
+テランどもは 敗走しています! 奴らのセクター本部は 陥落し、 施設の大半を 回収できました。 これらの システムがあれば、 スナティの新たな艦隊を 非常に 速く建造できるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_CaptureTucker_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見事だ! 奴らの惑星を一つ残らず 叩き潰してやる。 汚らわしい手で我々の 故郷を汚した報いを 受けさせるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_SurveyShipLost_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この牢獄から抜け出す道を 見つけられるはずだった 最初の艦船を失いました。
+
+一からやり 直さなければなりません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_SurveyShipLost_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おっと。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TerransRun_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スナーキー卿、 貴様は 思っていたより踏み 潰しにくい相手だった。 この哀れな宇宙の 片隅はくれてやる。
+
+地球を取り戻したら、 戻ってきて害虫のように 駆除してやるからな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TerransRun_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>逃げろ、 ピンク色の猿め、 逃げろ! せいぜい逃げ 続けることだ。 スナティ・リベンジが 追いかけてくるぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TakeSnathiPrime_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スナーキー閣下、 あなたはその偉大さを 証明されました。 我々は先祖代々の惑星を 取り戻し、 テラン同盟を故郷の セクターから追い 出したのです。
+
+これで再建を進め、 最大の戦いに 備えることができます。 銀河の他のすべての生命を 一掃する戦いに。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>RevengeoftheSnathi_Revenge_TakeSnathiPrime_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>じきに銀河全体が、 我々のちっちゃな足音に 震え上がるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

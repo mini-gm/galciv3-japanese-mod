@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC12_FactionText.xml  -->
+ 
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_Name</Label>
+    <String>スクライヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_ShortName</Label>
+    <String>スクライヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_LeaderName</Label>
+    <String>スクライヴ総督グラフィド</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_Dec</Label>
+    <String>銀河の秩序を保つことに 執念を燃やす、 ケンタウロスのような 官僚たち。 たとえそれが大量虐殺を 意味しようとも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_LeaderDec</Label>
+    <String>スクライヴ帝国の 総督クラディウスは、 同輩たちと同じく冷徹で 計算高い。 たとえ軍用ヘルメットで 顔を覆っていなくても、 その顔に 感情がよぎることはほとんどないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_Callsign</Label>
+    <String>S.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_StartupTitle</Label>
+    <String>最悪を防ぐ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_StartupDescription</Label>
+    <String>スクライヴは、 天の川銀河で外の脅威を 真に理解している唯一の 生物だ。 彼らは、 我々と近隣領域に 住む悪夢のような存在との 間に立つ壁の役目を 果たしている。 この壁を決して 崩してはならず、 さもなければ我々全員が 確実に破滅すると 理解しているのは、 スクライヴだけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Scryve_StartupTraitsDescription</Label>
+    <String>スクライヴは、 無数の惑星を征服してきた 恐れ知らずの 戦士というだけではない。 より崇高な大義のために 戦っているのだ。 そして銀河の他の 者たちに、 その務めを 邪魔させはしない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_Name</Label>
+    <String>メジャード</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_ShortName</Label>
+    <String>メジャード</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_LeaderName</Label>
+    <String>メジャード ID: G012770</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_Dec</Label>
+    <String>知性を持つサンゴで、 生きたコンピューターに 最も近い存在。 組織化、 調整、 規制、 そしてもちろん 反復にかけては、 きわめて有能だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_LeaderDec</Label>
+    <String>メジャード ID: G012770は、 メジャード ID: G012771や メジャード ID: G012769とほぼまったく同じだ。 唯一の違いは、 メジャード ID: G012770のほうが 物まねが 5%うまいことである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_Callsign</Label>
+    <String>メジャード</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_StartupTitle</Label>
+    <String>万物はあるべき形に 組織化される</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_StartupDescription</Label>
+    <String>メジャードは組織化の 達人だが、 度が過ぎているかもしれない。 メジャードの 決定はすべて、 少なくとも3段階の確認を 経る。 ある状況に対応する文書や 手順がなければ、 喜んでそれを作成する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Measured_StartupTraitsDescription</Label>
+    <String>メジャードは究極の 官僚だ。 他の種族ほど 攻撃的ではないが、 正規の書類なしに彼らの 領域に入れば、 何をしても助からない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_Name</Label>
+    <String>ファミシュト</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_ShortName</Label>
+    <String>ファミシュト</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_LeaderName</Label>
+    <String>デボアラー・アル</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_Dec</Label>
+    <String>天井からぶら下がる、 筋骨たくましい生物。 芸術や文化、 そして他の知的生命体を 貪り食うことに 大きな喜びを見いだす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_LeaderDec</Label>
+    <String>アルは ファミシュトにしては 控えめだが、 新しい食べ物の 誘惑にはめっぽう弱い。 上流階級の一員として、 彼の種族が 知るほぼすべての味を 口にしてきた。 新たな存在(と、 その新たな味)との接触は 大きな喜びだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_Callsign</Label>
+    <String>P.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_StartupTitle</Label>
+    <String>冒険に飢えているのか、 ただ飢えているのか</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_StartupDescription</Label>
+    <String>その評判とは裏腹に、 ファミシュトはただ血に 飢えた獣ではない。 優雅で洗練された彼らは、 控えめな外交官であり、 優れた交渉人でもある。 他の種族との平和を保ち、 新たな珍味の供給源を 確保するのは、 上級ロード・デボアラーの 責任だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Phamysht_StartupTraitsDescription</Label>
+    <String>ファミシュトは同族食いを 基盤とした 生き方にすっかり 満足しており、 より未開な種族が 見せる嫌悪感を 理解できない。 結局のところ、 火であぶってじっくり 焼いたときの味を 知るまで、 その存在の真価は本当には 分からないのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_Name</Label>
+    <String>クラキ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_ShortName</Label>
+    <String>クラキ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_LeaderName</Label>
+    <String>カオス司令官ゼルラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_Dec</Label>
+    <String>異次元から来た生物で、 何の目的も持たないように 見える。 無秩序の純粋な僕だ。 殺せるものなら殺す。 あるいは 殺さないかもしれない。 こいつらのことはよく 分からない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_LeaderDec</Label>
+    <String>ゼルランは 完全な気まぐれで物事を 進めることに長けている。 唯一変わらないのは、 彼が関わったものはすべて、 ほどなく恐ろしいやり方で 台無しになるということだ。 まさにクラキ種族の 模範的な一員である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_Callsign</Label>
+    <String>X.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_StartupTitle</Label>
+    <String>狂気あるのみ</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_StartupDescription</Label>
+    <String>人目を逃れ、 ようやく安らぎを得た。 混沌にふけれ ーーそれこそクラキの 命の源。</String>
+  </StringTable>
+  <StringTable>
+    <Label>DLC12_FACTION_Xraki_StartupTraitsDescription</Label>
+    <String>クラキは混沌を糧に 生きる。 その狂気には 筋道があるように 見えることもあるが、 まぐれで勝利に 転がり込んでいるように 見えることもある。 彼らについて確かなのは、 何かにひどく 怒っているということだけだ。</String>
+  </StringTable>
+ 
+</StringTableList>

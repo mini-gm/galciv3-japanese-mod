@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DLC5_ShipHullText.XML -->
+
+ 
+  <StringTable>
+    <Label>UnitedEarth_Tiny_Hull_00_Name</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Tiny_Hull_00_Dec</Label>
+    <String>超小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Small_Hull_00_Name</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Small_Hull_00_Dec</Label>
+    <String>小型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Medium_Hull_00_Name</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Medium_Hull_00_Dec</Label>
+    <String>中型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Large_Hull_00_Name</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Large_Hull_00_Dec</Label>
+    <String>大型スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Huge_Hull_00_Name</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Huge_Hull_00_Dec</Label>
+    <String>巨大スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Cargo_Hull_00_Name</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedEarth_Cargo_Hull_00_Dec</Label>
+    <String>貨物船スターター</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnitedEarth_Starbase_Hull_00_Name</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnitedEarth_Starbase_Hull_00_Dec</Label>
+    <String>宇宙基地スターター</String>
+  </StringTable>
+ 
+</StringTableList>

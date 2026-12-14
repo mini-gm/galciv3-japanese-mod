@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Relics_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Relics_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プリカーサーの遺物を 研究していた研究者の 一人が、 何らかのビーコンを 起動させてしまったようです。 その結果、 銀河のあちこちに 新たなプリカーサーの 遺物がいくつも 出現しました。 ほかの 者より先にたどり 着ければ、 我が文明を想像を 超えるほど発展させる 好機になるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Relics_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これらの遺物を 見つけ出し、 銀河のすべての 生命のために手に 入れなければならない。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Relics_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スカウトを送り出して 新たな遺物を探させ、 手に入れるための建設船の 建造を始めよう。 [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Relics_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>スカウトを 送り出してこれらの遺物を 探させる。 ほかの者が手に 入れようとしたら、 我が艦隊が阻止する。 [COLOR=WarRed](+10 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

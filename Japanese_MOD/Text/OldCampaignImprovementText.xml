@@ -1,0 +1,3289 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ImprovementText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+ <!--
+  <StringTable>
+    <Label>ColonyCapital_Name</Label>
+    <String>コロニーの首都</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyCapital_ShortDec</Label>
+    <String>コロニーの基本的な需要を 満たす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonyCapital_Dec</Label>
+    <String>コロニー船の 残骸から作られた コロニー首都は、 あらゆることを 少しずつこなし、 より大きな発展への 足掛かりとなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_Name</Label>
+    <String>首都</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_ShortDec</Label>
+    <String>我々の文明の中心地。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CivilizationCapital_Dec</Label>
+    <String>文明の心臓部であり政府の 所在地。 いわば丘の上の 輝く都市であり、 首都は 母星のあらゆる分野での 効率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_Name</Label>
+    <String>基本工場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BasicFactory_Dec</Label>
+    <String>工場は人口の生産性を 高め、 さらなる発展を 加速させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_Name</Label>
+    <String>異星工場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFactory_Dec</Label>
+    <String>工場を異星の環境に 最適化すれば、 入植者の生産性は 大きく向上するはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_Name</Label>
+    <String>メガ工場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaFactory_Dec</Label>
+    <String>先進工場は最新の 自動製造技術を用いて 効率を最大化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_Name</Label>
+    <String>製造センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCenter_Dec</Label>
+    <String>関連する製造工場を 製造センターに 集約することで、 さまざまな規模の効率化を 実現できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_Name</Label>
+    <String>工業地区</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialSector_Dec</Label>
+    <String>工業地区は最新の 適応型製造技術を用いて 生産ラインをその場で 変更し、 製造能力を大幅に高める。</String>
+  </StringTable>
+
+-->
+ 
+  
+  
+  <StringTable>
+    <Label>SolarPowerPlant_Name</Label>
+    <String>太陽光発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarPowerPlant_ShortDec</Label>
+    <String>工場の効率を高め、 生産性を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SolarPowerPlant_Dec</Label>
+    <String>専用の電源を提供し、 隣接する工場と コロニー全体の生産を 高める。</String>
+  </StringTable>
+
+  <!--
+  <StringTable>
+    <Label>FusionPowerPlant_Name</Label>
+    <String>核融合発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionPowerPlant_ShortDec</Label>
+    <String>工場の効率を高め、 生産性を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionPowerPlant_Dec</Label>
+    <String>カスケード 核融合発電所は、 隣接する工場の産出量を 大幅に 増加させるとともに、 コロニー全体の生産性を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_Name</Label>
+    <String>量子発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_ShortDec</Label>
+    <String>工場の効率を高め、 生産性を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumPowerPlant_Dec</Label>
+    <String>現実の 縁をもてあそぶ 量子発電所は、 工場の生産を 高める驚異的に 強力な電源を提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_Name</Label>
+    <String>シンギュラリティ発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_ShortDec</Label>
+    <String>文明内のすべての惑星に 生産ボーナスを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityPowerPlant_Dec</Label>
+    <String>文明内の 必要な場所どこにでも 電力を供給し、 あらゆる場所の生産を 劇的に高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_Name</Label>
+    <String>製造中心地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_ShortDec</Label>
+    <String>生産と影響力を 大きく高める唯一無二の 施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCapital_Dec</Label>
+    <String>文明の製造拠点。 この惑星の発展を大幅に 後押しし、 影響力も高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_Name</Label>
+    <String>研究所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchLaboratory_Dec</Label>
+    <String>適切な道具があれば、 コロニーの繁栄の 鍵となる新技術の追究を 続けるよう科学者たちを 促すことができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_Name</Label>
+    <String>異星研究所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoResearchLaboratory_Dec</Label>
+    <String>異星の環境で効果的に 機能する道具を科学者に 持たせれば、 研究目標に到達する速度が 大幅に上がる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_Name</Label>
+    <String>研究所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchInstitute_Dec</Label>
+    <String>意外なことに、 同じ空間により多くの 科学者を詰め込んでも、 より密度の 高い効率的な 研究にはつながらない。 ただ中がひどく 暑苦しくなるだけだ。 そこで、 より広い空間を与えた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_Name</Label>
+    <String>研究センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCenter_Dec</Label>
+    <String>研究センターは、 幅広い科学分野を 研究するための空間と 設備を提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_Name</Label>
+    <String>研究アカデミー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAcademy_Dec</Label>
+    <String>研究アカデミーは、 若くて 安い研究者をかつてないほど速く輩出できる。 それは好都合だ。 彼らに任せたい本当に 退屈な 研究業務がいくつもあるのだから。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_Name</Label>
+    <String>ディスカバリー・スフィア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiscoverySphere_Dec</Label>
+    <String>中で何が 行われているのか誰も 正確には 教えてくれないし、 出てきた者は皆、 一生ろれつが 回らなくなる。 だが彼らはかなり 驚くべきことを 発見している。</String>
+  </StringTable>
+  -->
+  <StringTable>
+    <Label>ResearchCoordinationCenter_Name</Label>
+    <String>調整センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCoordinationCenter_ShortDec</Label>
+    <String>研究所の効率を高め、 研究を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCoordinationCenter_Dec</Label>
+    <String>最高の頭脳たちの協力を 助けることで、 これらのセンターは 学際的な飛躍的進歩の 可能性を高め、 近隣の研究施設の有効性を 向上させる。</String>
+  </StringTable>
+ 
+  <!-- 
+  <StringTable>
+    <Label>InnovationComplex_Name</Label>
+    <String>イノベーション・コンプレックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InnovationComplex_ShortDec</Label>
+    <String>研究所の効率を高め、 研究を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InnovationComplex_Dec</Label>
+    <String>科学者、 芸術家、 さらには会計士までを 一か所に集めることで、 数々の 素晴らしいアイデアが 生まれ、 研究活動を大幅に 効率化できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_Name</Label>
+    <String>オメガ研究センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_ShortDec</Label>
+    <String>研究所の効率を高め、 研究を向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaResearchCenter_Dec</Label>
+    <String>オメガ研究センターは、 研究連携の究極形である。 惑星全体の研究活動を 大幅に支援する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_Name</Label>
+    <String>技術中心地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_ShortDec</Label>
+    <String>研究と影響力を大幅に 向上させる[BR]ユニーク 施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologicalCapital_Dec</Label>
+    <String>文明の研究拠点。 この惑星の研究を大幅に 後押しし、 影響力も高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_Name</Label>
+    <String>研究修道院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_ShortDec</Label>
+    <String>研究を高め、 地上の アセンション・ゲートの 基礎となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCloisters_Dec</Label>
+    <String>研究を高め、 地上の アセンション・ゲートの 基礎となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_Name</Label>
+    <String>量子研究財団</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_ShortDec</Label>
+    <String>研究を高め、 地上の アセンション・ゲートの 建設を可能にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumResearchFoundation_Dec</Label>
+    <String>研究を高め、 地上の アセンション・ゲートの 建設を可能にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_Name</Label>
+    <String>アセンション・ゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_ShortDec</Label>
+    <String>完成すると、 種族が次の存在の次元へ 到達できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AscensionGate_Dec</Label>
+    <String>完成すると、 種族は存在の次の次元へと 到達できる。</String>
+  </StringTable>
+ -->
+ 
+  <StringTable>
+    <Label>XenoFarm_Name</Label>
+    <String>異星農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoFarm_Dec</Label>
+    <String>全員を食べさせることは、 コロニーを 成長させる最初にして最も 重要な一歩だ。 これらの農場は、 新しいコロニーの 立ち上げを助けるために 特別に設計されている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_Name</Label>
+    <String>適応型農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdaptiveFarm_Dec</Label>
+    <String>異星の環境を 補うだけでなく、 そこで繁栄するように 設計された適応型農場は、 コロニーの食料産出量を 大幅に増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_Name</Label>
+    <String>集約農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntensiveFarm_Dec</Label>
+    <String>集約農場は、 農業科学の最新の成果を 用いて栄養供給と 太陽エネルギー抽出を 最大化し、 コロニーの食料産出量を 大幅に増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_Name</Label>
+    <String>ロスのない農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LosslessFarm_Dec</Label>
+    <String>無損失農場はほぼ完璧な 栄養抽出効率を達成し、 ほとんどあらゆる廃棄物を 栄養源や バイオマス源として 利用できる。</String>
+  </StringTable>
+ <!-- 
+  <StringTable>
+    <Label>FoodDistribution_Name</Label>
+    <String>食料の流通</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FoodDistribution_ShortDec</Label>
+    <String>農場の効率を高め、 人口上限を引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FoodDistribution_Dec</Label>
+    <String>食料配給センターは、 近隣の農場の生産性を 高めるだけでなく、 食料が 無駄にならないようにし、 人口の成長と繁栄を大いに 助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_Name</Label>
+    <String>異星灌漑</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_ShortDec</Label>
+    <String>農場の効率を高め、 人口上限を引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoIrrigation_Dec</Label>
+    <String>灌漑は規模を 拡大しやすく、 惑星全体で統一された 給水システムは惑星上の 全農場に恩恵をもたらす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_Name</Label>
+    <String>バイオマス再配列装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_ShortDec</Label>
+    <String>農場の効率を高め、 人口上限を引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiomassResequencer_Dec</Label>
+    <String>バイオマス 再配列装置により、 廃棄炭素や 栄養源から直接食料を 作り出せるようになる。 これにより惑星全体の 農場の食料生産が大幅に 増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_Name</Label>
+    <String>コロニー病院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_ShortDec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialHospital_Dec</Label>
+    <String>異星の環境は 危険な場所だ。 病院は命を救い、 ひいてはコロニーの 人口増加率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_Name</Label>
+    <String>異星医療センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_ShortDec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoMedicalCenter_Dec</Label>
+    <String>異星の 惑星がもたらす危険や 病気への理解が 進んだことで、 それらの 課題によりよく対処できる 新世代の医療施設が 生まれた。 これによりコロニーの 人口増加率がさらに 高まる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_Name</Label>
+    <String>不妊治療センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_ShortDec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertilityCenter_Dec</Label>
+    <String>不妊治療、 遺伝子スクリーニング、 人工子宮によって コロニーの出生率を 高めれば、 惑星の人口はさらに 速く増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_Name</Label>
+    <String>複製センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_ShortDec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ReplicationCenter_Dec</Label>
+    <String>人間を複製する際には 考慮すべき倫理的問題が 山ほどあり、 その半分がまだ 何なのかさえよく 分かっていない。 当面のところ、 彼らをクローンと 呼ぶのはかなり 失礼だということは 分かった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_Name</Label>
+    <String>惑星土壌のアップグレード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_ShortDec</Label>
+    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryUpgrade_Dec</Label>
+    <String>どの惑星にも、 わずかな改良で農業や 一般的な建設に 使えるようになる 未利用地がある。 土壌改良はまさにそれを 行う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_Name</Label>
+    <String>土壌工学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_ShortDec</Label>
+    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SoilEngineering_Dec</Label>
+    <String>どの惑星にも、 わずかな改良で農業や 一般的な建設に 使えるようになる 未利用地がある。 土壌改良はまさにそれを 行う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_Name</Label>
+    <String>テラフォーミングプラント</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_ShortDec</Label>
+    <String>適切な品質のタイルを 1つ[BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TerraformingPlant_Dec</Label>
+    <String>テラフォーミング施設には 限界があるが、 コロニーの開発に 使える土地をさらに 増やせるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_Name</Label>
+    <String>居住地の改善</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_ShortDec</Label>
+    <String>低品質のタイルを 1つ[BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HabitatImprovementPlant_Dec</Label>
+    <String>生息環境改善は最新の 地球工学技術を用いて、 かつては危険で 使い物にならないと 思われていた地形を開発に 適したものにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_Name</Label>
+    <String>リシーケンス・ステーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_ShortDec</Label>
+    <String>低品質のタイルを 1つ[BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResequencingStation_Dec</Label>
+    <String>再配列ステーションは、 この惑星を作る際に自然が 犯した過ちを修正し、 ほぼ無から使用可能な 地形を作り出せる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_Name</Label>
+    <String>バイオスフィア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_ShortDec</Label>
+    <String>残っている回収可能な タイルを [BR]テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Biospheres_Dec</Label>
+    <String>望む環境を決めて 巨大なバブルで 包むだけで、 惑星上の好きな場所にその 環境を置くことができる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_Name</Label>
+    <String>ハイペリオン・センサーシステム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_ShortDec</Label>
+    <String>この惑星の造船所で 建造した艦船の センサー範囲を広げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSensorSystem_Dec</Label>
+    <String>ハイペリオンの センサー技術者たちはその 道の達人であり、 手がけたどんな艦船もより 遠くまで 見渡せるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_Name</Label>
+    <String>ハイペリオン兵站システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_ShortDec</Label>
+    <String>この惑星の造船所で 建造した艦船の 兵站コストを下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionLogisticsSystem_Dec</Label>
+    <String>この惑星の造船所で 建造された全艦船は同種の 艦船よりはるかに 効率的になり、 文明が展開を 検討できる艦隊の規模が 大きくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_Name</Label>
+    <String>ハイペリオン・シュリンカー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShrinker_Dec</Label>
+    <String>ハイペリオン 縮小技術により、 艦船の[BR]様々な部品の 容積が適度に縮小され、 [BR]艦船デザイナーにおいて 部品を配置する[BR]ための スペースが確保される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_Name</Label>
+    <String>ハイペリオン補給システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_ShortDec</Label>
+    <String>この惑星の造船所で 建造した艦船の航続距離を 延ばす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionSupplySystem_Dec</Label>
+    <String>この惑星の造船所で 建造された艦船は、 燃料と生命維持資源の 使用が並外れて 効率的になり、 より長い航続距離で 活動できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_Name</Label>
+    <String>ハイペリオン造船所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_ShortDec</Label>
+    <String>この惑星の造船所で 建造した艦船のHPを 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionShipyard_Dec</Label>
+    <String>この惑星の造船所で 建造された全艦船は同種の 艦船よりはるかに 頑丈になり、 はるかに多くの損害に 耐えられるようになる。</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_Name</Label>
+    <String>惑星防衛システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_ShortDec</Label>
+    <String>惑星侵攻に対する防衛を 助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDefenseSystem_Dec</Label>
+    <String>基本的な惑星防衛 システムがあれば、 いざという時に住民を 有能な防衛民兵に 組織するのに大いに 役立つ。</String>
+  </StringTable>
+ <!-- 
+  <StringTable>
+    <Label>PlanetaryDome_Name</Label>
+    <String>惑星防衛ドーム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDome_ShortDec</Label>
+    <String>惑星を従来型の侵攻に 対してほぼ無敵にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlanetaryDome_Dec</Label>
+    <String>惑星を従来型の侵攻に 対してほぼ無敵にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_Name</Label>
+    <String>士官学校</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_ShortDec</Label>
+    <String>惑星侵攻に対する防衛を 助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitaryAcadamyTech_Dec</Label>
+    <String>専用の士官学校は、 侵攻を受けた際に 基本的な民兵よりはるかに 有能にこの惑星を 守れるプロの兵士を 訓練する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_ShortDec</Label>
+    <String>突撃戦闘機による防衛力を 提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrbitalDefensePlatform_Dec</Label>
+    <String>軌道防衛 プラットフォームは 防衛戦闘機部隊を提供し、 侵攻艦隊が降下する前に 迎え撃つことができる。</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>OmegaDefenseSystem_Name</Label>
+    <String>オメガ防衛システム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaDefenseSystem_ShortDec</Label>
+    <String>惑星を防衛するすべての 艦船のHPを高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OmegaDefenseSystem_Dec</Label>
+    <String>オメガ防衛システムは 最新の 硬化フィールド技術を 用いて、 この惑星の 軌道上にいる全友軍艦船の 構造強度を高める。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>BureauofLabor_Name</Label>
+    <String>労働局</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BureauofLabor_ShortDec</Label>
+    <String>コロニーの生産を手動で 調整できるようにする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BureauofLabor_Dec</Label>
+    <String>労働局により、 地方政府が 貴重な生産資源をより 適切に 配分できるようになる。</String>
+  </StringTable>
+  <!-- 
+  <StringTable>
+    <Label>Embassy_Name</Label>
+    <String>大使館</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Embassy_ShortDec</Label>
+    <String>他種族との関係向上を 促進し、 影響力の拡大に貢献する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Embassy_Dec</Label>
+    <String>大使館は近隣種族との 関係正常化への 第一歩であり、 この宙域に我々の影響力を 広める助けとなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_Name</Label>
+    <String>外交地区</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_ShortDec</Label>
+    <String>他種族との関係向上を 促進し、 影響力の拡大に貢献する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticDistrict_Dec</Label>
+    <String>外交官と異星関係の 専門家を集めることで、 隣人たちによりうまく 対処できるようになり、 影響力をさらに 広げる助けとなるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_Name</Label>
+    <String>外務省</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_ShortDec</Label>
+    <String>他種族との関係向上を 促進し、 影響力の拡大に貢献する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiplomaticMinistry_Dec</Label>
+    <String>外務省は異星の要人を 我々の惑星に招き寄せ、 友好関係の可能性を高め、 影響力を 広める助けとなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_Name</Label>
+    <String>領事館</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_ShortDec</Label>
+    <String>惑星の影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Consulate_Dec</Label>
+    <String>領事館は、 異星からの訪問者にこの 惑星で歓迎されていると 感じてもらうために 必要な施設であり、 彼らが我々の考えを他所に 広めるよう促す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_Name</Label>
+    <String>文化センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_ShortDec</Label>
+    <String>惑星の影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalCenter_Dec</Label>
+    <String>最も見事な文化作品を 一か所に集めることで、 異星からの 訪問者をより容易に 引きつけ、 感銘を与えられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_Name</Label>
+    <String>アウトリーチ・センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_ShortDec</Label>
+    <String>惑星の影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OutreachCenter_Dec</Label>
+    <String>文化作品を異星からの 訪問者の 好みにより合うよう 調整することで、 彼らが我々の 社会により深く関わるよう 促し、 影響力をさらに 広げられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_Name</Label>
+    <String>移民センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_ShortDec</Label>
+    <String>惑星の影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmigrationCenter_Dec</Label>
+    <String>惑星の住民が我々の文化と 価値観を携えて他所へ 移住しやすくすることで、 銀河のこの 地域における影響力を 大幅に高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_Name</Label>
+    <String>同化ファウンデーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_ShortDec</Label>
+    <String>我々の文明における全ての 惑星の[BR]影響力を 向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AssimilationFoundation_Dec</Label>
+    <String>人々がこの惑星の 文化にどう適応し 同化するかを研究すれば、 影響力をより 広められるようになる。 ここで得られた進歩は、 文明内の全惑星の影響力を 高めるのにも使える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_Name</Label>
+    <String>文化のビーコン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_ShortDec</Label>
+    <String>文明全体の影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalBeacon_Dec</Label>
+    <String>文化の灯台は極めて 重要かつ価値ある 作品であり、 銀河中に名を馳せ、 我々の文明を 偉大にしているもの全ての 象徴となる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_Name</Label>
+    <String>市場センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_ShortDec</Label>
+    <String>惑星の総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MarketCenter_Dec</Label>
+    <String>異星の商品を 入手しやすくし、 入植者が自分の商品を 売る場を提供することで、 このコロニーの経済と 収入を大幅に 高められるはずだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_Name</Label>
+    <String>ショッピングセンター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_ShortDec</Label>
+    <String>惑星の総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShoppingCenter_Dec</Label>
+    <String>ショッピングセンターは 入植者の生活水準を 大きく高め、 コロニー全体の経済を 後押しする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_Name</Label>
+    <String>コロニー銀行</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_ShortDec</Label>
+    <String>経済施設の効率を高め、 総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Bank_Dec</Label>
+    <String>貯蓄、 投資、 その他の金融取引のための 安全で規制された場を 提供することで、 近隣の商業施設と コロニー全体の経済が 活性化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_Name</Label>
+    <String>銀行地区</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_ShortDec</Label>
+    <String>経済施設の効率を高め、 総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BankingSector_Dec</Label>
+    <String>安定した銀行部門は、 起業家には事業を築くのに 必要な資本を、 投資家には利益を 求める場を提供する。 これはコロニー全体、 特に近隣施設の経済に 恩恵をもたらす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_Name</Label>
+    <String>金融地区</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_ShortDec</Label>
+    <String>経済施設の効率を高め、 総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialSector_Dec</Label>
+    <String>このコロニーの投資家や 事業主に異星の資本市場を 開放すれば、 新たな規模の開発と、 それに伴う経済的上昇が 可能になる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_Name</Label>
+    <String>銀河証券取引所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_ShortDec</Label>
+    <String>全ての惑星の総収入を 増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticStockExchange_Dec</Label>
+    <String>銀河証券取引所により、 資本が最も有効に 活用できる場所へ容易に 流れるようになり、 文明全体の経済発展が 促進される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_Name</Label>
+    <String>金融中心地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_ShortDec</Label>
+    <String>収入と影響力を大幅に 向上させる[BR]ユニーク 施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinancialCapital_Dec</Label>
+    <String>金融首都は文明内の 全コロニーの収入を 高めるとともに、 広い銀河社会における 影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_Name</Label>
+    <String>交易所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_ShortDec</Label>
+    <String>貿易ルートからの 貿易収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradePost_Dec</Label>
+    <String>交易所は異星の売り手と 買い手の取引を容易にし、 この惑星が 関わる全交易ルートからの 交易収入を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_Name</Label>
+    <String>貿易センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_ShortDec</Label>
+    <String>貿易ルートからの 貿易収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCenter_Dec</Label>
+    <String>商人が商品を 保管できる場所を 提供すれば、 この惑星発の 交易ルートをより多く 利用するよう促し、 交易収入が増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_Name</Label>
+    <String>税関</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_ShortDec</Label>
+    <String>貿易ルートからの 貿易収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CustomsOffice_Dec</Label>
+    <String>商人に 対してより強い姿勢を 取り、 この惑星を通過する商品の 関税や手数料をすべて 確実に徴収すれば、 交易収入を大幅に 増やせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_Name</Label>
+    <String>銀河バザー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_ShortDec</Label>
+    <String>我々の文明全体の 交易ルートからの [BR]貿易収入を増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticBazar_Dec</Label>
+    <String>銀河バザールは、 交易の達人という我々の 文明の評判を確立する。 銀河中の商人が我々との 取引により積極的になり、 全惑星の交易収入が 高まる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_Name</Label>
+    <String>貿易の首都</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_ShortDec</Label>
+    <String>貿易収入と影響力を 大きく高める唯一無二の 施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradeCapital_Dec</Label>
+    <String>交易首都は 交易相手がここに本社を 置くよう促し、 この惑星が 受け取る交易収益を大幅に 増やすとともに、 影響力の向上にも役立つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_Name</Label>
+    <String>娯楽センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCenter_Dec</Label>
+    <String>市民を 満足させておくのはそれだけで一仕事だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_Name</Label>
+    <String>娯楽ネットワーク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentNetwork_Dec</Label>
+    <String>エンターテインメント・ネットワークは、 民を満足させておくーー 少なくとも気を 紛らわせておくーーのに 必要な娯楽番組を 提供する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_Name</Label>
+    <String>スタジアム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Stadium_Dec</Label>
+    <String>スタジアムは プロスポーツの エキサイティングな 世界をあなたの 惑星にもたらし、 民の生活をさらに 幸せにする。</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>AmusementPark_Name</Label>
+    <String>遊園地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmusementPark_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AmusementPark_Dec</Label>
+    <String>遊園地は、 民をおとなしくさせておくのに必要な甘いお菓子と吐き気を催すアトラクションを提供する。</String>
+  </StringTable>
+ <!--
+  <StringTable>
+    <Label>MegaResort_Name</Label>
+    <String>メガリゾート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaResort_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MegaResort_Dec</Label>
+    <String>メガリゾートはくつろぎの 技術の極致を提供する。 訪れていない時でも人々は 少なくともそれを 夢見るため、 満足感を 広めるのにいっそう 効果的である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_Name</Label>
+    <String>バーチャルワールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_ShortDec</Label>
+    <String>すべての惑星の支持率を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VirtualWorld_Dec</Label>
+    <String>我々のやり方に 不満がある者は、 今や自分が 無能な暴君になれる 仮想世界へ逃げ込める。 その選択肢があると 知っているだけで、 文明中の 人々がより 幸せになるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_Name</Label>
+    <String>娯楽中心地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_ShortDec</Label>
+    <String>支持率と影響力を 大きく高める唯一無二の 施設。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EntertainmentCapital_Dec</Label>
+    <String>エンターテインメント 首都は、 銀河で最も愉快で頭を 空っぽにさせる民という 我々の文明の評判を 確立し、 地域の支持率を大幅に 高め、 影響力をさらに広める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_Name</Label>
+    <String>寄港地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_ShortDec</Label>
+    <String>惑星の観光収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PortofCall_Dec</Label>
+    <String>寄港地を設ければ、 ここを訪れた者は 素晴らしい思い出を 持ち帰り、 お金を 置いていってくれる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_Name</Label>
+    <String>観光客の楽園</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_ShortDec</Label>
+    <String>惑星の観光収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristHaven_Dec</Label>
+    <String>異星からの訪問者の 特殊なニーズに 対応する特別区画を コロニーに作れば、 彼らはより長く滞在し、 帰郷後に 友人たちにより楽しい 話をしてくれるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_Name</Label>
+    <String>観光名所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_ShortDec</Label>
+    <String>惑星の観光収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TouristDestination_Dec</Label>
+    <String>観光地は、 臭くて危険な本物よりも 異星の訪問者にとって 居心地の良い、 我々の惑星と文化の戯画を 作り出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_Name</Label>
+    <String>永遠のレストラン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_ShortDec</Label>
+    <String>文明全体の観光収入を 増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestaurantEternity_Dec</Label>
+    <String>永遠のレストランは 銀河中から訪問者を 引き寄せ、 我々の民のもてなしの 評判を大いに高め、 文明全体の観光を押し 上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_Name</Label>
+    <String>作業キャンプ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WorkCamp_Dec</Label>
+    <String>入植者が 戦いたくないなら、 働けばいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_Name</Label>
+    <String>強制労働キャンプ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ForcedLaborCamp_Dec</Label>
+    <String>入植者が 働きたくないなら、 働かせればいい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_Name</Label>
+    <String>奴隷キャンプ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveCamp_Dec</Label>
+    <String>入植者と呼んだせいで 勘違いさせたのかもしれん。 奴隷ども、 働け。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_Name</Label>
+    <String>奴隷作業場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveWorks_Dec</Label>
+    <String>大きな危険な道具を持った 奴隷はより多くの 仕事をこなす。 そしてより多く 怪我をする。 だが奴隷はいくらでも 補充できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_Name</Label>
+    <String>悪魔の鍛冶場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DevilsForge_Dec</Label>
+    <String>究極の 労働搾取システムたる 悪魔の鍛冶場は、 役立たずの奴隷どもに 前例のない速度で物資を 生産させる。 そして遠吠えも。 はるかに多くの遠吠えを 生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_Name</Label>
+    <String>奴隷の穴蔵</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_ShortDec</Label>
+    <String>製造と研究、 さらに食料の供給を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlavePit_Dec</Label>
+    <String>安価で確実な代わりの 奴隷の供給源を 提供することで、 奴隷の穴は隣接施設と 惑星全体の研究力と 生産力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_Name</Label>
+    <String>奴隷工場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_ShortDec</Label>
+    <String>製造と研究、 さらに食料の供給を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveMill_Dec</Label>
+    <String>まだ奴隷を製造する方法は 見つかっていないが、 同じ空間にもっと 詰め込むだけで、 少し速く繁殖させられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_Name</Label>
+    <String>奴隷製造所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_ShortDec</Label>
+    <String>製造と研究、 さらに食料の供給を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveFactory_Dec</Label>
+    <String>奴隷の敏感な部分を 鞭打つと、 より速く 繁殖させられることが 分かった。 ただし 強すぎてはいけない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_Name</Label>
+    <String>研究室</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchChamber_Dec</Label>
+    <String>最も弱い入植者は普通は 食料にされる。 双方にとって得だ。 だが時折、 弱い入植者が自分は賢いと 言う。 食料にしないでくれれば 我々のために発明をすると 約束するのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_Name</Label>
+    <String>研究収容所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchStockade_Dec</Label>
+    <String>賢い入植者を 鎖でつなぎ合わせると、 研究が進むようだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_Name</Label>
+    <String>研究促進装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMotivator_Dec</Label>
+    <String>研究奴隷は鞭打ちですぐに 死んでしまうので、 やる気を保たせるのが 難しい。 最大限に働かせるには、 柔らかめの鞭を持った 特別な監督官を 使わねばならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_Name</Label>
+    <String>研究抽出装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchExtractor_Dec</Label>
+    <String>研究奴隷の研究が 遅すぎることがあるので、 脳から直接知恵を 引き抜く方法を発明した。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_Name</Label>
+    <String>研究増幅装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchAmplifier_Dec</Label>
+    <String>研究奴隷をより 頑丈にすれば、 より多くの動機づけ技術に 耐えられるようになり、 コロニーの研究産出量が 大幅に増加する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_Name</Label>
+    <String>奴隷リサイクル装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_ShortDec</Label>
+    <String>農場の効率を高め、 より多くの食料を 供給する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlaveRecycler_Dec</Label>
+    <String>奴隷の肉は貴重で 栄養豊富だ。 期限切れの奴隷を ペーストにすれば、 全ての奴隷がその風味と 栄養の恩恵を享受できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_Name</Label>
+    <String>タンパク質再配列装置</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_ShortDec</Label>
+    <String>農場の効率を高め、 より多くの食料を 供給する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProteinResequencer_Dec</Label>
+    <String>タンパク質再配列装置は、 ほぼあらゆるものを食料に 変えられる。 その食料は痛みを 知らないのが残念だが、 大幅に増加した食料生産を 無視するわけにはいかない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_Name</Label>
+    <String>駐屯地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_ShortDec</Label>
+    <String>軍事の生産を高め、 惑星の防衛を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Garrison_Dec</Label>
+    <String>軍事の生産を高め、 惑星の防衛を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_Name</Label>
+    <String>ブラックマーケット</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_ShortDec</Label>
+    <String>惑星の総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BlackMarket_Dec</Label>
+    <String>生活のささやかな贅沢を 手軽に楽しめれば、 勤勉なコロニーは繁栄し、 経済にも決して悪くない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_Name</Label>
+    <String>闘技場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FightingPit_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_Name</Label>
+    <String>アリーナ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Arena_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_Name</Label>
+    <String>スロータートリウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Slaughtertorium_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_Name</Label>
+    <String>狩猟場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HuntingGrounds_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_Name</Label>
+    <String>ソーシャル・マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_ShortDec</Label>
+    <String>惑星の製造と研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SocialMatrix_Dec</Label>
+    <String>惑星の製造と研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_Name</Label>
+    <String>ダークエネルギー研究所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_ShortDec</Label>
+    <String>惑星の製造と研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DarkEnergyLab_Dec</Label>
+    <String>惑星の製造と研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_Name</Label>
+    <String>バイオスフィア・マニピュレーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_ShortDec</Label>
+    <String>質の低いタイルをどれでも テラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BiosphereManipulator_Dec</Label>
+    <String>惑星上の任意の 低品質タイルを テラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_Name</Label>
+    <String>勇者の神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_ShortDec</Label>
+    <String>惑星の軍事的な即応性を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ChampionsTemple_Dec</Label>
+    <String>惑星の軍事的な即応性を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_Name</Label>
+    <String>癒やしの泉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingPools_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_Name</Label>
+    <String>瞑想センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MeditationCenter_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_Name</Label>
+    <String>交感の神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionShrine_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_Name</Label>
+    <String>ドラシアン寺院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_ShortDec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DrathianTemple_Dec</Label>
+    <String>惑星の支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_Name</Label>
+    <String>ミスリラーの神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_ShortDec</Label>
+    <String>惑星の支持率と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineoftheMithrilar_Dec</Label>
+    <String>惑星の支持率と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_Name</Label>
+    <String>タンディスの神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_ShortDec</Label>
+    <String>すべての惑星の支持率と 影響力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShrineofTandis_Dec</Label>
+    <String>全惑星の支持率と収入を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_Name</Label>
+    <String>プリカーサー土産物店</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_ShortDec</Label>
+    <String>惑星の収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSouvenirs_Dec</Label>
+    <String>生活のささやかな贅沢を 手軽に楽しめれば、 勤勉なコロニーは繁栄し、 経済にも決して悪くない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_Name</Label>
+    <String>自由市場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_ShortDec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeMarket_Dec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_Name</Label>
+    <String>イリジウム・ストア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_ShortDec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumStore_Dec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_Name</Label>
+    <String>イリジウム・センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_ShortDec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumCenter_Dec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_Name</Label>
+    <String>イリジウム・ワールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_ShortDec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IridiumWorld_Dec</Label>
+    <String>惑星の財産と影響力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_Name</Label>
+    <String>銀河ショーケース</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_ShortDec</Label>
+    <String>惑星の総収入を増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticShowcase_Dec</Label>
+    <String>生活のささやかな贅沢を 手軽に楽しめれば、 勤勉なコロニーは繁栄し、 経済にも決して悪くない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_Name</Label>
+    <String>コーディネーション寺院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_ShortDec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoordinationTemple_Dec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与えるが、 単体では何の効果もなく、 維持に費用がかかる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_Name</Label>
+    <String>労働伝道所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_ShortDec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborMission_Dec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与えるが、 単体では何の効果もなく、 維持に費用がかかる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_Name</Label>
+    <String>労働神託所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_ShortDec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LaborOracle_Dec</Label>
+    <String>隣接する全施設に 隣接ボーナスを与えるが、 単体では何の効果もなく、 維持に費用がかかる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_Name</Label>
+    <String>執行の神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_ShortDec</Label>
+    <String>惑星の財産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnforcementTemple_Dec</Label>
+    <String>惑星の財産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_Name</Label>
+    <String>影の神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_ShortDec</Label>
+    <String>ほかの文明との外交関係を 改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShadowTemple_Dec</Label>
+    <String>ほかの文明との外交関係を 改善する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_Name</Label>
+    <String>クリン領事館</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_ShortDec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynnConsulate_Dec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_Name</Label>
+    <String>クリニアック寺院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_ShortDec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacTemple_Dec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_Name</Label>
+    <String>クリニアック使節団</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_ShortDec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMission_Dec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_Name</Label>
+    <String>クリニアック修道会</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_ShortDec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOrder_Dec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_Name</Label>
+    <String>クリニアック・オラクル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_ShortDec</Label>
+    <String>惑星の影響力、 支持率 &amp; 研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacOracle_Dec</Label>
+    <String>惑星の影響力 &amp; 支持率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_Name</Label>
+    <String>クリニアック省</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_ShortDec</Label>
+    <String>惑星の影響力、 支持率 &amp; 観光を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacMinistry_Dec</Label>
+    <String>惑星の影響力、 支持率 &amp; 観光を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_Name</Label>
+    <String>クリニアック・サンクチュアリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_ShortDec</Label>
+    <String>惑星の影響力、 支持率 &amp; 観光を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KrynniacSanctuary_Dec</Label>
+    <String>惑星の影響力、 支持率 &amp; 観光を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_Name</Label>
+    <String>製造ヨル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingYor_Dec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_Name</Label>
+    <String>製造コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingCollective_Dec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_Name</Label>
+    <String>工業コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialCollective_Dec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_Name</Label>
+    <String>機械化コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MechanizedCollective_Dec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_Name</Label>
+    <String>製造マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_ShortDec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ManufacturingMatrix_Dec</Label>
+    <String>コロニーの製造を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_Name</Label>
+    <String>パワー・マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_ShortDec</Label>
+    <String>より多くのヨルを 組み立てられるようにし、 すべての生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PowerMatrix_Dec</Label>
+    <String>新たなヨルの組立速度を 上げ、 全生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_Name</Label>
+    <String>核融合マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_ShortDec</Label>
+    <String>より多くのヨルを 組み立てられるようにし、 すべての生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FusionMatrix_Dec</Label>
+    <String>新たなヨルの組立速度を 上げ、 全生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_Name</Label>
+    <String>反物質マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_ShortDec</Label>
+    <String>より多くのヨルを 組み立てられるようにし、 すべての生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterMatrix_Dec</Label>
+    <String>新たなヨルの組立速度を 上げ、 全生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_Name</Label>
+    <String>量子マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_ShortDec</Label>
+    <String>より多くのヨルを 組み立てられるようにし、 すべての生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>QuantumMatrix_Dec</Label>
+    <String>新たなヨルの組立速度を 上げ、 全生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_Name</Label>
+    <String>研究ヨル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchYor_Dec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_Name</Label>
+    <String>研究コレクティブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCollective_Dec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_Name</Label>
+    <String>研究アレイ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchArray_Dec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_Name</Label>
+    <String>研究マインド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMind_Dec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_Name</Label>
+    <String>研究マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_ShortDec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchMatrix_Dec</Label>
+    <String>コロニーの研究を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_Name</Label>
+    <String>アセンブリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_ShortDec</Label>
+    <String>人口を2増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Assembly_Dec</Label>
+    <String>人口を2増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_Name</Label>
+    <String>高速アセンブリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_ShortDec</Label>
+    <String>人口を4増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastAssembly_Dec</Label>
+    <String>人口を4増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_Name</Label>
+    <String>大容量アセンブリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_ShortDec</Label>
+    <String>人口を6増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HighCapacityAssembly_Dec</Label>
+    <String>人口を6増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_Name</Label>
+    <String>究極のアセンブリ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_ShortDec</Label>
+    <String>人口を8増加させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltimateAssembly_Dec</Label>
+    <String>人口を8増加させる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_Name</Label>
+    <String>巣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_ShortDec</Label>
+    <String>惑星全体の生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hive_Dec</Label>
+    <String>惑星全体の生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_Name</Label>
+    <String>マザーハイヴ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_ShortDec</Label>
+    <String>惑星全体の生産を 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MotherHive_Dec</Label>
+    <String>惑星全体の生産を 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_Name</Label>
+    <String>ガイア・ヴォルテックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_ShortDec</Label>
+    <String>すべての惑星の 全体的な生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GaiaVortex_Dec</Label>
+    <String>すべての惑星の 全体的な生産を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_Name</Label>
+    <String>ハイペリオン・マトリックス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_ShortDec</Label>
+    <String>すべてのコロニーの研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperionMatrix_Dec</Label>
+    <String>すべてのコロニーの研究を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_Name</Label>
+    <String>万能土壌アダプター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_ShortDec</Label>
+    <String>品質を問わず、 タイル1つを テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalSoilAdapter_Dec</Label>
+    <String>品質を問わず、 タイル1つを テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_Name</Label>
+    <String>異星人類学センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_ShortDec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XenoAnthropology_Dec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_Name</Label>
+    <String>ユニバーサル・アウトリーチ・センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_ShortDec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UniversalOutreach_Dec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_Name</Label>
+    <String>未来研究センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_ShortDec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FutureStudies_Dec</Label>
+    <String>ほかの種族との関係を 改善し、 影響力の拡大を助ける。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_Name</Label>
+    <String>分子ファブリケーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_ShortDec</Label>
+    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MolecularFabricatorc_Dec</Label>
+    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_Name</Label>
+    <String>工業用レプリケーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_ShortDec</Label>
+    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IndustrialReplicator_Dec</Label>
+    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_Name</Label>
+    <String>プリカーサー・アーカイブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_ShortDec</Label>
+    <String>コロニーの研究を 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorArchive_Dec</Label>
+    <String>コロニーの研究を 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_Name</Label>
+    <String>夢の集会所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_ShortDec</Label>
+    <String>すべてのコロニーの 士気と、 設置した惑星の影響力と 研究の倍率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DreamConclave_Dec</Label>
+    <String>すべてのコロニーの 士気と、 設置した惑星の影響力と 研究の倍率を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_Name</Label>
+    <String>セントラル鉱山</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_ShortDec</Label>
+    <String>コロニーの生産性を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CentralMine_Dec</Label>
+    <String>コロニーの生産性を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_Name</Label>
+    <String>学習センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_ShortDec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LearningCenter_Dec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_Name</Label>
+    <String>学校</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_ShortDec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>School_Dec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_Name</Label>
+    <String>大学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_ShortDec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>University_Dec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_Name</Label>
+    <String>学術都市</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_ShortDec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CityofLearning_Dec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_Name</Label>
+    <String>研究コミューン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_ShortDec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResearchCommune_Dec</Label>
+    <String>コロニーの研究能力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_Name</Label>
+    <String>水耕農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicFarm_Dec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_Name</Label>
+    <String>水耕アクセラレーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HydroponicAccelerator_Dec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_Name</Label>
+    <String>多層水耕農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TiredHydroponicFarm_Dec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_Name</Label>
+    <String>自動水耕農場</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_ShortDec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AutomatedHydroponicFarm_Dec</Label>
+    <String>惑星の人口上限を 引き上げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_Name</Label>
+    <String>出産の泉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_ShortDec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BirthingPools_Dec</Label>
+    <String>惑星の人口増加率を 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_Name</Label>
+    <String>温泉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_ShortDec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Hotsprings_Dec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_Name</Label>
+    <String>癒やしの水</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_ShortDec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HealingWater_Dec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_Name</Label>
+    <String>ウェルネスの滝</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_ShortDec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WealnessFalls_Dec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_Name</Label>
+    <String>浄化の潮</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_ShortDec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleansingTide_Dec</Label>
+    <String>惑星の士気を高める</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_Name</Label>
+    <String>ナビゲーションセンター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_ShortDec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NavigationCenter_Dec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_Name</Label>
+    <String>銀河航行ネットワーク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_ShortDec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigationNetwork_Dec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_Name</Label>
+    <String>銀河ナビゲーター・ギルド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_ShortDec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticNavigatorsGuild_Dec</Label>
+    <String>すべての艦船の移動力を 高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_Name</Label>
+    <String>気象管制センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_ShortDec</Label>
+    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlCenter_Dec</Label>
+    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_Name</Label>
+    <String>気象制御ゼニス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_ShortDec</Label>
+    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeatherControlZenith_Dec</Label>
+    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_Name</Label>
+    <String>武勇の神殿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_ShortDec</Label>
+    <String>コロニーの侵攻に 対する抵抗力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofValor_Dec</Label>
+    <String>コロニーの侵攻に 対する抵抗力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_Name</Label>
+    <String>ステラーフォージ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_ShortDec</Label>
+    <String>支援する造船所で 建造したすべての艦船の HPを高め、 維持費を下げる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>StellarForge_Dec</Label>
+    <String>支援する造船所で 建造したすべての艦船の HPを高め、 維持費を下げる。</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>DurantiumRefinery_Name</Label>
+    <String>デュランティウム精製所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumRefinery_ShortDec</Label>
+    <String>毎ターン製造ポイントを 生み出すが、 建設には デュランティウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumRefinery_Dec</Label>
+    <String>ターン毎に生産ポイントを 生み出すが、 建設には デュランティウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_Name</Label>
+    <String>ツリウム・データアーカイブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_ShortDec</Label>
+    <String>毎ターン研究ポイントを 生み出すが、 建設にはツリウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumDataArchive_Dec</Label>
+    <String>ターン毎に 5研究ポイントを 生み出すが、 建設にはツリウムが必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_Name</Label>
+    <String>プロメシオン備蓄庫</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_ShortDec</Label>
+    <String>毎ターンクレジットを 生み出すが、 建設にはプロメシオンが 必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionReserve_Dec</Label>
+    <String>コロニーの士気を 大きく高めるが、 建設にはプロメシオンが 必要。</String>
+  </StringTable>
+
+  <!-- 
+  <StringTable>
+    <Label>AntimatterPowerPlant_Name</Label>
+    <String>反物質発電所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AntimatterPowerPlant_ShortDec</Label>
+    <String>隣接するすべての施設の 能力を大きく高めるが、 建設には反物質が必要。</String>
+  </StringTable>
+ -->
+  <StringTable>
+    <Label>AntimatterPowerPlant_Dec</Label>
+    <String>隣接する全施設の能力を 大幅に高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_Name</Label>
+    <String>エレリウム防衛シールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_ShortDec</Label>
+    <String>惑星を従来の侵攻手段に 対してほぼ無敵にするが、 建設にはエレリウムが 必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EleriumDefenseShield_Dec</Label>
+    <String>惑星を従来の侵攻手段に 対してほぼ無敵にする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_Name</Label>
+    <String>プロメシオン・プレジャーパーク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_ShortDec</Label>
+    <String>コロニーの士気を 大きく高めるが、 建設にはプロメシオンが 必要。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionPleasurePark_Dec</Label>
+    <String>コロニーの士気を 大きく高めるが、 建設にはプロメシオンが 必要。</String>
+  </StringTable>
+ <!--
+  <StringTable>
+    <Label>MissionaryCenter_Name</Label>
+    <String>ミッショナリー・センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissionaryCenter_ShortDec</Label>
+    <String>惑星の影響力を高め、 5ターン毎に 慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MissionaryCenter_Dec</Label>
+    <String>惑星の影響力を高め、 10ターン毎に 慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_Name</Label>
+    <String>高揚財団</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_ShortDec</Label>
+    <String>単一惑星の士気を 100%%高め、 2ターン毎に 慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElevationFoundation_Dec</Label>
+    <String>単一惑星の士気を 100%%高め、 5ターン毎に 慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_Name</Label>
+    <String>啓発の寺院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_ShortDec</Label>
+    <String>単一惑星の研究産出量を 200%%高め、 ターン毎に慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TempleofEnlightenment_Dec</Label>
+    <String>単一惑星の研究産出量を 200%%高め、 ターン毎に慈悲ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_Name</Label>
+    <String>即応センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_ShortDec</Label>
+    <String>惑星防衛を高め、 5ターン毎に 実用主義ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PreparednessCenter_Dec</Label>
+    <String>惑星防衛を高め、 5ターン毎に 実用主義ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_Name</Label>
+    <String>仲裁センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_ShortDec</Label>
+    <String>惑星の影響力と観光を 2倍にし、 ターン毎に 実用主義ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArbitrationCenter_Dec</Label>
+    <String>惑星の影響力と観光を 2倍にし、 ターン毎に 実用主義ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_Name</Label>
+    <String>威圧センター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_ShortDec</Label>
+    <String>不満分子を抑え込み、 5ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IntimidationCenter_Dec</Label>
+    <String>不満分子を抑え込み、 5ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_Name</Label>
+    <String>歳入の城塞</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_ShortDec</Label>
+    <String>惑星の収入を大幅に高め、 2ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CitadelofRevenue_Dec</Label>
+    <String>惑星の収入を大幅に高め、 2ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_Name</Label>
+    <String>死の溶鉱炉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_ShortDec</Label>
+    <String>惑星の総生産を高め、 5ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DeathFurnace_Dec</Label>
+    <String>惑星の総生産を高め、 5ターン毎に 悪意ポイントを 1生み出す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_Name</Label>
+    <String>水中バイオスフィア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_ShortDec</Label>
+    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres1_Dec</Label>
+    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_Name</Label>
+    <String>高度水生生物圏</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_ShortDec</Label>
+    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres2_Dec</Label>
+    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_Name</Label>
+    <String>ウルトラ水生生物圏</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_ShortDec</Label>
+    <String>各コロニーで、 回収可能なタイルが 残っていれば1つを テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticBiospheres3_Dec</Label>
+    <String>各コロニーで、 回収可能なタイルが 残っていれば1つを テラフォーミングする。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Name</Label>
+    <String>ハーモニークリスタル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_ShortDec</Label>
+    <String>この希少で 美しいクリスタルは、 穏やかな音を立てて 共鳴する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HarmonyCrystals_Dec</Label>
+    <String>この希少で 美しいクリスタルは 穏やかな音色で共鳴し、 ほとんどの知的生命体に 幸福感をもたらす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Name</Label>
+    <String>スナッグラーコロニー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_ShortDec</Label>
+    <String>このふわふわの生き物は、 銀河中の子供たちの憧れの ペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SnugglerColony_Dec</Label>
+    <String>この驚くほどふわふわで 柔らかい生き物は、 銀河中の子供たちにとって 夢のペットだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Name</Label>
+    <String>ウルトラスパイス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_ShortDec</Label>
+    <String>ウルトラスパイスがあれば、 何でもおいしくなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UltraSpice_Dec</Label>
+    <String>ウルトラスパイスがあれば 何でも美味しくなる。 「ウルトラスパイスで 美味しさ2倍!」この 貴重なスパイスは、 惑星全体に 富をもたらしたことで 知られている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Name</Label>
+    <String>エピメテウス花粉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_ShortDec</Label>
+    <String>この希少な花の花粉は、 プロメシオン・ガスの 精製に使える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EpimetheusPollen_Dec</Label>
+    <String>この希少な花の花粉は プロモーションガスのろ過 システムの精製に使え、 生命維持システムで 使用する際にこの 貴重なガスをはるかに 長持ちさせる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Name</Label>
+    <String>ヘリオス鉱石</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_ShortDec</Label>
+    <String>この鉱石を合金にすると、 金属を軽くできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HeliosOre_Dec</Label>
+    <String>この希少な 鉱石はほとんどの金属と 合金にでき、 構造的完全性を 保ったまま軽量化する 分子配列を与える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Name</Label>
+    <String>ツリウム触媒</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_ShortDec</Label>
+    <String>この金属は、 センサーに使うツリウムの 感度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumCatalyst_Dec</Label>
+    <String>この水銀のような金属は、 センサーシステムに 使用するとツリウムの 感度を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Name</Label>
+    <String>テッカポッド・ハイヴ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_ShortDec</Label>
+    <String>宇宙船での 雑用をこなすよう 訓練可能な[BR]小さな生物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechapodHive_Dec</Label>
+    <String>この6本肢の 小型半知性生物はほぼ 完璧な模倣者で、 簡単な作業を 教え込むことができ、 宇宙船の狭い艦内での 雑用によく使われている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Name</Label>
+    <String>アルトカルプス・ヴィリルス</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_ShortDec</Label>
+    <String>ほとんどの種族の繁殖力を 高める[BR]おいしい果物。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ArtocarpusViriles_Dec</Label>
+    <String>この驚くべき果実は、 最も乾燥した惑星でも 安定した食料源となる。 ただし、 銀河の既知の種族の大半の 繁殖力を 高めるという 副作用がある。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Name</Label>
+    <String>モンサチウム鉱床</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_ShortDec</Label>
+    <String>肥料として使用すると 農場の[BR]収穫量を 増加させる鉱石。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsatiumDeposit_Dec</Label>
+    <String>この栄養豊富な鉱床は、 肥料として使うと農場の 収穫量を大幅に高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Name</Label>
+    <String>結晶化エレリウム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_ShortDec</Label>
+    <String>この結晶構造は、 エネルギーを伝える際に 出力を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrystallizedElerium_Dec</Label>
+    <String>若い惑星では時折、 結晶化したエレリウムの 希少な鉱床が見つかる。 この鉱床の結晶構造は 精製エレリウムの集束に 使え、 エネルギーを導く際の 性能を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Name</Label>
+    <String>キサンチウム鉱床</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_ShortDec</Label>
+    <String>キサンチウム装甲に 使われることで有名で、 装甲板を強化する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>XanthiumDeposit_Dec</Label>
+    <String>この希少金属は ジナシウム装甲への使用で 有名だが、 ごく少量でも通常の 装甲板がはるかに多くの 損害を 吸収できるようになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Name</Label>
+    <String>オーロラス樹木園</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_ShortDec</Label>
+    <String>銀河の自然の 驚異のひとつである、 [BR]生物発光する木々。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AurorusArboretum_Dec</Label>
+    <String>高さ1キロメートル 近くにも及ぶこの 息をのむほど美しい 生物発光樹は、 銀河の自然の驚異の 一つとされている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Name</Label>
+    <String>プロメテウス・ストーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_ShortDec</Label>
+    <String>固体化した プロメシオン・ガスの 鉱床は、 ドライブシステムを 改良できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrometheusStone_Dec</Label>
+    <String>固体プロメシオンガスのこの希少な鉱床は、 見る者を不思議と 魅了する。 永劫の時をかけて蓄えた エネルギーにより、 きらめく金色の光を 放っているのだ。 適切に使えば、 ほぼあらゆる種類の 推進システムの性能を 高められる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Name</Label>
+    <String>ハイパーシリケート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_ShortDec</Label>
+    <String>この超伝導性のケイ酸塩を 使えば、 ほぼ無限の記憶装置を 作れる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HyperSilicates_Dec</Label>
+    <String>この超伝導ケイ酸塩の 鉱床はプリカーサーの 遺跡周辺でよく見つかる。 それが 作られたものなのか、 元々これらの惑星に存在し 古代人を引き寄せたのかは 不明だ。 分かっているのは、 ほぼ無限の データ記憶システムを 作るのに 使えるということだけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Name</Label>
+    <String>プリカーサー・ナノマシン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_ShortDec</Label>
+    <String>この遺物は、 あらゆる種類の 機械システムの保守に 使える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorNanites_Dec</Label>
+    <String>銀河の多くの惑星で 休眠状態で 見つかるこれら過去の 遺物は、 何らかのプリカーサーの テラフォーミングシステムの残骸と考えられており、 ほぼあらゆる種類の 機械システムの保守に 使用できる。</String>
+  </StringTable>
+  -->
+ 
+</StringTableList>

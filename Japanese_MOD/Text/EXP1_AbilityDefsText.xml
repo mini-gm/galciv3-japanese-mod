@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- AbilityDefsText.xml -->
+
+  <StringTable>
+    <Label>DiscreetAbility_Name</Label>
+    <String>隠密</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_ShortName</Label>
+    <String>隠密</String>
+  </StringTable>
+  <StringTable>
+    <Label>DiscreetAbility_Dec</Label>
+    <String>毎ゲーム、 初めてバザーに 出会ったときに、 ランダムなティア1の 傭兵を無償で1体得る。</String>
+  </StringTable>
+ 
+</StringTableList>

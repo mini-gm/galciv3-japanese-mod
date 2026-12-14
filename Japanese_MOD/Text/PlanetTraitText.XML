@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>DesertWorld_Name</Label>
+    <String>[ICON=DesertWorldIcon] 砂漠型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DesertWorld_Dec</Label>
+    <String>製造には最適だが、 農業は難しい。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCore_Name</Label>
+    <String>[ICON=Active_Core_Icon] 活動的な核</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ActiveCore_Dec</Label>
+    <String>地熱エネルギーが 豊富だが、 住民にとっては危険。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GhostWorld_Name</Label>
+    <String>[ICON=GhostWorldIcon] 幽霊惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GhostWorld_Dec</Label>
+    <String>見捨てられた惑星。 研究すべき奇妙で 新しい アーティファクトにあふれている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SereneWorld_Name</Label>
+    <String>[ICON=SereneWorldIcon] 静穏</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SereneWorld_Dec</Label>
+    <String>誰もが引退後に住みたいと 思うような惑星。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BountifulWorld_Name</Label>
+    <String>[ICON=BountifulWorldIcon] 豊穣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BountifulWorld_Dec</Label>
+    <String>貴重で希少な資源に満ちた 惑星。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BreadBasketWorld_Name</Label>
+    <String>[ICON=BreadBasketWorldIcon] 穀倉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BreadBasketWorld_Dec</Label>
+    <String>食料と人口を増やすのに 最適な惑星。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TidallyLockedWorld_Name</Label>
+    <String>[ICON=TidallyLockedWorldIcon] 潮汐固定</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TidallyLockedWorld_Dec</Label>
+    <String>大きな衛星を 一つ持つ惑星。 トレーダーと製造の 助けになる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldedWorld_Name</Label>
+    <String>[ICON=ShieldedWorldIcon] 遮蔽</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShieldedWorld_Dec</Label>
+    <String>高密度の磁場に 厚く守られており、 研究と防衛に非常に 役立つ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThinAtmosphereWorld_Name</Label>
+    <String>[ICON=ThinAtmosphereWorldIcon] 大気が薄い</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThinAtmosphereWorld_Dec</Label>
+    <String>食料を育てるには 最適だが、 人口を 育てるにはあまり 向いていない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShroudedWorld_Name</Label>
+    <String>[ICON=ShroudedWorldIcon] 塵雲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShroudedWorld_Dec</Label>
+    <String>塵の雲に囲まれた惑星。 防衛には役立つが、 住民は非常に孤立する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LowGravityWorld_Name</Label>
+    <String>[ICON=LowGravityWorldIcon] 低重力</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LowGravityWorld_Dec</Label>
+    <String>低重力。 製造に役立ち、 観光客にも大人気。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScenicWorld_Name</Label>
+    <String>[ICON=ScenicWorldIcon] 景勝惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScenicWorld_Dec</Label>
+    <String>ほかの惑星がすべて 醜く見える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticWorld_Name</Label>
+    <String>[ICON=AquaticWorldIcon] 海洋型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AquaticWorld_Dec</Label>
+    <String>巨大な海に覆われ、 通常のコロニー化に 十分な陸地がない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CorrosiveWorld_Name</Label>
+    <String>[ICON=ToxicWorldIcon] 腐食型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CorrosiveWorld_Dec</Label>
+    <String>酸の湖と嵐のため、 炭素系以外の生命体の コロニー化には適さない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BacterialWorld_Name</Label>
+    <String>[ICON=ToxicWorldIcon] 細菌惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BacterialWorld_Dec</Label>
+    <String>この惑星には 有機生命体にとって 致命的な微生物が 存在する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FrozenWorld_Name</Label>
+    <String>[ICON=FrozenWorldIcon] 氷結型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FrozenWorld_Dec</Label>
+    <String>気温が低すぎて、 通常の コロニー化はできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrenWorld_Name</Label>
+    <String>[ICON=BarrenWorldIcon] 不毛型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BarrenWorld_Dec</Label>
+    <String>バイオマスがまったくないため、 通常の コロニー化はできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToxicWorld_Name</Label>
+    <String>[ICON=ToxicWorldIcon] 有毒型惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToxicWorld_Dec</Label>
+    <String>大気の毒性が強すぎて、 通常の コロニー化はできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RadioactiveWorld_Name</Label>
+    <String>[ICON=RadioactiveWorldIcon] 放射性惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RadioactiveWorld_Dec</Label>
+    <String>放射線量が高すぎて、 通常の コロニー化はできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorShielded_Name</Label>
+    <String>遮蔽</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorShielded_Dec</Label>
+    <String>貫通不能な プリカーサー・シールドに 閉ざされている。</String>
+  </StringTable>
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>CampaignPrecursorPrisonTrait_Name</Label>
+    <String>[ICON=PrecursorPrisonIcon] プリカーサー監獄</String>
+  </StringTable>
+  <StringTable>
+    <Label>CampaignPrecursorPrisonTrait_Dec</Label>
+    <String>プリカーサー監獄</String>
+  </StringTable>
+
+  </StringTableList>

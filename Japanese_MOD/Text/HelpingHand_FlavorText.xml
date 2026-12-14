@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- HelpingHand_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 前例のないことが 起きました。 銀河の他の 全種族から一人ずつ 集まった科学者の代表団が 接触してきたのです。 彼らは我々の軍事力の 増大を懸念しており、 我々と秘密協定を 結びたいと言っています。 軍備増強を緩めることに 同意すれば、 貴重な技術的ツールを 提供するとのことです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>他者に我々の考えを 押しつけるつもりは 毛頭ない。 喜んで協力しよう。
+[COLOR=BenevolentBlue](+60 慈悲、 +1000 研究ポイント、 30ターンの間 -50% 製造)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは 利用すべき好機のようだ。 彼らがどれほど取引を 望んでいるか見てやろう。
+[COLOR=PragmaticGold](+50 実用主義、 +700 研究ポイント、 20ターンの間 -50% 製造)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>HelpingHand_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>優位を手放す必要はない。 代表団を拘束して、 何を搾り取れるか 見てみろ。
+[COLOR=WarRed](+60 悪意、 +250 技術ポイント、 -3 外交)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

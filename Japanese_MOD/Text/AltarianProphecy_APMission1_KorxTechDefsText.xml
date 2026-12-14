@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- APMission1_KorxTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>APMission1_KorxTechTree_Name</Label>
+    <String>APMission1 コルクス・ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxTechTree_ShortDec</Label>
+    <String>基本の テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxQuantumPower_ShortDec</Label>
+    <String>特殊な発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxPhotonTorpedos_ShortDec</Label>
+    <String>強力なミサイル兵器を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxQuantumDrivers_ShortDec</Label>
+    <String>強力なキネティック兵器を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxArreonMissileDefenseTech_Name</Label>
+    <String>アレオンミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>APMission1_KorxCommunicationsTech_Name</Label>
+    <String>通信</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Arcea_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テラン第1艦隊は アルシア・セクターを 奪還した。 テラン同盟は、 地球への帰還に向けた 足がかりを手に 入れたのだ。
+
+ ドレンジン帝国は 大きな打撃を受けたが、 致命傷には至っていない。 アルシア・セクターにいた 彼らの戦力は、 地球を取り囲む軍勢に 比べれば 影のようなものにすぎなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Arcea_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>奇跡とも 言えるテラン 第1艦隊のこの宇宙への 帰還は、 悲劇に終わった。 T.A.S. クルセイダーの 圧倒的な 力をもってしても、 艦隊は拡大を 続けるドレンジン帝国に 踏みにじられた。
+
+今や人類に残されたのは 地球だけだ。 プリカーサー・シールドの 内側に 閉じ込められたまま、 おそらくは永遠に。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThankYou Note - 1) DL thanks Cory for his help, too bad Arcea did not make it.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 我々がこの宇宙に 帰還するにあたって 果たしてくれた役割に 感謝する。 アルシアを救うのに間に 合わなかったことは 残念だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは勇敢に戦ったが、 ドレンジン帝国はさらに 強大になっていた。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ThankYou_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアン帝国は 弱すぎた。 奴らの惑星は我々がもっと 有効に使ってやる。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YourWelcome1 Note - 1a) Remorseful response-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らはかつて 偉大な民だった。 我々が仇を討ち、 いつの日か再建に手を 貸すことになるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そう願うばかりです。 今は、 彼らの母星を 解放することが 良い第一歩でしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- YourWelcome2 Note - 1b) Xenophobic Response-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の留守中は 苦しい戦いが続いたが、 銀河のすべての種族を ドレンジンと同じだと 決めつけてはならない。 アルシアンはかつて 忠実な 同盟相手だったのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_YourWelcome2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>努力はしますが、 同盟相手の助けを得るのは 難しいかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TakeCommand1 Note - 2b1) Lets make the galaxy better, take command.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのことで、 司令官、 君の力を借りたい。 艦隊の作戦指揮を 執ってもらいたいのだ。 ポケット宇宙から持ち 帰った アーティファクトに、 私が対処しなければならなくてね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>光栄です。 ご命令は? [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアを 守るドレンジンの艦隊を 突破するのに十分な火力は 持ってきた。 最初の命令は単純だ。 ドレンジンからアルシアを 奪還せよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアンは助けを 必要としています。 学術研究より、 艦隊を率いることのほうが 重要ではありませんか? [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- TakeCommand2 Note - 2b2) Your kind of jerk, but take command-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのことで、 司令官、 君の力を借りたい。 艦隊の作戦指揮を 執ってもらいたいのだ。 ポケット宇宙から持ち 帰った アーティファクトに、 私が対処しなければならなくてね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>光栄です。 ご命令は? [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアを 守るドレンジンの艦隊を 突破するのに十分な火力は 持ってきた。 最初の命令は単純だ。 ドレンジンからアルシアを 奪還せよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_TakeCommand2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>復讐より重要な アーティファクトなどあるのですか? [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Artifact1 Note - 2b1a) The bane is no joke.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>このアーティファクトを 制御できるようにならなければ、 艦隊は 地球にたどり着けない。 私は私の役目を果たす。 T.A.S. クルセイダーがなぜ 史上最強の艦なのか、 君はもうすぐ 知ることになるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 この戦いで艦隊を 率いられるのは光栄です。 ご命令は?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアを 守るドレンジンの艦隊を 突破するのに十分な火力は 持ってきた。 最初の命令は単純だ。 ドレンジンからアルシアを 奪還せよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- Artifact2 Note - 2b2b) The bane is no joke now STFU.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>調子に乗るな! 君に指揮を任せたいが、 君は兵士だ。 私は私の役目を果たす。 T.A.S. クルセイダーがなぜ 史上最強の艦なのか、 君はもうすぐ 知ることになるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 出過ぎたことを 申しました。 ご命令は?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_Artifact2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアを 守るドレンジンの艦隊を 突破するのに十分な火力は 持ってきた。 最初の命令は単純だ。 ドレンジンからアルシアを 奪還せよ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResearchHelp Note - 3) On Research screen opening we tell the player that the roles of the pocket universe no longer apply. We are going to have to do things the hard way now.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 司令官。 ポケット宇宙で使っていた テクノロジーの一部は、 ここでは 頼りにできないようだ。 とにかく、 ここでは機能しないのだ。 とはいえ、 我々は無力ではない。 まだ機能するものを土台に 積み上げていける。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この艦隊があれば、 すぐに立て 直せるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>簡単なことなどありません。 今あるもので 何とかしましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResearchHelp_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どこから始めればよいか、 指示をください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DestoyFlagShip Note - 4) You beat the armada, and killed the drengin flag ship.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった、 司令官。 だが、 うぬぼれるな。 我々の情報が正しければ、 この艦隊はドレンジン軍の 残りかすで 構成されていた。 地球を取り囲む艦隊は、 T.A.S. クルセイダーが先陣を 切ったとしても、 これほど簡単には 倒せないだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 ですが、 これから何が 待ち受けているかを奴らに 見せつけられたのは 痛快でした。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_DestoyFlagShip_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 奴らは当然の報いを 受けたのです。 我々の行く手を 阻むドレンジンの艦船は、 すべて 同じ目にあうでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CaptureArcea Note - 5) On taking Arcea, Advisor explains that we will have a lot of work to .-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>司令官、 アルシアを奪還しました! ドレンジンはこの 惑星をひどく 扱っていました。 幸い、 手遅れになる前に アルシアンの奴隷の大半を 解放できました。 ドレンジンの 生存者もかなりの 数がいますが、 どうしますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>誰にも危害を 加えられない場所に ドレンジンを隔離しろ。 [COLOR=BenevolentBlue](慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアンの生存者に 引き渡し、 彼らの好きに処遇させろ。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CaptureArcea_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴ら自身の奴隷坑に 送り込め。 抵抗する者は処刑しろ! [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- CongratulationsArcea Note - 6) Congratulations on liberating Arcea-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>勝利おめでとう、 司令官! 我々の不在の間に、 ドレンジンは本当に 強大になったものだ。 艦隊は予想以上の艦船を 失ったが、 T.A.S. クルセイダーがある限り、 立て直すことはできる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦船の損失など、 命の損失に比べれば 何でもありません。 彼らは英雄として 記憶されるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_CongratulationsArcea_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンなど 敵ではありません。 奴らの惑星を 一つずつ 奪っていきましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- NewOrders Note - 7) Now that we have the planet, go clear the rest of the sector.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々がここで態勢を立て 直す間に、 このセクターの残りを 確保してもらいたい。 ドレンジンが 支配する星系が 少なくともあと 2つあるとの報告があり、 アルシア並みに守りが 固ければ、 骨の折れる 仕事になるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_NewOrders_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それから司令官、 私の艦は丁寧に 扱ってくれたまえ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ResourceReminder Note - 8) Remind Player to mine resources to get better ships.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンはこの セクターの資源を大量に 採掘してきました。 我々も 同じようにすべきです。 T.A.S. クルセイダーに 匹敵する強力な艦船を 建造したいなら、 これらの資源が 必要になります。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>良い助言だ。 そのように手配しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ResourceReminder_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々には 戦うべき戦争がある! 採掘はセクターを 確保してからでいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeLocalWorlds Note - 9) Adviseor, we have heard reports to tow empy planets in near by-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>偵察隊の報告によると、 この一帯には放棄された 旧アルシアンの 惑星がいくつかあります。 それらに再入植すれば、 セクターの確保に 役立つでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアが機能し 始めたら、 それらの有効な使い道を 考えよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeLocalWorlds_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コロニー化は平時の 仕事だ。 奪取して再建すべき、 ドレンジンに占領された 惑星があるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeHammer Note - 9a) You colonized Hammer-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeHammer_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この惑星はかつて アルシアの右腕でしたが、 今では焼け焦げた 抜け殻にすぎません。 再建は可能ですが、 かなりの 労力がかかるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeHammer_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンには、 やったことを 後悔させてやる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeFarsight Note - 9b) You colonized Farsight-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeFarsight_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この惑星は決して 一級品ではありませんでしたが、 資源の 豊富な地域にあります。 有効に 活用できるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeFarsight_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一歩ずつ進めよう。 まずはコロニーを軌道に 乗せるのが先だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ColonizeVega Note - 9c) You colonized Vega Prime-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeVega_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この惑星は、 アルシアン最後の 偉大な指導者にちなんで 名付けられました。 だからこそ、 ドレンジンは住民を 皆殺しにし、 朽ちるに 任せたのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_ColonizeVega_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ロード・ベガは 偉大なリーダーだった。 この惑星を、 その名にふさわしい 世界にしてみせよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WipeOutDrengin Note - 11) Victory, Wipe the Drengin off the map-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どうやら、 君に艦隊を任せたのは 正しかったようだ。 このセクターを 確保した今、 ここを作戦拠点とする。 地球を解放するための 長い戦役で補給を 絶やさないために、 これらの惑星が 必要になる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました! 早く始めたくてうずうずしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Arcea_WipeOutDrengin_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>朝になったら新たな命令を 伝える。 おめでとう、 司令官。 少し休みたまえ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

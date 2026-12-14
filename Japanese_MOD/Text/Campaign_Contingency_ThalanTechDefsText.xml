@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Contingency_ThalanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Contingency_ThalanTechTree_Name</Label>
+    <String>セイランの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanColonizationTech_Name</Label>
+    <String>適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoIndustrializationTech_Name</Label>
+    <String>工業化の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanQuantumPower_ShortDec</Label>
+    <String>特殊な発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveTech_Name</Label>
+    <String>ハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveTech_ShortDec</Label>
+    <String>次元ハイヴを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization1_Name</Label>
+    <String>有用なハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization1_ShortDec</Label>
+    <String>すべての施設の維持費を 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization2_Name</Label>
+    <String>生産的なハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization2_ShortDec</Label>
+    <String>すべての施設の 製造コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization3_Name</Label>
+    <String>協調するハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHiveSpecialization3_ShortDec</Label>
+    <String>すべての施設の 隣接ボーナスを増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGaiaTheory_Name</Label>
+    <String>ガイア理論</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGaiaTheory_ShortDec</Label>
+    <String>偉業「ガイア・ヴォルテックス」を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanMotherHiveTech_Name</Label>
+    <String>マザーハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanMotherHiveTech_ShortDec</Label>
+    <String>マザーハイヴを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHyperionMatrixTech_Name</Label>
+    <String>ハイペリオン・マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanHyperionMatrixTech_ShortDec</Label>
+    <String>偉業「ハイペリオン・マトリックス」を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanInstitutionalResearch_Name</Label>
+    <String>技術の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPlanetaryImprovement_Name</Label>
+    <String>惑星の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoBiology_Name</Label>
+    <String>生物学的適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanEnvironmentalEngineering_Name</Label>
+    <String>環境の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalSoilAdaptation_Name</Label>
+    <String>汎用土壌適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalSoilAdaptation_ShortDec</Label>
+    <String>汎用土壌アダプターを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanEngineeringTech_Name</Label>
+    <String>探索</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonics_Name</Label>
+    <String>重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonics_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization1_Name</Label>
+    <String>攻撃的重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization1_ShortDec</Label>
+    <String>兵器システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization2_Name</Label>
+    <String>防御的重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization2_ShortDec</Label>
+    <String>防御システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization3_Name</Label>
+    <String>システム重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicSpecialization3_ShortDec</Label>
+    <String>ドライブ、 生命維持装置、 センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicManipulating_Name</Label>
+    <String>重力子操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicManipulating_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicMastery_Name</Label>
+    <String>重力子工学の極致</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGravitonicMastery_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanSelfHealingHulls_Name</Label>
+    <String>自己修復船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanPhotonTorpedos_Name</Label>
+    <String>光子魚雷</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanKineticOptimization1_Name</Label>
+    <String>キネティック射程延長</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeapons_Name</Label>
+    <String>次元兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeapons_ShortDec</Label>
+    <String>すべての種類の兵器の 攻撃力を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus1_Name</Label>
+    <String>ビーム・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus1_ShortDec</Label>
+    <String>ビーム兵器の命中率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus2_Name</Label>
+    <String>ミサイル・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus2_ShortDec</Label>
+    <String>ミサイル兵器の命中率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus3_Name</Label>
+    <String>キネティック・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalWeaponFocus3_ShortDec</Label>
+    <String>キネティック兵器の 命中率を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazing_Name</Label>
+    <String>次元位相変換</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazing_ShortDec</Label>
+    <String>敵の照準システムを 妨害する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus1_Name</Label>
+    <String>シールド位相変換</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus1_ShortDec</Label>
+    <String>艦船のシールド強度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus2_Name</Label>
+    <String>位相ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus2_ShortDec</Label>
+    <String>艦船の ポイントディフェンスを 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus3_Name</Label>
+    <String>位相装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanDimensionalFazingFocus3_ShortDec</Label>
+    <String>艦船の装甲を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanShieldOptimization1_Name</Label>
+    <String>シールド強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanArreonMissileDefenseTech_Name</Label>
+    <String>アレオンミサイル防衛</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanCommunicationsTech_Name</Label>
+    <String>関係</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanInterstellarGovernance_ShortDec</Label>
+    <String>政府形態「星間帝国」を 使えるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoAnthropology_Name</Label>
+    <String>異星人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanXenoAnthropology_ShortDec</Label>
+    <String>異星人類学センターを [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization1_Name</Label>
+    <String>適応人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization1_ShortDec</Label>
+    <String>他の種族との関係を 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization2_Name</Label>
+    <String>教育人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization2_ShortDec</Label>
+    <String>影響力を 広める助けになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization3_Name</Label>
+    <String>経済人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanAnthropologySpecialization3_ShortDec</Label>
+    <String>経済の構築を助ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalOutreach_Name</Label>
+    <String>ユニバーサル・アウトリーチ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanUniversalOutreach_ShortDec</Label>
+    <String>ユニバーサル・アウトリーチ[BR]センターを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanFutureStudies_Name</Label>
+    <String>未来の研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanFutureStudies_ShortDec</Label>
+    <String>未来研究センターを [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Contingency_ThalanGalacticCruseLines_Name</Label>
+    <String>銀河クルーズライン</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

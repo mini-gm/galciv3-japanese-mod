@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CultureTraitText.xml -->
+ 
+<!-- Culture Trait Names and Descriptions -->
+ 
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_Name</Label>
+    <String>密輸業者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_Dec</Label>
+    <String>密輸業者は、 銀河中の港を誰にも 見られずに 移動するという奇妙な 能力を持っている。 その能力はおそらく「賄賂」と呼ぶ方が適切だろうが、 密輸業者はそれについて 謎めかしておくのを 好むので、 こういうことになっている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenary_ShortDec</Label>
+    <String>[ICON=Shiprange_Icon] 非常に速い
+[ICON=Shiprange_Icon] 航続距離が極めて長い。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>CrusadeMercenaryShip_Class_Name</Label>
+    <String>サスピシャス・ファルコン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CrusadeMercenaryShip_Dec</Label>
+    <String>密輸業者の艦船。
+
+[ICON=Shiprange_Icon] 非常に高速
+[ICON=Shiprange_Icon] 極めて長い航続距離。</String>
+  </StringTable>
+ 
+</StringTableList>

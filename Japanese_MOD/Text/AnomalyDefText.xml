@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AnomalyDefText.xml -->
+ 
+<!-- Artifacts -->
+ 
+  <StringTable>
+    <Label>FinishProjectArtifact_Name</Label>
+    <String>プリカーサー・ビルダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishProjectArtifact_Dec</Label>
+    <String>調査のため最寄りの コロニーに送られた、 この奇妙なプリカーサーの アーティファクトは、 何千もの 小さな作業ロボットを 放出した。 ロボットたちは進行中の 惑星プロジェクトをほぼ 即座に完成させた。 残念ながら、 プロジェクトの 完了とともに 停止してしまった。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishTechArtifact_Name</Label>
+    <String>不運な天才</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FinishTechArtifact_Dec</Label>
+    <String>深宇宙に浮かぶ謎の球体が 調査船をスキャンし、 その後自爆した。 その直後、 知的にはあまり 恵まれていなかった クルーの一人が、 突如として驚くべき才能を 発揮した。 彼は驚異的な技術的 ブレイクスルーを成し 遂げ、 その後、 頭が破裂した...... 残念ながら、 文字どおりに。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiveCreditsArtifact_Name</Label>
+    <String>古代の財宝</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiveCreditsArtifact_Dec</Label>
+    <String>計り知れない、 明らかな金銭的価値を 持つこの古代の アーティファクトが、 どういう経緯で 艦隊司令部まで 届いたのかはよく 分からない。 だが調査クルーも、 永久に 続く途方もない贅沢な 暮らしなどという 下品なものより、 肩をたたかれてピカピカの 勲章をもらうほうがきっとうれしいだろう。</String>
+  </StringTable>
+ 
+<!-- Capsules -->
+ 
+  <StringTable>
+    <Label>ContrabandTech_Name</Label>
+    <String>謎のハードウェア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ContrabandTech_Dec</Label>
+    <String>このカプセルで見つかった 異星の 計算システムはあまりに 高度で、 調査チームには最も 初歩的な機能以外を 説明する言葉すらない。 だがその低レベルの 機能だけでも、 我々の技術研究を飛躍的に 進めるには十分だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoPod_Name</Label>
+    <String>遺失物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CargoPod_Dec</Label>
+    <String>焼け焦げ、 穴だらけになったこの 放棄された貨物ポッドの 外観からすると、 本来の持ち主がこの世で 取りに 戻ってくることはまずなさそうだ。 中の貴重な品を 無駄にするのはもったいない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DataKeyTech_Name</Label>
+    <String>謎のハードウェア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DataKeyTech_Dec</Label>
+    <String>このカプセルで見つかった 異星の 計算システムはあまりに 高度で、 調査チームには最も 初歩的な機能以外を 説明する言葉すらない。 だがその低レベルの 機能だけでも、 我々の技術研究を飛躍的に 進めるには十分だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Name</Label>
+    <String>謎の兵器ハードウェア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Dec</Label>
+    <String>この奇妙な異星の 兵器モジュールは、 永劫の時を宇宙で 漂っていた。 少し手を加えて、 我々のシステムに 組み込むことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Kin_Name</Label>
+    <String>謎の兵器ハードウェア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Kin_Dec</Label>
+    <String>この奇妙な異星の 兵器モジュールは、 永劫の時を宇宙で 漂っていた。 少し手を加えて、 我々のシステムに 組み込むことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Miss_Name</Label>
+    <String>謎の兵器ハードウェア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WeaponKeyModule_Miss_Dec</Label>
+    <String>この奇妙な異星の 兵器モジュールは、 永劫の時を宇宙で 漂っていた。 少し手を加えて、 我々のシステムに 組み込むことができた。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule_Name</Label>
+    <String>紛失した貨物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule_Dec</Label>
+    <String>このコンテナには、 どこか知らない場所で 採掘された貴重な資源が 入っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule1_Name</Label>
+    <String>紛失した貨物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule1_Dec</Label>
+    <String>このコンテナには、 どこか知らない場所で 採掘された貴重な資源が 入っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule2_Name</Label>
+    <String>紛失した貨物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule2_Dec</Label>
+    <String>このコンテナには、 どこか知らない場所で 採掘された貴重な資源が 入っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule3_Name</Label>
+    <String>紛失した貨物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule3_Dec</Label>
+    <String>このコンテナには、 どこか知らない場所で 採掘された貴重な資源が 入っている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule4_Name</Label>
+    <String>紛失した貨物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GetResourceCapsule4_Dec</Label>
+    <String>このコンテナには、 どこか知らない場所で 採掘された貴重な資源が 入っている。</String>
+  </StringTable>
+ 
+<!-- ShipGraveyard -->
+ 
+  <StringTable>
+    <Label>LostScoutAnomoly_Name</Label>
+    <String>行方不明のスカウト船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostScoutAnomoly_Dec</Label>
+    <String>小さな船が、 機能を 停止したまま深宇宙を 漂っている。 調べてみると、 以前の戦争で使われた 旧型の スカウト船のようだ。 その性能は調査船の 並程度の知能の クルーにとっても 難しいものではなく、 少し手を加えれば 再び使えるようになるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurveyAnomoly_Name</Label>
+    <String>多すぎるワームホール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurveyAnomoly_Dec</Label>
+    <String>この調査船の 見慣れない設計はテランの 船を思わせるが、 クルーが データベースのどこを 探しても一致するものは 見つからない。 外装にはワームホールを 通過した痕跡がある。 内部には緑色のねばねばが 残っており、 調査員たちの 推測ではこれが元の クルーらしく、 掃除が必要だ。 良い面を挙げれば、 船そのものは完璧に動く。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutterAnomoly_Name</Label>
+    <String>焼け焦げているが 燃え尽きていない</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutterAnomoly_Dec</Label>
+    <String>ドレッドロードの戦争中に 起きた、 忘れ去られた小競り合いの 残骸の中から、 調査クルーが少し 焦げてはいるが 修理可能な小型船を 見つけた。 レーザーも シールドもまだ 動くことから、 乗員はおそらく 臆病のかどで 銃殺されたのだろう。 だがそのおかげで、 クルーが船を修理して 使えるようにする妨げは 少なくて済む。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefenderAnomoly_Name</Label>
+    <String>ネバー・サレンダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefenderAnomoly_Dec</Label>
+    <String>ドレッドロードの戦争の 恐るべき兵器によって 破壊された惑星の残骸を、 無傷の防衛艦が 一隻だけ周回している。 とうに息絶えたクルーは、 今も持ち場に 就いたままだーーついに 来なかった援軍を 待ち続けて。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboatAnomoly_Name</Label>
+    <String>最初の投石</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboatAnomoly_Dec</Label>
+    <String>深宇宙に 浮かぶ巨大なドレンジンの 巡洋戦艦は、 無数の 小さなキネティック弾で 船体を穴だらけにされ、 もはや回収の 見込みはまったくない。 だが、 そばを漂うテランの 砲艦はまだ動く状態だ。 ただ一人残ったクルーの ミイラ化した遺体は、 今も砲の操縦桿を 握りしめ、 その顔には笑みが永遠に 凍りついている。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColonyAnomoly_Name</Label>
+    <String>凍れる友</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColonyAnomoly_Dec</Label>
+    <String>無人のコロニー船が 深宇宙を漂っている。 船倉は冷凍された 入植者でいっぱいだ。 解凍してみると、 彼らはドレッドロードの 戦争から逃れ、 10年以上も漂流していた 難民だと分かった。 船を修理してくれた 感謝のしるしに、 彼らは喜んであなたの 帝国に加わるという。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructorAnomoly_Name</Label>
+    <String>建設的サルベージ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructorAnomoly_Dec</Label>
+    <String>破壊されたこの宇宙基地の 残骸は役に立たない。 だが、 そばに放置された 建設船は、 宇宙基地を 拡張するという役目を 果たす機会がないまま 終わったようだ。 わずかな修理で建設船は 再び動くようになり、 まもなくあなた自身の 宇宙基地を 建造・ 強化できるようになるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSpeedBoost_Name</Label>
+    <String>待望の加速</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSpeedBoost_Dec</Label>
+    <String>強力な艦船が漂っている。 明らかに修理不能なほどの 戦闘損傷を受けているが、 その高度な推進システムは 驚くほど良好な状態で 残っている。 特殊な部品にいくつか手を 加えると、 こちらのドライブは 工場出荷時の 仕様をはるかに 超える性能でうなりを 上げるようになった。 (艦隊の全艦船: +2 移動力)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipRangeBoost_Name</Label>
+    <String>新鮮な空気</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipRangeBoost_Dec</Label>
+    <String>ガス状のアノマリーを 調査していた調査船が、 驚くべき性質を持つ未知の 元素を発見した。 クルーの上級科学者の 一人が既存の 生命維持システムをこの 奇妙な元素に 対応させたところ、 システムの効率が大幅に 向上し、 艦隊の航続距離も伸びた。 (艦隊の全艦船: +25% 航続距離)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSensorBoost_Name</Label>
+    <String>霧を晴らす</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ShipSensorBoost_Dec</Label>
+    <String>調査船が偶然見つけた 古代の偵察艇は、 クルーには 推測するしかない 技術原理で造られていた。 だが、 エンジニアの一人がその センサー技術の一部の 秘密を解き明かし、 少しの工夫でこちらの 艦船に 応用することができた。 (艦隊の全艦船: +25% センサー範囲)</String>
+  </StringTable>
+ 
+<!-- SpaceJunk -->
+ 
+  <StringTable>
+    <Label>BigCredits_Name</Label>
+    <String>貨物ポッド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BigCredits_Dec</Label>
+    <String>文字どおり天文学的な 価値の品が 詰め込まれたこれらの 貨物ポッドは、 どこから来たのか? 持ち主はどこにいるのか? なぜ放棄したのか? どの問いにも 得になる答えはない。 だから、 そもそも 尋ねる理由もない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediumCredits_Name</Label>
+    <String>デブリフィールド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediumCredits_Dec</Label>
+    <String>これは何らかの船の 残骸のようだ。 入念に調査したところ、 残骸の 中から価値のある艦船の 部品と 希少な元素がそこそこ 見つかった。 好奇心はしばしば 危険だが、 たいていは利益にもなる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmallCredits_Name</Label>
+    <String>宇宙ジャンク</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SmallCredits_Dec</Label>
+    <String>有望なデブリフィールドを 徹底的に調べたあげく、 調査船のクルーは 回収する 価値のあるものがほとんど 残っていないことを 認めざるを得なかった。 もちろん、 失敗した彼らに 下される処分は 変わらない。</String>
+  </StringTable>
+ 
+<!-- Wormholes -->
+ 
+  <StringTable>
+    <Label>WormholeAnomaly_Name</Label>
+    <String>ワームホール・ライド</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>WormholeAnomaly_Dec</Label>
+    <String>調査船は未知の領域に 閉じ込められ[BR]宇宙空間に 開いた穴に吸い込まれて [BR]しまった。 乗組員は予定外の迂回に [BR]苛立っているかもしれないが、 [BR]一瞬にしてこれほどの 長距離を 移動[BR]したにもかかわらず、 なぜか無傷で [BR]済んでいるという 事実は、 士気を[BR]許容レベルに 保ってくれるはずだ。</String>
+  </StringTable>
+ 
+</StringTableList>

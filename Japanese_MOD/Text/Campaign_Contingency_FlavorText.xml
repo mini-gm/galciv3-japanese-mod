@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Campaign_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Contingency_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアと タリス・セクターを 確保したテラン同盟は、 地球への道を 切り開く 準備ができていることを 示した。 今や、 それを成し遂げるための 資源も手にしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Contingency_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>テラン第1艦隊の 奇跡的なこの宇宙への 帰還は、 悲劇に終わった。 T.A.S. クルセイダーの 圧倒的な 力をもってしても、 艦隊は拡大を 続けるドレンジン帝国に 踏みつぶされた。
+
+今や人類に残されたのは、 プリカーサー・シールドの 内側に閉じ込められた 地球だけだ。 おそらくは永遠に。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- NewOrders Note - New orders-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_NewOrders_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシア・セクターを 確保した今、 しばらく第1艦隊の増強に 時間を費やす必要がある。 T.A.S. クルセイダーでさえ、 単独で 地球までたどり 着くにはいくらか修理が 必要だ。
+
+その間に、 君にはある問題を 片付けてもらいたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_NewOrders_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はい! 何なりとお申し 付けください。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DealWithTheThalan Note - Take care of the Thalan-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>セイラン・コンティンジェンシーは、 我々が ポケット宇宙にいた間、 地球を 解放させてはならないとかつての同盟者たちを説得して回っていたらしい。
+
+小規模な部隊を率いて タリス星系へ向かい、 いずれにせよ彼らと 決着をつけてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かに、 1年前に彼らが 接触してきました。 控えめに言っても、 彼らの主張は 信じがたいものでした。 [COLOR=PragmaticGold](実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>必要なことをするために、 ドミニオン・プライム 惑星の資源をすべて君に 預ける。
+
+我々の大義が正しいと 彼らを説得できれば、 それに越したことはない。 道理に耳を貸さないなら、 どうすべきかは 分かっているな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>去年、 彼らがその話を 持ってきましたが、 使者は 魚雷発射管から送り 返してやりました。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DealWithTheThalan_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>必要なことをするために、 ドミニオン・プライム 惑星の資源をすべて君に 預ける。 クルセイダーは 修理のためにここ アルシアに残す。
+
+我々の大義が正しいと 彼らを説得できれば、 それに越したことはない。 道理に耳を貸さないなら、 どうすべきかは 分かっているな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarning Note - ThalanWarning-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 司令官。 テランのあの 怪物のような艦船の指揮を 執り、 そのような艦が1隻で 何をなしうるかを目の 当たりにした今でも、 我々の予言を疑うのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は母星を 解放しようとしているだけだ。 お前たちも 同じことをするだろう。 合意点を見つけよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarning_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちの 予言など笑い話だ。 あくまで我々の行く手を 阻むなら、 排除するまでだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarningResponse1 Note - Let us talk, work toward cooperation-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>今の道を進み続けるなら、 我々はお前たちを 止めざるをえない。
+
+この件を 終わらせる方法は、 戦争以外にもある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>協力してドレンジンの 侵食と戦おう。 共に戦えば、 このセクターから奴らの 影響を一掃できる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうかもしれない。
+
+実のところ、 ドレンジンとの戦いに手を 貸してもらえるのはありがたい。 だが、 この戦争を「以前と 同じ」結末で 終わらせるわけにはいかない。
+
+ハイヴと 交感しなければならない。 近いうちに連絡する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシア・セクターで 我々が何をしたかは 見ただろう。 我々が協力すれば、 ドレンジンに 勝ち目はない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse1_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちが ポケット宇宙から持ち 帰ったものが 優位をもたらしているのは 確かだ。
+
+だが、 銀河には他にも プリカーサーの 遺物がある。 必要とあらば、 我々はそれを 使ってお前たちを止める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- ThalanWarningResponse2 Note - Get out of the way-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はお前たちにとって 与しやすいほど 弱くはない。
+
+お前たちを 止めるためなら、 なすべきことをなす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>正しいと 思うことをすればいい。 だが、 これが最後の警告だ。 このセクターを 通らせないなら、 ここからお前たちを 排除する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争はお前たちの 勝利では終わらない。 我々にはお前たちの帰還に 備える年月があったのだ。
+
+お前たちが ポケット宇宙から持ち 帰ったもの以外にも、 プリカーサーの遺物は 存在する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これ以上付き合う 気はない。 どかないというなら、 力ずくでどかすまでだ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_ThalanWarningResponse2_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>思ったとおり、 道理に耳を貸さないか。 あくまで戦争を望むなら、 望みどおりにしてやろう!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WillingToWorkTogether Note - The Hive will try working with you.-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ハイヴの交感が終わった。 お前たちが自らの運命を 変えられることを 証明する機会を 与えるべきだという結論に 至った。
+
+我々と協力して ドレンジンの波を 食い止めよ。 そうすれば、 共に未来の崩壊を 止める道が 見つかるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の真の敵は ドレンジンだ。 我々に宇宙を 害するつもりはない。 それを証明してみせよう!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>共に戦おう。 手遅れになる前に、 お前たちが我々の警告の 真実に気づくことを 願って。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々にも 考える時間はあった。 これ以上付き合う 気はない。 どかないというなら、 力ずくでどかすまでだ!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WillingToWorkTogether_Counter2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>思ったとおり、 道理に耳を貸さないか。 あくまで戦争を望むなら、 望みどおりにしてやろう!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- DrenginSayHi Note - Drengin say hi-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルシアでの勝利など何の 意味もないぞ、 肉袋ども。 だが少なくとも、 ようやく戦う価値のある 敵にはなったな。
+
+ぜひとも自滅への道を 進み続けるがいい。 さぞ面白い 見ものになるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>一度だけ機会をやる。 道を空け、 地球への進路を明け渡せ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Counter1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その意気やよし! 来るがいい、 待っているぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_DrenginSayHi_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちは自分に何が 迫っているか 分かっていない! 我々の戦いが終わるとき、 ドレンジン帝国は塵と 化しているだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <!-- WipeOutDrengin Note - Victory, Wipe the Drengin off the map-->
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WipeOutDrengin_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>またしても君は自らの 価値を証明したな、 司令官。 君が我々のささやかな 問題を片付けている間に、 艦隊を 再建することができた。 休んでくれ。
+
+明日、 地球へ向けて出発する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Campaign_Contingency_WipeOutDrengin_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

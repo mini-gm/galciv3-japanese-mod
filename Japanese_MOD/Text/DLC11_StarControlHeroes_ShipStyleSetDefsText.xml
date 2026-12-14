@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- DLC11_StarControlHeroes_ShipStyleSetDefsText.xml -->
+ 
+  <StringTable>
+    <Label>TywomShipStyleSet_Name</Label>
+    <String>タイウォムの艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MuKayShipStyleSet_Name</Label>
+    <String>ムーケイの艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MowlingShipStyleSet_Name</Label>
+    <String>モウリングの艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TrandalShipStyleSet_Name</Label>
+    <String>トランダルの艦船スタイル</String>
+  </StringTable>
+ 
+</StringTableList>

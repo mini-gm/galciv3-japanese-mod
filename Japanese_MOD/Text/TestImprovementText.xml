@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <!-- Used for creating test improvements -->
+
+  <StringTable>
+    <Label>JaysLounge_Name</Label>
+    <String>ジェイズ・ラウンジ</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>JaysLounge_ShortDec</Label>
+    <String>観光客を呼び込んで 影響力を収入に変える。 影響力の及ぶパーセクが 多いほど、 特に首都とつながっているほど、 多くの金を稼ぎ出す。</String>
+  </StringTable>
+
+</StringTableList>

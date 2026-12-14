@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP4_CampaignShipClassText.xml -->
+ 
+  <StringTable>
+    <Label>EXP4M4CampaignTerranCrusader_Name</Label>
+    <String>T.A.S. クルセイダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M4CampaignTerranCrusader_Dec</Label>
+    <String>テラン第1艦隊の 旗艦であり、 テラン同盟がこれまでに 造った最も強力な艦船。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranCruiser_Name</Label>
+    <String>T.A.S. クルーザー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranCruiser_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranCruiserD_Name</Label>
+    <String>T.A.S. 巡洋艦D</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranCruiserD_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranPaladin_Name</Label>
+    <String>T.A.S. バトルハンマー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranPaladin_Dec</Label>
+    <String>能力のバランスが取れた 中型戦闘艦。 どんな艦隊でも主力を 担える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranPaladinD_Name</Label>
+    <String>T.A.S. バトルハンマーD</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranPaladinD_Dec</Label>
+    <String>能力のバランスが取れた 中型戦闘艦。 どんな艦隊でも主力を 担える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranFury_Name</Label>
+    <String>T.A.S. フューリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranFury_Dec</Label>
+    <String>あらゆる戦闘をこなせる 中距離艦。 どれにも 秀でてはいないが、 それでもかなりタフだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranFuryD_Name</Label>
+    <String>T.A.S. フューリーD</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranFuryD_Dec</Label>
+    <String>あらゆる戦闘をこなせる 中距離艦。 どれにも 秀でてはいないが、 それでもかなりタフだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranKnight_Name</Label>
+    <String>T.A.S. ナイト</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranKnight_Dec</Label>
+    <String>短距離の戦闘艦。 汎用性が高く、 それに伴う長所と 短所をすべて備えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranKnightD_Name</Label>
+    <String>T.A.S. ナイトD</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignTerranKnightD_Dec</Label>
+    <String>短距離の戦闘艦。 汎用性が高く、 それに伴う長所と 短所をすべて備えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginDreadnought_Name</Label>
+    <String>D.E.S. スカルクラッシャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginDreadnought_Dec</Label>
+    <String>キネティック戦闘設計の 巨大艦艇。 現れた場所の不動産価値を 低下させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginDreadnoughtD_Name</Label>
+    <String>D.E.S. スカルクラッシャー D</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginDreadnoughtD_Dec</Label>
+    <String>キネティック戦闘設計の 巨大艦艇。 現れた場所の不動産価値を 低下させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginBattleship_Name</Label>
+    <String>D.E.S. ドミネーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginBattleship_Dec</Label>
+    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginBattleshipD_Name</Label>
+    <String>D.E.S. ドミネーター D</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginBattleshipD_Dec</Label>
+    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginFrigate_Name</Label>
+    <String>D.E.S. トーター</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginFrigateD_Name</Label>
+    <String>D.E.S. トーター D</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginFrigateD_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginGunboat_Name</Label>
+    <String>D.E.S. ザタラ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginGunboat_Dec</Label>
+    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginGunboatD_Name</Label>
+    <String>D.E.S. ザタラ D</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDrenginGunboatD_Dec</Label>
+    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP3CampaginAwardThalanLarge_Name</Label>
+    <String>プロフェシー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP3CampaginAwardThalanLarge_Dec</Label>
+    <String>汎用性に優れた 大型戦闘艦。 決めかねているが、 立派な棍棒は 欲しいという人に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignCorvette_Name</Label>
+    <String>T.A.S. フュラン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignCorvette_Dec</Label>
+    <String>ビーム戦用の中型艦。 多くのものを 素早く焼き払いたいなら、 この艦の出番だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignFrigate_Name</Label>
+    <String>T.A.S. トム・チック</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignFrigate_Dec</Label>
+    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignGuardian_Name</Label>
+    <String>T.A.S. ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignGuardian_Dec</Label>
+    <String>短射程で キネティック戦闘に 最適化[BR]された、 怒りっぽい小柄な投石手。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignValkrie_Name</Label>
+    <String>T.A.S. ヴァルキリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignValkrie_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignRanger_Name</Label>
+    <String>T.A.S. レンジャー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignRanger_Dec</Label>
+    <String>ミサイル戦用の中型艦。 大量のミサイルを 素早く宇宙空間に放てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDestroyer_Name</Label>
+    <String>T.A.S. 駆逐艦</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignDestroyer_Dec</Label>
+    <String>致死的なミサイルの雲を 噴出する、 大型ミサイル戦闘 プラットフォーム。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignAltarianOverlord_Name</Label>
+    <String>A.R.S. ラスト・ホープ</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4CampaignAltarianOverlord_Dec</Label>
+    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M4CampaignDefenseThalanAvatar_Name</Label>
+    <String>T.C.S. アンバサダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M4CampaignDefenseThalanAvatar_Dec</Label>
+    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignTransport_Name</Label>
+    <String>T.A.S. インベーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP4M1CampaignTransport_Dec</Label>
+    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+  </StringTable>
+</StringTableList>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ShipText.xml -->
+ 
+<!-- Ship Name -->
+  
+  <StringTable>
+    <Label>PirateAttacker_Name</Label>
+    <String>攻撃側</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreeFrigate_Name</Label>
+    <String>フリゲート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostCutter_Name</Label>
+    <String>ロスト・カッター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostDefender_Name</Label>
+    <String>ロスト・ディフェンダー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostGunboat_Name</Label>
+    <String>ロスト・ガンボート</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostScout_Name</Label>
+    <String>行方不明のスカウト船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostColony_Name</Label>
+    <String>遭難したコロニー船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostConstructor_Name</Label>
+    <String>ロスト建設船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LostSurvey_Name</Label>
+    <String>ロスト調査船</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CapturedScout_Name</Label>
+    <String>鹵獲したスカウト</String>
+  </StringTable>
+ 
+</StringTableList>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetTraitText.XML -->
+
+ 
+  <StringTable>
+    <Label>ThuliumMoon_Name</Label>
+    <String>[ICON=PrecursorMoonIcon] ツリウム・ムーン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThuliumMoon_Dec</Label>
+    <String>ツリウムの 鉱床から作られた人工月を 持つプリカーサーの惑星。 この惑星が 支援する造船所で 建造された艦船はHPが 増える。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloud_Name</Label>
+    <String>[ICON=PrecursorCloudIcon] デュランティウム雲</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DurantiumCloud_Dec</Label>
+    <String>捕獲した デュランティウムの 小惑星群の 雲をまとうプリカーサーの 惑星。 この惑星が 支援する造船所で 建造された艦船は、 マスドライバーに ボーナスを得る。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAccelerator_Name</Label>
+    <String>[ICON=PrecursorAcceleratorIcon] プリカーサー・アクセラレータ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorAccelerator_Dec</Label>
+    <String>巨大な プロメシオン・アクセラレータが周回するプリカーサーの惑星。 この惑星が 支援する造船所では、 より高速な艦船を 建造できる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellites_Name</Label>
+    <String>[ICON=PrecursorSatellitesIcon] プリカーサー衛星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorSatellites_Dec</Label>
+    <String>高度な人工衛星のアレイが 周回するプリカーサーの 惑星。 衛星により惑星の センサー範囲が広がり、 造船所で建造された艦船の センサー範囲も向上する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevator_Name</Label>
+    <String>[ICON=PrecursorElevatorIcon] プリカーサー・エレベーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorElevator_Dec</Label>
+    <String>無傷の宇宙エレベーターを 持つプリカーサーの惑星。 支援する造船所の効率を 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefinery_Name</Label>
+    <String>[ICON=PrecursorRefineryIcon] プロメシオン精錬惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PromethionRefinery_Dec</Label>
+    <String>プロメシオン惑星を採掘し 尽くして作られた プリカーサーの惑星。 この惑星が 支援する造船所で 建造された艦船は、 航続距離が大きく伸びる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorld_Name</Label>
+    <String>[ICON=PrecursorFactoryIcon] プリカーサーの工場惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorFactoryWorld_Dec</Label>
+    <String>巨大な軌道工場の環を 持つプリカーサーの惑星。 惑星の製造の ポテンシャルを 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorld_Name</Label>
+    <String>[ICON=PrecursorResearchIcon] プリカーサーの研究惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorResearchWorld_Dec</Label>
+    <String>軌道上に無傷の プリカーサーの基地を 持つプリカーサーの惑星。 あらゆるコロニーの研究の ポテンシャルを 大きく高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasury_Name</Label>
+    <String>[ICON=PrecursorWealthIcon] プリカーサーの宝庫</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorTreasury_Dec</Label>
+    <String>古代の貴重な資源に満ちた 巨大な環が 周回するプリカーサーの 惑星。 あらゆるコロニーの財産を 大きく増やす。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantine_Name</Label>
+    <String>[ICON=PrecursorQuarantineIcon] プリカーサーの隔離所</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorQuarantine_Dec</Label>
+    <String>かつて豊かだったが プリカーサーに[BR]よって 隔離された惑星。 [BR]残されたものはあまりにも有毒で[BR]ひと手間加えないことには[BR]コロニー化は不可能である。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorld_Name</Label>
+    <String>[ICON=PrecursorExperimentalIcon] プリカーサーの実験惑星</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorExperimentalWorld_Dec</Label>
+    <String>プリカーサーが 危険な実験に[BR]利用したと 考えられている惑星。 [BR]安全に コロニー化するには 多大な[BR]労力が 必要となるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrison_Name</Label>
+    <String>[ICON=PrecursorPrisonIcon] プリカーサー監獄</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PrecursorPrison_Dec</Label>
+    <String>かつて プリカーサー監獄として 使われていた謎の惑星。 大気が汚染されており、 多大な作業なしには コロニー化できない</String>
+  </StringTable>
+ 
+</StringTableList>

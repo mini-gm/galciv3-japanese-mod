@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- PlanetaryProjectText.xml -->
+ 
+  <StringTable>
+    <Label>ProjectEconomicStimulus_Name</Label>
+    <String>経済刺激策</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectEconomicStimulus_ShortDec</Label>
+    <String>工場から消費財を大量に 送り出すことで経済活動が 促され、 ひいては国庫が潤う。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectResearchProject_Name</Label>
+    <String>研究プロジェクト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectResearchProject_ShortDec</Label>
+    <String>全ての製造施設を、 特に重要な[BR]研究 プロジェクト 専用にすることで [BR]科学者の効率が大幅に 向上します。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectCulturalFestival_Name</Label>
+    <String>カルチャーフェスティバル</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectCulturalFestival_ShortDec</Label>
+    <String>我々の文化を惑星規模で 祝い、 [BR]銀河全体に影響力を 拡散する[BR]イベント。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectBirthingSubsidies_Name</Label>
+    <String>出産補助金</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectBirthingSubsidies_ShortDec</Label>
+    <String>新しいコロニーは成長に 多くの支援を [BR]必要とする。 家庭環境の安全確保を [BR]支援するために我々の 製造[BR]資源を 転用することで、 彼らの成長と[BR]繁栄を 確実なものにできる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectMoral_Name</Label>
+    <String>士気手当</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectMoral_ShortDec</Label>
+    <String>コロニーの社会製造を、 無料または安価な商品や サービスの提供に回し、 人口の士気を高める。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectMilitary_Name</Label>
+    <String>軍事補助金</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectMilitary_ShortDec</Label>
+    <String>建設や改良を 行う惑星施設がなくなったときに、 コロニーの 余剰社会製造をすべて 造船所に回す。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectCulling_Name</Label>
+    <String>淘汰</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectCulling_ShortDec</Label>
+    <String>貢献できない者には、 役に立つことを 証明するか、 滅びるかの機会が 与えられる。 弱者が社会の 重荷となることを 許さないことで、 我々の悪意の本質が改めて 示される。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectSanctuary_Name</Label>
+    <String>サンクチュアリ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectSanctuary_ShortDec</Label>
+    <String>惑星全体の力を、 助けを必要とする者を 見つけ出し、 社会の 価値ある一員となれるよう 支援することに注げば、 慈悲深いという我々の 評判は必ず高まるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ProjectSummit_Name</Label>
+    <String>サミット</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProjectSummit_ShortDec</Label>
+    <String>より大きな真理を求めて、 あらゆる考えを自由に 交わせる集いを 主催すれば、 その惑星は公正と 実用主義の灯台として 知られるようになる。</String>
+  </StringTable>
+ 
+ 
+ 
+</StringTableList>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PirateColony_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>PirateColony_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>海賊が低クラスの惑星に コロニーを築いたという、 不穏な報告が 届き始めています。 この惑星をあまり 活用できてはいないようですが、 それでも 憂慮すべき事態です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateColony_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らが真っ当なコロニーを 築きたいのなら、 それに越したことはない。 だが我々の艦船を 襲い続けるなら、 そんな惑星では身を 守れないぞ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateColony_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>海賊の脅威が拡大するのを 許してはならない。 それに、 新たに テラフォーミングされた 惑星なら、 質はどうあれ、 我々が有効に 活用できるはずだ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>PirateColony_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構。 この哀れなコロニーは 艦隊の訓練演習に使える。 海賊の 群れがいなくなったところで、 誰も惜しみはしない。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

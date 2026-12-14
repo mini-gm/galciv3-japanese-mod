@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- PlanetFeatureText.XML -->
+
+ 
+  <StringTable>
+    <Label>VolcanicRifts_Name</Label>
+    <String>火山の裂け目</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>VolcanicRifts_Dec</Label>
+    <String>地下の熱を取り出し、 生産の動力にできる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>FloatingMountains_Name</Label>
+    <String>浮遊する山々</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FloatingMountains_Dec</Label>
+    <String>この奇妙な山々の研究は、 研究の 助けになるかもしれない。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>IsolatedBiome_Name</Label>
+    <String>隔離されたバイオーム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>IsolatedBiome_Dec</Label>
+    <String>この地域固有の動植物は、 研究に役立つだろう。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>FluorescentForests_Name</Label>
+    <String>蛍光の森</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FluorescentForests_Dec</Label>
+    <String>この森の木々が放つ自然の 光は、 観光客にとって 息をのむ光景だ。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>NutrientRichLand_Name</Label>
+    <String>栄養豊富な土地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>NutrientRichLand_Dec</Label>
+    <String>土壌に 含まれる豊富な栄養が、 繁栄する人口を 支えるだろう。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>Ravine_Name</Label>
+    <String>渓谷</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Ravine_Dec</Label>
+    <String>この地域の絶景は観光客を 引きつけるだろう。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>VaporMines_Name</Label>
+    <String>ベイパーマイン</String>
+  </StringTable>
+ 
+  <StringTable>
+	 <Label>VaporMines_Dec</Label>
+    <String>この鉱床から採掘すれば、 かなりの財産ボーナスが 得られる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>PermanentRainbow_Name</Label>
+    <String>永続する虹</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PermanentRainbow_Dec</Label>
+    <String>美しい虹が地元住民の 気分を明るくする。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>Auroras_Name</Label>
+    <String>オーロラ</String>
+  </StringTable>
+ 
+  <StringTable>
+	<Label>Auroras_Dec</Label>
+    <String>この地の空はオーロラに 満ち、 見る者すべてを魅了する。</String>
+  </StringTable>
+ 
+   <StringTable>
+    <Label>BeastsOfBurden_Name</Label>
+    <String>荷役獣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BeastsOfBurden_Dec</Label>
+    <String>この土地の生物を 働かせれば、 入植者の 助けになるだろう。</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GiantMushrooms_Name</Label>
+    <String>巨大キノコ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GiantMushrooms_Dec</Label>
+    <String>この異様に 大きなキノコは、 豊富な食料源になる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>UndergroundRelics_Name</Label>
+    <String>地下遺物</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UndergroundRelics_Dec</Label>
+    <String>この貴重な遺物を 確保すれば、 影響力が広がるだろう。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>PristineLakes_Name</Label>
+    <String>澄みきった湖</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PristineLakes_Dec</Label>
+    <String>澄んだ湖には 多様な水生生物が 生息しており、 漁にうってつけだ。</String>
+  </StringTable>
+  
+     <StringTable>
+    <Label>GoldFields_Name</Label>
+    <String>金鉱地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GoldFields_Dec</Label>
+    <String>貴重な金に富んだ土地。 採掘する者に 富をもたらすだろう。</String>
+  </StringTable>
+  
+     <StringTable>
+    <Label>ImpactCrater_Name</Label>
+    <String>クレーター</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImpactCrater_Dec</Label>
+    <String>この地を研究すれば、 この惑星の歴史について 知見が 得られるかもしれない。</String>
+  </StringTable>
+  
+    <StringTable>
+    <Label>UnstableMaterials_Name</Label>
+    <String>不安定な材料</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnstableMaterials_Dec</Label>
+    <String>未発見の物質。 艦隊に対して 兵器化すれば、 致命的なものになりうる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>RestorativeHerbs_Name</Label>
+    <String>回復力のあるハーブ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RestorativeHerbs_Dec</Label>
+    <String>このハーブの回復力は、 医療に利用できる。</String>
+  </StringTable>
+  
+   <StringTable>
+    <Label>ThrivingReef_Name</Label>
+    <String>繁栄するサンゴ礁</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ThrivingReef_Dec</Label>
+    <String>周囲の海に 広がる豊かなサンゴ礁は、 魔法のように 美しい光景だ。</String>
+  </StringTable>
+ 
+ 
+
+ 
+</StringTableList>

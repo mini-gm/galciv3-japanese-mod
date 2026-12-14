@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- IconianTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>IconianTechTree_Name</Label>
+    <String>アイコニアン技術ツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTechTree_ShortDec</Label>
+    <String>拡大に重点を置いた テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTechTree_Dec</Label>
+    <String>拡大に重点を置いた テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_Name</Label>
+    <String>分子製造</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_ShortDec</Label>
+    <String>分子ファブリケーターを 建設できる</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularFabricationTech_Dec</Label>
+    <String>分子製造は製造を 強化するだけの 手段ではない。 より効率的な兵器から 栄養豊富な食料まで、 あらゆるものを作るのに 使える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_Name</Label>
+    <String>分子製造業</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_ShortDec</Label>
+    <String>コロニーの製造を増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization1_Dec</Label>
+    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 工場の出力を大幅に 高められた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_Name</Label>
+    <String>分子農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_ShortDec</Label>
+    <String>コロニーの食料供給を 増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization2_Dec</Label>
+    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 農場の出力を大幅に 高められた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_Name</Label>
+    <String>分子コンピューター</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_ShortDec</Label>
+    <String>コロニーの研究の出力を 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization3_Dec</Label>
+    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 研究施設の出力を大幅に 高められた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_Name</Label>
+    <String>産業レプリケーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_ShortDec</Label>
+    <String>産業レプリケーターを 建設できる</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianIndustrialReplicationTech_Dec</Label>
+    <String>これは分子製造の究極の 進化形だ。 産業レプリケーションを 使えば、 手持ちのどんなものからでも、 望むものを何でも 作り出せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_Name</Label>
+    <String>プリカーサーの遺産</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_ShortDec</Label>
+    <String>偉業「プリカーサー・アーカイブ」を建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorLegacy_Dec</Label>
+    <String>プリカーサーの 継承者として、 我々は 集合的な知識のすべてを アーカイブに 集めることができた。 そこにはプリカーサーの 秘密が 数多く収められており、 他の種族に 対する決定的な 優位をもたらす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_Name</Label>
+    <String>ロボット農業</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_ShortDec</Label>
+    <String>全農場と人口関連施設の レベルを上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianRoboticFarming_Dec</Label>
+    <String>従順でありながら有能な ロボットの召使いを 使うことで、 農場の出力を大幅に 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_Name</Label>
+    <String>究極の適応力</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_ShortDec</Label>
+    <String>あらゆる種類の 過酷な惑星から ペナルティを取り除き、 生産ボーナスを与える</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianUltimateAdaptability_Dec</Label>
+    <String>古代の種族として、 我々は生き延びるために 適応し、 もっとも 過酷な環境でさえ最大限に 活用する方法を 学んできた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_Name</Label>
+    <String>プリカーサーの伝統</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_ShortDec</Label>
+    <String>造船所の出力と品質が 向上する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditions_Dec</Label>
+    <String>プリカーサーの 継承者として、 我々は知っている。 艦船は 単なる道具ではなく、 忠実な仲間なのだと。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_Name</Label>
+    <String>自己修復船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_ShortDec</Label>
+    <String>艦船が戦闘中に 自己修復する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization1_Dec</Label>
+    <String>かつて星々を旅した 偉大な生命体には 遠く及ばないものの、 艦船が戦闘中に自力で 少しずつ 回復できるようにするだけの知識は得られた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_Name</Label>
+    <String>知的艦船</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_ShortDec</Label>
+    <String>艦船の兵站を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization2_Dec</Label>
+    <String>我々の艦船は、 我々の手助けがなくても 文字どおり連携して 動ける。 これにより、 より少ない兵站の 負担でより多くの艦船を 配備でき、 プリカーサーの時代以来の 大艦隊を 擁することができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_Name</Label>
+    <String>有機素材</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_ShortDec</Label>
+    <String>艦船のHPを増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization3_Dec</Label>
+    <String>艦船の建造に 使う有機素材は、 より美しいだけでなく、 より強靭でもある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_Name</Label>
+    <String>プリカーサーの謎</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_ShortDec</Label>
+    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]構築できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorMysteries_Dec</Label>
+    <String>強力なプリカーサーの アーティファクトを 複製する方法を発見した。 生産は難しいが、 ほぼどんな艦隊もほとんど 破壊不能にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_Name</Label>
+    <String>生物船</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_ShortDec</Label>
+    <String>艦船のメンテナンスが 不要になり、 [BR]自己修復するようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianLivingShipsTech_Dec</Label>
+    <String>生きた艦船を 作れるようになった。 以前に手を出した 人工生命とは違い、 彼らは忠実で 頼れる仲間であることが 分かっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianCommunicationsTech_Name</Label>
+    <String>通信</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianTradeMasters_Dec</Label>
+    <String>我々の文明は財産と貿易の 代名詞であり、 知的生命なら誰もが、 我々の市場こそが品物を 売買する最高の、 いや実のところ唯一の 場所だと知っている。 そしてもちろん、 そのような独占の 持ち主には、 それなりの 利点がついてくる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_Name</Label>
+    <String>プリカーサーの魂</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_ShortDec</Label>
+    <String>偉業「ドリーム・コンクラーベ」を建設できる</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorSole_Dec</Label>
+    <String>プリカーサーは我々に 教えた。 宇宙の探究こそが幸福の 鍵であり、 より偉大なものーー中には 役に立つものもある ーーへと 導いてくれるのだと。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>IconianMolecularSpecialization_Name</Label>
+    <String>分子の専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianMolecularSpecialization_Dec</Label>
+    <String>分子製造でできることは 驚異的だ。 専門化すれば、 なおさらである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization_Name</Label>
+    <String>プリカーサーの専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>IconianPrecursorTraditionSpecialization_Dec</Label>
+    <String>プリカーサーの 伝統から学んだ 教訓により、 艦船を他のどの艦船よりも 優れたものにする新たな 方法が見つかった。</String>
+  </StringTable>
+ 
+</StringTableList>

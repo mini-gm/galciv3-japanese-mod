@@ -1,0 +1,980 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UIText_Governments.xml -->
+ 
+<!-- Governments Text Strings -->
+ 
+  <StringTable>
+    <Label>Coalition_DisplayName</Label>
+    <String>連立政権</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_Description</Label>
+    <String>選挙に敗れると連立政権が 樹立され、 権力は政敵の手に 握られる。 これを避けたいなら、 民の支持を維持するか、 武力で 統治しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_ShortDescription</Label>
+    <String>権力剥奪</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_OpponentPartyAName</Label>
+    <String>新権力党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Coalition_OpponentPartyBName</Label>
+    <String>人民運動党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CoalitionSpecial_CoalitionManager_PositionName</Label>
+    <String>連立調整官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_DisplayName</Label>
+    <String>特許植民地</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_Description</Label>
+    <String>我々は自らの惑星に平和と 啓蒙をもたらした。 それをその先の世界へ 届けるのが我々の責務だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_ShortDescription</Label>
+    <String>新世界と新指導者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_OpponentPartyAName</Label>
+    <String>本国第一</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Colonial_OpponentPartyBName</Label>
+    <String>労働党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialAdvisor_Growth_PositionName</Label>
+    <String>植民顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialAdvisor_Manufacturing_PositionName</Label>
+    <String>生産顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ColonialCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_DisplayName</Label>
+    <String>帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_Description</Label>
+    <String>我々の歴史には、 征服をやめて 没落したかつての大帝国が 散乱している。 我々はその 一つにはならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_ShortDescription</Label>
+    <String>厳格な階級制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_OpponentPartyAName</Label>
+    <String>修道会</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Imperial_OpponentPartyBName</Label>
+    <String>鉄の手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialMinister_MovesCap_PositionName</Label>
+    <String>征服大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialAdvisor_Military_PositionName</Label>
+    <String>軍事顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ImperialCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_DisplayName</Label>
+    <String>神権政治</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_Description</Label>
+    <String>我が国を 結びつけているのは、 種族でも共通の 故郷でもなく、 信仰である。 他の政府は滅びゆくが、 我らの宗教は永遠だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_ShortDescription</Label>
+    <String>信仰による団結</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_OpponentPartyAName</Label>
+    <String>正統派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Theocracy_OpponentPartyBName</Label>
+    <String>異端派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheocracyMinister_GoodsAndServices_PositionName</Label>
+    <String>真理大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TheocracyCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_DisplayName</Label>
+    <String>ユニティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_Description</Label>
+    <String>「政府とは欠陥ある社会の 道具である。 市民一人一人が共有された 価値観を 体現しているなら、 政府は 不要だ」ーーアカリ・マララ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_ShortDescription</Label>
+    <String>伝統が我らを結ぶ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_OpponentPartyAName</Label>
+    <String>伝統主義者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Unity_OpponentPartyBName</Label>
+    <String>若者たち</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnityAdvisor_Influence_PositionName</Label>
+    <String>スピーカー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnityCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_DisplayName</Label>
+    <String>星間共和国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_Description</Label>
+    <String>「自由には多くの困難が 伴い、 民主主義は完璧ではない。 だが我々は市民を 閉じ込めるために壁を 築く必要などなかった」ーージョン・F・ケネディ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_ShortDescription</Label>
+    <String>選ばれた代表者が統治する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_OpponentPartyAName</Label>
+    <String>旧共和党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Republic_OpponentPartyBName</Label>
+    <String>主戦党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicMinister_DiplomacyTradeRouteWeight_PositionName</Label>
+    <String>外務大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicAdvisor_Research_PositionName</Label>
+    <String>科学顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicAdvisor_ColonyGrossIncome_PositionName</Label>
+    <String>経済顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>RepublicCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_DisplayName</Label>
+    <String>メディア同化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_Description</Label>
+    <String>あなたは我々の娯楽を 観て、 我々のセレブの情報に 飢えている。 我々のブランドを 身につけ、 我々が伝える問題を 気にかけている。 あなたはすでに我々の 一員なのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_ShortDescription</Label>
+    <String>我らが集合体に加われ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_OpponentPartyAName</Label>
+    <String>シナジー by グラスポップ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Media_OpponentPartyBName</Label>
+    <String>スポンサーなし</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaSpecial_Speaker1_PositionName</Label>
+    <String>セレブリティ・スポンサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaSpecial_Speaker2_PositionName</Label>
+    <String>セレブリティ・スポンサー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MediaCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_DisplayName</Label>
+    <String>ユートピア</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_Description</Label>
+    <String>市民の健康と幸福は、 我々の惑星の 健全さから 直接もたらされる。 一方を顧みて他方を 無視することはできない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_ShortDescription</Label>
+    <String>惑星の守り手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_OpponentPartyAName</Label>
+    <String>農民党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Utopian_OpponentPartyBName</Label>
+    <String>予算改革党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSecretary_Growth_PositionName</Label>
+    <String>内務長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianMinister_Growth_PositionName</Label>
+    <String>住宅大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSpecial_Fundamentalist_PositionName</Label>
+    <String>伝統大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianSpecial_Bliss_PositionName</Label>
+    <String>至福大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UtopianCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_DisplayName</Label>
+    <String>恒星君主制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_Description</Label>
+    <String>我こそはこの帝国が 築かれた礎である。 帝国が存続し 成長できるのは、 我が血統によってのみだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_ShortDescription</Label>
+    <String>我らが王は 絶対的な権力を持つ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_OpponentPartyAName</Label>
+    <String>次男党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Monarchy_OpponentPartyBName</Label>
+    <String>革命派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonarchyMinister_Military_PositionName</Label>
+    <String>大公</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonarchyCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_DisplayName</Label>
+    <String>情報寡頭制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_Description</Label>
+    <String>通信網の力を 活用することで、 市民を幸せにするのに 完璧な政府は 必要ないことが分かった。 必要なのは完璧な政府の プロパガンダだけだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_ShortDescription</Label>
+    <String>メディアこそ我らの武器</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_OpponentPartyAName</Label>
+    <String>銀行家連合</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Oligarchy_OpponentPartyBName</Label>
+    <String>声なき者たち</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyMinister_TradeRoute_PositionName</Label>
+    <String>首席交渉官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyAdvisor_Influence_PositionName</Label>
+    <String>メディア幹部</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyMinister_GoodsAndServices_PositionName</Label>
+    <String>報道王</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OligarchyCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_DisplayName</Label>
+    <String>有事連合</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_Description</Label>
+    <String>危機の時には、 政府が完全な統制を 握る必要がある。 危機が去った時に、 その統制を 手放してくれることを 願おう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_ShortDescription</Label>
+    <String>暗黒の時代の非常手段</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_OpponentPartyAName</Label>
+    <String>監視党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalition_OpponentPartyBName</Label>
+    <String>反規制党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalitionSpecial_EconomicDirector_PositionName</Label>
+    <String>経済局長</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmergencyCoalitionCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_DisplayName</Label>
+    <String>所有者貴族制</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_Description</Label>
+    <String>社会が生き残るために 市民一人一人を 信頼しなければならない時、 政府は失敗しやすい。 これは自然の秩序に 反する。 王が帝国を統べ、 強者が弱者を 隷属させるべきなのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_ShortDescription</Label>
+    <String>奴隷の背に築かれし国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_OpponentPartyAName</Label>
+    <String>烙印を押されし者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Aristocracy_OpponentPartyBName</Label>
+    <String>奴隷制廃止論者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracySecretary_MaxManufacturing_PositionName</Label>
+    <String>意欲向上大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracyMinister_Soldiering_PositionName</Label>
+    <String>採用大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracySpecial_Cruel_PositionName</Label>
+    <String>隷属者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AristocracyCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_DisplayName</Label>
+    <String>テクノクラシー</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_Description</Label>
+    <String>我々はもはや道路や 航路ではなく、 通信網によって 結ばれている。 物理世界は、 無限の仮想世界が 築かれる基盤にすぎない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_ShortDescription</Label>
+    <String>科学が我らを導く</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_OpponentPartyAName</Label>
+    <String>解き放たれた科学</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Scientific_OpponentPartyBName</Label>
+    <String>ラッダイト</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificMinister_Research_PositionName</Label>
+    <String>科学大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificAdvisor_Research_PositionName</Label>
+    <String>教育顧問</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ScientificCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_DisplayName</Label>
+    <String>無限のジハード</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_Description</Label>
+    <String>他の政府は金や 資源やつまらない 争いのために戦争をする。 だが我々は 真理をもたらす。 宣教師に耳を 貸さないなら、 兵士の方がさらに 説得力があると 知ることになるだろう。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_ShortDescription</Label>
+    <String>銀河の浄化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_OpponentPartyAName</Label>
+    <String>松明の担い手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Jihad_OpponentPartyBName</Label>
+    <String>神なき者たち</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadSpecial_Keeper_PositionName</Label>
+    <String>御言葉の守護者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadMinister_GoodsAndServices_PositionName</Label>
+    <String>真理大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>JihadCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_DisplayName</Label>
+    <String>銀河帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_Description</Label>
+    <String>我々の政府は最も 強力な市民によって 運営される。 社会の成功によって 得るものも失うものも、 彼らが最も大きいのだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_ShortDescription</Label>
+    <String>力の上に築かれた政府</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_OpponentPartyAName</Label>
+    <String>大行進</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Empire_OpponentPartyBName</Label>
+    <String>市民生活党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireSpecial_Legion_PositionName</Label>
+    <String>軍団司令官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireMinister_Military_PositionName</Label>
+    <String>戦争大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireMinister_Soldiering_PositionName</Label>
+    <String>征服大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EmpireCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_DisplayName</Label>
+    <String>星間金権政治</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_Description</Label>
+    <String>我々は政治家を、 彼らが代弁していた企業に 置き換えた。 市民は歯車の 一つにすぎない。 企業は永遠だ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_ShortDescription</Label>
+    <String>企業による監督</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_OpponentPartyAName</Label>
+    <String>政治活動基金</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Plutocracy_OpponentPartyBName</Label>
+    <String>労働者連盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracySecretary_ColonyGrossIncome_PositionName</Label>
+    <String>最高財務責任者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyMinister_Resistance_PositionName</Label>
+    <String>最高セキュリティ責任者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyMinister_Tourism_PositionName</Label>
+    <String>最高マーケティング責任者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PlutocracyCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_DisplayName</Label>
+    <String>シンギュラリティ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_Description</Label>
+    <String>我々の社会は個々の 頭脳には 複雑になりすぎた。 政府をAIに委ねることで 官僚制の コストはなくなり、 市民一人一人が 政府から直接ケアを 受けられる。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_ShortDescription</Label>
+    <String>真のAIが我らを導く</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_OpponentPartyAName</Label>
+    <String>ポストヒューマン党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Singularity_OpponentPartyBName</Label>
+    <String>人間主義者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularitySpecial_Halee_PositionName</Label>
+    <String>ポストヒューマン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SingularityCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_DisplayName</Label>
+    <String>客観主義</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_Description</Label>
+    <String>「多くの者は腐敗と強欲の 悪に反対して結集する。 だが政府にとって、 利他主義と希望も 同じくらい 有害なのだ」ーーハロンディン・ゴール</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_ShortDescription</Label>
+    <String>理想なき政府</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_OpponentPartyAName</Label>
+    <String>合理党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Objectivism_OpponentPartyBName</Label>
+    <String>思いやり党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSpecial_Advocate_PositionName</Label>
+    <String>個人の擁護者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSecretary_MaxManufacturing_PositionName</Label>
+    <String>財産権長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismSecretary_ColonyGrossIncome_PositionName</Label>
+    <String>商務長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismMinister_Research_PositionName</Label>
+    <String>教育大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObjectivismCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_DisplayName</Label>
+    <String>スター・フェデレーション</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_Description</Label>
+    <String>我々だけが 統治にふさわしいなどとは 思えない。 どの惑星も 尊重されるべきであり、 どの民も声を持つべきだ。 政府は全てに 等しく奉仕すべきである。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_ShortDescription</Label>
+    <String>一つの旗の下の多くの声</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_OpponentPartyAName</Label>
+    <String>統一加盟党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Federation_OpponentPartyBName</Label>
+    <String>孤立主義党</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_GoodsAndServices_PositionName</Label>
+    <String>内務長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_Diplomacy_PositionName</Label>
+    <String>国務長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationSecretary_Influence_PositionName</Label>
+    <String>宣伝長官</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FederationCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_DisplayName</Label>
+    <String>銀河交感体</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_Description</Label>
+    <String>政府とは 地域ではなく人々の 集合体である。 市民がいるところに 国家がある。 一人の市民が喜べば 我々皆が喜び、 一人の市民が苦しめば 我々皆が苦しむ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_ShortDescription</Label>
+    <String>奉仕する政府</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_OpponentPartyAName</Label>
+    <String>パビュラム</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Communion_OpponentPartyBName</Label>
+    <String>ネペンテ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSecretary_ShipRange_PositionName</Label>
+    <String>神の目</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSecretary_FoodIncome_PositionName</Label>
+    <String>神の手</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionSpecial_DivineSoul_PositionName</Label>
+    <String>神の魂</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CommunionCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_DisplayName</Label>
+    <String>銀河王国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_Description</Label>
+    <String>弱い政府には 内輪揉めをさせておけ。 我々の社会では、 市民一人一人がより偉大な 誰かに仕える。 争いはなく、 あるのは服従と 征服のみだ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_ShortDescription</Label>
+    <String>あなたが仕える政府</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_PlayerPartyName</Label>
+    <String>忠誠派</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_OpponentPartyAName</Label>
+    <String>貴族院</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>Kingdom_OpponentPartyBName</Label>
+    <String>苦しむ者たち</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomSpecial_LordProtector_PositionName</Label>
+    <String>護国卿</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomMinister_Military_PositionName</Label>
+    <String>戦争大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomMinister_MaxManufacturing_PositionName</Label>
+    <String>産業大臣</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>KingdomCabinetMember_Crisis_PositionName</Label>
+    <String>危機管理者</String>
+  </StringTable>
+ 
+</StringTableList>

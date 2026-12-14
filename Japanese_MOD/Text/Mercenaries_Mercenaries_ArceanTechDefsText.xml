@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Mercenaries_ArceanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>Mercenaries_ArceanTechTree_Name</Label>
+    <String>傭兵アルシアンの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanResearchCoordination_Name</Label>
+    <String>強制研究協調</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNeroLinkingTech_Name</Label>
+    <String>定着型ニューロリンク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoGeology_Name</Label>
+    <String>異星地質学</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoGeology_ShortDec</Label>
+    <String>維持費を下げ、 すべてのコロニーの士気を 高めることで、 コロニーの質を 向上させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControl_Name</Label>
+    <String>気象制御</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControl_ShortDec</Label>
+    <String>アルシアン気象制御施設を 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControlZenith_Name</Label>
+    <String>気象制御ゼニス</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanWeatherControlZenith_ShortDec</Label>
+    <String>アルシアン気象制御 ゼニスを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanPlanetaryImprovement_Name</Label>
+    <String>民間施設の事前要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanBioReplication_Name</Label>
+    <String>戦士の複製</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanEnvironmentalEngineering_Name</Label>
+    <String>環境再生</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanInterstellarNavigation_Name</Label>
+    <String>星間航行</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanInterstellarNavigation_ShortDec</Label>
+    <String>偉業「ナビゲーションセンター」を建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavagation Network_Name</Label>
+    <String>航行ネットワーク</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavagation Network_ShortDec</Label>
+    <String>銀河航行ネットワークを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavigationalExpertise_Name</Label>
+    <String>航行の専門知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanNavigationalExpertise_ShortDec</Label>
+    <String>銀河航海士ギルドを 建設できるようになる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellarForge_Name</Label>
+    <String>ステラーフォージ</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellarForge_ShortDec</Label>
+    <String>施設「ステラーフォージ」を建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization1_Name</Label>
+    <String>ステラー強化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization1_ShortDec</Label>
+    <String>全艦船のHPを少し 増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization2_Name</Label>
+    <String>ステラー補強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStellerOptimization2_ShortDec</Label>
+    <String>全艦船の維持費を大幅に 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanRobustHullConstruction_Name</Label>
+    <String>堅牢な船体構造</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanRobustHullConstruction_ShortDec</Label>
+    <String>独自の船体強化部品を 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanCarrierFocus2_ShortDec</Label>
+    <String>安価で 軽量な守護ドローンの 建造が可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanMilitarizationTech_Name</Label>
+    <String>銀河奪還の準備</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanUnavailable_Name</Label>
+    <String>武勇の大聖堂</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanUnavailable_ShortDec</Label>
+    <String>武勇の大聖堂を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanPlanetaryInvasion_Name</Label>
+    <String>惑星の奪還</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanOrbitalDefencePlatform_Name</Label>
+    <String>軌道防衛プラットフォーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTerritorialReinforcement_Name</Label>
+    <String>領域の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTerritorialReinforcement_ShortDec</Label>
+    <String>どの宇宙基地にも 建造できる、 特別な軍事宇宙基地 モジュールを建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization1_Name</Label>
+    <String>宇宙基地の増強</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization1_ShortDec</Label>
+    <String>全宇宙基地のHPを増やす</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization2_Name</Label>
+    <String>宇宙基地ガーディアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanReinforcementOptimization2_ShortDec</Label>
+    <String>全宇宙基地が、 既存の防衛を 補うインターセプター・ドローンを2機受け取る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortification_Name</Label>
+    <String>宇宙基地の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortification_ShortDec</Label>
+    <String>どの宇宙基地にも 星間防衛モジュールを 建造できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus1_Name</Label>
+    <String>宇宙基地の戦闘連携</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus1_ShortDec</Label>
+    <String>宇宙基地の全兵器の威力を 高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus2_Name</Label>
+    <String>宇宙基地の防衛連携</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanStarbaseFortificationFocus2_ShortDec</Label>
+    <String>全宇宙基地の防衛を高める</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanZalonDefenseSystemTech_Name</Label>
+    <String>ザロン防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanZalonDefenseSystemTech_ShortDec</Label>
+    <String>宇宙基地または艦船に ザロン防衛システムを 建造する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanCulturalInfluence_Name</Label>
+    <String>文化の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanXenoCommerce_Name</Label>
+    <String>経済の要塞化</String>
+  </StringTable>
+  <StringTable>
+    <Label>Mercenaries_ArceanTradeOptimization1_Name</Label>
+    <String>交易ルートの最適化</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

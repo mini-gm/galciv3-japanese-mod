@@ -1,0 +1,1416 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- RaceTraitText.xml -->
+ 
+  <StringTable>
+    <Label>ProductiveGroup_Name</Label>
+    <String>[ICON=Stat_Productive_Icon] 生産性</String>
+  </StringTable>
+  <StringTable>
+    <Label>ProductiveGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  生産的 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive1_Dec</Label>
+    <String>惑星の施設の建設速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive2_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  生産的 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive2_Dec</Label>
+    <String>惑星の施設の建設速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive3_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  非生産的 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive3_Dec</Label>
+    <String>惑星の施設の建設速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive4_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  非生産的 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive4_Dec</Label>
+    <String>惑星の施設の建設速度に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CleverGroup_Name</Label>
+    <String>[ICON=Stat_Clever_Icon] 聡明</String>
+  </StringTable>
+  <StringTable>
+    <Label>CleverGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever1_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  聡明 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever1_Dec</Label>
+    <String>テクノロジーの習得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever2_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  聡明 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever2_Dec</Label>
+    <String>テクノロジーの習得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever3_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  愚鈍 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever3_Dec</Label>
+    <String>テクノロジーの習得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever4_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  愚鈍 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever4_Dec</Label>
+    <String>テクノロジーの習得速度に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InfluentialGroup_Name</Label>
+    <String>[ICON=Stat_Influential_Icon] 有力</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfluentialGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential1_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  有力 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential1_Dec</Label>
+    <String>境界の拡張速度に影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential2_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  有力 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential2_Dec</Label>
+    <String>境界の拡張速度に影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential3_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  影が薄い (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential3_Dec</Label>
+    <String>境界の拡張速度に影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential4_Name</Label>
+    <String>[ICON=Stat_Influential_Icon]  影が薄い (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential4_Dec</Label>
+    <String>境界の拡張速度に影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicalGroup_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  倹約</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicalGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical1_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  倹約 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical1_Dec</Label>
+    <String>クレジットの獲得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical2_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  倹約 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical2_Dec</Label>
+    <String>クレジットの獲得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical3_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  浪費 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical3_Dec</Label>
+    <String>クレジットの獲得速度に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical4_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  浪費 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical4_Dec</Label>
+    <String>クレジットの獲得速度に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ContentGroup_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  満足</String>
+  </StringTable>
+  <StringTable>
+    <Label>ContentGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content1_Name</Label>
+    <String>[ICON=Stat_Content_Icon] 満足 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content1_Dec</Label>
+    <String>市民のあなたに 対する評価を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content2_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  満足 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content2_Dec</Label>
+    <String>市民のあなたに 対する評価を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content3_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  不満 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content3_Dec</Label>
+    <String>市民のあなたに 対する評価を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content4_Name</Label>
+    <String>[ICON=Stat_Content_Icon]  不満 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content4_Dec</Label>
+    <String>市民のあなたに 対する評価を変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FertileGroup_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  繁殖力</String>
+  </StringTable>
+  <StringTable>
+    <Label>FertileGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile1_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  多産 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile1_Dec</Label>
+    <String>惑星の人口増加速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile2_Name</Label>
+    <String>[ICON=Stat_Fertile_Icon]  多産 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile2_Dec</Label>
+    <String>惑星の人口増加速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile3_Name</Label>
+    <String>[ICON=Stat_Infertile_Icon]  少産 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile3_Dec</Label>
+    <String>惑星の人口増加速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile4_Name</Label>
+    <String>[ICON=Stat_Infertile_Icon]  少産 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile4_Dec</Label>
+    <String>惑星の人口増加速度を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>HandyGroup_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  器用</String>
+  </StringTable>
+  <StringTable>
+    <Label>HandyGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy1_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  器用 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy1_Dec</Label>
+    <String>コロニーの維持費を 減少させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy2_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  器用 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy2_Dec</Label>
+    <String>コロニーの維持費を 減少させる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy3_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  不器用 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy3_Dec</Label>
+    <String>あらゆる種類の 維持費をわずかに 増加させる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy4_Name</Label>
+    <String>[ICON=Stat_Handy_Icon]  不器用 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy4_Dec</Label>
+    <String>あらゆる種類の維持費を 大幅に増加させる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DenseGroup_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  高密度</String>
+  </StringTable>
+  <StringTable>
+    <Label>DenseGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense1_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  高密度 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense1_Dec</Label>
+    <String>艦船が搭載できる質量を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense2_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  高密度 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense2_Dec</Label>
+    <String>艦船が搭載できる質量を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense3_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  かさばる (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense3_Dec</Label>
+    <String>艦船が搭載できる質量を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense4_Name</Label>
+    <String>[ICON=Stat_Dense_Icon]  かさばる (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense4_Dec</Label>
+    <String>艦船が搭載できる質量を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MilitantGroup_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  闘争的</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitantGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant1_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  闘争的 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant1_Dec</Label>
+    <String>造船所の艦船生産速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant2_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  闘争的 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant2_Dec</Label>
+    <String>造船所の艦船生産速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant3_Name</Label>
+    <String>[ICON=Stat_Militant_Icon]  受動的 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant3_Dec</Label>
+    <String>造船所の艦船生産速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant4_Name</Label>
+    <String>[ICON=Stat_Militant_Icon] 受動的 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant4_Dec</Label>
+    <String>造船所の艦船生産速度を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PopularGroup_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  人気</String>
+  </StringTable>
+  <StringTable>
+    <Label>PopularGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular1_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  人気 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular1_Dec</Label>
+    <String>観光から得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular2_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  人気 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular2_Dec</Label>
+    <String>観光から得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular3_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  不人気 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular3_Dec</Label>
+    <String>観光から得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular4_Name</Label>
+    <String>[ICON=Stat_Popular_Icon]  不人気 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular4_Dec</Label>
+    <String>観光から得られる クレジット量を変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TradersGroup_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  トレーダー</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders1_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  トレーダー (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders1_Dec</Label>
+    <String>交易ルートから得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders2_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  トレーダー (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders2_Dec</Label>
+    <String>交易ルートから得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders3_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  交易下手 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders3_Dec</Label>
+    <String>交易ルートから得られる クレジット量を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders4_Name</Label>
+    <String>[ICON=Stat_Trader_Icon]  交易下手 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders4_Dec</Label>
+    <String>交易ルートから得られる クレジット量を変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FarmersGroup_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  農家</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmersGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers1_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  農家 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers1_Dec</Label>
+    <String>惑星が養える人数を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers2_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  農家 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers2_Dec</Label>
+    <String>惑星が養える人数を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers3_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  農業下手 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers3_Dec</Label>
+    <String>惑星が養える人数を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers4_Name</Label>
+    <String>[ICON=Stat_Farmer_Icon]  農業下手 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers4_Dec</Label>
+    <String>惑星が養える人数を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>BrutalGroup_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon] 残忍</String>
+  </StringTable>
+  <StringTable>
+    <Label>BrutalGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal1_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  残忍 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal1_Dec</Label>
+    <String>惑星侵攻の成功率に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal2_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  残忍 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal2_Dec</Label>
+    <String>惑星侵攻の成功率に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal3_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  温和 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal3_Dec</Label>
+    <String>惑星侵攻の成功率に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal4_Name</Label>
+    <String>[ICON=Stat_Brutal_Icon]  温和 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal4_Dec</Label>
+    <String>惑星侵攻の成功率に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CourageousGroup_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon] 勇敢</String>
+  </StringTable>
+  <StringTable>
+    <Label>CourageousGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous1_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  勇敢 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous1_Dec</Label>
+    <String>侵攻に対する抵抗力に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous2_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  勇敢 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous2_Dec</Label>
+    <String>侵攻に対する抵抗力に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous3_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  臆病 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous3_Dec</Label>
+    <String>侵攻に対する抵抗力に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous4_Name</Label>
+    <String>[ICON=Stat_Courageous_Icon]  臆病 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous4_Dec</Label>
+    <String>侵攻に対する抵抗力に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ToughGroup_Name</Label>
+    <String>[ICON=Stat_Tough_Icon] タフ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ToughGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough1_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  タフ (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough1_Dec</Label>
+    <String>艦船の耐久性を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough2_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  タフ (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough2_Dec</Label>
+    <String>艦船の耐久性を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough3_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  脆弱 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough3_Dec</Label>
+    <String>艦船の耐久性を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough4_Name</Label>
+    <String>[ICON=Stat_Tough_Icon]  脆弱 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough4_Dec</Label>
+    <String>艦船の耐久性を変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SharpEyedGroup_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  正確</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyedGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed1_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  正確 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed1_Dec</Label>
+    <String>艦船の攻撃の命中率を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed2_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  正確 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed2_Dec</Label>
+    <String>艦船の攻撃の命中率を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed3_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  不正確 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed3_Dec</Label>
+    <String>艦船の攻撃の命中率を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed4_Name</Label>
+    <String>[ICON=Stat_Sharpeye_Icon]  不正確 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed4_Dec</Label>
+    <String>艦船の攻撃の命中率を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AgileGroup_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  敏捷</String>
+  </StringTable>
+  <StringTable>
+    <Label>AgileGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile1_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  敏捷 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile1_Dec</Label>
+    <String>艦船に攻撃が 当たりにくくなる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile2_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  敏捷 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile2_Dec</Label>
+    <String>艦船に攻撃がやや 当たりにくくなる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile3_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  鈍重 (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile3_Dec</Label>
+    <String>艦船に攻撃がやや 当たりやすくなる</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile4_Name</Label>
+    <String>[ICON=Stat_Agile_Icon]  鈍重 (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile4_Dec</Label>
+    <String>艦船に攻撃が 当たりやすくなる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ResilientGroup_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon] 回復力</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResilientGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient1_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  回復力 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient1_Dec</Label>
+    <String>戦闘後の艦船の修理速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient2_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  回復力 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient2_Dec</Label>
+    <String>戦闘後の艦船の修理速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient3_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  もろい (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient3_Dec</Label>
+    <String>戦闘後の艦船の修理速度を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient4_Name</Label>
+    <String>[ICON=Stat_Resilient_Icon]  もろい (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient4_Dec</Label>
+    <String>戦闘後の艦船の修理速度を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AdventuresomeGroup_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  冒険好き</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdventuresomeGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome1_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  冒険好き (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome1_Dec</Label>
+    <String>艦船が境界から離れて 移動できる[BR]範囲に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome2_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  冒険好き (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome2_Dec</Label>
+    <String>艦船が境界から離れて 移動できる[BR]範囲に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome3_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  冒険嫌い (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome3_Dec</Label>
+    <String>艦船が境界から離れて 移動できる[BR]範囲に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome4_Name</Label>
+    <String>[ICON=Stat_Adventure_Icon]  冒険嫌い (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome4_Dec</Label>
+    <String>艦船が境界から離れて 移動できる[BR]範囲に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>LikeableGroup_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  好感度</String>
+  </StringTable>
+  <StringTable>
+    <Label>LikeableGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable1_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  好かれる (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable1_Dec</Label>
+    <String>他プレイヤーのあなたに 対する態度を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable2_Name</Label>
+    <String>[ICON=Stat_Likable_Icon]  好かれる (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable2_Dec</Label>
+    <String>他プレイヤーのあなたに 対する態度を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable3_Name</Label>
+    <String>[ICON=Unlikeable_Ability_Icon]  嫌われる (-1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable3_Dec</Label>
+    <String>他プレイヤーのあなたに 対する態度を変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable4_Name</Label>
+    <String>[ICON=Unlikeable_Ability_Icon]  嫌われる (-2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable4_Dec</Label>
+    <String>他プレイヤーのあなたに 対する態度を変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ObservantGroup_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  観察力</String>
+  </StringTable>
+  <StringTable>
+    <Label>ObservantGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant1_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  観察力 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant1_Dec</Label>
+    <String>艦船周囲の視認範囲を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant2_Name</Label>
+    <String>[ICON=Stat_Observant_Icon]  観察力 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant2_Dec</Label>
+    <String>艦船周囲の視認範囲を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FastGroup_Name</Label>
+    <String>[ICON=Stat_Fast_Icon] 高速</String>
+  </StringTable>
+  <StringTable>
+    <Label>FastGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast1_Name</Label>
+    <String>[ICON=Stat_Fast_Icon]  高速 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast1_Dec</Label>
+    <String>艦船がターンごとに 移動できる[BR]距離に 影響する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast2_Name</Label>
+    <String>[ICON=Stat_Fast_Icon]  高速 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast2_Dec</Label>
+    <String>艦船がターンごとに 移動できる[BR]距離に 影響する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OrganizedGroup_Name</Label>
+    <String>[ICON=Stat_Organized_Icon] 組織化</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrganizedGroup_Dec</Label>
+    <String>グループの説明</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized1_Name</Label>
+    <String>[ICON=Stat_Organized_Icon]  組織化 (+2)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized1_Dec</Label>
+    <String>艦隊に編成できる艦船数を 変更する</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized2_Name</Label>
+    <String>[ICON=Stat_Organized_Icon]  組織化 (+1)</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized2_Dec</Label>
+    <String>艦隊に編成できる艦船数を 変更する</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnlimitedRange1_Name</Label>
+    <String>航続距離無制限</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnlimitedRange1_Dec</Label>
+    <String>プレイヤーは使用不可。 海賊とモンスター専用。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateGold1_Name</Label>
+    <String>[ICON=Stat_Economical_Icon]  謎の財産</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateGold1_Dec</Label>
+    <String>プレイヤーは使用不可。 海賊とモンスター専用。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateSmarts1_Name</Label>
+    <String>[ICON=Stat_Clever_Icon]  秘められた知識</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSmarts1_Dec</Label>
+    <String>プレイヤーは使用不可。 海賊とモンスター専用。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>PirateBuilding1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  未知の資源</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateBuilding1_Dec</Label>
+    <String>プレイヤーは使用不可。 海賊とモンスター専用。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>MonsterBuilding1_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  未知の資源</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsterBuilding1_Dec</Label>
+    <String>プレイヤーは使用不可。 海賊とモンスター専用。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TutorialRace_Name</Label>
+    <String>[ICON=Stat_Productive_Icon]  未知の資源</String>
+  </StringTable>
+  <StringTable>
+    <Label>TutorialRace_Dec</Label>
+    <String>プレイヤーは使用不可。 チュートリアル種族の 弱体化フラグに使用。</String>
+  </StringTable>
+ 
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>ProductiveGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星で施設を 建設する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星で施設を 建設する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星で施設を 建設する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Productive4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星で施設を 建設する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>CleverGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]テクノロジーを 習得する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]テクノロジーを 習得する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]テクノロジーを 習得する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Clever4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]テクノロジーを 習得する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>InfluentialGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]境界が広がる速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]境界が広がる速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]境界が広がる速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Influential4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]境界が広がる速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>EconomicalGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]クレジットを得る速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]クレジットを得る速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]クレジットを得る速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Economical4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]クレジットを得る速さが 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>ContentGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]市民からの評価が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]市民からの評価が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]市民からの評価が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Content4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]市民からの評価が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>FertileGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星の人口が 増える速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星の人口が 増える速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星の人口が 増える速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fertile4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星の人口が 増える速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>HandyGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]あらゆる維持費が 大きく下がる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]あらゆる維持費が少し 下がる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]あらゆる維持費が少し 上がる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Handy4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]あらゆる維持費が 大きく上がる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>DenseGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が積める質量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が積める質量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が積める質量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Dense4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が積める質量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>MilitantGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]造船所が艦船を 建造する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]造船所が艦船を 建造する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]造船所が艦船を 建造する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Militant4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]造船所が艦船を 建造する速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>PopularGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]観光で得るクレジットの 量が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]観光で得るクレジットの 量が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]観光で得るクレジットの 量が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Popular4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]観光で得るクレジットの 量が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>TradersGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]貿易ルートで 得るクレジットの量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]貿易ルートで 得るクレジットの量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]貿易ルートで 得るクレジットの量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Traders4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]貿易ルートで 得るクレジットの量が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>FarmersGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星が養える人数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星が養える人数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星が養える人数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Farmers4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星が養える人数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>BrutalGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星侵攻の成功率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星侵攻の成功率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星侵攻の成功率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Brutal4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]惑星侵攻の成功率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>CourageousGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]侵攻に抵抗する能力が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]侵攻に抵抗する能力が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]侵攻に抵抗する能力が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Courageous4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]侵攻に抵抗する能力が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>ToughGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の耐久力が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の耐久力が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の耐久力が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Tough4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の耐久力が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyedGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の攻撃の命中率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の攻撃の命中率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の攻撃の命中率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>SharpEyed4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の攻撃の命中率が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>AgileGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船に攻撃が 当たりにくくなる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船に攻撃がやや 当たりにくくなる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船に攻撃がやや 当たりやすくなる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Agile4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船に攻撃が 当たりやすくなる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>ResilientGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]戦闘後に艦船が 修理される速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]戦闘後に艦船が 修理される速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]戦闘後に艦船が 修理される速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Resilient4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]戦闘後に艦船が 修理される速さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>AdventuresomeGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が境界からどこまで 遠くへ行けるかが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が境界からどこまで 遠くへ行けるかが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が境界からどこまで 遠くへ行けるかが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Adventuresome4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が境界からどこまで 遠くへ行けるかが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>LikeableGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]ほかの プレイヤーのあなたに 対する態度が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]ほかの プレイヤーのあなたに 対する態度が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable3_Desc</Label>
+    <String>[COLOR=UIDefaultHot]ほかの プレイヤーのあなたに 対する態度が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Likeable4_Desc</Label>
+    <String>[COLOR=UIDefaultHot]ほかの プレイヤーのあなたに 対する態度が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>ObservantGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の周囲の視界の 広さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Observant2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船の周囲の視界の 広さが変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>FastGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が1ターンに 移動できる距離が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Fast2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]艦船が1ターンに 移動できる距離が変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>OrganizedGroup_Desc</Label>
+    <String>[COLOR=UIDefaultHot]グループの説明[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]1つの艦隊に 入れられる艦船の数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>Organized2_Desc</Label>
+    <String>[COLOR=UIDefaultHot]1つの艦隊に 入れられる艦船の数が 変わる[/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>UnlimitedRange1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]プレイヤーは使用不可。 海賊と怪物専用。 [/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateGold1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]プレイヤーは使用不可。 海賊と怪物専用。 [/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateSmarts1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]プレイヤーは使用不可。 海賊と怪物専用。 [/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>PirateBuilding1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]プレイヤーは使用不可。 海賊と怪物専用。 [/COLOR]</String>
+  </StringTable>
+  <StringTable>
+    <Label>MonsterBuilding1_Desc</Label>
+    <String>[COLOR=UIDefaultHot]プレイヤーは使用不可。 海賊と怪物専用。 [/COLOR]</String>
+  </StringTable>
+
+  </StringTableList>

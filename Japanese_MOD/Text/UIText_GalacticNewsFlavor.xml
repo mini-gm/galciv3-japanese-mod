@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+    <InternalName>WARDECLARED_NEWS</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>true</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>true</PlayerMustKnowListener>
+      </Requirements>
+      <Text>情報筋から匿名の情報が 入った。 {PLAYERFACTION:0}が{PLAYERFACTION:1}に対して宣戦布告の 声明を出したという。</Text>
+    </FlavorTextOption>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>false</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>true</PlayerMustKnowListener>
+      </Requirements>
+      <Text>情報筋から匿名の情報が 入った。 未知の文明が{PLAYERFACTION:1}に対して 宣戦布告の声明を 出したという。</Text>
+    </FlavorTextOption>
+    <FlavorTextOption>
+      <Requirements>
+        <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
+        <PlayerMustKnowSpeaker>true</PlayerMustKnowSpeaker>
+        <PlayerMustKnowListener>false</PlayerMustKnowListener>
+      </Requirements>
+      <Text>情報筋から匿名の情報が 入った。 {PLAYERFACTION:0}が未知の文明に対して 宣戦布告の声明を 出したという。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+</FlavorTextDefs>

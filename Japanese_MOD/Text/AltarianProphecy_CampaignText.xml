@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- CampaignText.XML -->
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Name</Label>
+    <String>アルタリアンの予言</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_Name</Label>
+    <String>偶然</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_Dec</Label>
+    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションとの初めての遭遇を経て、 銀河の未来を 形づくる同盟の結成に 向けた第一歩を踏み出せ。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_ShortDec</Label>
+    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションとの初めての遭遇を経て、 銀河の未来を 形づくる同盟の結成に 向けた第一歩を踏み出せ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_AP_1_Korx_Name</Label>
+    <String>コルクス・ドミニオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_WarWithAltarians_Message</Label>
+    <String>アルタリアンとの戦争を 避ける</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission1_CaptureVol_Message</Label>
+    <String>コルクスを セクターから追い出す</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_Name</Label>
+    <String>同盟</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_Dec</Label>
+    <String>テラン同盟は、 銀河の大国と初めての 永続的な同盟を 結ぼうとしている。 だが、 新たな大国、 ドレンジン帝国が姿を 現した。 昇進したばかりのD.L. ブラッドリーは、 ドレンジンが 介入してくる前に、 あらゆる手を尽くして コルクスによる アルタリアンへのいわれなき戦争をやめさせなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ShortDec</Label>
+    <String>テラン同盟は、 銀河の大国と初めての 永続的な同盟を 結ぼうとしている。 だが、 新たな大国、 ドレンジン帝国が姿を 現した。 昇進したばかりのD.L. ブラッドリーは、 ドレンジンが 介入してくる前に、 あらゆる手を尽くして コルクスによる アルタリアンへのいわれなき戦争をやめさせなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Altarian_Name</Label>
+    <String>アルタリアン・リパブリック</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Korx_Name</Label>
+    <String>コルクス・ドミニオン</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_AP_2_Drengin_Name</Label>
+    <String>ドレンジン帝国</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_FormAlliancewithAltairans_Message</Label>
+    <String>アルタリアンと同盟を結ぶ</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_WarWithAltarians_Message</Label>
+    <String>アルタリアンとの戦争を 避ける</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_CaptureHarbor1_Message</Label>
+    <String>ハーバーを占領 (任意)</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ForceDrenginFromSector_Message</Label>
+    <String>ドレンジンを排除 (任意)</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission2_ForceKorxToSurrender_Message</Label>
+    <String>コルクス・アルタリアン 戦争を終結させる</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_Name</Label>
+    <String>駒</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_Dec</Label>
+    <String>コルクス・ドミニオンとの 壊滅的な戦争は終わった。 だが、 影に潜むさらに危険な敵の 存在が明らかになった。
+新たに同盟を 結んだテランと アルタリアンの軍は、 両者を滅ぼそうと 暗躍してきた謎の種族と 対決しなければならない。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_ShortDec</Label>
+    <String>コルクス・ドミニオンとの 壊滅的な戦争は終わった。 だが、 影に潜むさらに危険な敵の 存在が明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Terran_Name</Label>
+    <String>テラン同盟</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Altarian_Name</Label>
+    <String>アルタリアン・コンフェデレーション</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_AP_3_Drath_Name</Label>
+    <String>ドラス・レギオン</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_FindtheDrathHomeworld_Message</Label>
+    <String>ドラスの母星を発見する</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_MaintainAlliancewithAltairans_Message</Label>
+    <String>アルタリアンとの同盟を 維持する</String>
+  </StringTable>
+  <StringTable>
+    <Label>AltarianProphecy_Mission3_ForceDrathtoSurrender_Message</Label>
+    <String>ドラスを降伏させる</String>
+  </StringTable>
+ 
+</StringTableList>

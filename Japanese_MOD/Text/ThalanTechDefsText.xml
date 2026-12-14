@@ -1,0 +1,1368 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- ThalanTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>ThalanTechTree_Name</Label>
+    <String>セイランの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTechTree_ShortDec</Label>
+    <String>軍事と研究を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTechTree_Dec</Label>
+    <String>軍事と研究を重視した テクノロジーツリー。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanColonizationTech_Name</Label>
+    <String>適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoIndustrializationTech_Name</Label>
+    <String>工業化の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIndustrialSpecialization1_Dec</Label>
+    <String>異星の環境での 物作りについて、 「基本的な能力」で 満足していては 意味がない。 たとえば、 いまだに犯し 続けている数多くの 失敗から学ぶべきだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoManufacturingMethods_Dec</Label>
+    <String>精密な製造工程の一部は、 惑星外への 移転がなかなかうまくいかなかった。 さまざまな惑星環境や 微小重力環境に 適応させるのは、 意外なほど難しい取り 組みだったのだ。 もう大丈夫だとは思うが、 それでも延長保証には 入っておくことをお勧めする。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanManufacturingFocus1_Dec</Label>
+    <String>製造センターの設備を 軍需生産向けに 特化させれば、 我々を 注視している者には、 かなり非友好的な メッセージを 送ることになる。 だが、 適応迷彩の戦闘服を着た 連中は皆喜ぶはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanManufacturingFocus2_Dec</Label>
+    <String>これほどの規模の文明を 運営することの 思わぬ副作用の一つは、 これだけの 人々にやることを 見つけてやらねばならないことだ。 彼らを 幸せにしておくことは、 安全を守ることと 同じくらい重要であり、 彼らはそのことでなかなか 気難しくなることがある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanManufacturingFocus3_Dec</Label>
+    <String>前回すっかり追い出したと 思っていたのに、 また何人かの会計士が 製造センターに 潜り込んでいた。 あるいは、 いまや壁の中に 住みついているのかもしれない。 いずれにせよ、 彼らは製造の間接費を 削減する 方法をさらにいくつか 見つけてくれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIndustrialExpertise_Dec</Label>
+    <String>物質を個々の原子の単位で 操作することで、 比類のない精度と複雑さを 持つものを 作れるようになった。 これにより産業能力は 大きく拡大したが、 同時に、 かなり恐ろしい 労働安全上の 問題もまったく新しく 生まれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIndustrialMastery1_Dec</Label>
+    <String>軍需製造工程から、 残された最後の 効率をじわじわと 絞り出しつつある。 我々の文明は、 いまや本質的に一つの 戦争機械と化している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIndustrialMastery2_Dec</Label>
+    <String>市民の中で、 生きていくのに 頼っている農場や病院、 娯楽施設の 建設がどれほど大変かを 理解している 者はほとんどいないようだ。 しかも、 説明しようとするたびに、 彼らはあくびをして 立ち去ってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPracticalFusion_ShortDec</Label>
+    <String>改良型の発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanQuantumPower_ShortDec</Label>
+    <String>特殊な発電所を 建設できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveTech_Name</Label>
+    <String>ハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveTech_ShortDec</Label>
+    <String>次元ハイヴを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveTech_Dec</Label>
+    <String>この宇宙に適応するのは 非常に難しい。 惑星に次元ハイヴを 築くことで、 我々はかつての 宇宙とのつながりを保ち、 健康と強さを維持できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization1_Name</Label>
+    <String>有用なハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization1_ShortDec</Label>
+    <String>すべての施設の維持費を 下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization1_Dec</Label>
+    <String>ハイヴが自らコロニーの 維持を 手伝ってくれるようになり、 維持費が大幅に下がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization2_Name</Label>
+    <String>生産的なハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization2_ShortDec</Label>
+    <String>すべての施設の 製造コストを下げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization2_Dec</Label>
+    <String>我々の巣は、 自ら進んで新しい施設の 建設を 手伝うようになった。 これで クレジットだけでなく、 時間も節約できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGaiaTheory_Name</Label>
+    <String>ガイア理論</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGaiaTheory_ShortDec</Label>
+    <String>偉業「ガイア・ヴォルテックス」を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGaiaTheory_Dec</Label>
+    <String>我々の惑星の一つに ガイア・ヴォルテックスを 建設すれば、 故郷の 宇宙から純粋な生命 エネルギーを引き出し、 我々の惑星に 行き渡らせることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMotherHiveTech_Name</Label>
+    <String>マザーハイヴ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMotherHiveTech_ShortDec</Label>
+    <String>マザーハイヴを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMotherHiveTech_Dec</Label>
+    <String>この宇宙に完全に 適応すれば、 我々の巣は驚異の 存在となり、 この宇宙と我々の宇宙との 間で自由に思考を 交わせるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperionMatrixTech_Name</Label>
+    <String>ハイペリオン・マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperionMatrixTech_ShortDec</Label>
+    <String>偉業「ハイペリオン・マトリックス」を建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperionMatrixTech_Dec</Label>
+    <String>ハイペリオン・マトリックスは、 我々の宇宙の知識を収めた 保管庫だ。 これにより、 我々の知識をこの宇宙の 技術にきわめて 速く適応させることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInstitutionalResearch_Name</Label>
+    <String>技術の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResearchOptimization2_Dec</Label>
+    <String>急速な拡大によって得た 新しいデータをすべて 処理・分析しようと 急ぐあまり、 管理による 監督がおろそかになり、 ひどく無駄の 多い研究のやり 方がいくつも 当たり 前になってしまった。 それらをなくせば、 研究費をかなり 安くできるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResearchOptimization3_Dec</Label>
+    <String>研究所は 高価なおもちゃだらけで、 それがほとんど絶えず 故障している。 もう少し 持続可能なやり方をほんの 少しでも考えれば、 研究所の稼働期間全体で 幅広いコスト削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIntegratedResearch_Dec</Label>
+    <String>ここ数年で、 我々の宇宙に対する理解は 大きく進んだ。 ヴェールをさらに押し 広げるには、 学際的な研究を支える、 より大きな学術院が 必要だ。 研究者たちは 「教員用バー」とやらも 要求している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResearchMatrixTech_Dec</Label>
+    <String>外の世界の天気や家族や 最低限の 社会的な接触といった 気晴らしに 一切煩わされることなく、 何百万もの科学者が 都市ほどの規模の 研究施設で研究に 打ち込む。 その恩恵を 想像してみてほしい。 確かに、 何人かはおそらく精神に 異常をきたすだろう。 だが、 どのみち彼らからは目を 離さないつもりだった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDeeperKnowledge_Dec</Label>
+    <String>ここ数年、 我々の宇宙に対する理解は 飛躍的に深まった。 歩みを緩め、 これらの発見が 意味するものを考えようと 努めてきたチームが、 いま現実の構造に 潜むより深いパターンを 明らかにしつつある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanQuantumUnderstanding_Dec</Label>
+    <String>我々はもはや、 素粒子の世界の縁を 手探りでさまよってはいない。 まず、 研究者たちによれば、 素粒子の世界には実は縁が 28個あり、 それは 縁というよりむしろ トーラスであり、 しかも実際にはいまや ゼロ個になったのだという。 現実というのは、 とてつもなく 複雑なものらしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResearchCoordination_Dec</Label>
+    <String>複数の惑星に 点在する研究チームの 調整は、 文明が成長するにつれて 難しくなる一方だ。 研究調整センターは、 その困難を和らげ、 作業の重複を最小限に 抑える助けになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPlanetaryImprovement_Name</Label>
+    <String>惑星の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPlanetarySpecialization1_Dec</Label>
+    <String>我々の農業技術は劇的に 向上し、 その成果として作物の 収量が増えはじめている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoAgriculturalAdaptation_Dec</Label>
+    <String>農業の 専門知識をさまざまな 異星の環境に 適応させるのはきわめて 難しく、 土壌、 大気科学、 そしてシャベルの 理解において、 数多くの進歩を同時に成し 遂げる必要があった。 そう、 シャベルだ。 惑星によっては、 特別なシャベルが 要るのである。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAgriculturalOptimization3_Dec</Label>
+    <String>農業科学の 最先端から一歩退き、 古くても信頼性の 高い設備を使えば、 ほとんどの農場の 運営コストを 下げることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAgriculturalMastery1_Dec</Label>
+    <String>我々の 食料生産能力はさらに 一歩前進した。 それに、 微小重力で育てた ニンジンのあの妙な味も、 ようやく取り 除くことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAgriculturalMastery2_Dec</Label>
+    <String>いまや食料があまりに 余っているため、 民の多くは、 それをすべて 食べ尽くせるほどの 大家族を作ることを、 ほとんど挑戦のように 受け止めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoIrrigation_Dec</Label>
+    <String>異星の惑星で灌漑を 行うには、 そこにある独特の重力、 土壌、 大気にまつわる、 意外な 課題がいくつもある。 それに、 水はたいてい隠れている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoBiology_Name</Label>
+    <String>生物学的適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoBiology_Dec</Label>
+    <String>なじみ深い植物が異星の 惑星でどのように育つかを 理解することは、 星々を コロニー化するうえで 我々の生存の可能性を 大きく左右する。 また、 新しい住まいの生物圏を 破壊したくないのなら、 我々の細菌がそこに 何をしようとしているのかも把握しておいたほうがいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPopulationEnhancement_Dec</Label>
+    <String>ロマンはかなり 薄れてしまうが、 コロニーが成功するには 赤ん坊が必要であり、 それも早急に必要だ。 繁殖力の強化と ムード音楽に関するこの 研究が役に立つはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBioReplication_Dec</Label>
+    <String>生殖から楽しい 部分をすべて 取り除いたところ、 成長率を劇的に 高められることがわかった。 確かに生体複製は、 画一主義と駐車場不足の 悪夢のような世界へと 我々を 導いているのかもしれない。 だが、 きっと何とかなるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEnvironmentalEngineering_Name</Label>
+    <String>環境の適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanColonizationFocus1_Dec</Label>
+    <String>水生惑星での生活の課題に 取り組んできた 経験によって、 そこでの暮らしを、 我が文明のほかのどこにも 劣らないほど 快適にすることができた。 水泳帽の着用はもはや 義務ではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanColonizationFocus2_Dec</Label>
+    <String>我々は 雪玉のような惑星での 生活にすっかり慣れ、 多くの入植者が何日も 手袋なしで 過ごすようになった。 ほんの数年前なら、 とんでもなく無謀だと 思われたことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBiospherePerfection1_Dec</Label>
+    <String>放射性惑星の初期の 入植者にとって 避けられなかった 突然変異や 遺伝的な欠陥は、 もはや 過去のものとなった。 これからの突然変異は、 見た目を 整えるためだけのものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBiospherePerfection2_Dec</Label>
+    <String>我々は、 もっとも有毒な惑星での 生活の課題さえも 克服した。 ヘルメットなしで外に 出たくはないだろうが、 行く価値のある 場所はどのみちほとんど 屋内に移してある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalSoilAdaptation_Name</Label>
+    <String>汎用土壌適応</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalSoilAdaptation_ShortDec</Label>
+    <String>汎用土壌アダプターを 建造できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalSoilAdaptation_Dec</Label>
+    <String>この技術は 高くつくこともあるが、 きわめて有用でもある。 どれほど不毛な場所でも、 居住可能な地形に 変えることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTerraformingTech_Dec</Label>
+    <String>テラフォーミングは扱いの 難しい仕事だ。 惑星を我々にとって 住みやすくすることと、 そのために 生物圏をまるごと 破壊しないこととの間で、 微妙な均衡を 保たなければならない。 しかも、 やり直しはきかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSoilReclamation_Dec</Label>
+    <String>いまや我々は、 惑星のほぼどんな地形でも テラフォーミングできる。 艦船を 墜落させられる場所なら、 使える土地にできるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEnvironmentalResequencing_Dec</Label>
+    <String>我々はいま、 歴史上かつてない規模で 惑星の地形を 操れる強大な力を 手にしている。 この力を賢明に 使わなければならない。 少なくとも、 積極的に悪用することは 避けねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEngineeringTech_Name</Label>
+    <String>探索</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEngineeringTech_Dec</Label>
+    <String>何世代にもわたり、 我々は星々を見上げて 「もしも」と思いを 巡らせてきた。 さあ、 シートベルトを 締めてほしい。 その「もしも」が 現実になったのだ。 艦船の周囲の空間を 曲げることで、 艦船は通常空間の泡の中で 従来の推進を使いながら、 実際にははるかに 速い速度で加速できる。 星々は近くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarTravel_Dec</Label>
+    <String>いまの 驚異的な 速度をもってしても、 最寄りの星々より先へ 旅するには、 航法システムと 生命維持装置を大幅に 改良する必要がある。 ハイパードライブをさらに 洗練させても 損はないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarSpecialization1_Dec</Label>
+    <String>第一世代の ハイパードライブがどう 機能したか(そして、 どう機能しなかったか)を 分析した結果、 艦船の速度を 上げる方法がいくつも 見つかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIonDriveTech_Dec</Label>
+    <String>ハイパードライブ航行中に 磁場で 星間物質からイオンを 捕らえ、 この追加の質量を従来の 核融合エンジンの排気に 送り込めば、 推進システム全体の速度と 効率を高められる。 我々はこれを イオンドライブと 呼んでいる。 要するに、 速く進めるようになるということだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIonOptimization1_Dec</Label>
+    <String>イオンドライブの イオン捕獲技術には、 途方もない量の調整が 必要で、 艦船のエンジニアはその 自動化をようやく 習得しつつあるところだ。 この作業が終われば、 艦隊全体の速度がわずかに 上がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIonOptimization2_Dec</Label>
+    <String>ハイパーフィールド・ジェネレーターは、 もはやかつてのような 希少な装置ではない。 その製造において、 規模の経済による効率化が 見えはじめている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWarpFieldTheory_Dec</Label>
+    <String>研究者たちは、 ハイパードライブの空間を 曲げるフィールドを 「重ねる」ことができるようになり、 加速効果を増幅させた。 彼らはこの重ねた フィールドを 「ワープフィールド」と 呼び、 それを使ってはるかに 強力なエンジンを 作り出せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWarpFieldFocus2_Dec</Label>
+    <String>重ねたフィールドと 多重フィールド・ジェネレーターを使うようになった今では、 ごくわずかな効率の改善を 見つけるだけで、 大幅なコスト 削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperwarpWaves_Dec</Label>
+    <String>ハイパーワープ波は、 艦の前方の離れた位置に 連鎖する ワープフィールドを次々と 生み出し、 ワープドライブがすでに 圧縮された空間をさらに 効果的に 圧縮できるようにする。 これを実現するために 解決しなければならなかった複雑な数学上の問題の数々は省いているが、 研究者たちは、 さらに速いドライブの 開発に着手できると 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperwarpMastery1_Dec</Label>
+    <String>ドライブを建造する効率と 容易さにおいて、 我が文明に並ぶ文明は 銀河に一つもない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperwarpMastery2_Dec</Label>
+    <String>我々は ハイパーフィールド 技術をほぼ極め、 どれほど小さな エンジンからでも 可能な限りの速度を 引き出せるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanStellarFoldingTech_Dec</Label>
+    <String>恒星折り畳みは、 ハイパーフィールド技術の 究極の発展形であり、 恒星の直径に 迫るハイパーフィールドによって、 かつてない規模で空間を 曲げる。 我々の艦船はいまや 銀河最速であり、 おそらく銀河がこれまでに 見た中でも最速だろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravityFieldManipulation_Dec</Label>
+    <String>物理学者たちが 重力子をついに 発見するまでには、 何十年もの努力を要した。 それはずっと我々の 内側にあったのだ。 厳密に言えば、 ずっとあらゆるものの 内側にあった。 ともかく、 その力を制御したことで、 我々は 大規模な人工重力場を 生み出せるようになった。 これにより、 戦闘における艦船の 機動性と戦術の選択肢が 大きく広がるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperfieldDisruption_Dec</Label>
+    <String>近接して航行する複数の 艦船の ハイパーウェーブ・フィールドが互いに及ぼす干渉効果を分析し、 それを、 ますます遠くまで ハイパーフィールド効果を 生み出せる我々の能力と 組み合わせることで、 適切な装備を 持つ宇宙基地の 範囲内にいる敵艦の速度を 制限できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanStellarFieldProjection_Dec</Label>
+    <String>恒星フィールド投射装置を 適切に装備した艦船は、 性能の劣るドライブを 持つ艦船を実質的に 「牽引」できる。 同じ技術で、 宇宙基地の ハイパーフィールド 強化能力も 向上させられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarSurvey_Dec</Label>
+    <String>「跳ぶ前に見よ」は、 人生のあらゆる場面でも、 銀河の 文明づくりにおいても、 優れた助言だ。 我々はついに、 まさにそれを 実行するための道具を手に 入れた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEnergyFieldSensors_Dec</Label>
+    <String>我々は以前から、 あらゆる艦船が ハイパードライブの 制御のために 発するフィールドを 探知できた。 しかし空間折り畳みの 効果についての理解が 深まったことで、 それらの フィールドがこれまで 考えられていたよりはるかに遠くから探知できることが明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEnergyFieldFocus2_Dec</Label>
+    <String>センサーの 製造工程をさらに 洗練させたことで、 より安く効率的な センサーを 生産できるようになった。 会計担当者たちは 皆大喜びだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSensorMastery2_Dec</Label>
+    <String>最新世代の センサーシステムを入念に 分析したところ、 構成部品のいくつかは 厳密にはこの宇宙に 存在する必要がないことが 判明した。 その処理を別の次元に 移すことで、 こちらの宇宙で 運ばなければならない 質量を減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTargetingAssistTech_Dec</Label>
+    <String>戦闘における艦船の 活躍(とときどきの 不振)を研究した結果、 戦術照準 システムにいくつもの 改良を 加えることができた。 同時に、 敵のセンサーを 混乱させるシステムも 考案し、 戦術上の利点をさらに 高めた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTargetingSupport_Dec</Label>
+    <String>戦術センサーの改良を サポートモジュールに 応用した。 これにより、 1隻の艦船が艦隊全体に 同じセンサー精度と回避の 恩恵をもたらせるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoArcheology_Dec</Label>
+    <String>以前から我々は、 プリカーサーと呼ぶ、 はるか昔に死に絶えた 異星の種族(あるいは 複数の種族)の存在を 知っていた。 彼らの技術力は明らかに 我々をはるかに 超えており、 その遺物を遺物として 識別するだけでも、 調査システムと手法を 適応させるのにかなり 苦労した。 だがそれを成し遂げた今、 彼らの 秘密をいくつか 学べることを 期待している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPrecursorRelicFocus2_Dec</Label>
+    <String>大衆は プリカーサーという 考えそのものに 魅了されているようで、 我々が 見つけたわずかな遺物は、 社会に 驚くほど幅広い影響を 及ぼしている。 望むなら、 こうした文化的な恩恵を 活用し 始めることもできる。 プリカーサーのお土産。 風変わりなプリカーサーの 決め台詞。 そういったものだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPrecursorRelicFocus3_Dec</Label>
+    <String>手に入れたプリカーサーの 遺物のほとんどについて、 我々はまだ表面をなぞり 始めたばかりだ。 その大半は、 きれいな光の模様を 作り出すことしかできないように見える。 もっとも、 それには 巨大な 消費者市場があることが 分かったので......</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPrecursorEngineering_Dec</Label>
+    <String>我々は、 プリカーサーの技術の 一部を再現する試みを 始められる段階にまで 進歩した。 試みるだけでも極めて 高度な製造設備が 必要になるが、 他の研究計画にもたらす 恩恵は 計り知れないだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPrecursorUnderstanding_Dec</Label>
+    <String>新たなプリカーサーの 遺物は、 ほぼ即座に物理的宇宙への 理解に 組み込まれるようになり、 我々は自ら遺物を 作り出す一歩手前まで 来ている。 プリカーサーの技術を、 プリカーサー自身とほぼ 同じくらい完全に 理解しているのだ。 彼らは我々と 友達になってくれるだろうか?</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLifeSupport_Dec</Label>
+    <String>ほとんどの艦船の 航続距離を 制限している要因が 生命維持装置だというのは 意外に思えるが、 そういうものなのだ。 コロニー船未満の艦船では 今や、 エンジンの燃料を 切らさないことより、 乗員を 生かしておくことのほうが 大きな課題となっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLifeSupportOptimization2_Dec</Label>
+    <String>生命維持装置の 建造コストを 下げることは、 必要ではあるがあまり 宣伝したくない事柄の 一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSupportFieldFocus1_Dec</Label>
+    <String>クルーに 支給する栄養スラッジに 空気を含ませると、 胃の中でかなり多くの 体積を占め、 少ない食料で満腹感を 得られることが分かった。 それに伴って、 その、 ガスの問題もあるのだが、 対処するための 特殊フィルターを 開発中だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSupportFieldFocus3_Dec</Label>
+    <String>最新世代の 効率的な フィールドジェネレーターを使い、 クルーに ダイエットさせることで、 生命維持装置の 質量をさらに 減らすことができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPromethionSupportSystems_Dec</Label>
+    <String>プロメシオン維持 システムは、 サポートフィールド技術の 論理的な発展形だ。 生物に必要なものすべて ーー酸素、 水、 食料ーーが、 周囲を漂って機器に 付着するのではなく、 生物の体内に 直接送り込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLifeSupportMastery2_Dec</Label>
+    <String>埋め込み型の プロメシオン・フィールド 作動体を使って、 栄養スラッジを 自らクルーのもとへ 届かせる方法を 編み出した。 これで重い固定式の 作動体を 運ぶ必要がなくなった。 しかも、 埋め込み型の作動体は 排泄物と一緒に 出てくるので、 すぐに再利用できる!</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLosslessSupportSystems_Dec</Label>
+    <String>生命維持装置はほぼ 完璧になり、 資源をまったく 無駄にせず、 発生する廃棄物も 実質的にすべて リサイクルできるようになった。 おまけに、 極めて 個人的なフィールドに 包まれ、 貫かれる体験も、 クルーにとってはるかに 屈辱的ではなくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonics_Name</Label>
+    <String>重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonics_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonics_Dec</Label>
+    <String>我々の重力に 関する知識は、 この宇宙のどの 土着種族よりもはるかに 進んでいる。 これを艦船の建造に 応用し、 あらゆる種類の 部品をより多く 搭載できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization1_Name</Label>
+    <String>攻撃的重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization1_ShortDec</Label>
+    <String>兵器システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization1_Dec</Label>
+    <String>重力子技術に 特化することで、 兵器システムを大幅に 小型化し、 より多くの兵器を 搭載できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization2_Name</Label>
+    <String>防御的重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization2_ShortDec</Label>
+    <String>防御システムの質量を 減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization2_Dec</Label>
+    <String>重力子技術に 特化することで、 防御システムを大幅に 小型化できた。 これにより、 この宇宙の 土着種族からより確実に 身を守れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization3_Name</Label>
+    <String>システム重力子工学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization3_ShortDec</Label>
+    <String>ドライブ、 生命維持装置、 センサーの質量を減らす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization3_Dec</Label>
+    <String>重力子技術に 特化することで、 銀河の探検に必要な部品を 小型化できた。 新たな惑星を探す際、 土着種族に対して 大きな優位を得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicManipulating_Name</Label>
+    <String>重力子操作</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicManipulating_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicManipulating_Dec</Label>
+    <String>さらなる研究によって、 重力子工学の知識を 新たな段階へと押し 上げることができた。 艦船はあらゆる種類の 部品をさらに 多く搭載できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicMastery_Name</Label>
+    <String>重力子工学の極致</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicMastery_ShortDec</Label>
+    <String>艦船の船体容量を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicMastery_Dec</Label>
+    <String>我々は質量と重力を極め、 艦船はこの宇宙のどの 種族よりも多くの装備を 搭載できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalManufacturing_Dec</Label>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれ巨大な構造物の 建造も可能になる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出すこの 第一歩こそが、 常に最大の一歩なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalSpecialization1_Dec</Label>
+    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではないことが 分かった。 人々の大多数は、 軌道とは何かを 理解していないからだ。 訓練プログラムを 改善すれば、 軌道上工業の能力は劇的に 向上するはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalSpecialization3_Dec</Label>
+    <String>軌道面の変更は 高くつくので、 できれば避けたい。 必要なときに資材を 正しい軌道に届けることは 大きな課題であり、 我々はようやくそれに 取り組み始めたところだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanZeroGravityConstruction_Dec</Label>
+    <String>微小重力環境で構造物を 建造する初期の 試みのほとんどは、 地上の 技術をぎこちなく 応用したもので、 石を打ち合わせるのと 大差なかった。 今や我々には真の 無重力建造の手法を設計し 実践する専門知識があり、 まったく新しい規模の 艦船への扉が開かれた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanZeroGravityOptimization1_Dec</Label>
+    <String>射撃訓練用にいくつかの 船体を提供し、 そこに与えられた 構造的な損傷を 確認したことで、 各艦船を大幅に 頑丈にする構造補強の 方法が分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanZeroGravityOptimization2_Dec</Label>
+    <String>新たな 無重力建造計画によって、 非常に高い圧縮荷重にも 耐えられる中空の構造材を 作れるようになった。 これを最大限に活用し、 さまざまな補助システムを 空洞に通すことで、 任務に 不可欠な装備のための 空間を確保できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLargeScaleConstruction_Dec</Label>
+    <String>宇宙船の船体を 大きくするには、 単に物を増やすだけでは 済まない。 加速時に船体が 自重でつぶれないようにするだけでも深刻な課題だ。 座席の配置ももう一つの 重要な要素で、 加速時に クルーがつぶれないようにしなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalConstructionFocus1_Dec</Label>
+    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を作り込むことで、 非常に制御しやすい形で 変形するようになり、 回復力がかなり高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalConstructionFocus3_Dec</Label>
+    <String>最新世代の 自走式製造設備により、 労働者はかつてないほど 容易に船体内部を 移動できるようになり、 建造の困難さと経費が 減った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalConstructionFocus2_Dec</Label>
+    <String>船体がどんどん 大きくなるにつれ、 我々は先人たちが 持っていた詰め込みの 技術を 一部失い始めていた。 だが今では艦船の 規模のおかげで、 詰め込み方をほんの少し 改善するだけで、 他のあらゆるもののための 空間が大きく広がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMassiveScaleConstruction_Dec</Label>
+    <String>我々は、 この銀河でかつて見られた 中でも最大級の、 星々を覆い隠すほどの 艦船を建造している。 もちろん、 十分に 近づけばどんな艦船でも 星を覆い隠せる。 ただ、 この艦船の 場合はそれほど近づく 必要がないというだけだ。 近づきたいとも 思わないだろうが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHullMastery1_Dec</Label>
+    <String>林立の 分野における 進歩のおかげで、 艦船にかつてないほど 兵器を 林立させられるようになった。 兵器以外のものを 林立させることもできるだろう。 お好きなように。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHullRepairSystems_Dec</Label>
+    <String>艦船の強化に使うのと 同じフィールド技術を 使って、 艦船の部分的な修理も 行える。 戦闘で損傷した 構造材をまっすぐに直し、 補強するのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSelfHealingHulls_Name</Label>
+    <String>自己修復船体</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSelfHealingHulls_Dec</Label>
+    <String>小さな自己複製 ナノボットは、 あまり 詮索しなければほとんど 何でもこなせる。 艦船と宇宙基地に ナノボット修理 モジュールを搭載すれば、 戦闘中に損傷を 修理できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighCapacityCarriers_Dec</Label>
+    <String>よりコンパクトで 積み込みやすく設計された 最新世代の戦闘機と、 より効率的な修理・再装填 ・回収設備のおかげで、 空母の搭載能力を大幅に 高めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLogisticalOptimization1_Dec</Label>
+    <String>宇宙空間での資産の移動に 少し慣れ、 相対論的な航行が 時間管理や 運営にもたらす 問題のいくつかも 解決できたことで、 兵站の能力を 大きく 向上させることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLogisticalOptimization3_Dec</Label>
+    <String>造船所は、 ある意味では 我々がこれまでに 生み出した中で最も 複雑な建造物だ。 その管理と運営を少しでも 改善できれば、 大幅な 経費削減につながる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDeepSpaceLogistics_Dec</Label>
+    <String>無人の探査船であれ、 深宇宙の貯蔵庫であれ、 商船の ネットワークであれ、 拡大を続ける文明の中で 艦隊に十分な物資を 行き渡らせるのは、 途方もない難題だった。 しかも、 とても退屈な難題だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGalacticLogistics_Dec</Label>
+    <String>我々の大規模な兵站の 技量は、 銀河の羨望の的だ。 まあ、 銀河の中でも兵站に 興奮する一部の者たちの、 ということだが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarMining_Dec</Label>
+    <String>建造するための 資源がなければ、 艦船は持てない。 実のところ、 たいていの物について 同じことが言える。 要するに、 採掘技術の向上は我々の 文明のあらゆる面に 恩恵をもたらす。 少なくとも、 物を造る必要がある 面には。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEfficiencyMining_Dec</Label>
+    <String>採掘作業はさらに 改善され、 生み出せる資源の総量が 増えると同時に、 失う採掘者の 数もかつてないほど 減った。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResourceExtraction_Dec</Label>
+    <String>価値ある鉱物や資源は、 たいていの惑星の 地殻にきわめて低い濃度で 存在する。 それらの抽出は、 岩を砕いて中のお宝を 集めながら地下を 自律航行できる探査船が 開発されるまで、 現実的ではなかった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLosslessMining_Dec</Label>
+    <String>資源抽出探査船を ナノスケールまで 小型化したことで、 ほぼ完全に 損失のない資源抽出が 可能になった。 希少中の希少資源でさえ、 抽出の 対象にできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWarfareTech_Dec</Label>
+    <String>銀河で何に出くわすか、 誰に出くわすかについて、 楽観的ではいられない。 今後、 我々の艦船は 武装しなければならない。 まだ見ぬ敵から身を 守るためか、 あるいは我々自身から身を 守るためであっても。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWeaponsSystemsTech_Dec</Label>
+    <String>攻撃は最大の防御だ。 興味深いことに、 攻撃は最大の 攻撃でもある。 それを念頭に、 宇宙での防衛に非常に 適した兵器システムを 開発した。 そして、 先に述べたとおり、 攻撃にも。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeapons_Dec</Label>
+    <String>エネルギーであれ、 粒子であれ、 その両方であれ、 大量のそれを一点に向けて 一気に送り込むことには、 恐ろしいほどの破壊の 可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponOptimization1_Dec</Label>
+    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器のダメージの 潜在能力を 高めることができた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponOptimization3_Dec</Label>
+    <String>弾薬を 貯蔵する必要がないため、 ビーム兵器はもともと 質量の効率が良い。 そして研究所の面々の 努力によって、 さらに効率が良くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMatterDisruption_Dec</Label>
+    <String>研究者たちは、 強い核力を乱し、 原子核をつなぎとめている 結合を断ち切って、 物質をより小さな物質の 塊に変える平行粒子 ビームの兵器化に 成功した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEnergyFocus2_Dec</Label>
+    <String>長い間、 ビーム兵器の製造は 科学であると同時に 芸術でもあり、 高度な訓練を受けた 技術者が一つ一つの兵器を 磨き上げ、 調整する必要があった。 ビーム兵器の製造の 標準化に力を注いだ結果、 ついにその一部を 自動化できるようになり、 1基あたりの経費が 下がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEnergyFocus3_Dec</Label>
+    <String>ビーム兵器で最も 重い部分は、 昔から チャージコイルとそれに 伴う冷却装置だった。 だが最新世代の 超伝導体によって、 それらをかつてないほど 小型でコンパクトに 造れるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPlasmaProjection_Dec</Label>
+    <String>封じ込め技術の ブレイクスルーのおかげで、 平行プラズマ封じ込め フィールドを驚くほどの 遠距離に 発生させられるようになった。 つまり、 あまり好きではない相手に 向けて、 膨大な量のプラズマを 相対論的な速度で 送り込めるということだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponMastery1_Dec</Label>
+    <String>プラズマ封じ込め フィールドを 作る補給網には 解決すべき 問題がいくつかあったが、 それを解決した今、 はるかに少ない資源で ビーム兵器を 造れるようになるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponMastery2_Dec</Label>
+    <String>ビーム兵器の性能を、 物理法則が許す限界まで 引き上げられるようになった。 質量あたりの出力をこれ 以上求めるなら、 別の宇宙に 移るしかないかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDoomRayTech_Dec</Label>
+    <String>フェイザー粒子放射器を 応用したことで、 誘発される物質崩壊反応が 大幅に強化され、 最も高密度の 装甲にさえ効果を 発揮するようになった。 また、 この反応が宇宙全体を 飲み込むことはないと 科学者たちはほぼ 確信しているので、 遠慮なく好きなように 配備を続けてほしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponAugmentation_Dec</Label>
+    <String>ビーム兵器は、 発射前にさまざまな システムでエネルギーを 蓄積している。 これらの蓄電システムの 容量は 外部フィールドによって 増強でき、 経費はかかるものの、 ビームの出力を 高められることが 分かった。 最も興味深いのは、 こうしたフィールドが 理論上は遠距離まで 投射でき、 艦隊全体のビーム出力を 高められる 可能性があることだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEnergyTransfer_Dec</Label>
+    <String>ビーム兵器が シールドシステムや船体と 亜原子レベルでどう 相互作用するかを 詳しく研究した結果、 敵のシールドの効果を 弱めたり、 自艦への敵のビーム攻撃を 吸収したりできる システムを開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEnergyMagnification_Dec</Label>
+    <String>ビーム増強フィールドの 効果への理解が 深まったことで、 さらに大きなビーム出力が 可能になった。 ビーム兵器からまたあの 妙なにおいがするが、 文句を 言うクルーはあまりいない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWarheadFocus2_Dec</Label>
+    <String>ミサイルの製造で最も 扱いに注意を 要する部分は、 言うまでもなく 弾頭だった。 だが最新世代の 超安定爆薬によって、 製造の経費と作業中の 事故の両方が大幅に 減るはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPhotonicWarheads_Dec</Label>
+    <String>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外面で 消費されてしまうことだ。 着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく 貫通できるようになり、 弾頭の破壊の潜在能力が 大幅に高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPayloadMastery2_Dec</Label>
+    <String>弾頭の爆発時に、 さまざまな船体や シールドシステムとの間で 起こる亜原子レベルの 相互作用をモデル化した 結果、 より軽く、 より効率的な弾頭を 造れる可能性が 見えてきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanNightmareTorpedoTech_Dec</Label>
+    <String>ナイトメア魚雷には、 着弾の瞬間まで ポケット宇宙に 閉じ込められた 微小な特異点が 入っている。 それが解き放たれると、 我々が ナイトメア魚雷なるものを 撃ち込む場所のそばに、 愚かにも 居合わせたあらゆるものに 恐ろしい損害を与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMissileAugmentation_Dec</Label>
+    <String>兵器研究者たちは、 艦船や宇宙基地に 搭載するさまざまな センサーシステムを 考案した。 これによりミサイルの 追尾性能が向上し、 最終的に射程も伸びる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIntelligentWarheads_Dec</Label>
+    <String>クラスター弾頭は、 敵のポイントディフェンスを飽和させて無力化できる。 さらに艦隊単位の 誘導システムと、 最新世代の 情報共有型「パイロット」ミサイルを組み合わせれば、 誘導の効率がさらに 上がり、 射程も伸びるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticOptimization2_Dec</Label>
+    <String>電磁コイルをこれほど 大量に造る必要に 迫られたことは、 かつてなかった。 キネティック兵器の 黎明期は補給網の問題に 悩まされた。 だが、 ようやく供給が需要に 追いつき、 関連するすべての キネティック兵器計画で 経費の削減が見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticOptimization3_Dec</Label>
+    <String>電磁コイルの 巻き方をいくつか 試したところ、 利用できる微妙な 相乗効果がいくつも 見つかった。 これにより、 より密で コンパクトなコイルが 造れるようになり、 最終的に兵器の質量が 下がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPulseCannonTech_Dec</Label>
+    <String>粒子の密な集団を高速で 放出する研究から、 実弾式のマスドライバーが 抱える実用上の制約の 一部を回避する兵器が 生まれた。 パルスキャノンと 呼ばれるこの兵器は、 従来のキネティック兵器と 似た戦術的特性を持つ。 ただ、 はるかに強力なのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticAccelerationFocus1_Dec</Label>
+    <String>最新世代の 超伝導体によって、 兵器システムへの エネルギー供給がはるかに 速くなった。 代わりに弾体は 小さくなるが、 より高速で 撃ち出されるため破壊力は 同程度で、 有効射程ははるかに 長くなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticAccelerationFocus2_Dec</Label>
+    <String>最新世代の 超伝導電磁コイルは冷却の 要件も緩く、 扱いがずっと 壊れにくくなった。 生産中に壊す数が 減るため、 大幅な経費削減が 見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticAccelerationFocus3_Dec</Label>
+    <String>新しい超低抵抗の 電磁石は、 重量あたりの 推力がはるかに大きく、 加速器の質量を減らせる。 だから、 どこに詰め込むにしても、 遠慮なくたくさん詰め 込んでほしい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonThrower_Dec</Label>
+    <String>重力子のパルスを合成して 敵に向けて 撃ち出すことで、 命中した艦船の システム周辺の 局所的な重力に 大きな変動を 引き起こせる。 これは 途方もない 損害をもたらし、 近くにいる 者はおそらくひどいめまいを覚えるだろう。 死ぬ前に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticMastery1_Dec</Label>
+    <String>「我々は キネティック兵器をより 速く造る」というのは、 おそらく史上最もまぬけな スローガンだが、 工場の労働者たちはとても 誇りに 思っているようなので、 誰もそれを 言い出せなかった。 それに公平に言えば、 今では 本当にかなり速く 造れるようになっている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticMastery2_Dec</Label>
+    <String>科学者たちは キネティック兵器をほぼ 極めており、 この分野の限界に 迫りつつある。 これにより、 キネティック兵器は 理論上可能な限り質量の 効率が良くなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanQuantumDrivers_Dec</Label>
+    <String>量子ドライバーは、 小さな量子場を封じた 砲弾を撃ち出す。 着弾すると、 隣接する次元から膨大な 質量を引き込む。 どの次元からかは 分からないので、 向こうがその質量を 必要としていなかったことを願うしかない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSingularityDrivers_Dec</Label>
+    <String>キネティック兵器技術の 頂点。 着弾の直後に実体化して 崩壊する、 マイクロシンギュラリティを撃ち出す。 よけられない者にとっては 凶報、 いや最悪の知らせだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeapons_Name</Label>
+    <String>次元兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeapons_ShortDec</Label>
+    <String>すべての種類の兵器の 攻撃力を増やす。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeapons_Dec</Label>
+    <String>異次元の源から力を 引き出すことで、 兵器をこの宇宙の法則の 限界を 超えるものにできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus1_Name</Label>
+    <String>ビーム・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus1_ShortDec</Label>
+    <String>ビーム兵器の命中率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus1_Dec</Label>
+    <String>次元シフトにより、 ビーム兵器がわずかに 未来を狙えるようになり、 命中率が大幅に上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus2_Name</Label>
+    <String>ミサイル・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus2_ShortDec</Label>
+    <String>ミサイル兵器の命中率を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus2_Dec</Label>
+    <String>次元シフトにより、 ミサイル兵器がわずかに 未来を狙えるようになり、 命中率が大幅に上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus3_Name</Label>
+    <String>キネティック・シフト</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus3_ShortDec</Label>
+    <String>キネティック兵器の 命中率を上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus3_Dec</Label>
+    <String>次元シフトにより、 キネティック 兵器がわずかに未来を 狙えるようになり、 命中率が大幅に上がる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMilitarizationTech_Dec</Label>
+    <String>我々はすでに軌道上と 地上にかなりの数の 構造物を持っている。 そのすべてを、 わずかな追加投資と 新しい制服で 軍事化できるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPlanetaryInvasion_Dec</Label>
+    <String>惑星に降下し、 力ずくで奪い取るのに 必要な装備と戦術を 開発した。 いまや異星の侵略者は 我々のほうだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInvasionOptimization1_Dec</Label>
+    <String>質量の性質のおかげで、 何かを鎮圧するもっとも 簡単な方法は、 その上に何かを 落とすことだと判明した。 うまくやるには少し 練習がいるが、 その練習もまた楽しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInvasionOptimization2_Dec</Label>
+    <String>情報戦には本能に 訴える魅力が欠けている。 だがEMPと標的を絞った ハッキング攻撃を使えば、 敵の連携能力を麻痺させ、 防衛の効果を劇的に 下げられる。 それでも 戦い続けたいというなら、 そこからは本能に 訴える戦いになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInvasionOptimization3_Dec</Label>
+    <String>正直になろう。 いまや異星の侵略者が 我々なのだとしたら、 手加減する理由はない。 確かに、 自らの行動の結果は 背負っていかねばならない。 だが少なくとも、 生き残るのは我々だ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitationalFocus2_Dec</Label>
+    <String>惑星全体で突如として 大規模な火山活動を 引き起こすのは、 かなり極端な手段だ。 とはいえ、 防衛側は確実に 鎮圧できる。 ついでに溶かしてしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazing_Name</Label>
+    <String>次元位相変換</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazing_ShortDec</Label>
+    <String>敵の照準システムを 妨害する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazing_Dec</Label>
+    <String>次元の位相を操ることで、 全艦船を狙われにくくし、 防衛システムを 強化できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus1_Name</Label>
+    <String>シールド位相変換</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus1_ShortDec</Label>
+    <String>艦船のシールド強度を 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus1_Dec</Label>
+    <String>次元の位相を シールドシステムに 応用する方法を見つけた。 これで、 この宇宙のビーム兵器への 耐性が高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus2_Name</Label>
+    <String>位相ポイントディフェンス</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus2_ShortDec</Label>
+    <String>艦船の ポイントディフェンスを 上げる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus2_Dec</Label>
+    <String>次元の位相を ポイントディフェンス・システムに応用する方法を見つけた。 これで、 この宇宙の ミサイル兵器への耐性が 大幅に高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus3_Name</Label>
+    <String>位相装甲</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus3_ShortDec</Label>
+    <String>艦船の装甲を強化する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus3_Dec</Label>
+    <String>次元の位相を装甲に 応用する方法を見つけた。 これで、 この宇宙の キネティック兵器への 耐性が高まる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDefenseSystemTech_Dec</Label>
+    <String>海軍の士官は 柔らかいことで知られ、 真空中で活動する艦船の 中で守るのは何かと 難しい。 だが、 やるしかない。 さもないと、 柔らかい士官たちが艦船に 乗らなくなってしまう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDefensiveSpecialization1_Dec</Label>
+    <String>飛んでくる 砲火をそらしたり 拡散させたりするのは、 本当に、 本当に難しく、 まだ十分な理解にはほど 遠い。 最新の研究で 達成できたのは、 既存のシステムの建造費を 少し安くすることだけだった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDefensiveSpecialization2_Dec</Label>
+    <String>ポイントディフェンスに 艦船のまわりの 空間へもっと 大量のがらくたを 撃ち出させるのは、 複雑な問題に 対する単純な解決策だ。 とはいえ、 意外なほど効果がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanShieldOptimization1_Dec</Label>
+    <String>シールドシステムの 改善について 現場から寄せられた提案の 中で、 一番多かったのは「もっと 大きくしてくれ」だった。 だから、 そうした。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBarrierFieldGeneration_Dec</Label>
+    <String>最新世代のシールド技術、 いわゆる バリアフィールドは、 従来の システムをさまざまな点で 改善している。 受けたエネルギーの一部を 吸収できるようになったことで、 システムの エネルギー効率が劇的に 高まり、 最終的にははるかに 強力なシールドを 実現できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBarrierSystemFocus2_Dec</Label>
+    <String>最初の 試作品をいくつか送り 出した後、 バリアフィールド・システムの製造で規模の経済が得られるようになり、 シールド部品のコストが 下がった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBarrierSystemFocus3_Dec</Label>
+    <String>最新世代の超伝導体は 冷却の要件が少ないため、 最近シールドジェネレーターの重量を大幅に削れた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanShieldMastery1_Dec</Label>
+    <String>安いシールドが性能の 低いシールドを 意味したことは 一度もない。 兵士たちがようやくそれを 理解するまでに、 ほんの 数十年しかかからなかった。 それは何よりだ。 いまやシールドは 驚くほど安いのだから。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanShieldMastery2_Dec</Label>
+    <String>エンジニアたちによると、 シールドの エネルギー放射器をこれ 以上高密度にするのは 不可能だという。 彼らはこの 手のことをよく言っては 後で撤回するが、 今回はかなり 確信があるようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanShieldSupportSystems_Dec</Label>
+    <String>シールドジェネレーターの 集束能力の進歩により、 離れた場所にシールドを 生成・ 強化できるようになった。 艦隊の運用において、 戦術・戦略の両面で 大きな選択肢が 得られるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenses_Dec</Label>
+    <String>コンピューター制御の 小型レールガンを並べ、 飛来するミサイルを 追尾・破壊する ポイントディフェンス・システムは、 ミサイル攻撃から艦船と 宇宙基地を 守ることにかけては 比類がない。 ただし、 他の種類の兵器に 対する防御にはあまり 役立たない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseOptimization1_Dec</Label>
+    <String>さまざまなミサイルの 性能限界を慎重に分析した 結果、 ポイントディフェンス・システムの射撃パターンを調整した。 これで効果が 高まるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseOptimization2_Dec</Label>
+    <String>ポイントディフェンス・システムが使うセンサーと追尾装置は、 かなり特殊な機器で、 当初は希少で高価だった。 ポイントディフェンスの 建造に大きな労力を 注いだいま、 それらのシステムの価格が 下がり始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseOptimization3_Dec</Label>
+    <String>ポイントディフェンスが 撃ち出す弾は 大きくなくてよいが、 レールガンを 小さくするのに 限界があったため、 制約を受けていた。 よりコンパクトな レールガンを 造れるようになったいま、 全ポイントディフェンス・システムで大幅な軽量化が見込める。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCounterMeasures_Dec</Label>
+    <String>飛来するミサイル攻撃を 妨害・攪乱する 電子対抗手段を 配備したことで、 艦船と宇宙基地の生存性が 大きく高まった。 少なくとも、 ミサイルに対しては。 レーザーを攪乱するのは 難しい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCounterMeasureFocus1_Dec</Label>
+    <String>ミサイルの設計者と ECMの設計者の間では、 世代ごとに 抜きつ抜かれつの勝負が 常に繰り広げられている。 だが今回は、 最新のアルゴリズムで 悪党どもより 一歩先んじたと 考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCounterMeasureFocus2_Dec</Label>
+    <String>初期のECMスイートは 細かなカスタマイズが 可能で、 性能を出すには手作業の 調整が大量に必要だった。 何がうまくいくかが 分かったいま、 製造と取り付けの工程の 大部分を自動化できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDroneSentrySystems_Dec</Label>
+    <String>艦船から離れた軌道を 回るドローンの プラットフォームに ポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層が 一つ加わる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDroneSystemMastery1_Dec</Label>
+    <String>公平を期すために言えば、 戦闘中に ドローンシステム同士が 実際に撃ち合ったことは 数回しかない。 だがそれをもう少し 減らせば、 ポイントディフェンスの 費用対効果を少し 高められるはずだ。 面白みは減るが。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArreonMissileDefenseTech_Dec</Label>
+    <String>ポイントディフェンス 技術の究極形。 レールガン、 ECM、 スマートチャフを備えた 最新世代の マイクロドローンにより、 艦船のまわりの空間を、 敵のミサイルがまず 生き残れないほど濃密な 破片の雲で満たせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseAugmentation_Dec</Label>
+    <String>広域ミサイル・ディスラプターは既存の対抗手段の効果を高め、 艦隊全体に、 ぜひとも必要だった ミサイル防御の層を 一つ加える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseManipulation_Dec</Label>
+    <String>ポイントディフェンス 技術を極めたことで、 艦隊全体を 守るドローンシステムが 開発された。 さらに、 艦隊に ポイントディフェンス・ディスラプターを装備できるようになった。 いわば対抗手段への 対抗手段で、 我々自身のミサイル攻撃の 効果を 大きく高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorSystems_Dec</Label>
+    <String>超高密度の素材の 大きな塊は、 洗練されてはいないが、 現代の宇宙兵器から身を 守る有効な手段であり 続けている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorOptimization3_Dec</Label>
+    <String>その性質上、 装甲はどうしても 質量のかさむ 防御手段となる。 とはいえ、 装甲板の精度や合わせを 改善するためにできることはいくつかあり、 それで重量を少し 削れるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDurantiumCompositeTech_Dec</Label>
+    <String>実験の結果、 特定の素材を特定の配列で 積み重ねると、 圧縮力を受けたときに 隣接する層の強度を 相乗的に高め、 ダメージの吸収能力を 大幅に増幅することが 分かった。 この新しい複合材を デュランティウムと呼ぶ。 艦船の生存性を飛躍的に 高めるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorFocus1_Dec</Label>
+    <String>戦闘で損傷した艦船を 詳しく調べたところ、 装甲システムにこれまで 知られていなかった弱点が 見つかった。 要するに、 一部の 艦船がなぜ真っ二つに 割れていたのかが 分かったのだ。 ただちに手を打つ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorFocus2_Dec</Label>
+    <String>兵士たちに聞かれたら、 装甲が 安物になったわけではないと答えること。 より効率的な製造方法を 見つけたのだと。 だがまあ、 確かにかなり安い。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorFocus3_Dec</Label>
+    <String>デュランティウム複合材の 配列をいくつか 試したところ、 特定の層ではやや密度の 低い素材を使っても、 装甲の効果に 影響がないことが 分かった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKanviumLaminateTech_Dec</Label>
+    <String>カンヴィウム装甲 システムは新型の 積層構造を用いており、 被弾すると周囲の素材が 部分的に流動化し、 変形することで エネルギーを吸収する。 しかもこの変形は元に 戻る。 衝撃ははるかに広い範囲に 分散されるため、 装甲の効果が高まる。 被弾後、 装甲は流れるように元の 形に戻り、 繰り返し被弾した際の 危険を最小限に抑える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorMastery1_Dec</Label>
+    <String>現代の装甲システムでは、 艦船の形が装甲の設計を 決めるのと同じくらい、 装甲の設計が艦船の形を 決める。 艦船に適切な装甲を 施すのは、 装甲技師と 艦船デザイナーとの 複雑な駆け引きだ。 それは本質的に 芸術であり、 我々はその芸術を 極めたのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorMastery2_Dec</Label>
+    <String>我々は数えきれない世代の 装甲を作っては粉砕し、 射撃訓練で 試験場をいくつもまるごと 使い潰してきた。 重量あたりで見れば、 我々の装甲システムは今や 考えうる限り最高の効率に 達している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorEnhancement_Dec</Label>
+    <String>離れた場所から硬化効果を 生み出すのに 使うフィールドには27の 異なる「極」があり、 それを繰り返し 循環させることで、 対象の素材内の硬化効果の 配列を変化させ、 はるかに 強く回復力のある素材を 生み出す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanIntegrityFieldProjection_Dec</Label>
+    <String>最新世代の 装甲フィールドは、 離れた場所から硬化効果を 生み出すだけでなく、 素材の流動化と形状回復の 効果も 引き起こせるようになった。 この新しい インテグリティ・フィールドは、 最も強力な攻撃を 除くあらゆる攻撃に 対して、 艦隊の全艦船を 無敵にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCommunicationsTech_Name</Label>
+    <String>関係</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCommunicationsTech_Dec</Label>
+    <String>この銀河にいるのが 我々だけではないという 証拠を、 我々はすでに 垣間見ている。 これは我々にとって 途方もない危険であると 同時に、 好機でもあるかもしれない。 だが、 もう一度強調しておこう。 危険でもあるのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDiplomaticSpecialization1_Dec</Label>
+    <String>異星の文化と接する機会が 増えたことで、 彼らとの 交渉においてさまざまな 話術や外交手法を模擬的に 試せるようになり、 我々に対する彼らの態度を 改善する方法がいくつも 見つかった。 要するに、 ロールプレイを重ねて 口がうまくなったわけだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDiplomaticSpecialization2_Dec</Label>
+    <String>我々の文化には、 外交官には 伝えられないことを 伝える力がある。 ほかの文明が我々の文化に 触れやすくすれば、 交渉の席に 着く前から人々の 心をつかむことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarGovernance_Dec</Label>
+    <String>遠く離れた前哨基地まで 何週間もかかる文明を 統治するのは、 我々にとって 新しい課題ではない。 数百年前に自らの惑星を 探検した経験と 重なるからだ。 だが、 どこかの港に宇宙の紅茶を 投げ捨てられる前に、 この分野の 勘をかなり急いで 取り戻さねばならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalSpecialization1_Dec</Label>
+    <String>連邦主義の組織形態は、 比較的弱い中央政府を 持ち、 権力と責任の 多くをより下位の地方の 行政組織に委ねる。 この地方による規制への 傾倒は、 経済発展を促すようだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalSpecialization2_Dec</Label>
+    <String>ポピュリズムの 政府形態は、 最も効果的な政策を 犠牲にしてでも、 人々を満足させることを 目的としている。 他者を 喜ばせることへのこの 飽くなき関心の 副産物として、 ポピュリズムの 政府はしばしば外交に 非常に長けている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalSpecialization3_Dec</Label>
+    <String>普遍主義の政府は、 あらゆる 人にとってあらゆる 存在であろうとする。 銀河にまたがる文明では、 それはおびただしい数の 人々であり、 しかも誰一人として 何事にも意見が 一致しない。 それでも、 このような均衡の取れた 手法なら、 少なくとも政府に 弱点がなくなる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGalacticGovernance_Dec</Label>
+    <String>社会のさまざまな集団に 限定的な自治権を与え、 最も重要な機能は 中央政府に 残しておくことで、 市民の満足度が高まり、 陳腐な政治スローガンも 増えると見込まれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalFocus2_Dec</Label>
+    <String>重商主義者は、 慎重な交渉、 苦労して得た情報、 あるいは露骨に 不公正な関税によって、 貿易を通じて文明の繁栄を 確かなものにしようとする。 また、 彼らのトレーダーはほかの 文明と接する機会が 多いため、 諜報活動でも独自の優位に 立てる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalFocus3_Dec</Label>
+    <String>技術主義者は、 歴史を通じて二つの文明が 出会うたびに、 技術的に 劣る側がひどい目に 遭ってきたことを 理解している。 すべての努力と資源を 研究&amp;開発に 注ぎ込むことで、 技術主義者は自分たちが 決して劣った 側にならないことを 願っている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarDemocracyTech_Dec</Label>
+    <String>人々が自ら支配者を 選べる、 少なくとも選んでいると 思える仕組みは、 政治理論における最大の 功績の一つだ。 これを 銀河にまたがる文明に 適用するにはいくつもの 課題があったーー今や 選挙遊説の 旅はかなり長いーーが、 市民の満足度と市場の 安定性が高まることを 考えれば、 その価値は 十分にあるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalMastery1_Dec</Label>
+    <String>ほかのすべての文明を 劣ったものと 見なしているにせよ、 単に恐れているにせよ、 主戦派はそれに 対処するためなら 文明全体を戦時体制に 置くこともいとわない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalMastery2_Dec</Label>
+    <String>平和主義の政府は、 攻撃や軍事化の言葉を 捨て、 文化と社会福祉の 振興にすべての力を注ぐ。 そのため銀河の共同体で 好感を持たれ、 その言葉は遠くまで届く。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDiplomacyTech_Dec</Label>
+    <String>隣人との 同盟がもたらしうる利益の 可能性は、 常に考慮すべきものだ。 たとえ同盟に 至らなくとも、 話し合いにかかる コストは、 戦争にかかる コストのほんの 一部にすぎない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarAlliances_Dec</Label>
+    <String>友好的な種族を 正式な同盟相手にする 過程は、 きわめて繊細なものだ。 交渉がうまくいく道はただ 一つしかなく、 失敗する道は 千通りもある。 異星人との握手の 作法だけでも危険に 満ちている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAllianceFocus1_Dec</Label>
+    <String>友好国と正式な軍事同盟を 結べば、 我々の文明は 敵にとってはるかに 脅威となる。 その代償として、 自ら望んだわけでもない 戦争に巻き込まれる危険を 負うことになる。 友人を持つのは 安上がりだが、 同盟相手は実に 高くつくこともある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAllianceFocus2_Dec</Label>
+    <String>正式な技術同盟を結べば、 同盟相手との研究情報の 共有プログラムが劇的に 拡大する。 我々が共有するのは 貴重な情報なので、 このような協定を 結ぶ前に、 相手の友好が 確かなものであることを 確かめなければならない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAllianceFocus3_Dec</Label>
+    <String>正式な文化同盟を結べば、 隣人との間で境界を越えた 人と思想の行き来を 妨げる壁が、 ほぼすべて取り払われる。 両者の距離が 縮まるだけでなく、 隣人の 内政により大きな影響力を 持つことも期待できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanMajestyTech_Dec</Label>
+    <String>銀河は我々の 言葉にただ耳を 傾けるだけではない。 それを信じたいと 願っているのだ。 我々の評判はあまりにも 輝かしく、 外交官のささいな 仕草一つで、 いくつもの惑星の運命が 左右されるほどだ。 ペンは剣に 勝っただけではない。 剣に屈辱を 味わわせたのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUnitedPlanetsLobbyist_Dec</Label>
+    <String>銀河内の外交に足を 踏み入れたばかりの者は、 惑星連合のような組織の 表向きの顔の裏で、 驚くほど露骨な裏取引が 行われていることに衝撃を 受ける。 だが、 物事とはそうやって 作られるものであり、 我々が敵よりもそれに 長けていれば有利になる。 そして同盟相手よりもだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUnitedPlanetsClout_Dec</Label>
+    <String>同盟相手たちは、 とうに我々との友好の 利点を確信している。 そして今、 我々の知恵と指導力の 利点にも気づいた。 我々は今や惑星連合で 以前よりはるかに 大きな発言力を 持っており、 それは当然のことだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoAnthropology_Name</Label>
+    <String>異星人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoAnthropology_ShortDec</Label>
+    <String>異星人類学センターを [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoAnthropology_Dec</Label>
+    <String>この宇宙の先住民を 研究することで、 彼らとよりうまく 交流できるようになる。 また、 物事の正しいやり方、 つまり我々のやり方を 彼らに 教えることもできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization1_Name</Label>
+    <String>適応人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization1_ShortDec</Label>
+    <String>他の種族との関係を 改善する。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization1_Dec</Label>
+    <String>この宇宙の土着のやり方に 適応することで、 ほかの 種族とよりうまく 交流でき、 不幸な誤解を避けられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization2_Name</Label>
+    <String>教育人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization2_ShortDec</Label>
+    <String>影響力を 広める助けになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization2_Dec</Label>
+    <String>この宇宙の先住民を 教育することで、 我々の 影響力をより広められる。 そうすれば、 争いを 起こすことなく 拡大できる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization3_Name</Label>
+    <String>経済人類学</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization3_ShortDec</Label>
+    <String>経済の構築を助ける。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization3_Dec</Label>
+    <String>この宇宙の先住民を 研究すれば、 彼らが最も重んじるものを 見つけ出し、 その欲求につけ 込むことができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalInfluence_Dec</Label>
+    <String>我々の民と隣人の 心をつかめば、 この文明の 運営のほぼあらゆる面が 楽になる。 新型の マスドライバーのような 本能に訴える魅力には 欠けるが、 長い目で見ればはるかに 効果的かもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalOptimization2_Dec</Label>
+    <String>我々の文化大使を 務める芸術家や夢想家は、 もともとお金について 考えるのが得意ではない。 だが、 何人かを会計士と 一緒にしばらく部屋に 閉じ込めたところ、 物事をより効率的に 進める方法をいくつも 見つけ出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalOptimization3_Dec</Label>
+    <String>芸術活動に必要な施設は 維持に費用がかかり、 しかも芸術家や監督の 多くは実に 金のかかる 趣味をしている。 素材や小道具、 それにオチの使い回しを 奨励すれば、 これらの事業の 運営にかかる継続的な コストを下げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalOutreach_Dec</Label>
+    <String>我々の文化的な功績を 市民や隣人に広めることに 重点を置いた施設を 建設すれば、 この宙域での 影響力がさらに 高まるだろう。 少なくとも、 芸術界からの受賞は 増えるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalFocus1_Dec</Label>
+    <String>我々の文化作品を、 科学者や 研究者がより好意的に 描かれるように 作り変えれば、 文明内の大規模な研究者の 共同体の中に、 好意的な観客を 見いだせるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalFocus2_Dec</Label>
+    <String>リーダーに強く焦点を 当てる文化は、 リーダーがうまくやっているときには結構なものだ。 だが、 リーダーがうまくやっていないときには、 痛烈な風刺と 容赦のない 物まねであふれかえるので、 その点は 気をつけたほうがいい。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalFocus3_Dec</Label>
+    <String>民が金を持っているなら、 それを 恥じさせるのはやめよう。 見せびらかしの消費と富を 称える文化を奨励すれば、 豊かな暮らしを送る人々の 間で大きな影響力を 得られる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalOutreach_Name</Label>
+    <String>ユニバーサル・アウトリーチ</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalOutreach_ShortDec</Label>
+    <String>ユニバーサル・アウトリーチ[BR]センターを建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanUniversalOutreach_Dec</Label>
+    <String>我々はこの宇宙のあり方を 熟知した。 [BR]今こそ、 その知識を活用して 原住民たちと [BR]より良く交流し、 銀河における我々の [BR]影響力を更に 広げることができるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanFutureStudies_Name</Label>
+    <String>未来の研究</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanFutureStudies_ShortDec</Label>
+    <String>未来研究センターを [BR]建設できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanFutureStudies_Dec</Label>
+    <String>未来について我々が 知っていることを [BR]研究し、 この次元の運命に影響を 与える。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanStellarEmigration_Dec</Label>
+    <String>我々の文明は、 より充実した知的生活を 望むすべての者にとっての 安息の地として、 銀河中に知られている。 移住の手続きを 簡単にすれば、 影響力をさらに 広げられる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalAssimilation_Dec</Label>
+    <String>我々はとうの昔に、 他の文化の 価値ある考えをすべて 自らの文化に取り込んだ。 今や、 他の文化は物事を 濁らせる以外に何の役にも 立たないと断言できる。 新たにやってきた者、 さらには通りすがりの 者からも、 すばやく文化的な 装飾をはぎ取って 同化させれば、 我々の文化の浸透と 受容をいっそう 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalDomination_Dec</Label>
+    <String>銀河に我々以外の 文化など存在しない。 違うと言う者は異端者だ。 あるいはもっと 悪いことに、 愚か者だ。 正気の者は皆、 我々の著名人と思想家の 前にひれ伏す。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCulturalAffinity_Dec</Label>
+    <String>ほかの宇宙も、 我々の英知と文化の光を 浴びる 恩恵にあずかるべきだ。 実際、 彼らがまだそれを 目にしていないのは 少々腹立たしい。 我々の思想家たちは、 次の世界、 さらにその先へと光を 当てる計画の準備を 始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCommerceSpecialization1_Dec</Label>
+    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 促進できる。 たとえば、 事業と投資を 優遇する税制は、 最終的により豊かな 経済につながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanXenoEconomics_Dec</Label>
+    <String>新たに入手可能になった 商品が最近爆発的に増え、 さらに買い手と売り手の 距離が 途方もなく 離れているため、 経済学のさまざまな理論を 書き直さねばならなくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEconomicFocus1_Dec</Label>
+    <String>対外貿易を 優先する経済は、 より広い銀河社会の市場を 利用するのに、 あるいは単に、 より広い 銀河社会そのものを 利用するのに適している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEconomicFocus3_Dec</Label>
+    <String>異文明の観光客が我々を 訪れる際に 直面しうる障害を 減らせば、 より多くの観光客がここへ 来て、 より多くのお金をここに 落としていくよう促せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGalacticTrade_Dec</Label>
+    <String>固定の貿易ハブを設け、 その周りに育つ市場を 後押しすれば、 莫大な利益を上げられる。 銀河社会全体の財産が、 我々の手を通って 流れるのだ。 ほんの 少しだけべとつく我々の 手を。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGalacticFacilitation_Dec</Label>
+    <String>交易港を通過する物資の 量は驚異的で、 物資の流れを円滑に、 そして安全に 管理するために、 新しい機器や 組織的手法をいくつも 開発する必要があった。 巨大な貨物が 港湾労働者をぺしゃんこにする事故があまりにも多く、 手順を見直さざるを 得なかったのだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTradeMasters_Dec</Label>
+    <String>我々の文明は財産と交易の 代名詞であり、 知的な存在なら誰もが、 我々の市場こそが物を 売買する最良の、 いや実のところ唯一の 場所だと知っている。 そしてもちろん、 そうした独占の所有者には 一定の利点が生じる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInterstellarTourism_Dec</Label>
+    <String>娯楽で自らの市民を 楽しませ、 気を紛らわせるだけでなく、 銀河の 隣人たちから友好的な 訪問者を 呼び込み 始めることもできる。 これは関係の改善に 役立ち、 少なくとも追加の 収入をもたらしてくれる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPopulationDiversion_Dec</Label>
+    <String>もっと娯楽を! もっと大きな娯楽を! 我々の民は 根本的にひどく単純で、 ある意味では嘆かわしい。 もっとも、 そのおかげで 扱いやすくはあるのだが。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+  <StringTable>
+    <Label>ThalanHiveSpecialization_Name</Label>
+    <String>ハイブ専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHiveSpecialization_Dec</Label>
+    <String>ハイヴがさまざまな方向に 特化し、 成長してこの宇宙に 適応できるようになる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanResearchOptimization_Dec</Label>
+    <String>研究者は物を発明するのは 得意だが、 発明を仕事として 進めるのは 驚くほど下手だ。 非効率なやり方がいくつも 定着しており、 それらを 合理化できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTechnologicalFocus_Dec</Label>
+    <String>これらの新しい分野の 研究に必要な研究設備は、 とてつもなく高価で 難解だ。 最大の進歩を遂げるには、 研究活動を 特化させる必要がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAgriculturalMastery_Dec</Label>
+    <String>我々の農場は 今やほぼ無限の 恵みをもたらし、 きつい仕事の多くは 食料自身がこなしている。 とはいえ、 植物や動物が 自ら収穫される様子を 初めて目にすると少々気が 滅入り、 学校の社会見学は 難しくなった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHyperwarpMastery_Dec</Label>
+    <String>我々の艦船は銀河の羨望の 的であり、 エンジニアたちは 行く先々で英雄として 歓迎される。 幸い、 彼らはあまり出歩くのが 好きではない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSensorOptimization_Dec</Label>
+    <String>センサーシステムの 最適化に力を集中すれば、 さまざまな 改良につながるだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanEnergyFieldFocus_Dec</Label>
+    <String>機器が現場に 送られるとよくあることだが、 実際に使う技術者たちが、 その効率と効果を 高めるさまざまな 方法をすぐに考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPrecursorRelicFocus_Dec</Label>
+    <String>プリカーサーの 遺物をいくつか手に入れ、 それが研究と文化に 与える影響を観察した今、 プリカーサー研究を 調整して、 文明の特定の分野に 役立てることを試せる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanSupportFieldFocus_Dec</Label>
+    <String>フィールド式の 生命維持システムを 構築する初期の試みでは、 多くの不具合が残り、 改良の余地も 多く残された。 今、 それらを洗い出し 始めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLifeSupportMastery_Dec</Label>
+    <String>栄養直接注入技術はほぼ 完成の域に達し、 機器の大きさとコストを 減らすために、 さらにいくつかの効率化を 絞り出しているところだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization_Name</Label>
+    <String>重力子専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanGravitonicSpecialization_Dec</Label>
+    <String>重力子工学の研究に焦点を 絞れば、 特化型システムの質量を 減らせる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalSpecialization_Dec</Label>
+    <String>軌道上の 建設プロジェクトがいくつか、 うっかり自壊するのを目の 当たりにして、 既存の建設技術に 改良できそうな 点をいくつも見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanZeroGravityOptimization_Dec</Label>
+    <String>最近、 無重力建設の手法に 切り替えたことで 大きく前進した。 何度かの試運転と、 ほんのちょっとした事故を 経て、 エンジニアたちは 改良すべき点をいくつも 見つけた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanOrbitalConstructionFocus_Dec</Label>
+    <String>我々は日を追うごとに 大規模建造が 上達しており、 より効率的な 設計手法がいくつも エンジニアたちの製図台に 現れ始めている。 昔からそこにある、 かなり下品な落書きと 一緒に。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHullMastery_Dec</Label>
+    <String>我々の造船所は、 すでに文明化された銀河の 羨望の的だ。 だが、 どれほど優れていても、 まだ伸びしろはある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCarrierFocus_Dec</Label>
+    <String>何かを 何度かやってみるのが、 どれだけ改善できるかを 知る一番の方法だ。 空母の運用方法について、 いくつかの効率化の余地が 明らかになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanLogisticalOptimization_Dec</Label>
+    <String>新世代の 宇宙会計士たちが、 今まさに養成されている。 彼らは、 我々が選んだどの産業でも 効率化の余地を見つけ、 労働者を 退屈させることができる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWeaponsSpecialization_Dec</Label>
+    <String>研究者たちは、 兵器技術の特定の分野に 力を注げば、 より効率的な兵器 システムをいくつも 生み出せると考えている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanHighEnergyFocus_Dec</Label>
+    <String>現場から戻ったデータを 慎重に分析したところ、 いくつかの非効率な点が 明らかになった。 次世代の ビームシステムで、 それらへの対処を 始められる。 ビームシステムが 発するあの妙な臭いも、 ようやく 消せるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanBeamWeaponMastery_Dec</Label>
+    <String>ビーム兵器を物理法則が 許す限界まで 高められるようになった。 これ以上の出力が 欲しければ、 別の宇宙へ 移るしかないかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanWarheadFocus_Dec</Label>
+    <String>ミサイルシステムの 弾頭部品については、 これまで 比較的わずかな 研究時間しか 割いてこなかった。 だが、 この問題に目を向けた今、 少しの努力でいくつもの 効率化を 実現できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticOptimization_Dec</Label>
+    <String>キネティック兵器の エネルギー供給 システムにささやかな 改良を加えれば、 各ユニットのコスト、 質量、 さらには射程も 向上する可能性がある。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticAccelerationFocus_Dec</Label>
+    <String>超伝導技術の最近の 進歩により、 キネティック兵器の 重要なエネルギー供給 システムが 改良されるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanKineticMastery_Dec</Label>
+    <String>何世代にもわたって物を 物にできるだけ 速くぶつけてきた結果、 我々の科学者はそれが 本当にかなり 上手になった。 この分野で 絞り出せる効率化は、 もうわずかしか 残っていない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus_Name</Label>
+    <String>次元転移兵器</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalWeaponFocus_Dec</Label>
+    <String>次元シフトを 操作することで、 兵器システムの精度を 高められる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanInvasionOptimization_Dec</Label>
+    <String>良い知らせだ! 敵の地上部隊を 鎮圧するための、 もしかすると 非道かもしれないが、 間違いなく効果的な新しい 手法をいくつか開発した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus_Name</Label>
+    <String>次元防御重視</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDimensionalFazingFocus_Dec</Label>
+    <String>次元位相変換によって、 既存の 防御システムをより 強靭にできる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDefensiveSpecialization_Dec</Label>
+    <String>戦闘時の海軍士官の 生存率を 高めるよう命じられた エンジニアたちが最初に 出した解決策、 「戦闘に 入らないこと」は、 あまり役に立たなかった。 そこで、 戦闘で失った艦の 残骸をいくつか調べた 結果、 防御技術に 施せる改良案をいくつも 考え出した。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanShieldMastery_Dec</Label>
+    <String>我々のシールド技術は 完璧に近づいており、 エンジニアたちは今や シールドシステムの性能を 理論上の限界まで 高めている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPointDefenseOptimization_Dec</Label>
+    <String>ポイントディフェンスシステムを最適化すれば、 さまざまな 性能向上につながるはずだ。 そして重要なことに、 死ぬ海軍士官も減る。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDroneSystemMastery_Dec</Label>
+    <String>ドローンシステムは ポイントディフェンス 能力の量を劇的に 増やした。 そのため、 設計をわずかでも 改良できれば、 コストや重量を 大きく削減できるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanArmorFocus_Dec</Label>
+    <String>装甲システムは 著しく複雑になった。 被弾時の挙動を モデル化する取り組みを 強化すれば、 より効果的で 効率的な 設計につながるはずだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDiplomaticSpecialization_Dec</Label>
+    <String>我々が使う言葉は、 我々の考え方にある程度の 影響を及ぼす。 隣人たちが使う語彙を 研究すれば、 彼らの思考様式について 貴重な洞察が 得られるかもしれない。 そして、 彼らをよりうまく操る 方法さえ 見つかるかもしれない。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalSpecialization_Dec</Label>
+    <String>宇宙を旅する文明の政府を 組織するには 大まかにいくつかの 方法があり、 どれにも明確な長所と 短所がある。 安心してほしい。 ここに正解はない。 何を選んでも、 誰もがあなたは選択を 誤ったと言うだろう。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalFocus_Dec</Label>
+    <String>我々が国事を 管理(そしてしばしば 誤った管理を)し 続けるうちに、 これまで実現性がないと 考えていたいくつかの 政治理論が、 銀河規模で実践すると 実はきわめて 有意義かもしれないことが 明らかになってきた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanPoliticalMastery_Dec</Label>
+    <String>銀河全体に広がる文明の 活動と方向性を 調整するのは、 とてつもなく難しい。 とにかく人が 多すぎるのだ。 だが、 欺瞞と脳注入の技術の 進歩のおかげで、 この一大事業全体を 戦時体制に 移行させることも、 望むならその 正反対にすることもできるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanDiplomaticOptimization_Dec</Label>
+    <String>条約の種類によって、 得られる利益には 差がある。 ただちに、 利益の大きい方向へ 外交姿勢を 傾け始めるべきだ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization_Name</Label>
+    <String>人類学専門化</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanAnthropologySpecialization_Dec</Label>
+    <String>研究を専門化すれば、 この宇宙に生まれた存在の 研究は非常に 役立つものになりうる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanCommerceSpecialization_Dec</Label>
+    <String>惑星外の規模で市場を 管理・規制する 経験をいくらか 積んだことで、 さまざまな形で我々に 恩恵をもたらす、 特定の経済改善に狙いを 定められるようになった。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ThalanTradeOptimization_Dec</Label>
+    <String>貿易は昔から科学であると 同時に技芸でもあった。 トレーダーたちにほんの 少しだけ科学を 多く取り入れさせれば、 特定のセクターとの取引で 利益を 最大化できるかもしれない。</String>
+  </StringTable>
+ 
+</StringTableList>

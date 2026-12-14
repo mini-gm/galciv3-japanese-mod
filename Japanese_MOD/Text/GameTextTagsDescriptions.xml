@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+
+  <StringTable>
+    <Label>GAMETAG_SYNTAX_WITH_DESCRIPTION</Label>
+    <String>一部のタグは、 {}の中にタグ名を 書くだけです。
+            構文: {GAMETAG} 
+            例: 「{PLANETNAME}は 住みやすい場所だ!」
+            その他のタグは、 : の後に GameTextIndex という数字が続き、 複数の置き換え候補を 区別します。
+            会話の フレーバーテキストでは、 1 が話し手(会話を 始めるプレイヤー)、2 が聞き手(会話を 受けるプレイヤー)、3 が第三者の プレイヤー(話し手と 聞き手が 話題にしている プレイヤー)です。
+            何かを提供する会話では、 GameTextIndex で誰がアイテムを渡すかを 示します(AMOUNT、TECHNAME、OBJECTNAME)
+            構文: {GAMETAG:#} 
+            例1: 「我々{PLAYERFACTIONLONG:1}は、 お前たち{PLAYERFACTIONLONG:2}に 宣戦布告する」
+            例2: 「{PLAYERFACTION:3}はもう存在しない。」</String>
+  </StringTable>
+  
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_PLAYERFACTION</Label>
+    <String>プレイヤーの文明名の 短縮形</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_PLAYERFACTIONLONG</Label>
+    <String>プレイヤーの文明名</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_PLAYERRACE</Label>
+    <String>現在は使われていません。 代わりに PLAYERFACTIONかPLAYERFACTIONLONGを使ってください</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_LEADERNAME</Label>
+    <String>プレイヤーの文明の リーダー名</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_TURNSTOCOMPLETE</Label>
+    <String>プロジェクトの完了までの ターン数</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_PROJECTNAME</Label>
+    <String>建設キュー(造船所または 惑星)にある プロジェクトの名前</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_VICTORYCONDITION</Label>
+    <String>ゲーム終了時の勝利条件に 使われます</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_VICTORSLIST</Label>
+    <String>勝利条件を満たした プレイヤーの一覧</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_PLANETNAME</Label>
+    <String>話題になっている 惑星の名前</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_AMOUNT</Label>
+    <String>何かの量。 通常は 提供・要求・依頼される クレジット</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_TECHNAME</Label>
+    <String>提供・要求・依頼される テクノロジーの名前。</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_OBJECTNAME</Label>
+    <String>提供・要求・依頼される オブジェクトの名前</String>
+  </StringTable>
+
+  <StringTable>
+    <Label>GAMETAG_DESCRIPTION_WORKERNAME</Label>
+    <String>話題になっている 労働者の名前</String>
+  </StringTable>
+ 
+</StringTableList>

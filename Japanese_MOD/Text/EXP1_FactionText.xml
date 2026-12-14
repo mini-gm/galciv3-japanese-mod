@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP1_FactionText.xml -->
+ 
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Name</Label>
+    <String>仮置き勢力</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_ShortName</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_LeaderName</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Dec</Label>
+    <String>EXP1の勢力は クルセイド勢力ファイルへ 移動されました。 これはEXP1が インストールされている 場合に、 コアゲームの既存データを 上書きするためのものです。</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_LeaderDec</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_Callsign</Label>
+    <String>NA</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupTitle</Label>
+    <String>仮置き勢力</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupDescription</Label>
+    <String>仮置き勢力</String>
+  </StringTable>
+  <StringTable>
+    <Label>EXP1_PLACE_HOLDER_FCTION_StartupTraitsDescription</Label>
+    <String>仮置き勢力</String>
+  </StringTable>
+ 
+<!-- merged from other versions -->
+  <StringTable>
+    <Label>FACTION_TORIAN_Name</Label>
+    <String>トリアン・レジーム</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_ShortName</Label>
+    <String>トリアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderName</Label>
+    <String>トラス・クジエンタ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Dec</Label>
+    <String>ドレンジン帝国に 二度奴隷にされた種族。 トリアンは今、 かつての偉大な文明の 再建に尽力している。 今も他の種族を 信用していないが、 未来を守るためなら、 最も好ましくない 勢力とさえ手を組む。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_LeaderDec</Label>
+    <String>10年近くに 及ぶドレンジンの投獄と 拷問にも 屈しなかったことから、 民からは「不屈の者」と 呼ばれている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_Callsign</Label>
+    <String>T.C.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTitle</Label>
+    <String>二度と御免だ!</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupDescription</Label>
+    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンは テランによる対ドレンジン 十字軍に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_TORIAN_StartupTraitsDescription</Label>
+    <String>トリアン・レジームは 多くを失ったが、 その精神はいまだ 折れていない。 また、 強力な傭兵部隊の好意を 得て、 それを大いに 活用するすべを 身につけている。
+
+母星の海で最初に知性を 獲得した種族であるため、 水生惑星を コロニー化できるという 強みもあり、 ほとんどの種族を 受け入れる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Name</Label>
+    <String>アルシアン帝国</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_ShortName</Label>
+    <String>アルシアン</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderName</Label>
+    <String>ロード・ベガ</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Dec</Label>
+    <String>アルシアン帝国は、 中立を貫いてきた 豊かな歴史を 持つ高潔な種族である。 テラン同盟によって 解放され、 いま帝国の再建に 努めている。 二度と征服されないと 誓った彼らは、 いまや何よりも戦士を 尊ぶ。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_LeaderDec</Label>
+    <String>ロード・ベガは、 この10年間地下抵抗組織を率いてきた人物で、 いまやアルシアン史上最も 偉大な戦士の 一人とされている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_Callsign</Label>
+    <String>A.E.S.</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTitle</Label>
+    <String>決して折れず、 決して油断せず。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupDescription</Label>
+    <String>アルシアンは ドレンジンによって滅亡の 瀬戸際まで 追い詰められた。 しかしテラン同盟の助けを 得て母星を取り戻し、 かつて強大だった帝国を 再建する機会を手にした。
+
+ドレンジンの 占領下にあった年月の 間も、 アルシアンの抵抗組織は 戦いをやめなかった。 そのリーダーである ロード・ベガは 伝説となり、 その名は最も 残忍なドレンジンの 兵士にさえ恐怖を 抱かせた。</String>
+  </StringTable>
+  <StringTable>
+    <Label>FACTION_ARCEAN_StartupTraitsDescription</Label>
+    <String>アルシアン帝国に残された 資産は多くない。 母星と、 ドレンジンから 奪還したわずかな貴重な 資源だけだ。 彼らは 瀬戸際から立ち直り、 かつてないほどたくましく、 回復力を増している。
+
+アルシアンの民は高潔さと 中立の長い歴史を持つが、 占領を経て、 侮辱を許したり、 自由への脅威を 容認したりすることはずっと少なくなった。</String>
+  </StringTable>
+
+  </StringTableList>

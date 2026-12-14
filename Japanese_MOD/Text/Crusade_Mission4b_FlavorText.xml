@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- Crusade_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>人類は勝利を収めた。 ドレンジンは母星へと押し 戻され、 その力は大きく削がれた。 新たな銀河秩序が生まれ、 今度は人類がその首座に 就いたのである。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>その驚異的な 戦力にもかかわらず、 テラン艦隊はドレンジンを 倒せなかった。 人類の前途には暗黒の 日々が迫っている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ。 まだ復讐の道を 歩み続けるのですか。 何も学ばなかったのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドレンジンは我々に 恐ろしいことをしてきたんだ、 セイラン。 二度とそうさせないよう 止めなければならない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>復讐ではない。 自衛だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方は危険な領域を 歩んでいます、 人間。 ですが少なくとも、 災厄の誘惑は 断ち切りました。 D.L. ブラッドリーが闇の中で 一人何をするか、 今なお恐れています。 ですが今のところ、 人類が新たな、 より安全な道を 歩んでいるのは 間違いありません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 我々の 邪魔はしないんだな?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>しません。 私達も 盲目ではありません。 ドレンジンがもたらす 危険は分かっています。 あなた方に再び彼らに 屈しろとは言いません。
+
+私達はあなた方と共に 立ち、 理性の声となりましょう。 あなた方がドレンジンと 対決する時、 全てを 危険にさらしてはならないからです。 私達はこの新たな未来を 今さら捨て去るには、 あまりに必死に 戦ってきたのです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_TurnOneMessage3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それでは始めよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 あの放射線嵐から 出てきたばかりの ドレンジン偵察艦を我が 艦隊が探知しました。 ドレンギに連絡されれば、 ドレンジンに我々の攻撃に 備える十分な時間を 与えてしまうかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>交戦できる範囲に 誰かいるか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>近いですが、 十分ではありません。 どのみちもう 手遅れでしょう。 今にもドレンギへ 送信するはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まあ、 それならどうしようもないな。 射程内に艦が 入ったら交戦しろ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。 くそっ。 これで奴らに主力艦の 増産を急がせる時間を 与えてしまうかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ScoutUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>辿り着いたら吹き 飛ばすまでだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐、 何か...... おぞましいものがある ドレンジンのコロニーを 探知しました。 スキャンによると、 ドレンジンが最近の 胞子研究の大部分を 行っている 惑星のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あれで大勢の人が死んだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では始末するとしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの惑星への侵攻は 困難かもしれません、 大佐。 上陸すれば我が軍の 兵士はほぼ確実に 感染するでしょう。 セイランもおそらく 同様です。 胞子の異星心理学的作用が 報告されていることを 考えると、 通常の 軌道爆撃でさえ 危険かもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 奴らは無敵だと?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何か止める 方法があるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>手強い 相手になるでしょう。 当面はあの惑星を 封鎖しておくことをお勧めします。 惑星から脱出しようとする エクスターミネーター艦を 仕留められるだけの 艦船で。
+
+お待ちください。 セイランから通信が 入っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類よ。 私達もあのドレンジンの 惑星で同じ活動を 探知しました。 胞子ウイルスは吐き気を 催します。 おぞましい発明です。
+
+それを排除するために、 同じくらいおぞましいことを企んでいないことを願います。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>実は企んでいなかったんだが、 そう思ってくれてありがとう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>申し訳ありません。 悪い癖です。 私達には人類との 不愉快な交流の 長い歴史が...... いえ、 長い未来と 言うべきでしょうか、 あるのです。
+
+ですが、 あなた方は新たな道を 切り開いています。 ですから、 もっと 寛大になるよう努めます。 この惑星の封鎖を 手伝うため、 艦船の一部をあなた方の 艦隊に派遣しましょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyUnhide5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ありがとう、 セイラン。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyConquered_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大佐! なぜあの 輸送船にあそこへの着陸を 命じたのですか!? 地表に降り立った人類は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
+
+我々は 何ということを......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_ColonyConquered_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんな......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostA_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 ドレンジンの前哨地を 複数発見しました。 これらの惑星は、 ドレンジンが数千年前に 帝国を築いた際、 最初に征服した惑星の 一部のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostA_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 ここがドレンジン領の 境界というわけか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostB_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 ドレンジンの前哨地を 複数発見しました。 これらの惑星は、 ドレンジンが数千年前に 帝国を築いた際、 最初に征服した惑星の 一部のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostB_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 ここがドレンジン領の 境界というわけか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostC_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐、 ドレンジンの前哨地を 複数発見しました。 これらの惑星は、 ドレンジンが数千年前に 帝国を築いた際、 最初に征服した惑星の 一部のようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpostC_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 ここがドレンジン領の 境界というわけか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おおむねそのとおりです。
+
+ドレンジンは 追い詰められています、 大佐。 この3つのコロニーを 占領できれば、 奴らを出発点まで押し 戻したことになります。 少なくとも、 罪のない知的生命体を 再び攻撃する前に二の足を 踏むでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 そうしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_UncoverOutpost2_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>考えることは奴らの 得意分野じゃないが、 とにかくやろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First2Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First2Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First3Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_1First3Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First1Second3Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First1Second3Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First3Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_2First3Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First1Second2Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First1Second2Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First2Second1Third_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これでドレンジンの 前哨地は全て 制圧しました、 大佐。
+
+お待ちください。 ドレンジンが通信回線を 開こうとしています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_3First2Second1Third_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>繋いでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を根絶しに来たのか、 人間? 結構。 銀河全体にお前たちがどれほどの怪物か見せてやるがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>根絶してほしいのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々を根絶しに来たのか、 人間? 結構。 銀河全体にお前たちがどれほどの怪物か見せてやるがいい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>根絶してほしいのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々をもてあそぶつもりか? それで我々を残酷だと 呼ぶとはな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お前たちを 根絶するつもりはない、 ドレンジン。 ここで止める。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat3_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残酷なのはお前たちだ。 生かしておいてやる、 コナ卿。 覚えておけ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>嘘だ! お前たちの欺瞞には 際限がない!</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>嘘じゃない。 お前たちをあるべき場所に 戻したんだ。 そこから出てくるな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー提督から 連絡です、 大佐。 今繋ぎます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>許可しよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat5_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>やれやれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ケイシー大佐か? ドレンジンを止めたのは 見事だ。 最終的に奴らを滅ぼすと 決めるにせよ、 檻に閉じ 込めておくにせよ、 奴らは思いどおりの 場所にいる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>任務はどうなりましたか? ヨルは捕らえたのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat6_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らを 滅ぼすべきではありません、 提督。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>もう少しだ。 あのセイランの虫どもの 助けも借りて、 この宙域で奴らを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 究極の力となるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは...... 良かったですね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7A_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それを決めるのは 君ではない、 大佐。
+
+良い知らせだ。 あのセイランの虫どもの 助けも借りて、 この宙域でヨルを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 究極の力となるのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat7A_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは...... 良かったですね。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat8_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見ろ! 勝利の瞬間の映像を 送ってやる。
+
+ん...... まさか! そんなはずは! シンギュ......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>Crusade_Mission4b_DrenginBeat8_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何だ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

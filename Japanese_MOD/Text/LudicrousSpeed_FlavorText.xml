@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- LudicrousSpeed_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>母星のある科学者が、 あらゆる種類の ハイパードライブシステムの効率を大幅に高める方法を発見しました。 残念ながら彼は、 相手の種族を問わず、 すべての研究仲間とこの 知識を 共有するつもりのようです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>研究を共有させればいい。 すべての種族が共に 進歩すれば、 どこか一つが優位に 立つことを 恐れる必要もない。
+[COLOR=BenevolentBlue](+50 慈悲、 全文明の艦船に +100% 基本移動力)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>少しばかり金銭的な 見返りを与えれば、 この知識を 我々だけのものにしておけるだろう。
+[COLOR=PragmaticGold](+25 実用主義、 -2500 クレジット、 自文明の艦船に +100% 基本移動力)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>LudicrousSpeed_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あの愚か者には事故に 遭ってもらえ。 研究者たちなら、 奴のメモから何かしら引き 出せるだろう。
+[COLOR=WarRed](+25 悪意、 自文明の艦船に +50% 基本移動力)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

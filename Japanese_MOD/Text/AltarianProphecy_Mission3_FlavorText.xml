@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AltarianProphecy_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Mission3_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>テラン同盟と アルタリアン・コンフェデレーションは、 大戦争に終止符を打った。 テランに率いられた 彼らは、 コルクス・ドミニオンだけでなく、 それを裏で操っていた ドラス・レギオンをも 降伏させたのだ。
+そして今、 さらに大きな課題が 待っている。 遠く離れて孤立した 種族たちを一つにまとめ、 今後このような戦争を 防ぐ方法を 見つけることだ。 今、 大規模な会議が開かれ、 新たな組織が 提案されている。 各種族のリーダーで 構成され、 不満を訴え、 条約を 結ぶことのできる評議会。 後に永遠に惑星連合として 知られることになる 評議会である。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mission3_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>生まれたばかりの テラン同盟は、 銀河社会に自らの地位を 確立することに失敗し、 地球へと後退し始めた。
+彼らはこの 喪失から立ち 直れるのだろうか? それとも、 最大の偉業を愚かにも 手放した種族として、 銀河の歴史の脚注に名を 残すだけになるのだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー准将。 コルクスから、 このドラスについてかなりのことを聞き出せた。 ただ、 両者の取引はすべて 極秘裏に 行われていたようだ。
+実際、 コルクスはドラスの 母星がどこにあるのかすら 知らない。 ドラスとの取引はすべて、 彼らが「リフト」と 呼ぶ広大な星間の 空白地帯の縁で 行われていた。
+ドラスの母星は、 このリフトの 向こう側のどこかにあると 我々は考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンから、 ドラスについてさらに 情報を得られましたか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンがドラスの 母星を 奪ったというコルクスの 主張について、 アルタリアンは何と 言っていますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンによれば、 ドラスとは 数百年にわたって直接の 関わりを 持っていないそうだ。 だが、 ドラスが彼らの母星の 領有を主張していることは 認めている。
+マレイラ大使の 口ぶりからすると、 彼らにとっては 非常にばつの 悪い話らしい。 真相は時の流れの中で 失われてしまったようだ。 確かなのは、 人類が火を 発見するより前から、 アルタリアンがあの惑星に 住んでいたということだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドラスには、 アルタリアンとコルクスの 双方に与えた損害の 償いをさせなければなりません。 [COLOR=BenevolentBlue](+20 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンと協力して、 この紛争を完全に 終わらせる方法を 見つけなければなりません。 [COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>奴らを見つけ出し、 我々の同盟者に戦争を 仕掛けた代償を 思い知らせてやるべきです。 [COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>同感だが、 慎重に動く必要がある。
+とはいえ、 ドラスとの戦争は 避けられないかもしれない。 コルクスによると、 最近の数回の会合で、 ドラスは非常に強力で 高度な艦船で 現れたという。 コルクスは、 ドラスが自らの侵攻艦隊を 増強する間の時間稼ぎに、 自分たちを 利用していたのではないかと考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドラスの軍事力について、 何が分かっていますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争を 終わらせる方法を 見つけなければならないが、 ドラスとの戦争は 避けられないかもしれない。
+コルクスによると、 最近の数回の会合で、 ドラスは非常に強力で 高度な艦船で 現れたという。 コルクスは、 ドラスが自らの侵攻艦隊を 増強する間の時間稼ぎに、 自分たちを 利用していたのではないかと考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは気がかりですね。 ドラスの軍事力について、 何か分かったことはありますか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ドラスとの戦争は 避けられないかもしれない。
+コルクスによると、 最近の数回の会合で、 ドラスは非常に強力で 高度な艦船で 現れたという。 コルクスは、 ドラスが自らの侵攻艦隊を 増強する間の時間稼ぎに、 自分たちを 利用していたのではないかと考えている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatToDo3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスを尋問して、 ドラスの軍事力について 聞き出せることを 聞き出すべきです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_GetReady_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>できる限りの情報を 集めようとしているところだ。 手駒が 敗れたからといって、 彼らがあっさり計画を 捨てるとは思えない。
+最善を望みつつ、 最悪に備える必要がある。 それまでの間、 新しいコロニーの守りを 固め、 異変に目を光らせてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_GetReady_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー准将、 ささやかな休暇は 終わりのようだ。
+アルタリアンから、 ドラスの襲撃を 受けているとの報告が 入った。 今のところは、 こちらの力を試すための 素早い 攻撃にとどまっている。
+悪い知らせは、 襲撃してくる艦船が、 少なくともこの セクターにある我々のどの 艦船にも 劣らないほど 高度だということだ。 後方に控えて 様子をうかがう、 非常に大型の巡洋艦級の 艦船も目撃されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>その艦船と接触を 試みましたか? [COLOR=BenevolentBlue](+25 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>この戦争が 終わっていないことは 分かっていました。 艦隊の準備を整えます。 [COLOR=PragmaticGold](+25 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自由にやらせていただければ、 奴らを尻尾を巻いて リフトの向こうへ 逃げ帰らせてみせます。 [COLOR=WarRed](+25 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらからの接触の 試みはすべて 無視されている。 アルタリアンと同様、 我々と 話をする気もないようだ。
+前の戦争から立ち直る 間もなく、 また新たな戦争を 抱えることになりそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>艦隊は、 なすべきことをなす 準備ができています。 ご命令は?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>結構だ。 引き続きコロニーの守りを 固めてくれ。 詳しいことが分かるまでは 慎重に動くべきだ。 前の戦争から立ち直る 間もなく、 また新たな戦争を 抱えることになりそうだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ほかにご命令は?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いずれ下すよ、 准将。 援護なしで偵察船があの 巡洋艦と出くわすのは 避けたいから、 慎重に動いてくれ。
+とはいえ、 前の戦争から立ち直る 間もなく、 また新たな戦争を 抱えることになりそうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaids3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>では、 当面は後方で 待機せよということですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaidsWrapup_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>君の判断に任せるが、 用心してくれ。 この敵についてはほとんど 分かっておらず、 アルタリアンも我々と 大差ないようだ。
+分かっているのは、 ドラスが十分に武装し、 知能が高く、 何十年もこの戦争を 計画してきたということだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathRaidsWrapup_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorstFears_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将。
+最悪の懸念が 現実になったようだ。 我々の偵察船の1隻が リフトを越え、 ドラスのコロニーについて 報告してきた。 どのコロニーも守りが 堅く、 強力な艦隊がいくつも 周辺を巡回している。
+残念ながら、 その偵察船は彼らの首都を 発見する前に失われた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorstFears_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>お悔やみ申し上げます。 その宙域に、 ほかにも 偵察船はいるのですか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorstFears1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>悲しいことに、 そこまでたどり 着いたのはあの 1隻だけだった。
+はるかに 大規模な艦隊なしでは、 二度とリフトを 越えはしない。 弱点が見つかることを 期待する時期は過ぎた。 アルタリアは戦争の 準備をしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorstFears1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そしてテラン同盟も、 あなた方と共に立ちます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 我々はアルタリアンと 協力し、 彼らの歴史に残るドラスの 記録を調べてきました。 役に立ちそうなものが 見つかったと 考えています。
+古代のドラスはきわめて 階級的でした。 指導者が敗れると、 軍全体がより強い勢力に 忠誠を移したという話が 残っています。
+これが今も 当てはまるなら、 この戦争を 早く終わらせる 道があるかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>つまり、 蛇の頭を 切り落とすということか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そう単純ではありません。 まずは彼らの母星、 少なくとも指導者の 居場所を 突き止める 必要があります。
+そして、 ここからが 難しいところです。 指導者を 捕らえなければなりません。 ドラスの指導者が和平に 応じれば、 種族全体が矛を収めると 考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>母星を見つけるだけでも、 危険な 任務になるのではないか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そのためには必要なだけの 戦力を使ってください。 通常の戦いで押し 返せるなら、 それでもかまいません。 ですが最優先は、 母星を見つけ出し、 ドラス政府をできるかぎり 押さえたうえで 占領することです。
+ただし 忘れないでください。 指導者を 生け捕りにすることが、 早期決着の鍵です。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_DrathNature2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解した! 　任せてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_FoundDratha_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将。
+ドラスの 母星とみられる惑星を 発見しました。
+残念ながら、 ドラスの 支配領域のど真ん 中にあり、 防衛も厳重です。 無傷で占領するには、 非常に強力な艦隊と複数の 輸送艦が 必要になるでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_FoundDratha_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 少なくとも目標は 分かったわけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Conformation_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々の艦船がドラサからの 通信を傍受しています。 どうやらドラス政府の 所在地を 突き止めたようです。
+さらに、 指導者本人からの メッセージを 抽出することにも 成功しました。
+我々も侵攻部隊を 準備していますが、 大きな損害を 受け続けています。 これ以上の惑星を 失う前にこの戦いを 終わらせられるのは、 あなた 方だけかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Conformation_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全力を尽くそう。 どんな援助でも 大いにありがたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー准将。
+悪い知らせがあります。 アルタリアンは、 本人たちが 認めている以上に 苦しい 状況にあるようです。
+ドラスの忌々しい巡洋艦の 一隻が率いる艦隊に、 大艦隊をいくつも 失っています。
+ドラスへ進軍する際、 彼らの 支援はあまり 当てにしないほうがよいでしょう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>必要とあらば、 彼らのために戦おう。 [COLOR=BenevolentBlue](+25 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そんなことだろうと 思っていた。 必要なら、 我々だけでこの戦争を 終わらせる。 [COLOR=PragmaticGold](+25 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>苦労して味方につけたこの 「友人」たちに、 それだけの 価値があるのか 疑わしくなってきた。 [COLOR=WarRed](+25 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうしてくださると 信じています、 准将。 ですが、 できるかぎり 急いでください。 ドラスにアルタリアを 奪われたら、 これまでのすべてが 無駄になります。
+この1年で 一つ学んだことがあります。 新たな種族と出会うたびに 思い知らされましたが、 この危険な銀河で味方を 見つけられることは、 我々が 予想していたよりはるかにまれなのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かに、 アルタリアンは 期待したほどの 助けにはなっていません。 それでも、 彼らはこの戦争の矢面に 立ってきましたし、 すでにコルクスとの戦いで 弱っていました。
+この1年で 一つ学んだことがあります。 新たな種族と出会うたびに 思い知らされましたが、 この危険な銀河で味方を 見つけられることは、 我々が 予想していたよりはるかにまれなのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうした疑念を 抱いているのは、 あなただけではありません。 それでも、 我々は同盟を守り、 すべてが 終わったときにそれだけの 価値があったと 思えることを 願っています。
+この1年で 一つ学んだことがあります。 新たな種族と出会うたびに 思い知らされましたが、 この危険な銀河で味方を 見つけられることは、 我々が 予想していたよりはるかにまれなのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WorseOff3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>了解しました。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatHelpWeCanGive_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 アルタリアン・コンフェデレーションは、 あなた方がドラス軍の 矢面に立っていることを 承知しています。
+本国のセクターに艦船の 増援を要請しましたが、 間に合わないのではないかと危惧しています。
+そこで、 研究者たちと協力して 支援の方法を 見つけました。 望んだほど形のある 支援ではないかもしれませんが。 [COLOR=BenevolentBlue](5000 研究ポイント、 5000 クレジット)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WhatHelpWeCanGive_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>どんな形であれ、 支援はありがたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_CaptureDrathaPlayer_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 ついにドラサを 占領しました。 地上では 激しい 戦闘がありましたが、 部隊は首都を無傷で 確保しました。
+部隊は首都の中枢施設を 包囲し、 ご命令を待っています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_CaptureDrathaPlayer_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 その場で待機させろ。 謎めいたドラスが、 今度こそ我々と 話をする気になるか 見てみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_CaptureDrathaAltarian_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>准将、 アルタリアンがドラサの 占領に成功しました。 地上では 激しい 戦闘がありましたが、 首都は無傷で 確保できたようです。
+彼らは首都の中枢施設を 包囲していますが、 指揮官を失ったようです。 あなたに事態の指揮を 執ってほしいと 要請しています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_CaptureDrathaAltarian_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よくやった。 その場で待機させろ。 謎めいたドラスが、 今度こそ我々と 話をする気になるか 見てみよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>テランよ。
+貴様らが盗人の アルタリアンにつくことは 分かっていたはずだった。 貴様らの姿は、 はるか昔に我々を 故郷から追放したときの 奴らにそっくりだ。
+そして今度は、 我々の新たな故郷まで 奪いに来たというわけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>話し合う気があったなら、 喜んでそちらの言い分を 聞いたのだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は貴様らを見ていた。 出会ったばかりの 種族のためにコルクスを 滅ぼしかけた貴様らが、 我々の主張の正当性を 理解するとは、 とても期待できなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はあの戦争を平和的に 終わらせようとした。 どうやらそちらは、 彼らを焚きつけて 自分たちの戦争を代わりに 戦わせるのが 上手すぎたようだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かに、 あのちっぽけな種族の 中から最も賢い者を 指導者に 選んだわけではなかったかもしれん。 だが、 手持ちのもので 何とかするしかないのだ。
+だが、 この惑星を貴様らに 明け渡しはしない。 二度と 追放されるつもりはない。 我々を 皆殺しにするしかないぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そちらの 惑星など欲しくはない。 我々はただ、 この戦争を 終わらせたいだけだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それが本当なら、 外交の 余地はあるかもしれん。
+どうやら我々は テラン同盟を 過小評価していたようだ。 貴様らの ハイパードライブはまぐれだと思っていたが、 貴様らは自らが 強大な勢力であることを 証明し、 何千年も続いてきた均衡を 打ち砕いた。
+それが銀河にとって 良いことかどうかは、 まだ分からんがな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>全艦船を、 残っている惑星まで 撤退させろ。 それが 済んだら和平について話し 合おう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>よかろう。
+この戦争は終わりだ。 では、 次の戦争を防ぐ方法を 見つけられるか、 試してみようではないか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_Surrender4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは私の上官たちの 仕事だ。 だが警告しておく。 交渉が決裂したら、 私はここにいるぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WarWithAltarians_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ブラッドリー、 この愚か者が、 何ということをしてくれた。 君への命令は戦争に 勝つことであって、 二つ目の戦争を 始めることではない。
+君を指揮官の任から解く。 艦が地球に戻るまで自室で 謹慎し、 帰還後は 軍法会議にかけられる。
+君には心底失望した。 こうなっては、 処刑を免れれば 幸運なほうだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission3_WarWithAltarians_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あ...... ゴクリ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- AltarianProphecy_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>Mission1_EndingFlavorText_Success</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスに 勝利したことで、 誕生したばかりの テラン同盟は、 銀河における強大な 勢力であり、 敬意に 値する存在であることを 証明した。
+これは アルタリアン・コンフェデレーションの目にも留まり、 同盟締結に向けた 正式な協議に 応じることになった。
+だが、 コルクスはいまだいくつかの惑星を支配し、 より遠方のアルタリアンの コロニーへの攻撃を 続けている。 アルタリアン・セクターの 戦いは 終わったかもしれないが、 戦争の 勝敗はまだ決していない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>Mission1_EndingFlavorText_Failure</InternalName>
+    <FlavorTextOption>
+      <Text>生まれたばかりの テラン同盟は、 銀河社会での地位を 確立できず、 地球へと後退し始めた。
+彼らはこの 損失から立ち直れるのか。 それとも、 最大の偉業を愚かにも 手放した種族として、 銀河の歴史の脚注に 成り下がるのか。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 新しいコロニーの 一つから報告が 入っています。
+見慣れない異星人の 調査船を目視で 確認したとのことです。 調査船は何事もなく星系を 離れ始めています。
+船の優美な設計から、 情報部は アルシアン帝国から 聞いていた謎の アルタリアン・コンフェデレーションではないかと考えています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い。 まずは 平和的な ファーストコンタクトを 試みるよう指示してくれ。 これほど強力な種族と 同盟を結べれば、 大いに有益だ。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>部隊に監視させろ。 平和的な種族だと 聞いているが、 不意を突かれたくはない。 [COLOR=PragmaticGold](+10 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneResponse1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご命令を伝えていますが、 その必要はないかもしれません。 たったいま、 その船からメッセージを 受信しています。
+ずいぶん都合のいい タイミングです。 あるいは、 こちらの会話を 傍受しているのかもしれません。
+映像信号はまだ 捕捉できませんが、 音声ならおつなぎできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneResponse1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すぐにつないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneResponse2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご命令を伝えていますが、 その必要はないかもしれません。 たったいま、 その船からメッセージを 受信しています。
+ずいぶん都合のいい タイミングです。 あるいは、 こちらの会話を 傍受しているのかもしれません。
+映像信号はまだ 捕捉できませんが、 音声ならおつなぎできます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnOneResponse2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>すぐにつないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_Greetings_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ご挨拶申し上げる、 テランの方々。 通信を 傍受していたことをお詫びする。
+この宙域を調査していて、 あなた方が 平和的かどうか 確かめたかったのだ。
+まさかあなた方だとは 気づかなかった。 我々の民は、 ハイパードライブという 贈り物に 大きな恩義がある。
+もっとも、 あなた 方はあれほど気前よく分け 与えるつもりではなかったのではないかと、 我々は思い始めているが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_Greetings_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>高貴な アルタリアン・コンフェデレーションのことは、 よく耳にしている。 あなた方と正式な関係を 結びたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_ContactingBoss_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あいにく我々は一介の 調査船にすぎず、 協議を始める権限はない。 だが、 最寄りのコロニーに 知らせを送った。 まもなく彼らから 連絡があるだろう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_ContactingBoss_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>映像が乱れているのには、 何か理由があるのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhySoShy_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大使の手配がつくまで、 テラン同盟との 映像による接触は 避けるよう 指示されている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhySoShy_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>連絡を楽しみにしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnTwoMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 アルタリアンが協議の 要請を 受け取ったようです。 いくつか離れた 星系からメッセージが 届いています。
+テラン同盟全体を代表して 話せる人物と 話したいとのことです。 ただし、 映像信号の送信は 依然として拒んでいます。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnTwoMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それなら私だろう。 つないでくれ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_TurnTwoMessage_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>メッセージをつないでくれ。 信号の発信元も追跡しろ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_IncomingMessage_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらは アルタリアン・コンフェデレーション。 テラン同盟のリーダーに 告げる。
+外交協議の要請を 受け取った。 あなた方の民を代表して 話す権限があるなら、 応答されたい。
+こちらは アルタリアン・コンフェデレーション。 テラン同盟のリーダーに 告げる......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_IncomingMessage_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>こちらは ユナイテッド・アースの 事務総長、 グレゴリー・マシューズだ。 私がテラン同盟を代表して 話せる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OneMomentPlase_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>少々お待ちを......
+セキュリティスキャン 完了。
+これより 大使におつなぎする。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OneMomentPlase_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>頼む。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう、 マシューズ事務総長。
+私はアルタリアンの コロニー、 セレニティの 大使アカリ・マレイラ。 伝説のテランについに 出会えたときには、 アルタリアン・コンフェデレーションを代表する権限を与えられている。
+あなた方の 驚くべき ハイパードライブの 設計図を初めて受け取って 以来、 我々はあなた方に 強い関心を抱いてきた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大使殿、 ついにアルタリアンの 方々と直接お会いできて 光栄だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>大使、 お話しできてうれしい。 正直に言うと、 あなた方の外見には 驚いた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだろう。 実のところ、 我々はあなた方を 注意深く見守ってきた。 あなた方がアルタリアンに 似ていることは、 我々の哲学者や 科学者にとって 大きな研究 テーマとなっている。 この謎が解けるまで、 あなた方に 近づくことをためらっていたのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はアルシアン以外の 誰とも、 映像で 接触したことがない。 だから、 正直これは予想外だった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだろう。 我々は何千年も星々を 探検し、 多くの種族に 出会ってきた。 だが、 これほど我々に似た種族に 出会ったことは 一度もない。
+実際、 そのような種族を探し 求めたこともあったが、 見つからなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>自分たちに似た種族を 探していたのか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだ。 我々の民には、 いつの日か同胞に 出会うという古い 予言がある。
+だが、 それは何千年もの間、 神話とみなされてきた。
+いつか、 その予言をあなた方にも 伝える日が 来るかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>興味深い話のようだ。 ぜひもっと知りたい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々が似ていることは 興味深いが、 私の主な目的は両種族の 間のあらゆる衝突を 避けることだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何よりもまず、 外交について話し 合わねばならない。
+アルタリアン・コンフェデレーションはテラン同盟に悪意を抱いていないことをお伝えしておく。 だが、 貴殿らの最近の コロニー拡大を 懸念している。 貴殿らの惑星は、 じわじわと我々の領域を 侵しつつある。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>あなた方の領域を 侵すつもりはない。 ただ、 これまでその場所を 知らなかったのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それはもっともだ。 もっと早く接触しなかった 我々にも責任の 一端がある。
+ひとまず、 新たな 合意ができたということにしよう。 我々の最寄りのコロニーの 位置を送る。 そこより先の惑星を コロニー化するのは 控えてほしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>妥当な話だ。 我々の民の間の 貿易関係について話し 合えないだろうか?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_R1_R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々もいま問題を 抱えている。 理由が何であれ、 貴殿らが我々の宙域に 踏み込むのは 賢明ではないと思う。
+貴殿の要望は指導者たちに 伝え、 近いうちに連絡する。
+それまで、 平和を祈る。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1and2_R1_R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>また話せるのを 楽しみにしている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOn_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 偵察隊がアルタリアンの 宙域から強力な エネルギーの放出を 検知しました。 宇宙空間で大規模な爆発が 何度か起きたものと 推測されます。
+アルタリアンは何らかの 小競り合いか戦争に 巻き込まれているのかもしれません。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOn_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らに連絡を取って、 力になれるか確かめよう。 [COLOR=BenevolentBlue](+20 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOn_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>アルタリアンの大使が 言っていた 問題とはこれかもしれない。 偵察隊にさらに 調べさせろ。 ただし、 アルタリアンの コロニーには 近づかないよう 指示しておけ。 [COLOR=PragmaticGold](+20 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOn_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>何か隠していると 思っていた。 兵器の 実験かもしれないから、 警戒しなければ。
+[COLOR=WarRed](+20 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOnR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 ご連絡はうれしいが、 いまは少々立て 込んでいる。 先ほども言ったとおり、 貿易交渉の 開始については、 できるだけ早くこちらから 連絡する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOnR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>承知しているし、 せかすつもりもない。 ただ、 貴殿らの領域内で 何度か爆発を 検知したので、 力になれることはないかと 思ったのだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WhatsGoingOnR1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうか、 邪魔をしてすまなかった。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingToHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>助けを申し 出てくれるのなら、 断りはしない。
+ただ、 我々に手を貸すことには 危険が伴うと 警告しておく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingToHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々テランは危険を 恐れない。 何をすればいいか 教えてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_MightNeedHelp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 我々は厄介な立場にある。
+アルタリアンの指導部は、 近いうちに両者の間で 貿易の話ができるとは 考えていない。
+そこで、 貴殿らの善意を彼らに 示す方法を提案したい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_MightNeedHelp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>聞こう......</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingToHelpR1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>かつては臆病だった 「コルクス・ドミニオン」という種族が、 我々のコロニーを 襲撃するようになった。 近くの 惑星もいくつか 奪われている。
+この1年で彼らの 攻撃はますます 大胆になり、 我々は領域の防衛で 手いっぱいになっている。
+彼らに 圧力をかけてもらえれば 助かるし、 我々も 一息つけるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingToHelpR1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まだ会ったこともない 種族に全面戦争を 仕掛けるのは気が 進まない。 だが、 接触してみることは 約束する。 何らかの和平条約を 仲介できるかもしれない。 [COLOR=PragmaticGold](+25 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingToHelpR1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戦いならいつでも歓迎だ! コルクスについてどんな 情報をもらえる? [COLOR=WarRed](+25 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingHelpPeace_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>話してみるのはかまわないが、 和平の訴えなど聞く耳を 持たないだろう。
+彼らはこの近辺の我々の コロニーを3つ奪った。 惑星の返還と損害への 賠償を含まない条約は、 一切受け 入れるつもりはない。
+彼らは我々の最古の コロニーの一つ、 ヴォルをこのセクターの 本拠地にしている。 位置を送ろう。
+近づくときは、 くれぐれも 用心してほしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingHelpPeace_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスと 接触するため部隊を送る。 この紛争を平和的に 解決できればいいのだが。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingHelpWar_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>会ったこともない種族を 攻撃しようという意欲には 不安を覚える。
+だが、 我々を 守るためなのだから、 助けは受け入れよう。
+彼らは我々の最古の コロニーの一つ、 ヴォルをこのセクターの 本拠地にしている。 位置を送ろう。
+近づくときは、 くれぐれも 用心してほしい。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_OfferingHelpWar_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>気をつけよう。 何より、 大砲をたっぷり 持っていく。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは何だ?
+噂に聞く、 成り上がりの テランどもか?
+お前たちは戦場に 迷い込もうとしている。 艦船の向きを変えて、 来た道を 引き返すことだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう。 テラン同盟を代表して、 アルタリアン・コンフェデレーションとの現在の紛争を平和的に終わらせる話をしたい。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私はテラン同盟の代表だ。 アルタリアンとの 戦争をやめろ。 さもなくば滅ぼす。 そう伝えに来た。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1Alt_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これは何だ?
+噂に聞く、 成り上がりの テランどもか?
+お前たちは戦場に 迷い込もうとしている。 艦船の向きを変えて、 来た道を 引き返すことだな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1Alt_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ごきげんよう。 テラン同盟を代表して、 アルタリアン・コンフェデレーションとの現在の紛争を平和的に終わらせる話をしたい。 [COLOR=PragmaticGold](+30 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_KorxWarning1Alt_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私はテラン同盟の代表だ。 アルタリアンとの 戦争をやめろ。 さもなくば滅ぼす。 そう伝えに来た。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_NotInterestedInPeace_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>はっ、 自分が何に首を 突っ込んでいるのか 分かっていないようだな。 和平交渉に興味はない。
+アルタリアンは 長らく銀河の他の者たちを 見下してきた。 いま我々には、 奴らに身の程を 思い知らせるだけの 資源がある。 これ以上邪魔をするなら、 奴らと一緒に喜んで葬り、 お前たちの惑星も 頂戴する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_NotInterestedInPeace_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>戦争は望んでいない。 だが、 お前たちは 自分のものではない コロニーを奪った。 話し合うつもりがないなら、 アルタリアンに 軍事支援するしかない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_YouScrewedUp_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>愚か者め。 広い銀河に 踏み出したばかりのくせに、 我々を脅すとは。
+お前たちの艦船が我々の 惑星に近づいたり、 アルタリアンのためにこれ 以上介入しようとしたりすれば、 破壊する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_YouScrewedUp_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>人類は戦争に慣れている。 賢明なら、 ただちにこの セクターから立ち 去ることだ。
+これが最後の警告だ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_ThisMeansWar_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>未開の種族に脅されて 引き下がる我々ではない。
+それほどアルタリアンを 助けたいなら、 奴らと並んで死ぬことで 助けるがいい。
+お前たちがこの セクターにいるかぎり、 コルクス・ドミニオンはお前たちを敵とみなす。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_ThisMeansWar_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>ならば戦争だ。 この軽率な決断を 後悔することになるぞ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスの通信を 傍受していた。 彼らが道理に耳を 貸さないのは 意外でもない。
+だが、 我々を 助けようとする貴殿らの 姿勢は、 指導者たちに好印象を 与えた。 [COLOR=PragmaticGold](境界開放条約)[/COLOR]
+我々の領域の惑星を コロニー化しないかぎり、 境界を貴殿らに開放する。
+また、 ハイパードライブを 授けてくれた礼として、 研究の一部を共有したい。 [COLOR=PragmaticGold](研究 ポイント2000)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は絆を 深めたいだけだ。 良き隣人であることに 見返りはいらない。 [COLOR=BenevolentBlue](+35 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスは道理に耳を 貸す種族には見えない。 やるべきことをやるまでだ。 とはいえ、 技術支援はありがたく受け 取ろう。 [COLOR=PragmaticGold](+35 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>見返りとして研究の 支援くらいは当然だろう。 [COLOR=WarRed](+35 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>いずれにせよ、 感謝している。 貴殿らを見ていると、 我らの失われた同胞の 予言を信じたくなる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>コルクスをこの セクターから追い 出したら、 その予言について話を 聞かせてくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>彼らは 昔からこれほど 好戦的だったわけではない。 かつてはただの 商人だった。 共に彼らを元の姿に 戻そう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>そうだな。 それから、 その謎めいた予言について 話をしよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>礼儀はともかく、 その熱意には感謝する。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_WontRegretthis_R3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々は時にぶしつけだが、 誰が友人かはわきまえている。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_LostAnotherColony_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>またコルクスにコロニーを 奪われた。 今度は 貴殿らにより近い場所だ。
+惑星の名はプロクター。 コルクスの占領期間が 短いぶん、 ヴォルより 攻めやすいかもしれない。
+我々はヴォル奪還に向けて 攻勢を続ける。 彼らの拠点を落とせば、 惑星を 一つずつ取り 戻さなくても、 彼らはこの セクターから 撤退するはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_LostAnotherColony_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>知らせてくれて感謝する。 プロクターのためにできることをしよう。 ヴォルを直接攻める準備が 整うまでには、 しばらくかかるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureProctorPlayer_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロクターでの貴殿らの 勝利を聞いた。 この恩は決して忘れない。
+プロクターは 新しいコロニーで、 生存者の多くは、 あのような苦難の 後でそこにとどまる 気はない。
+そのコロニーを貴殿らに 譲る権限を 与えられている。 荒廃した惑星を 再建するつもりがあるなら、 喜んで隣人として 迎えよう。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureProctorPlayer_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>喜んでプロクターを 引き受けよう。 いつか、 はるかに良い状態にして 返せるかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureProctorAltarian_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>プロクターを奪還した。 激しい戦いだったが、 再建はできるだろう。
+次はヴォルの奪還に 集中しなければならない。 あれがなければ、 コルクスはこの地域で 艦隊を維持する資源を 失う。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureProctorAltarian_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>おめでとう。 我々が 良いチームだという 証だな。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureVolPlayer_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 惑星ヴォルを 解放しました。
+コルクス・ドミニオンは 全面撤退しています。 これでアルタリアンにも 我々の価値が 伝わるはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureVolPlayer_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かめる方法は 一つしかない。 彼らの 大使につないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureVolAltarian_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>事務総長、 アルタリアンがヴォルを 解放し、 コルクス・ドミニオンは 全面撤退しています。
+我々の助けがなければこの セクターを 取り戻せなかったことに、 アルタリアンも 気づくはずです。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_CaptureVolAltarian_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>確かめる方法は 一つしかない。 彼らの 大使につないでくれ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>まことに、 アルノールは我々が 窮地にあるときにあなた 方と巡り会うよう 定めていたのだろう。
+あなた方が我々のために 成し遂げたことに、 テラン同盟には 大きな恩ができた。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk1_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>力になれてうれしく思う。 我々もすでに、 あなた方の民から多くを 学んでいる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>私は両種族の連絡役に 任命された。 今後は政府の 全面的な後ろ盾のもと、 貿易と条約について話し 合う権限がある。
+遠く離れた失われた同胞の 予言は、 我々の民の間に 野火のように 広がっている。 あなた方の惑星を 訪れたいという哲学者や 著名人も大勢いる。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk2_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>またその予言の話だな。 それはいったい何なのだ?</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>我々はいつの日か、 星々の間で失われた同胞と 出会うと言われている。 そして彼らは、 絶望の時に我々を 救ってくれるのだと。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk3_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>それは心強い話だ。 もしかすると、 我々は何らかの 形でつながっているのかもしれない。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk4_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>残念ながら、 それは予言の最初の 部分にすぎない。 予言には多くの 節があるが、 最も気がかりなのはおそらくこの節だろう。
+『彼らは汝らの窮地を 救い、 最も恐ろしい敵を 打ち破るであろう。
+だが善きものすべてを 救うことで、 彼らはこの宇宙に、 その破滅の 種をもたらすであろう』</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>AltarianProphecy_Mission1_EndTalk4_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>単なる 伝説にすぎないだろう。 コルクスが本当に 恐ろしい敵だとしても、 力を合わせればどんなものにも立ち向かえるはずだ。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

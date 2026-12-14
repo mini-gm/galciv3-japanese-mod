@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- BRAINY'AKTechDefsText.xml -->
+ 
+<!-- Tech Names and Descriptions -->
+  <StringTable>
+    <Label>BRAINY'AKTechTree_Name</Label>
+    <String>ブレイニアックの テクノロジーツリー</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_Name</Label>
+    <String>研究マトリックス</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_ShortDec</Label>
+    <String>究極の研究施設の建設が 可能になる。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKResearchMatrixTech_Dec</Label>
+    <String>研究精神の究極の マトリックスこそ、 宇宙に残されたすべての 秘密を解き明かす鍵だ。 究極の シンギュラリティはもうすぐそこまで来ている。</String>
+  </StringTable>
+  <StringTable>
+    <Label>BRAINY'AKTargetingSupport_Dec</Label>
+    <String>我々は、 ヨルの艦隊全体の命中率と 回避を 向上させる照準 モジュールと 回避モジュールを 作り上げた。 肉の脳みそどもは 恐怖のあまり体液を 漏らすだろう。</String>
+  </StringTable>
+ 
+<!-- Specialization Names and Descriptions -->
+ 
+</StringTableList>

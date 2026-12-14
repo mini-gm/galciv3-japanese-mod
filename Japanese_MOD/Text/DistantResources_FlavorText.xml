@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<FlavorTextDefs
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- DistantResources_FlavorText.xml -->
+ 
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>深宇宙スキャンで ブレイクスルーがありました。 その結果、 これまで 知られていなかった 反物質とエレリウムの 鉱床を 探知できるようになりました。 採掘者も軍も大いに 沸いています。</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response1_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>敵がこれで兵器を 作る前に、 新たな資源を 確保すべきだ。 [COLOR=BenevolentBlue](+15 慈悲)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response2_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>これほど貴重な資源を 手つかずにしておくべきではない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>DistantResources_MegaEvent_Message_Response3_FlavorText</InternalName>
+    <FlavorTextOption>
+      <Text>軍はエレリウムも 反物質もいくらでも 活用できる。 何としても確保すべきだ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+    </FlavorTextOption>
+  </FlavorTextDef>
+ 
+</FlavorTextDefs>

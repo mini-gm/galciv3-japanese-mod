@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
+<!-- Created with the Crusade editor -->
+<!-- EXP2_ShipStyleSetDefsText.xml -->
+ 
+  <StringTable>
+    <Label>ResistanceShipStyleSet_Name</Label>
+    <String>レジスタンス艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>OnyxShipStyleSet_Name</Label>
+    <String>オニキス艦船スタイル</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>SlyneShipStyleSet_Name</Label>
+    <String>スライン艦船スタイル</String>
+  </StringTable>
+ 
+</StringTableList>

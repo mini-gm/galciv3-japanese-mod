@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<StringTableList
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+<!-- Created with the Gal Civ 3 Editor -->
+<!-- UPResolutionDefsText.xml -->
+ 
+<!-- Culture Trait Names and Descriptions -->
+ 
+  <StringTable>
+    <Label>ElectChairmanRes_Name</Label>
+    <String>惑星連合の議長を 選出する。</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElectChairmanRes_Dec</Label>
+    <String>銀河のすべての 種族をよりよく 支援するため、 惑星連合は 今後4会期にわたって 惑星連合を率いる議長を 選出する。 議長は、 どの議案を提出するかを 選ぶ責務を負う。
+[COLOR=UIDefaultHighlight](当選した種族が、 その期間の惑星連合の 議長に任命される)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>ElectChairmanRes_Question</Label>
+    <String>惑星連合の議長には 誰がふさわしいか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsHeadquarters_Name</Label>
+    <String>惑星連合本部</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsHeadquarters_Dec</Label>
+    <String>加盟種族の一つが選ばれ、 期間中、 惑星連合本部を置く。
+[COLOR=UIDefaultHighlight](選ばれた種族に +50% 影響力のボーナス)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsHeadquarters_Question</Label>
+    <String>惑星連合本部を 置くのはどこか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsTourismBoard_Name</Label>
+    <String>惑星連合観光局</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsTourismBoard_Dec</Label>
+    <String>種族間の関係を促進し、 加盟文明の市民の見識を 深めるため、 惑星連合は銀河観光局の 設立を提案する。 これにより、 銀河各地のさまざまな 観光地が 広く知られるようになる。
+[COLOR=UIDefaultHighlight](観光のボーナスが 2倍になる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsTourismBoard_Question</Label>
+    <String>惑星連合観光局を 開設すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalaxyUnitedCelebration_Name</Label>
+    <String>銀河連帯祭</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalaxyUnitedCelebration_Dec</Label>
+    <String>惑星連合は、 銀河の市民に 自分たちがいかに 恵まれているかを 実感させるため、 1年にわたる祝祭の開催を 提案する。
+[COLOR=UIDefaultHighlight](全加盟文明に +10% 支持率のボーナス)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalaxyUnitedCelebration_Question</Label>
+    <String>銀河連帯祭を 開催すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicRedistributionAct_Name</Label>
+    <String>経済再分配</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicRedistributionAct_Dec</Label>
+    <String>惑星連合は、 一部の種族が連合の他の 種族を搾取して過度に 裕福になっていることを 懸念している。 そこで、 最も裕福な種族に 課税することを提案する。 得られた収益は残りの 加盟者に均等に 分配される。
+[COLOR=UIDefaultHighlight](国庫が最も 多い種族が、 クレジットの25%を 残りの加盟者に渡す)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EconomicRedistributionAct_Question</Label>
+    <String>経済再分配を行うべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticPeace_Name</Label>
+    <String>銀河の平和</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticPeace_Dec</Label>
+    <String>惑星連合は、 すべての 星間戦争をただちに 終結させることを 提案する。
+[COLOR=UIDefaultHighlight](戦争が終結し、 期間中は 宣戦布告できなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticPeace_Question</Label>
+    <String>銀河の平和を 実現すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarWarFine_Name</Label>
+    <String>星間戦争罰金</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarWarFine_Dec</Label>
+    <String>惑星連合は、 星間戦争の代償があまりに 大きくなり、 紛争に 巻き込まれていない種族を 含むすべての種族の経済に 影響を及ぼしていると 判断した。 そこで、 戦争を続けるすべての 加盟種族に課税することを 提案する。
+[COLOR=UIDefaultHighlight](交戦中の種族は国庫の 25%を罰金として 科され、 そのクレジットは 交戦していない加盟者に 分配される)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarWarFine_Question</Label>
+    <String>星間戦争罰金を 導入すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticGamesFund_Name</Label>
+    <String>銀河競技大会基金</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticGamesFund_Dec</Label>
+    <String>ローマ人にならい、 惑星連合は銀河規模の スポーツイベント「銀河競技大会」を提案する。 さまざまな種族が一堂に 会し、 6か月にわたって 既知のほぼすべての競技で 競い合う。 開催地に選ばれた 幸運な種族は、 経済的な利益を得られる。
+[COLOR=UIDefaultHighlight](選ばれた種族に 15%の経済ボーナス)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticGamesFund_Question</Label>
+    <String>銀河競技大会をどこで 開催すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalPreservationCouncil_Name</Label>
+    <String>文化保護評議会</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalPreservationCouncil_Dec</Label>
+    <String>加盟国間の緊張を 和らげるため、 惑星連合はコロニーが 帰属を 変えられないようにすることを提議する。
+[COLOR=UIDefaultHighlight](加盟者が 支配するコロニーは 影響力の影響を 受けなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>CulturalPreservationCouncil_Question</Label>
+    <String>文化保護評議会を 設置すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarPatentBoard_Name</Label>
+    <String>星間特許委員会</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarPatentBoard_Dec</Label>
+    <String>研究を促進するため、 惑星連合は 星間特許委員会の設立を 支持する。 これにより、 発明した種族は努力の 報酬として利益を 得られる。
+[COLOR=UIDefaultHighlight](テクノロジーを最初に 研究した加盟者は、 そのコストの25%を クレジットで受け取る)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarPatentBoard_Question</Label>
+    <String>星間特許委員会を 設置すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreedomOfTechnologyAct_Name</Label>
+    <String>技術の自由</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreedomOfTechnologyAct_Dec</Label>
+    <String>惑星連合は機会の均等化を 図るため、 すべての加盟者に、 全加盟者と 共有するテクノロジーを 1つずつ提供するよう 求める。
+[COLOR=UIDefaultHighlight](各加盟者から ランダムに選ばれた テクノロジーが、 他のすべての加盟者に 与えられる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>FreedomOfTechnologyAct_Question</Label>
+    <String>技術の自由法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsResearchFoundation_Name</Label>
+    <String>惑星連合研究財団</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsResearchFoundation_Dec</Label>
+    <String>成長と生活の質の向上を 促すため、 惑星連合は銀河全体での 知識の共有を 促進する研究財団への 資金提供を提議する。
+[COLOR=UIDefaultHighlight](加盟者は軍事以外の テクノロジーを 25%安く研究できる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>UnitedPlanetsResearchFoundation_Question</Label>
+    <String>惑星連合研究財団を 設立すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyExploitationPreventionAct_Name</Label>
+    <String>技術搾取防止</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyExploitationPreventionAct_Dec</Label>
+    <String>惑星連合は、 テクノロジーを 取引する種族が油断した 種族につけ込み、 そのテクノロジーを相手の 敵に仲介していることを 突き止めた。 そこで、 テクノロジーの仲介を 全面的に禁止することを 提案する。
+[COLOR=UIDefaultHighlight](テクノロジーを他の 種族に 転売できなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyExploitationPreventionAct_Question</Label>
+    <String>技術搾取防止法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyNonInterferenceAct_Name</Label>
+    <String>技術不干渉</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyNonInterferenceAct_Dec</Label>
+    <String>惑星連合は、 テクノロジー取引の急増が 加盟者の文化的発展を 妨げ、 文化の多様性よりも 均質化を助長し 始めていることを 懸念している。 そこで、 テクノロジーの取引を 全面的に禁止することを 提案する。
+[COLOR=UIDefaultHighlight](テクノロジーの 取引ができなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>TechnologyNonInterferenceAct_Question</Label>
+    <String>技術不干渉法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalProtectionAct_Name</Label>
+    <String>環境保護</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalProtectionAct_Dec</Label>
+    <String>惑星連合は、 銀河に残された手つかずの 惑星を守るため、 すべてのコロニー化の 凍結を求める。
+[COLOR=UIDefaultHighlight](加盟者は新たな惑星を コロニー 化できなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>EnvironmentalProtectionAct_Question</Label>
+    <String>環境保護法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DemilitarizationTreaty_Name</Label>
+    <String>非武装化</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DemilitarizationTreaty_Dec</Label>
+    <String>銀河の平和を促すため、 惑星連合は一定期間、 新たな兵器テクノロジーの 研究をすべて 禁止することを提議する。
+[COLOR=UIDefaultHighlight](未研究の 兵器テクノロジーは 期間中ロックされる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DemilitarizationTreaty_Question</Label>
+    <String>非武装化条約を 結ぶべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarTradeStimulusAct_Name</Label>
+    <String>星間貿易振興</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarTradeStimulusAct_Dec</Label>
+    <String>惑星連合は、 繁栄する星間平和が善意と 経済成長を促し、 すべての加盟者にとって 有益であると考えている。 そのため、 貿易許可の拡大を支持し、 各種族にそれぞれ 貿易ルートを 2本追加する。
+[COLOR=UIDefaultHighlight](加盟者の貿易ルートが 2本増える)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>InterstellarTradeStimulusAct_Question</Label>
+    <String>星間貿易振興法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiversityInTradeAct_Name</Label>
+    <String>貿易の多様性</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiversityInTradeAct_Dec</Label>
+    <String>惑星連合は、 排他的な貿易が文化の 孤島を生み、 銀河に争いの種をまくと 考えている。 多角化を促すため、 戦争中でないすべての 加盟者と貿易する種族に 経済的な報酬を 与えることを提案する。
+[COLOR=UIDefaultHighlight](各加盟者と 貿易ルートを 1本以上持つと、 貿易収入に50%の ボーナス)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DiversityInTradeAct_Question</Label>
+    <String>貿易の多様性法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticDomainAct_Name</Label>
+    <String>銀河領有権</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticDomainAct_Dec</Label>
+    <String>惑星連合は、 帝国の 境界内にある未コロニー 化惑星はその 帝国のものであると 考えている。 そこで、 他の種族がそれらを コロニー 化できないようにする 決議を提案する。
+[COLOR=UIDefaultHighlight](他のプレイヤーの 境界内にある惑星は コロニー 化できなくなる)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>GalacticDomainAct_Question</Label>
+    <String>銀河領有権法を 制定すべきか?</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefiantRaceRemoval_Name</Label>
+    <String>反抗種族の排除</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefiantRaceRemoval_Dec</Label>
+    <String>惑星連合のすべての 勢力は、 惑星連合に 反抗するあらゆる勢力を 銀河から一掃することを 永遠に 誓わなければならない。
+[COLOR=UIDefaultHighlight](全加盟者が、 惑星連合に反抗する者に 宣戦布告する)[/COLOR]</String>
+  </StringTable>
+ 
+  <StringTable>
+    <Label>DefiantRaceRemoval_Question</Label>
+    <String>反抗種族排除法を 制定すべきか?</String>
+  </StringTable>
+ 
+</StringTableList>

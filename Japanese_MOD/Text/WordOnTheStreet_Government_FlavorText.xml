@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+
+<FlavorTextDefs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+
+<!-- Government High Morale -->
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_HIGHMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>{LEADERNAME:1}を支持する集会を 計画しているんだ!</Text>
+			<Text>{PLANETNAME:1}で搾取できる美味しい 新種の動物が 見つかったんだってさ。 よかったね。</Text>
+			<Text>{PLAYERFACTIONLONG:1}は銀河一の文明だ。 もしかしたら他の銀河を 含めても。</Text>
+			<Text>{PLANETNAME:1}は美しい。 {LEADERNAME:1}にちなんだ名前に 変えるべきだと思う。</Text>
+			<Text>{PLAYERFACTIONLONG:1}で暮らせない 異星人がかわいそう。 何を逃しているか 分かってないんだから。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>この連立政権は時間を 無駄にしている。 {LEADERNAME:1}を権力の座に 戻さなきゃ!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>ここ{PLANETNAME:1}は本当に気に 入ってる。 手つかずの自然が 残っていて。 次の丘の向こうに 何があるか 分からないのもいい。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>みんな文句を 言うのはやめるべきだ。 今は非常時で、 当局がちゃんと 対処してるんだから。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}が最高なのは、 みんなで一緒に 頑張っているからだ。 反対する奴は太陽に 撃ち込まれればいい。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は賢く力強い。 政敵がみんな謎の失踪を 遂げてくれてよかった。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は賢明で公正だ。 こんなに 思いやりのある 統治者がいて私たちは 幸運だ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}の兵士たちが パリッとした制服で パレードしているのを 見るのはいいものだ。</Text>
+			<Text>この銀河で見てきた 他のどの惑星も{PLANETNAME:1}には 及ばない。 まもなく、 我々がこの哀れな銀河を 支配するのだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>早く大人になって軍団に 志願したい! {LEADERNAME:1}を讃えよ! その敵に死を!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>辺境からは 良い知らせばかりだ。 {PLAYERFACTIONLONG:1}に住んでいることが 誇らしい。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>もっと 裕福になりたいなら、 もっと働くべきだ。 {PLANETNAME:1}は絶好調だよ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>銀河の誰もが我々の強さを 分かっている。 我々が 言いなりにならないことも 知っている。 だが同時に、 我々が決して 侵略者にはならないことも 知っている。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>かつてないほど 稼げている。 {LEADERNAME:1}は確かに私たちを 正しい道に導いてくれた。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>文句を 言う奴はただ 嫉妬しているだけさ。 我々は知性ある者が 知性ある者を 支配するという自然の 秩序に従っている。 そしてそのおかげで栄光に 輝いているのだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は{PLANETNAME:1}の管理を 見事にこなしている。 その本性が何であれ、 私たちの好む暮らし 方をよく分かっている。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}の外から引っ 越してきたばかりなの。 期待以上によかったわ。 みんなとても 温かく迎えてくれて。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>毎晩夜空を見上げて 微笑むんだ。 あの星々がいつか全て{LEADERNAME:1}の 名の下に手に入ると 知っているから。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>まともな指導者が 統治する前の {PLANETNAME:1}がどれほど 非効率だったか、 考えるとばかばかしくなる。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>{PLANETNAME:1}にまた栄光ある一日が 訪れた。 定められたとおりに。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>統一体は良好である。 統一体はあらゆる 事柄における統一体の 進歩を承認する。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>不満は何もない。 昔、 不満がある男の話を 聞いたことがあるが、 その後どこかへ 行ってしまった。 よかった。</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_MIDMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>ここだけの話、 {LEADERNAME:1}はどうなんだろう。 守れない 約束ばかりしているし。</Text>
+			<Text>{LEADERNAME:1}を信頼している。 政府をまとめ 続けられるだけの 強さがあるといいんだが。</Text>
+			<Text>{PLANETNAME:1}はひどく設備不足だ。 {PLAYERFACTIONLONG:1}の他の地域に 置いていかれている 気がすることがよくある。</Text>
+			<Text>全体的にかなり順調だ。 完璧ではないけど。 でも物事が 完璧であることを 期待する人は 現実的じゃない。</Text>
+			<Text>少しは好転してきた。 でも{LEADERNAME:1}はまだ気を 緩めるべきじゃない。 まだ改善の余地はある。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>連立政権に移行した時は 心配したけど、 意外なほどうまくいっている。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>植民ばかりに力を 入れていることの問題は、 人をただの数字だと 思っていることだ。 本物の人生があちこちに 振り回されているんだぞ!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は、 私たち一般市民に 課されているこの制限を 我慢しなくていいらしい。 非常時だって? 笑わせるな。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>いとこが言うには、 {PLANETNAME:1}にはここよりずっと 多くの 公共施設があるらしい。 本当? そんなこと許されるの?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は約束ばかりで実行が 伴わない。 こんな調子で銀河を手に 入れられると 思っているのか?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>また別の星系を 征服するつもり? いつかは今あるもので 満足すべきなんじゃないかな。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>最近また惑星を 屈服させた? {PLANETNAME:1}から出て行きたいんだ。 理由はいろいろあってね。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>この戦争はいつまで 続くの? この狂気でどれだけの 子供を失うの? こんなことは 続けられない。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>{PLANETNAME:1}で聞くのが 良い知らせばかりなのを 怪しいと思っているのは 私だけ?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>マーク3020を 買ったばかりなのに、 もう3021が出た。 買いたくはないけど、 買わずにいられる?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>あまりウケる 意見じゃないのは 分かってるけど、 {LEADERNAME:1}の政府は 基本的にまあまあうまくやってると思う。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>最近商売がうまくいってない。 何かがおかしい。 きっと誰かが{PLANETNAME:1}の コロニー政府から甘い汁を 吸ってるんだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}が世論調査を? そうかい。 どうせ地元の貴族の 話しか聞かないんだろう。 そして地元の貴族は 私たちの 話なんか聞きやしない。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}が私たち自身より先に 私たちの望みを 知っているのは妙だ。 悪くはない。 ただ妙なだけ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}がどんな脅威に 直面しようと、 根本原則を 曲げてはならない。 最近その決意が 揺らいでいるのが心配だ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}はここまで私たちを 導いてくれた。 革命の話は控えて、 もう少し先まで 導いてくれると信じよう。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>{PLANETNAME:1}にはもっと大学が 必要だ。 それがなければ、 子供たちは 二級市民になる運命だ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>ここだけの話、 ここの兄弟姉妹は故郷の 星にいた頃より少し 信仰心が薄いんだ。 高位聖職者たちは彼らを 甘やかしすぎだ!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>統一体は 最近苦戦している。 統一体にはそれが分かる。 統一体はもっと 良くならねばならないと 知っている。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>先日、 ここ{PLANETNAME:1}で欠陥を見つけた。 指導者たちが 対処しているといいのだが。</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+	
+	<FlavorTextDef>
+		<InternalName>WORDONTHESTREET_GOVERNMENT_LOWMORALE</InternalName>
+		<FlavorTextOption>
+			<Text>{LEADERNAME:1}を支持しているけど、 そうしているのは 私だけみたいな気がする。</Text>
+			<Text>{PLANETNAME:1}はひどい有様だ! 政府は優先順位を 間違えている。 誰のせいなんだ?</Text>
+			<Text>{PLANETNAME:1}は醜悪だ。 {LEADERNAME:1}にちなんだ名前に 変えるべきだと思う。</Text>
+			<Text>{PLAYERFACTIONLONG:1}ではうまくいっていない。 そう思っているのは 私だけじゃない!</Text>
+			<Text>この果てしない事故や 災害はもう長く 続きすぎだ。 誰かが止めなきゃ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Coalition</ListenerGovernment>
+			</Requirements>
+			<Text>{PLAYERFACTIONLONG:1}は機能不全だ。 この連立は長くは 持たない。 そうなったら 私たちはどうなるんだ?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Colonial</ListenerGovernment>
+			</Requirements>
+			<Text>間に合わせの施設にも、 野獣の襲撃にも、 妙に味気ない 食事にももううんざりだ。 辺境暮らしには 飽き飽きした。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>EmergencyCoalition</ListenerGovernment>
+			</Requirements>
+			<Text>非常事態っていつまで 続くんだ? {PLANETNAME:1}は日に日に ピリピリしてきている。 誰かが キレるんじゃないかと 心配だ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Communion</ListenerGovernment>
+			</Requirements>
+			<Text>隣人たちが 地域協同組合にできる 限りの貢献をしていない。 匿名の通報制度をもっと 充実させるべきだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Empire</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は怪物だ。 待て。 それを書き留めてるのか? やめろ、 やめてくれ!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Kingdom</ListenerGovernment>
+			</Requirements>
+			<Text>生まれてからずっと{PLANETNAME:1}で 暮らしてきたけど、 見てよ、 手元にはほとんど何も 残ってない。 稼いだものは全部地主に 持っていかれる。 私の取り分は?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Imperial</ListenerGovernment>
+			</Requirements>
+			<Text>銀河のどの惑星も {PLANETNAME:1}よりましだ。 全部征服してくれるのはありがたい。 ここから出て 行きたいからね。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Jihad</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は敵のことばかりじゃなく、 もっと建設に力を 入れるべきだ。 {PLANETNAME:1}はめちゃくちゃだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Oligarchy</ListenerGovernment>
+			</Requirements>
+			<Text>本当に思っていることを 話してもいいけど、 どうせ 記事にはしないでしょう。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Plutocracy</ListenerGovernment>
+			</Requirements>
+			<Text>スラムで人がばたばた 死んでいると文句を 言ったら、 生命保険を 売りつけられた。 買ったけど、 やっぱりおかしいと思う。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Republic</ListenerGovernment>
+			</Requirements>
+			<Text>前回のコロニー選挙の 結果を、 独立した監査人に 調べてもらう必要がある。 何か怪しいことがあった。 この政府がそんなに 好かれているはずがない。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Objectivism</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}はペテン師だ! この制度は奴とその 取り巻きだけを 利するものだ! 本当の搾取者は奴らだ!</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Aristocracy</ListenerGovernment>
+			</Requirements>
+			<Text>家族の大半が 新しいコロニーに連れて 行かれてから、 {PLANETNAME:1}が好きじゃなくなった。 今はここがすごく空っぽに 感じる。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Singularity</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は間違っている! {LEADERNAME:1}は完璧じゃない! なぜ誰も私の話を 聞かないんだ?</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Federation</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は権力の座に 長く居すぎだと思う。 考えが古臭い。 変化が必要だ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Monarchy</ListenerGovernment>
+			</Requirements>
+			<Text>昔の故郷の星には、 選挙で選ばれた 指導者がいる 政府があったそうだ。 本物のね。 今いる{LEADERNAME:1}の 操り人形じゃなくて。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Scientific</ListenerGovernment>
+			</Requirements>
+			<Text>ああ、 書類上の経歴はとても 立派だけど、 {LEADERNAME:1}がこの銀河で何が 起きているか本当に 理解しているかは 怪しいね。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Theocracy</ListenerGovernment>
+			</Requirements>
+			<Text>{LEADERNAME:1}は弱い。 天に選ばれようが 選ばれまいが、 変化の時だ。 別の者が選ばれればいい。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Unity</ListenerGovernment>
+			</Requirements>
+			<Text>私...... 統一体は時々、 統一体以前の時代が 懐かしくなる。 統一体にも欠点はある。 誰の目にも明らかだ。</Text>
+		</FlavorTextOption>
+
+		<FlavorTextOption>
+			<Requirements>
+				<ListenerGovernment>Utopian</ListenerGovernment>
+			</Requirements>
+			<Text>全てが完璧で良くて、 それは良いことで、 私は承認していて...... 引っ越そうかと 考えている。 全てが完璧なら、 何をすればいいの?</Text>
+		</FlavorTextOption>
+
+	</FlavorTextDef>
+
+</FlavorTextDefs>
