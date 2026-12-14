@@ -7,7 +7,7 @@ SF宇宙4Xゲーム『Galactic Civilizations III』（Steam版 4.5.3）の非公
 
 ## ダウンロード
 
-[Releases](../../releases/latest) から `GalCiv3_Japanese_v2.0.zip` をダウンロードしてください。
+[Releases](../../releases/latest) から `GalCiv3_Japanese_v2.1.zip` をダウンロードしてください。
 
 ## 特徴
 
@@ -19,14 +19,15 @@ SF宇宙4Xゲーム『Galactic Civilizations III』（Steam版 4.5.3）の非公
 ## 必要なもの
 
 - Steam版 Galactic Civilizations III（バージョン 4.5.3）
-- Python 3（https://www.python.org/ 。インストール時に「Add python.exe to PATH」にチェック）
+- Windows 10 / 11（インストーラーは Windows 標準の PowerShell で動きます。Python などは不要です）
 
 ## 導入方法
 
 1. ゲームを一度起動し、OPTIONS → GAMEPLAY → Enable Mods にチェックを入れて終了します（初回のみ）。
-2. ZIP を展開し、`GalCiv3_日本語化インストーラー.py` をダブルクリックします。
-   ゲームフォルダが見つからない場合は、`GalCiv3.exe` をこのファイルにドラッグ＆ドロップします。
-3. メニューで `1` を選びます。
+2. ZIP を展開し、`インストール.bat` をダブルクリックします。
+   「Windows によって PC が保護されました」と出たら「詳細情報」→「実行」を押します。
+   ゲームフォルダが見つからない場合は、`GalCiv3.exe` を `インストール.bat` にドラッグ＆ドロップします。
+3. ゲームを終了した状態で、メニューの `1` を選びます。
 4. Steam からゲームを起動します。初回はフォントの準備に少し時間がかかります。
 
 Steam のアップデート後に日本語が表示されなくなった場合は、手順 2〜3 をもう一度行ってください。
@@ -42,12 +43,18 @@ Steam のアップデート後に日本語が表示されなくなった場合�
 ## 構成
 
 ```
-GalCiv3_日本語化インストーラー.py  インストーラー
+インストール.bat                   インストーラーの起動用
+installer/GalCiv3_JP_Installer.ps1 インストーラー本体 (PowerShell)
 README.txt                         利用者向けの説明
 Japanese_MOD/Text/                 翻訳テキスト (XML)
 Fonts/                             日本語フォント、フォント定義、OFL ライセンス
 docs/固有名詞.md                   固有名詞・主要用語の対訳表
 ```
+
+## 更新履歴
+
+- v2.1: インストーラーを PowerShell 版に置き換え、Python が不要になりました。翻訳テキストは v2.0 と同じです。
+- v2.0: 初公開。
 
 ## 注意
 
