@@ -14,7 +14,7 @@
 param([string]$Target = "")
 
 $ErrorActionPreference = "Stop"
-$VERSION = "2.1"
+$VERSION = "2.1.1"
 $MOD_NAME = "Japanese_MOD"
 $PKG = Split-Path -Parent $PSScriptRoot          # ZIP を展開したフォルダ
 $BACKUP_DIRNAME = "_GalCiv3_日本語化_backup"
@@ -60,6 +60,14 @@ $FONT_CACHE_DIR = Join-Path $PD "Stardock\Galactic Civilizations III - Retributi
 # ---------------------------------------------------------------- utilities
 
 function Wait-Exit { Write-Host ""; Read-Host "Enter で終了" | Out-Null }
+
+# Get-FileHash は環境によって読み込めないことがあるため .NET で計算する
+function Get-Sha256([string]$path) {
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    $fs = [System.IO.File]::OpenRead($path)
+    try { return ([BitConverter]::ToString($sha.ComputeHash($fs)) -replace '-', '') }
+    finally { $fs.Dispose(); $sha.Dispose() }
+}
 
 function Test-BytesAt([byte[]]$data, [int]$off, [byte[]]$pat) {
     if ($off + $pat.Length -gt $data.Length) { return $false }
@@ -135,7 +143,7 @@ function Invoke-PatchExe([string]$game) {
         $known = @(, $RANGE_ORIGINAL) + $RANGE_OTHER_JP
         if (-not ($known | Where-Object { Test-BytesAt $data $RANGE_OFFSET $_ })) { throw "GalCiv3.exe の文字範囲を特定できません。`nSteam の「ゲームファイルの整合性を確認」で元に戻してから再実行してください。" }
     }
-    if ((Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash -eq $EXE_SHA256_453) {
+    if ((Get-Sha256 $exe) -eq $EXE_SHA256_453) {
         Backup-Once $exe (Join-Path (Get-BackupDir $game) "GalCiv3.exe")
     }
     $changed = $false

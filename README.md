@@ -7,7 +7,7 @@ SF宇宙4Xゲーム『Galactic Civilizations III』（Steam版 4.5.3）の非公
 
 ## ダウンロード
 
-[Releases](../../releases/latest) から `GalCiv3_Japanese_v2.1.zip` をダウンロードしてください。
+[Releases](../../releases/latest) から `GalCiv3_Japanese_v2.1.1.zip` をダウンロードしてください。
 
 ## 特徴
 
@@ -53,6 +53,7 @@ docs/固有名詞.md                   固有名詞・主要用語の対訳表
 
 ## 更新履歴
 
+- v2.1.1: PowerShell 7 から起動したときにインストーラーが止まる不具合を修正しました。翻訳テキストは v2.1 と同じです。
 - v2.1: インストーラーを PowerShell 版に置き換え、Python が不要になりました。翻訳テキストは v2.0 と同じです。
 - v2.0: 初公開。
 
