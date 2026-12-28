@@ -7,7 +7,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BenevolentPyramid_Name</Label>
-    <String>慈悲深い</String>
+    <String>慈悲</String>
   </StringTable>
   <StringTable>
     <Label>BenevolentPyramid_Dec</Label>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MercilessTier2_Dec</Label>
-    <String>労働力の動機付けは、 悪意の文明が 早くから習得する技術だ。 高い生産を上げるのは 厳しいかもしれないが、 それだけの価値はある。</String>
+    <String>労働者を 奮い立たせる技術は、 悪意の文明が 早くから身につける。 生産量を高めるのは 大変だが、 それだけの価値はある。</String>
   </StringTable>
  
   <StringTable>

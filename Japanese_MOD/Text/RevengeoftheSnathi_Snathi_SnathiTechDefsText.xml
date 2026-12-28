@@ -24,11 +24,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiColonizationTech_ShortDec</Label>
-    <String>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</String>
+    <String>コロニーモジュールと 基本的な[BR]コロニー施設を 建設できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiColonizationTech_Dec</Label>
-    <String>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 他の惑星に足が 踏み入れられている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</String>
+    <String>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 現に我々は他の惑星に足を 踏み入れている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoIndustrializationTech_Name</Label>
@@ -36,7 +36,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoIndustrializationTech_ShortDec</Label>
-    <String>改良型のコロニー建物を 建設できる。</String>
+    <String>改良型のコロニー施設を 建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoIndustrializationTech_Dec</Label>
@@ -124,7 +124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiManufacturingFocus1_Dec</Label>
-    <String>製造拠点を軍事生産に 特化させれば、 こちらに目を 光らせている者には、 かなり友好的でない メッセージとして 伝わるだろう。 だが、 適応迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
+    <String>製造拠点を軍事生産に 特化させれば、 こちらの動向を 注視する者には、 かなり敵対的な姿勢と 映るだろう。 だが、 適応迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiManufacturingFocus2_ShortDec</Label>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIndustrialMastery1_Dec</Label>
-    <String>軍事の製造工程から、 最後に残された効率を 少しずつ絞り出している。 我々の文明そのものが、 徐々に戦争機械と 化しつつある。</String>
+    <String>軍需品の製造工程に 残された改善の余地を 少しずつ探っている。 我々の文明そのものが、 徐々に戦争の機械と 化しつつある。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIndustrialMastery2_Name</Label>
@@ -172,7 +172,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIndustrialMastery2_ShortDec</Label>
-    <String>社会の製造能力を高める。</String>
+    <String>社会生産能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIndustrialMastery2_Dec</Label>
@@ -208,7 +208,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization1_ShortDec</Label>
-    <String>コロニーの製造を増やす</String>
+    <String>コロニーの製造能力を 高める</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization1_Dec</Label>
@@ -224,7 +224,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization2_Dec</Label>
-    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 農場の出力を大幅に 高められた。</String>
+    <String>分子製造の技法を 使うことで、 資源や費用を追加せずに 農場の生産量を大幅に 増やせた。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization3_Name</Label>
@@ -232,11 +232,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization3_ShortDec</Label>
-    <String>コロニーの研究の出力を 増やす。</String>
+    <String>コロニーの研究力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMolecularSpecialization3_Dec</Label>
-    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 研究施設の出力を大幅に 高められた。</String>
+    <String>分子製造の技法を 使うことで、 資源や費用を追加せずに 研究施設の成果を大幅に 高められた。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIndustrialReplicationTech_Name</Label>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPlanetaryImprovement_ShortDec</Label>
-    <String>民間施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>民間施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPlanetaryImprovement_Dec</Label>
@@ -448,7 +448,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPlanetarySpecialization2_ShortDec</Label>
-    <String>人口の成長を高める。</String>
+    <String>人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPlanetarySpecialization2_Dec</Label>
@@ -484,7 +484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalOptimization2_Dec</Label>
-    <String>異星で食料を育てる経験を 積んだことで、 農業エンジニアは コロニーの設立前に、 そこで 必要になる農業機材を 予測できるようになった。 これにより立ち上げの コストが下がる。</String>
+    <String>異星で作物を育てる経験を 積んだことで、 農業エンジニアは コロニーの設立前に、 そこで 必要になる農業機材を 予測できるようになった。 これにより立ち上げの コストが下がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalOptimization3_ShortDec</Label>
@@ -508,7 +508,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFarmingFocus1_Dec</Label>
-    <String>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
+    <String>異星の土壌に 含まれる微生物は、 栄養素に対して我々が 見慣れた微生物とは 異なる反応を示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFarmingFocus2_ShortDec</Label>
@@ -536,7 +536,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLosslessFarming_Dec</Label>
-    <String>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 それを 少々鼻にかけるようになってきている。</String>
+    <String>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 今では手が汚れるのを少し 嫌がるほどだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalMastery1_ShortDec</Label>
@@ -552,7 +552,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalMastery2_ShortDec</Label>
-    <String>農場が人口の成長を 高める。</String>
+    <String>農場が人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalMastery2_Dec</Label>
@@ -564,7 +564,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSlaveringRecycling_ShortDec</Label>
-    <String>食料生産と人口の成長を 強化する</String>
+    <String>食料生産を増やし、 人口増加を促す</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSlaveringRecycling_Dec</Label>
@@ -584,7 +584,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEnvironmentOptimization1_Dec</Label>
-    <String>製造部門の大量の エネルギーと資源の需要に 合わせて環境改変を 調整することで、 生産の向上が見込める。 そして、 環境の減少も。</String>
+    <String>製造部門が 求める膨大なエネルギーや 資源を 確保できるよう環境改変を 調整すれば、 生産は向上する見込みだ。 自然環境は減るだろうが。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEnvironmentOptimization2_ShortDec</Label>
@@ -612,7 +612,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiColonizationFocus1_Dec</Label>
-    <String>水生型惑星での生活の 困難に 取り組んだ経験により、 そこでの暮らしを文明内の 他の場所とほぼ同じくらい 快適にできるようになった。 水泳帽の着用義務も 撤廃された。</String>
+    <String>海洋惑星での生活の困難に 取り組んだ経験により、 そこでの暮らしを文明内の 他の場所とほぼ同じくらい 快適にできるようになった。 水泳帽の着用義務も 撤廃された。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiColonizationFocus2_Dec</Label>
@@ -620,7 +620,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiColonizationFocus3_Dec</Label>
-    <String>高価で 大がかりな水リサイクル 技術が必要だったが、 不毛型惑星での生活は 今やほかの 場所とほぼ同じくらい 生産的になった。 カテーテルの 着け心地もずいぶん 良くなった。</String>
+    <String>高価で、 入植者の体に 大きな負担をかける水の 再利用技術が 必要だったが、 不毛型惑星での生産性は 今やほかの 場所とほぼ変わらない。 カテーテルの 着け心地もずいぶん 良くなった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAtmosphericCleansing_ShortDec</Label>
@@ -672,7 +672,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEngineeringTech_ShortDec</Label>
-    <String>ハイパードライブや 小型船体が [BR]構築できるようになる。</String>
+    <String>ハイパードライブや 小型船体を [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEngineeringTech_Dec</Label>
@@ -736,7 +736,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIonOptimization3_Dec</Label>
-    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+    <String>ハイパードライブは 年々小型化し、 効率も上がっている。 エンジンに必要な場所が 減れば、 ほかに使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiWarpFieldTheory_ShortDec</Label>
@@ -768,7 +768,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiWarpFieldFocus3_Dec</Label>
-    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さなフィールド 発生装置でも、 かさばる旧型と同じ効果を 得られる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHyperwarpWaves_ShortDec</Label>
@@ -880,7 +880,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEnergyFieldFocus1_Dec</Label>
-    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+    <String>技術者たちは、 つまみを一つ回して出力を 上げると、 センサーが少し遠くまで 届くことを発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEnergyFieldFocus2_ShortDec</Label>
@@ -956,7 +956,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiScavengingSpecialization1_Dec</Label>
-    <String>回収した敵の 艦船をいくつか慎重に 分解すると、 楽しい新技をいくつか 学べることが分かった。 これで研究の倍率が 大きく上がるはずだ。</String>
+    <String>回収した敵の 艦船をいくつか慎重に 分解すれば、 面白い新技術をいくつか 学べると分かった。 これで研究が大幅に 速まるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiScavengingSpecialization2_Name</Label>
@@ -980,7 +980,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiScavengingSpecialization3_Dec</Label>
-    <String>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する新しく刺激的な 方法を見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</String>
+    <String>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する画期的な方法を 見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCreativeRecycling_Name</Label>
@@ -992,7 +992,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCreativeRecycling_Dec</Label>
-    <String>艦隊は敵の艦船の スカベンジにすっかり 熟達し、 それらの艦船を リサイクルするより良い 方法を見つけた。 これにより、 すべてのコロニーで製造が 大幅に向上した。</String>
+    <String>艦隊は敵艦の スカベンジにすっかり 熟達し、 回収した 艦をよりうまく再利用する 方法も見つけた。 これにより、 すべてのコロニーの 製造能力が大幅に 向上した。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiUltimateScavengers_Name</Label>
@@ -1004,11 +1004,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiUltimateScavengers_Dec</Label>
-    <String>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は全期間で 最高に達している。</String>
+    <String>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は過去最高に 達した。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoArcheology_ShortDec</Label>
-    <String>プリカーサー研究を 増やし、 アセンションへの道を 開く。</String>
+    <String>プリカーサー研究を 促進し、 アセンションへの道を 開く。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoArcheology_Dec</Label>
@@ -1016,7 +1016,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorStudies_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorStudies_Dec</Label>
@@ -1048,15 +1048,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorExploitation_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorExploitation_Dec</Label>
-    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
+    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサー研究の 専門家を配置した 専用施設を建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorEngineering_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorEngineering_Dec</Label>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorUnderstanding_ShortDec</Label>
-    <String>プリカーサー研究を 増やす。 文明がアセンションに 備える。</String>
+    <String>プリカーサー研究を 促進し、 文明がアセンションに 備えられるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPrecursorUnderstanding_Dec</Label>
@@ -1092,7 +1092,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLifeSupportOptimization2_Dec</Label>
-    <String>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+    <String>生命維持装置の 製造コストはしばしば 削らざるを得ないが、 あまり 大っぴらにはしたくない。 ただでさえ宇宙艦隊の 新兵集めには 苦労しているのだから。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLifeSupportOptimization3_ShortDec</Label>
@@ -1132,7 +1132,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSupportFieldFocus3_Dec</Label>
-    <String>最新世代の 効率的な フィールドジェネレーターを使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</String>
+    <String>最新世代の 効率的なフィールド 発生装置を使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPromethionSupportSystems_ShortDec</Label>
@@ -1168,15 +1168,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalManufacturing_ShortDec</Label>
-    <String>改良された製造施設と 小型船体を 建造できるようになる。</String>
+    <String>改良型の製造施設を 建設でき、 小型船体を 建造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalManufacturing_Dec</Label>
-    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出す最初の 一歩が常に最大の 一歩なのだ。</String>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力井戸から抜け出す 最初の一歩が、 やはりいちばん大きな 一歩だった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization1_ShortDec</Label>
-    <String>造船所の製造を増やす。</String>
+    <String>造船所の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization1_Dec</Label>
@@ -1184,7 +1184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization3_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization3_Dec</Label>
@@ -1236,7 +1236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLargeScaleConstruction_Dec</Label>
-    <String>大型の船体を造るのは、 ただ中身を増やすよりも 手間がかかる。 加速の際に 崩壊しないようにするのは 大きな課題だ。 そして、 加速の際に乗組員が崩れ 落ちないようにする 座席も、 意外な難題だった。</String>
+    <String>大型の船体を造るには、 ただ部品を 増やせばいいわけではない。 加速時に船体が 壊れないようにするのは 大きな課題だ。 乗組員が加速に 耐えられる座席を 用意するのも、 意外な難題だった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalConstructionFocus1_ShortDec</Label>
@@ -1276,7 +1276,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHullMastery2_Dec</Label>
-    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 その費用の安さだ。 我々ほど安上がりに敵を 脅かした者はいない。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHullMastery1_ShortDec</Label>
@@ -1312,7 +1312,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCarrierTech_ShortDec</Label>
-    <String>空母モジュールを 構築できる[BR]ようになる。</String>
+    <String>空母モジュールを 製造できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCarrierTech_Dec</Label>
@@ -1336,7 +1336,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarLogistics_ShortDec</Label>
-    <String>採掘施設の建造が 可能になる。 兵站が増加する。</String>
+    <String>採掘施設の建設が 可能になる。 兵站能力が向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarLogistics_Dec</Label>
@@ -1344,7 +1344,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLogisticalOptimization1_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLogisticalOptimization1_Dec</Label>
@@ -1364,15 +1364,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFleetLogisticsTech_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFleetLogisticsTech_Dec</Label>
-    <String>海軍作戦を複数の 艦艇からなる大艦隊にまで 拡大したことで、 兵站上の 新たな課題がいくつも 生じたが、 ようやく 対処できるようになってきた。 少なくとも、 酸素を積まずに艦船を 送り出すことはもうないだろう。</String>
+    <String>宇宙艦隊の作戦規模を 拡大し、 多数の 艦船からなる大艦隊を 運用するようになった 結果、 兵站上の 新たな課題がいくつも 生じた。 ようやく 対処できるようになってきたところだが、 酸素を積まずに艦船を 送り出すことは、 今度こそ絶対にない。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDeepSpaceLogistics_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDeepSpaceLogistics_Dec</Label>
@@ -1380,15 +1380,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticLogistics_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticLogistics_Dec</Label>
-    <String>大規模兵站における我々の 熟達ぶりは、 銀河の羨望の的だ。 まあ、 兵站に熱を上げる一部の 銀河の、 だが。</String>
+    <String>大規模な兵站を 使いこなす我々は、 銀河中の羨望の的だ。 まあ、 銀河のうち兵站に 夢中な人々の間では、 だが。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarMining_ShortDec</Label>
-    <String>採掘施設の建造が 可能になる。</String>
+    <String>採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarMining_Dec</Label>
@@ -1396,7 +1396,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHighEfficiencyMining_ShortDec</Label>
-    <String>改良型採掘施設の建造が 可能になる。</String>
+    <String>改良型採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHighEfficiencyMining_Dec</Label>
@@ -1404,7 +1404,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiResourceExtraction_ShortDec</Label>
-    <String>高度な採掘施設の建造が 可能になる。</String>
+    <String>高度な採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiResourceExtraction_Dec</Label>
@@ -1412,7 +1412,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLosslessMining_ShortDec</Label>
-    <String>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</String>
+    <String>採掘対象を絞った [BR]資源抽出モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLosslessMining_Dec</Label>
@@ -1452,7 +1452,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeapons_Dec</Label>
-    <String>光であれ、 粒子であれ、 その両方であれ、 大量のものを一か所へ 突然送り込むことには、 実にすさまじい 破壊力がある。</String>
+    <String>光であれ粒子であれ、 その両方であれ、 大量に一か所へ一気に 送り込めば、 すさまじい破壊力を 発揮する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponOptimization1_ShortDec</Label>
@@ -1460,7 +1460,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponOptimization1_Dec</Label>
-    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器の ダメージ出力を 高められるようになった。</String>
+    <String>集束クリスタルに 使う高透明度の素材が 新しくなり、 ビーム兵器の威力を 高められるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponOptimization2_ShortDec</Label>
@@ -1468,7 +1468,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponOptimization2_Dec</Label>
-    <String>ビーム兵器が 安くなることは 決してないだろう。 だが規模の経済が働き、 これらの兵器に 欠かせない拡大・ 集束装置の価格は 下がりつつある。</String>
+    <String>ビーム兵器はこれからも 高価だが、 規模の経済が働き、 これらの兵器に 欠かせない増幅・ 集束装置の価格は 下がった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponOptimization3_ShortDec</Label>
@@ -1556,7 +1556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBeamWeaponAugmentation_Dec</Label>
-    <String>ビームの エネルギー貯蔵システムの 容量は、 外部からの場によって 増強できることがわかった。 これによりビームの出力を 高められる。 この場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
+    <String>ビーム兵器の エネルギー貯蔵容量は、 外部の力場で 増やせることが分かった。 これによりビームの出力を 高められる。 この力場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHighEnergyTransfer_ShortDec</Label>
@@ -1584,7 +1584,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMissileOptimization1_ShortDec</Label>
-    <String>ミサイル兵器の発射速度を 上げる。</String>
+    <String>ミサイル兵器の連射速度を 上げる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMissileOptimization1_Dec</Label>
@@ -1596,7 +1596,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMissileOptimization2_Dec</Label>
-    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 それが今、 さらに 少しだけ高くなった。</String>
+    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 今ではその 費用対効果がさらに少し 上がった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMissileOptimization3_ShortDec</Label>
@@ -1660,7 +1660,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPayloadMastery2_Dec</Label>
-    <String>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
+    <String>着弾直前の進路調整を 力場で行う、 新しい誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPhotonTorpedos_ShortDec</Label>
@@ -1708,7 +1708,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticWeapons_Dec</Label>
-    <String>実体弾には、 どこか素朴で 誠実なところがあると 思わないか? しかも巨大な電磁石の 一団の助けを借りて、 極めて高速な弾体を 扱えるようになった。</String>
+    <String>実体弾には、 どこか素朴で 正直なところがあると 思わないか? 巨大な電磁石をいくつも 使い、 今や極めて高速で弾体を 飛ばせる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticOptimization1_ShortDec</Label>
@@ -1764,7 +1764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticAccelerationFocus3_Dec</Label>
-    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 どこに積むにせよ、 今までよりたくさん積み 込める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGravitonThrower_ShortDec</Label>
@@ -1780,7 +1780,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticMastery1_Dec</Label>
-    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+    <String>「キネティック 兵器をもっと 速く作る」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 実際、 今ではかなり速く安く 作っている。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticMastery2_ShortDec</Label>
@@ -1804,7 +1804,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSingularityDrivers_Dec</Label>
-    <String>キネティック兵器技術の 頂点。 着弾の直後に崩壊して 出現するマイクロ特異点を 撃ち出す。 避けられない者にとっては 悪い知らせーーいや、 最悪の知らせだ。</String>
+    <String>キネティック兵器技術の 頂点。 撃ち出された弾は、 着弾直後に収縮して 微小な特異点となる。 避けられない者にとっては 凶報、 それも最悪の知らせだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiKineticAugmentation_ShortDec</Label>
@@ -1828,7 +1828,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInertialMagnification_Dec</Label>
-    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 密度の低い部分を 作ってひび割れを起こし、 構造全体を 粉砕することもある。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMilitarizationTech_ShortDec</Label>
@@ -1972,7 +1972,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPlanetaryDefenseDome_Dec</Label>
-    <String>利用可能な資源と エネルギーを地上の [BR]構造物に使用して、 非常に多くの冗長層を [BR]備えた シールド・ドームを 建設できるように[BR]なる。 これにより、 軌道上のあらゆる爆撃に [BR]対して実質的に 無敵になる。</String>
+    <String>地上の 施設なら豊富な資源と エネルギーを [BR]使えるため、 いくつもの予備の防護層を [BR]備えた シールド・ドームを 建設できる。 [BR]これにより、 あらゆる軌道爆撃に [BR]対して実質的に 無敵になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDefenseSystemTech_ShortDec</Label>
@@ -1980,7 +1980,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDefenseSystemTech_Dec</Label>
-    <String>艦のクルーは 悪名高いほど柔らかく、 真空の中で動く艦では 守るのが難しい。 だが何か手を 打たなければ、 彼らは艦に 乗らなくなるだろう。</String>
+    <String>艦の乗員は何しろ生身で、 真空を行く艦内では 守るのが難しい。 だが何か手を 打たなければ、 彼らは艦に 乗らなくなるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDefensiveSpecialization1_ShortDec</Label>
@@ -2064,7 +2064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBarrierSystemFocus3_Dec</Label>
-    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールド発生装置の重量を 大幅に削ることができた。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiForceFieldTech_ShortDec</Label>
@@ -2104,7 +2104,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiShieldSupportSystems_Dec</Label>
-    <String>シールドジェネレーターの 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
+    <String>シールド発生装置の 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiShieldAugmentation_ShortDec</Label>
@@ -2136,7 +2136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPointDefenseOptimization1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPointDefenseOptimization1_Dec</Label>
@@ -2168,7 +2168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus1_Dec</Label>
@@ -2180,7 +2180,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus2_Dec</Label>
-    <String>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
+    <String>初期のECM装置は 細かく調整できる反面、 性能を引き出すには何度も 手作業で 調整する必要があった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus3_ShortDec</Label>
@@ -2188,7 +2188,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus3_Dec</Label>
-    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+    <String>初期のECM装置は、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSentrySystems_ShortDec</Label>
@@ -2196,7 +2196,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSentrySystems_Dec</Label>
-    <String>艦船の周囲を離れて 周回する ドローン・プラットフォームにポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層を 一枚増やせる。</String>
+    <String>艦船から距離を取ってその 周りを飛ぶドローンに ポイントディフェンス・システムを搭載すれば、 ミサイル攻撃への 防御をもう一段増やせる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSystemMastery1_ShortDec</Label>
@@ -2212,7 +2212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSystemMastery2_Dec</Label>
-    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+    <String>ポイントディフェンス・ドローンは互いにさほど間隔を空けなくていいと分かり、 ずっと密に 配置できるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiArreonMissileDefenseTech_ShortDec</Label>
@@ -2228,7 +2228,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPointDefenseSupportSystem_Dec</Label>
-    <String>小規模な ポイントディフェンスの 運用経験から、 長距離ミサイル追跡 システムが生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</String>
+    <String>小規模な ポイントディフェンスの 運用経験から、 遠距離からミサイルを 追跡するシステムが 生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPointDefenseAugmentation_ShortDec</Label>
@@ -2264,7 +2264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiArmorOptimization1_Dec</Label>
-    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で 回復力のある装甲パネルが 生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 沈みにくくなるはずだ。</String>
+    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で損傷に 強い装甲板が生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 撃破されにくくなるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiArmorOptimization2_ShortDec</Label>
@@ -2360,7 +2360,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiArmorEnhancement_Dec</Label>
-    <String>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の物質内での 硬化効果の向きを 変えられる。 その結果、 はるかに強く、 回復力のある素材が 生まれる。</String>
+    <String>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の素材内で硬化の 方向を変えられる。 その結果、 はるかに強く、 損傷に強い素材が 生まれる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIntegrityFieldProjection_Name</Label>
@@ -2372,7 +2372,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiIntegrityFieldProjection_Dec</Label>
-    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい インテグリティ・フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
+    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい構造維持 フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCommunicationsTech_Name</Label>
@@ -2388,15 +2388,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTranslatorTech_ShortDec</Label>
-    <String>異星人との意思疎通が 可能になる。 外交が上昇する。</String>
+    <String>異星人と意思疎通できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTranslatorTech_Dec</Label>
-    <String>我々がいない間に、 銀河には大勢の 新しい種族が 現れたようだ。 奴らの哀れな言語を 学んでおけば、 奪う価値のあるものを 奴らが 持っているか分かるので 便利だ。</String>
+    <String>我々がいない間に、 銀河には数多くの 新しい種族が 現れたようだ。 奴らの哀れな言語を 学べば、 奪う価値のあるものを 何か持っているか分かる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomaticSpecialization1_ShortDec</Label>
-    <String>外交が上昇する。</String>
+    <String>外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomaticSpecialization1_Dec</Label>
@@ -2452,7 +2452,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPoliticalSpecialization3_Dec</Label>
-    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+    <String>ユニバーサリスト政府は、 あらゆる人々の要望に 応えようとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticGovernance_Dec</Label>
@@ -2528,7 +2528,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomacyTech_ShortDec</Label>
-    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+    <String>大使館の建設と、 基本的な条約の締結が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomacyTech_Dec</Label>
@@ -2536,7 +2536,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomaticOptimization1_Dec</Label>
-    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+    <String>経済条約は、 関税を引き下げ、 商取引を妨げるほかの 障壁も緩和する。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDiplomaticOptimization2_Dec</Label>
@@ -2548,7 +2548,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造可能になる。 外交が上昇する。</String>
+    <String>改良型の外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarAlliances_Dec</Label>
@@ -2560,15 +2560,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAllianceFocus2_Dec</Label>
-    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+    <String>技術同盟を結べば、 同盟相手との研究成果の 共有を飛躍的に 拡大できる。 貴重な情報を 渡すことになるので、 協定を結ぶ前に、 相手が信頼できることを 確かめておかなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAllianceFocus3_Dec</Label>
-    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+    <String>正式な文化同盟を結べば、 近隣文明との境界を 越える人の移動や思想の 交流を 妨げる 障壁はほぼすべてなくなる。 互いの距離が縮まり、 近隣文明の 文化により大きな影響を 与えられると期待できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造可能になる。 外交が上昇する。</String>
+    <String>高度な外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEminenceTech_Dec</Label>
@@ -2596,7 +2596,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCulturalInfluence_ShortDec</Label>
-    <String>基本的な文化施設を 建造可能になる。 影響力が上昇する。</String>
+    <String>基本的な文化施設を 建設できる。 影響力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCulturalInfluence_Dec</Label>
@@ -2684,7 +2684,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCommerceSpecialization1_Dec</Label>
-    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
+    <String>政策に合わせて税率を 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCommerceSpecialization2_ShortDec</Label>
@@ -2696,7 +2696,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCommerceSpecialization3_ShortDec</Label>
-    <String>貿易ルート+1。</String>
+    <String>+1 貿易ルート</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCommerceSpecialization3_Dec</Label>
@@ -2708,7 +2708,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiXenoEconomics_Dec</Label>
-    <String>この経済では買い手と 売り手の距離があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 あらゆる複雑な問題に 対処するには、 新たな銀行・経済の 仕組みが 必要になるだろう。</String>
+    <String>この経済では買い手と 売り手があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 複雑な問題の数々に 対処するには、 新たな銀行制度と経済の 仕組みが 必要になるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiInterstellarBanking_ShortDec</Label>
@@ -2736,7 +2736,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEconomicFocus3_Dec</Label>
-    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+    <String>異文明の観光客が 訪れる際の障壁を 減らせば、 より多くの客が訪れ、 こちらで使うお金も 増えるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFinancialSectorsTech_ShortDec</Label>
@@ -2772,7 +2772,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticTrade_ShortDec</Label>
-    <String>改良型の貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>改良型の貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticTrade_Dec</Label>
@@ -2788,7 +2788,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticFacilitation_ShortDec</Label>
-    <String>高度な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>高度な貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiGalacticFacilitation_Dec</Label>
@@ -2800,7 +2800,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTradeMasters_ShortDec</Label>
-    <String>エキゾチックな貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>エキゾチックな貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTradeMasters_Dec</Label>
@@ -2832,7 +2832,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPopulationDiversion_Name</Label>
-    <String>人口の気晴らし</String>
+    <String>住民の気晴らし</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiPopulationDiversion_ShortDec</Label>
@@ -3022,7 +3022,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiFarmingFocus_Dec</Label>
-    <String>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
+    <String>我々が農業技術の改良に 熱を入れると、 農家は時に 落ち着かなくなる。 慣れたやり方を 変えたがらないのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalMastery_Name</Label>
@@ -3034,7 +3034,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiAgriculturalMastery_Dec</Label>
-    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
+    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が自らを 収穫する光景を初めて 目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiEnvironmentOptimization_Name</Label>
@@ -3154,7 +3154,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSensorMastery_Dec</Label>
-    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+    <String>センサーの探知範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiScavengingSpecialization_Name</Label>
@@ -3190,7 +3190,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLifeSupportOptimization_Dec</Label>
-    <String>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
+    <String>宇宙艦隊の乗員はみな、 生命維持装置の最適化の 取り組みに大いに 沸いている。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiSupportFieldFocus_Name</Label>
@@ -3214,7 +3214,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLifeSupportMastery_Dec</Label>
-    <String>我々は 栄養直接注入技術をほぼ 極めた。 これらの システムから絞り出せる 効率は、 残りわずかとなった。</String>
+    <String>我々は栄養を 直接注入する技術をほぼ 極めた。 このシステムをさらに 効率化できる余地は、 残りわずかだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization_Name</Label>
@@ -3222,11 +3222,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiOrbitalSpecialization_Dec</Label>
-    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+    <String>建造中の 構造物がいくつか事故で 崩れるのを目の 当たりにして、 軌道上での建造技術に 施せる改良点がいくつも 見つかった。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiZeroGravityOptimization_Name</Label>
@@ -3262,7 +3262,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiHullMastery_Dec</Label>
-    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+    <String>我々の造船所はすでに 銀河の文明圏の羨望の 的だが、 いまなお改良の余地が 見つかっている。 文明圏の 外ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCarrierFocus_Name</Label>
@@ -3282,7 +3282,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLogisticalOptimization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiLogisticalOptimization_Dec</Label>
@@ -3414,7 +3414,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMilitarySpecialization_ShortDec</Label>
-    <String>軍の効率を高める。</String>
+    <String>軍の戦力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiMilitarySpecialization_Dec</Label>
@@ -3450,7 +3450,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDefensiveFocus_ShortDec</Label>
-    <String>高度な侵攻防御を アンロックする。</String>
+    <String>高度な侵攻対策を アンロックする。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDefensiveFocus_Dec</Label>
@@ -3482,7 +3482,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBarrierSystemFocus_Name</Label>
-    <String>障壁システム重視</String>
+    <String>バリアフィールド重視</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiBarrierSystemFocus_ShortDec</Label>
@@ -3526,7 +3526,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCounterMeasureFocus_Dec</Label>
-    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+    <String>ECM装置の実地での 性能データが 得られたので、 その設計と製造を 改善する方法をいくつも 特定できた。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSystemMastery_Name</Label>
@@ -3538,7 +3538,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiDroneSystemMastery_Dec</Label>
-    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+    <String>ドローンシステムの導入で ポイントディフェンス 能力が飛躍的に向上した。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiArmorOptimization_Name</Label>
@@ -3658,7 +3658,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCulturalOptimization_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiCulturalFocus_Name</Label>
@@ -3698,7 +3698,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTradeOptimization_Name</Label>
-    <String>取引最適化</String>
+    <String>貿易の最適化</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_SnathiTradeOptimization_ShortDec</Label>

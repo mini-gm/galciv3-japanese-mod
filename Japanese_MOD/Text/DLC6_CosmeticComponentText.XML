@@ -8,52 +8,52 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>UnitedEarthModel_001_Name</Label>
-    <String>地球連合モデル 001</String>
+    <String>ユナイテッド・アース・モデル 001</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_001_Dec</Label>
-    <String>地球連合モデル 001</String>
+    <String>ユナイテッド・アース・モデル 001</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_002_Name</Label>
-    <String>地球連合モデル 002</String>
+    <String>ユナイテッド・アース・モデル 002</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_002_Dec</Label>
-    <String>地球連合モデル 002</String>
+    <String>ユナイテッド・アース・モデル 002</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_003_Name</Label>
-    <String>地球連合モデル 003</String>
+    <String>ユナイテッド・アース・モデル 003</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_003_Dec</Label>
-    <String>地球連合モデル 003</String>
+    <String>ユナイテッド・アース・モデル 003</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_004_Name</Label>
-    <String>地球連合モデル 004</String>
+    <String>ユナイテッド・アース・モデル 004</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_004_Dec</Label>
-    <String>地球連合モデル 004</String>
+    <String>ユナイテッド・アース・モデル 004</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_005_Name</Label>
-    <String>地球連合モデル 005</String>
+    <String>ユナイテッド・アース・モデル 005</String>
   </StringTable>
  
   <StringTable>
     <Label>UnitedEarthModel_005_Dec</Label>
-    <String>地球連合モデル 005</String>
+    <String>ユナイテッド・アース・モデル 005</String>
   </StringTable>
  
   <StringTable>

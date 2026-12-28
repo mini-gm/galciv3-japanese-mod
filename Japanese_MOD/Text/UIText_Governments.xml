@@ -44,7 +44,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Colonial_DisplayName</Label>
-    <String>特許植民地</String>
+    <String>植民政権</String>
   </StringTable>
  
   <StringTable>
@@ -79,7 +79,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ColonialAdvisor_Manufacturing_PositionName</Label>
-    <String>生産顧問</String>
+    <String>製造顧問</String>
   </StringTable>
  
   <StringTable>
@@ -94,7 +94,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Imperial_Description</Label>
-    <String>我々の歴史には、 征服をやめて 没落したかつての大帝国が 散乱している。 我々はその 一つにはならない。</String>
+    <String>我々の歴史には、 征服をやめて没落した 大帝国の 例がいくつもある。 我々は 同じ道をたどらない。</String>
   </StringTable>
  
   <StringTable>
@@ -179,7 +179,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Unity_Description</Label>
-    <String>「政府とは欠陥ある社会の 道具である。 市民一人一人が共有された 価値観を 体現しているなら、 政府は 不要だ」ーーアカリ・マララ</String>
+    <String>「政府とは欠陥ある社会の 道具である。 市民一人一人が共有された 価値観を 体現しているなら、 政府は 不要だ」ーアカリ・マレイラ</String>
   </StringTable>
  
   <StringTable>
@@ -289,17 +289,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Media_OpponentPartyBName</Label>
-    <String>スポンサーなし</String>
+    <String>支援元なし</String>
   </StringTable>
  
   <StringTable>
     <Label>MediaSpecial_Speaker1_PositionName</Label>
-    <String>セレブリティ・スポンサー</String>
+    <String>セレブのスポンサー</String>
   </StringTable>
  
   <StringTable>
     <Label>MediaSpecial_Speaker2_PositionName</Label>
-    <String>セレブリティ・スポンサー</String>
+    <String>セレブのスポンサー</String>
   </StringTable>
  
   <StringTable>
@@ -409,7 +409,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Oligarchy_Description</Label>
-    <String>通信網の力を 活用することで、 市民を幸せにするのに 完璧な政府は 必要ないことが分かった。 必要なのは完璧な政府の プロパガンダだけだ。</String>
+    <String>通信網の力を活用すれば、 市民を幸せにするのに 完璧な政府はいらないと 分かった。 完璧な政府だと 思わせる 宣伝さえあればいい。</String>
   </StringTable>
  
   <StringTable>
@@ -639,7 +639,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Empire_Description</Label>
-    <String>我々の政府は最も 強力な市民によって 運営される。 社会の成功によって 得るものも失うものも、 彼らが最も大きいのだ。</String>
+    <String>我々の政府を 運営するのは、 最も力を持つ市民だ。 社会が成功すれば最も 多くを得て、 失敗すれば最も多くを 失う者たちだ。</String>
   </StringTable>
  
   <StringTable>
@@ -664,7 +664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EmpireSpecial_Legion_PositionName</Label>
-    <String>軍団司令官</String>
+    <String>軍隊司令官</String>
   </StringTable>
  
   <StringTable>
@@ -834,7 +834,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Federation_Description</Label>
-    <String>我々だけが 統治にふさわしいなどとは 思えない。 どの惑星も 尊重されるべきであり、 どの民も声を持つべきだ。 政府は全てに 等しく奉仕すべきである。</String>
+    <String>我々だけが 統治にふさわしいなどとは 思えない。 どの惑星も尊重され、 どの民にも発言権が 与えられるべきだ。 政府はすべてに 等しく奉仕すべきである。</String>
   </StringTable>
  
   <StringTable>

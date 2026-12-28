@@ -504,7 +504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Secretary_FoodIncome_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -664,7 +664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Secretary_ShipRange_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -684,7 +684,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Advocate_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -724,7 +724,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_CoalitionManager_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -744,7 +744,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Cruel_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -764,7 +764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Debt_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -804,7 +804,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Fundamentalist_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -824,7 +824,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Keeper_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -844,7 +844,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_EconomicDirector_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -864,7 +864,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Halee_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -874,7 +874,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Legion_DisplayName</Label>
-    <String>軍団司令官</String>
+    <String>軍隊司令官</String>
   </StringTable>
  
   <StringTable>
@@ -884,7 +884,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_Legion_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>
@@ -904,7 +904,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Special_LordProtector_DisplayType</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
  
   <StringTable>

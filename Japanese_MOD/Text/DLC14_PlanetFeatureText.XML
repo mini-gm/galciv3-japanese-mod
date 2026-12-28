@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FloatingMountains_Dec</Label>
-    <String>この奇妙な山々の研究は、 研究の 助けになるかもしれない。</String>
+    <String>この奇妙な山々を 調べれば、 研究に 役立つかもしれない。</String>
   </StringTable>
   
    <StringTable>
@@ -53,7 +53,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>NutrientRichLand_Dec</Label>
-    <String>土壌に 含まれる豊富な栄養が、 繁栄する人口を 支えるだろう。</String>
+    <String>土壌に 含まれる豊富な栄養が、 人口の増加を 支えるだろう。</String>
   </StringTable>
   
    <StringTable>
@@ -158,12 +158,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
     <StringTable>
     <Label>UnstableMaterials_Name</Label>
-    <String>不安定な材料</String>
+    <String>不安定な物質</String>
   </StringTable>
  
   <StringTable>
     <Label>UnstableMaterials_Dec</Label>
-    <String>未発見の物質。 艦隊に対して 兵器化すれば、 致命的なものになりうる。</String>
+    <String>未発見の物質。 艦隊用の兵器にすれば、 絶大な威力を発揮しうる。</String>
   </StringTable>
   
    <StringTable>

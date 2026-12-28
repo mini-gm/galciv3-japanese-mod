@@ -31,7 +31,7 @@ xsi:noNamespaceSchemaLocation="../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MilitaryConstruction_Dec</Label>
-    <String>かつて存在した奴隷商人の 古代種族の遺物。 起動すると 勤労意欲をかき立て、 選択した造船所の生産を 高める。
+    <String>古代の奴隷商人の種族が 残した遺物。 起動すると 勤労意欲をかき立て、 選択した造船所の生産を 高める。
 [COLOR=UIDefaultHighlight]+500 造船所の生産[/COLOR]</String>
   </StringTable>
  
@@ -141,8 +141,8 @@ xsi:noNamespaceSchemaLocation="../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonster_Dec</Label>
-    <String>このビーコンは 遠い宇宙から呼び寄せる。 ただし注意が必要だ。 怪獣を 制御できるわけではない。
-[COLOR=UIDefaultHighlight]宇宙怪獣をスポーン[/COLOR]</String>
+    <String>このビーコンは 遠い宇宙から怪獣を 呼び寄せる。 ただし、 呼び寄せた怪獣を 制御することはできない。
+[COLOR=UIDefaultHighlight]宇宙怪獣が出現[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -152,7 +152,7 @@ xsi:noNamespaceSchemaLocation="../../../Data/Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>PlanetPopulation_Dec</Label>
     <String>この自立型の 居住施設はどの惑星にも 設置でき、 住民に快適な住まいを 提供する。
-[COLOR=UIDefaultHighlight]+1 人口容量[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+1 人口上限[/COLOR]</String>
   </StringTable>
  
   <StringTable>

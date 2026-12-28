@@ -158,12 +158,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LostScoutAnomoly_Dec</Label>
-    <String>小さな船が、 機能を 停止したまま深宇宙を 漂っている。 調べてみると、 以前の戦争で使われた 旧型の スカウト船のようだ。 その性能は調査船の 並程度の知能の クルーにとっても 難しいものではなく、 少し手を加えれば 再び使えるようになるだろう。</String>
+    <String>小型船が動きを 止めたまま深宇宙を 漂っている。 調べてみると、 かつての戦争で使われた 旧型の偵察船らしい。 調査船の 平凡な乗組員にも、 その仕組みは 難なく理解できる。 少し手を加えれば、 再び使えるようになるだろう。</String>
   </StringTable>
  
   <StringTable>
     <Label>LostSurveyAnomoly_Name</Label>
-    <String>多すぎるワームホール</String>
+    <String>余計なワームホール</String>
   </StringTable>
  
   <StringTable>
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SmallCredits_Dec</Label>
-    <String>有望なデブリフィールドを 徹底的に調べたあげく、 調査船のクルーは 回収する 価値のあるものがほとんど 残っていないことを 認めざるを得なかった。 もちろん、 失敗した彼らに 下される処分は 変わらない。</String>
+    <String>有望そうな デブリフィールドを 徹底的に調べたが、 回収する 価値のあるものはほとんど 残っていないと認めざるを 得なかった。 当然、 成果がなかったからといって調査員への処分が免除されるわけではない。</String>
   </StringTable>
  
 <!-- Wormholes -->
@@ -292,7 +292,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WormholeAnomaly_Dec</Label>
-    <String>調査船は未知の領域に 閉じ込められ[BR]宇宙空間に 開いた穴に吸い込まれて [BR]しまった。 乗組員は予定外の迂回に [BR]苛立っているかもしれないが、 [BR]一瞬にしてこれほどの 長距離を 移動[BR]したにもかかわらず、 なぜか無傷で [BR]済んでいるという 事実は、 士気を[BR]許容レベルに 保ってくれるはずだ。</String>
+    <String>調査船は正体不明の力場に 捕まり、 [BR]宇宙空間に開いた穴に 吸い込まれて[BR]しまった。 乗組員は予定外の迂回に [BR]苛立っているかもしれないが、 [BR]一瞬にしてこれほどの 長距離を 移動[BR]したにもかかわらず、 なぜか無傷で [BR]済んだのだから、 士気も[BR]許容できる水準を 保てるだろう。</String>
   </StringTable>
  
 </StringTableList>

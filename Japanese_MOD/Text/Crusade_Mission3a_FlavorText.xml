@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_EndingFlavorText_Success</InternalName>
     <FlavorTextOption>
-      <Text>テランはテレナンスの 欠片を手に入れた。 ポケット次元で得た災厄と 合わせ、 テランは今や ドレッドロードの 時代以来、 誰も手にしたことのない 力を持つに至った。 いや、 それ以上かもしれない......</Text>
+      <Text>テランはテレナンスの 欠片を手に入れた。 ポケット次元で得た ベインと合わせ、 テランは今や ドレッドロードの 時代以来、 誰も手にしたことのない 力を持つに至った。 いや、 それ以上かもしれない......</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -60,9 +60,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_TurnOneMessageResponse1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この現実に到着して以来、 私達がしてきたことはすべて、 この日のための 準備でした。
+      <Text>私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この世界へたどり着いて 以来、 私達がしてきたことはすべて、 この日のための 準備でした。
 
-今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
+今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10個の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>奴隷になる 必要はありません。 ですが、 そのためにすべてを 滅ぼすことは 許されません。
 
-私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この現実に到着して以来、 私達がしてきたことはすべて、 このための準備でした。 今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
+私達はずっと 前からテレナンスの欠片の 在処を知っていました。 この世界へたどり着いて 以来、 私達がしてきたことはすべて、 このための準備でした。 今や私達の全艦隊があなた 方の前に 立ちはだかっています。 10個の惑星の資源が、 あなた方を阻止するために 費やされてきたのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -102,7 +102,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_TurnOneMessageResponse3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>止めなければならないからこそ、 私達はあなた方を 止められるのです。 全存在がそれにかかっているのですから。</Text>
+      <Text>止めなければならないからこそ、 私達はあなた方を 止められるのです。 あらゆる存在の 命運がかかっているのですから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -175,7 +175,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_CaptureColonyA_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方の想像を 超える重大なことが、 この一件にかかっているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -194,7 +194,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_CaptureColonyB_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方の想像を 超える重大なことが、 この一件にかかっているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -213,7 +213,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_CaptureColonyC_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方が 理解している以上に、 はるかに 多くのものがかかっているのです。</Text>
+      <Text>人類よ! これをやめなければなりません! 復讐の念を捨てるのです! あなた方の想像を 超える重大なことが、 この一件にかかっているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -232,7 +232,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_CaptureColony2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>テレナンスの欠片と災厄を 組み合わせれば、 創造の 始まり以来見られなかった 兵器を 手にすることになります。 想像を絶する力を 持つ兵器を。 その力はあまりに強大で、 創造そのものを 引き起こしたのはそれではないかと私達は疑っているほどです。</Text>
+      <Text>テレナンスの欠片と ベインを組み合わせれば、 天地創造以来見られなかった兵器を手にすることになります。 想像を絶する力を 持つ兵器を。 その力はあまりに強大で、 宇宙を創り出したのもその 力だったのではないかと 私達は 考えているほどです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -308,7 +308,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>戦いを終わらせることに 名誉があると 思っているのですか?
 
-なんと憎しみに 満ちていることか。 しかもそれは 新しいものではなく、 ドレンジンが 引き起こしたものでもありません。 その憎しみはずっと 昔からそこにあったのです、 人間。 あなた方は存在の 始まりからずっと 悪役だったのです。</Text>
+なんと憎しみに 満ちていることか。 しかもそれは 新しいものではなく、 ドレンジンが 引き起こしたものでもありません。 その憎しみはずっと 昔からそこにあったのです、 人間。 あなた方は種族の 誕生以来ずっと悪事を 働いてきたのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -321,7 +321,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_1First2Second3Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -336,7 +336,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_1First3Second2Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -353,7 +353,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ケイシー大佐。 よくやった。
 
-近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片はもう目前だ。 手に入れれば、 ドレンジンの終焉も近い。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -366,7 +366,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_2First1Second3Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -381,7 +381,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_2First3Second1Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -398,7 +398,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ケイシー大佐。 よくやった。
 
-近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片はもう目前だ。 手に入れれば、 ドレンジンの終焉も近い。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -411,7 +411,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_3First1Second2Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -426,7 +426,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3a_3First2Second1Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これでセイランの 宇宙基地は最後です、 大佐。
+      <Text>セイランの最後の 宇宙基地も破壊しました、 大佐。
 
 今、 ブラッドリー提督に無線で 連絡しています。 欠片と接触するには、 提督自身が クルセイダーをあの星雲に 入れる必要があります。</Text>
     </FlavorTextOption>
@@ -443,7 +443,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ケイシー大佐。 よくやった。
 
-近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片、 そしてそれと共に ドレンジンの終焉は、 もう目前だ。</Text>
+近くから君の進捗を 見守っていたが、 今クルセイダーを宙域に 入れるところだ。 欠片はもう目前だ。 手に入れれば、 ドレンジンの終焉も近い。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -479,7 +479,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>あなた方は自分たちを 救うでしょう。 これまでもそうしてきたように。 これからもそうするように。
 
-そしてそうすることで、 他の全員を 破滅させるのです。</Text>
+そしてそうすることで、 自分たち以外をすべて 破滅させるのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

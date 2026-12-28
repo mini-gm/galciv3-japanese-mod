@@ -19,7 +19,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ColonyCapital_Dec</Label>
-    <String>コロニー船の 残骸から作られた コロニー首都は、 あらゆることを 少しずつこなし、 より大きな発展への 足掛かりとなる。</String>
+    <String>コロニー船の残った部材で 建てられた コロニー首都は、 あらゆることを 少しずつこなし、 より大きな発展への 足掛かりとなる。</String>
   </StringTable>
  
   <StringTable>
@@ -49,7 +49,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BasicFactory_Dec</Label>
-    <String>工場は人口の生産性を 高め、 さらなる発展を 加速させる。</String>
+    <String>工場は住民の生産性を 高め、 さらなる発展を 加速させる。</String>
   </StringTable>
  
   <StringTable>
@@ -94,7 +94,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ManufacturingCenter_Dec</Label>
-    <String>関連する製造工場を 製造センターに 集約することで、 さまざまな規模の効率化を 実現できる。</String>
+    <String>関連する工場を 製造センターに 集約すると、 規模の経済により各工程を 効率化できる。</String>
   </StringTable>
  
   <StringTable>
@@ -123,7 +123,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SolarPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -139,7 +139,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FusionPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -154,12 +154,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>QuantumPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
  
   <StringTable>
     <Label>QuantumPowerPlant_Dec</Label>
-    <String>現実の 縁をもてあそぶ 量子発電所は、 工場の生産を 高める驚異的に 強力な電源を提供する。</String>
+    <String>量子発電所は現実の境界に 手を加え、 工場の製造を 高める強力な電源を 生み出す。</String>
   </StringTable>
  
   <StringTable>
@@ -174,7 +174,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SingularityPowerPlant_Dec</Label>
-    <String>文明内の 必要な場所どこにでも 電力を供給し、 あらゆる場所の生産を 劇的に高める。</String>
+    <String>文明内の 必要な場所どこにでも 電力を供給し、 あらゆる場所の製造を 劇的に高める。</String>
   </StringTable>
  
   <StringTable>
@@ -264,7 +264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ResearchAcademy_Dec</Label>
-    <String>研究アカデミーは、 若くて 安い研究者をかつてないほど速く輩出できる。 それは好都合だ。 彼らに任せたい本当に 退屈な 研究業務がいくつもあるのだから。</String>
+    <String>研究アカデミーは、 若く人件費の 安い研究者をかつてないほど短期間で育成できる。 それは好都合だ。 彼らに任せたい本当に 退屈な 研究業務がいくつもあるのだから。</String>
   </StringTable>
  
   <StringTable>
@@ -294,7 +294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ResearchCoordinationCenter_Dec</Label>
-    <String>最高の頭脳たちの協力を 助けることで、 これらのセンターは 学際的な飛躍的進歩の 可能性を高め、 近隣の研究施設の有効性を 向上させる。</String>
+    <String>第一線の研究者が 協力しやすくなることで、 これらのセンターは複数の 分野にまたがる画期的な 発見を促し、 近隣の研究施設の有効性を 向上させる。</String>
   </StringTable>
  
   <!-- 
@@ -335,7 +335,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TechnologicalCapital_ShortDec</Label>
-    <String>研究と影響力を大幅に 向上させる[BR]ユニーク 施設。</String>
+    <String>研究と影響力を大幅に 向上させる[BR]固有施設。</String>
   </StringTable>
  
   <StringTable>
@@ -380,7 +380,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AscensionGate_ShortDec</Label>
-    <String>完成すると、 種族が次の存在の次元へ 到達できるようになる。</String>
+    <String>完成すると、 種族はより高次の存在へ 移行できる。</String>
   </StringTable>
  
   <StringTable>
@@ -416,7 +416,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AdaptiveFarm_Dec</Label>
-    <String>異星の環境を 補うだけでなく、 そこで繁栄するように 設計された適応型農場は、 コロニーの食料産出量を 大幅に増加させる。</String>
+    <String>異星の環境に対応し、 そこで 作物がよく育つよう 設計された適応型農場は、 コロニーの食料産出量を 大幅に増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -461,7 +461,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FoodDistribution_Dec</Label>
-    <String>食料配給センターは、 近隣の農場の生産性を 高めるだけでなく、 食料が 無駄にならないようにし、 人口の成長と繁栄を大いに 助ける。</String>
+    <String>食料配給センターは、 近隣の農場の生産性を 高めるだけでなく、 食料が 無駄にならないようにし、 コロニーの人口増加と 発展を大いに助ける。</String>
   </StringTable>
  
   <StringTable>
@@ -526,7 +526,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FertilityCenter_Name</Label>
-    <String>不妊治療センター</String>
+    <String>生殖医療センター</String>
   </StringTable>
  
   <StringTable>
@@ -561,7 +561,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlanetaryUpgrade_ShortDec</Label>
-    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>改良可能なタイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -576,7 +576,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SoilEngineering_ShortDec</Label>
-    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>改良可能なタイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -621,7 +621,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ResequencingStation_ShortDec</Label>
-    <String>低品質のタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>ほとんど利用できない タイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -636,7 +636,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Biospheres_ShortDec</Label>
-    <String>残っている回収可能な タイルを [BR]テラフォーミングする。</String>
+    <String>残っている改良可能な タイルを [BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -671,7 +671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HyperionLogisticsSystem_Dec</Label>
-    <String>この惑星の造船所で 建造された全艦船は同種の 艦船よりはるかに 効率的になり、 文明が展開を 検討できる艦隊の規模が 大きくなる。</String>
+    <String>この惑星の造船所で 建造された全艦船は同種の 艦船よりはるかに 効率的になり、 より大規模な艦隊を 展開できるようになる。</String>
   </StringTable>
  
   <StringTable>
@@ -686,7 +686,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HyperionShrinker_Dec</Label>
-    <String>ハイペリオン 縮小技術により、 艦船の[BR]様々な部品の 容積が適度に縮小され、 [BR]艦船デザイナーにおいて 部品を配置する[BR]ための スペースが確保される。</String>
+    <String>ハイペリオン 縮小技術により、 艦船の[BR]さまざまな部品の 容積が少し減り、 [BR]設計者が別の部品を 載せるための[BR]余裕が 生まれる。</String>
   </StringTable>
  
   <StringTable>
@@ -701,7 +701,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HyperionSupplySystem_Dec</Label>
-    <String>この惑星の造船所で 建造された艦船は、 燃料と生命維持資源の 使用が並外れて 効率的になり、 より長い航続距離で 活動できるようになる。</String>
+    <String>この惑星の造船所で 建造された艦船は、 燃料と生命維持資源の 使用が並外れて 効率的になり、 より遠くまで航行して 活動できるようになる。</String>
   </StringTable>
  
   <StringTable>
@@ -731,7 +731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlanetaryDefenseSystem_Dec</Label>
-    <String>基本的な惑星防衛 システムがあれば、 いざという時に住民を 有能な防衛民兵に 組織するのに大いに 役立つ。</String>
+    <String>基本的な惑星防衛 システムがあれば、 いざという時に住民を 組織して、 実戦に耐える民兵部隊を 編成できる。</String>
   </StringTable>
  <!-- 
   <StringTable>
@@ -761,7 +761,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MilitaryAcadamyTech_Dec</Label>
-    <String>専用の士官学校は、 侵攻を受けた際に 基本的な民兵よりはるかに 有能にこの惑星を 守れるプロの兵士を 訓練する。</String>
+    <String>軍事学校は職業軍人を 育成する。 侵攻を受けた際は、 通常の民兵よりはるかに 効果的にこの惑星を 守れる。</String>
   </StringTable>
  
   <StringTable>
@@ -776,7 +776,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>OrbitalDefensePlatform_Dec</Label>
-    <String>軌道防衛 プラットフォームは 防衛戦闘機部隊を提供し、 侵攻艦隊が降下する前に 迎え撃つことができる。</String>
+    <String>軌道防衛 プラットフォームは 防衛用の戦闘機部隊を 配備し、 侵攻艦隊を上陸前に 迎え撃つ。</String>
   </StringTable>
  -->
   <StringTable>
@@ -836,7 +836,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiplomaticDistrict_Dec</Label>
-    <String>外交官と異星関係の 専門家を集めることで、 隣人たちによりうまく 対処できるようになり、 影響力をさらに 広げる助けとなるはずだ。</String>
+    <String>外交官と異星種族との 関係に詳しい専門家を 集めることで、 隣人たちによりうまく 対処できるようになり、 影響力をさらに 広げる助けとなるはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -901,7 +901,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EmigrationCenter_Name</Label>
-    <String>移民センター</String>
+    <String>移出センター</String>
   </StringTable>
  
   <StringTable>
@@ -921,12 +921,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AssimilationFoundation_ShortDec</Label>
-    <String>我々の文明における全ての 惑星の[BR]影響力を 向上する。</String>
+    <String>文明内のすべての惑星の [BR]影響力を高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>AssimilationFoundation_Dec</Label>
-    <String>人々がこの惑星の 文化にどう適応し 同化するかを研究すれば、 影響力をより 広められるようになる。 ここで得られた進歩は、 文明内の全惑星の影響力を 高めるのにも使える。</String>
+    <String>人々がこの惑星の 文化にどうなじみ、 取り入れるかを 研究すれば、 影響力をより 広められるようになる。 ここで得られた進歩は、 文明内の全惑星の影響力を 高めるのにも使える。</String>
   </StringTable>
  
   <StringTable>
@@ -1016,7 +1016,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FinancialSector_Dec</Label>
-    <String>このコロニーの投資家や 事業主に異星の資本市場を 開放すれば、 新たな規模の開発と、 それに伴う経済的上昇が 可能になる。</String>
+    <String>このコロニーの投資家や 事業主が異星の資本市場を 利用できれば、 開発の規模が広がり、 経済も成長する。</String>
   </StringTable>
  
   <StringTable>
@@ -1051,7 +1051,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TradePost_Name</Label>
-    <String>交易所</String>
+    <String>貿易拠点</String>
   </StringTable>
  
   <StringTable>
@@ -1061,7 +1061,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TradePost_Dec</Label>
-    <String>交易所は異星の売り手と 買い手の取引を容易にし、 この惑星が 関わる全交易ルートからの 交易収入を高める。</String>
+    <String>交易所は異星の売り手と 買い手の取引を容易にし、 この惑星が 関わる全貿易ルートからの 交易収入を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -1076,7 +1076,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TradeCenter_Dec</Label>
-    <String>商人が商品を 保管できる場所を 提供すれば、 この惑星発の 交易ルートをより多く 利用するよう促し、 交易収入が増える。</String>
+    <String>商人が商品を 保管できる場所を 提供すれば、 この惑星発の 貿易ルートをより多く 利用するよう促し、 交易収入が増える。</String>
   </StringTable>
  
   <StringTable>
@@ -1101,17 +1101,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>GalacticBazar_ShortDec</Label>
-    <String>我々の文明全体の 交易ルートからの [BR]貿易収入を増加させる。</String>
+    <String>文明全体で、 貿易ルートからの[BR]収入を 増やす。</String>
   </StringTable>
  
   <StringTable>
     <Label>GalacticBazar_Dec</Label>
-    <String>銀河バザールは、 交易の達人という我々の 文明の評判を確立する。 銀河中の商人が我々との 取引により積極的になり、 全惑星の交易収入が 高まる。</String>
+    <String>銀河バザーは、 交易の達人という我々の 文明の評判を確立する。 銀河中の商人が我々との 取引により積極的になり、 全惑星の交易収入が 高まる。</String>
   </StringTable>
  
   <StringTable>
     <Label>TradeCapital_Name</Label>
-    <String>貿易の首都</String>
+    <String>貿易中心地</String>
   </StringTable>
  
   <StringTable>
@@ -1121,7 +1121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TradeCapital_Dec</Label>
-    <String>交易首都は 交易相手がここに本社を 置くよう促し、 この惑星が 受け取る交易収益を大幅に 増やすとともに、 影響力の向上にも役立つ。</String>
+    <String>貿易の首都は 交易相手がここに本社を 置くよう促し、 この惑星が 受け取る交易収益を大幅に 増やすとともに、 影響力の向上にも役立つ。</String>
   </StringTable>
  
   <StringTable>
@@ -1151,7 +1151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EntertainmentNetwork_Dec</Label>
-    <String>エンターテインメント・ネットワークは、 民を満足させておくーー 少なくとも気を 紛らわせておくーーのに 必要な娯楽番組を 提供する。</String>
+    <String>エンターテインメント・ネットワークは、 人々を満足させ、 少なくとも気を 紛らわせるための 娯楽番組を提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -1271,7 +1271,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TouristDestination_Dec</Label>
-    <String>観光地は、 臭くて危険な本物よりも 異星の訪問者にとって 居心地の良い、 我々の惑星と文化の戯画を 作り出す。</String>
+    <String>観光地は我々の惑星と 文化を大げさに再現した 場所だ。 臭くて危険な本物より、 異星からの客には 居心地がよい。</String>
   </StringTable>
  
   <StringTable>
@@ -1361,7 +1361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DevilsForge_Dec</Label>
-    <String>究極の 労働搾取システムたる 悪魔の鍛冶場は、 役立たずの奴隷どもに 前例のない速度で物資を 生産させる。 そして遠吠えも。 はるかに多くの遠吠えを 生み出す。</String>
+    <String>究極の 労働搾取システムたる 悪魔の鍛冶場は、 役立たずの奴隷どもに 前例のない速度で物資を 生産させる。 そして悲鳴も。 悲鳴なら、 なおさら多く上がる。</String>
   </StringTable>
  
   <StringTable>
@@ -1376,7 +1376,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SlavePit_Dec</Label>
-    <String>安価で確実な代わりの 奴隷の供給源を 提供することで、 奴隷の穴は隣接施設と 惑星全体の研究力と 生産力を高める。</String>
+    <String>奴隷収容坑は補充用の 奴隷を安価に安定供給し、 隣接施設と惑星全体の 研究力と生産力を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -1496,7 +1496,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SlaveRecycler_Dec</Label>
-    <String>奴隷の肉は貴重で 栄養豊富だ。 期限切れの奴隷を ペーストにすれば、 全ての奴隷がその風味と 栄養の恩恵を享受できる。</String>
+    <String>奴隷の肉は貴重で 栄養豊富だ。 死んで 使い物にならなくなった 奴隷をペーストにすれば、 全ての奴隷がその風味と 栄養の恩恵を享受できる。</String>
   </StringTable>
  
   <StringTable>
@@ -1521,12 +1521,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Garrison_ShortDec</Label>
-    <String>軍事の生産を高め、 惑星の防衛を助ける。</String>
+    <String>軍事生産を高め、 惑星の防衛を助ける。</String>
   </StringTable>
  
   <StringTable>
     <Label>Garrison_Dec</Label>
-    <String>軍事の生産を高め、 惑星の防衛を助ける。</String>
+    <String>軍事生産を高め、 惑星の防衛を助ける。</String>
   </StringTable>
  
   <StringTable>
@@ -1646,7 +1646,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BiosphereManipulator_Dec</Label>
-    <String>惑星上の任意の 低品質タイルを テラフォームする。</String>
+    <String>惑星上の任意の 低品質タイルを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -1921,7 +1921,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>KrynnConsulate_Name</Label>
-    <String>クリン領事館</String>
+    <String>クリン・コンシュレート</String>
   </StringTable>
  
   <StringTable>
@@ -2026,7 +2026,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ManufacturingYor_Name</Label>
-    <String>製造ヨル</String>
+    <String>製造用ヨル</String>
   </StringTable>
  
   <StringTable>
@@ -2161,7 +2161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ResearchYor_Name</Label>
-    <String>研究ヨル</String>
+    <String>研究用ヨル</String>
   </StringTable>
  
   <StringTable>
@@ -2241,12 +2241,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Assembly_ShortDec</Label>
-    <String>人口を2増やす。</String>
+    <String>+2 人口。</String>
   </StringTable>
  
   <StringTable>
     <Label>Assembly_Dec</Label>
-    <String>人口を2増やす。</String>
+    <String>+2 人口。</String>
   </StringTable>
  
   <StringTable>
@@ -2256,12 +2256,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FastAssembly_ShortDec</Label>
-    <String>人口を4増加させる。</String>
+    <String>+4 人口。</String>
   </StringTable>
  
   <StringTable>
     <Label>FastAssembly_Dec</Label>
-    <String>人口を4増加させる。</String>
+    <String>+4 人口。</String>
   </StringTable>
  
   <StringTable>
@@ -2271,12 +2271,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HighCapacityAssembly_ShortDec</Label>
-    <String>人口を6増加させる。</String>
+    <String>+6 人口。</String>
   </StringTable>
  
   <StringTable>
     <Label>HighCapacityAssembly_Dec</Label>
-    <String>人口を6増加させる。</String>
+    <String>+6 人口。</String>
   </StringTable>
  
   <StringTable>
@@ -2286,12 +2286,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>UltimateAssembly_ShortDec</Label>
-    <String>人口を8増加させる。</String>
+    <String>+8 人口。</String>
   </StringTable>
  
   <StringTable>
     <Label>UltimateAssembly_Dec</Label>
-    <String>人口を8増加させる</String>
+    <String>+8 人口</String>
   </StringTable>
  
   <StringTable>
@@ -2301,12 +2301,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Hive_ShortDec</Label>
-    <String>惑星全体の生産を高める。</String>
+    <String>すべての惑星の生産全般を 高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>Hive_Dec</Label>
-    <String>惑星全体の生産を高める。</String>
+    <String>すべての惑星の生産全般を 高める。</String>
   </StringTable>
  
   <StringTable>
@@ -2316,12 +2316,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MotherHive_ShortDec</Label>
-    <String>惑星全体の生産を 大きく高める。</String>
+    <String>すべての惑星の生産全般を 大幅に高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>MotherHive_Dec</Label>
-    <String>惑星全体の生産を 大きく高める。</String>
+    <String>すべての惑星の生産全般を 大幅に高める。</String>
   </StringTable>
  
   <StringTable>
@@ -2421,12 +2421,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MolecularFabricatorc_ShortDec</Label>
-    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+    <String>コロニーの製造、 研究、 食料供給を高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>MolecularFabricatorc_Dec</Label>
-    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+    <String>コロニーの製造、 研究、 食料供給を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -2436,12 +2436,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>IndustrialReplicator_ShortDec</Label>
-    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+    <String>コロニーの製造、 研究、 食料供給を高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>IndustrialReplicator_Dec</Label>
-    <String>コロニーの生産力、 研究、 食料供給を高める。</String>
+    <String>コロニーの製造、 研究、 食料供給を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -2461,17 +2461,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DreamConclave_Name</Label>
-    <String>夢の集会所</String>
+    <String>ドリーム・コンクラーベ</String>
   </StringTable>
  
   <StringTable>
     <Label>DreamConclave_ShortDec</Label>
-    <String>すべてのコロニーの 士気と、 設置した惑星の影響力と 研究の倍率を高める。</String>
+    <String>すべてのコロニーの士気を 高め、 建設先の惑星の影響力と 研究速度を上げる。</String>
   </StringTable>
  
   <StringTable>
     <Label>DreamConclave_Dec</Label>
-    <String>すべてのコロニーの 士気と、 設置した惑星の影響力と 研究の倍率を高める。</String>
+    <String>すべてのコロニーの士気を 高め、 建設先の惑星の影響力と 研究速度を上げる。</String>
   </StringTable>
  
   <StringTable>
@@ -2751,12 +2751,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WeatherControlCenter_ShortDec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
     <Label>WeatherControlCenter_Dec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
@@ -2766,12 +2766,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WeatherControlZenith_ShortDec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
     <Label>WeatherControlZenith_Dec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
@@ -2816,7 +2816,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DurantiumRefinery_Dec</Label>
-    <String>ターン毎に生産ポイントを 生み出すが、 建設には デュランティウムが必要。</String>
+    <String>ターンごとに 製造ポイントを 生み出すが、 建設には デュランティウムが必要。</String>
   </StringTable>
  
   <StringTable>
@@ -2831,7 +2831,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ThuliumDataArchive_Dec</Label>
-    <String>ターン毎に 5研究ポイントを 生み出すが、 建設にはツリウムが必要。</String>
+    <String>ターンごとに5 研究ポイントを 生み出すが、 建設にはツリウムが必要。</String>
   </StringTable>
  
   <StringTable>
@@ -2872,12 +2872,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EleriumDefenseShield_ShortDec</Label>
-    <String>惑星を従来の侵攻手段に 対してほぼ無敵にするが、 建設にはエレリウムが 必要。</String>
+    <String>従来の方法では惑星への 侵攻がほぼ不可能になる。 建設にはエレリウムが 必要。</String>
   </StringTable>
  
   <StringTable>
     <Label>EleriumDefenseShield_Dec</Label>
-    <String>惑星を従来の侵攻手段に 対してほぼ無敵にする。</String>
+    <String>従来の方法では惑星への 侵攻がほぼ不可能になる。</String>
   </StringTable>
  
   <StringTable>
@@ -2897,7 +2897,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  <!--
   <StringTable>
     <Label>MissionaryCenter_Name</Label>
-    <String>ミッショナリー・センター</String>
+    <String>宣教センター</String>
   </StringTable>
  
   <StringTable>
@@ -2912,17 +2912,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ElevationFoundation_Name</Label>
-    <String>高揚財団</String>
+    <String>エレベーション・ファウンデーション</String>
   </StringTable>
  
   <StringTable>
     <Label>ElevationFoundation_ShortDec</Label>
-    <String>単一惑星の士気を 100%%高め、 2ターン毎に 慈悲ポイントを 1生み出す。</String>
+    <String>対象惑星に +100%% 士気を与え、 2ターンごとに 慈悲ポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
     <Label>ElevationFoundation_Dec</Label>
-    <String>単一惑星の士気を 100%%高め、 5ターン毎に 慈悲ポイントを 1生み出す。</String>
+    <String>対象惑星に +100%% 士気を与え、 5ターンごとに 慈悲ポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
@@ -2932,12 +2932,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TempleofEnlightenment_ShortDec</Label>
-    <String>単一惑星の研究産出量を 200%%高め、 ターン毎に慈悲ポイントを 1生み出す。</String>
+    <String>対象惑星に +200%% 研究産出量を与え、 ターンごとに 慈悲ポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
     <Label>TempleofEnlightenment_Dec</Label>
-    <String>単一惑星の研究産出量を 200%%高め、 ターン毎に慈悲ポイントを 1生み出す。</String>
+    <String>対象惑星に +200%% 研究産出量を与え、 ターンごとに 慈悲ポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
@@ -2972,7 +2972,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>IntimidationCenter_Name</Label>
-    <String>威圧センター</String>
+    <String>脅迫センター</String>
   </StringTable>
  
   <StringTable>
@@ -2987,7 +2987,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CitadelofRevenue_Name</Label>
-    <String>歳入の城塞</String>
+    <String>収益のシタデル</String>
   </StringTable>
  
   <StringTable>
@@ -3022,42 +3022,42 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AquaticBiospheres1_ShortDec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres1_Dec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres2_Name</Label>
-    <String>高度水生生物圏</String>
+    <String>高度水中バイオスフィア</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres2_ShortDec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres2_Dec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres3_Name</Label>
-    <String>ウルトラ水生生物圏</String>
+    <String>ウルトラ水中 バイオスフィア</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres3_ShortDec</Label>
-    <String>各コロニーで、 回収可能なタイルが 残っていれば1つを テラフォーミングする。</String>
+    <String>各コロニーで、 改良可能なタイルが 残っていれば1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres3_Dec</Label>
-    <String>各コロニーで、 回収可能なタイルが 残っていれば1つを テラフォーミングする。</String>
+    <String>各コロニーで、 改良可能なタイルが 残っていれば1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -3117,7 +3117,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EpimetheusPollen_Dec</Label>
-    <String>この希少な花の花粉は プロモーションガスのろ過 システムの精製に使え、 生命維持システムで 使用する際にこの 貴重なガスをはるかに 長持ちさせる。</String>
+    <String>この希少な花の花粉は プロメシオン・ガスのろ 過装置の改良に使え、 生命維持システムで 貴重なガスを 長く使えるようにする。</String>
   </StringTable>
  
   <StringTable>
@@ -3127,12 +3127,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HeliosOre_ShortDec</Label>
-    <String>この鉱石を合金にすると、 金属を軽くできる。</String>
+    <String>この鉱石を他の金属と 混ぜると、 軽い合金を作れる。</String>
   </StringTable>
  
   <StringTable>
     <Label>HeliosOre_Dec</Label>
-    <String>この希少な 鉱石はほとんどの金属と 合金にでき、 構造的完全性を 保ったまま軽量化する 分子配列を与える。</String>
+    <String>この希少な 鉱石はほとんどの金属と 合金にできる。 金属の分子配列が整い、 強度を 保ったまま軽量化できる。</String>
   </StringTable>
  
   <StringTable>
@@ -3162,7 +3162,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TechapodHive_Dec</Label>
-    <String>この6本肢の 小型半知性生物はほぼ 完璧な模倣者で、 簡単な作業を 教え込むことができ、 宇宙船の狭い艦内での 雑用によく使われている。</String>
+    <String>6本の肢を 持つ小型生物で、 ある程度の知性があり、 ものまねが極めて得意だ。 簡単な作業を 覚えられるため、 狭い宇宙船内での 雑用によく使われる。</String>
   </StringTable>
  
   <StringTable>
@@ -3222,7 +3222,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XanthiumDeposit_Dec</Label>
-    <String>この希少金属は ジナシウム装甲への使用で 有名だが、 ごく少量でも通常の 装甲板がはるかに多くの 損害を 吸収できるようになる。</String>
+    <String>この希少金属は キサンチウム装甲への 使用で有名だが、 ごく少量でも通常の 装甲板がはるかに多くの 損害を 吸収できるようになる。</String>
   </StringTable>
  
   <StringTable>
@@ -3247,7 +3247,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrometheusStone_ShortDec</Label>
-    <String>固体化した プロメシオン・ガスの 鉱床は、 ドライブシステムを 改良できる。</String>
+    <String>鉱床から採れる固体の プロメシオン・ガスは、 推進システムの改良に 使える。</String>
   </StringTable>
  
   <StringTable>
@@ -3262,12 +3262,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HyperSilicates_ShortDec</Label>
-    <String>この超伝導性のケイ酸塩を 使えば、 ほぼ無限の記憶装置を 作れる。</String>
+    <String>この超伝導性ケイ酸塩を 使えば、 ほぼ無限の容量を 持つ記憶装置を作れる。</String>
   </StringTable>
  
   <StringTable>
     <Label>HyperSilicates_Dec</Label>
-    <String>この超伝導ケイ酸塩の 鉱床はプリカーサーの 遺跡周辺でよく見つかる。 それが 作られたものなのか、 元々これらの惑星に存在し 古代人を引き寄せたのかは 不明だ。 分かっているのは、 ほぼ無限の データ記憶システムを 作るのに 使えるということだけだ。</String>
+    <String>この超伝導ケイ酸塩の 鉱床はプリカーサーの 遺跡周辺でよく見つかる。 それが 作られたものなのか、 元々これらの惑星に存在し 古代人を引き寄せたのかは 不明だ。 分かっているのは、 ほぼ無限の容量を 持つデータ記憶システムを 作るのに 使えるということだけだ。</String>
   </StringTable>
  
   <StringTable>

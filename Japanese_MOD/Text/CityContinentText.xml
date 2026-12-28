@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/FlavorText.xsd">
 	
 	
 	<FlavorTextOption>
-      <Text>モーリシャス</Text>
+      <Text>モーリティア</Text>
 	  	  <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 	

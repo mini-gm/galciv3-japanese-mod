@@ -252,7 +252,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginLosslessFarming_ShortDec</Label>
-    <String>異種肉農場の建設が 可能になる。</String>
+    <String>特殊な肉農場の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginAgriculturalMastery1_ShortDec</Label>
@@ -264,7 +264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginAgriculturalMastery2_ShortDec</Label>
-    <String>肉農場が人口の成長を 高める</String>
+    <String>肉農場が人口増加を促す</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginSlaveringRecycling_Name</Label>
@@ -288,7 +288,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPopulationEnhancement_ShortDec</Label>
-    <String>人口を無理やり強く、 長生きにする。</String>
+    <String>住民を無理やり丈夫にし、 長生きさせる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginBioReplication_ShortDec</Label>
@@ -328,7 +328,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginInterstellarTravel_ShortDec</Label>
-    <String>軟弱者どもに空気を 増やし、 センサーと ハイパードライブも 改良する。</String>
+    <String>軟弱者どもに 供給する空気を増やし、 センサーと ハイパードライブも 改良する。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginInterstellarSpecialization1_ShortDec</Label>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginSensorOptimization1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginSensorOptimization2_ShortDec</Label>
@@ -424,7 +424,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginEnergyFieldFocus1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginEnergyFieldFocus2_ShortDec</Label>
@@ -452,7 +452,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginTargetingSupport_ShortDec</Label>
-    <String>艦隊全体の 照準モジュールと 妨害モジュールを 建造できる。</String>
+    <String>艦隊全体に効果が 及ぶ照準モジュールと 妨害モジュールを 建造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginXenoArcheology_ShortDec</Label>
@@ -504,7 +504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginSupportFieldGeneration_ShortDec</Label>
-    <String>高度な生命維持装置で、 クルーに 少ない物資でより多く 働かせる。</String>
+    <String>高度な生命維持装置で、 クルーをこれまで以上に 少ない 物資でやりくりさせる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginSupportFieldFocus1_ShortDec</Label>
@@ -624,7 +624,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginInterstellarLogistics_ShortDec</Label>
-    <String>兵站を無理やり高める。 採掘施設を建造できる。</String>
+    <String>兵站能力を 無理やり高める。 採掘施設を建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginLogisticalOptimization1_ShortDec</Label>
@@ -632,7 +632,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginLogisticalOptimization2_ShortDec</Label>
-    <String>鉱山を無理やりもっと 生産的にする。</String>
+    <String>鉱山の産出量を 無理やり増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginLogisticalOptimization3_Name</Label>
@@ -656,7 +656,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginInterstellarMining_ShortDec</Label>
-    <String>採掘施設を建造できる。</String>
+    <String>採掘施設を建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginHighEfficiencyMining_ShortDec</Label>
@@ -668,7 +668,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginLosslessMining_ShortDec</Label>
-    <String>標的型の資源抽出機を 建造できる。</String>
+    <String>採掘対象を絞った 資源抽出機を製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginWarfareTech_ShortDec</Label>
@@ -676,7 +676,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginWeaponsSystemsTech_ShortDec</Label>
-    <String>基本的な銃を建造できる。</String>
+    <String>基本的な銃を製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginBeamWeapons_ShortDec</Label>
@@ -748,7 +748,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginMissileOptimization1_ShortDec</Label>
-    <String>ミサイルランチャーを 無理やり速く撃たせる。</String>
+    <String>ミサイルランチャーの 連射速度を 無理やり上げる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginMissileOptimization2_ShortDec</Label>
@@ -1132,7 +1132,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalSpecialization1_ShortDec</Label>
-    <String>奴隷主党を 利用可能にする。</String>
+    <String>奴隷主党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalSpecialization2_Name</Label>
@@ -1140,7 +1140,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalSpecialization2_ShortDec</Label>
-    <String>甘やかし党を 利用可能にする。</String>
+    <String>甘やかし党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalSpecialization3_Name</Label>
@@ -1148,7 +1148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalSpecialization3_ShortDec</Label>
-    <String>支配党を利用可能にする。</String>
+    <String>支配党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus1_Name</Label>
@@ -1156,7 +1156,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus1_ShortDec</Label>
-    <String>略奪党を利用可能にする。</String>
+    <String>略奪党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus2_Name</Label>
@@ -1164,7 +1164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus2_ShortDec</Label>
-    <String>盗賊党を利用可能にする。</String>
+    <String>盗賊党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus3_Name</Label>
@@ -1172,11 +1172,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalFocus3_ShortDec</Label>
-    <String>知恵者党を 利用可能にする。</String>
+    <String>知恵者党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalMastery1_ShortDec</Label>
-    <String>主戦党を利用可能にする。</String>
+    <String>主戦党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalMastery2_Name</Label>
@@ -1184,19 +1184,19 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginPoliticalMastery2_ShortDec</Label>
-    <String>開戦前夜党を 利用可能にする。</String>
+    <String>開戦前夜党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginDiplomacyTech_ShortDec</Label>
-    <String>大使館を建造し、 基本的な条約を結べる。</String>
+    <String>大使館を建設し、 基本的な条約を結べる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造できる。 外交が上昇する。</String>
+    <String>改良型の外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造できる。 外交が上昇する。</String>
+    <String>高度な外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginCulturalInfluence_ShortDec</Label>
@@ -1280,11 +1280,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginGalacticTrade_ShortDec</Label>
-    <String>改良型の貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>改良型の貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginGalacticFacilitation_ShortDec</Label>
-    <String>高度な貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>高度な貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Haven_DrenginFightingPits_Name</Label>

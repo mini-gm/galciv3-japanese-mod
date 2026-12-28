@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 <!-- Tech Names and Descriptions -->
   <StringTable>
     <Label>APMission2_AltarianTechTree_Name</Label>
-    <String>APMission2 アルタリアン系統樹</String>
+    <String>APMission2 アルタリアン・ツリー</String>
   </StringTable>
  
 <!-- Specialization Names and Descriptions -->

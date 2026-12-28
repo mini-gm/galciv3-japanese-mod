@@ -40,7 +40,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianMolecularSpecialization3_ShortDec</Label>
-    <String>コロニーの研究の出力を 増やす。</String>
+    <String>コロニーの研究力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianIndustrialReplicationTech_Name</Label>
@@ -112,7 +112,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianPrecursorMysteries_ShortDec</Label>
-    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]構築できるようになる。</String>
+    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianLivingShipsTech_Name</Label>
@@ -152,7 +152,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_IconianPrecursorSole_Name</Label>

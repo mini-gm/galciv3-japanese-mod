@@ -7,7 +7,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>UnitedEarthShipStyleSet_Name</Label>
-    <String>地球連合スタイル</String>
+    <String>ユナイテッド・アースの スタイル</String>
   </StringTable>
  
 </StringTableList>

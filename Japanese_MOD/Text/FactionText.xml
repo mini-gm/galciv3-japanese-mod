@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_Dec</Label>
@@ -80,7 +80,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
   <StringTable>
@@ -113,9 +113,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_ALTARIAN_StartupDescription</Label>
-    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在に 触れられたと 主張する独特の歴史を 持つ。 親切で 寛大すぎるほどだが、 その独特の歴史ゆえに、 ほかの劣った種族と 接する際には少なからず 独善的にふるまいがちだ。
+    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在が 自らの歴史に 関わっていたと主張する。 親切で 寛大すぎるほどだが、 そうした 特別な歴史ゆえに、 自分たちより劣ると 考える種族には少なからず 独善的に振る舞う。
 
-いまだ解明されていない 理由により、 アルタリアンの外見は テランとほとんど 見分けがつかない。 アルタリアンの予言は、 いつの日か同胞と 出会う日が来ると 語っていたが、 その後に何が起こるかまで 予言が語っていたのかを 知る者はほとんどいない。</String>
+理由はまだ 分かっていないが、 アルタリアンは外見では テランとほとんど 見分けがつかない。 アルタリアンには、 いつか自分たちと 血縁のある種族に 出会うという 予言があった。 その先に何が起きるかまで 予言されているのか、 知る者はほとんどいない。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_ALTARIAN_StartupTraitsDescription</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_KRYNN_StartupTraitsDescription</Label>
-    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事製造も 限られているため、 最も強引な改宗活動は 慎重に 検討しなければならない。</String>
+    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 領土の拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事物資を 製造する能力にも 限りがあるため、 特に強引な改宗活動は 慎重に 検討しなければならない。</String>
   </StringTable>
  
   <StringTable>
@@ -308,13 +308,13 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_StartupDescription</Label>
-    <String>ヨルは知覚を 持つ人工生命体であり、 もとは アイコニアンという種族の 従者だった。 ドレッドロードによって 知覚を与えられたヨルは、 創造主である アイコニアンに反旗を 翻し、 どうやら彼らを 銀河から一掃したようだ。 以来ヨルは凶暴なまでの 異文明嫌悪に陥り、 あらゆる生物の生命体を 蔑んでいる。
+    <String>ヨルは知性を 持つ人工生命体であり、 もとは アイコニアンという種族の 従者だった。 ドレッドロードによって 知性を与えられたヨルは、 創造主である アイコニアンに反旗を 翻し、 どうやら彼らを 銀河から一掃したようだ。 以来ヨルは凶暴なまでの 異文明嫌悪に陥り、 あらゆる有機生命体を 蔑んでいる。
 
 長期的な計画を 立てる能力と驚くほどの 狡猾さを備えたヨルは、 有機生命体と言葉を 交わし、 交渉することも多い。 だが相手は、 それが 短期的な策略にすぎず、 新たな友人は 自分たちとほかのすべての 有機生命が滅びるまで 決して手を休めないことを 理解しておくべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_StartupTraitsDescription</Label>
-    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]艦船を多数建造して 大艦隊を編成できる。 [BR]しかし、 彼らは極めて評判が悪く、 [BR]友好関係を築く種族は 少ない。 有機種族と違い、 [BR]ヨルの成長率は 生産能力に左右される。</String>
   </StringTable>
  
   <StringTable>
@@ -347,13 +347,13 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_ICONIAN_StartupDescription</Label>
-    <String>アイコニアンは、 若い種族の中でもっとも 古い種族であり、 かつてはプリカーサーの 従者だった。 ヨルの 創造主である彼らは、 その被造物が ドレッドロードによって 知覚を与えられたとき、 ほぼ滅ぼされかけた。 わずかな アイコニアンだけが 生き延び、 遠く離れたコロニーに身を 潜めていた。
+    <String>アイコニアンは、 若い種族の中でもっとも 古い種族であり、 かつてはプリカーサーの 従者だった。 ヨルの 創造主である彼らは、 その被造物が ドレッドロードによって 知性を与えられたとき、 滅亡寸前まで 追い込まれた。 わずかな アイコニアンだけが 生き延び、 遠く離れたコロニーに身を 潜めていた。
 
 きわめて用心深い彼らは、 それも 無理からぬことだが、 強い宿命論を抱いている。 それでも祖先の故郷を 取り戻すことを 諦めたことはなかった。 ただ、 その用心深さゆえに、 この夢を 追い求めることはこれまで 一度もなかった。 おそらく、 今までは。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_ICONIAN_StartupTraitsDescription</Label>
-    <String>何世代にもわたって隠れ 住んできた結果、 アイコニアンは過度に 用心深く、 疑心暗鬼でさえある。 とはいえ、 限られた資源で 生きてきたことで、 彼らは優れた農家となり、 修理の名手となり、 そして 驚くほど正確な 射手となった。 その文化全体が、 むだを最小限に 抑えることを中心に 築かれているのだ。 また、 厳しい人口統制のもとで 暮らしてきたことが、 肥沃さについての 理解をいっそう 深めている。</String>
+    <String>何世代にもわたって隠れ 住んできた結果、 アイコニアンは過度に 用心深く、 疑心暗鬼でさえある。 とはいえ、 限られた資源で 生きてきたことで、 彼らは優れた農家となり、 修理の名手となり、 そして 驚くほど正確な 射手となった。 その文化全体が、 むだを最小限に 抑えることを中心に 築かれているのだ。 また、 厳しい人口統制のもとで 暮らしてきたことが、 生殖についての 理解をいっそう 深めている。</String>
   </StringTable>
  
   <StringTable>
@@ -410,7 +410,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_THALAN_Dec</Label>
-    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+    <String>セイラン・コンティンジェンシーは、 彼らが「テランの 十字軍」と呼ぶものを 止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_THALAN_LeaderDec</Label>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_THALAN_StartupTraitsDescription</Label>
-    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 肥沃さは限られている。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 ひどく好かれにくい。</String>
+    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 繁殖力は低い。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 他種族からはひどく 嫌われている。</String>
   </StringTable>
  
   <StringTable>
@@ -465,7 +465,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_TORIAN_StartupDescription</Label>
-    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンは テランによる対ドレンジン 十字軍に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
+    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンはドレンジンに 対する「テランの 十字軍」に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TORIAN_StartupTraitsDescription</Label>
@@ -632,7 +632,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_BURRAN_Dec</Label>
-    <String>七つの「厳しさ」の 経験により、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]それぞれの厳しさは 達成に何年も かかり、 最初の三つだけが 故郷の惑星で達成できる。 その後は、 彼らは宇宙を探索し 自らの使命を 遂行するのである。</String>
+    <String>七つの「試練」を 乗り越えれば、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]試練の一つ一つに 何年もかかり、 母星で果たせるのは最初の 三つだけだ。 その後は宇宙を 探索しながら残りの試練に 挑む。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_BURRAN_LeaderDec</Label>
@@ -648,7 +648,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_BURRAN_StartupTraitsDescription</Label>
-    <String>七つの「厳しさ」の 経験により、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]それぞれの厳しさは 達成に何年も かかり、 最初の三つだけが 故郷の惑星で達成できる。 その後は、 彼らは宇宙を探索し 自らの使命を 遂行するのである。</String>
+    <String>七つの「試練」を 乗り越えれば、 神のような存在に 昇華できると 信じる平和的な種族。 [BR]試練の一つ一つに 何年もかかり、 母星で果たせるのは最初の 三つだけだ。 その後は宇宙を 探索しながら残りの試練に 挑む。</String>
   </StringTable>
  
   <StringTable>
@@ -731,7 +731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_KAXX_Dec</Label>
-    <String>カックスは自分たちの 母星が眠れる[BR]生物の 繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]派遣されたと 信じている。 彼らは、 [BR]ある日その生き物が 目覚め宇宙に [BR]新たな生命を広げるか、 あるいは[BR]全宇宙を 滅ぼすかのどちらかを 選ぶと[BR]信じているのだ。</String>
+    <String>カックスは母星が 眠れる[BR]生物の繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]置かれたと信じている。 彼らは、 [BR]ある日その生き物が 目覚めて宇宙に [BR]新たな生命を広げるか、 さもなければ [BR]皆殺しにするかのどちらかだと[BR]信じている。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_KAXX_LeaderDec</Label>
@@ -747,7 +747,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_KAXX_StartupTraitsDescription</Label>
-    <String>カックスは自分たちの 母星が眠れる[BR]生物の 繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]派遣されたと 信じている。 彼らは、 [BR]ある日その生き物が 目覚め宇宙に [BR]新たな生命を広げるか、 あるいは[BR]全宇宙を 滅ぼすかのどちらかを 選ぶと[BR]信じているのだ。</String>
+    <String>カックスは母星が 眠れる[BR]生物の繭であり、 自分たちは[BR]その生物を 守るためにこの惑星に [BR]置かれたと信じている。 彼らは、 [BR]ある日その生き物が 目覚めて宇宙に [BR]新たな生命を広げるか、 さもなければ [BR]皆殺しにするかのどちらかだと[BR]信じている。</String>
   </StringTable>
  
   <StringTable>
@@ -830,7 +830,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_KLEPART_Dec</Label>
-    <String>クレパートの最初の 共同技術[BR]成果は、 宇宙へ呼びかけるための [BR]巨大なビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者たちは彼らの [BR]母星の子供たちを 全員集めるために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
+    <String>クレパートが初めて力を 合わせて[BR]成し 遂げたのは、 宇宙へ 呼びかける[BR]巨大な ビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者は[BR]母星の 子供たちを 全員さらうために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_KLEPART_LeaderDec</Label>
@@ -846,7 +846,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_KLEPART_StartupTraitsDescription</Label>
-    <String>クレパートの最初の 共同技術[BR]成果は、 宇宙へ呼びかけるための [BR]巨大なビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者たちは彼らの [BR]母星の子供たちを 全員集めるために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
+    <String>クレパートが初めて力を 合わせて[BR]成し 遂げたのは、 宇宙へ 呼びかける[BR]巨大な ビーコンタワーの 建造だった。 [BR]起動から数日後、 応答があった。 [BR]彼らの惑星の軌道上に 軍艦の艦隊が [BR]出現したのだ。 襲撃者は[BR]母星の 子供たちを 全員さらうために [BR]送り込まれ、 やがて姿を消した。 [BR]クレパートの 一世代全体が [BR]失われたのである。 次の世代は今や [BR]自ら宇宙を 探索できるほど成長し、 [BR]襲撃者たちの再来を 恐れながらも、 [BR]奪われた 子供たちをいつか[BR]見つけるという希望を抱いている。</String>
   </StringTable>
  
   <StringTable>
@@ -863,7 +863,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_LANTERN_Dec</Label>
-    <String>ランタンは 若く有望な種族だが、 [BR]他の種族が好んで 摂取する陶酔感を [BR]もたらすベイパーを 初期の銀河[BR]貿易商が 持ち込んだ。 [BR]このベイパーは ランタンにとって [BR]強い中毒性を持つことが 判明した。 [BR]現在、 ランタン社会はドラッグの [BR]新たな供給源の探索に 支配され、 [BR]全ての市民はそれに 依存している。</String>
+    <String>ランタンは 若く有望な種族だった。 [BR]初期の銀河貿易商が、 吸うと陶酔する[BR]蒸気を 持ち込むまでは。 [BR]他の種族は娯楽として 楽しんでいたが、 [BR]ランタンにとっては 強い[BR]依存性があった。 [BR]今やランタン社会は 薬物の[BR]新たな供給源探し 一色で、 [BR]すべての市民が常に 薬物を与えられている。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_LANTERN_LeaderDec</Label>
@@ -879,7 +879,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_LANTERN_StartupTraitsDescription</Label>
-    <String>ランタンは 若く有望な種族だが、 [BR]他の種族が好んで 摂取する陶酔感を [BR]もたらすベイパーを 初期の銀河[BR]貿易商が 持ち込んだ。 [BR]このベイパーは ランタンにとって [BR]強い中毒性を持つことが 判明した。 [BR]現在、 ランタン社会はドラッグの [BR]新たな供給源の探索に 支配され、 [BR]全ての市民はそれに 依存している。</String>
+    <String>ランタンは 若く有望な種族だった。 [BR]初期の銀河貿易商が、 吸うと陶酔する[BR]蒸気を 持ち込むまでは。 [BR]他の種族は娯楽として 楽しんでいたが、 [BR]ランタンにとっては 強い[BR]依存性があった。 [BR]今やランタン社会は 薬物の[BR]新たな供給源探し 一色で、 [BR]すべての市民が常に 薬物を与えられている。</String>
   </StringTable>
  
   <StringTable>
@@ -933,7 +933,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_ORPHICA_LeaderDec</Label>
-    <String>オルフィック・プライムの [BR]ユニットは、 収集された [BR]知覚力のある 脳物質によって [BR]支援された、 神の如き計算能力を [BR]持つ コンピューターである。</String>
+    <String>オルフィック・プライムは、 [BR]知性を 持つ生物から採取した [BR]脳組織を利用して、 [BR]神のごとき計算能力を 発揮する[BR]コンピューターである。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_ORPHICA_HomeworldName</Label>
@@ -949,7 +949,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MINOR_ORPHICA_StartupDescription</Label>
-    <String>事情に疎い銀河の市民の 一般的な思い込みとは 裏腹に、 いわゆる「オルフィック・エンクレイヴ」を操るオルフィック・プライム・ユニットは、 知覚を 持つ人工知能ではない。 それは 遺伝的 プログラミング・アルゴリズムの古代の実験が地獄のような失敗をした結果である。 オルフェウスのとうに 絶滅した住民たちの 脳組織は、 はるか昔に転用され、 プライム・ユニットの 計算能力を神の 如き規模にまで拡張した。 最近、 オルフィック・プライム・ユニットは銀河の観光産業を利用することを覚えた。 個人を完璧な仮想現実に 接続し、 その心の 使われていない部分を プライム・ユニットの力に 加えているのだ。</String>
+    <String>事情に疎い銀河の市民の 一般的な思い込みとは 裏腹に、 いわゆる「オルフィカ・エンクレイヴ」を操るオルフィック・プライムは、 知性を 持つ人工知能ではない。 それは古代に行われた 遺伝的 プログラミング・アルゴリズムの実験が、 悲惨な失敗に終わった 結果だ。 すでに絶滅した オルフェウスの住民の 脳組織は、 とうの昔に転用され、 プライムの計算能力を 神のごとき域まで高めた。 最近、 プライムは銀河の 観光産業に目をつけた。 観光客を 精巧な仮想現実につなぎ、 その間に脳の 使われていない部分を 自らの計算能力に 加えているのだ。</String>
   </StringTable>
   <StringTable>
     <Label>MINOR_ORPHICA_StartupTraitsDescription</Label>

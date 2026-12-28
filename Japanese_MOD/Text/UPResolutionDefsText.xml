@@ -30,8 +30,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>UnitedPlanetsHeadquarters_Dec</Label>
-    <String>加盟種族の一つが選ばれ、 期間中、 惑星連合本部を置く。
-[COLOR=UIDefaultHighlight](選ばれた種族に +50% 影響力のボーナス)[/COLOR]</String>
+    <String>加盟種族の一つが、 期間中の惑星連合本部の 受け入れ先に選ばれる。
+[COLOR=UIDefaultHighlight](+50% 影響力、 選ばれた種族)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -63,7 +63,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>GalaxyUnitedCelebration_Dec</Label>
     <String>惑星連合は、 銀河の市民に 自分たちがいかに 恵まれているかを 実感させるため、 1年にわたる祝祭の開催を 提案する。
-[COLOR=UIDefaultHighlight](全加盟文明に +10% 支持率のボーナス)[/COLOR]</String>
+[COLOR=UIDefaultHighlight](+10% 支持率、 全加盟文明)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -111,7 +111,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>InterstellarWarFine_Dec</Label>
     <String>惑星連合は、 星間戦争の代償があまりに 大きくなり、 紛争に 巻き込まれていない種族を 含むすべての種族の経済に 影響を及ぼしていると 判断した。 そこで、 戦争を続けるすべての 加盟種族に課税することを 提案する。
-[COLOR=UIDefaultHighlight](交戦中の種族は国庫の 25%を罰金として 科され、 そのクレジットは 交戦していない加盟者に 分配される)[/COLOR]</String>
+[COLOR=UIDefaultHighlight](交戦中の種族には 国庫の 25%にあたる罰金が 科され、 そのクレジットは 交戦していない加盟者に 分配される)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -143,7 +143,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>CulturalPreservationCouncil_Dec</Label>
     <String>加盟国間の緊張を 和らげるため、 惑星連合はコロニーが 帰属を 変えられないようにすることを提議する。
-[COLOR=UIDefaultHighlight](加盟者が 支配するコロニーは 影響力の影響を 受けなくなる)[/COLOR]</String>
+[COLOR=UIDefaultHighlight](加盟者のコロニーは 他文明の影響力によって 帰属が変わらなくなる)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -270,7 +270,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>InterstellarTradeStimulusAct_Dec</Label>
-    <String>惑星連合は、 繁栄する星間平和が善意と 経済成長を促し、 すべての加盟者にとって 有益であると考えている。 そのため、 貿易許可の拡大を支持し、 各種族にそれぞれ 貿易ルートを 2本追加する。
+    <String>惑星連合は、 星間の平和が保たれれば、 友好と経済成長が促され、 すべての加盟者の 利益になると考えている。 そのため、 貿易許可枠を広げて 各種族の貿易ルートを 2本増やす案を 支持している。
 [COLOR=UIDefaultHighlight](加盟者の貿易ルートが 2本増える)[/COLOR]</String>
   </StringTable>
  

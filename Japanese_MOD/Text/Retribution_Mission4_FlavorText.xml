@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_EndingFlavorText_Failure</InternalName>
     <FlavorTextOption>
-      <Text>ヴァルキリー、 そしてテレナンスの最後の 欠片を失ったD.L. ブラッドリーには、 災厄を使ってドレンギを、 そしてそれと共に ドレンジン帝国を完全に 滅ぼすほかに 選択肢はなかった。
+      <Text>ヴァルキリー、 そしてテレナンスの最後の 欠片を失ったD.L. ブラッドリーには、 ベインを使って ドレンギを、 そしてそれと共に ドレンジン帝国を完全に 滅ぼすほかに 選択肢はなかった。
 
 だがそうすることで、 彼は内に秘められた古の 邪悪な力を 解き放ってしまう。 こうして悪に対する彼の 大いなる十字軍が始まり、 それは最終的にこの宇宙の 破滅によってのみ終わり、 ドラジノールの循環を 再び始めることになるのだ。</Text>
     </FlavorTextOption>
@@ -30,7 +30,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_Arrival1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>クルセイダーに連絡を 取れ。 ブラッドリーが災厄を 使う前に 止めなければならない。</Text>
+      <Text>クルセイダーに連絡を 取れ。 ブラッドリーがベインを 使う前に 止めなければならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -51,11 +51,11 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_DestroyDrengi_VictoryOveride</InternalName>
     <FlavorTextOption>
-      <Text>ジェナ・ケイシー大佐と 生存者からなる彼女の 小艦隊は、 ドレンジン帝国の 完全な滅亡を目撃した。 師であり友である人をこの 闇の力に奪われたことを 悟り、 テラン・レジスタンスの 残存部隊は破壊に背を 向け、 地球へと逃げ帰った。
+      <Text>ジェナ・ケイシー大佐と 生き残った乗員たちを 乗せた小艦隊は、 ドレンジン帝国の 完全な滅亡を目撃した。 師であり友である人をこの 闇の力に奪われたことを 悟り、 テラン・レジスタンスの 残存部隊は破壊に背を 向け、 地球へと逃げ帰った。
 
-クルセイダーから最後の メッセージが届く。 もはや彼女の知らない男の 声だった。
+クルセイダーから最後の メッセージが届く。 彼女の 知るブラッドリーとは、 もはや 別人のような声だった。
 
-「これは 始まりにすぎない。 何者も、 宇宙全土のあらゆる悪を 殲滅する我々を 止めることはできない。 この十字軍から逃れられる 場所などどこにもない」</Text>
+「これは 始まりにすぎない。 何者も、 宇宙全体のあらゆる悪を 殲滅する我々を 止めることはできない。 この十字軍から逃れられる 場所などどこにもない」</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -81,15 +81,15 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_Arrival3_Response3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>我々が鉄槌となり、 第一艦隊を 金床にすればいい。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+      <Text>第一艦隊を 受け止め役にして、 我々が反対側から敵を 叩けばいい。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_DestroyTheBane_VictoryOveride</InternalName>
     <FlavorTextOption>
-      <Text>マスクリサスの出現と 共に、 災厄と欠片はともに閃光の 中に消え去った。 D.L. ブラッドリーはよろめき、 大きな重荷が 取り除かれたかのように 深く大きく息を 吸い込んだ。 そしてマスクリサスの声が 艦内に響き渡り続けた。
+      <Text>マスクリサスの出現と 共に、 ベインと欠片はともに 閃光の中に消え去った。 D.L. ブラッドリーはよろめき、 重荷から解放されたように 大きく息を吸い込んだ。 そしてマスクリサスの声が 艦内に響き渡り続けた。
 
-「ドラジノールの循環は、 我が宇宙に究極の 死をもたらした。 この宇宙はその循環を 断ち切った。 そのことに、 我は永遠に感謝する。 D.L. ブラッドリーよ、 汝は大いなる自制を示し、 災厄の誘惑に抗った。 そうすることで、 汝は死よりもはるかに 悪い運命を免れたのだ。 今日、 汝と汝の民が取った 行動によって、 より広い宇宙が汝らに 開かれた。 さらばだ」</Text>
+「ドラジノールの循環は、 我が宇宙を完全な死に 追いやった。 この宇宙はその循環を 断ち切った。 そのことに、 我は永遠に感謝する。 D.L. ブラッドリーよ、 汝は大いなる自制を示し、 ベインの誘惑に抗った。 そうすることで、 汝は死よりもはるかにむごい運命を免れたのだ。 今日、 汝と汝の民が取った 行動によって、 より広い宇宙が汝らに 開かれた。 さらばだ」</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ReinfocmentsMessage1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ドレンジンの増援が次々と 到着しています。 宙域のあらゆる方向から 来ているようです。 全てドレンギへ 向かっています。 避けた方がいいでしょう。</Text>
+      <Text>ドレンジンの増援が次々と 到着しています。 宙域のあらゆる方向から 来ているようです。 全てドレンギへ 向かっています。 増援の進路は 避けたほうがいいでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -161,13 +161,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ThalanMessage1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ケイシー大佐、 私の民は自らの行いの 愚かさに気づきました。 私達の中から選ばれた 少数が、 あなたの取り組みを 支援すると志願しました。 今やあなたが私達の唯一の 希望であることは 明らかです。 全てが 危うい均衡にある今、 私達に 手助けさせてください。</Text>
+      <Text>ケイシー大佐、 私の民は自らの行いの 愚かさに気づきました。 私達の中から、 あなたの作戦に 協力する志願者が 何人か出ました。 今やあなたが私達の唯一の 希望であることは 明らかです。 すべての 命運がかかった今、 私達に 手助けさせてください。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ThalanMessage1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>遅刻だな、 大使。 どうやらそれが君たちの 傾向らしい。</Text>
+      <Text>遅かったな、 大使。 どうやら 君たちはいつもそうらしい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -193,7 +193,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ThalanMessageResponse1Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私の艦隊はあなたのものです。 共にこれを 終わらせましょう。</Text>
+      <Text>私の艦隊はあなたの 指揮下に入ります。 共にこれを 終わらせましょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -206,13 +206,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私の艦隊はあなたのものです。 今後、 私達があなたを 煩わせることはありません。</Text>
+      <Text>私の艦隊はあなたの 指揮下に入ります。 今後、 私達があなたを 煩わせることはありません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ThalanMessageResponse2Award_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>それが本当であることを 確かめてくれよ、 大使。</Text>
+      <Text>その約束は守ってくれよ、 大使。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -300,7 +300,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_CrusadeMessage1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私の話を聞いて、 直ちに災厄の 使用をやめることが 重要なのです。</Text>
+      <Text>私の話を聞いてください。 直ちにベインの使用を 中止してください。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -309,7 +309,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>何の話だ?
 
-ドレンジンを母星まで押し 戻せたのは、 災厄のおかげだ。 奴らを永遠に排除し、 完全な平和を 実現するのだ。</Text>
+ドレンジンを母星まで押し 戻せたのは、 ベインのおかげだ。 奴らを永遠に排除し、 完全な平和を 実現するのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -328,13 +328,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_CrusadeMessage3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>お願いです、 提督! 私達が到着するまで、 災厄で 何もしないでください。</Text>
+      <Text>お願いです、 提督! 私達が到着するまで、 ベインは 使わないでください。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_CrusadeMessage3_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>攻撃を中止してください! 何がかかっているか 分かっていないのです。</Text>
+      <Text>攻撃を中止してください! どれほど重大な危険が 迫っているかご存じないのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -376,13 +376,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ReachCrusader1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>こちらジェナ・ケイシー 大佐よりTASクルセイダーへ。 攻撃中止を命じます。</Text>
+      <Text>こちらジェナ・ケイシー 大佐。 T.A.S. クルセイダー、 攻撃中止を命じます。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ReachCrusader1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>こちらTASクルセイダー、 D.L. ブラッドリー大佐だ。 その要請は却下する。</Text>
+      <Text>こちらT.A.S. クルセイダー、 D.L. ブラッドリー大佐だ。 その要請は却下する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -391,7 +391,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ブラッドリー大佐、 私達はテレナンスの欠片を 持っています。
 
-災厄でドレンギを 破壊してはなりません!</Text>
+ベインでドレンギを 破壊してはなりません!</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -404,9 +404,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission4_ReachCrusader3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>イーヴェンIIIで 分かったのです。 災厄を使うたびに、 その内に潜む邪悪な力への 束縛が弱まると。
+      <Text>イーヴェンIIIで 分かったのです。 ベインを使うたびに、 その内に潜む邪悪な力への 束縛が弱まると。
 
-アーナーはそれをラーと ジーノの力と 呼んでいました。 復讐と報復の霊です。</Text>
+アルノールはそれをラーと ジーノの力と 呼んでいました。 復讐と報復の霊です。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>Retribution_Mission4_ReachCrusader4_Response1_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>乗艦しろ、 大佐。 報告の続きを聞いた 方がよさそうだ。
-[COLOR=BenevolentBlue](欠片を使って災厄を 無力化する)[/COLOR]</Text>
+[COLOR=BenevolentBlue](欠片を使ってベインを 無力化する)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -440,7 +440,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>セイランの大使を伴い、 ケイシー大佐は テレナンスの欠片を クルセイダーに持ち込み、 D.L. ブラッドリーと対面した。
 
-2つの古代遺物が 引き合わされると、 頭上の空間に 巨大な裂け目が現れた。 古くも穏やかな声が部屋を 満たす。
+2つの古代遺物が 引き合わされると、 頭上の空間に 巨大な裂け目が現れた。 悠久の時を 感じさせる穏やかな声が 部屋に響き渡った。
 
 「我はマスクリサス。 この宇宙の 守護者たるミスリラーの 最後の一人。 ついに、 循環は断ち切られた」</Text>
     </FlavorTextOption>
@@ -449,7 +449,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>Retribution_Mission4_ReachCrusader4_Response2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>もうたくさんだ。 直ちにこの宙域を去れ。 さもなくば ドレンジンもろとも 滅びるがいい。
-[COLOR=WarRed](災厄を使って ドレンギを破壊する)[/COLOR]</Text>
+[COLOR=WarRed](ベインを使って ドレンギを破壊する)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

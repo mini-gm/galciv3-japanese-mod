@@ -73,7 +73,7 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_TORIAN_StartupDescription</Label>
-    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンは テランによる対ドレンジン 十字軍に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
+    <String>トリアン・レジームは、 二度にわたって ドレンジン帝国に 隷属させられてきた。 銀河の他の文明からは 完全に打ち負かされたと 思われていたが、 トリアンはドレンジンに 対する「テランの 十字軍」に乗じて、 再び自らを解放した。 雇った傭兵の力を借りて 母星をドレンジンの 占領から解き放ったいま、 彼らは二度と 奴隷にはならないと誓い、 レジームを再建して 銀河での地位を 確保するために 奮闘している。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TORIAN_StartupTraitsDescription</Label>

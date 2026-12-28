@@ -17,12 +17,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AltarianProphecy_Mission1_Dec</Label>
-    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションとの初めての遭遇を経て、 銀河の未来を 形づくる同盟の結成に 向けた第一歩を踏み出せ。</String>
+    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションと初めて接触します。 銀河の未来を 形づくる同盟の結成に 向けて、 第一歩を 踏み出してください。</String>
   </StringTable>
  
   <StringTable>
     <Label>AltarianProphecy_Mission1_ShortDec</Label>
-    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションとの初めての遭遇を経て、 銀河の未来を 形づくる同盟の結成に 向けた第一歩を踏み出せ。</String>
+    <String>創設まもないテラン同盟を 率い、 アルタリアン・コンフェデレーションと初めて接触します。 銀河の未来を 形づくる同盟の結成に 向けて、 第一歩を 踏み出してください。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianProphecy_Mission1_AP_1_Terran_Name</Label>

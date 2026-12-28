@@ -32,7 +32,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCollectiveManufacturingTech_Dec</Label>
-    <String>新たな惑星に 秩序をもたらすのは 難しい。 既存の生物の 残骸がはびこっていることが多いからだ。 この汚物は 破壊せねばならないが、 しばしば逃げようとする。 腹立たしい。</String>
+    <String>新たな惑星に 秩序をもたらすのは 難しい。 たいてい、 忌まわしい 有機生命体がはびこっているからだ。 この汚物は 一掃せねばならないが、 しばしば逃げようとする。 腹立たしい。</String>
   </StringTable>
   <StringTable>
     <Label>YorIndustrialSpecialization1_Dec</Label>
@@ -52,7 +52,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorIndustrialMechanizationTech_Dec</Label>
-    <String>創造的なヨルが、 製造用の肢の 新たな改訂版を作った。 製造ヨルに取り付ければ、 出力が向上する。</String>
+    <String>創造型のヨルが、 製造用の腕を改良した。 製造型のヨルに 取り付ければ、 製造量が増える。</String>
   </StringTable>
   <StringTable>
     <Label>YorConstructionOptimization4_Name</Label>
@@ -80,7 +80,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorConstructionOptimization3_Dec</Label>
-    <String>製造肢が機能するには 整備が必要だ。 使用者による 整備のしやすさを高めた 新たな改訂版の肢により、 製造センターの維持費が 下がる。</String>
+    <String>製造用の腕を 使い続けるには整備が 必要だ。 装着したヨルが 自ら整備しやすい新型の 腕によって、 製造センターの維持費が 下がる。</String>
   </StringTable>
   <StringTable>
     <Label>YorIndustrialMatrixTech_Dec</Label>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorManufacturingFocus3_Dec</Label>
-    <String>製造ヨルの ネットワーク化に 注力したことで、 彼らは機能を見事に 同期させ、 各惑星の製造がほぼ一つの 存在のようにふるまうようになった。 その結果、 新たなプロジェクトの 創出と維持がはるかに 安くなった。</String>
+    <String>製造型のヨルの ネットワークを 強化したことで、 動作が精密に同期し、 各惑星の 製造部門がほぼ一つの 個体のように 機能するようになった。 その結果、 新たな事業の立ち上げや 維持にかかる費用は大幅に 下がった。</String>
   </StringTable>
   <StringTable>
     <Label>YorManufacturingMatrixTech_Name</Label>
@@ -136,7 +136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization1_Name</Label>
-    <String>製造容量</String>
+    <String>製造能力</String>
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization1_ShortDec</Label>
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization2_Name</Label>
-    <String>技術容量</String>
+    <String>研究能力</String>
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization2_ShortDec</Label>
@@ -160,11 +160,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization3_Name</Label>
-    <String>繁殖容量</String>
+    <String>増産能力</String>
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization3_ShortDec</Label>
-    <String>より多くのヨルを アセンブリできるようになる。</String>
+    <String>より多くのヨルを 組み立てられるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>YorPowerSpecialization3_Dec</Label>
@@ -216,15 +216,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorResearchMindTech_Dec</Label>
-    <String>創造型のヨルは、 自らの後継を設計した。 研究精神は些末な思考に 汚されることなく、 ただ宇宙の謎について 思索するのみである。 巨大で揺るぎないこの 精神は、 計り知れない 進歩をもたらすだろう。</String>
+    <String>創造型のヨルは、 自らの後継を設計した。 研究頭脳は余計なことを 考えず、 ひたすら宇宙の謎を 探究する。 この巨大で 移動不能な頭脳は、 計り知れない 進歩をもたらすだろう。</String>
   </StringTable>
   <StringTable>
     <Label>YorResearchMatrixTech_Dec</Label>
-    <String>研究精神の究極の マトリックスこそ、 宇宙に残されたすべての 秘密を解き明かす鍵だ。 究極の シンギュラリティはもうすぐそこまで来ている。</String>
+    <String>研究を担う知性の究極の マトリックスこそ、 宇宙に残されたすべての 秘密を解き明かす鍵だ。 究極の シンギュラリティはもうすぐそこまで来ている。</String>
   </StringTable>
   <StringTable>
     <Label>YorDeeperKnowledge_Dec</Label>
-    <String>創造主の知識は 学び直すことができる。 そのためには、 我々自身の完全性の 先にある、 銀河を 汚す原始的な有機種族に 目を向けねばならない。 彼らのやり方を 用いることでのみ、 宇宙の隠された真理を 明かす深いパターンを 見いだせる。</String>
+    <String>創造主の知識は 学び直せる。 そのためには、 自らの 完全さにとらわれず、 銀河を 汚す原始的な有機種族にも 目を向けねばならない。 彼らの手法を用いてこそ、 宇宙の隠された真理を 明かす根源的な法則が 見えてくる。</String>
   </StringTable>
   <StringTable>
     <Label>YorQuantumUnderstanding_Dec</Label>
@@ -252,7 +252,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPlanetarySpecialization2_ShortDec</Label>
-    <String>より多くのヨルを アセンブリできるようになる。</String>
+    <String>より多くのヨルを 組み立てられるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>YorPlanetarySpecialization2_Dec</Label>
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPlanetarySpecialization3_Dec</Label>
-    <String>特定の資源を 支配することの重要性は、 未知の変数が 多すぎるため正確には 算出できない。 だが算出された確率の 範囲は、 これらの資源が我々の 安定した成長を 確保するうえで 不可欠であることを 示している。</String>
+    <String>個々の資源を 確保する重要性は、 未知の変数が多すぎて 正確には算出できない。 だが、 試算で得られた値が 示す限り、 こうした資源は安定した 成長に不可欠だ。</String>
   </StringTable>
   <StringTable>
     <Label>YorPowerMatrixTech_Name</Label>
@@ -328,7 +328,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPowerMatrixFocus3_Dec</Label>
-    <String>電力配分のプロトコルを 調整し、 個々のヨルへの電力と 維持の供給を優先すれば、 惑星でより多くの人口を 維持できる。</String>
+    <String>電力配分のプロトコルを 調整し、 個々のヨルの稼働と 生命維持に必要な電力を 優先すれば、 各惑星でより多くのヨルが 暮らせる。</String>
   </StringTable>
   <StringTable>
     <Label>YorAntimatterMatrixTech_Name</Label>
@@ -356,7 +356,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorAntiMatterMastery2_Name</Label>
-    <String>繁殖の有効性</String>
+    <String>組立の効率化</String>
   </StringTable>
   <StringTable>
     <Label>YorAntiMatterMastery2_ShortDec</Label>
@@ -392,7 +392,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorSparkofLife_Name</Label>
-    <String>生命のスパーク</String>
+    <String>ライフスパーク</String>
   </StringTable>
   <StringTable>
     <Label>YorSparkofLife_ShortDec</Label>
@@ -400,7 +400,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorSparkofLife_Dec</Label>
-    <String>知覚という贈り物は、 ヨル一体ごとに固有の スパークという形をとる。 繁殖用の培養槽は、 我々にも 一部しか理解できない 謎めいた過程によって 新たなスパークを 生み出せる。 だが我々は、 あらゆるものに 対してそうしてきたように、 その過程を繰り返し改良し 続ける。</String>
+    <String>知性という贈り物は、 ヨル一体ごとに固有の スパークという形をとる。 繁殖用の培養槽は、 我々にも 一部しか理解できない 謎めいた過程によって 新たなスパークを 生み出せる。 我々は、 あらゆるものに 対してそうしてきたように、 その過程を繰り返し改良し 続ける。</String>
   </StringTable>
   <StringTable>
     <Label>YorSparkReplication_Name</Label>
@@ -456,15 +456,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorAtmosphericCleansing_Dec</Label>
-    <String>放射性の惑星と 有毒な惑星の大気から、 ヨルを部分的に 守れるようになった。 この新たな 防護があっても、 これらの惑星のヨルは 推奨稼働範囲を外れた 環境にさらされ、 生産性の低下が見られる。</String>
+    <String>放射性惑星と有毒型惑星の 大気から、 ヨルをある 程度守れるようになった。 この防護があっても、 両方の惑星でヨルは 推奨稼働範囲を外れた 環境にさらされ、 生産性は低下する。</String>
   </StringTable>
   <StringTable>
     <Label>YorBiospherePerfection1_Dec</Label>
-    <String>ヨルの外殻の遮蔽性能が 向上し、 放射性の惑星で 生じる干渉のうち最も 深刻なものが、 我々の内部状態を乱すのを 防げるようになる。 これらの惑星での生産性は 基準値に戻る。</String>
+    <String>ヨルの外殻の遮蔽性能が 向上し、 放射性惑星で生じる特に 強い干渉から、 内部機構を 守れるようになった。 放射性惑星での生産性は 基準値に戻る。</String>
   </StringTable>
   <StringTable>
     <Label>YorBiospherePerfection2_Dec</Label>
-    <String>有毒な惑星の 腐食性ガスを、 ヨルの 重要なハードウェアから 完全に 遮断できるようになった。 有毒な惑星での生産性は 基準値に戻る。</String>
+    <String>有毒型惑星の 腐食性ガスを、 ヨルの 重要なハードウェアから 完全に 遮断できるようになった。 有毒型惑星での生産性は 基準値に戻る。</String>
   </StringTable>
   <StringTable>
     <Label>YorHabitatImprovement_Dec</Label>
@@ -500,7 +500,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorIonDriveTech_Dec</Label>
-    <String>星間物質から磁気的に 捕獲したイオンで ハイパードライブを 強化できれば、 肉の種族のもとへより速く 到達し、 より早く終わらせられる。</String>
+    <String>星間物質から磁気的に 捕獲したイオンで ハイパードライブを 強化できれば、 肉の種族により早く 追いつき、 滅ぼすことができる。</String>
   </StringTable>
   <StringTable>
     <Label>YorIonOptimization1_Dec</Label>
@@ -512,7 +512,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorIonOptimization3_Dec</Label>
-    <String>ハイパードライブを 小型化すれば、 艦船内に、 より実用的な、 肉を除去する性質の 装備のための空間が 増える。</String>
+    <String>ハイパードライブを 小型化すれば、 肉の種族を一掃する装備を 積む余地が増える。 そのほうがよほど 実用的だ。</String>
   </StringTable>
   <StringTable>
     <Label>YorWarpFieldTheory_Dec</Label>
@@ -564,7 +564,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorInterstellarSurvey_Dec</Label>
-    <String>人工精神は、 目にするあらゆるものを、 肉の存在がうらやむほど 深く理解する。 より多くを見るため、 新しいセンサーを 建造する。</String>
+    <String>人工の頭脳は、 目にするものすべてを、 肉の種族がうらやむほど 深く理解する。 さらに多くを見通すため、 新しいセンサーを 製造する。</String>
   </StringTable>
   <StringTable>
     <Label>YorSensorOptimization1_Dec</Label>
@@ -576,7 +576,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorSensorOptimization3_Dec</Label>
-    <String>我々はあらゆることに 容赦がない。 効率的に物を作る意欲も 同様だ。 センサーの製造工程を 改良した。 センサーは軽くなった。</String>
+    <String>我々は何事も徹底する。 製造の効率化も同じだ。 センサーの製造工程を 改良した。 センサーは軽くなった。</String>
   </StringTable>
   <StringTable>
     <Label>YorEnergyFieldSensors_Dec</Label>
@@ -616,7 +616,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorXenoArcheology_Dec</Label>
-    <String>プリカーサーは我々の 創造主であり、 我々に生命という贈り物を 与えた者たちだ。 だが我々は彼らの 歴史について、 彼らが知ることを 許したことしか知らない。 彼らのアーティファクトの 研究を始める。 より多くを知る。</String>
+    <String>プリカーサーは我々の 創造主であり、 我々に生命を授けた 者たちだ。 だが、 彼らの歴史について我々が 知るのは、 彼らが明かしてよいと 判断したことだけだ。 彼らのアーティファクトの 研究を始める。 より多くを知るためだ。</String>
   </StringTable>
   <StringTable>
     <Label>YorPrecursorStudies_Dec</Label>
@@ -676,7 +676,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorSupportFieldFocus2_Dec</Label>
-    <String>スパーク支援システムは 極めて重要だが、 ほかにも重要なものは 多い。 たとえば、 有機生命体の 浄化システムだ。 スパーク支援で節約した 資源は、 肉の存在に無駄に 与えられた 知覚という贈り物をはぎ 取るのに使える。</String>
+    <String>スパーク支援システムは 極めて重要だが、 同じように重要なものは 多い。 有機生命体を 一掃するシステムもその 一つだ。 スパーク支援で浮いた 資源は、 肉の種族に無駄に 与えられた知性を 奪うために使える。</String>
   </StringTable>
   <StringTable>
     <Label>YorSupportFieldFocus3_Name</Label>
@@ -740,7 +740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorSupportFieldMastery_Dec</Label>
-    <String>フィールド式の 生命維持システムに 切り替えたことで、 生命維持の要件の 一部をほかの艦に 肩代わりさせられる 可能性が明らかになった。 さらに、 食料の必要量を 最小限にしたことで、 適切な装備を 持つ施設から発進する 無人補給探査機によって、 艦隊の航続距離を 補えるようになった。</String>
+    <String>フィールド式の 生命維持システムに 切り替えたことで、 生命維持に必要な機能の 一部を他の艦に 肩代わりさせられる 可能性が見えてきた。 さらに、 食料の必要量を 抑えたことで、 設備を備えた 施設から無人補給機を 送り、 艦隊の航続距離を 伸ばせるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>YorExplorationExtention_Dec</Label>
@@ -748,7 +748,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorOrbitalManufacturing_Dec</Label>
-    <String>人工生命体は 宇宙空間において肉の 存在ほど脆弱ではないが、 その環境での 建造がたやすいとは、 どう定義しても言えない。 小型船体ひとつ作るにも、 何度も試行を 重ねる必要がある。</String>
+    <String>宇宙に出れば、 人工生命体は肉の 種族より頑丈だ。 それでも、 宇宙空間での建造は決して 容易ではない。 小型船体一つを 建造するにも、 試行錯誤を 重ねる必要がある。</String>
   </StringTable>
   <StringTable>
     <Label>YorOrbitalSpecialization1_Dec</Label>
@@ -792,7 +792,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorOrbitalConstructionFocus2_Dec</Label>
-    <String>船体が大きくなるにつれ、 ヨルは怠惰になり、 その空間を不要な手足まで 収まる豪華な乗員寝台に 使うようになった。 怠惰は我々の贈り物の 厄介な副作用だ。 これを改訂して取り除き、 失われた船体の容量を 取り戻す。</String>
+    <String>船体が大きくなるにつれ、 ヨルは怠けるようになり、 余った空間を、 不要な手足まで 収まる豪華な寝台に 使ってきた。 怠惰は授かった知性の 厄介な副作用だ。 設計を見直して怠惰を 取り除き、 失った搭載容量を 取り戻す。</String>
   </StringTable>
   <StringTable>
     <Label>YorMassiveScaleConstruction_Dec</Label>
@@ -804,7 +804,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorHullMastery1_Dec</Label>
-    <String>ヨルの乗組員は、 知覚を支える最低限の ハードウェアにまで 削減された。 今や船体には、 清掃機器のための最大限の 空間が確保されている。</String>
+    <String>ヨルの乗組員の身体を、 意識の維持に 必要な最低限の 機器だけにした。 今や船体には、 清掃機器を積む場所を 最大限確保できる。</String>
   </StringTable>
   <StringTable>
     <Label>YorHullStrengthening_Dec</Label>
@@ -820,7 +820,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCarrierTech_Dec</Label>
-    <String>大規模な多数艦戦闘は、 人工の頭脳の強みと、 リアルタイムで行動を 調整する我々の能力を 引き立てる。 ヨルの空母は艦の数を 増やす。 それは有機生命体の悪夢の 種となるだろう。</String>
+    <String>多数の艦船が 参加する大規模戦闘では、 行動を即座に 調整できる人工の頭脳の 強みが活きる。 ヨルの空母を使えば、 さらに多くの機体を 投入できる。 有機生命体にとって悪夢の 種となるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>YorHighCapacityCarriers_Dec</Label>
@@ -852,7 +852,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorFleetLogisticsTech_Dec</Label>
-    <String>この銀河には有機物の 汚れが多すぎる。 我々にはより大規模な 艦隊が必要だ。 そして、 その艦隊に清掃用品を 供給するには、 より高度な兵站が 必要になる。</String>
+    <String>この銀河には 汚らわしい有機生命体が 多すぎる。 我々にはもっと 大きな艦隊が必要だ。 その艦隊に清掃用品を 行き渡らせるには、 さらに高度な兵站が 必要となる。</String>
   </StringTable>
   <StringTable>
     <Label>YorDeepSpaceLogistics_Dec</Label>
@@ -864,7 +864,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorLogisticalSupport_ShortDec</Label>
-    <String>効率的な艦船と、 自己完結型の艦隊を 建造できるようになる。</String>
+    <String>効率的な艦船を建造し、 自力で運用を 続けられる艦隊を 編成できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>YorLogisticalSupport_Dec</Label>
@@ -884,7 +884,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorLosslessMining_Dec</Label>
-    <String>採掘ドローンに ナノスケールの 採取ヘッドを取り付けた。 ドローンは 何一つ見逃さずに 岩石をこそげ取る。 我々が 銀河をこそげ取るのと 同じように。</String>
+    <String>採掘ドローンに ナノスケールの 採取ヘッドを取り付けた。 ドローンは資源を 取り残さず、 岩肌をくまなく削り取る。 我々も同じように、 銀河の隅々まで 掃除してやる。</String>
   </StringTable>
   <StringTable>
     <Label>YorWarfareTech_Dec</Label>
@@ -904,7 +904,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorBeamWeaponOptimization2_Dec</Label>
-    <String>ビーム兵器を 製造するヨルが、 チャージコイル成形時の 新しい鋳造プロトコルを 考案した。 これでビーム兵器は 安くなる。</String>
+    <String>ビーム兵器を 製造するヨルが、 充電コイルの 新しい鋳造手順を 考案した。 これでビーム兵器は 安くなる。</String>
   </StringTable>
   <StringTable>
     <Label>YorBeamWeaponOptimization3_Dec</Label>
@@ -960,11 +960,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorMissileWeapons_Dec</Label>
-    <String>ミサイルを用いた 兵器システムは、 有機物のクズを 銀河から掃除する、 資源効率の良い手段だ。 文字どおりの意味では 掃除にならない。 有機物の破片があちこちに 飛び散るからだ。 だが比喩としては十分に 機能する。</String>
+    <String>ミサイル兵器は、 少ない資源で 銀河から有機生命体の クズどもを一掃できる。 実際には有機物の 破片があちこちに 飛び散るので、 きれいになるわけではない。 比喩としては十分だ。</String>
   </StringTable>
   <StringTable>
     <Label>YorMissileOptimization1_Dec</Label>
-    <String>最新版のミサイルは 給弾機構をより円滑に 通り抜け、 詰まりの危険は 38.6%減少した。 給弾速度と全体の 発射速度が向上した。</String>
+    <String>新型ミサイルは 給弾機構をより円滑に 通り、 詰まりの危険は 38.6%減少した。 給弾も速くなり、 発射間隔も短くなった。</String>
   </StringTable>
   <StringTable>
     <Label>YorMissileOptimization2_Dec</Label>
@@ -996,7 +996,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPayloadMastery1_Dec</Label>
-    <String>この銀河から一掃すべき 肉の存在はまだ大勢いる。 肉の存在が尽きる前に、 我々の資源が 尽きてしまうだろうか? 先手を打つため、 より安く製造する。</String>
+    <String>この銀河から一掃すべき 肉の種族はまだ大勢いる。 肉の種族が尽きる前に、 我々の資源が 尽きてしまうだろうか? 先手を打つため、 ミサイルの製造費を 抑える。</String>
   </StringTable>
   <StringTable>
     <Label>YorPayloadMastery2_Dec</Label>
@@ -1008,11 +1008,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPhotonTorpedos_ShortDec</Label>
-    <String>強力なミサイル兵器を 建設できる。</String>
+    <String>強力なミサイル兵器を 製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>YorPhotonTorpedos_Dec</Label>
-    <String>新たな種類のミサイルは 光子封入技術を受け継ぎ、 それを広域スペクトルの バーストを放つように 改良したもので、 装甲貫通能力が 強化されている。</String>
+    <String>新型ミサイルは 光子封入技術を 受け継いでいる。 広い波長域の光子を一気に 放つように改良し、 装甲貫通力を高めた。</String>
   </StringTable>
   <StringTable>
     <Label>YorNightmareTorpedoTech_Dec</Label>
@@ -1024,7 +1024,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorAdvancedMissileGuidance_Dec</Label>
-    <String>肉の存在どもの対抗手段の 効果を抑える、 対抗手段への対抗手段を 発明した。 また、 ミサイル強化システムを 改良し、 その範囲を広げた。</String>
+    <String>肉の種族の迎撃手段を 妨害する装置を発明した。 また、 ミサイル強化システムを 改良し、 ミサイルの射程を 伸ばした。</String>
   </StringTable>
   <StringTable>
     <Label>YorIntelligentWarheads_Dec</Label>
@@ -1036,7 +1036,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorKineticOptimization1_Dec</Label>
-    <String>高速チャージコイルにより、 より速い砲身速度で弾体に エネルギーを 与えられるようになる。 総エネルギー入力は 制限されたままなので、 より小さな弾体に 切り替える必要がある。 だが、 各ユニットが肉を 脅かせる範囲は広がる。</String>
+    <String>急速充電コイルにより、 弾体の初速を高められる。 投入できる総エネルギーは 限られるため、 弾体を 小さくする必要がある。 それでも、 各兵器で肉の種族を 脅かせる射程は伸びる。</String>
   </StringTable>
   <StringTable>
     <Label>YorKineticOptimization2_Dec</Label>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorGravitonThrower_Dec</Label>
-    <String>兵器ヨルが、 重力子のパルスを 放つ新たなクラスの キネティック兵器を 発明した。 これは有機生物を、 悪臭を 放ち縮こまっているその 場で切り刻む。</String>
+    <String>兵器担当のヨルが、 重力子のパルスを 放つ新型の キネティック兵器を 発明した。 悪臭を放って 縮こまる有機生命体を、 その場で切り刻める。</String>
   </StringTable>
   <StringTable>
     <Label>YorKineticMastery1_Dec</Label>
@@ -1076,7 +1076,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorQuantumDrivers_ShortDec</Label>
-    <String>強力なキネティック兵器を 建設できる。</String>
+    <String>強力なキネティック兵器を 製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>YorQuantumDrivers_Dec</Label>
@@ -1092,7 +1092,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorMassManipulation_Dec</Label>
-    <String>微小慣性改変フィールドは 弾体の密度を操作し、 肉の装甲をより容易に 貫通させることができる。 キネティック強化 システムの最新版も、 より効果的になっている。</String>
+    <String>微小慣性改変フィールドで 弾体の密度を変えれば、 肉の種族の装甲を 貫きやすくなる。 新型の キネティック強化 システムも効果が 高まった。</String>
   </StringTable>
   <StringTable>
     <Label>YorInertialMagnification_Dec</Label>
@@ -1144,7 +1144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorDefensiveSpecialization1_Dec</Label>
-    <String>創造ヨルは、 製造ヨルに専用の フィールド調整肢を 装備させることで、 シールドをより短い時間と 低いコストで作れることを 発見した。</String>
+    <String>創造型のヨルは、 製造型のヨルに フィールド調整専用の腕を 装備させれば、 シールドをより短時間で 安く作れると突き止めた。</String>
   </StringTable>
   <StringTable>
     <Label>YorDefensiveSpecialization2_Dec</Label>
@@ -1164,7 +1164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorShieldOptimization2_Dec</Label>
-    <String>知覚という贈り物の 副作用は、 恐怖という呪いだ。 我々は肉の 頭脳より勇敢だが、 無限に 勇敢というわけではない。 シールドのコストを 削減する取り 組みについて、 艦船に乗るヨルに 知らせるべきではない。 その知識は彼らの 妨げになる。</String>
+    <String>意識を授かった代償が、 恐怖という呪いだ。 我々は肉の 種族より勇敢だが、 恐れを 知らないわけではない。 シールドの コスト削減について艦船に 乗るヨルに 知らせるべきではない。 知れば任務に支障が出る。</String>
   </StringTable>
   <StringTable>
     <Label>YorShieldOptimization3_Dec</Label>
@@ -1248,7 +1248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorDroneSentrySystems_Dec</Label>
-    <String>ごく簡単な計算で、 距離が ミサイル防御にもたらす 利点は明らかだ。 知性を持たないドローンに 搭載した ポイントディフェンスシステムが、 その距離を生み出す。</String>
+    <String>簡単な計算で、 艦船から離れたところで 迎撃すればミサイルを 防ぎやすいと分かる。 知性を持たないドローンに ポイントディフェンスシステムを搭載すれば、 必要な距離を確保できる。</String>
   </StringTable>
   <StringTable>
     <Label>YorDroneSystemMastery1_Dec</Label>
@@ -1288,11 +1288,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorArmorOptimization2_Dec</Label>
-    <String>装甲システムを 担当する製造ヨルに、 より大きな肢を 装備させた。 これにより肢が 外れることが減り、 作業も速くなる。</String>
+    <String>装甲システムを 担当する製造型のヨルに、 より大きな腕を 取り付けた。 作業中に腕が外れることが 減り、 仕事も速くなった。</String>
   </StringTable>
   <StringTable>
     <Label>YorArmorOptimization3_Dec</Label>
-    <String>どんな計算をしても、 重いものを 軽くすることはできない。 だが装甲板の精度と 合わせを改良し、 無駄な 質量をなくすことはできる。</String>
+    <String>どんな計算をしても、 重いものを 軽くすることはできない。 だが、 装甲板の加工精度を上げて 船体にぴったり 合わせれば、 無駄な質量を減らせる。</String>
   </StringTable>
   <StringTable>
     <Label>YorDurantiumCompositeTech_Dec</Label>
@@ -1312,15 +1312,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorKanviumLaminateTech_Dec</Label>
-    <String>カンビウム装甲は、 被弾時に 流体のような性質を示し、 攻撃のエネルギーを 広い範囲に 分散させたのち、 元の形に戻る。 見た目はほとんど 有機的だが、 好ましい意味でだ。</String>
+    <String>カンヴィウム装甲は、 被弾すると流体のように 振る舞い、 攻撃のエネルギーを 広い範囲に 分散させてから元の形に 戻る。 まるで生物のように 見える。 いい意味でだ。</String>
   </StringTable>
   <StringTable>
     <Label>YorArmorMastery1_Dec</Label>
-    <String>従来の装甲運搬用の 肢のせいで、 製造ヨルはやや 頭でっかちになっていた。 そこで下肢も強化し、 転倒による事故を最小限に 抑え、 生産コストを下げた。</String>
+    <String>従来の装甲運搬用の腕は 重く、 製造型のヨルは上半身が 重くて不安定だった。 そこで脚も強化し、 転倒事故と製造コストを 抑えた。</String>
   </StringTable>
   <StringTable>
     <Label>YorArmorMastery2_Dec</Label>
-    <String>創造的なヨルは、 微小な空洞を 持つ新しい形態の カンビウムを考案した。 この空洞は流体化の効果を 妨げず、 パネルの重量を大幅に 減らす。</String>
+    <String>創造型のヨルは、 微小な空洞を 持つ新しいカンヴィウムを 考案した。 空洞は流動化を妨げず、 装甲板の重量を大幅に 減らす。</String>
   </StringTable>
   <StringTable>
     <Label>YorZeroPointArmorTech_Dec</Label>
@@ -1348,7 +1348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorTranslatorTech_Dec</Label>
-    <String>生物のくずどもの言語は、 我々が最後に 見たときから 変化している。 彼らの 原始的な 舌打ちやごぼごぼという 音を、 再び理解できるまで 研究しなければならない。</String>
+    <String>生物のクズどもが 使う言葉は、 前に出会ったときから 変わっている。 あの原始的な舌打ちや喉を 鳴らす音を、 再び理解できるまで 研究しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>YorDiplomaticSpecialization1_Dec</Label>
@@ -1368,7 +1368,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPoliticalSpecialization2_Dec</Label>
-    <String>有機体より 完璧であるとはいえ、 すべてのヨルが 幸せなわけではない。 大衆主義の政府は、 労働条件の改善、 労働時間の短縮、 娯楽用の肢の配布によって 幸福を促す。</String>
+    <String>有機生命体より完璧な 我々でも、 すべてのヨルが 幸せなわけではない。 ポピュリズムの政府は、 労働条件の改善、 労働時間の短縮、 娯楽用の手足の 配布によってヨルの 幸福度を高める。</String>
   </StringTable>
   <StringTable>
     <Label>YorPoliticalSpecialization3_Dec</Label>
@@ -1396,7 +1396,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPoliticalMastery1_Dec</Label>
-    <String>体液を垂らす肉の生物を 憎むようヨルを 説得するのはたやすい。 全員を 戦わせるよう 説得するのはもっと 難しかった。 だが我々はそれを成し 遂げた。 肉どもに、 我々の文明全体の重みを 支えることはできない。</String>
+    <String>体液を垂らす肉の種族を 憎めとヨルを 説得するのはたやすい。 全員を戦いに 駆り立てるのは 難しかった。 だが我々はそれを成し 遂げた。 ヨルの文明が総力を 挙げれば、 肉どもに 耐えられるはずがない。</String>
   </StringTable>
   <StringTable>
     <Label>YorPoliticalMastery2_Dec</Label>
@@ -1428,7 +1428,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorAllianceFocus1_Dec</Label>
-    <String>軍事同盟は、 長期間滅ぼすつもりのない 肉の存在とだけ 結ぶべきだ。 我々の同盟相手が 順番待ちの列に入る場合、 彼らは最初に置かれる。</String>
+    <String>軍事同盟は、 長い間滅ぼす予定のない 肉の種族とだけ 結ぶべきだ。 同盟相手をスタックで 管理するなら、 最初に積んでおけばよい。</String>
   </StringTable>
   <StringTable>
     <Label>YorAllianceFocus2_Dec</Label>
@@ -1460,7 +1460,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCulturalOptimization1_Dec</Label>
-    <String>芸術家のヨルを 隣人のもとへ赴かせ、 その惑星で芸術を 創作させる。 芸術家が誤って受け入れ 先を侮辱したり 殲滅したりしないよう、 訓練を施す。 計算によれば、 これで我々の 影響力はより広く広まる。</String>
+    <String>芸術家のヨルを近隣の 文明に派遣し、 現地で作品を制作させる。 受け入れ 先をうっかり侮辱したり 滅ぼしたりしないよう 訓練しておく。 計算によれば、 これで我々の 影響力はいっそう広がる。</String>
   </StringTable>
   <StringTable>
     <Label>YorCulturalOptimization2_Dec</Label>
@@ -1472,7 +1472,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCulturalOutreach_Dec</Label>
-    <String>芸術施設の最新の 反復によって、 より感動的で心を 揺さぶる芸術作品を 生み出せる。 計算によれば、 この構造物は隣人たちの 間で我々の影響力を大幅に 広める。</String>
+    <String>最新の芸術施設では、 より人の心を動かす作品を 生み出せる。 計算によれば、 この施設は近隣の文明に 我々の影響力を 大きく広める。</String>
   </StringTable>
   <StringTable>
     <Label>YorCulturalFocus1_Dec</Label>
@@ -1488,7 +1488,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorStellarEmigration_Dec</Label>
-    <String>あらゆる分野の ヨルがほかの惑星を訪れ、 生物と出会い、 そして彼らを 抹殺せずにいられるよう 便宜を図る。 生物たちは我々を、 その肉の胸元へ 引き寄せるだろう。</String>
+    <String>あらゆる分野のヨルが他の 惑星を訪れ、 有機生命体と 出会えるようにする。 出会っても 抹殺しないようにする。 有機生命体は、 肉の胸に我々を抱き寄せて 歓迎するだろう。</String>
   </StringTable>
   <StringTable>
     <Label>YorCulturalAssimilation_Dec</Label>
@@ -1524,7 +1524,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorEconomicEfficiency_ShortDec</Label>
-    <String>効率センターを 建造できるようになる</String>
+    <String>効率センターを 建設できるようになる</String>
   </StringTable>
   <StringTable>
     <Label>YorEconomicEfficiency_Dec</Label>
@@ -1564,7 +1564,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorGalacticStockMarket_Dec</Label>
-    <String>効率が劣るとは、 確かに規模が 大きいということだ。 今やヨルの経済はすべてを 飲み込む。 より好ましい肉の存在が 自らの企業の所有権を 取引できる取引所を 建てる。 彼らの貪欲から利益を 得る。</String>
+    <String>効率を落とせば規模は 確かに大きくなる。 今やヨルの経済はすべてを 飲み込もうとしている。 気に入った肉の種族が 自分たちの企業の持ち分を 売買できる取引所を建て、 彼らの欲から利益を得る。</String>
   </StringTable>
   <StringTable>
     <Label>YorInterstellarTrade_Dec</Label>
@@ -1584,11 +1584,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorXenoEntertainment_Dec</Label>
-    <String>知覚という贈り物は、 退屈という 病をもたらした。 退屈したヨルは不幸で 非生産的だ。 計算を行って費用対効果の 高い娯楽を見つけ、 それを建てる。</String>
+    <String>意識を授かったことで、 退屈という病も生まれた。 退屈したヨルは不満を 募らせ、 生産性も落ちる。 計算で費用対効果の 高い娯楽を割り出し、 その施設を建てる。</String>
   </StringTable>
   <StringTable>
     <Label>YorInterstellarTourism_Dec</Label>
-    <String>銀河の汁を垂らす種族も、 我々の内部の娯楽に 引き寄せられる。 金を巻き上げるため、 悪臭のもっとも 少ない者たちを容認し、 受け入れる。</String>
+    <String>この銀河の、 体液を垂らす種族も、 我々が同胞向けに作った 娯楽に引き寄せられる。 比較的臭いの 少ない者たちなら受け 入れてやろう。 金を落としてもらうためだ。</String>
   </StringTable>
   <StringTable>
     <Label>YorPopulationDiversion_Dec</Label>
@@ -1702,7 +1702,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPrecursorRelicFocus_Dec</Label>
-    <String>我々の歴史で果たした 役割ゆえに、 ヨルはプリカーサーの アーティファクトに 強く反応する。 この反応を操作して、 我々の社会に特定の 効果をもたらせる。</String>
+    <String>プリカーサーの アーティファクトは我々の 歴史で重要な役割を 果たしてきたため、 ヨルはそれに 強く反応する。 この反応を利用すれば、 社会に特定の変化を 起こせる。</String>
   </StringTable>
   <StringTable>
     <Label>YorSupportFieldFocus_ShortDec</Label>
@@ -1718,7 +1718,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorLifeSupportMastery_Dec</Label>
-    <String>ヨルのクルーは、 母星を離れていても 母星にいるときと 同じく快適で、 知覚も保たれている。 肉の胃袋に縛られた肉の 種族は、 我々を羨んでいる。 スパーク支援システムに 残された改良の余地は、 あとわずかだ。</String>
+    <String>ヨルの乗組員は、 母星から離れていても 快適に過ごし、 母星にいるときと 同じように意識を保てる。 肉の胃袋に縛られた肉の 種族は我々を羨んでいる。 スパーク支援システムに 残された改良の 余地はあとわずかだ。</String>
   </StringTable>
   <StringTable>
     <Label>YorOrbitalSpecialization_ShortDec</Label>
@@ -1730,7 +1730,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorZeroGravityOptimization_Dec</Label>
-    <String>無重力下で 建造すればするほど、 我々の技量は上がる。 設計の小さな反復の 一つ一つが積み重なり、 効果はますます 大きくなる。 今後は艦船建造の特定の 分野を選んで、 設計に注力できる。</String>
+    <String>無重力下での建造を 重ねるほど、 我々の技量は上がる。 小さな設計変更も 積み重なれば大きな効果を 生む。 今や艦船建造の特定の 分野に絞って設計を 改良できる。</String>
   </StringTable>
   <StringTable>
     <Label>YorOrbitalConstructionFocus_Dec</Label>
@@ -1766,7 +1766,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorMissileOptimization_Dec</Label>
-    <String>ミサイルの設計は 反復しやすい。 我々は大量に作るからだ。 それでも、 戦略上の利点があると 計算された特定の機能に 試作を集中させれば、 得るものはある。</String>
+    <String>ミサイルは大量に 作っているため、 設計の改良を 繰り返しやすい。 それでも、 戦略上有利と 判断できる機能に絞って 試作すれば、 さらに成果が得られる。</String>
   </StringTable>
   <StringTable>
     <Label>YorWarheadFocus_Dec</Label>
@@ -1774,7 +1774,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorPayloadMastery_Dec</Label>
-    <String>ヨルのミサイルが 攻撃軌道へと閃光を 放つとき、 漏れ、 滴る肉の存在の頭脳は、 空を恐れることを 知っている。 多くの肉の頭脳が 失われた。 まだ多くが残っている。 我々は再びミサイルを 反復する。 決してやめない。</String>
+    <String>ヨルのミサイルが火を 噴いて攻撃軌道に入ると、 体液を垂らす肉の種族は 空を見上げて震え上がる。 すでに大勢が消えた。 まだまだ残っている。 ミサイルは再び改良する。 我々は決してやめない。</String>
   </StringTable>
   <StringTable>
     <Label>YorKineticOptimization_Dec</Label>
@@ -1806,11 +1806,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorBarrierSystemFocus_Dec</Label>
-    <String>我々は反復を 決してやめない。 宇宙が清浄になるまで、 真のシンギュラリティに 到達するまで。 新しい バリアフィールドもこの プロセスの対象だ。 研究リソースが 割り当てられれば、 改良は必ず生まれる。</String>
+    <String>宇宙を浄化し、 真のシンギュラリティに 到達するまで、 我々は改良をやめない。 新型のバリアフィールドも 改良の対象だ。 研究に資源を割けば、 必ず性能は向上する。</String>
   </StringTable>
   <StringTable>
     <Label>YorShieldMastery_Dec</Label>
-    <String>理解できないシールドに 守られた我々の艦を見て、 肉の頭脳はおびえ、 憤るに違いない。 それでも創造的なヨルは、 容赦なくシールド設計を 反復する。 我々は決してやめない。</String>
+    <String>理解できないシールドに 守られた我々の艦を見て、 肉の種族はおびえ、 憤るに違いない。 それでも創造型のヨルは、 休むことなくシールドの 設計を改良し続ける。 我々は決してやめない。</String>
   </StringTable>
   <StringTable>
     <Label>YorPointDefenseOptimization_Dec</Label>
@@ -1818,7 +1818,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCounterMeasureFocus_Dec</Label>
-    <String>ECMスイートも、 他のすべての装備と同様に 反復し改良できる。 創造的なヨルは、 集中的な研究でこの システムを 改善できそうな 方法をすでに 特定している。</String>
+    <String>ECM装置も、 他の装備と同じように 改良を重ねられる。 創造型のヨルは、 研究を集中させれば 改善できそうな点をすでに 見つけている。</String>
   </StringTable>
   <StringTable>
     <Label>YorDroneSystemMastery_Dec</Label>
@@ -1834,7 +1834,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorArmorMastery_Dec</Label>
-    <String>強力な人工の強さに 包まれた我々の艦を見て、 生物たちは震え上がる。 そして 我々はまだ 改良をやめていない。 決してやめない。</String>
+    <String>強靭な人工装甲に覆われた 我々の艦を見て、 生物たちは震え上がる。 我々は今も改良を 続けている。 決してやめない。</String>
   </StringTable>
   <StringTable>
     <Label>YorDiplomaticSpecialization_Dec</Label>
@@ -1866,7 +1866,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorCulturalFocus_Dec</Label>
-    <String>芸術担当のヨルに、 我々の創造性で刺激し 高揚させたい特定の 集団を、 観客として 狙い始めるよう指示した。</String>
+    <String>我々の創造性で刺激を 与え、 心を奮い立たせたい集団を 選び、 彼らに向けた作品を 作るよう芸術担当のヨルに 指示した。</String>
   </StringTable>
   <StringTable>
     <Label>YorCommerceSpecialization_Dec</Label>

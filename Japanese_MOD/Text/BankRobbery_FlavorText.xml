@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>BankRobbery_MegaEvent_Message_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>憂慮すべき知らせが 入りました。 我々の艦船の一隻が、 乗員の死に絶えた船を 偶然発見したようです。 船倉に見つかった 莫大な クレジットをめぐって、 乗員同士が殺し 合ったようです。 今のところ盗難について 口にする者はおらず、 このクレジットをどうすべきか判断しかねています。</Text>
+      <Text>憂慮すべき知らせが 入りました。 我々の艦船の一隻が、 乗員全員が死亡した船を 偶然発見したようです。 船倉に見つかった 莫大な クレジットをめぐって、 乗員同士が殺し 合ったようです。 今のところ盗難について 口にする者はおらず、 このクレジットをどうすべきか判断しかねています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

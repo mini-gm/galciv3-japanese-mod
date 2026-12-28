@@ -10,7 +10,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>CrisisArchangelShip_Dec</Label>
-    <String>惑星一つ分の希望がこの 艦に込められた。</String>
+    <String>惑星全体の希望がこの艦に 込められている。</String>
   </StringTable>
 
   <StringTable>
@@ -25,7 +25,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CrisisRetributionShip_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
   
   <StringTable>
@@ -60,7 +60,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentAristocracyShip_Dec</Label>
-    <String>当初は奴隷の反乱を 暴力的に鎮圧するために 建造されたフレイルは、 敵の軍艦の破壊にも 同じくらい効果的だ。 この艦は非常に 恐れられており、 奴隷が働く畑にフレイルの 影を再現する看板を 立てる 所有者もいるほどだ。</String>
+    <String>当初は奴隷の反乱を 暴力的に鎮圧するために 建造されたフレイルは、 敵の軍艦の破壊にも 同じくらい効果的だ。 この艦は非常に 恐れられており、 奴隷たちの働く畑に看板を 立て、 フレイルの艦影を 再現する持ち 主もいるほどだ。</String>
   </StringTable>
 
   <StringTable>
@@ -80,7 +80,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentCommunionShip_Dec</Label>
-    <String>コミッサールは銀河で最も 豪華な艦であり、 1万人以上の市民を 優雅にもてなすことができる。 セレブリティや要人の 予定を絶えず組むことで、 周回する惑星に 士気+20をもたらす。</String>
+    <String>コミッサールは銀河で最も 豪華な艦であり、 1万人以上の市民を 優雅にもてなすことができる。 セレブリティや要人を 招く行事を絶えず開き、 周回する惑星に +20 士気をもたらす。</String>
   </StringTable>
   
   <StringTable>
@@ -90,7 +90,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentEmpireShip_Dec</Label>
-    <String>この大型軍艦は侵攻を 指揮するために 建造された。 周回する惑星の全生産を 25%高める製造 プラットフォームまで 備えている。</String>
+    <String>この大型軍艦は侵攻を 指揮するために 建造された。 周回する惑星に +25% 全生産をもたらす製造 プラットフォームまで 備えている。</String>
   </StringTable>
   
   <StringTable>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentFederationShip_Dec</Label>
-    <String>地域の問題や 不要な官僚制を 直接解決することで、 銀河大統領は 周回する惑星に 生産+50%をもたらす。</String>
+    <String>地域の問題や 不要な官僚制を 直接解決することで、 銀河大統領は 周回する惑星に+50% 生産をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -110,7 +110,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentJihadShip_Dec</Label>
-    <String>主に戦闘用に 設計されているが、 インクイジターは 周回する惑星に 軍事生産+25%ももたらす。 これは艦固有の 能力というより、 その存在がもたらす 威圧効果によるものだ。</String>
+    <String>主に戦闘用に 設計されているが、 インクイジターは 周回する惑星に+25% 軍事生産ももたらす。 これは艦固有の 能力というより、 その存在がもたらす 威圧効果によるものだ。</String>
   </StringTable>
 
   <StringTable>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentKingdomShip_Dec</Label>
-    <String>総督は惑星を 征服するために 建造された。 攻撃を指揮することから、 次の星系へ移る前に 再建できるよう周回する 惑星の全生産を 20%高めることまで 行う。</String>
+    <String>総督は惑星を 征服するために 建造された。 攻撃を指揮し、 再建を助けるために 周回する惑星に +20% 全生産を与えてから、 次の星系へ移る。</String>
   </StringTable>
 
   <StringTable>
@@ -130,7 +130,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentMonarchyShip_Dec</Label>
-    <String>王女は我らが君主の 左手であり、 その監督により、 彼女の艦が周回する惑星に 収入+25%と 士気+25%がもたらされる。</String>
+    <String>王女は我らが君主の 片腕であり、 その監督により、 彼女の艦が周回する惑星に +25% 収入と +25% 士気がもたらされる。</String>
   </StringTable>
 
   <StringTable>
@@ -140,7 +140,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentMonarchyShip2_Dec</Label>
-    <String>王子は我らが君主の 右手であり、 その監督により、 彼の艦が周回する惑星に 軍事生産+25%がもたらされる。</String>
+    <String>王子は我らが君主の 右腕であり、 その監督により、 彼の艦が周回する惑星に +25% 軍事生産がもたらされる。</String>
   </StringTable>
 
   <StringTable>
@@ -150,7 +150,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentOligarchyShip_Dec</Label>
-    <String>見えざる手は、 惑星全体の金融取引を 監視できる。 そのデータを、 どんなに 小さな投資家にも、 資金を必要とする全ての 者にも提供し、 円滑に 取引できるようにする。 これにより、 周回する惑星に 収入+100%がもたらされる。</String>
+    <String>見えざる手は、 惑星全体の金融取引を 監視できる。 そのデータを、 どんなに 小さな投資家にも、 資金を必要とする全ての 者にも提供し、 円滑に 取引できるようにする。 これにより、 周回する惑星に+100% 収入がもたらされる。</String>
   </StringTable>
 
   <StringTable>
@@ -160,7 +160,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentPlutocracyShip_Dec</Label>
-    <String>ジェロン行政官は天才だ。 彼の監督は 周回する 惑星のほぼあらゆる面を 改善し、 研究+10%、 収入+10%、 生産+10%、 士気+10%をもたらす。</String>
+    <String>ジェロン行政官は天才だ。 彼の監督は 周回する 惑星のほぼあらゆる面を 改善し、 +10% 研究、 +10% 収入、 +10% 生産、 +10% 士気をもたらす。</String>
   </StringTable>
   
   <StringTable>
@@ -170,7 +170,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentRepublicShip_Dec</Label>
-    <String>首相の直接の監督が惑星に 活力を与え、 全生産、 影響力、 士気に +30%をもたらす。</String>
+    <String>首相の直接の監督が惑星に 活力を与え、 +30% 全生産・影響力・ 士気をもたらす。</String>
   </StringTable>
   
   <StringTable>
@@ -180,7 +180,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentScientificShip_Dec</Label>
-    <String>科学皇帝は分子レベルでの 大規模な相互作用を シミュレートできる。 この能力を周回する惑星に 提供することで、 研究+50%をもたらす。</String>
+    <String>科学皇帝は分子レベルでの 大規模な相互作用を シミュレートできる。 この能力を周回する惑星に 提供することで、 +50% 研究をもたらす。</String>
   </StringTable>
   
   <StringTable>
@@ -190,7 +190,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentSingularityShip_Dec</Label>
-    <String>オーバーマインドは 周回する惑星の生産を 高めるが、 その真の力はその 伝説にある。 黒曜石の月のように 周回し、 周回する惑星に 影響力+100%と 社会生産力+100%をもたらす。</String>
+    <String>オーバーマインドは 周回する惑星の生産を 高めるが、 その真の力はその 伝説にある。 黒曜石の月のように 周回し、 周回する惑星に+100% 影響力と +100% 社会生産をもたらす。</String>
   </StringTable>
   
   <StringTable>
@@ -200,7 +200,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentTheocracyShip_Dec</Label>
-    <String>神の恩寵の象徴。 その姿は 周回する惑星全体の 信仰心を奮い立たせ、 士気+5をもたらす。</String>
+    <String>神の恩寵の象徴。 その姿は 周回する惑星全体の 信仰心を奮い立たせ、 +5 士気をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -210,7 +210,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GovernmentUnityShip_Dec</Label>
-    <String>長官は周回する惑星の 製造システムを連携させ、 全生産に+5をもたらす。</String>
+    <String>長官は周回する惑星の 製造システムを連携させ、 +5 全生産をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -230,7 +230,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent01_Dec</Label>
-    <String>この艦が 周回している惑星の 士気+5。</String>
+    <String>周回中の惑星に +5 士気。</String>
   </StringTable>
 
   <StringTable>
@@ -240,7 +240,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent02_Dec</Label>
-    <String>この艦が 周回している惑星の 生産+5。</String>
+    <String>周回中の惑星に +5 生産。</String>
   </StringTable>
 
   <StringTable>
@@ -250,7 +250,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent03_Dec</Label>
-    <String>この艦が 周回している惑星の 全生産、 影響力、 士気+30%。</String>
+    <String>周回中の惑星に +30% 全生産・影響力・士気。</String>
   </StringTable>
 
   <StringTable>
@@ -260,7 +260,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent04_Dec</Label>
-    <String>この艦が 周回している惑星の 艦船生産+25%。</String>
+    <String>周回中の惑星に +25% 艦船生産。</String>
   </StringTable>
 
   <StringTable>
@@ -270,7 +270,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent05_Dec</Label>
-    <String>この艦が 周回している惑星の 収入+25%、 士気+25%。</String>
+    <String>周回中の惑星に +25% 収入、 +25% 士気。</String>
   </StringTable>
 
   <StringTable>
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent06_Dec</Label>
-    <String>この艦が 周回している惑星の 収入+100%。</String>
+    <String>周回中の惑星に +100% 収入。</String>
   </StringTable>
 
   <StringTable>
@@ -290,7 +290,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent07_Dec</Label>
-    <String>この艦が 周回している惑星の 艦船生産+25%。</String>
+    <String>周回中の惑星に +25% 艦船生産。</String>
   </StringTable>
 
   <StringTable>
@@ -300,7 +300,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent08_Dec</Label>
-    <String>この艦が 周回している惑星の 生産+25%。</String>
+    <String>周回中の惑星に +25% 生産。</String>
   </StringTable>
 
   <StringTable>
@@ -310,7 +310,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent09_Dec</Label>
-    <String>この艦が 周回している惑星の 影響力+100%、 社会生産力+100%。</String>
+    <String>周回中の惑星に +100% 影響力、 +100% 社会生産。</String>
   </StringTable>
 
   <StringTable>
@@ -320,7 +320,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent10_Dec</Label>
-    <String>この艦が 周回している惑星の 生産+50%。</String>
+    <String>周回中の惑星に +50% 生産。</String>
   </StringTable>
 
   <StringTable>
@@ -330,7 +330,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent11_Dec</Label>
-    <String>この艦が 周回している惑星の 士気+20。</String>
+    <String>周回中の惑星に +20 士気。</String>
   </StringTable>
 
   <StringTable>
@@ -340,7 +340,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent12_Dec</Label>
-    <String>この艦が 周回している惑星の 生産+5。</String>
+    <String>周回中の惑星に +5 生産。</String>
   </StringTable>
 
   <StringTable>
@@ -350,7 +350,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent13_Dec</Label>
-    <String>この艦が 周回している惑星の 研究+50%。</String>
+    <String>周回中の惑星に +50% 研究。</String>
   </StringTable>
 
   <StringTable>
@@ -360,7 +360,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentShipComponent14_Dec</Label>
-    <String>この艦が 周回している惑星の研究、 生産、 士気、 収入+10%。</String>
+    <String>周回中の惑星に +10% 研究・生産・士気・収入。</String>
   </StringTable>
 
   <StringTable>
@@ -370,7 +370,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CrisisTimelessShipComponent_Dec</Label>
-    <String>タイムレスを通常の時間の 外に存在させることで、 ほぼ瞬時に移動でき、 戦闘で攻撃を 当てることはほぼ 不可能になる。</String>
+    <String>タイムレスを通常の時間の 流れから外す装置。 艦はほぼ瞬時に移動でき、 戦闘で敵の 攻撃はほとんど 当たらない。</String>
   </StringTable>
 
   <StringTable>

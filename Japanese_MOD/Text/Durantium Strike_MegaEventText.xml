@@ -7,17 +7,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Durantium Strike_MegaEvent_Name</Label>
-    <String>デュランティウム・ストライク</String>
+    <String>デュランティウム鉱床発見</String>
   </StringTable>
  
   <StringTable>
     <Label>Durantium Strike_MegaEvent_Dec</Label>
-    <String>デュランティウム・ストライク</String>
+    <String>デュランティウム鉱床発見</String>
   </StringTable>
  
   <StringTable>
     <Label>Durantium Strike_MegaEvent_ShortDec</Label>
-    <String>デュランティウム・ストライク</String>
+    <String>デュランティウム鉱床発見</String>
   </StringTable>
  
 </StringTableList>

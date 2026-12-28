@@ -17,7 +17,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MowlingShipStyleSet_Name</Label>
-    <String>モウリングの艦船スタイル</String>
+    <String>モーリング艦船スタイル</String>
   </StringTable>
  
   <StringTable>

@@ -12,12 +12,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LandRush_MegaEvent_Dec</Label>
-    <String>散り散りになったテランの 生存者が集結できる、 安全な惑星を見つけ出せ。</String>
+    <String>散り散りになったテランの 生存者が集結できる、 安全な惑星を 見つけてください。</String>
   </StringTable>
  
   <StringTable>
     <Label>LandRush_MegaEvent_ShortDec</Label>
-    <String>散り散りになったテランの 生存者が集結できる、 安全な惑星を見つけ出せ。</String>
+    <String>散り散りになったテランの 生存者が集結できる、 安全な惑星を 見つけてください。</String>
   </StringTable>
  
 </StringTableList>

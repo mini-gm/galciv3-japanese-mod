@@ -14,7 +14,7 @@
 param([string]$Target = "")
 
 $ErrorActionPreference = "Stop"
-$VERSION = "2.1.1"
+$VERSION = "2.2"
 $MOD_NAME = "Japanese_MOD"
 $PKG = Split-Path -Parent $PSScriptRoot          # ZIP を展開したフォルダ
 $BACKUP_DIRNAME = "_GalCiv3_日本語化_backup"

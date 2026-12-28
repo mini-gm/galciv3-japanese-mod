@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>BrainsNotBrawn_MegaEvent_Message_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ブレイニアックと 呼ばれる新たな種族が、 隠れ住んでいた 場所から姿を現しました。 非常に 優秀な 研究者たちのようで、 これらのテクノロジーを 取引する 意思もあるようです。 しかし、 彼らの 軍事力はまったくお粗末なものだとわかりました。 この危険な銀河で、 助けなしに独立を保つのは 難しいだろうと顧問たちは 見ています。</Text>
+      <Text>ブレイニアックと 呼ばれる新たな種族が、 隠れ住んでいた 場所から姿を現しました。 研究には非常に 秀でており、 自分たちのテクノロジーを 取引に 出す意思もあるようです。 しかし、 彼らの 軍事力はまったくお粗末なものだとわかりました。 この危険な銀河で、 助けなしに独立を保つのは 難しいだろうと顧問たちは 見ています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

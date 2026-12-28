@@ -9,7 +9,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>Mission3_EndingFlavorText_Success</InternalName>
     <FlavorTextOption>
       <Text>テラン同盟と アルタリアン・コンフェデレーションは、 大戦争に終止符を打った。 テランに率いられた 彼らは、 コルクス・ドミニオンだけでなく、 それを裏で操っていた ドラス・レギオンをも 降伏させたのだ。
-そして今、 さらに大きな課題が 待っている。 遠く離れて孤立した 種族たちを一つにまとめ、 今後このような戦争を 防ぐ方法を 見つけることだ。 今、 大規模な会議が開かれ、 新たな組織が 提案されている。 各種族のリーダーで 構成され、 不満を訴え、 条約を 結ぶことのできる評議会。 後に永遠に惑星連合として 知られることになる 評議会である。</Text>
+そして今、 さらに大きな課題が 待っている。 遠く離れて孤立した 種族たちを一つにまとめ、 今後このような戦争を 防ぐ方法を 見つけることだ。 今、 大規模な会議が開かれ、 新たな組織が 提案されている。 各種族のリーダーで 構成され、 不満を訴え、 条約を 結ぶことのできる評議会。 この評議会は、 惑星連合の名で後世まで 知られることになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -106,7 +106,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission3_WhatToDo3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>コルクスを尋問して、 ドラスの軍事力について 聞き出せることを 聞き出すべきです。</Text>
+      <Text>コルクスを尋問して、 ドラスの 軍事力についてできる 限りの情報を 聞き出すべきです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission3_DrathRaids_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>ブラッドリー准将、 ささやかな休暇は 終わりのようだ。
-アルタリアンから、 ドラスの襲撃を 受けているとの報告が 入った。 今のところは、 こちらの力を試すための 素早い 攻撃にとどまっている。
+アルタリアンから、 ドラスの襲撃を 受けているとの報告が 入った。 今のところは、 ドラスが自らの戦力を 試すための 素早い 攻撃にとどまっている。
 悪い知らせは、 襲撃してくる艦船が、 少なくともこの セクターにある我々のどの 艦船にも 劣らないほど 高度だということだ。 後方に控えて 様子をうかがう、 非常に大型の巡洋艦級の 艦船も目撃されている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -267,7 +267,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission3_DrathNature2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そのためには必要なだけの 戦力を使ってください。 通常の戦いで押し 返せるなら、 それでもかまいません。 ですが最優先は、 母星を見つけ出し、 ドラス政府をできるかぎり 押さえたうえで 占領することです。
+      <Text>そのためには必要なだけの 戦力を使ってください。 通常の戦いで押し 返せるなら、 それでもかまいません。 ですが最優先は、 母星を見つけ出し、 占領するとともに、 ドラス政府の 要人をできるだけ多く 拘束することです。
 ただし 忘れないでください。 指導者を 生け捕りにすることが、 早期決着の鍵です。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -411,7 +411,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission3_CaptureDrathaAltarian_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>准将、 アルタリアンがドラサの 占領に成功しました。 地上では 激しい 戦闘がありましたが、 首都は無傷で 確保できたようです。
-彼らは首都の中枢施設を 包囲していますが、 指揮官を失ったようです。 あなたに事態の指揮を 執ってほしいと 要請しています。</Text>
+彼らは首都の中枢施設を 包囲していますが、 指揮官を失ったようです。 現地の指揮を 引き継いでほしいと 要請しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -425,7 +425,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission3_Surrender_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>テランよ。
-貴様らが盗人の アルタリアンにつくことは 分かっていたはずだった。 貴様らの姿は、 はるか昔に我々を 故郷から追放したときの 奴らにそっくりだ。
+貴様らが盗人の アルタリアンにつくことは 予想しておくべきだった。 貴様らの姿は、 はるか昔に我々を 故郷から追放したときの 奴らにそっくりだ。
 そして今度は、 我々の新たな故郷まで 奪いに来たというわけだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -488,7 +488,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission3_Surrender4_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>それは私の上官たちの 仕事だ。 だが警告しておく。 交渉が決裂したら、 私はここにいるぞ。</Text>
+      <Text>それは私の上官たちの 仕事だ。 だが警告しておく。 交渉が決裂すれば、 ここで私が 待ち構えているぞ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -496,7 +496,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission3_WarWithAltarians_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>ブラッドリー、 この愚か者が、 何ということをしてくれた。 君への命令は戦争に 勝つことであって、 二つ目の戦争を 始めることではない。
-君を指揮官の任から解く。 艦が地球に戻るまで自室で 謹慎し、 帰還後は 軍法会議にかけられる。
+君を指揮官の任から解く。 艦が地球に戻るまで 自室での謹慎を命じる。 帰還後は 軍法会議にかける。
 君には心底失望した。 こうなっては、 処刑を免れれば 幸運なほうだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>

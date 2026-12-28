@@ -71,7 +71,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 		<StringTable>
 		<Label>APPROVAL_RELIC_LABEL</Label>
-		<String>支持の遺物</String>
+		<String>支持率の遺物</String>
 	</StringTable>
 
 	<StringTable>

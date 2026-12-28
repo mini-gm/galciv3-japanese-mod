@@ -21,7 +21,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 	<StringTable>
 		<Label>FIRST_MEDIUM_SHIP_DESC</Label>
-		<String>穏やかな加速とともに、 艦隊の誇りが 巣立っていく。 同型艦の第一号だが、 まもなく他の艦も 加わるだろう。 それは、 どのような意志であれ、 銀河をその意志に 従わせることのできる 艦隊となる。</String>
+		<String>穏やかな加速とともに、 艦隊の誇りが 巣立っていく。 同型艦の第一号だが、 まもなく他の艦も 加わるだろう。 それは、 銀河をあなたの 思いどおりに 動かせる艦隊となる。 たとえ、 あなたが何を望もうとも。</String>
 	</StringTable>
 
 	<StringTable>
@@ -41,7 +41,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FIRST_ELERIUM_DESC</Label>
-    <String>採掘船が謎の 物質エレリウムの最初の 採掘を開始すると、 不自然な輝きが船内を 満たす。 エレリウムは [BR]高エネルギーシステムを 増幅させる物質とみられ、 高エネルギービーム兵器や 特定の機器に 不可欠なものとなるだろう。</String>
+    <String>採掘船が謎の 物質エレリウムの最初の 採掘分を船内に 取り込むと、 不自然な輝きが船内を 満たす。 エレリウムは [BR]高エネルギーシステムを 増幅させる物質とみられ、 高エネルギービーム兵器や 一部の民生機器に 不可欠なものとなるだろう。</String>
   </StringTable>
 
   <StringTable>
@@ -61,7 +61,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FIRST_THULIUM_DESC</Label>
-    <String>採掘者たちが最初の ツリウムの荷下ろしを 始めた。 意外にも地味な見た 目だが、 ツリウムが真の 性質ーー驚異的な密度 ーーを見せるのは 高次元においてのみだ。 中性子物質の 安定形態として多くの 実用的用途がある。 新型キネティック兵器と 数多くの平和的用途の 両方に 欠かせないものとなるだろう。</String>
+    <String>採掘者たちが最初の ツリウムの荷下ろしを 始めた。 意外にも地味な見た 目だが、 ツリウムが 驚異的な密度という真の 性質を示すのは、 高次元だけだ。 中性子物質の 安定形態として多くの 実用的用途がある。 新型キネティック兵器と 数多くの平和的用途の 両方に 欠かせないものとなるだろう。</String>
   </StringTable>
 
   <StringTable>
@@ -101,7 +101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 	<StringTable>
 		<Label>FIRST_RAIDED_DESC</Label>
-		<String>スカウトが残骸を 見つけるずっと前から、 鳴りやまない遭難信号の 音が事の次第を 物語っていた。 何者かが交易フリゲートを 攻撃し始めたのだ。 命が無意味に奪われ、 資源が手の 中から奪い取られた。 我々の民は 耐え抜けるほど強いが、 背後にいる悪党どもには 何らかの手を 打たねばならない。</String>
+		<String>スカウトが残骸を 見つけるずっと前から、 鳴りやまない遭難信号の 音が事の次第を 物語っていた。 何者かが交易フリゲートを 攻撃し始めたのだ。 命が無意味に奪われ、 手に入れた資源も 奪われた。 我々の民は 耐え抜けるほど強いが、 背後にいる悪党どもには 何らかの手を 打たねばならない。</String>
 	</StringTable>
 
 	<StringTable>
@@ -133,7 +133,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FIRST_CITIZEN_DESC</Label>
-    <String>%s(%s出身)が同輩の 中から頭角を現し、 銀河の市民となった。 この市民を訓練して、 文明の運命を 形作るさまざまな専門職に 就かせることができる。</String>
+    <String>%s(%s出身)が同輩の 中から頭角を現し、 銀河の市民となった。 この市民を訓練し、 今後さらに 増えていく専門職から 選んで就かせることで、 文明の運命を形作れる。</String>
   </StringTable>
   
 </StringTableList>

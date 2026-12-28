@@ -5,7 +5,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PrototypeSurveyModule_Name</Label>
-    <String>プロトタイプ調査船 モジュール</String>
+    <String>試作型調査モジュール</String>
   </StringTable>
   <StringTable>
     <Label>PrototypeSurveyModule_Dec</Label>

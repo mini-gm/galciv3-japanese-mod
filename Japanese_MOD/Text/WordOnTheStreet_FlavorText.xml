@@ -9,9 +9,9 @@
     <InternalName>WORDONTHESTREET_HOMEWORLD_HIGHMORALE</InternalName>
 
     <FlavorTextOption>
-      <Text>「{PLANETNAME:1}は私の心の 特別な場所なんだ。 これ以上の幸せはないよ」</Text>
+      <Text>「{PLANETNAME:1}には 特別な思い 入れがあるんだ。 これ以上の幸せはないよ」</Text>
       <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の中心だ。 ほかの場所に住むなんて 考えられない」</Text>
-      <Text>「{PLANETNAME:1}ーーご先祖様にとって 十分だったんだから、 この{PLAYERFACTION:1}にとっても十分さ」</Text>
+      <Text>「ご先祖様が{PLANETNAME:1}で 満足していたんだから、 {PLAYERFACTION:1}の一員である私だって、 ここで十分さ」</Text>
       <Text>「正直に言うと、 {PLANETNAME:1}はまあまあってところだね...... 引っ越すのが 面倒なだけさ」</Text>
       <Text>「正直に言うと、 {PLANETNAME:1}は最高だよ。 絶対に引っ越さない」</Text>
       <Text>「正直に言うと、 {PLANETNAME:1}にはすっかり 魅了されているんだ。 その美しさ、 その歴史。 全部大好きだよ」</Text>
@@ -27,16 +27,16 @@
       <Text>「本当にすごいことだよ。 ご先祖様は{PLANETNAME:1}が平らだと 思っていたのに、 2000年もしないうちに 星々を 探検するようになったんだ。 「宇宙」の時間で言えば、 まばたきするほどの 間にね」</Text>
       <Text>「{PLANETNAME:1}は、 星々の中でいつまでも私の 故郷だ。 私に言わせれば楽園だよ」</Text>
       <Text>「{PLANETNAME:1}はご先祖様の 故郷なんだ。 外にどんな惑星が 見つかろうと、 私はここで十分幸せだよ」</Text>
-      <Text>「両親は{PLANETNAME:1}の外での 暮らしを 夢見ていたものさ。 それが 見つかったなんてすごいことだよ」</Text>
+      <Text>「両親は{PLANETNAME:1}の外で 暮らすのが夢だったんだ。 それが 実現したなんてすごいよ」</Text>
       <Text>「{PLANETNAME:1}は素晴らしいよ。 ほかの場所に 住みたがる人がいるなんて 信じられない」</Text>
-      <Text>「{PLANETNAME:1}は畏敬の念を 抱かせるーーまさに人類の 銀河のゆりかごだ」</Text>
+      <Text>「{PLANETNAME:1}には畏敬の念を 抱くよ。 広い銀河で、 まさにここが 人類のゆりかごだ」</Text>
       <Text>「{PLANETNAME:1}は完璧だ。 ほかのどの 惑星もかなわない」</Text>
       <Text>「{PLANETNAME:1}は昔から、 夢追い人と探検家の 故郷だった。 {PLAYERFACTIONLONG:1}の中心にふさわしいよ」</Text>
-      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 歴史がありすぎる。 楽しみも。 それにバナナも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 長い歴史があるし、 楽しみもいっぱいある。 それにバナナもね」</Text>
       <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここは両親が育った 場所なんだ。 その両親も、 そのまた両親もね。 子どもたちにもここにいてほしい。 その子どもたちにも。 そのまた子どもたちにも」</Text>
       <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 星々に 憧れる 人もいるだろうけど、 この小さな青いビー 玉こそが私の星間の 故郷なんだ」</Text>
       <Text>「ハワイのビーチで 暮らして、 すごく幸せなんだ。 当分{PLANETNAME:1}を 離れる必要なんてないよ」</Text>
-      <Text>「フィレンツェ、 リオ、 ニューロンドンーー{PLANETNAME:1}には 最高に美しい都市がある」</Text>
+      <Text>「フィレンツェ、 リオ、 ニューロンドン。 {PLANETNAME:1}には最高に 美しい都市がある」</Text>
       <Text>「香港での暮らしにとても 満足しているよ、 ご親切にどうも。 当分{PLANETNAME:1}を 離れるつもりはないね」</Text>
       <Text>「私に言わせれば、 パリは{PLANETNAME:1}の外で 見つかるどんなものにも 負けないくらい美しいよ」</Text>
       <Text>「京都の寺院には今でも 感動するよ。 {PLANETNAME:1}は文化と 歴史にあふれているんだ」</Text>
@@ -46,10 +46,10 @@
       <Text>「{PLANETNAME:1}ほど豊かな歴史を 持つ惑星はほかにない。 初期の人類の暮らしには、 いつも 驚かされるよ......」</Text>
       <Text>「{PLANETNAME:1}には偉大なリーダーが 代々いた。 {LEADERNAME:1}も間違いなくその 一人だ」</Text>
       <Text>「{PLAYERFACTIONLONG:1}発祥の地である{PLANETNAME:1}に 住むのが夢だったんだ。 ここにいるだけでわくわくするよ」</Text>
-      <Text>「{PLANETNAME:1}に住むのが 夢だったの。 うれしくて泣きそう」</Text>
+      <Text>「{PLANETNAME:1}に住むのが 夢だったんだ。 うれしくて泣きそうだよ」</Text>
       <Text>「{PLANETNAME:1}に住むのが生涯の 夢だったんだ。 ここにいるなんて 信じられない!」</Text>
-      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
-      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
+      <Text>「我々は星々へ 進出したが、 {PLANETNAME:1}はこれからも心の中で 特別な場所であり 続けるだろう」</Text>
+      <Text>「我々は星々へ 進出したが、 {PLANETNAME:1}はこれからも心の中で 特別な場所であり 続けるだろう」</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -60,7 +60,7 @@
       </Requirements>
       <Text>「{PLANETNAME:1}には、 ほかでは 再現できない匂いがある。 強者の匂いだ。 そして実際、 強烈な匂いがする」</Text>
       <Text>「{PLANETNAME:1}には、 ほかではまねできない 匂いがある。 故郷の匂いだ。 かなり硫黄くさいけど」</Text>
-      <Text>「{PLANETNAME:1}には匂いがある。 この銀河が知る最も 恐ろしい戦士たちの 匂いだ。 敵の鼻に恐怖を 突き刺す匂いだ」</Text>
+      <Text>「{PLANETNAME:1}には独特の 匂いがある。 この銀河で最も 恐れられてきた戦士たちの 匂いだ。 ひと嗅ぎすれば、 敵は震え上がるぞ」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちも、 偉大なる{LEADERNAME:1}を誇りに 思うだろう」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 我々の 境界がいつかほかのすべての星々を包み込むことを知っていた。 その日は急速に 近づいている」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 栄光ある拡大への道を 我々に示した。 彼らの構想を 裏切りはしない」</Text>
@@ -73,7 +73,7 @@
       <Text>「{PLANETNAME:1}は本当に素晴らしい。 戦いの後に敵の頭蓋骨を 砕くような気分だ」</Text>
       <Text>「{PLANETNAME:1}は本当に最高だ。 戦場で敵を倒した後、 その資源を 略奪するような気分だ」</Text>
       <Text>「{PLANETNAME:1}は本当に心地いい。 敵の母星に侵攻したときに 上がる、 苦悶の叫びのようだ」</Text>
-      <Text>「{PLANETNAME:1}は私の心の中で 特別な場所。 これ以上の幸せはない。 #ジェノサイド」</Text>
+      <Text>「{PLANETNAME:1}には 特別な思い入れがある。 これ以上の幸せはない。 #ジェノサイド」</Text>
       <Text>「銀河の弱小国家どもが 自慢しようと、 {PLANETNAME:1}に匹敵する異文明の 惑星などない」</Text>
       <Text>「銀河の弱小国家どもは、 じきに{PLANETNAME:1}の真の力を目の 当たりにするだろう」</Text>
       <Text>「銀河の弱小国家どもは、 {PLAYERFACTIONLONG:1}の偉大さを目の 当たりにするだろう」</Text>
@@ -90,9 +90,9 @@
     <InternalName>WORDONTHESTREET_HOMEWORLD_MIDMORALE</InternalName>
     
     <FlavorTextOption>
-        <Text>「{PLANETNAME:1}は私の心の 特別な場所なんだ。 これ以上の幸せはないよ」</Text>
+        <Text>「{PLANETNAME:1}には 特別な思い 入れがあるんだ。 これ以上の幸せはないよ」</Text>
         <Text>「{PLANETNAME:1}は{PLAYERFACTIONLONG:1}の中心だ。 ほかの場所に住むなんて 考えられない」</Text>
-        <Text>「{PLANETNAME:1}ーーご先祖様にとって 十分だったんだから、 この{PLAYERFACTION:1}にとっても十分さ」</Text>
+        <Text>「ご先祖様が{PLANETNAME:1}で 満足していたんだから、 {PLAYERFACTION:1}の一員である私だって、 ここで十分さ」</Text>
         <Text>「正直に言うと、 {PLANETNAME:1}は最高だよ。 絶対に引っ越さない」</Text>
         <Text>「正直に言うと、 {PLANETNAME:1}にはすっかり 魅了されているんだ。 その美しさ、 その歴史。 全部大好きだよ」</Text>
     </FlavorTextOption>
@@ -102,32 +102,32 @@
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>「考えてもみろよ。 {PLANETNAME:1}に縛られていた 祖先たちは、 銀河にいるのは 自分たちだけだと 思っていたんだ。 さぞ驚くだろうな」</Text>
+      <Text>「考えてもみろよ。 {PLANETNAME:1}の外に 出たことのない 祖先たちは、 銀河にいるのは 自分たちだけだと 思っていたんだ。 さぞ驚くだろうな」</Text>
       <Text>「本当にすごいことだよ。 ご先祖様は{PLANETNAME:1}が平らだと 思っていたのに、 2000年もしないうちに 星々を 探検するようになったんだ。 「宇宙」の時間で言えば、 まばたきするほどの 間にね」</Text>
       <Text>「{PLANETNAME:1}は、 星々の中でいつまでも私の 故郷だ。 私に言わせれば楽園だよ」</Text>
       <Text>「{PLANETNAME:1}はご先祖様の 故郷なんだ。 外にどんな惑星が 見つかろうと、 私はここで十分幸せだよ」</Text>
-      <Text>「両親は{PLANETNAME:1}の外での 暮らしを 夢見ていたものさ。 それが 見つかったなんてすごいことだよ」</Text>
+      <Text>「両親は{PLANETNAME:1}の外で 暮らすのが夢だったんだ。 それが 実現したなんてすごいよ」</Text>
       <Text>「{PLANETNAME:1}は素晴らしいよ。 ほかの場所に 住みたがる人がいるなんて 信じられない」</Text>
-      <Text>「{PLANETNAME:1}は畏敬の念を 抱かせるーーまさに人類の 銀河のゆりかごだ」</Text>
+      <Text>「{PLANETNAME:1}には畏敬の念を 抱くよ。 広い銀河で、 まさにここが 人類のゆりかごだ」</Text>
       <Text>「{PLANETNAME:1}は完璧だ。 ほかのどの 惑星もかなわない」</Text>
       <Text>「{PLANETNAME:1}は昔から、 夢追い人と探検家の 故郷だった。 {PLAYERFACTIONLONG:1}の中心にふさわしいよ」</Text>
-      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 歴史がありすぎる。 楽しみも。 それにバナナも」</Text>
+      <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここには 長い歴史があるし、 楽しみもいっぱいある。 それにバナナもね」</Text>
       <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 ここは両親が育った 場所なんだ。 その両親も、 そのまた両親もね。 子どもたちにもここにいてほしい。 その子どもたちにも。 そのまた子どもたちにも」</Text>
       <Text>「{PLANETNAME:1}を 離れるなんてありえないよ。 星々に 憧れる 人もいるだろうけど、 この小さな青いビー 玉こそが私の星間の 故郷なんだ」</Text>
       <Text>「ハワイのビーチで 暮らして、 すごく幸せなんだ。 当分{PLANETNAME:1}を 離れる必要なんてないよ」</Text>
-      <Text>「フィレンツェ、 リオ、 ニューロンドンーー{PLANETNAME:1}には 最高に美しい都市がある」</Text>
+      <Text>「フィレンツェ、 リオ、 ニューロンドン。 {PLANETNAME:1}には最高に 美しい都市がある」</Text>
       <Text>「香港での暮らしにとても 満足しているよ、 ご親切にどうも。 当分{PLANETNAME:1}を 離れるつもりはないね」</Text>
       <Text>「私に言わせれば、 パリは{PLANETNAME:1}の外で 見つかるどんなものにも 負けないくらい美しいよ」</Text>
-      <Text>「京都の寺院にはいまだに 驚かされる。 {PLANETNAME:1}は文化と 歴史であふれているね」</Text>
+      <Text>「京都の寺院にはいまだに 驚かされる。 {PLANETNAME:1}は文化と 歴史にあふれているね」</Text>
       <Text>「{PLAYERFACTIONLONG:1}の市民を 名乗っておいて、 テラに 住みたくないなんてどういうことだい。 ちなみにテラってのは ラテン語で{PLANETNAME:1}のことだよ」</Text>
       <Text>「認めざるを得ないね。 {PLANETNAME:1}は最高だ! まあ、 サメは別として。 それと地震も。 でもそれ以外なら、 {PLANETNAME:1}は一番だ!」</Text>
       <Text>「{PLANETNAME:1}にいるととても 安心できるんだ。 だって、 ここまでずっと私たちを 支えてくれたんだから、 そうだろう?」</Text>
       <Text>「{PLANETNAME:1}ほど豊かな歴史を 持つ惑星はほかにない。 初期の人類の暮らしには、 いつも 驚かされるよ......」</Text>
       <Text>「{PLANETNAME:1}には偉大なリーダーが 代々いた。 {LEADERNAME:1}も間違いなくその 一人だ」</Text>
       <Text>「{PLAYERFACTIONLONG:1}発祥の地である{PLANETNAME:1}に 住むのが夢だったんだ。 ここにいるだけでわくわくするよ!」</Text>
-      <Text>「{PLANETNAME:1}に住むのが 夢だったの。 うれしくて泣きそう」</Text>
+      <Text>「{PLANETNAME:1}に住むのが 夢だったんだ。 うれしくて泣きそうだよ」</Text>
       <Text>「{PLANETNAME:1}に住むのが生涯の 夢だったんだ。 ここにいるなんて 信じられない!」</Text>
-      <Text>「我々は星々に 進出したかもしれないが、 {PLANETNAME:1}はいつまでも心の中で 特別な場所であり 続けるだろう」</Text>
+      <Text>「我々は星々へ 進出したが、 {PLANETNAME:1}はこれからも心の中で 特別な場所であり 続けるだろう」</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -138,7 +138,7 @@
       </Requirements>
       <Text>「{PLANETNAME:1}には、 ほかでは 再現できない匂いがある。 強者の匂いだ。 そして実際、 強烈な匂いがする」</Text>
       <Text>「{PLANETNAME:1}には、 ほかではまねできない 匂いがある。 故郷の匂いだ。 かなり硫黄くさいけど」</Text>
-      <Text>「{PLANETNAME:1}には匂いがある。 この銀河が知る最も 恐ろしい戦士たちの 匂いだ。 敵の鼻に恐怖を 突き刺す匂いだ」</Text>
+      <Text>「{PLANETNAME:1}には独特の 匂いがある。 この銀河で最も 恐れられてきた戦士たちの 匂いだ。 ひと嗅ぎすれば、 敵は震え上がるぞ」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちも、 偉大なる{LEADERNAME:1}を誇りに 思うだろう」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 我々の 境界がいつかほかのすべての星々を包み込むことを知っていた。 その日は急速に 近づいている」</Text>
       <Text>「{PLANETNAME:1}のかつての 偉大なリーダーたちは、 栄光ある拡大への道を 我々に示した。 彼らの構想を 裏切りはしない」</Text>
@@ -151,7 +151,7 @@
       <Text>「{PLANETNAME:1}は本当に素晴らしい。 戦いの後に敵の頭蓋骨を 砕くような気分だ」</Text>
       <Text>「{PLANETNAME:1}は本当に最高だ。 戦場で敵を倒した後、 その資源を 略奪するような気分だ」</Text>
       <Text>「{PLANETNAME:1}は本当に心地いい。 敵の母星に侵攻したときに 上がる、 苦悶の叫びのようだ」</Text>
-      <Text>「{PLANETNAME:1}は私の心の中で 特別な場所。 これ以上の幸せはない。 #ジェノサイド」</Text>
+      <Text>「{PLANETNAME:1}には 特別な思い入れがある。 これ以上の幸せはない。 #ジェノサイド」</Text>
       <Text>「銀河の弱小国家どもが 自慢しようと、 {PLANETNAME:1}に匹敵する異文明の 惑星などない」</Text>
       <Text>「銀河の弱小国家どもは、 じきに{PLANETNAME:1}の真の力を目の 当たりにするだろう」</Text>
       <Text>「銀河の弱小国家どもは、 {PLAYERFACTIONLONG:1}の偉大さを目の 当たりにするだろう」</Text>
@@ -181,7 +181,7 @@
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>「{PLANETNAME:1}には忍耐の 長い歴史がある。 でも、 {LEADERNAME:1}の無能ぶりに 耐え抜けるかは 自信がない」</Text>
+      <Text>「{PLANETNAME:1}の住民は長い間、 困難を乗り越えてきた。 でも、 {LEADERNAME:1}の無能ぶりに 耐え抜けるかは 自信がない」</Text>
       <Text>「祖先たちも墓の 中でのたうち回っているに 違いない。 {LEADERNAME:1}は{PLANETNAME:1}史上最悪の リーダーだ」</Text>
       <Text>「歴史書によれば、 {PLANETNAME:1}の昔の民主国家は 『弾劾手続き』というものを使っていたらしい。 {LEADERNAME:1}を弾劾できる 見込みはないのかな?」</Text>
     </FlavorTextOption>
@@ -195,7 +195,7 @@
     <FlavorTextDef>
       <InternalName>WORDONTHESTREET_HIGHPLANETQUALITY_HIGHMORALE</InternalName>
       <FlavorTextOption>
-        <Text>「{PLANETNAME:1}は住むのに 美しい場所だ。 {PLAYERFACTIONLONG:1}は市民の扱い方を 本当によく 分かっている!」</Text>
+        <Text>「{PLANETNAME:1}という美しい場所に 住めて幸せだ。 {PLAYERFACTIONLONG:1}は市民の扱い方を 本当によく 分かっている!」</Text>
         <Text>「{PLANETNAME:1}より素晴らしい 惑星なんて想像できない。 ここに住めるなんて 夢がかなったよ!」</Text>
         <Text>「ここ{PLANETNAME:1}は 完璧...... これ以上の幸せはない!」</Text>
         <Text>「お高くとまっていると 思われてもかまわない......{PLANETNAME:1}は{PLAYERFACTIONLONG:1}で一番住みやすい場所だ。 文句なしにね!」</Text>
@@ -243,7 +243,7 @@
           <Text>「{PLANETNAME:1}はかなり良い 惑星だ...... だから、 ここの 暮らしをここまでひどくするには、 政府に本物の 大まぬけがいるに 違いない。 そうだ、 {LEADERNAME:1}、 あんたのことだよ!」</Text>
           <Text>「眺めはいいけど、 {PLANETNAME:1}は本当に退屈だ。 何か楽しいことをさせてくれよ...... 働いてばかりで 遊びがないと、 どんなにひどい異星の 惑星でも魅力的に 見えてくる」</Text>
           <Text>「1セクター 離れたところから 見ればきれいかもしれないけど、 実際に住んでみると {PLANETNAME:1}はかなりひどいよ」</Text>
-          <Text>「脳みその 死んだ小規模種族でさえ、 {PLANETNAME:1}の天然資源をもっとうまく使えるだろうに。 {LEADERNAME:1}は何を 考えているんだ?!」</Text>
+          <Text>「頭の 回らない 小規模種族でさえ、 {PLANETNAME:1}の天然資源をもっとうまく使えるだろうに。 {LEADERNAME:1}は何を 考えているんだ?!」</Text>
           <Text>「{LEADERNAME:1}も一度ここを訪れて、 暮らしが 実際どれほど悲惨か 見てみればいい。 {PLANETNAME:1}は書類の上では 良く見えるかもしれないが、 住んでみると話は別だ」</Text>
       </FlavorTextOption>
 
@@ -307,7 +307,7 @@
       <Text>「{PLANETNAME:1}での暮らしは気に 入っているよ...... もともと一人が 好きなほうだしね」</Text>
       <Text>「{PLANETNAME:1}には「何かある」と 「何もない」のちょうどいいバランスがあって、 それで満足しているんだ」</Text>
       <Text>「{LEADERNAME:1}がこの場所に何を 見いだしたのか、 分かってきた気がする。 {PLANETNAME:1}は慣れるまで 少しかかるかもしれないけど、 何もないよりはましだ」</Text>
-      <Text>「{PLANETNAME:1}は家族を 育てる場所として 第一希望じゃなかったけど、 文句は言えない。 健康で、 愛する家族がいる。 それで十分だ」</Text>
+      <Text>「{PLANETNAME:1}は 子育てをする場所として 第一希望じゃなかったけど、 文句は言えない。 健康で、 愛する家族がいる。 それで十分だ」</Text>
     </FlavorTextOption>
 
     <!-- YOR -->
@@ -329,7 +329,7 @@
 	    <Text>「多少手を 入れたところで、 {PLANETNAME:1}はずっとぱっとしないままだろうね」</Text>
       <Text>「政府がこの 惑星にお金をかけてくれたらいいのに......{PLANETNAME:1}には愛情が必要だよ」</Text>
       <Text>「お金が十分たまったら、 こんなところ 出ていくよ......{PLANETNAME:1}みたいな惑星で暮らすのには限度がある」</Text>
-      <Text>「{PLANETNAME:1}での暮らしは、 もっとひどくてもおかしくない...... 大してひどくはならないだろうけど、 もっとひどくてもおかしくはない」</Text>
+      <Text>「{PLANETNAME:1}での暮らしは、 まだましなほうかもね...... これ以上ひどくなる 余地はほとんどないけど、 少しはあるよ」</Text>
       <Text>「{PLANETNAME:1}はちょっと臭い。 文字どおりの意味でね。 服に染みついた 悪臭がどうしても 取れないんだ」</Text>
       <Text>「{PLANETNAME:1}は 臭いキノコみたいなものだ...... だんだん 好きになってくるけど、 臭いことに変わりはない」</Text>
     </FlavorTextOption>
@@ -379,7 +379,7 @@
 
         <Text>「教養ある文明社会に 住めて、 本当によかった。 指導者たちも 分かってやってるしね」</Text>
         <Text>「他の種族の 話をいろいろ聞くと、 {PLAYERFACTION:1}の一員で 本当によかったと思うよ」</Text>
-        <Text>「{PLAYERFACTION:1}の 市民であることをとても 誇りに思う! {LEADERNAME:1}は私たちの文化を 力強く保ってくれていると 思う」</Text>
+        <Text>「{PLAYERFACTION:1}の 市民であることをとても 誇りに思う! {LEADERNAME:1}は私たちの文化が 廃れないようにしてくれていると思う」</Text>
 
       </FlavorTextOption>
     </FlavorTextDef>
@@ -464,7 +464,7 @@
     <InternalName>WORDONTHESTREET_PLANETISDEFENDED_LOWMORALE</InternalName>
     <FlavorTextOption>
 
-      <Text>「薄汚い軍艦の群れに、 この惑星の 上空をうろつかれるのはごめんだ! これだけ艦船がいたら、 {PLAYERFACTION:1}の愚かなリーダーの{LEADERNAME:1}が {PLANETNAME:1}から攻撃を 計画してるって、 他の種族に警告灯を 点けてるようなものだ。 さすがだよ、 まぬけめ」</Text>
+      <Text>「薄汚い軍艦の群れに、 この惑星の 上空をうろつかれるのはごめんだ! これだけ艦船がいたら、 {PLAYERFACTION:1}の愚かなリーダーの{LEADERNAME:1}が {PLANETNAME:1}を拠点に 攻撃するつもりだって、 他の種族に 知らせてるようなものだ。 さすがだよ、 まぬけめ」</Text>
 
     </FlavorTextOption>
   </FlavorTextDef>
@@ -497,7 +497,7 @@
     <InternalName>WORDONTHESTREET_INDEBT_LOWMORALE</InternalName>
     <FlavorTextOption>
 
-      <Text>「指導者たちの使って 使って 使いまくるやり 方...... 本当に将来が心配だ。 まずは 借金から抜け出そう。 あのばかな{LEADERNAME:1}をどう 思ってるかは、 その後で話してやる」</Text>
+      <Text>「指導者たちは金を 使って、 使って、 使いまくる...... 本当に将来が心配だ。 まずは 借金から抜け出そう。 あのばかな{LEADERNAME:1}をどう 思ってるかは、 その後で話してやる」</Text>
 
     </FlavorTextOption>
   </FlavorTextDef>
@@ -514,7 +514,7 @@
     <FlavorTextOption>
 
       <Text>「みんないつも以上に 集中して、 一生懸命働いてる。 {WORKERNAME:1}がいなかったらどうなってたことか」</Text>
-      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと言って、 生産性が +33%上がってるよ」</Text>
+      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと +33% の生産性向上だよ」</Text>
       <Text>「{WORKERNAME:1}がいてくれて本当に 助かる。 社会事業が 記録的なペースで 完成してるんだ」</Text>
 
     </FlavorTextOption>
@@ -525,7 +525,7 @@
     <FlavorTextOption>
 
       <Text>「みんないつも以上に 集中して、 一生懸命働いてる。 {WORKERNAME:1}がいなかったらどうなってたことか」</Text>
-      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと言って、 生産性が +33%上がってるよ」</Text>
+      <Text>「{WORKERNAME:1}は労働者のやる気を 引き出すのが 本当にうまい。 ざっと +33% の生産性向上だよ」</Text>
       <Text>「{WORKERNAME:1}がいてくれて本当に 助かる。 事業が記録的なペースで 完成してるんだ」</Text>
 
     </FlavorTextOption>
@@ -628,7 +628,7 @@
       <Text>アキル</Text>
       <Text>ジム</Text>
       <Text>チャウンシー</Text>
-      <Text>エドワード</Text>
+      <Text>エドワルド</Text>
       <Text>ティミー</Text>
       <Text>リサ</Text>
       <Text>ザック</Text>

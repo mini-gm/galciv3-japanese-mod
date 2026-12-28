@@ -57,7 +57,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EXP4CampaignCrusaderStaticBlueprint_Name</Label>
-    <String>EXP4 クルセイダー(十字軍)</String>
+    <String>EXP4 クルセイダー(クルセイド)</String>
   </StringTable>
  
   <StringTable>

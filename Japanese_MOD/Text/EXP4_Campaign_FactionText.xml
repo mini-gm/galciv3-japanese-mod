@@ -35,7 +35,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Terran_StartupDescription</Label>
-    <String>D.L. ブラッドリーは ポケット宇宙から帰還し、 地球を解放した。 だが戦争は 始まったばかりだ。 災厄の恐るべき力を 手にしたブラッドリーは、 ドレンジン帝国が 銀河から完全に消し 去られるまで 終わらない十字軍を 開始した。
+    <String>D.L. ブラッドリーは ポケット宇宙から帰還し、 地球を解放した。 だが戦争は 始まったばかりだ。 ベインの恐るべき力を 手にしたブラッドリーは、 ドレンジン帝国が 銀河から完全に消し 去られるまで 終わらない十字軍を 開始した。
 
 だが謎めいた セイラン・コンティンジェンシーが、 戦慄すべき予言を携えて 現れた。 この十字軍は銀河の 完全な 破滅をもたらすというのだ。 この警告にもかかわらず、 ブラッドリーは ドレンジン帝国の中枢への 攻撃を開始した。</String>
   </StringTable>
@@ -60,7 +60,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Drath_Dec</Label>
-    <String>影の中で動くことを 好む謎めいた生物、 ドラスは欺瞞と操作の 達人である。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 その噂を広めているのも 彼ら自身である可能性が 高い。</String>
+    <String>暗躍を好む謎めいた種族、 ドラスは欺瞞と策略の 達人だ。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 彼ら自身がその噂を広めた 可能性も同じくらいある。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Drath_LeaderDec</Label>
@@ -93,7 +93,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Korath_LeaderName</Label>
-    <String>キンダー・アアゴール</String>
+    <String>キンダー・アゴール</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Korath_Dec</Label>
@@ -117,7 +117,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M1_Korath_StartupTraitsDescription</Label>
-    <String>コラスは兵士能力と 艦船戦闘にボーナスを 持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
+    <String>コラスは軍務と艦船戦闘に ボーナスを持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
   </StringTable>
  
   <StringTable>
@@ -193,7 +193,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M2_Yor_StartupTraitsDescription</Label>
-    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]艦船を多数建造して 大艦隊を編成できる。 [BR]しかし、 彼らは極めて評判が悪く、 [BR]友好関係を築く種族は 少ない。 有機種族と違い、 [BR]ヨルの成長率は 生産能力に左右される。</String>
   </StringTable>
  
   <StringTable>
@@ -226,9 +226,9 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M3_Terran_StartupDescription</Label>
-    <String>最後のドレッドロードの 警告とアルタリアンの 予言により、 ジェナ・ケイシー大佐は、 D.L. ブラッドリーの ドレンジンに対する作戦と 災厄の継続使用がこの 宇宙の 完全な破滅をもたらすと 確信した。
+    <String>最後のドレッドロードの 警告とアルタリアンの 予言により、 ジェナ・ケイシー大佐は、 D.L. ブラッドリーの ドレンジンに対する作戦と ベインを 使い続けることがこの 宇宙の 完全な破滅をもたらすと 確信した。
 
-ドラジノールの循環を 終わらせる唯一の希望は、 テレナンスの最後の欠片を D.L. ブラッドリーに届け、 手遅れになる前に災厄を 無力化するよう 説得することだ。</String>
+ドラジノールの循環を 終わらせる唯一の希望は、 テレナンスの最後の欠片を D.L. ブラッドリーに届け、 手遅れになる前にベインを 無力化するよう 説得することだ。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_M3_Terran_StartupTraitsDescription</Label>
@@ -249,7 +249,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M3_Thalan_Dec</Label>
-    <String>セイラン・コンティンジェンシーは、 彼らが 「テラン・クルセイド」と 呼ぶものを止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
+    <String>セイラン・コンティンジェンシーは、 彼らが「テランの 十字軍」と呼ぶものを 止めるために、 別の宇宙からやってきた。 放置すれば、 それが宇宙の 破滅につながると 信じているのだ。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_M3_Thalan_LeaderDec</Label>
@@ -269,7 +269,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M3_Thalan_StartupTraitsDescription</Label>
-    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 肥沃さは限られている。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 ひどく好かれにくい。</String>
+    <String>セイランは優れた 研究者であり、 きわめて生産性が高く、 常に闘争的である。 ただし、 繁殖力は低い。 なじみのない宇宙で 暮らしていることの 副作用かもしれない。 また、 よそよそしく超然とした 性質のため、 他種族からはひどく 嫌われている。</String>
   </StringTable>
  
   <StringTable>
@@ -319,7 +319,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M4_Crusade_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_M4_Crusade_Dec</Label>
@@ -380,7 +380,7 @@ D.L. ブラッドリーは ドレンジン領への進攻を 続ける一方、 
   </StringTable>
   <StringTable>
     <Label>EXP4_M4_Drengin_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
  

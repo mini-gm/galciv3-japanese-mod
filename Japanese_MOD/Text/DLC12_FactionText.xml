@@ -109,7 +109,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC12_FACTION_Phamysht_StartupDescription</Label>
-    <String>その評判とは裏腹に、 ファミシュトはただ血に 飢えた獣ではない。 優雅で洗練された彼らは、 控えめな外交官であり、 優れた交渉人でもある。 他の種族との平和を保ち、 新たな珍味の供給源を 確保するのは、 上級ロード・デボアラーの 責任だ。</String>
+    <String>ファミシュトには血に 飢えた 獣という評判がある。 だが彼らは優雅で 洗練され、 外交の場では控えめに 振る舞う優れた 交渉人でもある。 他の種族との平和を保ち、 新たな珍味の供給源を 確保するのは、 上級ロード・デボアラーの 責任だ。</String>
   </StringTable>
   <StringTable>
     <Label>DLC12_FACTION_Phamysht_StartupTraitsDescription</Label>
@@ -130,7 +130,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC12_FACTION_Xraki_Dec</Label>
-    <String>異次元から来た生物で、 何の目的も持たないように 見える。 無秩序の純粋な僕だ。 殺せるものなら殺す。 あるいは 殺さないかもしれない。 こいつらのことはよく 分からない。</String>
+    <String>異次元から来た生物で、 何の目的も持たないように 見える。 純粋に無秩序に 仕える者たちだ。 殺せるものなら殺す。 あるいは 殺さないかもしれない。 こいつらのことはよく 分からない。</String>
   </StringTable>
   <StringTable>
     <Label>DLC12_FACTION_Xraki_LeaderDec</Label>

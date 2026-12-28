@@ -20,7 +20,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>ParadiseWorlds_MegaEvent_Message_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>スカウトを 送り出してこれらの惑星を 探させ、 必要に応じて 新たなコロニー船を 建造しなければならない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+      <Text>偵察隊を 送り出してこれらの惑星を 探させ、 必要に応じて 新たなコロニー船を 建造しなければならない。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

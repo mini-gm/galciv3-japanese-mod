@@ -16,7 +16,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationTech_ShortDec</Label>
-    <String>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</String>
+    <String>コロニーモジュールと 基本的な[BR]コロニー施設を 建設できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoIndustrializationTech_Name</Label>
@@ -24,7 +24,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoIndustrializationTech_ShortDec</Label>
-    <String>改良型のコロニー建物を 建設できる。</String>
+    <String>改良型のコロニー施設を 建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranIndustrialSpecialization1_Name</Label>
@@ -136,7 +136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranIndustrialMastery2_ShortDec</Label>
-    <String>社会の製造能力を高める。</String>
+    <String>社会生産能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPracticalFusion_Name</Label>
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPlanetaryImprovement_ShortDec</Label>
-    <String>民間施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>民間施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPlanetarySpecialization1_Name</Label>
@@ -296,7 +296,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPlanetarySpecialization2_ShortDec</Label>
-    <String>人口の成長を高める。</String>
+    <String>人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPlanetarySpecialization3_Name</Label>
@@ -392,7 +392,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranAgriculturalMastery2_ShortDec</Label>
-    <String>農場が人口の成長を 高める。</String>
+    <String>農場が人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranFoodDistributionTech_Name</Label>
@@ -424,7 +424,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoBiology_ShortDec</Label>
-    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>改良型の医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPopulationEnhancement_Name</Label>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPopulationEnhancement_ShortDec</Label>
-    <String>高度な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>高度な医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBioReplication_Name</Label>
@@ -440,7 +440,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBioReplication_ShortDec</Label>
-    <String>特殊な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>特殊な医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranEnvironmentalEngineering_Name</Label>
@@ -464,15 +464,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationFocus1_ShortDec</Label>
-    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+    <String>海洋惑星の生産を 通常水準に戻し、 財産と観光を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationFocus2_Name</Label>
-    <String>氷結型惑星マスタリー</String>
+    <String>氷結惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationFocus2_ShortDec</Label>
-    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+    <String>氷結型惑星の生産を 通常水準に戻し、 研究と影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationFocus3_Name</Label>
@@ -480,7 +480,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranColonizationFocus3_ShortDec</Label>
-    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+    <String>不毛型惑星の生産を 通常水準に戻し、 製造と軍事を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranAtmosphericCleansing_Name</Label>
@@ -492,11 +492,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBiospherePerfection1_Name</Label>
-    <String>放射性惑星マスタリー</String>
+    <String>放射性惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBiospherePerfection1_ShortDec</Label>
-    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+    <String>放射性惑星の生産を 通常水準に戻し、 製造能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBiospherePerfection2_Name</Label>
@@ -504,7 +504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBiospherePerfection2_ShortDec</Label>
-    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+    <String>有毒型惑星の生産を 通常水準に戻し、 研究能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTerraformingTech_Name</Label>
@@ -544,7 +544,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranEngineeringTech_ShortDec</Label>
-    <String>ハイパードライブや 小型船体が [BR]構築できるようになる。</String>
+    <String>ハイパードライブや 小型船体を [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarTravel_Name</Label>
@@ -816,7 +816,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoArcheology_ShortDec</Label>
-    <String>プリカーサー研究を 増やし、 アセンションへの道を 開く。</String>
+    <String>プリカーサー研究を 促進し、 アセンションへの道を 開く。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorStudies_Name</Label>
@@ -824,11 +824,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorStudies_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorRelicFocus1_Name</Label>
-    <String>プリカーサー技術者</String>
+    <String>プリカーサー技術研究</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorRelicFocus1_ShortDec</Label>
@@ -844,7 +844,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorRelicFocus3_Name</Label>
-    <String>プリカーサーの商業化</String>
+    <String>プリカーサー遺物の 商業利用</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorRelicFocus3_ShortDec</Label>
@@ -856,7 +856,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorExploitation_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorEngineering_Name</Label>
@@ -864,7 +864,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorEngineering_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorUnderstanding_Name</Label>
@@ -872,7 +872,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPrecursorUnderstanding_ShortDec</Label>
-    <String>プリカーサー研究を 増やす。 文明がアセンションに 備える。</String>
+    <String>プリカーサー研究を 促進し、 文明がアセンションに 備えられるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLifeSupport_Name</Label>
@@ -932,7 +932,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranSupportFieldFocus3_Name</Label>
-    <String>低質量支援システム</String>
+    <String>軽量生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranSupportFieldFocus3_ShortDec</Label>
@@ -940,7 +940,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPromethionSupportSystems_Name</Label>
-    <String>プロメシオン支援システム</String>
+    <String>プロメシオン生命維持 システム</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPromethionSupportSystems_ShortDec</Label>
@@ -948,7 +948,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLifeSupportMastery1_Name</Label>
-    <String>支援システム組立</String>
+    <String>生命維持装置の組立</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLifeSupportMastery1_ShortDec</Label>
@@ -964,7 +964,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLosslessSupportSystems_Name</Label>
-    <String>無損失支援システム</String>
+    <String>無損失生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLosslessSupportSystems_ShortDec</Label>
@@ -992,7 +992,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalManufacturing_ShortDec</Label>
-    <String>改良された製造施設と 小型船体を 建造できるようになる。</String>
+    <String>改良型の製造施設を 建設でき、 小型船体を 建造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalSpecialization1_Name</Label>
@@ -1000,7 +1000,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalSpecialization1_ShortDec</Label>
-    <String>造船所の製造を増やす。</String>
+    <String>造船所の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalSpecialization3_Name</Label>
@@ -1008,7 +1008,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalSpecialization3_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalSpecialization2_Name</Label>
@@ -1100,7 +1100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranHullMastery1_Name</Label>
-    <String>船体の最大化</String>
+    <String>船体容量の最大化</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranHullMastery1_ShortDec</Label>
@@ -1136,7 +1136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCarrierTech_ShortDec</Label>
-    <String>空母モジュールを 構築できる[BR]ようになる。</String>
+    <String>空母モジュールを 製造できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCarrierFocus1_Name</Label>
@@ -1168,7 +1168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarLogistics_ShortDec</Label>
-    <String>採掘施設の建造が 可能になる。 兵站が増加する。</String>
+    <String>採掘施設の建設が 可能になる。 兵站能力が向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLogisticalOptimization1_Name</Label>
@@ -1176,7 +1176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLogisticalOptimization1_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLogisticalOptimization2_Name</Label>
@@ -1200,7 +1200,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranFleetLogisticsTech_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDeepSpaceLogistics_Name</Label>
@@ -1208,7 +1208,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDeepSpaceLogistics_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranGalacticLogistics_Name</Label>
@@ -1216,7 +1216,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranGalacticLogistics_ShortDec</Label>
-    <String>兵站が大きく増加する。</String>
+    <String>兵站能力が大幅に 向上する。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarMining_Name</Label>
@@ -1224,7 +1224,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarMining_ShortDec</Label>
-    <String>採掘施設の建造が 可能になる。</String>
+    <String>採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranHighEfficiencyMining_Name</Label>
@@ -1232,7 +1232,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranHighEfficiencyMining_ShortDec</Label>
-    <String>改良型採掘施設の建造が 可能になる。</String>
+    <String>改良型採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranResourceExtraction_Name</Label>
@@ -1240,7 +1240,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranResourceExtraction_ShortDec</Label>
-    <String>高度な採掘施設の建造が 可能になる。</String>
+    <String>高度な採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLosslessMining_Name</Label>
@@ -1248,7 +1248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranLosslessMining_ShortDec</Label>
-    <String>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</String>
+    <String>採掘対象を絞った [BR]資源抽出モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranWarfareTech_Name</Label>
@@ -1432,7 +1432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranMissileOptimization1_ShortDec</Label>
-    <String>ミサイル兵器の発射速度を 上げる。</String>
+    <String>ミサイル兵器の連射速度を 上げる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranMissileOptimization2_Name</Label>
@@ -1704,7 +1704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranMilitarySpecialization3_ShortDec</Label>
-    <String>コロニーが侵攻者に 抵抗する力を高める。</String>
+    <String>コロニーの侵攻への 抵抗力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPlanetaryInvasion_Name</Label>
@@ -1732,15 +1732,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInvasionOptimization3_Name</Label>
-    <String>生物兵器</String>
+    <String>生物戦</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInvasionOptimization3_ShortDec</Label>
-    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+    <String>侵攻時に生物戦の戦術を 使えるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranStallerMarines_Name</Label>
-    <String>星間海軍</String>
+    <String>恒星海兵隊</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranStallerMarines_ShortDec</Label>
@@ -1792,7 +1792,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDefensiveFocus1_ShortDec</Label>
-    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+    <String>すべてのコロニーが 惑星爆撃の影響を 受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDefensiveFocus2_Name</Label>
@@ -1808,7 +1808,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDefensiveFocus3_ShortDec</Label>
-    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+    <String>全コロニーが生物戦の 影響を受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranOrbitalDefencePlatform_Name</Label>
@@ -1892,7 +1892,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBarrierFieldGeneration_Name</Label>
-    <String>障壁フィールド生成</String>
+    <String>バリアフィールド生成</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranBarrierFieldGeneration_ShortDec</Label>
@@ -1992,7 +1992,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPointDefenseOptimization1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPointDefenseOptimization2_Name</Label>
@@ -2024,7 +2024,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCounterMeasureFocus1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCounterMeasureFocus2_Name</Label>
@@ -2232,7 +2232,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTranslatorTech_ShortDec</Label>
-    <String>異星人との意思疎通が 可能になる。 外交が上昇する。</String>
+    <String>異星人と意思疎通できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDiplomaticSpecialization1_Name</Label>
@@ -2240,7 +2240,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDiplomaticSpecialization1_ShortDec</Label>
-    <String>外交が上昇する。</String>
+    <String>外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDiplomaticSpecialization2_Name</Label>
@@ -2360,7 +2360,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDiplomacyTech_ShortDec</Label>
-    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+    <String>大使館の建設と、 基本的な条約の締結が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranDiplomaticOptimization1_Name</Label>
@@ -2392,7 +2392,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造可能になる。 外交が上昇する。</String>
+    <String>改良型の外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranAllianceFocus1_Name</Label>
@@ -2424,7 +2424,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造可能になる。 外交が上昇する。</String>
+    <String>高度な外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranMajestyTech_Name</Label>
@@ -2456,7 +2456,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalInfluence_ShortDec</Label>
-    <String>基本的な文化施設を 建造可能になる。 影響力が上昇する。</String>
+    <String>基本的な文化施設を 建設できる。 影響力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalOptimization1_Name</Label>
@@ -2476,7 +2476,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalOptimization3_Name</Label>
-    <String>自立した代表権</String>
+    <String>自立した代表活動</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalOptimization3_ShortDec</Label>
@@ -2508,7 +2508,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalFocus3_Name</Label>
-    <String>富重視の文化</String>
+    <String>財産重視の文化</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalFocus3_ShortDec</Label>
@@ -2544,7 +2544,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCulturalAffinity_ShortDec</Label>
-    <String>文明にアセンションの 準備をさせる。</String>
+    <String>文明がアセンションに 備えられるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoCommerce_Name</Label>
@@ -2552,11 +2552,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoCommerce_ShortDec</Label>
-    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+    <String>基本的な経済施設を 建設し、 貨物船を建造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCommerceSpecialization1_Name</Label>
-    <String>裕福な人口</String>
+    <String>裕福な住民</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCommerceSpecialization1_ShortDec</Label>
@@ -2564,7 +2564,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCommerceSpecialization2_Name</Label>
-    <String>協力的な人口</String>
+    <String>協力的な住民</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCommerceSpecialization2_ShortDec</Label>
@@ -2576,7 +2576,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranCommerceSpecialization3_ShortDec</Label>
-    <String>貿易ルート+1。</String>
+    <String>+1 貿易ルート</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoEconomics_Name</Label>
@@ -2608,7 +2608,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranEconomicFocus2_ShortDec</Label>
-    <String>外交による貿易収入が 増加する</String>
+    <String>外交取引の収入が増加する</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranEconomicFocus3_Name</Label>
@@ -2640,11 +2640,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranInterstellarTrade_ShortDec</Label>
-    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>基本的な貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeOptimization1_ShortDec</Label>
@@ -2664,7 +2664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranGalacticTrade_ShortDec</Label>
-    <String>改良型の貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>改良型の貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeFocus1_Name</Label>
@@ -2676,7 +2676,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeFocus2_Name</Label>
-    <String>交易ルート重視</String>
+    <String>貿易ルート重視</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeFocus2_ShortDec</Label>
@@ -2688,7 +2688,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranGalacticFacilitation_ShortDec</Label>
-    <String>高度な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>高度な貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeMasters_Name</Label>
@@ -2696,7 +2696,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranTradeMasters_ShortDec</Label>
-    <String>エキゾチックな貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>エキゾチックな貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranXenoEntertainment_Name</Label>
@@ -2716,7 +2716,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPopulationDiversion_Name</Label>
-    <String>人口の気晴らし</String>
+    <String>住民の気晴らし</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranPopulationDiversion_ShortDec</Label>
@@ -2740,7 +2740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranApprovalFocus3_Name</Label>
-    <String>喜ばせ上手</String>
+    <String>喜ばせたがる民</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_TerranApprovalFocus3_ShortDec</Label>

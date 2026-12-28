@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_EndingFlavorText_Failure</InternalName>
     <FlavorTextOption>
-      <Text>ヨル・シンギュラリティは、 テランがテレナンスの 最後の欠片を手に 入れるのを阻止することに 成功した。 彼らはまもなくその不屈の 力を用いてより高次の 状態へと進化し、 無限の銀河を意のままに 形作るだろう。</Text>
+      <Text>ヨル・シンギュラリティは、 テランがテレナンスの 最後の欠片を手に 入れるのを阻止することに 成功した。 彼らはまもなくその 圧倒的な力を 用いてより高次の状態へと 進化し、 無限の銀河を意のままに 形作るだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -134,14 +134,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_AltarianContact3_Response3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>惑星を奪われたみたいに、 それまで 奪われないようにしてくれよ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+      <Text>惑星に続いて、 欠片まで奪われるなよ。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_AltarianContact2Response1Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>古き従兄弟として、 それくらいは 期待しています。</Text>
+      <Text>古くからの 同胞であるあなた方なら、 そうしてくださると 思っていました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -167,7 +167,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_AltarianContact2Response3Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私達の損失は甚大です。 ですが 忘れないでください、 私達が 戦っているのはあなた方の 戦争なのです。</Text>
+      <Text>私達の損失は甚大です。 ですが 忘れないでください。 私達はあなた方の 戦争のために 戦っているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -195,7 +195,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ドレンジンは役に 立ったが、 今の我々の最大の同盟者は D.L. ブラッドリーだ。
 
-ドレンジンを滅ぼそうと 急ぐ彼の焦りが、 銀河の 破滅をもたらすのだ。</Text>
+性急にドレンジンを 滅ぼそうとする彼の 行動が、 銀河の 破滅をもたらすのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -208,7 +208,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_YorMessage3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>災厄はこの宇宙を 引き裂き、 我々がシンギュラリティの 達成に必要な力を 解き放つことを 可能にする。
+      <Text>ベインはこの宇宙を 引き裂き、 我々がシンギュラリティの 達成に必要な力を 解き放つことを 可能にする。
 
 我々が神となった暁には、 別の次元へ跳躍し、 新たな宇宙を意のままに 形作る自由を得る。</Text>
     </FlavorTextOption>
@@ -229,7 +229,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_YorMessage3Response1Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>できる。 だが待つ 理由がどこにある? 銀河から生物の害虫を 一掃する退屈な手間を 省けるのだぞ。</Text>
+      <Text>できる。 だが待つ 理由がどこにある? 銀河から有機生命体という 害虫を一掃する面倒を 省けるのだぞ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -324,7 +324,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_AltarianReminder3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ケイシー大佐、 悪い知らせです。 撹乱装置基地DS-3にいた私達のエージェントが発見されました。
+      <Text>ケイシー大佐、 悪い知らせです。 撹乱装置基地DS-3にいた私達のエージェントの潜入が発覚しました。
 
 ヨルは、 あなた方があの基地を 標的にすることを知ったと 考えるしかありません。 待ち構えているかもしれません。</Text>
     </FlavorTextOption>
@@ -358,7 +358,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
 
 メッセージはただこうでした。 「欠片を守って」
 
-彼女がどうやったのかは 分かりませんが、 基地はもうありません。 あなた方の部隊のための 道が開かれました</Text>
+彼女がどうやったのかは 分かりませんが、 基地はもうありません。 これであなた方の部隊が 通れる道が開けました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -383,7 +383,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_AltarianSabotage1_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>もし失敗しても、 その仇は必ず 取るーー10倍にしてな。</Text>
+      <Text>もし失敗しても仇は必ず 討つ。 敵には10倍の報いを 受けさせてやる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -416,7 +416,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_UncoverYorShipyard_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>大佐、 こんなに近くまで 来てくれて 嬉しく思います。 私達は 自星系外とのあらゆる 通信の制御を失いました。 ヨルを私達の 惑星から追い出せるだけの 戦力を 連れてきてくれていることを願います。
+      <Text>大佐、 こんなに近くまで 来てくれて 嬉しく思います。 私達は星系外への 通信手段をすべて 失いました。 ヨルを私達の 惑星から追い出せるだけの 戦力を率いて 来てくださったことを 願います。
 
 すぐにアルタリアに 到着していただけなければ、 これが最後の メッセージになります。</Text>
     </FlavorTextOption>
@@ -431,7 +431,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_UncoverYorShipyardAward_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>星系の通信網を失う前に、 近くの星系に潜んでいた 最後の主力艦に 呼び戻しをかけました。
+      <Text>星系の通信網を失う前に、 近くの星系に潜んでいた 最後の主力艦に帰還を 命じました。
 
 あなたの命令に 従うよう 指示してあります。
 
@@ -474,13 +474,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>この警告をD.L. ブラッドリーに 伝えてください。
 
-災厄は誰であれ 扱うにはあまりに 強大な力です。 欠片は災厄を 止められますが、 それはD.L. ブラッドリーがこれを 受け入れ、 なすべきことをなした 場合に限ります。</Text>
+ベインは誰であれ 扱うにはあまりに 強大な力です。 欠片はベインを 止められますが、 それはD.L. ブラッドリーがこれを 受け入れ、 なすべきことをなした 場合に限ります。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission2_CaptureAltaria2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>彼は正しいことをする。 我々はこの戦争を 終わらせ、 アルタリアの民は 再び繁栄するだろう。</Text>
+      <Text>彼は正しいことをする。 我々はこの戦争を 終わらせ、 アルタリアンは 再び繁栄するだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

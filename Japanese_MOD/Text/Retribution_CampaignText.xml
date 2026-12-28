@@ -7,7 +7,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Retribution_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
  
   <StringTable>
@@ -97,12 +97,12 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Retribution_Mission3_Dec</Label>
-    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使って災厄の力を 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
+    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使ってベインを 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
   </StringTable>
  
   <StringTable>
     <Label>Retribution_Mission3_ShortDec</Label>
-    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使って災厄の力を 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
+    <String>ジェナ・ケイシー大佐は テレナンスの最後の欠片を 確保した。 今度は第一艦隊に 辿り着き、 手遅れになる前に、 欠片を使ってベインを 無力化するようD.L. ブラッドリーを 説得しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>Retribution_Mission3_EXP4_M3_Terran_Name</Label>
@@ -135,12 +135,12 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Retribution_Mission4_Dec</Label>
-    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで、 彼がこの道を進み続ければ 皆に待ち受ける 破滅について 説得しなければならない。 そうして初めて、 テレナンスの欠片で災厄を 鎮め、 この破壊の循環を 終わらせることができる。</String>
+    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで彼を説得し、 この道を進み続ければ皆が 破滅することを 理解させなければならない。 そうして初めて、 テレナンスの欠片で ベインを鎮め、 この破壊の循環を 終わらせることができる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Retribution_Mission4_ShortDec</Label>
-    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで、 彼がこの道を進み続ければ 皆に待ち受ける 破滅について 説得しなければならない。 そうして初めて、 テレナンスの欠片で災厄を 鎮め、 この破壊の循環を 終わらせることができる。</String>
+    <String>ドレンギで最終決戦が 始まった。 ジェナ・ケイシー大佐は、 強力なT.A.S. クルセイダーに 乗るD.L. ブラッドリーのもとへ 辿り着かねばならない。 そこで彼を説得し、 この道を進み続ければ皆が 破滅することを 理解させなければならない。 そうして初めて、 テレナンスの欠片で ベインを鎮め、 この破壊の循環を 終わらせることができる。</String>
   </StringTable>
   <StringTable>
     <Label>Retribution_Mission4_EXP4_M4_Terran_Name</Label>
@@ -172,7 +172,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Retribution_Mission4_DestroyTheBane_Message</Label>
-    <String>災厄を破壊する(任意)</String>
+    <String>ベインを破壊する(任意)</String>
   </StringTable>
  
 </StringTableList>

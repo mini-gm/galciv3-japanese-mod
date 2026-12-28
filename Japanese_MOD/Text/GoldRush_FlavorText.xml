@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>GoldRush_MegaEvent_Message_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>調査チームが 奇妙な亜空間の波を 感知しました。 その波は時空の裂け目を 開き、 銀河中に非常に 価値のある アーティファクトの アノマリーを 落としています。</Text>
+      <Text>調査チームが 奇妙な亜空間の波を 感知しました。 その波が開いた時空の 裂け目から、 極めて 貴重なアーティファクトを 含むアノマリーが 銀河各地に現れています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

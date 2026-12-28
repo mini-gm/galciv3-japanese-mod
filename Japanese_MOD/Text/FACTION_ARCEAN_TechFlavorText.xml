@@ -21,7 +21,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
       </Requirements>
-      <Text>我々は宇宙の理解を 大きく前進させた。 そして今、 そのヴェールをさらにめくるのに必要な学際的研究のため、 より大きな学術機関を 必要としている。</Text>
+      <Text>我々は宇宙への理解を 大きく深めた。 未知をさらに 解き明かすには 学際的な研究が 必要であり、 それを支えるには、 より大きな学術機関が 欠かせない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -81,7 +81,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
       </Requirements>
-      <Text>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと 容赦のない割当制度が、 それを確実にするだろう。</Text>
+      <Text>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと、 食料割当量の 厳格な順守が、 それを確実にするだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -171,7 +171,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ARCEAN</ListenerFaction>
       </Requirements>
-      <Text>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さなシンギュラリティが 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</Text>
+      <Text>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さな特異点が 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

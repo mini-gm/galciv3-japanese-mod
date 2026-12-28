@@ -36,11 +36,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanManufacturingFocus1_Dec</Label>
-    <String>製造センターの設備を 軍需生産向けに 特化させれば、 我々を 注視している者には、 かなり非友好的な メッセージを 送ることになる。 だが、 適応迷彩の戦闘服を着た 連中は皆喜ぶはずだ。</String>
+    <String>製造センターの設備を 軍事生産に特化させれば、 こちらの動向を 注視する者には、 かなり敵対的な姿勢と 映るだろう。 だが、 適応迷彩服を着た者たちは 喜ぶはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanManufacturingFocus2_Dec</Label>
-    <String>これほどの規模の文明を 運営することの 思わぬ副作用の一つは、 これだけの 人々にやることを 見つけてやらねばならないことだ。 彼らを 幸せにしておくことは、 安全を守ることと 同じくらい重要であり、 彼らはそのことでなかなか 気難しくなることがある。</String>
+    <String>これほどの規模の文明を 運営してみて初めて、 これだけ大勢の 人々にやることを 用意しなければならないと 分かった。 人々を満足させることは 安全を守るのと 同じくらい重要だが、 当の人々は時に扱いが 難しい。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanManufacturingFocus3_Dec</Label>
@@ -52,7 +52,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanIndustrialMastery1_Dec</Label>
-    <String>軍需製造工程から、 残された最後の 効率をじわじわと 絞り出しつつある。 我々の文明は、 いまや本質的に一つの 戦争機械と化している。</String>
+    <String>軍需品の製造工程に 残されたわずかな改善の 余地を探り、 少しずつ効率を 上げている。 我々の文明そのものが、 今や戦争の機械と 化している。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanIndustrialMastery2_Dec</Label>
@@ -96,11 +96,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanHiveSpecialization2_ShortDec</Label>
-    <String>すべての施設の 製造コストを下げる。</String>
+    <String>すべての施設の 建設コストを下げる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanHiveSpecialization2_Dec</Label>
-    <String>我々の巣は、 自ら進んで新しい施設の 建設を 手伝うようになった。 これで クレジットだけでなく、 時間も節約できる。</String>
+    <String>我々のハイヴは、 自ら進んで新しい施設の 建設を 手伝うようになった。 これでクレジットも時間も 節約できる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanGaiaTheory_Name</Label>
@@ -124,7 +124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanMotherHiveTech_Dec</Label>
-    <String>この宇宙に完全に 適応すれば、 我々の巣は驚異の 存在となり、 この宇宙と我々の宇宙との 間で自由に思考を 交わせるようになる。</String>
+    <String>この宇宙に完全に 適応すれば、 我々のハイヴは 驚くべき力を発揮し、 この宇宙と故郷の宇宙との 間で自由に思考を 伝え合えるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanHyperionMatrixTech_Name</Label>
@@ -144,7 +144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanResearchOptimization2_Dec</Label>
-    <String>急速な拡大によって得た 新しいデータをすべて 処理・分析しようと 急ぐあまり、 管理による 監督がおろそかになり、 ひどく無駄の 多い研究のやり 方がいくつも 当たり 前になってしまった。 それらをなくせば、 研究費をかなり 安くできるはずだ。</String>
+    <String>急速な拡大によって得た 新しいデータを 処理・分析しようと 急ぐあまり、 管理者の目が 行き届かなくなり、 ひどく無駄の 多い研究手法がいくつも 定着してしまった。 それらをなくせば、 研究費をかなり 抑えられるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanResearchOptimization3_Dec</Label>
@@ -152,11 +152,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanIntegratedResearch_Dec</Label>
-    <String>ここ数年で、 我々の宇宙に対する理解は 大きく進んだ。 ヴェールをさらに押し 広げるには、 学際的な研究を支える、 より大きな学術院が 必要だ。 研究者たちは 「教員用バー」とやらも 要求している。</String>
+    <String>ここ数年で、 宇宙への理解は 大きく深まった。 未知の領域をさらに 探るには、 学際的な研究を支える、 より大きな学術院が 必要だ。 研究者たちは 「教員用バー」とやらも 要求している。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanResearchMatrixTech_Dec</Label>
-    <String>外の世界の天気や家族や 最低限の 社会的な接触といった 気晴らしに 一切煩わされることなく、 何百万もの科学者が 都市ほどの規模の 研究施設で研究に 打ち込む。 その恩恵を 想像してみてほしい。 確かに、 何人かはおそらく精神に 異常をきたすだろう。 だが、 どのみち彼らからは目を 離さないつもりだった。</String>
+    <String>天候や家族、 日常の人付き合いといった 外の世界のことに 煩わされず、 何百万もの科学者が 都市ほどの大きさの 研究施設で研究に 打ち込む。 その恩恵を 想像してみてほしい。 確かに、 何人かはおそらく精神に 異常をきたすだろう。 だが、 どのみち彼らからは目を 離さないつもりだった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDeeperKnowledge_Dec</Label>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanQuantumUnderstanding_Dec</Label>
-    <String>我々はもはや、 素粒子の世界の縁を 手探りでさまよってはいない。 まず、 研究者たちによれば、 素粒子の世界には実は縁が 28個あり、 それは 縁というよりむしろ トーラスであり、 しかも実際にはいまや ゼロ個になったのだという。 現実というのは、 とてつもなく 複雑なものらしい。</String>
+    <String>我々はもはや 原子より小さな世界の縁を 手探りでさまよってはいない。 まず研究者たちによれば、 その世界にはおそらく縁が 28か所あり、 縁というよりトーラスに 近く、 しかも実は今では 一つもないのだという。 現実というのはとてつもなく複雑らしい。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanResearchCoordination_Dec</Label>
@@ -220,7 +220,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanColonizationFocus1_Dec</Label>
-    <String>水生惑星での生活の課題に 取り組んできた 経験によって、 そこでの暮らしを、 我が文明のほかのどこにも 劣らないほど 快適にすることができた。 水泳帽の着用はもはや 義務ではない。</String>
+    <String>海洋惑星での生活の課題に 取り組んできた経験から、 そこでの暮らしを我が 文明のほかの 場所とほぼ同じくらい 快適にできた。 水泳帽の着用はもはや 義務ではない。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanColonizationFocus2_Dec</Label>
@@ -264,7 +264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanEngineeringTech_Dec</Label>
-    <String>何世代にもわたり、 我々は星々を見上げて 「もしも」と思いを 巡らせてきた。 さあ、 シートベルトを 締めてほしい。 その「もしも」が 現実になったのだ。 艦船の周囲の空間を 曲げることで、 艦船は通常空間の泡の中で 従来の推進を使いながら、 実際にははるかに 速い速度で加速できる。 星々は近くなった。</String>
+    <String>何世代にもわたり、 我々は星々を見上げて 「もしも」と思いを 巡らせてきた。 さあ、 シートベルトを 締めてほしい。 その「もしも」が 現実になったのだ。 艦船の周りの空間を 曲げれば、 通常空間の泡の中で従来の 推進機関を使いながら、 外から見ればはるかに 速く加速できる。 星々は近くなった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanInterstellarTravel_Dec</Label>
@@ -348,7 +348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanXenoArcheology_Dec</Label>
-    <String>以前から我々は、 プリカーサーと呼ぶ、 はるか昔に死に絶えた 異星の種族(あるいは 複数の種族)の存在を 知っていた。 彼らの技術力は明らかに 我々をはるかに 超えており、 その遺物を遺物として 識別するだけでも、 調査システムと手法を 適応させるのにかなり 苦労した。 だがそれを成し遂げた今、 彼らの 秘密をいくつか 学べることを 期待している。</String>
+    <String>以前から我々は、 プリカーサーと呼ぶ、 はるか昔に滅んだ異星の 一種族(あるいは複数の 種族)の存在を 知っていた。 彼らの技術は 我々のはるか先を 行っており、 プリカーサーの遺物だと 見分けるための調査手法や 設備を整えるだけでも 苦労した。 だがそれを成し遂げた今、 彼らの 秘密をいくつか解き 明かせるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPrecursorRelicFocus2_Dec</Label>
@@ -356,7 +356,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPrecursorRelicFocus3_Dec</Label>
-    <String>手に入れたプリカーサーの 遺物のほとんどについて、 我々はまだ表面をなぞり 始めたばかりだ。 その大半は、 きれいな光の模様を 作り出すことしかできないように見える。 もっとも、 それには 巨大な 消費者市場があることが 分かったので......</String>
+    <String>手に入れたプリカーサーの 遺物のほとんどは、 まだほんの 一部しか 解明できていない。 その大半は、 きれいな光の模様を 作り出すことしかできないように見える。 もっとも、 それを 欲しがる 市場はとてつもなく 大きいと 分かったので......</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPrecursorEngineering_Dec</Label>
@@ -364,15 +364,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPrecursorUnderstanding_Dec</Label>
-    <String>新たなプリカーサーの 遺物は、 ほぼ即座に物理的宇宙への 理解に 組み込まれるようになり、 我々は自ら遺物を 作り出す一歩手前まで 来ている。 プリカーサーの技術を、 プリカーサー自身とほぼ 同じくらい完全に 理解しているのだ。 彼らは我々と 友達になってくれるだろうか?</String>
+    <String>新たなプリカーサーの 遺物が見つかれば、 我々はそこから得た 知見をほぼ即座に 物理的宇宙への理解に 取り込める。 独自の遺物を 作り出すところまであと 一歩だ。 プリカーサーの技術を、 プリカーサー自身とほぼ 同じくらい深く 理解しているのだ。 彼らは我々と 友達になってくれるだろうか?</String>
   </StringTable>
   <StringTable>
     <Label>ThalanLifeSupport_Dec</Label>
-    <String>ほとんどの艦船の 航続距離を 制限している要因が 生命維持装置だというのは 意外に思えるが、 そういうものなのだ。 コロニー船未満の艦船では 今や、 エンジンの燃料を 切らさないことより、 乗員を 生かしておくことのほうが 大きな課題となっている。</String>
+    <String>ほとんどの艦船の 航続距離を 制限しているのが 生命維持装置だというのは 意外かもしれないが、 それが現実だ。 コロニー船より小さな 艦では今や、 エンジンの燃料を 切らさないことより、 乗員を 生かしておくことのほうが 難しい。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanLifeSupportOptimization2_Dec</Label>
-    <String>生命維持装置の 建造コストを 下げることは、 必要ではあるがあまり 宣伝したくない事柄の 一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+    <String>生命維持装置の 製造コストは 下げる必要があるが、 あまり 大っぴらにはしたくない。 ただでさえ宇宙艦隊の 新兵集めには 苦労しているのだから。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanSupportFieldFocus1_Dec</Label>
@@ -384,7 +384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPromethionSupportSystems_Dec</Label>
-    <String>プロメシオン維持 システムは、 サポートフィールド技術の 論理的な発展形だ。 生物に必要なものすべて ーー酸素、 水、 食料ーーが、 周囲を漂って機器に 付着するのではなく、 生物の体内に 直接送り込まれる。</String>
+    <String>プロメシオン生命維持 システムは、 生命維持フィールド技術の 発展形だ。 酸素、 水、 食料など、 生物に 必要なものはすべて、 周囲を漂って機器に 付着することなく、 体内に直接送り込まれる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanLifeSupportMastery2_Dec</Label>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanGravitonicSpecialization1_Name</Label>
-    <String>攻撃的重力子工学</String>
+    <String>攻撃用重力子工学</String>
   </StringTable>
   <StringTable>
     <Label>ThalanGravitonicSpecialization1_ShortDec</Label>
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanGravitonicSpecialization2_Name</Label>
-    <String>防御的重力子工学</String>
+    <String>防御用重力子工学</String>
   </StringTable>
   <StringTable>
     <Label>ThalanGravitonicSpecialization2_ShortDec</Label>
@@ -468,11 +468,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanOrbitalManufacturing_Dec</Label>
-    <String>艦船の建造作業を 微小重力環境に移せば、 いずれ巨大な構造物の 建造も可能になる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出すこの 第一歩こそが、 常に最大の一歩なのだ。</String>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれ巨大な構造物の 建造も可能になる。 まだそこまでは 至っていないが、 重力井戸から抜け出すこの 第一歩が、 やはりいちばん大きな 一歩だった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanOrbitalSpecialization1_Dec</Label>
-    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではないことが 分かった。 人々の大多数は、 軌道とは何かを 理解していないからだ。 訓練プログラムを 改善すれば、 軌道上工業の能力は劇的に 向上するはずだ。</String>
+    <String>誰でも宇宙服を着せれば 軌道上で物を 作れるわけではないことが 分かった。 人々の大多数は、 軌道とは何かを 理解していないからだ。 訓練プログラムを 改善すれば、 軌道上での製造能力は 劇的に向上するはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanOrbitalSpecialization3_Dec</Label>
@@ -492,11 +492,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanLargeScaleConstruction_Dec</Label>
-    <String>宇宙船の船体を 大きくするには、 単に物を増やすだけでは 済まない。 加速時に船体が 自重でつぶれないようにするだけでも深刻な課題だ。 座席の配置ももう一つの 重要な要素で、 加速時に クルーがつぶれないようにしなければならない。</String>
+    <String>大型の船体を造るには、 ただ部品を 増やせばいいわけではない。 加速時の負荷で 船体がつぶれないようにするだけでも大きな課題だ。 加速で クルーまでつぶれないよう、 座席の配置も 工夫しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanOrbitalConstructionFocus1_Dec</Label>
-    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を作り込むことで、 非常に制御しやすい形で 変形するようになり、 回復力がかなり高まる。</String>
+    <String>直感に反するようだが、 船体の 分子構造にごく小さな 弱点を設けることで、 変形の仕方を 細かく 制御できるようになり、 船体の 耐久性がかなり高まる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanOrbitalConstructionFocus3_Dec</Label>
@@ -512,7 +512,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanHullMastery1_Dec</Label>
-    <String>林立の 分野における 進歩のおかげで、 艦船にかつてないほど 兵器を 林立させられるようになった。 兵器以外のものを 林立させることもできるだろう。 お好きなように。</String>
+    <String>兵器をずらりと 並べる技術が進歩し、 艦船はかつてないほどの 重武装になった。 もちろん、 兵器以外のものをずらりと 並べてもいい。 お好きなように。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanHullRepairSystems_Dec</Label>
@@ -532,7 +532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanLogisticalOptimization1_Dec</Label>
-    <String>宇宙空間での資産の移動に 少し慣れ、 相対論的な航行が 時間管理や 運営にもたらす 問題のいくつかも 解決できたことで、 兵站の能力を 大きく 向上させることができた。</String>
+    <String>宇宙で物資や艦船を 移動させる経験を積み、 相対論的な航行が 時間管理や 運営にもたらす 問題もいくつか 解決したことで、 兵站能力を大幅に 高められた。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanLogisticalOptimization3_Dec</Label>
@@ -560,7 +560,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanLosslessMining_Dec</Label>
-    <String>資源抽出探査船を ナノスケールまで 小型化したことで、 ほぼ完全に 損失のない資源抽出が 可能になった。 希少中の希少資源でさえ、 抽出の 対象にできるようになった。</String>
+    <String>資源抽出探査機を ナノスケールまで 小型化したことで、 ほぼ損失なしに資源を 抽出できるようになった。 今ではもっとも 希少な資源でも、 狙って取り出せる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanWarfareTech_Dec</Label>
@@ -572,15 +572,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanBeamWeapons_Dec</Label>
-    <String>エネルギーであれ、 粒子であれ、 その両方であれ、 大量のそれを一点に向けて 一気に送り込むことには、 恐ろしいほどの破壊の 可能性がある。</String>
+    <String>エネルギーであれ 粒子であれ、 その両方であれ、 大量に一点へ送り込めば、 すさまじい破壊力を 発揮する。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanBeamWeaponOptimization1_Dec</Label>
-    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器のダメージの 潜在能力を 高めることができた。</String>
+    <String>集束クリスタルに 使う高透明度の素材が 新しくなり、 ビーム兵器の威力を 高められるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanBeamWeaponOptimization3_Dec</Label>
-    <String>弾薬を 貯蔵する必要がないため、 ビーム兵器はもともと 質量の効率が良い。 そして研究所の面々の 努力によって、 さらに効率が良くなった。</String>
+    <String>弾薬を 積む必要がないため、 ビーム兵器はもともと 質量効率に優れている。 研究所の面々の 努力によって、 今ではその効率がさらに 上がった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanMatterDisruption_Dec</Label>
@@ -592,7 +592,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanHighEnergyFocus3_Dec</Label>
-    <String>ビーム兵器で最も 重い部分は、 昔から チャージコイルとそれに 伴う冷却装置だった。 だが最新世代の 超伝導体によって、 それらをかつてないほど 小型でコンパクトに 造れるようになった。</String>
+    <String>ビーム兵器で最も 重い部分は、 昔から チャージコイルとそれに 伴う冷却装置だった。 だが最新世代の 超伝導体によって、 それらをかつてないほど 小さく 造れるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPlasmaProjection_Dec</Label>
@@ -628,7 +628,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPhotonicWarheads_Dec</Label>
-    <String>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外面で 消費されてしまうことだ。 着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく 貫通できるようになり、 弾頭の破壊の潜在能力が 大幅に高まる。</String>
+    <String>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外側で失われることだ。 着弾と同時に 高エネルギーの光子を 放つ装置を弾頭に 組み込めば、 装甲とシールドの両方を 深く貫けるようになり、 弾頭の破壊力は大幅に 高まる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPayloadMastery2_Dec</Label>
@@ -664,7 +664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanKineticAccelerationFocus2_Dec</Label>
-    <String>最新世代の 超伝導電磁コイルは冷却の 要件も緩く、 扱いがずっと 壊れにくくなった。 生産中に壊す数が 減るため、 大幅な経費削減が 見込める。</String>
+    <String>最新世代の 超伝導電磁コイルは 大がかりな冷却を 必要とせず、 取り扱い中にずっと 壊れにくくなった。 製造中の破損が減るため、 大幅な経費削減が 見込める。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanKineticAccelerationFocus3_Dec</Label>
@@ -688,7 +688,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanSingularityDrivers_Dec</Label>
-    <String>キネティック兵器技術の 頂点。 着弾の直後に実体化して 崩壊する、 マイクロシンギュラリティを撃ち出す。 よけられない者にとっては 凶報、 いや最悪の知らせだ。</String>
+    <String>キネティック兵器技術の 頂点。 撃ち出された弾は 着弾直後に収縮して 微小な特異点となる。 よけられない者にとっては 凶報、 いや最悪の知らせだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeapons_Name</Label>
@@ -700,7 +700,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeapons_Dec</Label>
-    <String>異次元の源から力を 引き出すことで、 兵器をこの宇宙の法則の 限界を 超えるものにできる。</String>
+    <String>異次元からエネルギーを 引き出すことで、 兵器の性能をこの宇宙の 物理法則が許す限界以上に 高められる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus1_Name</Label>
@@ -712,7 +712,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus1_Dec</Label>
-    <String>次元シフトにより、 ビーム兵器がわずかに 未来を狙えるようになり、 命中率が大幅に上がる。</String>
+    <String>次元シフトにより、 ビーム兵器が少し先の 時点の標的を 狙えるようになり、 命中率が大幅に上がる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus2_Name</Label>
@@ -724,7 +724,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus2_Dec</Label>
-    <String>次元シフトにより、 ミサイル兵器がわずかに 未来を狙えるようになり、 命中率が大幅に上がる。</String>
+    <String>次元シフトにより、 ミサイル兵器が少し先の 時点の標的を 狙えるようになり、 命中率が大幅に上がる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus3_Name</Label>
@@ -736,7 +736,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus3_Dec</Label>
-    <String>次元シフトにより、 キネティック 兵器がわずかに未来を 狙えるようになり、 命中率が大幅に上がる。</String>
+    <String>次元シフトにより、 キネティック兵器が少し 先の時点の標的を 狙えるようになり、 命中率が大幅に上がる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanMilitarizationTech_Dec</Label>
@@ -752,7 +752,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanInvasionOptimization2_Dec</Label>
-    <String>情報戦には本能に 訴える魅力が欠けている。 だがEMPと標的を絞った ハッキング攻撃を使えば、 敵の連携能力を麻痺させ、 防衛の効果を劇的に 下げられる。 それでも 戦い続けたいというなら、 そこからは本能に 訴える戦いになる。</String>
+    <String>情報戦には、 直接戦うような 生々しさはない。 だが、 EMPと標的を絞った ハッキング攻撃で敵の 連携を麻痺させ、 防御の効果を大幅に 削げる。 それでも 戦い続けるというなら、 そこから先は 生々しい戦いになる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanInvasionOptimization3_Dec</Label>
@@ -812,7 +812,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDefenseSystemTech_Dec</Label>
-    <String>海軍の士官は 柔らかいことで知られ、 真空中で活動する艦船の 中で守るのは何かと 難しい。 だが、 やるしかない。 さもないと、 柔らかい士官たちが艦船に 乗らなくなってしまう。</String>
+    <String>宇宙艦隊の士官は 何しろ生身で、 真空中を行く艦内では 守るのが難しい。 だが何か手を 打たなければ、 その生身の士官たちは 艦船に乗らなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDefensiveSpecialization1_Dec</Label>
@@ -836,7 +836,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanBarrierSystemFocus3_Dec</Label>
-    <String>最新世代の超伝導体は 冷却の要件が少ないため、 最近シールドジェネレーターの重量を大幅に削れた。</String>
+    <String>最新世代の超伝導体は 大がかりな冷却を 必要としないため、 シールド発生装置を大幅に 軽くできた。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanShieldMastery1_Dec</Label>
@@ -876,7 +876,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanCounterMeasureFocus2_Dec</Label>
-    <String>初期のECMスイートは 細かなカスタマイズが 可能で、 性能を出すには手作業の 調整が大量に必要だった。 何がうまくいくかが 分かったいま、 製造と取り付けの工程の 大部分を自動化できる。</String>
+    <String>初期のECM装置は 細かく設定できたが、 十分な性能を出すには 手作業による調整が何度も 必要だった。 有効な設定が分かった 今では、 製造と取り付けの多くを 自動化できる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDroneSentrySystems_Dec</Label>
@@ -884,11 +884,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDroneSystemMastery1_Dec</Label>
-    <String>公平を期すために言えば、 戦闘中に ドローンシステム同士が 実際に撃ち合ったことは 数回しかない。 だがそれをもう少し 減らせば、 ポイントディフェンスの 費用対効果を少し 高められるはずだ。 面白みは減るが。</String>
+    <String>公平を期して言えば、 戦闘中に実際に 同士討ちをした ドローンはごく少数だ。 その数をもう少し 減らせば、 ポイントディフェンスの 費用対効果を 高められるはずだ。 面白みは減るが。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanArreonMissileDefenseTech_Dec</Label>
-    <String>ポイントディフェンス 技術の究極形。 レールガン、 ECM、 スマートチャフを備えた 最新世代の マイクロドローンにより、 艦船のまわりの空間を、 敵のミサイルがまず 生き残れないほど濃密な 破片の雲で満たせる。</String>
+    <String>ポイントディフェンス 技術の究極形。 レールガン、 ECM、 スマートチャフを備えた 最新世代の マイクロドローンが、 艦船の周囲に高密度の 破片の雲を作り出す。 敵のミサイルがこれを 突破するのは難しい。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPointDefenseAugmentation_Dec</Label>
@@ -904,7 +904,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanArmorOptimization3_Dec</Label>
-    <String>その性質上、 装甲はどうしても 質量のかさむ 防御手段となる。 とはいえ、 装甲板の精度や合わせを 改善するためにできることはいくつかあり、 それで重量を少し 削れるはずだ。</String>
+    <String>その性質上、 装甲はどうしても 質量がかさむ。 とはいえ、 装甲板の加工精度を上げ、 船体にぴったり 合うようにすれば、 多少は 軽量化できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDurantiumCompositeTech_Dec</Label>
@@ -928,15 +928,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanArmorMastery1_Dec</Label>
-    <String>現代の装甲システムでは、 艦船の形が装甲の設計を 決めるのと同じくらい、 装甲の設計が艦船の形を 決める。 艦船に適切な装甲を 施すのは、 装甲技師と 艦船デザイナーとの 複雑な駆け引きだ。 それは本質的に 芸術であり、 我々はその芸術を 極めたのだ。</String>
+    <String>現代の装甲システムでは、 艦船の形と装甲の設計は 互いに影響し合う。 艦船に適切な装甲を 施すには、 装甲技師と艦船設計者が 互いの 要件をすり合わせる 必要がある。 これは一種の技芸であり、 我々はそれを極めた。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanArmorMastery2_Dec</Label>
-    <String>我々は数えきれない世代の 装甲を作っては粉砕し、 射撃訓練で 試験場をいくつもまるごと 使い潰してきた。 重量あたりで見れば、 我々の装甲システムは今や 考えうる限り最高の効率に 達している。</String>
+    <String>我々は数えきれない世代の 装甲を作っては粉砕し、 試験射撃で 試験場をいくつも丸ごと 使い潰してきた。 重量あたりで見れば、 装甲システムは今やこれ 以上ない効率に 達している。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanArmorEnhancement_Dec</Label>
-    <String>離れた場所から硬化効果を 生み出すのに 使うフィールドには27の 異なる「極」があり、 それを繰り返し 循環させることで、 対象の素材内の硬化効果の 配列を変化させ、 はるかに 強く回復力のある素材を 生み出す。</String>
+    <String>遠隔で素材を 硬化させる フィールドには、 27の 異なる「極」がある。 これを順に 切り替え続けることで、 素材の硬化する向きを 変え、 強度と耐久性を大幅に 高められる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanIntegrityFieldProjection_Dec</Label>
@@ -964,7 +964,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalSpecialization1_Dec</Label>
-    <String>連邦主義の組織形態は、 比較的弱い中央政府を 持ち、 権力と責任の 多くをより下位の地方の 行政組織に委ねる。 この地方による規制への 傾倒は、 経済発展を促すようだ。</String>
+    <String>連邦主義の組織形態では、 中央政府の権限を 比較的弱くし、 権力と責任の多くを下位の 地方行政組織に委ねる。 このように地方の裁量を 重んじることで、 経済発展が 促されるようだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalSpecialization2_Dec</Label>
@@ -972,7 +972,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalSpecialization3_Dec</Label>
-    <String>普遍主義の政府は、 あらゆる 人にとってあらゆる 存在であろうとする。 銀河にまたがる文明では、 それはおびただしい数の 人々であり、 しかも誰一人として 何事にも意見が 一致しない。 それでも、 このような均衡の取れた 手法なら、 少なくとも政府に 弱点がなくなる。</String>
+    <String>普遍主義の政府は、 あらゆる人々の要望に 応えようとする。 銀河にまたがる文明では 途方もない数の人々を 相手にしなければならず、 何をするにも 意見はまとまらない。 それでも、 このような均衡の取れた 方法なら、 少なくとも政府に目立った 弱点は生まれない。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanGalacticGovernance_Dec</Label>
@@ -1024,7 +1024,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanUnitedPlanetsLobbyist_Dec</Label>
-    <String>銀河内の外交に足を 踏み入れたばかりの者は、 惑星連合のような組織の 表向きの顔の裏で、 驚くほど露骨な裏取引が 行われていることに衝撃を 受ける。 だが、 物事とはそうやって 作られるものであり、 我々が敵よりもそれに 長けていれば有利になる。 そして同盟相手よりもだ。</String>
+    <String>銀河外交に足を 踏み入れたばかりの者は、 惑星連合のような組織の 舞台裏で 交わされる露骨な取引の 多さに驚く。 だが、 こうした取引で物事が 決まるのだ。 敵よりも裏取引に 長けていれば有利になる。 同盟相手よりも、 だ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanUnitedPlanetsClout_Dec</Label>
@@ -1116,7 +1116,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanUniversalOutreach_Dec</Label>
-    <String>我々はこの宇宙のあり方を 熟知した。 [BR]今こそ、 その知識を活用して 原住民たちと [BR]より良く交流し、 銀河における我々の [BR]影響力を更に 広げることができるだろう。</String>
+    <String>我々はこの宇宙のあり方を 熟知した。 [BR]今こそ、 その知識を活用して 先住民と[BR]より円滑に 交流し、 銀河における我々の [BR]影響力をさらに 広げられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanFutureStudies_Name</Label>
@@ -1136,7 +1136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanCulturalAssimilation_Dec</Label>
-    <String>我々はとうの昔に、 他の文化の 価値ある考えをすべて 自らの文化に取り込んだ。 今や、 他の文化は物事を 濁らせる以外に何の役にも 立たないと断言できる。 新たにやってきた者、 さらには通りすがりの 者からも、 すばやく文化的な 装飾をはぎ取って 同化させれば、 我々の文化の浸透と 受容をいっそう 高められる。</String>
+    <String>我々はとうの昔に、 他の文化の優れた 考えをすべて自らの文化に 取り込んだ。 今や、 他の文化は混乱を 招くだけだと断言できる。 新たにやってきた者も、 通り過ぎるだけの者も、 従来の風習を捨てさせ、 すみやかに同化させれば、 我々の 文化はいっそう広まり、 受け入れられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanCulturalDomination_Dec</Label>
@@ -1148,7 +1148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanCommerceSpecialization1_Dec</Label>
-    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 促進できる。 たとえば、 事業と投資を 優遇する税制は、 最終的により豊かな 経済につながるはずだ。</String>
+    <String>分野ごとに税率を 調整すれば、 経済のさまざまな領域を 伸ばせる。 たとえば、 事業と投資を 優遇する税制は、 いずれ経済全体を 豊かにするはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanXenoEconomics_Dec</Label>
@@ -1172,7 +1172,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanTradeMasters_Dec</Label>
-    <String>我々の文明は財産と交易の 代名詞であり、 知的な存在なら誰もが、 我々の市場こそが物を 売買する最良の、 いや実のところ唯一の 場所だと知っている。 そしてもちろん、 そうした独占の所有者には 一定の利点が生じる。</String>
+    <String>我々の文明といえば、 富と交易だ。 知的な存在なら誰もが、 我々の市場こそ物を 売買する最良の場所、 いや、 実質的に唯一の場所だと 知っている。 もちろん、 市場を独占すれば、 それなりにうまみもある。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanInterstellarTourism_Dec</Label>
@@ -1190,7 +1190,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanHiveSpecialization_Dec</Label>
-    <String>ハイヴがさまざまな方向に 特化し、 成長してこの宇宙に 適応できるようになる。</String>
+    <String>各ハイブが異なる分野に 特化し、 成長してこの宇宙に 適応できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanResearchOptimization_Dec</Label>
@@ -1202,7 +1202,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanAgriculturalMastery_Dec</Label>
-    <String>我々の農場は 今やほぼ無限の 恵みをもたらし、 きつい仕事の多くは 食料自身がこなしている。 とはいえ、 植物や動物が 自ら収穫される様子を 初めて目にすると少々気が 滅入り、 学校の社会見学は 難しくなった。</String>
+    <String>我々の農場は 今やほぼ無尽蔵に食料を 供給し、 重労働の多くは 食料そのものがこなす。 もっとも、 植物や動物が自分で自分を 収穫するのを初めて 目にすると、 少々気が滅入る。 おかげで学校の 社会見学もやりにくくなった。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanHyperwarpMastery_Dec</Label>
@@ -1226,7 +1226,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanLifeSupportMastery_Dec</Label>
-    <String>栄養直接注入技術はほぼ 完成の域に達し、 機器の大きさとコストを 減らすために、 さらにいくつかの効率化を 絞り出しているところだ。</String>
+    <String>栄養素の 直接注入技術はほぼ 完成している。 今はさらに効率を上げ、 装置の小型化とコストの 削減を図っている。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanGravitonicSpecialization_Name</Label>
@@ -1278,7 +1278,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanKineticOptimization_Dec</Label>
-    <String>キネティック兵器の エネルギー供給 システムにささやかな 改良を加えれば、 各ユニットのコスト、 質量、 さらには射程も 向上する可能性がある。</String>
+    <String>キネティック兵器の エネルギー供給システムに 少し手を加えれば、 各兵器のコストや質量を 抑えたり、 射程を 伸ばしたりできる 可能性がある。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanKineticAccelerationFocus_Dec</Label>
@@ -1286,7 +1286,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanKineticMastery_Dec</Label>
-    <String>何世代にもわたって物を 物にできるだけ 速くぶつけてきた結果、 我々の科学者はそれが 本当にかなり 上手になった。 この分野で 絞り出せる効率化は、 もうわずかしか 残っていない。</String>
+    <String>何世代にもわたって 物をできるだけ速く別の 物にぶつけてきた結果、 我々の 科学者はすっかりその道の 達人になった。 今や効率を 改善できる 余地はわずかしかない。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus_Name</Label>
@@ -1294,7 +1294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDimensionalWeaponFocus_Dec</Label>
-    <String>次元シフトを 操作することで、 兵器システムの精度を 高められる。</String>
+    <String>次元転移を 制御することで、 兵器システムの命中率を 高められる。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanInvasionOptimization_Dec</Label>
@@ -1322,7 +1322,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanDroneSystemMastery_Dec</Label>
-    <String>ドローンシステムは ポイントディフェンス 能力の量を劇的に 増やした。 そのため、 設計をわずかでも 改良できれば、 コストや重量を 大きく削減できるはずだ。</String>
+    <String>ドローンシステムの 導入で、 ポイントディフェンスの 規模は飛躍的に拡大した。 このため、 設計を少し 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanArmorFocus_Dec</Label>
@@ -1334,11 +1334,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalSpecialization_Dec</Label>
-    <String>宇宙を旅する文明の政府を 組織するには 大まかにいくつかの 方法があり、 どれにも明確な長所と 短所がある。 安心してほしい。 ここに正解はない。 何を選んでも、 誰もがあなたは選択を 誤ったと言うだろう。</String>
+    <String>宇宙航行文明の政府を 組織する 方法はいくつかあり、 それぞれに明確な長所と 短所がある。 正解がないことだけは 確かだ。 何を選んでも、 誰もが「選択を誤った」と 言うだろう。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalFocus_Dec</Label>
-    <String>我々が国事を 管理(そしてしばしば 誤った管理を)し 続けるうちに、 これまで実現性がないと 考えていたいくつかの 政治理論が、 銀河規模で実践すると 実はきわめて 有意義かもしれないことが 明らかになってきた。</String>
+    <String>国の運営を続けるうちに、 失政も 少なからずあったが、 これまで実現性がないと 思っていた政治理論の 中には、 銀河規模でこそ役に 立つものがあると 分かってきた。</String>
   </StringTable>
   <StringTable>
     <Label>ThalanPoliticalMastery_Dec</Label>

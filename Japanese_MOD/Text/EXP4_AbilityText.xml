@@ -7,7 +7,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WarProfiteersAbility_Name</Label>
-    <String>[ICON=RaceType_CarbonBased_Icon] 戦争成金</String>
+    <String>[ICON=RaceType_CarbonBased_Icon] 戦争利得者</String>
   </StringTable>
   <StringTable>
     <Label>WarProfiteersAbility_ShortName</Label>
@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WarProfiteersAbility_Dec</Label>
-    <String>戦争中の種族と 結んだ交易 ルートから200%の ボーナスを得る。</String>
+    <String>交戦中の種族との 貿易ルートに+200%の ボーナスが付く。</String>
   </StringTable>
  
   <StringTable>
@@ -24,11 +24,11 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ExterminatorsAbility_ShortName</Label>
-    <String>エクスターミネーター</String>
+    <String>根絶者</String>
   </StringTable>
   <StringTable>
     <Label>ExterminatorsAbility_Dec</Label>
-    <String>敵の惑星を根絶し 有毒化できる胞子兵器を 建造できる。</String>
+    <String>敵の惑星の生命を根絶し、 その環境を 有毒化する胞子兵器を 建造できる。</String>
   </StringTable>
  
  

@@ -71,7 +71,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
       </Requirements>
-      <Text>異星種族が我々の惑星を 訪れることを認めれば 成長は加速するが、 最も好戦的な市民の怒りを 買う。</Text>
+      <Text>異星種族の訪問を認めれば 我々の惑星の成長が 速まるが、 とりわけ好戦的な市民の 怒りを買う。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -91,7 +91,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>EXP4_FACTION_KORATH</ListenerFaction>
       </Requirements>
-      <Text>惑星に異星人収容所を 作れば 彼らはより速く増えるが、 その存在による暴力と 衝突は覚悟すべきだ。</Text>
+      <Text>異星人の収容所を作れば 惑星の成長が速まるが、 異星人の存在による暴力や 衝突は覚悟すべきだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

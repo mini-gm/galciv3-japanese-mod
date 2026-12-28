@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>RevengeoftheSnathi_Revenge_TheScout_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>ロード・スナーキー。
-小惑星帯に隠した 造船所で、 ようやく宇宙航行に 耐える艦船を寄せ集めで 完成させることができました。 ウォーデンを 振り切れるだけの 速さがあると 考えています。 残念ながら 航続距離はお粗末ですが、 周辺を調査し、 我々の敵が何を 残しているかを 突き止めることはできるはずです。</Text>
+小惑星帯に隠した 造船所で、 ようやく宇宙航行に 耐える艦船を寄せ集めで 完成させることができました。 ウォーデンズを 振り切れるだけの 速さがあると 考えています。 残念ながら 航続距離はお粗末ですが、 周辺を調査し、 我々の 敵がどれだけ 残っているかを 突き止めることはできるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -35,14 +35,14 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_TheScout_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンの配置について 何が分かっている?</Text>
+      <Text>ウォーデンズの 配置について何が 分かっている?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_TheScout1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>調査船からはすでに、 この宙域でアルノーランの ウォーデンを発見したとの 報告が届いています。 少なくとも1つの 宇宙基地も含まれます。 我々が惑星の 近くにとどまっている 限り、 追ってくるつもりはないようです。
+      <Text>調査船からはすでに、 この宙域で アルノラン・ウォーデンズを発見したとの報告が届いています。 少なくとも1つの 宇宙基地も含まれます。 我々が惑星の 近くにとどまっている 限り、 追ってくるつもりはないようです。
 
 やつらを倒せるものを 建造する前に、 造船所が 見つからないことを 祈るしかありません。</Text>
     </FlavorTextOption>
@@ -57,7 +57,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_TheScout2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>近くに3つのウォーデンの 宇宙基地を発見しました。 ウォーデン自体はほとんど 無作為に宙域を 巡回しているようです。 しかし、 接近するたびに 悲惨な結果に 終わっています。
+      <Text>近くに3つの ウォーデンズの宇宙基地を 発見しました。 ウォーデンズ 自体はほとんど無作為に 宙域を 巡回しているようです。 しかし、 接近するたびに 悲惨な結果に 終わっています。
 
 やつらが我々の惑星を 奪うことには関心がなく、 我々をここに 閉じ込めておきたいだけのようなのが、 せめてもの救いです。</Text>
     </FlavorTextOption>
@@ -80,7 +80,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ロード・スナーキー。
 
-スカウト船が、 近くの艦船からの 遭難信号を 受信しています。 記録にない 種族からのものです。 スキャンによると、 その艦船は 手ごわそうです。</Text>
+偵察船が、 近くの艦船からの 遭難信号を 受信しています。 記録にない 種族からのものです。 スキャンによると、 その艦船は 手ごわそうです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Help_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ごきげんよう、 T.A.S. リベンジ。 どうやらウォーデンの 一体に 出くわしたようだな。</Text>
+      <Text>ごきげんよう、 T.A.S. リベンジ。 どうやらウォーデンズの 一体に 出くわしたようだな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -130,7 +130,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ええ、 ドレッドロードです。 10年前、 テラン同盟とその同盟国に 倒されました。
 
-我々は故郷を 解放するためにこの宇宙へ 戻ってきたばかりですが、 この罠にかかってしまい、 地球への最終攻撃に 向かう本隊に 合流できずにいます。</Text>
+我々は故郷を 解放するためにこの宇宙へ 戻ってきたばかりですが、 この罠にかかってしまい、 地球奪還の最終作戦に 向かう本隊に 合流できずにいます。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -173,9 +173,9 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_GetRevenge_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>この艦はかなり 高度なもので、 そこら中に 転がっている奇妙なピンク 色の死体を除けば、 損傷はごくわずかです。
+      <Text>この艦はかなり 高度なもので、 損傷もごくわずかです。 奇妙なピンク色の 死体があちこちに 転がっていますが。
 
-死体を投棄すれば、 最強の ウォーデンにさえ立ち 向かえるはずです。</Text>
+死体を投棄すれば、 最強の ウォーデンズにさえ立ち 向かえるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -188,7 +188,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Towers_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>星系を 取り囲むアルノーランの ウォーデンの基地を 発見しました。
+      <Text>星系を 取り囲む アルノラン・ウォーデンズの基地を発見しました。
 
 うまく立ち回れば、 今の火力でやつらを 破壊し、 ついにこの惨めな銀河の 片隅から 脱出できるかもしれません。</Text>
     </FlavorTextOption>
@@ -196,20 +196,20 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Towers_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ついにだ! 呪われた ウォーデンどもが、 自らの破滅の鍵を我々に 与えることになろうとは、 誰が想像しただろう?</Text>
+      <Text>ついにだ! 呪われたウォーデンズが、 自らの破滅の鍵を我々に 与えることになろうとは、 誰が想像しただろう?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Towers_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>用心しろ。 もっと強力なウォーデンの 艦がいるかもしれん。 それに、 あの艦を 失うわけにはいかない。</Text>
+      <Text>用心しろ。 もっと 強力なウォーデンズの 艦がいるかもしれん。 それに、 あの艦を 失うわけにはいかない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation1Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンの 宇宙ステーションの 残骸をあさっていたところ、 非常に 役立ちそうな興味深い 技術を 見つけることができました。
+      <Text>ウォーデンズの 宇宙ステーションの 残骸をあさっていたところ、 非常に 役立ちそうな興味深い 技術を 見つけることができました。
 
 (+1500 研究ポイント)</Text>
     </FlavorTextOption>
@@ -224,7 +224,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation2Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>サルベージ班が、 ウォーデンの ステーションの 残骸からさらに 貴重な技術を 見つけました。 これがあれば、 数の力でウォーデンを 倒せるだけの大艦隊を 編成できると 考えています。
+      <Text>サルベージ班が、 ウォーデンズの ステーションの 残骸からさらに 貴重な技術を 見つけました。 これがあれば、 数の力でウォーデンズを 倒せるだけの大艦隊を 編成できると 考えています。
 
 (+2000 研究ポイント)</Text>
     </FlavorTextOption>
@@ -239,7 +239,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation3Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>クルーから素晴らしい 知らせです。 このウォーデンの 宇宙ステーションをあさったところ、 製造システムの残骸を 発見しました。 これを調べたことで、 やつらがどうやってあれほど大きな艦船を建造していたのかが分かりました。
+      <Text>クルーから素晴らしい 知らせです。 このウォーデンズの 宇宙ステーションをあさったところ、 製造システムの残骸を 発見しました。 これを調べたことで、 やつらがどうやってあれほど大きな艦船を建造していたのかが分かりました。
 
 (+2500 研究ポイント)</Text>
     </FlavorTextOption>
@@ -254,7 +254,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation4Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+      <Text>ウォーデンズへの復讐は 引き続き実入りが 良いようです。 このウォーデンズの ステーションから、 さらに技術を サルベージできました。
 
 (+1000 研究ポイント)</Text>
     </FlavorTextOption>
@@ -269,7 +269,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation5Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+      <Text>ウォーデンズへの復讐は 引き続き実入りが 良いようです。 このウォーデンズの ステーションから、 さらに技術を サルベージできました。
 
 (+1000 研究ポイント)</Text>
     </FlavorTextOption>
@@ -284,7 +284,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_WardenStation6Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンへの復讐は 引き続き実入りが 良いようです。 このウォーデンの ステーションから、 さらに技術を サルベージできました。
+      <Text>ウォーデンズへの復讐は 引き続き実入りが 良いようです。 このウォーデンズの ステーションから、 さらに技術を サルベージできました。
 
 (+1000 研究ポイント)</Text>
     </FlavorTextOption>
@@ -299,7 +299,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Stepstone_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンの艦船の 残骸をあさっていたところ、 近くの コロニー化可能な惑星の 座標を見つけました。
+      <Text>ウォーデンズの艦船の 残骸をあさっていたところ、 近くの コロニー化可能な惑星の 座標を見つけました。
 
 今の技術でも到達できると 考えています。 この荒涼とした銀河の 片隅から抜け出す 足がかりになるかもしれません。</Text>
     </FlavorTextOption>
@@ -313,14 +313,14 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Stepstone_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最優先は、 ウォーデンを 銀河から確実に 一掃することだ。 新たな惑星を手に 入れる 心配はそのあとでいい。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+      <Text>最優先は、 ウォーデンズを 銀河から確実に 一掃することだ。 新たな惑星を手に 入れる 心配はそのあとでいい。 [COLOR=WarRed](悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_ColonizeStepstone_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>惑星そのものは特に 変わったところはありません。 しかし、 ここを支配すれば、 さらにいくつもの星系が 射程に入ることが 分かりました。</Text>
+      <Text>惑星そのものは特に 変わったところはありません。 しかし、 ここを支配すれば、 さらにいくつもの星系に 手が届くことが 分かりました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -363,7 +363,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RevengeoftheSnathi_Revenge_Pirates_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ウォーデンの 支配宙域にこれほど近い 場所にも、 まだ海賊がいるようです。 やつらの基地を 1つ破壊しました。 サルベージできたものは 多くありませんが、 かなりの貴重な装備を 見つけました。
+      <Text>ウォーデンズの 支配宙域にこれほど近い 場所にも、 まだ海賊がいるようです。 やつらの基地を 1つ破壊しました。 サルベージできたものは 多くありませんが、 かなりの貴重な装備を 見つけました。
 
 (+2500 クレジット)</Text>
     </FlavorTextOption>
@@ -522,7 +522,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>これはこれは。
 
-小さなリスどもが 迷路から抜け 出してきたか。 我々がドレンジンに気を 取られている間に、 新しいコロニーのうち最も 弱いものを 一つ奪いさえしたようだな。</Text>
+小さなリスどもが 迷路から抜け 出してきたか。 我々がドレンジンに気を 取られている間に、 新しいコロニーのうち、 守りの特に薄いものを 一つ奪いさえしたようだな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -564,7 +564,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>閣下。
 
-テランどもは 敗走しています! 奴らのセクター本部は 陥落し、 施設の大半を 回収できました。 これらの システムがあれば、 スナティの新たな艦隊を 非常に 速く建造できるはずです。</Text>
+テランどもは 敗走しています! 奴らのセクター本部は 陥落し、 施設の大半を 回収できました。 確保した星系なら、 スナティの艦隊を短期間で 増強できるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -609,7 +609,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>スナーキー閣下、 あなたはその偉大さを 証明されました。 我々は先祖代々の惑星を 取り戻し、 テラン同盟を故郷の セクターから追い 出したのです。
 
-これで再建を進め、 最大の戦いに 備えることができます。 銀河の他のすべての生命を 一掃する戦いに。</Text>
+これで再建を進め、 銀河の他の生命をすべて 一掃する、 最大の戦いに 備えられます。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

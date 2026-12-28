@@ -16,7 +16,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Rebirth_EndingFlavorText_Failure</InternalName>
     <FlavorTextOption>
-      <Text>トリアン・レジームは、 自由を得る最後の機会を 手放してしまった。 勝利したドレンジンは、 トリアンの無礼と 見なすものに対して究極の 復讐を果たすだろう。 古き民トリアンが記憶の 中だけの存在となるのに、 そう時間はかからない。</Text>
+      <Text>トリアン・レジームは、 自由を得る最後の機会を 手放してしまった。 勝利したドレンジンは、 トリアンの行いを無礼と 見なし、 徹底的に報復するだろう。 古き民トリアンが記憶の 中だけの存在となるのに、 そう時間はかからない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -24,7 +24,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>Mercenaries_Rebirth_Envoys_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>閣下、 大使たちがアルシアンと テランの使節との協議を 終えました。 両者とも、 ドレンジンに対する我々の 革命に協力することに 同意しました。
-ただし、 テランの代表によると、 ブラッドリー司令官の 優先事項により、 艦隊の大半は別の場所で 必要とされているとのことです。</Text>
+ただし、 テランの代表によると、 ブラッドリー司令官が 優先する作戦が別の 宙域にあり、 主力艦隊はそちらに 必要とのことです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -71,28 +71,28 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_EnvoysR1-R1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 彼らはドレンジンに 隷属させられるということについて、 新たな見方を得たのです。
+      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 ドレンジンに 支配されることがどういうことか、 彼らも思い知ったのです。
 彼は我々に正式な同盟を 申し出て、 今後の支援を 約束しました。 ただし、 現在は自分たちの領域の 防備を固めることに力を 注いでいるため、 どれほどの支援が 得られるかはまだわかりません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_EnvoysR1-R1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>よかろう。 運がよければ、 我々が同じことをする間、 ドレンジンは気を 取られたままでいてくれるだろう。</Text>
+      <Text>よかろう。 運がよければ、 我々が自領の防備を 固めるまで、 ドレンジンの注意はよそへ 向いたままだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_EnvoysR2-R1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 彼らはドレンジンに 隷属させられるということについて、 新たな見方を得たのです。
+      <Text>アルシアンの ロード・ベガは、 はるかに 心強い反応でした。 ドレンジンに 支配されることがどういうことか、 彼らも思い知ったのです。
 彼は正式な同盟を申し 出て、 今後の支援を 約束しました。 ただし、 現在は自分たちの領域の 防備を固めることに力を 注いでいるため、 どれほどの支援が 得られるかはまだわかりません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_EnvoysR2-R1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>よかろう。 運がよければ、 我々が同じことをする間、 ドレンジンは気を 取られたままでいてくれるだろう。</Text>
+      <Text>よかろう。 運がよければ、 我々が自領の防備を 固めるまで、 ドレンジンの注意はよそへ 向いたままだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -159,7 +159,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_HelpIsOffered3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ええ、 ええ、 承知しております。 それでも、 輸送艦がお入り 用だということには 気づかずにいられませんでした。
+      <Text>ええ、 ええ、 承知しております。 それでも、 輸送艦を 必要としていらっしゃるようですね。
 ドレンジンに虐げられた 者同士として、 お力になりたいのです。 ドレンジンに報いを 受けさせられるなら、 それだけで 十分な利益です。 少なくとも、 今のところは。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -245,7 +245,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>Mercenaries_Rebirth_ArceanMessage3_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>それまでの間、 あなた方と [COLOR=UIDefaultHot]境界開放[/COLOR]条約を 結びたいと考えています。
-私達の惑星の 間にある領域の 比較的な安全を 活用しなければなりません。 実際、 私達の 間にいくつか交易ルートを 確立する良い 機会かもしれません。
+双方の惑星を結ぶ宙域が 比較的安全な今を 活かすべきです。 貿易ルートをいくつか 開設する 好機かもしれません。
 準備ができた時のために、 私達の首都の 座標をお送りします。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -348,7 +348,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_ColonizeBlessing_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>この惑星はまさに天の 恵みです。 母星系のこれほど近くで 別の水生惑星を 見つけられたのは非常に 幸運でしたし、 しかも非常に高クラスの 惑星です。
+      <Text>この惑星はまさに天の 恵みです。 母星系のこれほど近くで 別の海洋惑星を 見つけられたのは非常に 幸運でしたし、 しかも非常に高クラスの 惑星です。
 ブレッシングIIも 有望ですが、 居住可能にするには[COLOR=UIDefaultHot] 極限惑星コロニー化[/COLOR]の 研究が必要です。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -431,7 +431,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_HelpedoutMercR3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>閣下。 傭兵の 悪党リーフ・ファーシーアを処刑しました。 我々に敵対する契約を 引き受けた 者がどうなるか、 バザーへの 見せしめになるでしょう。
+      <Text>閣下。 傭兵の 悪党リーフ・ファーシーアを処刑しました。 我々に敵対する契約を 引き受ければどうなるか、 これでバザーにも 伝わるでしょう。
 彼の船ジンデリットは 大きく 損傷していましたが、 価値ある装備をいくつか 回収できました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -506,7 +506,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>Mercenaries_Rebirth_TerranMessage_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>トラス・クジエンタ、 あなた方の宙域に 残っている我々の 部隊から、 あなた方の民にとって 非常に 役立つかもしれない報告が 届いた。
-ドレンジンの支配領域の 端で、 まだコロニー 化されていない水の惑星を 見つけたそうだ。 彼らの 本拠地ダークスカイへの 侵攻を始めるのに、 うってつけの 橋頭堡になると 考えている。</Text>
+ドレンジンの支配領域の 端で、 まだコロニー 化されていない海洋惑星を 見つけたそうだ。 彼らの 本拠地ダークスカイへの 侵攻を始めるのに、 うってつけの 橋頭堡になると 考えている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -525,7 +525,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_ColonizeBlueOcean_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ドレンジンとの戦争が 順調に進んでいるようで 何よりだ。 いまだに 回せる艦船はないが、 現地の 研究スタッフから志願者を 募った。 彼らはブルーオーシャンへ 派遣され、 あなた方が 必要とするあらゆる研究を 手伝うよう 命じられている。 [COLOR=UIDefaultHot]3000 研究ポイント[/COLOR] 技術。</Text>
+      <Text>ドレンジンとの戦争が 順調に進んでいるようで 何よりだ。 いまだに 回せる艦船はないが、 現地の 研究スタッフから志願者を 募った。 彼らはブルーオーシャンへ 派遣され、 あなた方が 必要とするあらゆる研究を 手伝うよう 命じられている。 [COLOR=UIDefaultHot]3000 研究ポイント[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -539,7 +539,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>Mercenaries_Rebirth_TerranMessage2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>トラス・クジエンタ、 あなた方の セクターにいる我々の 部隊から、 重大な知らせが届いた。
-あなた方の部隊が ドレンジンの注意を 引きつけている隙を 突こうと、 彼らは ダークスカイにある ドレンジンの現地首都に 奇襲をかけた。
+あなた方の部隊が ドレンジンの注意を 引きつけている隙を 突こうと、 彼らはドレンジンのこの 宙域での 本拠地ダークスカイに 奇襲をかけた。
 だが、 完膚なきまでに 打ち負かされた。 どうやらドレンジンは、 強力な艦隊でその惑星を 守っているらしい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -566,7 +566,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_TakeDarkSkyArcean_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>トリアンのクズどもめ。 貴様らはアルシアンを 丸め込んで、 自分たちと、 自分たちが住む銀河の 哀れな辺境を 解放させたのかもしれん。 だが、 よく聞け。 テランの肉袋どもを 片づけたら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
+      <Text>トリアンのクズどもめ。 貴様らはアルシアンを 丸め込んで、 自分たちと、 この銀河の哀れな辺境を 解放する 手助けをさせたのかもしれん。 だが、 よく聞け。 テランの肉袋どもを 片づけたら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -579,7 +579,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_TakeDarkSkyTerran_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>トリアンのクズどもめ。 貴様らはテランを 丸め込んで、 自分たちと、 自分たちが住む銀河の 哀れな辺境を 解放させたのかもしれん。 だが、 よく聞け。 テランどもをこの 世から消し去ったら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
+      <Text>トリアンのクズどもめ。 貴様らはテランを 丸め込んで、 自分たちと、 この銀河の哀れな辺境を 解放する 手助けをさせたのかもしれん。 だが、 よく聞け。 テランどもをこの 世から消し去ったら、 我々は戻ってくる。 貴様らがしたことは、 どれほど美味であろうと、 生かしておく価値がないと 証明しただけだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -599,7 +599,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Mercenaries_Rebirth_DestroytheDrengin_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>待ち構えていよう。 もっとも、 テラン・クルセイドを 生き延びられればの 話だがな。</Text>
+      <Text>待ち構えていよう。 もっとも、 テランの十字軍を 生き延びられればの 話だがな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

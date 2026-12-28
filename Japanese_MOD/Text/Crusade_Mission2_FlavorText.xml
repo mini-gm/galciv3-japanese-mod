@@ -35,7 +35,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_Orders2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>こちらでもいくつか 見かけた。 あれがあるとトリアへの 攻撃は大幅に 遅れるだろう。 作戦拠点を築いたら、 それが次の任務だ。 撹乱装置宇宙基地を 破壊しろ。
+      <Text>こちらでもいくつか 見かけた。 あれがあるとトリアへの 攻撃は大幅に 遅れるだろう。 作戦拠点を築いたら、 それが次の任務だ。 撹乱装置を備えた 宇宙基地を破壊しろ。
 
 完了したら連絡してくれ。 その頃には アルシア宙域での仕事も 終わっているはずだから、 ドレンジンとの次の戦線に 移れる。</Text>
     </FlavorTextOption>
@@ -77,7 +77,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_Warning2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「災厄」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
+      <Text>あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「ベイン」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -96,7 +96,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_Warning3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そうかもしれないし、 そうでないかもしれない。 あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「災厄」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
+      <Text>そうかもしれないし、 そうでないかもしれない。 あの艦には何らかの ドレッドロードの遺物が 積まれているらしい。 「ベイン」と呼んでいた。 どうやら特定の他の遺物と 組み合わされると、 とてつもなく 危険なものになるそうだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -127,7 +127,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_Warning4_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ええ、 分かります。</Text>
+      <Text>ええ、 使い方は分かるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_Warning5_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ええ、 分かります。</Text>
+      <Text>ええ、 使い方は分かるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -200,7 +200,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_SlyneUnhide_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ああ、 この銀河に 群がる奇妙な 多細胞生命体がまた一つ。 少なくともあなた方は 撃ってきませんね。</Text>
+      <Text>ああ、 銀河にあふれる奇妙な 多細胞生命体がまた一種。 少なくともあなた方は 撃ってきませんね。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -259,7 +259,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_SlyneResponse2a_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そうですか? 奴らにどんな些細な 迷惑をかけられたら、 そんなに 寛大でいられるのですか?</Text>
+      <Text>そうですか? そんなに 寛大でいられるなんて、 よほど 些細なことしかされなかったのですか?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -396,7 +396,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>後悔はさせません。 そしてドレンジンは 間違いなく 後悔するでしょう。
 
-直ちにあなた方と同盟を 結びます。 トリア周辺の撹乱装置を 破壊したら 連絡してください。 その時に輸送船を 提供します。 トリアが解放されたら、 欠片の場所について話し 合いましょう。</Text>
+直ちにあなた方と同盟を 結びます。 トリア周辺の撹乱装置を 破壊したら 連絡してください。 その時に輸送艦を 提供します。 トリアが解放されたら、 欠片の場所について話し 合いましょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -443,7 +443,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_1First2Second3Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -456,7 +456,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_1First3Second2Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -469,7 +469,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_2First1Second3Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -482,7 +482,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_2First3Second1Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -495,7 +495,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_3First1Second2Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -508,7 +508,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_3First2Second1Third_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>これで撹乱装置は 最後です、 大佐。</Text>
+      <Text>最後の撹乱装置も 破壊しました、 大佐。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -527,7 +527,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_LastDestabilizerDown1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最悪だ。</Text>
+      <Text>よし。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -540,7 +540,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_LastDestabilizerDown2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最悪だ。</Text>
+      <Text>よし。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -553,7 +553,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_LastDestabilizerDown3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最悪だ。</Text>
+      <Text>よし。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -568,14 +568,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownSlyne_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>許可しよう。</Text>
+      <Text>つないでくれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownSlyne2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送船を 送るのをなぜ 遅らせている?</Text>
+      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送艦を 送るのをなぜ 遅らせている?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -602,7 +602,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownSlyne3_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>スラインはあまり 好きではありませんが、 提督。 でも選択の 余地はなさそうですね。</Text>
+      <Text>提督、 私はスラインがあまり 好きではありません。 ですが、 選択の 余地はなさそうですね。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -611,7 +611,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>撹乱装置の除去、 お見事でした、 人間。 その過程で大勢の ドレンジンが 死にましたか? ああ、 言わないでください。 あなたの説明では、 私達が 想像していたものには 到底及ばないでしょうから。
 
-約束を果たす時です。 兵員輸送船を1隻、 あなた方の艦隊に 合流させます。 大切に扱ってください。 これがトリアンを安全に 解放できる唯一の 輸送船なのですから!</Text>
+約束を果たす時です。 兵員輸送艦を1隻、 あなた方の艦隊に 合流させます。 大切に扱ってください。 これがトリアンを安全に 解放できる唯一の 輸送艦なのですから!</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -639,7 +639,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_ToriaLiberatedBySlyne1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>スラインから報告が 来ています、 大佐。 ドレンジンが惑星に残した 抵抗は最小限でした。 胞子変種の 除染にはしばらくかかりますが、 ひとまずトリアンは 解放されました!</Text>
+      <Text>スラインから報告が 来ています、 大佐。 惑星に残っていた ドレンジンの 守備隊からは、 ほとんど抵抗を 受けませんでした。 胞子ウイルスの変種を 除去するのにはしばらくかかりますが、 ひとまずトリアンは 解放されました!</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -707,14 +707,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownNoSlyne_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>許可しよう。</Text>
+      <Text>つないでくれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownNoSlyne2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送船を 送るのをなぜ 遅らせている?</Text>
+      <Text>撹乱装置をすべて 破壊したのは見事だ、 ケイシー大佐。 トリアンを解放するための 輸送艦を 送るのをなぜ 遅らせている?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -748,9 +748,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission2_DestablizersDownNoSlyne4_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>君はドレンジンを 滅ぼしうる兵器を 拒絶したのだぞ、 大佐。 一撃でこの戦争を 終わらせられたかもしれないのに。 そのせいで何人の兵士が、 何人の人類が死ぬと思う? 私に言わせれば、 それは反逆罪も同然だ。
+      <Text>君はドレンジンを 滅ぼしうる兵器を 拒絶したのだぞ、 大佐。 一撃でこの戦争を 終わらせられたかもしれないのに。 そのせいで何人の兵士が、 何人の人間が死ぬと思う? 私に言わせれば、 それは反逆罪も同然だ。
 
-そして今度はトリアンを 運命に委ねるしかないと? これは完全な大失態だ、 大佐。 この件は後で改めて 話そう。</Text>
+そして今度はトリアンを 運命に委ねるしかないと? これはとんでもない 失態だ、 大佐。 この件は後で改めて 話そう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

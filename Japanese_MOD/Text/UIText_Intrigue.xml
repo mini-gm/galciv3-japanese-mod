@@ -110,7 +110,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MARKET_CANT_AFFORD_TOOLTIP</Label>
-    <String>取引を 行う余裕がありません。</String>
+    <String>取引に必要な資金が 足りません。</String>
   </StringTable>
 
   <StringTable>
@@ -246,7 +246,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>Error_Government_Cannot_Speak</Label>
-    <String>文明に外交を 行えない政府があります。</String>
+    <String>この文明の政体では外交を 行えません。</String>
   </StringTable>
 
   <StringTable>
@@ -326,7 +326,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Government_Ministers_Title</Label>
-    <String>管理者を役職に任命可能</String>
+    <String>任命可能な管理者</String>
   </StringTable>
 
   <StringTable>
@@ -366,7 +366,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>GOVERNMT_CHANGE_TURN_COUNTDOWN</Label>
-    <String>政府タイプを 変更できるように [BR]なるまで、 あと{AMOUNT}ターンです。</String>
+    <String>政府の形態を 変更できるまで[BR]あと {AMOUNT}ターンです。</String>
   </StringTable>
   
   <StringTable>
@@ -386,7 +386,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CANNOT_UPGRADE_GOVERNMENT_SHIP</Label>
-    <String>政府を アップグレードできません。</String>
+    <String>政府艦は アップグレードできません。</String>
   </StringTable>
 
   <StringTable>
@@ -436,7 +436,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Election_Screen_Title</Label>
-    <String>銀河元老院を召集</String>
+    <String>銀河元老院が開会</String>
   </StringTable>
 
   <StringTable>
@@ -446,12 +446,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Election_Dialog_Pre_Title</Label>
-    <String>元老院議員たちは投票の 準備ができている。</String>
+    <String>元老院議員は投票の準備を 整えています。</String>
   </StringTable>
   
   <StringTable>
     <Label>Election_Dialog_Title_Win</Label>
-    <String>{PLAYERFACTIONLONG}は {GOVERNMENTNAME:2} 政府に 投票します。</String>
+    <String>{PLAYERFACTIONLONG}は{GOVERNMENTNAME:2}政府を信任します。</String>
   </StringTable>
   <StringTable>
     
@@ -461,7 +461,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Election_Dialog_Description_Win</Label>
-    <String>{PLAYERFACTIONLONG}は、 一般投票の{AMOUNT:1}%で 現政府に賛成票を 投じました。</String>
+    <String>{PLAYERFACTIONLONG}の市民投票では、 {AMOUNT:1}%が現政府を 支持しました。</String>
   </StringTable>
 
   <StringTable>
@@ -481,7 +481,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PartyBreakdownTitle</Label>
-    <String>政府別の内訳</String>
+    <String>政党別内訳</String>
   </StringTable>
 
   <StringTable>
@@ -501,7 +501,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentalNameDec</Label>
-    <String>星間共和国は、 社会志向の 強い[BR]中小規模の文明の 効率的な統治を [BR]可能にします。 コロニーを 分散化[BR]することで、 通常よりも迅速に [BR]意思決定を行えます。</String>
+    <String>星間共和国は社会を 重視する[BR]中小規模の 文明を 効率よく統治できる。 [BR]コロニーに権限を 分散するため、 [BR]一部の決定を 通常より早く[BR]下せる。</String>
   </StringTable>
 
   <StringTable>
@@ -526,12 +526,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
 <StringTable>
   <Label>ElectionsHeldLabel</Label>
-  <String>[ICON=Hold_Election_Icon] 投票を行う</String>
+  <String>[ICON=Hold_Election_Icon] 選挙あり</String>
 </StringTable>
 
   <StringTable>
     <Label>NoElectionsLabel</Label>
-    <String>[ICON=No_Election_Icon] 投票を行わない</String>
+    <String>[ICON=No_Election_Icon] 選挙なし</String>
   </StringTable>
 
   <StringTable>
@@ -546,7 +546,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GalacticCurrencyLabel</Label>
-    <String>[ICON=Cyrptocurrency_Icon] 暗号通貨:銀河 マーケットが有効</String>
+    <String>[ICON=Cyrptocurrency_Icon] 暗号通貨:銀河市場を 利用可</String>
   </StringTable>
 
   <StringTable>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CanSendMissionsLabel</Label>
-    <String>[ICON=Controlling_Icon] 契約:ミッションを 送信可能</String>
+    <String>[ICON=Controlling_Icon] 契約:ミッションに 派遣可能</String>
   </StringTable>
 
   <StringTable>
@@ -596,12 +596,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GovernmentUntilChangeLabel</Label>
-    <String>[ICON=Stat_Planet_Class_Icon] 変更可能までのターン数</String>
+    <String>[ICON=Stat_Planet_Class_Icon] 変更可能まであと 何ターンか</String>
   </StringTable>
 
   <StringTable>
     <Label>GovernmentNextElectionLabel</Label>
-    <String>[ICON=Stat_Population_Icon] 投票までのターン数</String>
+    <String>[ICON=Stat_Population_Icon] 選挙までのターン数</String>
   </StringTable>
 
   <StringTable>
@@ -636,7 +636,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>SpecialModifierFormat</Label>
-    <String>ボーナス {VALUE} から {TARGET}、{CONDITION}。</String>
+    <String>{VALUE} {TARGET}のボーナスを{CONDITION}に付与。</String>
   </StringTable>
 
   <StringTable>
@@ -666,7 +666,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GreedTrait4b_Dec</Label>
-    <String>少しの 創造的な管理により、 我々の[BR]トレーダーは 貿易相手にほぼ[BR]気づかれずに、 異文明から 貴重な[BR]禁制品を 輸入可能になりました。</String>
+    <String>やり方を少し工夫した 結果、 [BR]我々の商人は 貿易相手にほとんど[BR]気づかれず、 異文明の 惑星から[BR]貴重な密輸品を 輸入できるようになりました。</String>
   </StringTable>
 
   <StringTable>
@@ -786,7 +786,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SelectGovernmentBeforeLeaving</Label>
-    <String>政府を選択し「政府の 変更」を押して[BR]開始時の 政府を選択してください。</String>
+    <String>政府を選び、 「政府を変更」を押して [BR]開始時の政府を 設定してください。</String>
   </StringTable>
 
   <StringTable>
@@ -867,7 +867,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALERT_OtherChangedGovernment</Label>
-    <String>%sを %s 政府に変更</String>
+    <String>%sが%s政府に移行しました</String>
   </StringTable>
 
   <StringTable>
@@ -908,7 +908,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RunElectionButton</Label>
-    <String>投票を実行</String>
+    <String>選挙を実施</String>
   </StringTable>
 
   <StringTable>
@@ -918,12 +918,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Market_No_Resources</Label>
-    <String>現在、 銀河マーケットプレイスで [BR]利用できる 資源はありません。</String>
+    <String>現在、 銀河市場で [BR]購入できる 資源はありません。</String>
   </StringTable>
 
   <StringTable>
     <Label>Market_No_Resources_To_Sell</Label>
-    <String>あなたの文明には [BR]銀河 マーケットプレイスで [BR]販売できる 資源がありません。</String>
+    <String>あなたの文明には [BR]銀河市場で [BR]売却できる 資源がありません。</String>
   </StringTable>
 
   <StringTable>

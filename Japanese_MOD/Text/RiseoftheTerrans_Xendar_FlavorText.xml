@@ -17,14 +17,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Xendar_EndingFlavorText_Failure</InternalName>
     <FlavorTextOption>
-      <Text>結成されたばかりの テラン同盟は最悪の恐れに 直面し、 それに 対する備えがなかった。 惑星を失い、 地球は廃墟と化し、 彼らは ギャラクタペディアの 脚注にすぎない 存在となった。 見当違いの寛大さで自らを 滅ぼし、 大植民時代の幕を開けた ドライブを銀河に与えた 種族として。</Text>
+      <Text>結成されたばかりの テラン同盟は最も 恐れていた事態に 直面したが、 備えがなかった。 惑星を失い、 地球は廃墟と化し、 彼らは ギャラクタペディアの 脚注にすぎない 存在となった。 見当違いの寛大さで自らを 滅ぼし、 大植民時代の幕を開けた ハイパードライブを銀河に 与えた種族として。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_XendarReport_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>事務総長、 ヘイヴンの 虐殺から脱出した偵察船の 聴取を終えました。
+      <Text>事務総長、 ヘイヴンの 虐殺から脱出した偵察船の 乗員からの聞き取りを 終えました。
 彼女の報告によると、 ヘイヴンの造船所は ゼンダーの接近に 気づいており、 平和的な接触を期待して 交信を試みたそうです。
 ゼンダーがこちらの 呼びかけを無視したか、 あるいは ユニバーサル翻訳機が 彼らの通信システムに 対応していないようです。</Text>
     </FlavorTextOption>
@@ -102,7 +102,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Xendar_CorvettesFinished-1_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>残念ながら、 ありません。
-攻撃を受けてコロニーまで 撤退して以来、 コロニー自身が 支配している星系を除き、 センサーの データのほとんどが 失われたか、 信頼できなくなっています。
+攻撃を受けてコロニーまで 撤退して以来、 我々の コロニーがある支配下の 星系を除き、 センサーの データのほとんどが 失われたか、 信頼できなくなっています。
 あいにく、 悪い知らせはほかにもあります。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -204,7 +204,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_BeaconActivated-1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>まだあまりありません。 惑星はかなり厳重に 守られているようです。 惑星上にはゼンダーの 生命体が大量にいますが、 彼らの 通信システムはまだ 翻訳できていません。
+      <Text>まだあまりありません。 惑星はかなり厳重に 守られているようです。 惑星にはゼンダーが 広く居住していますが、 彼らの 通信内容はまだ 翻訳できていません。
 
 彼らが何を 望んでいるのか、 何をしているのかすら、 依然として分かりません。</Text>
     </FlavorTextOption>
@@ -239,7 +239,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_Toxin_Response3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最初の攻撃手段が 惑星全体での 大量虐殺だったのだから、 ヘイヴンを 奪還したときには同じ礼を 返してやろう。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+      <Text>最初の攻撃手段が 惑星全体での 大量虐殺だったのだから、 ヘイヴンを 奪還したときには 同じやり方で借りを 返してやろう。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -248,7 +248,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>そうは思えません。 我々との交信を 拒んでいることからも 分かるように、 彼らは極度の 異文明嫌悪のようです。
 
-分析官たちは、 彼らが自分の行為を 承知していたとほぼ 確信しています。</Text>
+分析官たちは、 彼らが結果を承知のうえで 行動したとほぼ 確信しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -295,9 +295,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_Transports_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ゼンダーが複数の輸送艦を 建造したとの報告が 入っています。 分析官たちは、 彼らの要塞化の段階が 終わりに 近づいているのではないかと考えています。
+      <Text>ゼンダーが複数の輸送艦を 建造したとの報告が 入っています。 分析官たちは、 彼らが本拠地の防備を 固め終えつつあるのではないかと考えています。
 
-このまま戦力を増強し 続ければ、 我々のコロニーの 一つまたは複数への攻撃が 差し迫っている可能性が 高いでしょう。</Text>
+このまま戦力を増強し 続ければ、 近いうちに我々の コロニーが一つ、 あるいは 複数襲われる公算が 大きいでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -309,7 +309,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_Transports_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>戦力を結集し、 ゼンダーの宙域を 出る前にあの輸送艦を 撃破する必要がある。</Text>
+      <Text>戦力を結集し、 あの輸送艦がゼンダーの 宙域を出る前に 撃破する必要がある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -332,7 +332,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Xendar_RetakeHaven_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>侵攻艦隊がヘイヴンを 奪還しました。
-惑星を維持できないと 悟ったゼンダーは、 残りの住民の 大規模な避難を 始めました。
+惑星の支配を 維持できないと悟った ゼンダーは、 残りの住民の 大規模な避難を 始めました。
 殿(しんがり)の部隊が 勇敢に戦いましたが、 捕らえられる前に 自害するよう 命じられていたようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -347,7 +347,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>いくらか 消散したようです。 ゼンダーの死体はすべて 環境スーツを 着ていました。
 
-研究部門は、 ある程度の作業で大気を 元の状態に戻せると 考えています。 それまでは、 住民は呼吸器を 着用しなければなりません。</Text>
+研究部門は、 ある程度の作業で大気を 元の状態に戻せると 考えています。 それまでは、 住民は呼吸装置を 着用しなければなりません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -396,7 +396,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ゼンダーの脱出船を 拿捕しました。
 あいにく、 乗り込む際に事故が 起きたらしく、 艦船の ハイパードライブシステムがメルトダウンを起こしました。 攻撃部隊の 司令官によれば、 爆発からかろうじて 逃れたとのことです。
-ゼンダーの艦船は丸ごと、 ヘイヴンから逃れた残りの ゼンダーもろとも爆発で 死亡しました。</Text>
+爆発で艦船は消し飛び、 ヘイヴンから逃れた ゼンダーは 全員死亡しました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -468,7 +468,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ごきげんよう、 人間よ。 私はドレンジンの 調査船インクイジターの コナ司令官だ。
 
-貴殿らがゼンダーに手を 焼いているのを見ていた。 助言程度かもしれんが、 力になれるかもしれん。</Text>
+貴殿らがゼンダーに手を 焼いているのを見ていた。 力になれるかもしれん。 助言程度だがな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -580,13 +580,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ゼンダーの母星を 奪取しました。 抗胞子システムはうまく 機能しました。 うまく 機能しすぎたのかもしれません。
 わずかな間に、 惑星全体の大気を 変えてしまったようです。 ゼンダーの 住民はほぼ一瞬で 窒息したとみられます。
-どの報告を見ても、 ゼンダーは全滅しました。 ほかに コロニーがなかったのなら、 我々はたった今、 種族の虐殺を 犯したのかもしれません。</Text>
+どの報告を見ても、 ゼンダーは全滅しました。 ほかに コロニーがなかったのなら、 我々は一つの種族を丸ごと 滅ぼしてしまったのかもしれません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Xendar_CaptureXendar_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>自らの行いの結果は、 背負って 生きていくしかない。</Text>
+      <Text>自らの行いの結果を 背負って 生きていくしかない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -607,7 +607,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
 
-まるでドレンジンは、 我々にゼンダーを 全滅させたかったかのようです。</Text>
+まるでドレンジンは、 我々にゼンダーを 全滅させようとしていたかのようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -622,7 +622,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
 
-もしかすると、 ドレンジンとゼンダーは、 コナが我々に 信じ込ませたよりも 最近になって技術を 交換していたのかもしれません。</Text>
+もしかすると、 ドレンジンとゼンダーは、 コナの 話から考えられるよりも 最近に技術を 交換したのかもしれません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -637,7 +637,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>研究者たちがドレンジンの 抗胞子システムを 調べてきました。 ゼンダーがヘイヴンで 使った 兵器とほぼ 同じもののようです。 このような兵器が二つの 別々の種族によって同時に 開発されるとは、 非常に奇妙です。
 
-まるでドレンジンは、 我々にゼンダーを 全滅させたかったかのようです。 そう頼めば済んだものを。</Text>
+まるでドレンジンは、 我々にゼンダーを 全滅させようとしていたかのようです。 そう頼めば済んだものを。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -688,7 +688,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Xendar_AlphaTaken_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>アルファ・ケンタウリが 失われました。
-またしてもゼンダーは コロニーを完全に 全滅させましたが、 今回はより通常の 手段によるもののようです。
+またしてもゼンダーは コロニーを 壊滅させましたが、 今回はより通常の 手段によるもののようです。
 奴らは捕獲した小惑星を 惑星に落としました。 その惨状は、 これまで 目にしたどんなものをも 超えています。
 どうやら奴らは、 アルファ・ケンタウリに コロニーとしての 価値をあまり 認めていないようです。</Text>
     </FlavorTextOption>

@@ -169,7 +169,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AncientDefenseSystemP_Name</Label>
-    <String>古代の防衛システム-P</String>
+    <String>古代防衛システム-P</String>
   </StringTable>
   <StringTable>
     <Label>AncientDefenseSystemP_Dec</Label>
@@ -178,7 +178,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AncientDefenseSystemM_Name</Label>
-    <String>古代の防衛システム-M</String>
+    <String>古代防衛システム-M</String>
   </StringTable>
   <StringTable>
     <Label>AncientDefenseSystemM_Dec</Label>

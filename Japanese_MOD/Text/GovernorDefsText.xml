@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIManufacturing_Dec</Label>
-    <String>製造にフォーカスした 惑星の構築</String>
+    <String>製造を重視して惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -33,7 +33,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIResearch_Dec</Label>
-    <String>研究にフォーカスした 惑星の構築</String>
+    <String>研究を重視して惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -43,7 +43,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIWealth_Dec</Label>
-    <String>財産にフォーカスした 惑星の構築</String>
+    <String>財産を重視して惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -53,7 +53,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BalancedGovernor_Dec</Label>
-    <String>バランスのとれた 惑星の構築</String>
+    <String>バランスよく惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -63,7 +63,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ManufacturingGovernor_Dec</Label>
-    <String>製造にフォーカスした 惑星の構築</String>
+    <String>製造を重視して惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -73,7 +73,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ResearchGovernor_Dec</Label>
-    <String>研究にフォーカスした 惑星の構築</String>
+    <String>研究を重視して惑星を 開発する</String>
   </StringTable>
  
   <StringTable>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WealthGovernor_Dec</Label>
-    <String>財産にフォーカスした 惑星の構築</String>
+    <String>財産を重視して惑星を 開発する</String>
   </StringTable>
  
 </StringTableList>

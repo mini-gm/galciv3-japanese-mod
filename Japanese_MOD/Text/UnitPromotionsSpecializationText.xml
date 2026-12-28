@@ -32,25 +32,25 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Mobster_ActionTriggerDec_0</Label>
-    <String>[ICON=Stat_Maintenance_Icon] コロニー維持費-100%</String>
+    <String>[ICON=Stat_Maintenance_Icon] -100% コロニー維持費</String>
   </StringTable>
  
   <StringTable>
     <Label>Promotion_Supreme_General_Name</Label>
-    <String>最高司令官</String>
+    <String>大将軍</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Supreme_General_Dec</Label>
-    <String>我が文明で最も 鋭い軍事的頭脳の持ち主の 一人。 制服姿も様になる。 最高司令官は軍団を 増やす。</String>
+    <String>我が文明屈指の軍略家。 軍服姿も様になる。 大将軍は軍隊を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Supreme_General_ActionTriggerDec_0</Label>
-    <String>[ICON=Stat_Invading_Legion_Icon] 軍団を5個追加で採用する</String>
+    <String>[ICON=Stat_Invading_Legion_Icon] 軍隊を5部隊追加で 編成する</String>
   </StringTable>
  
   <StringTable>
     <Label>Promotion_Admiral_Name</Label>
-    <String>アドミラル</String>
+    <String>提督</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Admiral_Dec</Label>
@@ -80,11 +80,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Invader_Dec</Label>
-    <String>無数の戦いを生き延び、 あらゆる戦闘形態に 精通した侵略者は、 屈服させられない 異星人にまだ 出会ったことがない。 侵攻用の強力な輸送船に アップグレードする。</String>
+    <String>無数の戦いを生き延び、 あらゆる戦闘形態に 精通した侵略者は、 屈服させられない 異星人にまだ 出会ったことがない。 侵攻用の強力な輸送艦に アップグレードする。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Invader_ActionTriggerDec_0</Label>
-    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を輸送船に アップグレードする。</String>
+    <String>[ICON=ProductionSubWnd_Military_Entry] 指揮艦を輸送艦に アップグレードする。</String>
   </StringTable>
  
   <StringTable>
@@ -146,7 +146,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Promotion_Worker_Recall_Name</Label>
-    <String>リコール</String>
+    <String>呼び戻す</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Worker_Recall_Dec</Label>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Promotion_Worker_Forced_labor_Dec</Label>
     <String>強制労働は労働者を 消耗させがちだが、 結果には 文句のつけようがない。 労働者本人でなければ。
-対象惑星で社会生産力を 一気に生み出す。</String>
+対象の惑星の社会生産を 一時的に高める。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Worker_Forced_labor_TriggerName_0</Label>
@@ -181,7 +181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Worker_Overtime_Dec</Label>
-    <String>キャリアを縮めがちだが、 残業は短期間なら確実に 労働者の生産性を高める。 残業により、 全コロニーの社会生産力が 一時的に向上する。</String>
+    <String>キャリアを縮めがちだが、 残業は短期間なら確実に 労働者の生産性を高める。 残業により、 全コロニーの社会生産が 一時的に増える。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Worker_Overtime_TriggerName_0</Label>
@@ -202,7 +202,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Epiphany_Dec</Label>
-    <String>キャリアで他に何も成し 遂げられなくとも、 十分大きな 飛躍的発見をした科学者を 気にかける 者はほとんどいない。</String>
+    <String>科学者が大発見を成し 遂げれば、 ほかに何の 実績がなくとも、 気にする 者はほとんどいない。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Epiphany_ActionTriggerDec_0</Label>
@@ -228,7 +228,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Promotion_Scientist_Recall_Name</Label>
-    <String>リコール</String>
+    <String>呼び戻す</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Scientist_Recall_Dec</Label>
@@ -245,7 +245,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Bumper_Crop_Dec</Label>
-    <String>今すぐ食料が必要なら、 農民がたぶん 何とかしてくれる。 ただ、 終わった後で転職を 考え直すかもしれない。 大豊作は惑星の食料生産を 高める。</String>
+    <String>今すぐ食料が必要なら、 おそらく農家が 用意してくれる。 ただ、 終わった後で今の仕事を 続けるか考え 直すかもしれない。 大豊作は惑星の食料生産を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Bumper_Crop_TriggerName_0</Label>
@@ -274,7 +274,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Engineer_Forced_Labor_TriggerDec_0</Label>
-    <String>[ICON=Stat_Productive_Icon] 艦船建造 ポイント1000。</String>
+    <String>[ICON=Stat_Productive_Icon] 1000 艦船建造ポイント</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Engineer_Forced_Labor_ActionTriggerDec_0</Label>
@@ -287,7 +287,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Engineer_Crunch_Time_Dec</Label>
-    <String>今この瞬間に艦船を 仕上げる必要がある時、 エンジニアの福祉は 後回しにされることもある。 この犠牲により、 最寄りの造船所の プロジェクトが完了する。</String>
+    <String>艦船を 今すぐ完成させる 必要があると、 エンジニアの身の安全が 後回しになることもある。 この犠牲により、 最寄りの造船所の プロジェクトが完了する。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Engineer_Crunch_Time_ActionTriggerDec_0</Label>
@@ -300,7 +300,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Promotion_Engineer_Recall_Name</Label>
-    <String>リコール</String>
+    <String>呼び戻す</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Engineer_Recall_Dec</Label>
@@ -326,7 +326,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Ambassador_Dec</Label>
-    <String>現地の習慣や 格好いい異星式の握手に、 大使ほど通じた 者はいない。 大使は滞在中の惑星で ターン毎に 10影響力ポイントを 生み出す。</String>
+    <String>現地の習慣や 格好いい異星式の握手に、 大使ほど通じた 者はいない。 大使は滞在中の惑星に 毎ターン10 影響力 ポイントをもたらす。</String>
   </StringTable>
  
   <StringTable>
@@ -340,7 +340,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Promotion_Diplomat_Recall_Name</Label>
-    <String>リコール</String>
+    <String>呼び戻す</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Diplomat_Recall_Dec</Label>
@@ -374,7 +374,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Saboteur_Dec</Label>
-    <String>爆発物、 インフラ、 裏切りの 専門家である 破壊工作員は、 敵の一日を台無しにし、 さらにそれ 以上のことをする。
+    <String>爆発物とインフラに通じ、 裏切りにもたけた 破壊工作員は、 敵の一日を 散々なものにする。 それだけで 済めばまだいいが。
 [ICON=Stat_Productive_Icon] 惑星を放射能汚染する。 レベル5が必要。</String>
   </StringTable>
  
@@ -384,7 +384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Galactic_Tour_Dec</Label>
-    <String>セレブリティをツアーに 送り出せば、 影響力(とアルバムの 売上)が大きく伸びる。 ツアーにより全体の 影響力がそこそこ 増加する。</String>
+    <String>セレブをツアーに 送り出せば、 影響力(とアルバムの 売上)が大きく伸びる。 効果としては、 文明全体の影響力が少し 増加する。</String>
   </StringTable>
   <StringTable>
     <Label>Promotion_Galactic_Tour_TriggerName_0</Label>
@@ -396,7 +396,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Promotion_Galactic_Tour_ActionTriggerDec_0</Label>
-    <String>[ICON=Cruel_Trait_Icon] セレブリティは引退する。</String>
+    <String>[ICON=Cruel_Trait_Icon] セレブは引退する。</String>
   </StringTable>
  
  

@@ -57,7 +57,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
 			</Requirements>
-		    <Text>こちらこそ光栄です、 自由トランダルの皆さん。</Text>
+		    <Text>こちらこそ光栄です、 フリー・トランダルの 皆さん。</Text>
 			<PreferenceWeight>1</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -161,7 +161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
 			</Requirements>
-			<Text>どう伝えればいいか 分からないので、 単刀直入に言います。 あなた方と戦争します。</Text>
+			<Text>どう伝えればいいか 分からないので、 単刀直入に言います。 あなた方に 宣戦布告します。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption>
 
@@ -185,7 +185,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC11_FACTION_MUKAY</SpeakerFaction>
 			</Requirements>
-		    <Text>深淵評議会はこの件を 深く検討したぞ、 異星人。 お前たちは魚のように 裏切り者であると 判断した。 今後はそのように扱う。</Text>
+		    <Text>深淵評議会はこの件を 深く検討したぞ、 異星人。 お前たちは魚のように 信用ならないと判断した。 今後はそのように扱う。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -216,7 +216,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
 			</Requirements>
-		    <Text>やあ、 友好的な異星人さん! 私達の戦争状態について 考え直したんだけど、 ジェフが 認めるようなことじゃないって結論になったの。 だからやめましょう!</Text>
+		    <Text>やあ、 友好的な異星人さん! 私達が戦っていることを 考え直して、 ジェフはきっと 喜ばないという 結論になったよ。 だから、 もうやめよう!</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -254,7 +254,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
 			</Requirements>
-		    <Text>ジェフが見返りなしに 私達に 贈り物をくださるのとはまさに正反対に、 私達は見返りが 欲しい贈り物を 持ってきました。</Text>
+		    <Text>ジェフは見返りを求めず 私達に 贈り物をくださいますが、 今回は逆です。 私達は見返りを求めて、 贈り物を持ってきました。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -316,7 +316,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 				<SpeakerFaction>DLC11_FACTION_TYWOM</SpeakerFaction>
 			</Requirements>
 			<Text>それで、 調子はどう? 恋愛の方は? ごめんなさい、 答えなくていいです。 踏み込みすぎました。 世間話の本を新しく手に 入れて、 練習問題をこなしているところなんです。 難しいですね!</Text>
-			<Text>私の今日の一日について 聞きたいですか? たぶん聞きたくない? 賢明な判断です。 実に抜け目がない。</Text>
+			<Text>今日一日、 何をしていたか 聞きたいですか? たぶん聞きたくない? 賢明な判断です。 実に抜け 目がありませんね。</Text>
 			<Text>今日、 とても驚くべきことが 起きたんです。 いや、 驚くべきことではないか、 興味深いことです。 いや、 興味深くもない、 長い話です。 なんだか話す 気がなくなってきました。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption>
@@ -327,7 +327,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 				<SpeakerFaction>DLC11_FACTION_Mowlings</SpeakerFaction>
 			</Requirements>
 		    <Text>やあ、 たぶん友好的な 異星人さん! こんな所まで何の用? 商売? いいね!</Text>
-		    <Text>会えて嬉しいです! そうじゃないなら 別ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
+		    <Text>会えてうれしいです! うれしい用事なら、 ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
 		    <Text>調子はどうだい、 異星人? あんた達の神様もあんた 達にうんざりして疲れ 果ててるのかい?</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
@@ -399,7 +399,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>DLC11_FACTION_FreeTrandals</SpeakerFaction>
       </Requirements>
-      <Text>こちらこそ光栄です、 自由トランダルの皆さん。</Text>
+      <Text>こちらこそ光栄です、 フリー・トランダルの 皆さん。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 	

@@ -70,7 +70,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>STATDESCRIPTION_FundedProduction</Label>
-    <String>資金を最大限に 投入したときに 得られる最大の生産。</String>
+    <String>資金を上限まで 投入したときの 最大生産量です。</String>
   </StringTable>
 
   <StringTable>
@@ -79,7 +79,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>STATDESCRIPTION_FundedResearch</Label>
-    <String>資金を最大限に 投入したときに 得られる最大の生産。</String>
+    <String>資金を上限まで 投入したときの 最大生産量です。</String>
   </StringTable>
 
   <StringTable>
@@ -134,7 +134,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_CulturePerTurnNeutral</Label>
-    <String>[ICON=Stat_Temp_Icon] 実用的イデオロギーの生産</String>
+    <String>[ICON=Stat_Temp_Icon] 実用主義 イデオロギーの生産</String>
   </StringTable>
 
   <StringTable>
@@ -149,7 +149,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATDEC_ProductionPoints</Label>
-    <String>コロニーの原料生産量は、 製造・研究・財産の 原動力として使われます。</String>
+    <String>コロニーの原料生産量は、 製造・研究・財産に 割り振られます。</String>
   </StringTable>
   
   <StringTable>
@@ -184,7 +184,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATDEC_Tourism</Label>
-    <String>観光名所を建設すると、 所有するパーセクから 資金を集められます。 特に首都へ 通じるパーセクから多く 得られます。</String>
+    <String>観光名所を建設すると、 領内のパーセクから収入を 得られます。 特に首都へ 通じるパーセクで収入が 増えます。</String>
   </StringTable>
 
   <StringTable>
@@ -294,7 +294,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATDEC_ResistanceBonus</Label>
-    <String>抵抗力は、 侵攻されたときに住民が 自らを守る助けとなり、 異文明の影響を 受けにくくします。</String>
+    <String>抵抗力が高いと、 侵攻されたときに住民が 身を守りやすくなり、 異文明の影響も 受けにくくなります。</String>
   </StringTable>
 
   <StringTable>
@@ -364,7 +364,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_RaidIncome</Label>
-    <String>[ICON=Stat_Raid_Icon] 取引襲撃収入</String>
+    <String>[ICON=Stat_Raid_Icon] 貿易襲撃収入</String>
   </StringTable>
 
   <StringTable>
@@ -414,7 +414,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_AngersOthersWhenWarVictimWeight</Label>
-    <String>[ICON=Stat_Temp_Icon] 戦争中の他者への怒り</String>
+    <String>[ICON=Stat_Temp_Icon] 戦争時に他国の怒りを招く</String>
   </StringTable>
 
   <StringTable>
@@ -429,7 +429,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_DiplomaticTradeOfferValueMultMinors</Label>
-    <String>[ICON=Stat_Temp_Icon] 対小規模外交貿易価値</String>
+    <String>[ICON=Stat_Temp_Icon] 小規模種族との 外交取引価値</String>
   </StringTable>
 
   <StringTable>
@@ -499,27 +499,27 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_EleriumNet</Label>
-    <String>[ICON=Stat_Elerium_Icon] エレリウム正価</String>
+    <String>[ICON=Stat_Elerium_Icon] エレリウム純増</String>
   </StringTable>
 
   <StringTable>
     <Label>STATNAME_DurantiumNet</Label>
-    <String>[ICON=Stat_Durantium_Icon] デュランティウム正価</String>
+    <String>[ICON=Stat_Durantium_Icon] デュランティウム純増</String>
   </StringTable>
 
   <StringTable>
     <Label>STATNAME_AntimatterNet</Label>
-    <String>[ICON=Stat_Antimatter_Icon] 反物質正価</String>
+    <String>[ICON=Stat_Antimatter_Icon] 反物質純増</String>
   </StringTable>
 
   <StringTable>
     <Label>STATNAME_PromethionNet</Label>
-    <String>[ICON=Stat_Promethion_Icon] プロメシオン正価</String>
+    <String>[ICON=Stat_Promethion_Icon] プロメシオン純増</String>
   </StringTable>
 
   <StringTable>
     <Label>STATNAME_ThuliumNet</Label>
-    <String>[ICON=Stat_Thulium_Icon] ツリウム正価</String>
+    <String>[ICON=Stat_Thulium_Icon] ツリウム純増</String>
   </StringTable>
 
 	<StringTable>
@@ -549,7 +549,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_StrategicRepair</Label>
-    <String>[ICON=Stat_Ship_Maintenance_Icon] 戦略的修理</String>
+    <String>[ICON=Stat_Ship_Maintenance_Icon] 戦略修理</String>
   </StringTable>
 
   <StringTable>
@@ -774,7 +774,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_MaxManufacturing</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 全製造</String>
+    <String>[ICON=Stat_Manufacturing_Icon] 全生産</String>
   </StringTable>
 
   <StringTable>
@@ -899,7 +899,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_PointDamageWeapon</Label>
-    <String>[ICON=PointDamageIcon] ポイントダメージ</String>
+    <String>[ICON=PointDamageIcon] 対ポイントディフェンスダメージ</String>
   </StringTable>
 
   <StringTable>
@@ -927,16 +927,16 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
 	<StringTable>
 		<Label>STATNAME_BeamAccuracy</Label>
-		<String>[ICON=BeamAccuracyIcon] ビームの精度</String>
+		<String>[ICON=BeamAccuracyIcon] ビーム命中率</String>
 	</StringTable>
 	
   <StringTable>
     <Label>STATNAME_KineticAccuracy</Label>
-    <String>[ICON=KineticAccuracyIcon] キネティックの精度</String>
+    <String>[ICON=KineticAccuracyIcon] キネティック命中率</String>
   </StringTable>
   <StringTable>
     <Label>STATNAME_MissileAccuracy</Label>
-    <String>[ICON=MissileAccuracyIcon] ミサイルの精度</String>
+    <String>[ICON=MissileAccuracyIcon] ミサイル命中率</String>
   </StringTable>
   <StringTable>
     <Label>STATNAME_BeamAttack</Label>
@@ -960,7 +960,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>STATNAME_IgnorePoint</Label>
-    <String>[ICON=PointDamageIcon] ポイントを無視</String>
+    <String>[ICON=PointDamageIcon] ポイントディフェンス無視</String>
   </StringTable>
   <StringTable>
     <Label>STATNAME_ShieldStrength</Label>
@@ -1112,7 +1112,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
 	<StringTable>
 		<Label>MODIFIERTARGETNAME_Faction</Label>
-		<String>派閥</String>
+		<String>勢力</String>
 	</StringTable>
 	
 	<StringTable>
@@ -1122,7 +1122,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 	
 	<StringTable>
 		<Label>MODIFIERTARGETNAME_Colony</Label>
-		<String>コロニー船</String>
+		<String>コロニー</String>
 	</StringTable>
 	
 	<StringTable>
@@ -1314,9 +1314,9 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATDEC_SecurityLevel</Label>
-    <String>防諜諜報員は、 我々の技術を 盗もうとする国内外の 脅威から我々を守ることに 専念する。 統治画面でリーダーを 一時的に割り当てて警戒を 強化することもできる。
+    <String>防諜を担当する諜報員は、 我々の技術を 盗もうとする国内外の 脅威から文明を守ります。 統治画面で一時的に リーダーを割り当てると、 警戒を強められます。
 
-      防諜により多くの市民を 割り当てると、 他国の 諜報員による技術窃盗を 遅らせたり 防いだりできる。</String>
+      防諜に割り当てる市民を 増やせば、 異文明の 諜報員による技術窃盗を 遅らせたり 防いだりできます。</String>
   </StringTable>
 
   <StringTable>
@@ -1381,7 +1381,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_Garrisons</Label>
-    <String>[ICON=Stat_Defending_Legion_Icon] 駐屯地</String>
+    <String>[ICON=Stat_Defending_Legion_Icon] 守備隊</String>
   </StringTable>
 
   <StringTable>
@@ -1391,7 +1391,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATDEC_LegionsAvailable</Label>
-    <String>惑星への侵攻、 または将軍と共に 自国惑星の防衛に 使用できる軍団</String>
+    <String>惑星の侵攻や、 将軍とともに自国の惑星を 守るために使える軍隊</String>
   </StringTable>
 
   <StringTable>
@@ -1923,12 +1923,12 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>STATNAME_CanSupplySocial</Label>
-    <String>[ICON=CanSupplySocial_Icon] 過剰社交生産</String>
+    <String>[ICON=CanSupplySocial_Icon] 余剰社会生産</String>
   </StringTable>
 
   <StringTable>
     <Label>STATNAME_CanSupplyMilitary</Label>
-    <String>[ICON=CanSupplyMilitary_Icon] 過剰軍事生産</String>
+    <String>[ICON=CanSupplyMilitary_Icon] 余剰軍事生産</String>
   </StringTable>
 
   <StringTable>

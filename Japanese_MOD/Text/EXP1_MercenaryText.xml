@@ -46,7 +46,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary03_Dec</Label>
-    <String>ケイン・ルーインの 魅力的な笑顔に誘われて、 多くの者が未知への 無謀な冒険に彼と共に 乗り出してきた。 彼の船は武装しているが、 本当の強みは、 航続距離の短い艦船の 艦隊を 支援できることにある。 名前もぴったりで、 彼の「護衛」の何隻かは、 航海のたびに決まって 交換が必要になる。</String>
+    <String>ケイン・ルーインの 魅力的な笑顔に誘われ、 多くの者が彼とともに 未知へ無謀な冒険に 乗り出した。 彼の船は武装しているが、 真価は航続距離の短い艦で 編成された艦隊を 支援できることにある。 船の名も実にふさわしい。 帰還するたび、 「護衛」のうち何隻かは 補充が 必要になるのだから。</String>
   </StringTable>
  
   <StringTable>
@@ -84,7 +84,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier1Mercenary05_ShortDec</Label>
     <String>[ICON=ImmuneToNebula] 星雲の影響を受けない
-[ICON=Stat_Special_Icon] 海賊に無視される</String>
+[ICON=Stat_Special_Icon] 海賊の攻撃を受けない</String>
   </StringTable>
  
   <StringTable>
@@ -110,7 +110,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary07_Dec</Label>
-    <String>シザー・セインは 思索家である。 スカウトにはセンサーが 必要だ、 と彼は考える。 それも大量に。 だがスカウトはいつも 小型の船を使う。 シザー・セインの名案は、 貨物船体にセンサー機器を 詰め込むことだった。 シザー・セインはこの アイデアを 誇りにしている。</String>
+    <String>シザー・セインは 思索家だ。 偵察船にはセンサーが 必要だ、 と彼は考える。 それも大量に。 ところが偵察船はいつも 小型だ。 そこで、 貨物船の船体に センサー機器を 詰め込む名案を 思いついた。 シザー・セインはこの案を 誇りにしている。</String>
   </StringTable>
  
   <StringTable>
@@ -130,7 +130,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary08_ShortDec</Label>
-    <String>[ICON=Mining_Icon] 駐留している 採掘宇宙基地の資源の 収量+100%。</String>
+    <String>[ICON=Mining_Icon] +100% 駐留先の採掘宇宙基地の 資源収量。</String>
   </StringTable>
  
   <StringTable>
@@ -145,7 +145,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary09_ShortDec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している宇宙基地の 毎ターンの 影響力+100%。</String>
+    <String>[ICON=InfluenceGrowth_Icon] +100% 駐留先の宇宙基地の 毎ターンの影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -160,7 +160,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary10_ShortDec</Label>
-    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲 +3。</String>
+    <String>[ICON=AreaofEffectIcon] +3 駐留先の宇宙基地の 効果範囲。</String>
   </StringTable>
  
   <StringTable>
@@ -176,7 +176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier1Mercenary11_ShortDec</Label>
     <String>[ICON=CanColonizeIcon] より多くの入植者を運べる
-[ICON=Stat_Manufacturing_Icon] この船で建設した コロニーの 原料生産量+20%。</String>
+[ICON=Stat_Manufacturing_Icon] +20% この船で開拓した コロニーの原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary12_ShortDec</Label>
-    <String>[ICON=CanColonizeIcon] 極限の水生、 氷結、 砂漠の惑星を コロニー化できる</String>
+    <String>[ICON=CanColonizeIcon] 海洋型・氷結型・砂漠型の 極限惑星を コロニー化できる</String>
   </StringTable>
  
   <StringTable>
@@ -206,7 +206,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary15_ShortDec</Label>
-    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+5。</String>
+    <String>[ICON=Stat_Raw_Productive_Icon] +5 駐留先の惑星の 原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -216,12 +216,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary16_Dec</Label>
-    <String>T'y't'n'lpは、 外縁部出身の、 母音を持たない謎の 種族だ。 強力な製造技術を備えた 船を与えられ、 彼女は同胞のために 新たな母音の供給源を 探す任務に送り出された。 今では故郷から遠く離れた 地で立ち往生し、 なんとか生計を 立てるために船の能力を 売っている。</String>
+    <String>T'y't'n'lpは、 銀河外縁部に住む、 母音を持たない謎の種族の 出身だ。 強力な製造技術を備えた 船を与えられ、 同胞のために新たな母音の 供給源を探す任務に 送り出された。 今では故郷から遠く離れた 地で立ち往生し、 なんとか生計を 立てるため、 船の能力を 売り込んでいる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier1Mercenary16_ShortDec</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+15%。</String>
+    <String>[ICON=Stat_Manufacturing_Icon] +15% 駐留先の惑星の製造。</String>
   </StringTable>
  
   <StringTable>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary17_ShortDec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+    <String>[ICON=Stat_Research_Icon] +5 駐留先の惑星の 研究ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -251,7 +251,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary18_ShortDec</Label>
-    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 士気ポイント+5。</String>
+    <String>[ICON=ApprovalStatIcon] +5 駐留先の惑星の 士気ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -266,7 +266,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary19_ShortDec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+    <String>[ICON=Stat_Credits_Icon] 駐留先の惑星に 毎ターン+5 クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -292,7 +292,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary21_Dec</Label>
-    <String>資源の分布が極端に偏った 惑星の 出身である クアレン・ドッグの 一族は、 門の外にいる蛮族から富を 守ってきた長い経験を 持つ。 その専門知識を宇宙に 持ち込んだことは クアレンにとって大いに 役立ち、 防御の改良に 対する 偏執的なこだわりは、 驚くほど回復力の 高い小型軍艦を 生み出した。</String>
+    <String>クアレン・ドッグの 一族は、 資源が極端に 偏在する惑星の出身で、 門の外の蛮族から富を 守ってきた長い経験を 持つ。 その知識は宇宙でも大いに 役立ち、 防御強化への執着から、 驚くほど打たれ 強い小型軍艦が生まれた。</String>
   </StringTable>
  
   <StringTable>
@@ -377,7 +377,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1Mercenary26_ShortDec</Label>
-    <String>[ICON=BeamAugmentIcon] 自身と艦隊の全艦船に +50% ビーム攻撃。
+    <String>[ICON=BeamAugmentIcon] +50% 自艦と同じ艦隊の全艦船の ビーム攻撃。
 [ICON=Stat_Planetary_Defense_Icon] 高い防御とHP。</String>
   </StringTable>
  
@@ -410,8 +410,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary04_ShortDec</Label>
-    <String>[ICON=StarbaseSupport] 建造時に即座に 影響力ポイント+100。
-[ICON=InfluenceGrowth_Icon] 以後、 毎ターンの 影響力+100%。</String>
+    <String>[ICON=StarbaseSupport] 建造時に即座に+100 影響力ポイント。
+[ICON=InfluenceGrowth_Icon] 以後、 毎ターン+100% 影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -427,7 +427,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier2Mercenary05_ShortDec</Label>
     <String>[ICON=Stat_Credits_Icon] 通常の2倍の収益を 生む貿易ルートを 開設する。
-[ICON=Stat_Special_Icon] 破壊されると母星で 再スポーンする。</String>
+[ICON=Stat_Special_Icon] 貿易ルートが途絶えると 母星に再出現する。</String>
   </StringTable>
  
   <StringTable>
@@ -457,7 +457,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary07_ShortDec</Label>
-    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 支持率+100%。</String>
+    <String>[ICON=ApprovalStatIcon] +100% 駐留先の惑星の支持率。</String>
   </StringTable>
  
   <StringTable>
@@ -467,12 +467,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary08_Dec</Label>
-    <String>同族の大半と同じく、 ひどく人口過密な 惑星出身の カリ・ダトゥンは、 効率化の専門家に 成長した。 銀河にははるかに無駄の 多い人々があふれていると 知った彼女は、 いまでは費用を払える者に 専門知識を売っており、 駐留した惑星の経済出力を 高める。</String>
+    <String>同族の大半と同じく、 ひどく人口過密な惑星で 育ったカリ・ダトゥンは、 効率化の専門家になった。 銀河にはずっと無駄の 多い人々があふれていると 知り、 いまは報酬を払える者に 専門知識を提供し、 赴任先の惑星の経済を 活性化させている。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier2Mercenary08_ShortDec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+    <String>[ICON=Stat_Credits_Icon] 駐留先の惑星に 毎ターン+5 クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -487,7 +487,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary09_ShortDec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+    <String>[ICON=Stat_Research_Icon] +5 駐留先の惑星の 研究ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -497,12 +497,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary10_Dec</Label>
-    <String>グフフフフフフスクはとにかくクールだ。 誰もがそれを知っていて、 誰もが 彼のそばにいたがる。 グフフフフフフスクのそばにいる者は誰でも、 彼の存在によって クールになる。 ただし、 彼が去ると 決める日をずっと恐れ 続けることになる。</String>
+    <String>グースクはとにかく クールだ。 誰もがそれを知っていて、 誰もが 彼のそばにいたがる。 グースクのそばにいる者は 誰でも、 彼のおかげで クールになる。 ただし、 彼が去ると決める日が 来るのをずっと 恐れることになる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier2Mercenary10_ShortDec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 毎ターンの 影響力+100%。</String>
+    <String>[ICON=InfluenceGrowth_Icon] +100% 駐留先の惑星の毎ターンの 影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -517,7 +517,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary11_ShortDec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 艦船が 駐留している[BR]コロニーの 基本影響力+150</String>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留中の艦船が [BR]コロニーに+150 基本影響力ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -626,7 +626,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary18_ShortDec</Label>
-    <String>[ICON=Moves_Icon] 艦隊の全艦船の 移動力+50%</String>
+    <String>[ICON=Moves_Icon] +50% 艦隊の全艦船の移動力</String>
   </StringTable>
  
   <StringTable>
@@ -641,7 +641,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary19_ShortDec</Label>
-    <String>[ICON=ShieldStrengthIcon] 艦隊の全艦船の シールド 防御+10(無償)</String>
+    <String>[ICON=ShieldStrengthIcon] +10 艦隊の全艦船の シールド防御(無償)</String>
   </StringTable>
  
   <StringTable>
@@ -656,8 +656,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary20_ShortDec</Label>
-    <String>[ICON=AllWeaponsIcon] 艦隊の全兵器の 射程+30%
-[ICON=AllWeaponsIcon] 艦隊の全兵器の 発射速度+30%。</String>
+    <String>[ICON=AllWeaponsIcon] +30% 艦隊の全兵器の射程
+[ICON=AllWeaponsIcon] +30% 艦隊の全兵器の発射速度。</String>
   </StringTable>
  
   <StringTable>
@@ -672,8 +672,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary21_ShortDec</Label>
-    <String>[ICON=BeamAugmentIcon]  艦隊の全艦船の 回避率+30%
-[ICON=BeamAugmentIcon]  艦隊の全兵器の 命中率+30%。</String>
+    <String>[ICON=BeamAugmentIcon]  +30% 艦隊の全艦船の回避率
+[ICON=BeamAugmentIcon]  +30% 艦隊の全兵器の命中率。</String>
   </StringTable>
  
   <StringTable>
@@ -683,7 +683,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary22_Dec</Label>
-    <String>十数年前、 イリアのコロニーは、 マスドライバーを装備した 傭兵艦隊によって 宇宙から殲滅された。 復讐を誓った バン・ソートは、 船に試作の 慣性減衰フィールドを 取り付け、 悪党どもを 追い詰めるため傭兵の 世界に潜入した。</String>
+    <String>12年前、 イリアのコロニーは マスドライバーを装備した 傭兵艦隊に 軌道上から 壊滅させられた。 復讐を誓った バン・ソールトは、 艦に試作の 慣性減衰フィールドを 取り付け、 仇を追うため傭兵の世界に 潜り込んだ。</String>
   </StringTable>
  
   <StringTable>
@@ -703,7 +703,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary23_ShortDec</Label>
-    <String>[ICON=StatTooltipBreakdown_Military_Icon] 駐留している惑星の 軍事生産+100%。</String>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] +100% 駐留先の惑星の軍事生産。</String>
   </StringTable>
  
   <StringTable>
@@ -713,12 +713,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2Mercenary24_Dec</Label>
-    <String>話している相手が本物の エヴェロン・マーシャかどうかを見分けるのは難しい。 変装の達人であり、 おとりや影武者、 ドローンを身代わりに 使うことで 知られるマーシャの 慎重さは、 むしろ向こう見ずな 攻撃性で知られる傭兵の 世界では珍しい存在だ。 とはいえ人気は高い。 彼女の船スコウは、 戦闘の残骸を サルベージできるからだ。</String>
+    <String>話している相手が本物の エヴェロン・マーシャかどうかは見分けにくい。 彼女は変装の達人で、 おとりや影武者、 ドローンも身代わりに 使う。 向こう見ずな者が 多い傭兵の世界では 珍しいほど慎重だが、 人気は高い。 愛船スコウが戦闘後の 残骸を回収できるからだ。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier2Mercenary24_ShortDec</Label>
-    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避[BR]戦闘で 生存すると クレジット+250</String>
+    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避率[BR]戦闘を 生き延びるたびに+250 クレジット</String>
   </StringTable>
  
   <StringTable>
@@ -733,7 +733,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary01_ShortDec</Label>
-    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+100%。</String>
+    <String>[ICON=AreaofEffectIcon] +100% 駐留先の宇宙基地の 効果範囲。</String>
   </StringTable>
  
   <StringTable>
@@ -778,7 +778,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary04_ShortDec</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+25%。</String>
+    <String>[ICON=Stat_Manufacturing_Icon] +25% 駐留先の惑星の製造。</String>
   </StringTable>
  
   <StringTable>
@@ -793,7 +793,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary05_ShortDec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究+25%。</String>
+    <String>[ICON=Stat_Research_Icon] +25% 駐留先の惑星の研究。</String>
   </StringTable>
  
   <StringTable>
@@ -803,12 +803,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary06_Dec</Label>
-    <String>ベルム選帝侯は物事の 進め方を心得ている。 才ある政治家を 輩出してきた長い家系の 最新の当主であり、 彼女が穏やかに 数言かけるだけで、 ほぼどんな当事者同士でも 互いに利益のある合意に 至る。 あるいは少なくとも、 彼女の利益になる合意に。</String>
+    <String>ベルム選帝侯は物事の 進め方を心得ている。 才ある政治家の系譜を 継ぐ彼女が穏やかに 言葉をかけるだけで、 ほぼどんな当事者同士でも 互いに利益のある合意に 至る。 あるいは少なくとも、 彼女の利益になる合意に。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier3Mercenary06_ShortDec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+25%。</String>
+    <String>[ICON=Stat_Credits_Icon] +25% 駐留先の惑星の毎ターンの クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -818,12 +818,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary07_Dec</Label>
-    <String>古代のプリカーサーの ナノテクノロジーを用いた 強力な生産モジュールを 備えた船ストレイザーと、 その船長LKシースは、 とにかく早くもっと 多くを、 と事情を問わず 求める銀河の各地で 引っ張りだこだ。</String>
+    <String>ストレイザーは、 プリカーサーの 古代ナノ技術を用いた 強力な生産モジュールを 備える。 今すぐ生産を増やしたい、 細かいことは 聞かないという地域では、 この艦と船長の LKシースは 引っ張りだこだ。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tier3Mercenary07_ShortDec</Label>
-    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+10%。</String>
+    <String>[ICON=Stat_Raw_Productive_Icon] +10% 駐留先の惑星の 原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -838,7 +838,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary08_ShortDec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 基本影響力+250ポイント、 +100% 毎ターンの影響力。</String>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留先の惑星に+250 基本影響力ポイント、 +100% 毎ターンの影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -848,7 +848,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary09_Dec</Label>
-    <String>ジャットは、 共生ネットワーク・リンクを自らの体に組み込んだ傭兵部族の名目上のリーダーだ。 この処置によって彼らは 非常に 優秀な戦闘機 パイロットになっただけでなく、 互いにかなりうまくやっていけるようにもなった。 そのため群れ 長ジャットは、 空母リンクド・エリーにより多くの仲間を詰め込むことができる。</String>
+    <String>ジャットは、 共生ネットワーク接続を 体に組み込んだ傭兵部族の 名目上の指導者だ。 その処置は彼らを 優秀な戦闘機 パイロットにしたうえ、 仲間同士の仲も良くした。 おかげで群長ジャットは、 空母リンクド・エリーにより多くの仲間を乗せられる。</String>
   </StringTable>
  
   <StringTable>
@@ -881,7 +881,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary11_Dec</Label>
-    <String>子どものころに海賊に 捕らえられた ウラル・ストラテゴは、 生涯をアンダーワールドで 過ごし、 その中で成り上がって 銀河で最も 恐れられる傭兵の 一人となった。 傭兵の暮らしがいかに 切り詰めたものかを 熟知しており、 彼の船フィッシャーは 驚くほど効率的で、 必要最低限の 兵站支援しか 必要としない。</String>
+    <String>子どものころに海賊に 捕らえられた ウラル・ストラテゴは、 裏社会で生き抜き、 銀河で最も 恐れられる傭兵の 一人にのし上がった。 傭兵稼業の台所事情を 熟知しており、 その艦フィッシャーは 驚くほど効率がよく、 ごくわずかな兵站支援で 運用できる。</String>
   </StringTable>
  
   <StringTable>
@@ -978,7 +978,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3Mercenary17_Dec</Label>
-    <String>レスマン神父は アンダーワールドの 有名人で、 争いの絶えないこの銀河で 家族を失った子供たちの 面倒を見ている。 ただし、 まったくの 利他心からというわけではないことは言っておかねばならない。 彼は子供たちを使って、 自らの艦ウィローの 艦隊シールド発生装置の 世話をさせているのだ。 戦争を 終わらせることはできなくとも、 傭兵として働くことで、 親を失って育つ子供がこれ 以上増えないようにすることはできる、 と彼らは考えている。</String>
+    <String>レスマン神父は裏社会の 有名人で、 戦乱の銀河で家族を失った 子どもたちの面倒を 見ている。 もっとも、 善意だけでやっているわけではない。 子どもたちには、 愛船ウィローの 艦隊シールド発生装置の 管理を任せている。 傭兵として戦争を 終わらせることはできなくとも、 親を失う子どもを 減らそうと努めている。</String>
   </StringTable>
  
   <StringTable>

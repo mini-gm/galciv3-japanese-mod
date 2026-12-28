@@ -26,7 +26,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>PirateColony_MegaEvent_Message_Response3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>結構。 この哀れなコロニーは 艦隊の訓練演習に使える。 海賊の 群れがいなくなったところで、 誰も惜しみはしない。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+      <Text>結構。 この哀れなコロニーを 標的に艦隊の 訓練ができる。 海賊の 群れがいなくなったところで、 誰も惜しみはしない。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

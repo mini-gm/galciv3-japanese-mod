@@ -18,7 +18,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ActiveCore_Name</Label>
-    <String>[ICON=Active_Core_Icon] 活動的な核</String>
+    <String>[ICON=Active_Core_Icon] 活発な核</String>
   </StringTable>
  
   <StringTable>
@@ -63,7 +63,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BreadBasketWorld_Dec</Label>
-    <String>食料と人口を増やすのに 最適な惑星。</String>
+    <String>食料の生産と人口の増加に 最適な惑星。</String>
   </StringTable>
  
   <StringTable>
@@ -93,7 +93,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ThinAtmosphereWorld_Dec</Label>
-    <String>食料を育てるには 最適だが、 人口を 育てるにはあまり 向いていない。</String>
+    <String>作物の栽培には最適だが、 人口増加にはあまり 向いていない。</String>
   </StringTable>
  
   <StringTable>

@@ -29,7 +29,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>HyperGateCoreEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 全艦船の移動力+5%。</String>
+    <String>+25 慈悲、 +5% 移動力(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PromethionCleanserEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 +5 プロメシオン、 全艦船の航続距離+5%。</String>
+    <String>+25 慈悲、 +5 プロメシオン、 +5% 航続距離(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -234,7 +234,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlasmaArcEvent_Name</Label>
-    <String>プラズマ・アーチ</String>
+    <String>プラズマアーク</String>
   </StringTable>
  
   <StringTable>
@@ -400,7 +400,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AncientDefenseSystemEvent_Neutral_Bonus_Dec</Label>
-    <String>+25 実用主義、 全コロニーの 惑星抵抗力+5%、 古代防衛システム部品。</String>
+    <String>+25 実用主義、 +5% 惑星の 抵抗力(全コロニー)、 古代の防衛システムの 部品。</String>
   </StringTable>
  
   <StringTable>
@@ -410,7 +410,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AncientDefenseSystemEvent_Merciless_Bonus_Dec</Label>
-    <String>+25 悪意、 より強力な古代防衛 システムの部品</String>
+    <String>+25 悪意、 より強力な古代の 防衛システムの部品</String>
   </StringTable>
  
   <StringTable>
@@ -435,7 +435,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AntimatterWeaponCEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 +5 反物質、 全コロニーで +5% 製造</String>
+    <String>+25 慈悲、 +5 反物質、 +5% 製造(全コロニー)</String>
   </StringTable>
  
   <StringTable>
@@ -455,7 +455,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AntimatterWeaponCEvent_Merciless_Bonus_Dec</Label>
-    <String>+25 悪意、 +5 反物質、 全艦船の ミサイル攻撃+5%。</String>
+    <String>+25 悪意、 +5 反物質、 +5% ミサイル攻撃(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -500,7 +500,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DefenceDronePodEvent_Merciless_Bonus_Dec</Label>
-    <String>+25 悪意、 全艦船の ミサイル攻撃+5%。</String>
+    <String>+25 悪意、 +5% ミサイル攻撃(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -615,7 +615,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AtomicPolorizerEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 全艦船の装甲値+5%。</String>
+    <String>+25 慈悲、 +5% 装甲値(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -660,7 +660,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorBio-ReplicatorEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 施設「プリカーサー・バイオレプリケーター」、 全コロニーで +5% 食料</String>
+    <String>+25 慈悲、 施設「プリカーサー・バイオレプリケーター」、+5% 食料(全コロニー)</String>
   </StringTable>
  
   <StringTable>
@@ -680,7 +680,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorBio-ReplicatorEvent_Merciless_Bonus_Dec</Label>
-    <String>+25 悪意、 プリカーサー・バイオレプリケーター施設、 兵士能力+5%。</String>
+    <String>+25 悪意、 施設「プリカーサー・バイオレプリケーター」、+5% 軍務。</String>
   </StringTable>
  
   <StringTable>
@@ -690,7 +690,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ElementalExtractorEvent_Dec</Label>
-    <String>偵察隊の1隻が、 外縁の星系で謎の アーティファクトを 見つけました。 貴金属をすばやく探し 当てて 抽出できる 採掘道具のようです。 使うには大量の動力が 必要ですが、 惑星施設として 設置することは 十分可能です。 あるいは、 分解して秘密の一部を 解き明かすこともできます。</String>
+    <String>偵察艦の1隻が、 恒星系の外縁部で謎の アーティファクトを 見つけました。 貴金属をすばやく探し 当てて 採掘できる 装置のようです。 使うには大量の動力が 必要ですが、 惑星施設として 設置することは 十分可能です。 あるいは、 分解して秘密の一部を 解き明かすこともできます。</String>
   </StringTable>
  
   <StringTable>
@@ -705,7 +705,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ElementalExtractorEvent_Benevolent_Bonus_Dec</Label>
-    <String>+25 慈悲、 全採掘基地の資源+5%。</String>
+    <String>+25 慈悲、 +5% 資源(全採掘基地)。</String>
   </StringTable>
  
   <StringTable>
@@ -770,7 +770,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorFabricatorEvent_Merciless_Bonus_Dec</Label>
-    <String>+25 悪意、 造船所の建造を 強化する プリカーサー・ファブリケーター施設。</String>
+    <String>+25 悪意、 造船所での生産を 強化する 施設「プリカーサー・ファブリケーター」。</String>
   </StringTable>
  
   <StringTable>

@@ -48,11 +48,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PirateSensorMastery1_Dec</Label>
-    <String>寄せ集めの 科学会計士たちが、 最先端の センサー・システムで 経費を削減しようと手を 組んだとき、 彼らに勝算があると信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑った。 つばを 吐きかける者もいた。 だが、 彼らはあらゆる予想を 覆し、 なんとかそれをやってのけた。 そして我々は皆、 その恩恵にあずかることになる。</String>
+    <String>寄せ集めの 科学者兼会計士たちが、 最先端の センサー・システムの 経費を削減しようと手を 組んだとき、 成功を信じた 者はほとんどいなかった。 多くの者が 公然とあざ笑い、 つばを 吐きかける者さえいた。 それでも、 どうにかやり遂げた。 今度は我々全員がその 恩恵にあずかる。</String>
   </StringTable>
   <StringTable>
     <Label>PirateTargetingSupport_Dec</Label>
-    <String>戦術センサーの改良を サポートモジュールに 応用した。 これにより、 1隻の艦船で艦隊全体に 同じセンサー命中率と 回避のボーナスを 与えられる。</String>
+    <String>戦術センサーの改良を 支援モジュールに 応用した。 これにより、 1隻の艦船で艦隊全体に 同じ命中率と回避の ボーナスを与えられる。</String>
   </StringTable>
   <StringTable>
     <Label>PirateSupportFieldGeneration_Dec</Label>
@@ -64,7 +64,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PirateInterstellarLogistics_Dec</Label>
-    <String>艦船を建造することと、 それを動かし 続けることはまったく別の 話だ。 燃料、 弾薬、 人員のいずれを補給し 続けるにしても、 深宇宙を航行する艦を 稼働させ続けるために、 舞台裏では膨大な作業が 行われている。 もちろん、 どれも 面白いものではない。 兵站将校は、 まず出会うことのないほど 退屈な人々だ。 だが、 必要悪である。</String>
+    <String>艦船を建造することと、 稼働させ 続けることはまったく別の 話だ。 深宇宙を航行する艦には 燃料や弾薬、 人員が必要で、 その補給には膨大な裏方の 作業がある。 もちろん、 どれも面白くはない。 兵站将校は出会う者の 中でもとびきり退屈な 連中だ。 だが、 必要悪である。</String>
   </StringTable>
   <StringTable>
     <Label>PirateWeaponsSystemsTech_Dec</Label>

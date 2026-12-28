@@ -9,13 +9,13 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>LandRush_MegaEvent_Message_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>奇妙な知らせです。 銀河の 反対側にある 独立研究施設が、 新しいテラフォーミング 技術の実験を 行っていました。 何らかの事故で、 施設は完全に 破壊されました。 その衝撃波は銀河中に 広がり、 それまで死の 惑星だったいくつもの 惑星を、 居住可能な惑星に 変えました。</Text>
+      <Text>奇妙な知らせです。 銀河の 反対側にある 独立研究施設が、 新しいテラフォーミング 技術の実験を 行っていました。 何らかの事故で、 施設は完全に 破壊されました。 その衝撃波は銀河中に 広がり、 それまで死の 世界だったいくつもの 惑星を、 居住できる環境に 変えました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>LandRush_MegaEvent_Message_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>偉大な頭脳を失ったのは 惜しまれる。 だが、 新たな惑星には必ず彼らの 名を刻もう。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+      <Text>偉大な頭脳を失ったのは 惜しまれる。 だが、 新たな惑星で彼らの功績が 忘れられないようにしよう。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

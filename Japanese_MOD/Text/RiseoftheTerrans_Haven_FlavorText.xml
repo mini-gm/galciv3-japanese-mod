@@ -45,7 +45,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_NewAdvisor-1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>おや、 どうやら「ユーモアの センス」の AI開発はすべて 無駄になりそうですね。
+      <Text>おや、 どうやらAIに 「ユーモアのセンス」を 持たせようとした努力は、 すべて 無駄になりそうですね。
 現在、 完成したコロニー船2隻が 軌道上でご命令を 待っています。 また、 新しい旗艦には、 宇宙空間の 脅威をより正確に 評価できるという 新しい「試作型調査 モジュール」が 搭載されたと 聞いています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -66,7 +66,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Haven_NewAdvisor-2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>彼らは、 私が24時間体制であなたを補佐できることを望んでおり、 実験の 邪魔をしたくないそうです。
-ですが、 私がうまくいけば、 新たに出会う種族に 売る技術がまた 一つ増えると 期待しているのでしょう。</Text>
+ですが、 私が期待どおりに働けば、 新たに出会う種族に 売る技術がまた 一つ増えると 期待しているのでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -299,7 +299,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>コロニー船が アルファ・ケンタウリへの 着陸に成功しました。
 
-初期の報告によれば、 居住は可能なものの、 期待していたほどの 惑星ではないようです。 大部分が砂漠で、 食料の栽培は 難しいでしょう。</Text>
+初期の報告によれば、 居住は可能なものの、 期待していたほどの 惑星ではないようです。 大部分が砂漠で、 作物の栽培は 難しいでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -342,7 +342,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-1_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>アルファ・ケンタウリから 最新の報告が届きました。
-一部の入植者が、 保護されている帯水層に 井戸を 掘っていたようです。 コロニー統治者が数名を 逮捕しましたが、 微生物を守るために 生き延びようと 必死な人々を罰すれば、 本格的な 反乱につながるのではないかと強く懸念しています。</Text>
+一部の入植者が、 保護されている帯水層に 井戸を 掘っていたようです。 コロニー統治者が数名を 逮捕しましたが、 微生物の保護を理由に、 生き延びようと 必死な人々を罰すれば、 本格的な 反乱につながるのではないかと強く懸念しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -362,8 +362,8 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Haven_ColonizeAlphaCentauriResult-2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>アルファ・ケンタウリから 最新の報告が届きました。
-最善を 尽くしたにもかかわらず、 地下水の生命体は 死滅しつつあるようです。 科学者たちは、 損傷は 取り返しがつかないと 見ています。
-統治者は、 損傷がもう避けられない 以上、 水を全面的に 利用する許可がほしいと 言っています。</Text>
+最善を 尽くしたにもかかわらず、 地下水の生命体は 死滅しつつあるようです。 科学者たちは、 生態系への被害は 取り返しがつかないと 見ています。
+統治者は、 すでに被害が出てしまった 以上、 水を全面的に 利用する許可がほしいと 言っています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -384,7 +384,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>アルファ・ケンタウリから 最新の報告が届きました。
 地下水の利用が現地の 生命体を 死滅させていることを、 科学者たちが 確認しました。
-環境保護を 重んじる人々のかなりの 割合が抗議を始めており、 給水設備への妨害工作の 報告まで上がっています。</Text>
+環境保護を重んじる人々の 多くが抗議を始めており、 給水設備への妨害工作の 報告まで上がっています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -403,7 +403,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_StellerGuild_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>事務総長、 分析官たちが、 お耳に入れておくべきだと 考える動きが 広がりつつあると 指摘しています。
+      <Text>事務総長、 ご注意いただきたい動きが 広がっていると、 分析官たちが 報告しています。
 不満を抱く一部の入植者が 「ステラー・ギルド」と 名乗る団体を 組織しはじめました。 彼らは地球がコロニー化の 過程を統制していることを 強く批判しています。 最も気がかりなのは、 地球にいる複数の 裕福な派閥から支援を 受けているらしいことです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -458,7 +458,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>科学者たちは、 これらが数千年にわたって 放置されてきたと 確信しているようです。
 
-ただし、 ほかの種族がこれらの 所有権を 主張してくることを、 近いうちに 心配しなければならなくなるかもしれません。 だからこそ、 彼らはできるだけ早く 宇宙基地を 建造したがっているのです。</Text>
+ただし、 近いうちに、 ほかの種族がこれらの 遺物を自分たちのものだと 主張してくるおそれがあります。 だからこそ、 彼らはできるだけ早く 宇宙基地を 建造したがっているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -523,7 +523,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>プロキシマ・ウルサエから 緊急の報告が届きました。
-かつてそこに住んでいた 種族は、 何らかの病気によって 滅んだことを科学者たちが 突き止めました。 現在は安全だと 考えていますが、 時間がたてば人間に 適応するかもしれないと 懸念しています。
+かつてそこに住んでいた 種族は、 何らかの病気によって 滅んだことを科学者たちが 突き止めました。 現在は安全だと 考えていますが、 時間がたてば病原体が 人間にも 感染するようになるかもしれないと懸念しています。
 ステラー・ギルドは、 これこそ地球による コロニー化の 運営がいかにお粗末かを 示すまた一つの例だと 主張しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -536,7 +536,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-2_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>変異する前に治療法を 見つけるよう科学者たちに 伝えろ。 ステラー・ギルドには、 地球がいなければこの 脅威の 存在すら 知らなかったはずだと 言ってやれ。</Text>
+      <Text>変異する前に治療法を 見つけるよう科学者たちに 伝えろ。 ステラー・ギルドには、 地球の調査がなければこの 脅威の 存在すら 知らなかったはずだと 言ってやれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -544,8 +544,8 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>RiseoftheTerrans_Haven_ColonizeProximaUrsaeResult-3_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>プロキシマ・ウルサエから 不穏な知らせが 届きました。
-どうやらかつてそこに 住んでいた種族は何らかの 病気によって 死滅しており、 その病気が人類にも 感染するよう 変異したようです。 科学者たちは治療法の 発見が近いと 考えていますが、 人口のほぼ50%が 発病しています。
-恒星ギルドは、 地球がこの脅威を 知りながら入植者に 隠していたと 主張しています。</Text>
+どうやらかつてそこに 住んでいた種族は何らかの 病気によって 死滅しており、 病原体が変異して人間にも 感染するようになったようです。 科学者たちは治療法の 発見が近いと 考えていますが、 人口のほぼ50%が 発病しています。
+ステラー・ギルドは、 地球がこの脅威を 知りながら入植者に 隠していたと 主張しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -618,7 +618,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
 
 また、 コロニー船で逃げた ステラー・ギルドの メンバーの多くは、 元入植者や 元軍人だったようです。
 
-情報部は、 彼らが近いうちに現実の 脅威になるのではないかと 懸念しています。</Text>
+情報部は、 彼らが近いうちに実際に 脅威となるのではないかと 懸念しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -639,7 +639,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ステラー・ギルドが軍艦の 建造を始めたとの報告を、 情報部が確認しました。 彼らは地球の干渉から身を 守るためだと 主張しています。
 
-しかし、 彼らが脅威を感じた 場合に、 我々のコロニーや 輸送艦にとって 危険な存在となるのに 必要なものを、 今や確実に 手にしています。</Text>
+しかし、 彼らが脅威を感じれば、 我々のコロニーや輸送艦を 危険にさらしかねません。 それだけの 戦力はすでにあります。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -665,7 +665,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_ColonizeHaven_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>何としても彼らとの接触を 避け、 自らの力で 進化させなければならない。
+      <Text>何としても彼らとの接触を 避け、 彼らが自力で発展するのを 見守らなければならない。
 [COLOR=BenevolentBlue](+25 慈悲)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -712,7 +712,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>実に痛ましいことだ。 野生で生き延びた 者がいる場合に備えて、 科学者たちに先住民の 治療法を探させろ。</Text>
+      <Text>実に痛ましいことだ。 集落の外で生き延びた 者がいる場合に備えて、 科学者たちに先住民の 治療法を探させろ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -727,7 +727,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ヘイヴンから気がかりな 知らせです。
 
-先住民を 利用しようとする試みは 失敗に終わったようです。 人間の病気のいくつかが 変異し、 現地の住民に 感染するようになったようです。
+先住民を 利用しようとする試みは 失敗に終わったようです。 人間の病気を 引き起こす複数の病原体が 変異し、 現地の住民にも 感染するようになったようです。
 
 病気は住民の 間にたちまち 広まりました。 最新の報告によると、 確認されている先住民は 全滅したとのことです。</Text>
     </FlavorTextOption>
@@ -741,7 +741,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_ColonizeHaven-3_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>まあいい。 安い労働力は 高望みだったようだが、 少なくともヘイヴンは 完全に誰にも 争われない領土になった。</Text>
+      <Text>まあいい。 安い労働力は 高望みだったようだが、 少なくともヘイヴンの 領有権を 争う相手はもういない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -918,9 +918,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>我々の艦船が 「宇宙怪獣」を追い詰め、 仕留めました。 驚くほど手強い 相手でした。
 
-しかし乗組員たちは非常に 懸念しています。 詳しく調べたところ、 まだ幼体だったようなのです。
+ところが、 詳しく調べたところ、 まだ幼体だったようなのです。
 
-母親が探しに 来るのではないかと、 ひどく心配しています</Text>
+乗組員たちは、 母親が探しに 来るのではないかと非常に 心配しています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -945,7 +945,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>RiseoftheTerrans_Haven_EverythingWillBeFineNow_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>多くの過ちを 犯したとはいえ、 ステラー・ギルドは 一つだけ正しかった。 人類はもはや 地球だけのものではないのだ。</Text>
+      <Text>多くの過ちを 犯したとはいえ、 ステラー・ギルドは 一つだけ正しかった。 人類はもう地球だけに 住んでいるわけではないのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

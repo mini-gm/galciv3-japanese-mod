@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_FACTION_TERRAN_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_FACTION_TERRAN_Dec</Label>
@@ -76,7 +76,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_FACTION_DRENGIN_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
   <StringTable>

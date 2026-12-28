@@ -11,7 +11,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ResearchMission_ShortDec</Label>
-    <String>外縁部への 調査ミッションに [BR]補助金を支給する。</String>
+    <String>外縁部への 研究ミッションに [BR]補助金を支給する。</String>
   </StringTable>
   <StringTable>
     <Label>ResearchMission_Mission_ShipDisplayName</Label>
@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ResearchMission_RewardAnomaly_Dec</Label>
-    <String>研究任務が完了し、 進行中の研究活動に 活かせる貴重な新知識が 得られた。 次の研究プロジェクトに 50技術ポイントを 追加した!</String>
+    <String>研究ミッションが完了し、 進行中の研究に 活かせる貴重な知識を 得ました。 次の研究 プロジェクトに50 技術ポイントを 追加しました!</String>
   </StringTable>
  
   <StringTable>
@@ -65,16 +65,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GemTrader_RewardAnomaly_Dec</Label>
-    <String>宝石トレーダーは、 デュランティウムと プロメシオンを [BR]ハーモニークリスタルと 交換することに 成功しました。</String>
+    <String>宝石トレーダーは、 デュランティウムと プロメシオンを [BR]ハーモニー・クリスタルと交換することに成功しました。</String>
   </StringTable>
  
   <StringTable>
     <Label>Xylology_Name</Label>
-    <String>木学遠征隊</String>
+    <String>木材学調査</String>
   </StringTable>
   <StringTable>
     <Label>Xylology_ShortDec</Label>
-    <String>希少樹木の進化特性を 研究している[BR]木学者 グループに資金援助する。 [BR]彼らはオーロラスの 苗木を持って [BR]戻ってくることを 約束している。</String>
+    <String>希少樹木の進化特性を 研究している[BR]木材学の 研究者たちに 資金援助する。 [BR]彼らはオーロラスの 苗木を持って [BR]戻ってくることを 約束している。</String>
   </StringTable>
   <StringTable>
     <Label>Xylology_Mission_ShipDisplayName</Label>
@@ -86,7 +86,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Xylology_RewardAnomaly_Dec</Label>
-    <String>木学者たちは、 オーロラス樹木園を 育てるのに 使用できる[BR]種子を持って 戻ってきました。</String>
+    <String>木材学の研究者たちが、 オーロラス樹木園を 造るのに使える[BR]種子を 持ち帰りました。</String>
   </StringTable>
  
   <StringTable>
@@ -107,7 +107,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Pilgrims_RewardAnomaly_Dec</Label>
-    <String>巡礼者たちは 長旅から戻り、 我々の影響力を広範囲に 広めました。 [BR]惑星はそれぞれ影響力を 大幅に拡大しました。</String>
+    <String>巡礼者たちは各地に我々の 影響力を広め、 長い旅から帰還しました。 [BR]我々の各惑星の影響力が 大幅に増えました。</String>
   </StringTable>
  
   <StringTable>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperSilicateMission_RewardAnomaly_Dec</Label>
-    <String>回収任務は成功し、 我々の文明が切実に 必要としていた ハイパーケイ酸塩を 得られた。</String>
+    <String>回収ミッションは成功し、 我々の文明が切実に 必要としていた ハイパーケイ酸塩を 獲得しました。</String>
   </StringTable>
  
   <StringTable>
@@ -145,11 +145,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HeliosOreScavengeMission_RewardAnomaly_Name</Label>
-    <String>スカベンジャーミッション完了</String>
+    <String>回収ミッション完了</String>
   </StringTable>
   <StringTable>
     <Label>HeliosOreScavengeMission_RewardAnomaly_Dec</Label>
-    <String>回収任務は成功し、 我々の文明が切実に 必要としていた ヘリオス鉱石を得られた。</String>
+    <String>回収ミッションは成功し、 我々の文明が切実に 必要としていた ヘリオス鉱石を 獲得しました。</String>
   </StringTable>
  
   <StringTable>
@@ -166,11 +166,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArnorSpiceScavangersMission_RewardAnomaly_Name</Label>
-    <String>スカベンジャーミッション完了</String>
+    <String>回収ミッション完了</String>
   </StringTable>
   <StringTable>
     <Label>ArnorSpiceScavangersMission_RewardAnomaly_Dec</Label>
-    <String>回収任務は成功し、 我々の文明が切実に 必要としていた アルノール・スパイスを 得られた。</String>
+    <String>回収ミッションは成功し、 我々の文明が切実に 必要としていた アルノール・スパイスを 獲得しました。</String>
   </StringTable>
  
   <StringTable>
@@ -179,7 +179,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HeadhunterMission_ShortDec</Label>
-    <String>やり手のスカウトマンが、 経費を払ってくれれば 銀河へ出向き、 我々の大義に 加わってくれる新たな 市民を見つけてくると 主張している。</String>
+    <String>やり手のリクルーターが、 経費を払ってくれれば 銀河へ出向き、 我々の大義に 加わってくれる新たな 市民を見つけてくると 主張している。</String>
   </StringTable>
   <StringTable>
     <Label>HeadhunterMission_Mission_ShipDisplayName</Label>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SalvageCrewMission_RewardAnomaly_Dec</Label>
-    <String>派遣したサルベージ隊が 艦船を発見し、 使用可能な状態に 修復することができた。</String>
+    <String>派遣したサルベージ隊が 艦船を発見し、 使用可能な状態に 修復できました。</String>
   </StringTable>
  
  

@@ -131,7 +131,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>乾いた陸地で食料を 育てるのは 不愉快な考えだが、 最新の 高度な 水耕栽培施設のおかげで、 平均的なトリアンの 食卓では違いに 気づくことはないはずだ。</Text>
+      <Text>乾いた陸で作物を 育てるなど気が 進まないが、 最新の 水耕栽培施設のおかげで、 普通の トリアンなら食べてもその 違いに気づかないはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -221,7 +221,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 湿らせる必要すらなく、 むしろそのことに 少々気取るようになっている。</Text>
+      <Text>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 濡らす必要すらなく、 今では手が濡れるのを少し 嫌がるほどだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -261,7 +261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまでイソギンチャクの 養殖に多くの容量を 無駄にしてきたが、 トリアンが 再び食べるようになったことで、 実質的な食料生産は 大きく伸びた。</Text>
+      <Text>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまで誰も 食べないイソギンチャクの 養殖に生産能力を 割いてきたが、 トリアンが 再び食べるようになり、 実質的な食料生産は 大きく伸びた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -361,7 +361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>この銀河に 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</Text>
+      <Text>この銀河にいるのが 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -391,7 +391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>癒やしの水の施設を 建造できるようになる</Text>
+      <Text>施設「癒やしの水」を 建設できるようになる</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -401,7 +401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>空気を呼吸する惑星でも 暮らせるようになったが、 我々は今も祖先の癒やしの 水を永遠に 恋い焦がれている。 今やその水を 新たな惑星へもたらし、 民が浸かって英気を 養えるようになった。</Text>
+      <Text>空気を吸って暮らす惑星に 住めるようになっても、 我々は祖先の癒やしの水を 恋しく思う。 今やその水を新たな惑星へ 運び、 民が浸かって英気を 養えるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -421,7 +421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>ウェルネス・フォールズの 施設を 建造できるようになる。</Text>
+      <Text>施設「ウェルネス・フォールズ」を建設できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -531,7 +531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>喜ばせ上手</Text>
+      <Text>喜ばせたがる民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -571,7 +571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>浄化の潮の施設を 建造できるようになる。</Text>
+      <Text>施設「浄化の潮」を 建設できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -601,7 +601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TORIAN</ListenerFaction>
       </Requirements>
-      <Text>何世代にもわたり、 トリアンは他の惑星に足と ヒレを踏み入れることを 夢見てきた。 その夢はいま 現実となった。 他の惑星に足が 踏み入れられ、 ヒレが浸されつつある。</Text>
+      <Text>何世代にもわたり、 トリアンは他の惑星に足を 踏み入れ、 ヒレを水に浸すことを 夢見てきた。 その夢は今や 現実となった。 他の惑星では、 もう足もヒレも 活躍している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

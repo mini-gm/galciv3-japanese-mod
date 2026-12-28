@@ -41,7 +41,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_TurnOneMessage2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>あなた方は危険な領域を 歩んでいます、 人間。 ですが少なくとも、 災厄の誘惑は 断ち切りました。 D.L. ブラッドリーが闇の中で 一人何をするか、 今なお恐れています。 ですが今のところ、 人類が新たな、 より安全な道を 歩んでいるのは 間違いありません。</Text>
+      <Text>あなた方は危険な領域を 歩んでいます、 人間。 ですが少なくとも、 ベインの誘惑は 断ち切りました。 D.L. ブラッドリーが闇の中で 一人何をするか、 今なお懸念しています。 ですが今のところ、 人類が新たな、 より安全な道を 歩んでいるのは 間違いありません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -56,7 +56,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>しません。 私達も 盲目ではありません。 ドレンジンがもたらす 危険は分かっています。 あなた方に再び彼らに 屈しろとは言いません。
 
-私達はあなた方と共に 立ち、 理性の声となりましょう。 あなた方がドレンジンと 対決する時、 全てを 危険にさらしてはならないからです。 私達はこの新たな未来を 今さら捨て去るには、 あまりに必死に 戦ってきたのです。</Text>
+私達はあなた方と共に 立ち、 冷静な判断ができるよう 助言しましょう。 あなた方がドレンジンと 対決する時、 全てを 危険にさらしてはならないからです。 この新たな未来を守ろうと 必死に戦ってきたのです。 今さら 手放すわけにはいきません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -88,7 +88,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_ScoutUnhide2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>まあ、 それならどうしようもないな。 射程内に艦が 入ったら交戦しろ。</Text>
+      <Text>まあ、 それならどうしようもないな。 偵察艦を射程に収めた 艦から攻撃しろ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -146,7 +146,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_ColonyUnhide3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>手強い 相手になるでしょう。 当面はあの惑星を 封鎖しておくことをお勧めします。 惑星から脱出しようとする エクスターミネーター艦を 仕留められるだけの 艦船で。
+      <Text>手強い 相手になるでしょう。 当面はあの惑星を 封鎖しておくことをお勧めします。 惑星から脱出しようとする エクスターミネーター艦を 迎撃できるだけの艦船を 配置しましょう。
 
 お待ちください。 セイランから通信が 入っています。</Text>
     </FlavorTextOption>
@@ -161,7 +161,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_ColonyUnhide4_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類よ。 私達もあのドレンジンの 惑星で同じ活動を 探知しました。 胞子ウイルスは吐き気を 催します。 おぞましい発明です。
+      <Text>人類よ。 私達もあのドレンジンの 惑星で同じ活動を 探知しました。 胞子ウイルスには 吐き気がします。 おぞましい発明です。
 
 それを排除するために、 同じくらいおぞましいことを企んでいないことを願います。</Text>
     </FlavorTextOption>
@@ -169,7 +169,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_ColonyUnhide4_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>実は企んでいなかったんだが、 そう思ってくれてありがとう。</Text>
+      <Text>そんなつもりはなかったが、 信用してくれてどうも。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_ColonyConquered_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>大佐! なぜあの 輸送船にあそこへの着陸を 命じたのですか!? 地表に降り立った人類は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
+      <Text>大佐! なぜあの 輸送艦にあそこへの着陸を 命じたのですか!? 地表に降り立った人類は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
 
 我々は 何ということを......</Text>
     </FlavorTextOption>
@@ -388,13 +388,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_DrenginBeat3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>お前たちを 根絶するつもりはない、 ドレンジン。 ここで止める。</Text>
+      <Text>お前たちを 根絶するつもりはない、 ドレンジン。 攻撃はここまでだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_DrenginBeat3_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>残酷なのはお前たちだ。 生かしておいてやる、 コナ卿。 覚えておけ。</Text>
+      <Text>残酷なのはお前たちだ。 生かしておいてやる、 ロード・コナ。 覚えておけ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_DrenginBeat5_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>許可しよう。</Text>
+      <Text>つないでくれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -433,7 +433,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_DrenginBeat6_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ケイシー大佐か? ドレンジンを止めたのは 見事だ。 最終的に奴らを滅ぼすと 決めるにせよ、 檻に閉じ 込めておくにせよ、 奴らは思いどおりの 場所にいる。</Text>
+      <Text>ケイシー大佐か? ドレンジンを止めたのは 見事だ。 最終的に奴らを滅ぼすと 決めるにせよ、 檻に閉じ 込めておくにせよ、 どちらにせよ、 奴らは 狙いどおり追い詰めた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -452,7 +452,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4b_DrenginBeat7_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>もう少しだ。 あのセイランの虫どもの 助けも借りて、 この宙域で奴らを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 究極の力となるのだ。</Text>
+      <Text>もう少しだ。 あのセイランの虫どもの 助けも借りて、 この宙域で奴らを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 最強の勢力となるのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -467,7 +467,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>それを決めるのは 君ではない、 大佐。
 
-良い知らせだ。 あのセイランの虫どもの 助けも借りて、 この宙域でヨルを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 究極の力となるのだ。</Text>
+良い知らせだ。 あのセイランの虫どもの 助けも借りて、 この宙域でヨルを 追い詰めた。 ついに欠片は 我々のものになる。 まもなく人類はこの銀河の 最強の勢力となるのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

@@ -20,7 +20,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Leader_Dec</Label>
-    <String>リーダーは統治画面で 割り当てることで、 文明のあらゆる能力を 6%以上高められ、 ペナルティなしで 再割り当てできる。</String>
+    <String>リーダーを統治画面で 割り当てると、 文明の任意の能力が6%を 超えて上昇する。 ペナルティなしで 再配置できる。</String>
   </StringTable>
  
   <StringTable>
@@ -29,7 +29,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_General_Dec</Label>
-    <String>将軍は文明に5個軍団の 戦力を提供する。 また、 文明全体の惑星抵抗力を 3%高めるか、 特定のコロニーに 定住してその惑星の 抵抗力を 30%高めることもできる。</String>
+    <String>将軍は文明に軍隊を 5部隊もたらす。 文明全体の惑星に+3% 抵抗力を付与するか、 特定のコロニーに 配置してその惑星に +30% 抵抗力を付与する。</String>
   </StringTable>
  
   <StringTable>
@@ -38,16 +38,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Administrator_Dec</Label>
-    <String>行政官は5の 行政官ポイントを提供し、 それは調査船、 コロニー、 宇宙基地によって 消費される。</String>
+    <String>行政官1人につき行政官 ポイントが5増える。 このポイントは調査船、 コロニー、 宇宙基地に使われる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Unit_Commander_Name</Label>
-    <String>コマンダー</String>
+    <String>司令官</String>
   </StringTable>
   <StringTable>
     <Label>Unit_Commander_Dec</Label>
-    <String>指揮官は宇宙艦に 割り当てることができ、 指揮官のレベルが 上がるにつれて艦船の 能力値が向上する。</String>
+    <String>司令官は宇宙艦に 配属でき、 司令官のレベルが 上がるにつれて艦船の 能力値が向上する。</String>
   </StringTable>
  
   <StringTable>
@@ -56,7 +56,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Spy_Dec</Label>
-    <String>諜報員は他文明に対して 使用できる。 惑星の妨害、 重要情報の押収、 自国惑星にいるかもしれない敵諜報員への対抗などを行う。</String>
+    <String>諜報員は、 他文明の惑星での 妨害工作や重要情報の 入手を行う。 また、 自国の惑星に潜む敵の 諜報員にも対処できる。</String>
   </StringTable>
  
   <StringTable>
@@ -65,7 +65,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Worker_Dec</Label>
-    <String>労働者は文明の 社会生産力を 3%高めるか、 代わりにコロニーに 定住させて社会生産力を 30%高めることができる。</String>
+    <String>労働者は文明全体に+3% 社会生産を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 社会生産を付与する。</String>
   </StringTable>
  
   <StringTable>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_SlaveMaster_Dec</Label>
-    <String>惑星上でのみ有効だが、 艦船生産力と社会生産力の 両方を25%高められる。 (レベル毎に+1%)</String>
+    <String>惑星に配置した 場合のみ有効。 +25% 艦船建造・社会生産。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -92,7 +92,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Mechanic_Dec</Label>
-    <String>このサイバネティック 生命体は艦船の速度を 1高め、 レベル毎に研究を +1%高める</String>
+    <String>このサイバネティック 生命体は+1 艦船速度と、 レベルごとに+1% 研究をもたらす。</String>
   </StringTable>
  
   <StringTable>
@@ -101,7 +101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Scientist_Dec</Label>
-    <String>科学者は文明の研究を 3%高めるか、 代わりにコロニーに 定住させて研究を 30%高めることができる。 (レベル毎に+1%)</String>
+    <String>科学者は文明全体に+3% 研究を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 研究を付与する。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -110,7 +110,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Engineer_Dec</Label>
-    <String>エンジニアは文明の 艦船生産力を 3%高めるか、 代わりにコロニーに 定住させて艦船生産を 30%高めることができる。 (レベル毎に+1%)</String>
+    <String>エンジニアは文明全体に +3% 艦船建造を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 艦船建造を付与する。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -119,7 +119,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Entrepreneur_Dec</Label>
-    <String>起業家は文明の経済を 3%高めるか、 代わりにコロニーに 定住させてその経済を 30%高めることができる。 (レベル毎に+1%)</String>
+    <String>起業家は文明全体に+3% 経済を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 経済を付与する。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -137,7 +137,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Celebrity_Dec</Label>
-    <String>セレブリティは文明の 士気を3%高めるか、 代わりにコロニーに 定住させてその士気を 30%高めることができる。 (レベル毎に+1%)</String>
+    <String>セレブは文明全体に+3% 士気を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 士気を付与する。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -146,7 +146,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Farmer_Dec</Label>
-    <String>農家は文明の食料生産を 3%高めるか、 代わりに特定のコロニーに 定住してそこの食料生産を 30%高めることができる。 (レベル毎に+1%)</String>
+    <String>農家は文明全体に+3% 食料生産を付与する。 コロニーに配置した 場合は、 そのコロニーに+30% 食料生産を付与する。 (レベルごとにさらに +1%)</String>
   </StringTable>
  
   <StringTable>
@@ -155,7 +155,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Unit_Cleric_Dec</Label>
-    <String>聖職者は 既知宇宙全体にあなたの 影響力を広める。</String>
+    <String>聖職者は既知の 宇宙全域にあなたの 影響力を広める。</String>
   </StringTable>
  
   <StringTable>

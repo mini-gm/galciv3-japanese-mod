@@ -48,7 +48,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianConstructionOptimization1_Dec</Label>
-    <String>製造用の工具を 変えるたびに、 新たな非効率が次々と 現れる。 それに対処すれば、 真の潜在能力の 発揮にぐっと 近づくだろう。</String>
+    <String>製造用の工具を 変えるたびに、 新たな無駄が次々と 見つかる。 それに対処すれば、 本来の製造能力を 発揮できるようになるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianConstructionOptimization2_Dec</Label>
@@ -60,11 +60,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianXenoManufacturingMethods_Dec</Label>
-    <String>最も精密な製造工程を、 設置先となるさまざまな 環境に適応させるのは、 意外なほど難しかった。 だがこれで、 アルタリアンは 文明のどこにいても、 最も安全で最も 高度な製造施設の恩恵を 受けられる。</String>
+    <String>最も精密な製造工程を、 導入先のさまざまな環境に 適応させるのは、 意外なほど難しかった。 だがこれで、 アルタリアンは 文明のどこにいても、 最も安全で最も 高度な製造施設の恩恵を 受けられる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianManufacturingFocus1_Dec</Label>
-    <String>誰もがアルタリアンの 英知を歓迎し、 あるいは 理解してくれるふりをするわけにはいかない。 軍事製造の改良は 悲しいことだが、 非常に賢明な一歩である。</String>
+    <String>誰もがアルタリアンの 英知を歓迎し、 理解さえしてくれると 思い込むわけにはいかない。 軍需品の製造能力を 高めるのは残念だが、 非常に賢明な一歩だ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianManufacturingFocus2_Dec</Label>
@@ -116,7 +116,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorHistory1_Dec</Label>
-    <String>先駆者たるアルノールの 英知と知性を尊ぶことで、 我々の文明のすべての 惑星で研究が促進され、 近隣に対する影響力も 高まるだろう。</String>
+    <String>我々の 先駆者である プリカーサー、 アルノールの英知と知性を 尊ぶことで、 我々の文明のすべての 惑星で研究が促進され、 近隣に対する影響力も 高まるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorHistory2_Name</Label>
@@ -124,7 +124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorHistory2_ShortDec</Label>
-    <String>軍事生産と軍務を強化する</String>
+    <String>軍事生産と兵士の 戦闘能力を高める</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorHistory2_Dec</Label>
@@ -152,7 +152,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianResearchOptimization2_Dec</Label>
-    <String>研究のように 重要なものであっても、 費用対効果よく 行えないはずはない。 我々の民は、 どれほど 善意からのものであれ、 無駄を決して許さない。</String>
+    <String>研究のように 重要な仕事も、 費用を抑えながら成果を 上げられるはずだ。 我々の民は、 どれほど 善意からのものであれ、 無駄を決して許さない。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianResearchOptimization3_Dec</Label>
@@ -180,7 +180,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianBeyondMortality_Dec</Label>
-    <String>アセンションこそ、 アルタリアが 長らく目指してきたもの。 我々が 当然受けるべき 報いである。 それは我々を不死とし、 この現実の 彼方にある現実へと 導くだろう。</String>
+    <String>アセンションこそ、 アルタリアが 長らく目指してきたもの。 我々が 受けるにふさわしい 成果だ。 それは我々を不死とし、 この世界の先にある別の 現実へ導くだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianResearchCoordination_Dec</Label>
@@ -204,7 +204,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPlanetarySpecialization2_Dec</Label>
-    <String>異星の世界で子供を 育てる入植者たちの苦労を 支えれば、 人口の成長を 速められるはずだ。</String>
+    <String>異星で子育てに 励む入植者たちを 支援すれば、 人口増加を 加速できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPlanetarySpecialization3_Dec</Label>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianXenoAgriculturalAdaptation_Dec</Label>
-    <String>先進農場があれば、 アルタリアンが 近ごろよく住むことになる 奇妙な異星の世界でも、 かつてないほど多くの 食料を育てられる。</String>
+    <String>先進農場があれば、 アルタリアンが 最近よく 暮らすようになった 奇妙な異星の惑星でも、 かつてないほどの食料を 生産できる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianAgriculturalOptimization1_Dec</Label>
@@ -232,7 +232,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianFarmingFocus1_Dec</Label>
-    <String>異星の土壌の微生物は、 アルタリアとは 異なる反応を栄養素に 示す。 適切なバランスを 見つけるには施肥の方法を 慎重に 調整する必要があるが、 それさえ済めば作物の 収穫量を増やせるはずだ。</String>
+    <String>異星の 土壌にいる微生物は、 栄養素に対して アルタリアの微生物とは 異なる反応を示す。 適切なバランスを 見つけるには施肥の方法を 慎重に 調整する必要があるが、 それさえ済めば作物の 収穫量を増やせるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianFarmingFocus2_Dec</Label>
@@ -248,7 +248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianFoodDistributionTech_Dec</Label>
-    <String>食料の 貯蔵・流通システムを 改善すれば、 これまで無駄になっていた 多くの食料を救える。 間接的に生産も 増えるだろう。</String>
+    <String>食料の 貯蔵・流通システムを 改善すれば、 これまで無駄になっていた 食料を大量に確保できる。 間接的に生産も 増えるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianXenoIrrigation_Dec</Label>
@@ -264,11 +264,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianEnvironmentalEngineering_Dec</Label>
-    <String>入植者の必要に合わせて 環境を改良し始めれば、 コロニーをより安全で、 生産的で、 幸せに 暮らせる場所にできる。</String>
+    <String>入植者の暮らしに合わせて 環境を改良すれば、 コロニーをより安全で、 生産性が高く、 快適な場所にできる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianExtremeWorldColonization_Dec</Label>
-    <String>アルタリアンの入植者は 銀河の他の多くの 種族よりはるかに勇敢で、 回復力に富む。 困難な世界の コロニー化という難題も 進んで引き受ける。</String>
+    <String>アルタリアンの入植者は 銀河の他の多くの 種族よりはるかに勇敢で、 逆境にも強い。 過酷な惑星の コロニー化という難題も 進んで引き受ける。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianColonizationFocus1_Dec</Label>
@@ -296,7 +296,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianTerraformingTech_Dec</Label>
-    <String>テラフォーミングには 一種の繊細さが 求められる。 アルタリアンはそれを 豊かに備えているようで、 惑星の生態系の必要と 新たな住人の必要とを 両立させることの 賢明さをよく 理解している。</String>
+    <String>テラフォーミングには 繊細な配慮が求められる。 アルタリアンにはその 資質が十分にあるようだ。 生態系を守りつつ、 新たな住民が 暮らせるようにすることの 大切さをよく 理解している。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianHabitatImprovement_Dec</Label>
@@ -348,11 +348,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianIonOptimization3_Dec</Label>
-    <String>ハイパードライブの 小型化に力を入れれば、 ほかの艦船の部品を 載せる余地が広がる。 エンジンだけを宇宙に 送り出すのは、 ひどく非効率だ。</String>
+    <String>ハイパードライブの 小型化に力を入れれば、 艦船のほかの部品を 載せる余地が広がる。 エンジンだけを宇宙に 送り出すのは、 ひどく非効率だ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianWarpFieldTheory_Dec</Label>
-    <String>エンジニアたちは、 ハイパードライブの空間を 曲げる性質を、 言わば積み重ねることで 強化する方法を見つけた。 この新しい「ワープ」エンジンは、 前の世代よりはるかに 強力だ。</String>
+    <String>エンジニアたちは、 空間を 曲げるハイパードライブの 効果を、 いわば重ね合わせて 強める方法を見つけた。 この新しい「ワープ」エンジンは、 前の世代よりはるかに 強力だ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianWarpFieldFocus1_Dec</Label>
@@ -396,7 +396,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianStellarFieldProjection_Dec</Label>
-    <String>恒星フィールド投射機は 艦隊の速度を 高めるモジュールの 効果をさらに高め、 もっとも遅い艦でも 最新鋭の 艦についていけるようにする。</String>
+    <String>恒星フィールド投射機は 艦隊の加速モジュールの 効果をさらに高め、 もっとも遅い艦でも 最新鋭の 艦についていけるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianInterstellarSurvey_Dec</Label>
@@ -468,7 +468,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorStudies_Dec</Label>
-    <String>最高の頭脳たちが翻訳用の 写本を作り上げた。 これでプリカーサーとその アーティファクトの研究が 大きく進むはずだ。</String>
+    <String>最高の頭脳たちが 翻訳のための対訳集を 作り上げた。 これでプリカーサーとその アーティファクトの研究が 大きく進むはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPrecursorRelicFocus1_Dec</Label>
@@ -508,11 +508,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianLifeSupportOptimization3_Dec</Label>
-    <String>生命維持装置のように 重要なものであっても、 可能な限り質量効率を 高めてはならない 理由はない。 ここで得られた軽量化は、 すべての艦に 恩恵をもたらす。</String>
+    <String>生命維持装置は 重要な装置だが、 性能を 保ったまま 軽量化することはできる。 ここで見いだした軽量化の 方法は、 すべての艦に 恩恵をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianSupportFieldGeneration_Dec</Label>
-    <String>探検家の福祉を アルタリアンほど 気にかける者は少ない。 最新世代の フィールド 式処理装置によって、 クルーは安全に保護され、 艦の航続距離も最大限に 延びるはずだ。</String>
+    <String>宇宙探検に出る者の身を アルタリアンほど案じる 種族は少ない。 最新世代の フィールド 式処理装置があれば、 乗員の安全を確保しつつ、 艦の航続距離も最大限に 延ばせるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianSupportFieldFocus1_Dec</Label>
@@ -544,7 +544,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianSupportFieldMastery_Dec</Label>
-    <String>フィールド方式の 生命維持と 均一な栄養 ブロックにより、 適切な装備を持つ艦隊では 生命維持の役割を複数の 艦で分担できる。 同じ技術で、 宇宙基地が近くの艦船の 航続距離を 補うこともできる。</String>
+    <String>フィールド式の生命維持と 規格化した 栄養ブロックにより、 適切な装備を持つ艦隊では 生命維持に必要な物資を 複数の艦で分担できる。 同じ技術で、 宇宙基地が近くの艦船の 航続距離を 延ばすこともできる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianExplorationExtention_Dec</Label>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalSpecialization1_ShortDec</Label>
-    <String>宇宙港の製造を増やす。</String>
+    <String>宇宙港の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalSpecialization1_Dec</Label>
@@ -564,11 +564,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalSpecialization3_Dec</Label>
-    <String>軌道上での 大規模な製造は、 組織運営の面で 大きな挑戦である。 幸い、 我々の民の知性と 忍耐力は、 こうした挑戦に 取り組むのにうってつけだ。</String>
+    <String>軌道上での 大規模な製造は、 組織運営の面で 大きな課題だ。 幸い、 我々の民は知性と忍耐力を 備え、 こうした課題に 取り組むのに向いている。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalSpecialization2_Dec</Label>
-    <String>我々の船体は、 スペースを無駄にするには 貴重すぎる。 積載量をわずかでも 効率化できるなら、 追い求める価値がある。</String>
+    <String>船内の空間は 無駄にできない。 わずかでも 多く積める工夫なら、 探す価値がある。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianZeroGravityConstruction_Dec</Label>
@@ -588,7 +588,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianLargeScaleConstruction_Dec</Label>
-    <String>より大きな宇宙船の 船体があれば、 アルタリアンの 存在という恵みにまだ 浴していない銀河の 各地でも、 アルタリアン海軍がより 大きな権威を 示せるだろう。</String>
+    <String>より大きな宇宙船の 船体があれば、 アルタリアンの 存在という恵みにまだ 浴していない銀河の 各地でも、 アルタリアンの 宇宙艦隊がより大きな 権威を示せるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalConstructionFocus1_Dec</Label>
@@ -616,7 +616,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianHullStrengthening_Dec</Label>
-    <String>船体に強化フィールドを 埋め込むなどという 発想ができる柔軟な思考の 持ち主は、 ほとんどの種族にいない。 だがアルタリアンは違う。 おかげで我々の 艦船はさらに 粘り強くなった。</String>
+    <String>船体に強化フィールドを 埋め込む発想ができる 種族は少ない。 アルタリアンにはその 柔軟さがあり、 おかげで我々の 艦船はさらに損傷に 強くなった。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianHullRepairSystems_Dec</Label>
@@ -644,7 +644,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianLogisticalOptimization2_Dec</Label>
-    <String>我々の最も優れた兵站の 頭脳を採掘作業に 向ければ、 生産量を 上げる 方法はたやすくいくつか 見つかるはずだ。 そうすればアルタリアの 鉱物資源の富も増える。</String>
+    <String>兵站に最も明るい人材を 採掘作業に振り向ければ、 産出量を 増やす 方法はすぐにいくつか 見つかるはずだ。 そうすればアルタリアの 鉱物資源も増える。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianLogisticalOptimization3_ShortDec</Label>
@@ -656,7 +656,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianFleetLogisticsTech_Dec</Label>
-    <String>海軍の作戦規模の拡大は、 意外なほど簡単だった。 最も身分の 低いアルタリアンでさえ、 銀河の劣った種族が羨望に 震えるほどの組織力と 知性を備えているのだ。</String>
+    <String>宇宙艦隊の作戦規模の 拡大は、 意外なほど簡単だった。 最も身分の 低いアルタリアンでさえ、 銀河の劣った種族が羨望に 震えるほどの組織力と 知性を備えているのだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianDeepSpaceLogistics_Dec</Label>
@@ -716,7 +716,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianBeamWeaponOptimization1_Dec</Label>
-    <String>兵器研究者たちが、 はるかに 大きなエネルギー曲線に 耐えられる新型の 集束クリスタルを 開発した。 ビーム兵器の 潜在的な破壊力が増す。</String>
+    <String>兵器研究者たちが、 より大きなエネルギー 入力に耐えられる新型の 集束クリスタルを 開発した。 ビーム兵器の 潜在的な破壊力が増す。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianBeamWeaponOptimization2_Dec</Label>
@@ -736,7 +736,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianHighEnergyFocus2_Dec</Label>
-    <String>ビーム兵器の製造工程を 洗練させ、 1基ごとに 必要な個別調整の量と、 製造工程全体のコストを 減らした。</String>
+    <String>ビーム兵器の製造工程を 改善し、 1基ずつ調整する手間と、 製造工程全体のコストを 減らした。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianHighEnergyFocus3_Dec</Label>
@@ -780,7 +780,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianMissileOptimization1_Dec</Label>
-    <String>ミサイル兵器の 装填システムを改良し、 少し速く 撃てるようにした。 どうせ使うなら、 効果が出るだけの数を 使うべきだ。</String>
+    <String>ミサイル兵器の 装填システムを改良し、 連射速度を少し上げた。 どうせ使うなら、 効果が出るだけの数を 使うべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianMissileOptimization2_Dec</Label>
@@ -812,7 +812,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPayloadMastery1_Dec</Label>
-    <String>ミサイルの製造技術は 完成の域に達し、 工程はこれ 以上ないほど安全で 安価になった。 破壊がこれほど安く 作れてしまうのを 見るのは、 少し悲しい。 原始的な種族がその誘惑に 負けてしまうのもうなずける。</String>
+    <String>ミサイルの製造技術は 完成の域に達し、 工程はこれ 以上ないほど安全で 安価になった。 これほど安上がりに 破壊できてしまうのは少し 悲しい。 原始的な種族がその誘惑に 負けてしまうのもうなずける。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPayloadMastery2_Dec</Label>
@@ -824,7 +824,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianNightmareTorpedoTech_Dec</Label>
-    <String>この魚雷の1本1本には 極小のシンギュラリティが 封じられており、 着弾と同時に目標を 壊滅させる。 まさに 恐るべき兵器であり、 放つ前には、 狙いと意図に 誤りがないことを 確かめなければならない。</String>
+    <String>この魚雷の1本1本には 極小の特異点が 封じられており、 着弾と同時に目標を 壊滅させる。 まさに 恐るべき兵器であり、 放つ前には、 狙いと意図に 誤りがないことを 確かめなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianMissileAugmentation_Dec</Label>
@@ -848,7 +848,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianKineticOptimization2_Dec</Label>
-    <String>初期の キネティック兵器は、 製造上の問題に 悩まされていた。 工場が基本的な工程を 習得したいま、 生産ははるかに速く、 経済的に進むはずだ。</String>
+    <String>初期のキネティック兵器の 製造には問題が多かった。 工場で基本の工程が 確立したいま、 より速く安く 生産できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianKineticOptimization3_Dec</Label>
@@ -860,7 +860,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianKineticAccelerationFocus1_Dec</Label>
-    <String>他文明の艦船の性能限界を 観測したことで、 照準システムが敵の 未来位置をもう少し正確に 予測できるようになった。 その結果、 キネティック兵器の 有効射程が延びた。</String>
+    <String>他文明の艦船の機動性能を 観測したことで、 照準システムが相手艦の 移動先をもう少し正確に 予測できるようになった。 その結果、 キネティック兵器の 有効射程が延びた。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianKineticAccelerationFocus2_Dec</Label>
@@ -872,7 +872,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianGravitonThrower_Dec</Label>
-    <String>我々の防衛産業は、 合成グラヴィトンの パルスを発射できる兵器を 考案した。 アルタリアンの艦船を 脅かそうとする者は、 自らの艦船が 内側から引き 裂かれることになるだろう。</String>
+    <String>我々の防衛産業は、 合成グラビトンのパルスを 発射できる兵器を 考案した。 アルタリアンの艦船を 脅かそうとする者は、 自らの艦船が 内側から引き 裂かれることになるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianKineticMastery1_Dec</Label>
@@ -896,7 +896,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianMassManipulation_Dec</Label>
-    <String>外殻を超高密度に 自己生成できる キネティック兵器は、 敵の装甲を貫くのに 最適だ。 また、 キネティック増強 システムにも 改良できる点がいくつか 見つかった。</String>
+    <String>超高密度の外殻を 自ら作るキネティック 兵器は、 敵の装甲を貫くのに 最適だ。 また、 キネティック増強 システムにも 改良できる点がいくつか 見つかった。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianInertialMagnification_Dec</Label>
@@ -928,7 +928,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianInvasionOptimization2_Dec</Label>
-    <String>敵が防衛部隊を 連携させる能力に大損害を 与えるのは、 敵の力を 削ぐ賢い方法であり、 地上戦が 必要になったときに我々の 部隊が負うリスクも 減らせる。</String>
+    <String>敵の防衛部隊が 連携できないようにすれば、 防衛の効果を削ぎ、 地上戦が 必要になったときに我々の 部隊が負うリスクも 減らせる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianInvasionOptimization3_Dec</Label>
@@ -960,7 +960,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianDefensiveSpecialization2_Dec</Label>
-    <String>ポイントディフェンスシステムの発射速度を上げるだけで、 その効果、 そしてクルーの安全を 劇的に高められる。</String>
+    <String>ポイントディフェンスシステムの連射速度を上げるだけで、 その効果もクルーの 安全性も飛躍的に 高められる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianDefensiveSpecialization3_Dec</Label>
@@ -976,7 +976,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianShieldOptimization2_Dec</Label>
-    <String>あいにく シールドシステムはかなり 高価だ。 クルーを 守るためなら 出費をためらうことはないが、 このシステムの 費用対効果を少しでも 高めようと 努力してはいけない 理由もない。</String>
+    <String>あいにく シールドシステムはかなり 高価だ。 クルーを 守るためなら 出費をためらわないが、 同じ費用でもっと 高い性能を 得る工夫はできる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianShieldOptimization3_Dec</Label>
@@ -984,7 +984,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianBarrierFieldGeneration_Dec</Label>
-    <String>バリアフィールドによって、 シールドは受けた エネルギーの一部を 吸収できるようになり、 防御のエネルギー効率と 回復力が大きく向上する。 これで我々の艦船と クルーははるかに 安全になる。</String>
+    <String>バリアフィールドによって、 シールドは受けた エネルギーの一部を 吸収できるようになり、 エネルギー効率も、 攻撃に耐える力も 大きく向上する。 これで我々の艦船と クルーははるかに 安全になる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianBarrierSystemFocus1_Dec</Label>
@@ -1016,7 +1016,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianShieldSupportSystems_Dec</Label>
-    <String>研究者たちは、 シールド放射器の 焦点をこれまでより 遠くまで合わせる方法を 見つけた。 これにより、 艦隊全体で味方の シールドを強化できる。 アルタリアの艦船は、 力を合わせることでより 強くなるのだ。</String>
+    <String>研究者たちは、 シールド放射器の 焦点をこれまでより遠くに 合わせる方法を見つけた。 これにより、 艦隊の全艦のシールドを 強化できる。 アルタリアの艦船は、 力を合わせることでより 強くなるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianShieldAugmentation_Dec</Label>
@@ -1076,15 +1076,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPointDefenseSupportSystem_Dec</Label>
-    <String>長距離ミサイル追跡 システムによって、 艦隊全体の ポイントディフェンスシステムが射界を連携させ、 飛来するミサイルからより 効果的に 防御できるようになる。</String>
+    <String>遠距離のミサイルを 追跡するシステムにより、 艦隊全体で ポイントディフェンスの 射界を調整し、 飛来するミサイルをより 効果的に 迎撃できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPointDefenseAugmentation_Dec</Label>
-    <String>ECM連携装置によって、 艦隊全体の ポイントディフェンスシステムが回避行動をより緊密に連携させ、 すべての味方艦船の ミサイルに対する安全性が 高まる。</String>
+    <String>ECM連携装置によって、 艦隊全体で ポイントディフェンスの 回避行動をより細かく 調整し、 すべての味方艦を ミサイルからより確実に 守れる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianPointDefenseManipulation_Dec</Label>
-    <String>艦隊規模の ドローンシステムが、 艦隊の周囲を 効果的な ポイントディフェンスで 満たす。 さらに、 我々のミサイルシステムに 対・対抗手段を 搭載できるようになり、 こちらのミサイル攻撃の 効果も高まる。</String>
+    <String>艦隊全体に 展開する ドローンシステムが、 艦隊の周囲を ポイントディフェンスで 守る。 さらに、 ミサイルに敵の迎撃を 妨げる対抗装置を 搭載できるようになり、 攻撃の効果も高まる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianArmorSystems_Dec</Label>
@@ -1092,7 +1092,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianArmorOptimization1_Dec</Label>
-    <String>あるエンジニアの チームが、 装甲パネルの 回復力をいくらか高める 硬化処理を発見した。 彼らの努力によって、 アルタリアンの クルーは皆、 少しだけ安全になる。</String>
+    <String>あるエンジニアの チームが、 装甲板を少し損傷に 強くできる硬化処理を 発見した。 彼らの努力によって、 アルタリアンの クルーは皆、 少しだけ安全になる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianArmorOptimization2_Dec</Label>
@@ -1116,7 +1116,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianArmorFocus3_Dec</Label>
-    <String>エンジニアが、 デュランティウム複合材の 変種を見つけ出した。 装甲のダメージ吸収能力を 損なうことなく、 わずかに 軽量化されている。</String>
+    <String>エンジニアは、 装甲の衝撃吸収力を 保ちつつ、 わずかに 軽くできる デュランティウム複合材の 新しい配合を見つけた。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianKanviumLaminateTech_Dec</Label>
@@ -1124,7 +1124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianArmorMastery1_Dec</Label>
-    <String>我々の最先端の 装甲システムは、 高度に専門化した専門家が 取り付けなければならず、 費用が 大幅にかさんでいた。 ようやくこの工程の一部を 簡略化・ 自動化できたので、 いくらかの 経費削減につながるはずだ。</String>
+    <String>最先端の装甲システムの 取り付けには熟練した 技術者が必要で、 費用が 大幅にかさんでいた。 ようやく工程の一部を 簡略化・ 自動化できたので、 費用をいくらか 抑えられるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianArmorMastery2_Dec</Label>
@@ -1136,7 +1136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianArmorSupportSystems_Dec</Label>
-    <String>ある種の フォースフィールドには 硬化作用があることが 知られている。 それを艦載の 強力な発生装置で 発生させれば、 艦隊のすべての艦船の 耐久力を大幅に 高められる。 攻撃的な種族が我々の 艦隊を脅かすことは、 もはやない。</String>
+    <String>ある種の フォースフィールドには 硬化作用があると 知られている。 艦載の強力な装置でこの 力場を作れば、 艦隊のすべての艦船の 耐久力を大幅に 高められる。 攻撃的な種族が我々の 艦隊を脅かすことは、 もはやない。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianArmorEnhancement_Dec</Label>
@@ -1180,7 +1180,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPoliticalSpecialization3_Dec</Label>
-    <String>普遍主義の政府は、 あらゆる 人々にとってのあらゆるものであろうとする。 それは本質的にバランスの 取れた手法であり、 大半のアルタリアンの 感性に訴える。</String>
+    <String>普遍主義の 政府はあらゆる人々の 要望に応えようとする。 このバランスの取れた 手法は、 大半のアルタリアンの 感性に合う。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianGalacticGovernance_Dec</Label>
@@ -1244,7 +1244,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianAllianceFocus3_Dec</Label>
-    <String>隣人との間で、 境界を越える民間人の 移動の障壁を 引き下げれば、 彼らの考え方や 情勢にこれまで以上に 影響を与えられる。</String>
+    <String>近隣文明との境界を 民間人が 越えやすくなれば、 相手の考え方や 内政にこれまで以上の 影響を及ぼせる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianEminenceTech_Dec</Label>
@@ -1260,7 +1260,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianUnitedPlanetsClout_Dec</Label>
-    <String>同盟国を説得して、 惑星連合での投票を我々に 合わせさせるのは 造作もなかった。 アルタリアンの道の 利点は、 彼らにも誰にも 劣らずよくわかるのだ。</String>
+    <String>惑星連合で我々と同じ票を 投じるよう同盟国を 説得するのは 造作もなかった。 彼らは誰にも劣らず、 アルタリアンの歩む道の 利点をよく理解している。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianCulturalInfluence_Dec</Label>
@@ -1292,11 +1292,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianCulturalFocus3_Dec</Label>
-    <String>銀河の多くの者が 困窮しているときに 富をたたえるのは、 少々品がないように 思える。 だが、 金で買える悪趣味な 品々をたたえるよう文化を 調整すれば、 裕福な人口を抱える惑星に 影響力を 広めることができる。</String>
+    <String>銀河の多くの者が 困窮しているときに 富をたたえるのは、 少々品がないように 思える。 だが、 金で買える悪趣味な 品々をたたえるよう文化を 調整すれば、 裕福な住民の多い惑星に 影響力を広められる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianStellarEmigration_Dec</Label>
-    <String>我々の文明が 提供するすべてを 考えれば、 劣った種族が我々を 仰ぎ見るのはごく 自然なことだ。 移住の手続きを 容易にすれば、 アルタリアンは銀河に 我々の光を照らし、 影響力を 大きく高めるだろう。</String>
+    <String>我々の文明が 提供するすべてを 考えれば、 劣った種族が我々を 仰ぎ見るのはごく 自然なことだ。 移住の手続きを 容易にすれば、 アルタリアンは我々の光で 銀河を照らし、 影響力を 大きく高めるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianCulturalAssimilation_Dec</Label>
@@ -1320,7 +1320,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianCommerceSpecialization2_Dec</Label>
-    <String>経済政策を労働者の 支援と、 仕事と生活の調和の 全般的な改善に 向け直せば、 文明全体のアルタリアンが 喜ぶだろう。</String>
+    <String>労働者を支え、 仕事と生活のバランスを 改善する方向に経済政策を 転換すれば、 文明全体のアルタリアンが 喜ぶだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianCommerceSpecialization3_Dec</Label>
@@ -1348,7 +1348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianFinancialSectorsTech_Dec</Label>
-    <String>複雑な金融工作に特化した 施設は、 我が文明に多くの財産を 新たにもたらすはずだ。 アルタリアンとしては 少々品位に 欠けるとしても、 断りがたい話である。</String>
+    <String>複雑な金融取引に特化した 施設は、 我が文明に多くの財産を 新たにもたらすはずだ。 アルタリアンとしては 少々品位に 欠けるとしても、 断りがたい話である。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianGalacticStockMarket_Dec</Label>
@@ -1406,7 +1406,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianManufacturingFocus_Dec</Label>
-    <String>製造工程を専門化すれば、 特定の部門の容量を 増やしたり、 資金を節約してほかの 方法で民の生活向上に 充てたりできるようになる。</String>
+    <String>製造工程を専門化すれば、 特定の部門の製造能力を 高めたり、 節約した資金をほかの 方法で民の生活向上に 充てたりできる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianIndustrialMastery_Dec</Label>
@@ -1426,7 +1426,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianResearchOptimization_Dec</Label>
-    <String>アルタリアンの 研究者はもちろん 天才ぞろいだ。 だが、 闇のヴェールを押し 広げようとするあまりの 熱意から、 非効率なやり方がいくつも 身についてしまった。 今こそ、 その一部を正すべきだ。</String>
+    <String>アルタリアンの 研究者はもちろん 天才ぞろいだ。 だが未知の領域を 切り開こうと熱を 入れるあまり、 非効率なやり方がいくつも 身についてしまった。 今こそ、 その一部を正すべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianTechnologicalFocus_Dec</Label>
@@ -1454,7 +1454,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianInterstellarSpecialization_Dec</Label>
-    <String>アルタリアの 安全からますます遠くへ 艦船を 送り出しつづけるのなら、 ただちに装備と航法技術の 改良に取りかかるべきだ。</String>
+    <String>安全な アルタリアからさらに 遠くへ艦船を 送り出しつづけるのなら、 ただちに装備と航法技術の 改良に取りかかるべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianIonOptimization_Dec</Label>
@@ -1502,7 +1502,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianZeroGravityOptimization_Dec</Label>
-    <String>微小重力下での建造の 規模を拡大することは、 困難ながらも 実りある取り 組みとなった。 そして最近、 建造の管理者たちが、 さらに効率よく建造を 始められる方法をいくつか 見つけた。</String>
+    <String>微小重力下で建造の規模を 拡大するのは、 困難だが 実りある取り組みだった。 最近では現場の 責任者たちが、 建造をさらに 効率化する方法をいくつか 見つけた。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianOrbitalConstructionFocus_Dec</Label>
@@ -1518,7 +1518,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianLogisticalOptimization_Dec</Label>
-    <String>浪費は決して許されない。 宇宙の 深淵ではなおさらだ。 兵站能力を 高める新たな方法を 見つけるため、 研究の 力をいくらか注ぐべきだ。</String>
+    <String>浪費は決して許されない。 宇宙の 深淵ではなおさらだ。 兵站能力を 高める新たな方法の 研究に、 いくらか力を注ぐべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianWeaponsSpecialization_Dec</Label>
@@ -1562,7 +1562,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianInvasionOptimization_Dec</Label>
-    <String>たとえ 使うつもりがなくとも、 高度な侵攻戦術を 使える能力があれば、 銀河の舞台で信頼に 足る存在になれる。</String>
+    <String>たとえ 使うつもりがなくとも、 高度な侵攻戦術を 使える力があれば、 銀河の舞台で 一目置かれる 存在になれる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianGravitationalFocus_Dec</Label>
@@ -1622,7 +1622,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianPoliticalMastery_Dec</Label>
-    <String>我々は礼節ある議論と 理性的思考の達人であり、 アルタリア全体がその 恩恵を受けている。 自制心の力があまりに 強いため、 最も高度な政治体制も 選べるようになった。</String>
+    <String>我々は礼節ある議論と 理性的な思考に 秀でており、 アルタリア全体がその 恩恵を受けている。 我々には 高い自制心があるからこそ、 最も高度な政治体制を 選べるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianDiplomaticOptimization_Dec</Label>
@@ -1630,7 +1630,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianAllianceFocus_Dec</Label>
-    <String>同盟にはいくつかの 種類があり、 それぞれを 熟知しておくべきだ。 同盟相手の種族の 限界によっては、 より適したものとそうでないものがある。</String>
+    <String>同盟にはいくつかの 種類があり、 それぞれを 熟知しておくべきだ。 相手の種族に 何ができるかによって、 適した同盟の種類は 変わる。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianCulturalOptimization_Dec</Label>
@@ -1638,7 +1638,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianCulturalFocus_Dec</Label>
-    <String>どれほど優れていても、 我々の文化が 本来届くべきところまで 浸透しないことはよくある。 銀河の器の 小さい者たちが、 器の小さい関心事に気を 取られているからだ。 しかし特定の工夫を 施せば、 こうした手ごわい相手にも 届けられるかもしれない。</String>
+    <String>どれほど優れていても、 我々の文化が 本来届くべきところまで 浸透しないことはよくある。 銀河の器の 小さい者たちが、 つまらないことに気を 取られているからだ。 工夫次第では、 こうした手ごわい相手にも 届けられるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianCommerceSpecialization_Dec</Label>
@@ -1646,7 +1646,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianEconomicFocus_Dec</Label>
-    <String>銀河市場の 複雑さをより深く 理解すれば、 経済の特定の分野を押し 上げ、 成長する経済によって アルタリアの戦略上の 必要を 満たせるようになる。</String>
+    <String>複雑な銀河市場をより深く 理解すれば、 経済の特定分野を 伸ばせる。 経済の成長が、 アルタリアの戦略に 必要なものを 支えてくれるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>AltarianTradeOptimization_Dec</Label>
@@ -1658,7 +1658,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AltarianApprovalFocus_Dec</Label>
-    <String>我々の民は 生まれつき指導者層を 支持する心に 満ちているので、 その態度を 操作するのはいささか 品がないように思える。 だが、 ごくまれに支持率が 下がった場合に備え、 民を再び 味方につけるための手法を 用意しておくのが 賢明だろう。</String>
+    <String>我々の民はもともと 指導者を 強く支持しており、 その支持を 操ろうとするのはいささか 品がない。 だが、 ごくまれに支持率が 下がった場合に備え、 民を再び味方につける 手段を用意しておくのが 賢明だろう。</String>
   </StringTable>
  
 </StringTableList>

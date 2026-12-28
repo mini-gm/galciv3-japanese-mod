@@ -7,15 +7,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ColonizersAbility_Name</Label>
-    <String>コロニー船</String>
+    <String>入植者</String>
   </StringTable>
   <StringTable>
     <Label>ColonizersAbility_ShortName</Label>
-    <String>コロニー船</String>
+    <String>入植者</String>
   </StringTable>
   <StringTable>
     <Label>ColonizersAbility_Dec</Label>
-    <String>コロニー船が新たな惑星に 植民すると、 使用した行政官ポイントが 返還される。</String>
+    <String>コロニー船が新たな惑星を コロニー化すると、 使用した行政官ポイントが 返還される。</String>
   </StringTable>
  
   <StringTable>
@@ -28,7 +28,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DevoutAbility_Dec</Label>
-    <String>聖職者を所持して開始し、 ジハードと道の技術を 利用可能。 イデオロギーポイントを 得るたびに影響力が 増加する。</String>
+    <String>聖職者がいる状態で 始まり、 ジハードと道の技術を 利用できる。 イデオロギーを 発展させるたびに文化が 成長する。</String>
   </StringTable>
  
   <StringTable>
@@ -54,7 +54,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>XenophobicAbility_Dec</Label>
-    <String>研究と社会生産力が3倍、 軍事生産力が半減し、 偉業「夢の秘密会議」を 建設可能。</String>
+    <String>研究と社会生産が3倍、 軍事生産が半減し、 偉業「ドリーム・コンクラーベ」を建設できる。</String>
   </StringTable>
  
   <StringTable>
@@ -106,7 +106,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnrelentingAbility_Dec</Label>
-    <String>侵攻にクレジットが 一切かからない。 惑星の影響力がターン毎に +1増加する。</String>
+    <String>侵攻にクレジットが 一切かからない。 惑星ごとに毎ターン+1 影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -119,7 +119,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AncientAbility_Dec</Label>
-    <String>古代遺物と アノマリーから研究 ポイントを得る。 異星神秘学の技術を 利用可能。</String>
+    <String>プリカーサーの アーティファクトと アノマリーから研究 ポイントを得る。 異星神秘学の技術を 利用できる。</String>
   </StringTable>
  
   <StringTable>
@@ -145,7 +145,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EntrepreneursAbility_Dec</Label>
-    <String>貨物船を所持して開始し、 特殊な交易関連施設、 獲得とマーケティングの 技術を利用可能。 交易ライセンスを 5つ追加で受け取る。</String>
+    <String>貨物船を持って開始し、 特殊な貿易関連施設と 獲得・マーケティングの 技術を利用できる。 貿易ライセンスを 5つ追加で得る。</String>
   </StringTable>
  
   <StringTable>
@@ -210,7 +210,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DeterminedAbility_Dec</Label>
-    <String>艦船の 航続距離+5タイル。</String>
+    <String>+5タイル 艦船の航続距離</String>
   </StringTable>
  
   <StringTable>
@@ -249,7 +249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ConquerorAbility_Dec</Label>
-    <String>軍団の能力が他勢力の 2倍で開始する。 惑星を征服すると 2,500クレジットを 獲得する。</String>
+    <String>軍隊は開始時に他勢力の 2倍の能力を持つ。 惑星を征服すると 2,500クレジットを 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -275,7 +275,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CertainAbility_Dec</Label>
-    <String>自らの哲学は 普遍であるべきだと 信じている。 影響力が増加(+2)し、 特別な惑星施設を持つ。 イデオロギー特性を アンロックするたびに、 惑星が研究100を得る。</String>
+    <String>自らの哲学は 普遍であるべきだと 信じている。 +2 影響力。 特別な惑星施設を持つ。 イデオロギー特性を アンロックするたびに、 各惑星が研究を 100得る。</String>
   </StringTable>
  
   <StringTable>
@@ -340,7 +340,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CyberneticAbility_Dec</Label>
-    <String>優れたテクノロジーとの 接点を恐れない[BR]種族に、 より強力なテクノロジーと [BR]施設へのアクセスを 提供する。</String>
+    <String>高度な技術との接続を 恐れない[BR]種族は、 より強力なテクノロジーと [BR]施設を利用できる。</String>
   </StringTable>
  
   <StringTable>
@@ -366,7 +366,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>InventiveAbility_Dec</Label>
-    <String>工学の市民タイプと 建設船を持って開始。</String>
+    <String>工学系の市民と建設船を 持って開始。</String>
   </StringTable>
  
   <StringTable>
@@ -379,7 +379,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ResourcefulAbility_Dec</Label>
-    <String>いくつかの 便利なリソースを[BR]持った 状態で開始する。</String>
+    <String>有用な 資源をいくつか[BR]持った 状態で開始する。</String>
   </StringTable>
  
   <StringTable>
@@ -457,7 +457,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ConstructorsStartingShip_Dec</Label>
-    <String>建設船を2隻持った状態で 開始する。</String>
+    <String>銀河の 資源をいち早く利用できる 建設船を2隻持って 開始する。</String>
   </StringTable>
  
   <StringTable>

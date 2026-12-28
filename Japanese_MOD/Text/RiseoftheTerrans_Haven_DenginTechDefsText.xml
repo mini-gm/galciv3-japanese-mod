@@ -154,7 +154,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginConstructionOptimization3_Dec</Label>
-    <String>最も古く経験豊富な 奴隷どもは、 ただ死なないのがうまいだけではない。 仕事のやり方をよく 心得ているのだ。 逆説的に思えるが、 こいつらを死ぬまで 働かせないことで、 すべての作業の効率が 上がる。</String>
+    <String>最年長で 経験豊富な奴隷どもは、 ただ死なないのがうまいだけではない。 仕事のやり方をよく 心得ているのだ。 逆説的に思えるが、 こいつらを死ぬまで 働かせないことで、 すべての作業の効率が 上がる。</String>
   </StringTable>
  
   <StringTable>
@@ -199,7 +199,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginManufacturingFocus2_Dec</Label>
-    <String>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 奴隷の人口はずっと 見栄えがよくなり、 製造の効率も上がる。</String>
+    <String>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 残った奴隷どもはずっと 見栄えがよくなり、 製造でも役に立つ。</String>
   </StringTable>
  
   <StringTable>
@@ -229,7 +229,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSlaveMastersTech_Dec</Label>
-    <String>我々の製造能力は頂点に 達した。 奴隷どもから最大限を 搾り取っている。 ときには文字どおりの 意味で。</String>
+    <String>我々の製造能力は頂点に 達した。 奴隷どもから搾り 取れるだけ搾り 取っている。 ときには文字どおりの 意味で。</String>
   </StringTable>
  
   <StringTable>
@@ -514,7 +514,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPlanetarySpecialization1_Dec</Label>
-    <String>土に向かって怒鳴りつけ、 殴打と強烈な肥料で 脅せば、 植物作物の生産を 高められる。 植物作物はひどい味だが、 少なくとも奴隷どもを 生かしておける。</String>
+    <String>土に向かって怒鳴りつけ、 殴打と強烈な肥料で 脅せば、 植物の作物の生産を 増やせる。 ひどい味だが、 少なくとも奴隷どもを 生かしておける。</String>
   </StringTable>
  
   <StringTable>
@@ -559,7 +559,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginXenoAgriculturalAdaptation_Dec</Label>
-    <String>残念ながら、 奴隷どもに奴隷どもを 食わせるわけにはいかない。 計算が合わないのだ。 それに奴隷の肉は 無駄にするには 貴重すぎる。 食事を補うにはほかの 肉作物が必要だが、 ゴミのような異星の惑星で 肉作物を育てるのは骨が 折れた。</String>
+    <String>残念ながら、 奴隷どもに奴隷どもを 食わせるわけにはいかない。 計算が合わないのだ。 それに奴隷の肉は 無駄にするには 貴重すぎる。 食事を補うにはほかの 食肉作物が必要だが、 ゴミのような異星の惑星で 育てるのは骨が折れた。</String>
   </StringTable>
  
   <StringTable>
@@ -574,7 +574,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalOptimization1_Dec</Label>
-    <String>肉作物をもっと 肉付きよくするには、 植物作物をもっと 食わせる必要がある。 だが奴らはよく嫌がる。 だから今は 無理やり食わせている。</String>
+    <String>食肉作物をもっと 肉付きよくするには、 植物の作物をもっと 食わせる必要がある。 だが奴らはよく嫌がる。 だから今は 無理やり食わせている。</String>
   </StringTable>
  
   <StringTable>
@@ -589,7 +589,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalOptimization2_Dec</Label>
-    <String>肉作物は好き嫌いが 激しく、 異星の植物を 食いたがらない。 だが異星の 植物はいくらでもある! 　そこで肉作物に 無理やり 食わせることにした。</String>
+    <String>食肉作物は好き嫌いが 激しく、 異星の植物を 食いたがらない。 だが異星の 植物はいくらでもある! 　そこで食肉作物に 無理やり 食わせることにした。</String>
   </StringTable>
  
   <StringTable>
@@ -604,7 +604,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalOptimization3_Dec</Label>
-    <String>肉作物は歩き回って 植物作物を 食える広い場所を好む。 だが場所には金がかかる。 そこで肉作物を檻に入れ、 交代で歩き回れる大きめの 檻を一つ 与えることにした。</String>
+    <String>食肉作物は歩き回って 植物の作物を 食える広い場所を好む。 だが場所には金がかかる。 そこで食肉作物を檻に 入れ、 交代で歩き回れる大きめの 檻を一つ 与えることにした。</String>
   </StringTable>
  
   <StringTable>
@@ -619,7 +619,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginIntensiveFarming_Dec</Label>
-    <String>肉作物を木箱に積み重ね、 歩き回る代わりに 電気ショックを 与えればよいとわかった今、 肉作物の生産を劇的に 増やせる。</String>
+    <String>食肉作物を木箱に 積み重ね、 歩き回る代わりに 電気ショックを 与えればよいとわかった今、 食肉作物の生産を劇的に 増やせる。</String>
   </StringTable>
  
   <StringTable>
@@ -674,7 +674,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLosslessFarming_ShortDec</Label>
-    <String>異種肉農場の建設が 可能になる。</String>
+    <String>特殊な肉農場の建設が 可能になる。</String>
   </StringTable>
  
   <StringTable>
@@ -704,12 +704,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalMastery2_ShortDec</Label>
-    <String>肉農場が人口の成長を 高める</String>
+    <String>肉農場が人口増加を促す</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginAgriculturalMastery2_Dec</Label>
-    <String>我々の食肉農場は 今やあまりに 残酷なほど効率的で、 その光景を 見るだけでたいていの ドレンジンはひどく 興奮する。 奴隷どもはそれほどでもないが、 慣れてきている。 農場の定期見学は、 人口の成長に驚くほどの 効果をもたらした。</String>
+    <String>我々の食肉農場は 今やあまりに 残酷なほど効率的で、 その光景を 見るだけでたいていの ドレンジンはひどく 興奮する。 奴隷どもはそれほどでもないが、 慣れてきている。 農場の定期見学によって 人口増加率は 驚くほど高まった。</String>
   </StringTable>
  
   <StringTable>
@@ -749,12 +749,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginXenoBiology_ShortDec</Label>
-    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>改良型の医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginXenoBiology_Dec</Label>
-    <String>異星の細菌やウイルスが アルタリア型の 生命にどう影響するかを 理解することは、 入植者の安全を 確保したいなら極めて 重要だ。</String>
+    <String>異星の細菌やウイルスが アルタリア由来の 生物にどう影響するかを 理解することは、 入植者の安全を 確保するうえで極めて 重要だ。</String>
   </StringTable>
  
   <StringTable>
@@ -764,7 +764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPopulationEnhancement_ShortDec</Label>
-    <String>人口を無理やり強く、 長生きにする。</String>
+    <String>住民を無理やり丈夫にし、 長生きさせる。</String>
   </StringTable>
  
   <StringTable>
@@ -824,7 +824,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginColonizationFocus1_ShortDec</Label>
-    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+    <String>海洋惑星の生産を 通常水準に戻し、 財産と観光を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -834,17 +834,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginColonizationFocus2_Name</Label>
-    <String>氷結型惑星マスタリー</String>
+    <String>氷結惑星の熟達</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginColonizationFocus2_ShortDec</Label>
-    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+    <String>氷結型惑星の生産を 通常水準に戻し、 研究と影響力を高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginColonizationFocus2_Dec</Label>
-    <String>奴隷どもが、 氷結型惑星で 繁栄できるほど分厚い 皮膚に適応するのは時間の 問題だった。 倒れた奴隷から剥いだ皮を 重ね着する者も多い。</String>
+    <String>奴隷どもが氷結型惑星で 元気に 暮らせるほど分厚い皮膚を 身につけるのは、 時間の問題だった。 倒れた奴隷から剥いだ皮を 重ね着する者も多い。</String>
   </StringTable>
  
   <StringTable>
@@ -854,7 +854,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginColonizationFocus3_ShortDec</Label>
-    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+    <String>不毛型惑星の生産を 通常水準に戻し、 製造と軍事を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -879,12 +879,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBiospherePerfection1_Name</Label>
-    <String>放射性惑星マスタリー</String>
+    <String>放射性惑星の熟達</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginBiospherePerfection1_ShortDec</Label>
-    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+    <String>放射性惑星の生産を 通常水準に戻し、 製造能力を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -899,12 +899,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBiospherePerfection2_ShortDec</Label>
-    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+    <String>有毒型惑星の生産を 通常水準に戻し、 研究能力を高める。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginBiospherePerfection2_Dec</Label>
-    <String>密閉材とフィルターの 進歩のおかげで、 有毒型惑星で奴隷どもが 死ぬ速度はかつてないほど 遅くなった。 それでも少しは死ぬので、 心配は無用だ。</String>
+    <String>密閉材とフィルターの 進歩のおかげで、 有毒型惑星での奴隷どもの 死亡率は 過去最低になった。 それでも少しは死ぬので、 心配は無用だ。</String>
   </StringTable>
  
   <StringTable>
@@ -989,7 +989,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInterstellarTravel_ShortDec</Label>
-    <String>軟弱者どもに空気を 増やし、 センサーと ハイパードライブも 改良する。</String>
+    <String>軟弱者どもに 供給する空気を増やし、 センサーと ハイパードライブも 改良する。</String>
   </StringTable>
  
   <StringTable>
@@ -1129,7 +1129,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginWarpFieldFocus1_Dec</Label>
-    <String>研究奴隷どもが、 ハイパーフィールドをよりうまく積み重ねる方法を見つけた。 より積み重なり的? とにかく、 これで艦船が速くなる。</String>
+    <String>研究奴隷どもが、 ハイパーフィールドをよりうまく積み重ねる方法を見つけた。 もっと 重なりやすくなった、 とでも言うのか? とにかく、 これで艦船が速くなる。</String>
   </StringTable>
  
   <StringTable>
@@ -1174,7 +1174,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginHyperwarpWaves_Dec</Label>
-    <String>「連鎖 ワープフィールド」とは 何か? 研究奴隷どもによれば、 すでに押しつぶされた 空間をさらに 押しつぶすものらしい。 これほど単純な答えを 引き出すのに、 どれだけ奴らを 殴らねばならなかったか 想像もつかないだろう。 要するに、 艦船がもっと 進むということだ。</String>
+    <String>「連鎖 ワープフィールド」とは 何か? 研究奴隷どもによれば、 すでに押しつぶされた 空間をさらに 押しつぶすものらしい。 これほど単純な答えを 引き出すのに、 どれだけ奴らを 殴らねばならなかったか 想像もつかないだろう。 要するに、 艦船がもっと 速くなるということだ。</String>
   </StringTable>
  
   <StringTable>
@@ -1304,7 +1304,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSensorOptimization1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
  
   <StringTable>
@@ -1364,12 +1364,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginEnergyFieldFocus1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginEnergyFieldFocus1_Dec</Label>
-    <String>海軍士官たちの 報告によると、 最新のセンサーには 初歩的な 誤りがいくつもあった。 それを修正し、 センサー範囲を広げた。 研究奴隷どもの 処遇はまだ検討中だ。 恥をかかせる服でも 着せるか。</String>
+    <String>宇宙艦隊の士官たちの 報告によると、 最新のセンサーには 初歩的な 誤りがいくつもあった。 それを修正し、 センサー範囲を広げた。 研究奴隷どもの 処遇はまだ検討中だ。 恥をかかせる服でも 着せるか。</String>
   </StringTable>
  
   <StringTable>
@@ -1459,7 +1459,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTargetingAssistTech_Dec</Label>
-    <String>我らの艦船の殺戮ぶりが 物足りなかったので、 強化型の照準システムを 作ってやった。 同時に、 殺戮される量も 多すぎたので、 敵のセンサーを 混乱させるシステムも 作ってやった。</String>
+    <String>我らの艦船の殺戮ぶりが 物足りなかったので、 強化型の照準システムを 作ってやった。 逆に、 こちらの 艦船もやられすぎていたので、 敵のセンサーを 混乱させるシステムも 作ってやった。</String>
   </StringTable>
  
   <StringTable>
@@ -1469,7 +1469,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTargetingSupport_ShortDec</Label>
-    <String>艦隊全体の 照準モジュールと 妨害モジュールを 建造できる。</String>
+    <String>艦隊全体に効果が 及ぶ照準モジュールと 妨害モジュールを 建造できる。</String>
   </StringTable>
  
   <StringTable>
@@ -1509,7 +1509,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPrecursorRelicFocus1_Name</Label>
-    <String>プリカーサー技術者</String>
+    <String>プリカーサー技術研究</String>
   </StringTable>
  
   <StringTable>
@@ -1539,7 +1539,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPrecursorRelicFocus3_Name</Label>
-    <String>プリカーサーの商業化</String>
+    <String>プリカーサー遺物の 商業利用</String>
   </StringTable>
  
   <StringTable>
@@ -1564,7 +1564,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPrecursorExploitation_Dec</Label>
-    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備と、 非常に専門的な研究奴隷が 必要だ。 目が少しばかり小さすぎる 奴隷が、 この仕事に最も 向いているようだ。</String>
+    <String>プリカーサーの遺物の 研究には、 専用の設備と、 その分野に特化した 研究奴隷が必要だ。 目が少しばかり小さすぎる 奴隷が、 この仕事に最も 向いているようだ。</String>
   </StringTable>
  
   <StringTable>
@@ -1624,7 +1624,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLifeSupportOptimization1_Dec</Label>
-    <String>なんと、 工場から出荷される 生命維持装置は、 空気再生装置のスイッチが 入っていなかった! まったく、 製造奴隷どもはしょうがない。 すでに修正し、 艦船の航続距離は待望の 向上を果たした。</String>
+    <String>なんと、 工場から出荷された 生命維持装置は、 空気再生装置のスイッチが 入っていなかった! まったく、 製造奴隷どもはしょうがない。 もう直したので、 ようやく艦船の航続距離が 伸びた。</String>
   </StringTable>
  
   <StringTable>
@@ -1664,7 +1664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSupportFieldGeneration_ShortDec</Label>
-    <String>高度な生命維持装置で、 クルーに 少ない物資でより多く 働かせる。</String>
+    <String>高度な生命維持装置で、 クルーをこれまで以上に 少ない 物資でやりくりさせる。</String>
   </StringTable>
  
   <StringTable>
@@ -1704,7 +1704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSupportFieldFocus3_Name</Label>
-    <String>低質量支援システム</String>
+    <String>軽量生命維持装置</String>
   </StringTable>
  
   <StringTable>
@@ -1714,12 +1714,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSupportFieldFocus3_Dec</Label>
-    <String>生命維持装置のダイヤルの 一つを下げるだけで、 食料の消費が減り、 かつてないほど軽くなる。 ついでに、 宇宙から戻ってくる 乗員もかなり軽くなった。</String>
+    <String>生命維持装置のダイヤルを 一つ絞るだけで、 食料の消費が減り、 装置はかつてないほど 軽くなる。 ついでに、 宇宙から戻ってくる 乗員もかなり軽くなった。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginPromethionSupportSystems_Name</Label>
-    <String>プロメシオン支援システム</String>
+    <String>プロメシオン生命維持 システム</String>
   </StringTable>
  
   <StringTable>
@@ -1734,7 +1734,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLifeSupportMastery1_Name</Label>
-    <String>支援システム組立</String>
+    <String>生命維持装置の組立</String>
   </StringTable>
  
   <StringTable>
@@ -1744,7 +1744,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLifeSupportMastery1_Dec</Label>
-    <String>生命維持装置を 安くするため、 研究奴隷どもには、 お前たち自身で 試験させるぞと脅し 続けている。 奴らがアイデアを 出す速さときたら、 信じられないほどだ。</String>
+    <String>生命維持装置を 安くするため、 研究奴隷どもには、 お前たちを 実験台にするぞと脅し 続けている。 奴らがアイデアを 出す速さときたら、 信じられないほどだ。 </String>
   </StringTable>
  
   <StringTable>
@@ -1764,7 +1764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLosslessSupportSystems_Name</Label>
-    <String>無損失支援システム</String>
+    <String>無損失生命維持装置</String>
   </StringTable>
  
   <StringTable>
@@ -1789,7 +1789,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSupportFieldMastery_Dec</Label>
-    <String>必要なのがスラッジと、 それを 運ぶフィールドだけなら、 生命維持を外部の艦船に 任せられない理由はない。 そして、 適切な設備を備えた 施設から送り出すスラッジ 配達探査機があれば、 航続距離はさらに 延びるはずだ。</String>
+    <String>必要なのがスラッジと、 それを 運ぶフィールドだけなら、 生命維持は別の艦船に 任せられる。 それに、 適切な設備を備えた 施設から無人機で スラッジを届ければ、 航続距離はさらに 延びるはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -1939,7 +1939,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLargeScaleConstruction_Dec</Label>
-    <String>多大な労力と、 いくつかの崩壊した 船体と、 大勢の行方不明の奴隷を 費やしたが、 ついに大型船体を 建造できるようになった。</String>
+    <String>多大な労力を費やし、 いくつかの船体が崩れ、 大勢の奴隷が 行方不明になった末、 ついに大型船体を 建造できるようになった。</String>
   </StringTable>
  
   <StringTable>
@@ -2019,7 +2019,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginHullMastery1_Name</Label>
-    <String>船体の最大化</String>
+    <String>船体容量の最大化</String>
   </StringTable>
  
   <StringTable>
@@ -2144,7 +2144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInterstellarLogistics_ShortDec</Label>
-    <String>兵站を無理やり高める。 採掘施設を建造できる。</String>
+    <String>兵站能力を 無理やり高める。 採掘施設を建設できる。</String>
   </StringTable>
  
   <StringTable>
@@ -2174,7 +2174,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLogisticalOptimization2_ShortDec</Label>
-    <String>鉱山を無理やりもっと 生産的にする。</String>
+    <String>鉱山の産出量を 無理やり増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -2194,7 +2194,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLogisticalOptimization3_Dec</Label>
-    <String>宇宙港は、 宇宙港のまま 放っておいてもそこにあり 続けるわけではない。 しょっちゅう壊れる。 最悪だ。 そうならないよう退屈な 奴隷どもに任せたら、 少しはましになったようだ。</String>
+    <String>宇宙港は放っておいて 無事でいられるようなものではない。 しょっちゅう壊れる。 最悪だ。 そうならないよう退屈な 奴隷どもに任せたら、 少しはましになったようだ。</String>
   </StringTable>
  
   <StringTable>
@@ -2209,7 +2209,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginFleetLogisticsTech_Dec</Label>
-    <String>ほとんどの種族と違い、 ドレンジンには兵站の 才能が実はあることが 分かった。 ただし、 大艦隊の軍艦を 展開するという文脈で 語られればの話だ。 銀河よ、 我らの整然たる力に 震えるがいい!</String>
+    <String>ほとんどの種族と違い、 ドレンジンには兵站の 並外れた才能があると 分かった。 ただし、 軍艦の大艦隊を 展開する場合に限る。 我らの整然たる力に銀河は 震え上がっている!</String>
   </StringTable>
  
   <StringTable>
@@ -2224,7 +2224,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDeepSpaceLogistics_Dec</Label>
-    <String>兵站が 支配にどれほど役立つか 分かった今、 兵站奴隷は我らの 文化全体で 称えられている。 皆が、 奴らを鞭打ってもっと 上手に兵站させる栄誉を 競い合っている。</String>
+    <String>兵站が 支配にどれほど役立つか 分かった今、 兵站奴隷は文明中で 称えられている。 皆が、 奴らを鞭打って兵站の腕を 上げさせる栄誉を 競い合っている。</String>
   </StringTable>
  
   <StringTable>
@@ -2249,7 +2249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInterstellarMining_ShortDec</Label>
-    <String>採掘施設を建造できる。</String>
+    <String>採掘施設を建設できる。</String>
   </StringTable>
  
   <StringTable>
@@ -2294,7 +2294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginLosslessMining_ShortDec</Label>
-    <String>標的型の資源抽出機を 建造できる。</String>
+    <String>採掘対象を絞った 資源抽出機を製造できる。</String>
   </StringTable>
  
   <StringTable>
@@ -2314,7 +2314,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginWarfareTech_Dec</Label>
-    <String>兵器研究に投資し 始めなければ、 銀河に我らの意志を 押しつけ、 最も食べ応えのある種族を 食らうことなど不可能だ。</String>
+    <String>兵器研究に投資し 始めなければ、 銀河に我らの意志を 押しつけ、 最も食えそうな種族を 食らうことなど不可能だ。</String>
   </StringTable>
  
   <StringTable>
@@ -2324,7 +2324,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginWeaponsSystemsTech_ShortDec</Label>
-    <String>基本的な銃を建造できる。</String>
+    <String>基本的な銃を製造できる。</String>
   </StringTable>
  
   <StringTable>
@@ -2419,7 +2419,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBeamWeaponOptimization2_Dec</Label>
-    <String>ビーム兵器に 欠点があるとすれば (どちらにせよ 大好きなのは 変わらないが)、 それはコストだ。 研究奴隷どもを着実に 鞭打って、 何とかできないか 試している。</String>
+    <String>ビーム兵器に 欠点があるとすれば (どちらにせよ 大好きなのは 変わらないが)、 それはコストだ。 研究奴隷どもをたびたび 鞭打って、 何とかできないか 試している。</String>
   </StringTable>
  
   <StringTable>
@@ -2434,7 +2434,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBeamWeaponOptimization3_Dec</Label>
-    <String>ビーム兵器のまわりには 不要なシールドが 山ほどあったので、 奴隷どもに 取り外すよう命じた。 どうせ発射時にあれの 近くに 立っている 者などいないはずなのだ。</String>
+    <String>ビーム兵器の周りには 不要な遮蔽材が 山ほどあったので、 奴隷どもに 取り除くよう命じた。 どうせ発射時にそのそばに 立っていてはいけないのだ。</String>
   </StringTable>
  
   <StringTable>
@@ -2509,7 +2509,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPlasmaProjection_Dec</Label>
-    <String>プラズマは危険な代物で、 まずどう封じ込めるか、 次にどう使用者から 逸らして撃つかを 突き止めるまでに、 多くの奴隷を使い潰した。 彼らの犠牲はもう忘れ 去られている。</String>
+    <String>プラズマは危険な代物だ。 封じ込める方法を見つけ、 次に撃つ者とは反対の 方向へ飛ばす方法を 突き止めるまで、 大勢の奴隷を使い潰した。 奴らの犠牲はもう忘れ 去られている。</String>
   </StringTable>
  
   <StringTable>
@@ -2584,7 +2584,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBeamWeaponAugmentation_Dec</Label>
-    <String>ビーム兵器はドレンジンの 感性にとても 魅力的なので、 我らは 弱い種族よりはるかに 先んじてその扱いを 極めた。 たとえば、 外部フィールドで 蓄電システムを 強化することで、 艦隊全体のビーム出力を 高められる。</String>
+    <String>ビーム兵器がドレンジンの 好みにぴったりだったおかげで、 我らは弱い種族に 先駆けてその扱いを 極めた。 たとえば外部の フィールドで エネルギー貯蔵容量を 増やし、 艦隊全体のビーム出力を 高められる。</String>
   </StringTable>
  
   <StringTable>
@@ -2639,12 +2639,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginMissileOptimization1_ShortDec</Label>
-    <String>ミサイルランチャーを 無理やり速く撃たせる。</String>
+    <String>ミサイルランチャーの 連射速度を 無理やり上げる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginMissileOptimization1_Dec</Label>
-    <String>兵器奴隷どもが、 ミサイルランチャーにもっと多くのミサイルを詰め込む方法を見つけた。 つまり、 もっと 速く撃てるようになったということだ。</String>
+    <String>兵器奴隷どもが、 ミサイルランチャーにもっと多くのミサイルを詰め込む方法を見つけた。 これで立て続けに ミサイルを撃てる。</String>
   </StringTable>
  
   <StringTable>
@@ -2764,7 +2764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPayloadMastery1_Dec</Label>
-    <String>反抗的な奴隷どもへの 度重なる殴打と、 見せしめの 「ミサイル乗り」を経て、 我らの ミサイル製造工程はほぼ 完璧な効率に達した。</String>
+    <String>反抗的な奴隷どもを何度も 殴り、 見せしめに「ミサイルに 乗せて」やった結果、 我らの ミサイル製造工程はほぼ 完璧な効率に達した。</String>
   </StringTable>
  
   <StringTable>
@@ -3049,7 +3049,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSingularityDrivers_Dec</Label>
-    <String>研究奴隷どもがどうやって 微小特異点を 作っているのかはよくわからない。 奴らが知っていて我々が 知らないというのは少し 心配だ。 だが今のところ奴らは 成果を差し出しているし、 憎い相手を 撃つのにうってつけだ。</String>
+    <String>研究奴隷どもがどうやって 微小特異点を 作っているのかはよくわからない。 奴らだけが作り方を 知っているとは少し 心配だ。 だが今のところ奴らは 作った特異点を 渡してくれるし、 憎い相手を 撃つのにはうってつけだ。</String>
   </StringTable>
  
   <StringTable>
@@ -3064,7 +3064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginKineticAugmentation_Dec</Label>
-    <String>この発明によって、 我々は他の 食料種族どもよりはるかに 先を行く。 艦隊のすべての キネティック兵器がより 危険になるのだ。 思い知ったか、 食料種族ども。</String>
+    <String>この発明によって、 我々は 食料種族どもよりはるかに 先を行く。 艦隊のすべての キネティック兵器がより 危険になるのだ。 思い知ったか、 食料種族ども。</String>
   </StringTable>
  
   <StringTable>
@@ -3109,7 +3109,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginMilitarizationTech_Dec</Label>
-    <String>戦いの中で、 戦いのために、 戦いの上で 使えないものなど、 造る意味がない。</String>
+    <String>その中で戦うにも、 武器にするにも、 足場にするにも 使えないものなど、 造る意味がない。</String>
   </StringTable>
  
   <StringTable>
@@ -3149,7 +3149,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginMilitarySpecialization3_ShortDec</Label>
-    <String>コロニーが侵攻者に 抵抗する力を高める。</String>
+    <String>コロニーの侵攻への 抵抗力を高める。</String>
   </StringTable>
  
   <StringTable>
@@ -3219,22 +3219,22 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInvasionOptimization3_Name</Label>
-    <String>生物兵器</String>
+    <String>生物戦</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginInvasionOptimization3_ShortDec</Label>
-    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+    <String>侵攻時に生物戦の戦術を 使えるようになる。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginInvasionOptimization3_Dec</Label>
-    <String>生物兵器は冷酷で凶悪で、 とんでもなく不道徳だ。 だが欠点もある。 たとえば、 食料種族が毒に 変わってしまうことだ。</String>
+    <String>生物戦は冷酷で凶悪で、 とんでもなく不道徳だ。 だが欠点もある。 たとえば、 食料種族が毒に 変わってしまうことだ。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginStallerMarines_Name</Label>
-    <String>星間海軍</String>
+    <String>恒星海兵隊</String>
   </StringTable>
  
   <StringTable>
@@ -3329,7 +3329,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDefensiveFocus1_ShortDec</Label>
-    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+    <String>すべてのコロニーが 惑星爆撃の影響を 受けなくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -3359,7 +3359,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDefensiveFocus3_ShortDec</Label>
-    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+    <String>全コロニーが生物戦の 影響を受けなくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -3424,7 +3424,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDefensiveSpecialization2_Dec</Label>
-    <String>ポイントディフェンスが ミサイルをうまく撃ち 落とせるようになった。 標的の「未来位置を 狙う」ことの大切さを、 誰かがようやく 研究奴隷どもに 説明したからだ。</String>
+    <String>ポイントディフェンスが ミサイルをうまく撃ち 落とせるようになった。 標的の進行方向を見越して 狙うことの大切さを、 誰かがようやく 研究奴隷どもに 説明したからだ。</String>
   </StringTable>
  
   <StringTable>
@@ -3499,12 +3499,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginShieldOptimization3_Dec</Label>
-    <String>まったくの偶然から、 製造奴隷の一人が シールド用のより効率的な フィールドジェネレーターを発明した。 そいつは研究奴隷に 昇格し、 祝いの鞭打ちを受けた。</String>
+    <String>まったくの偶然から、 製造奴隷の一人が シールド用のより効率的な フィールド発生装置を 発明した。 そいつは研究奴隷に 昇格し、 祝いの鞭打ちを受けた。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginBarrierFieldGeneration_Name</Label>
-    <String>障壁フィールド生成</String>
+    <String>バリアフィールド生成</String>
   </StringTable>
  
   <StringTable>
@@ -3814,7 +3814,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDroneSystemMastery2_Dec</Label>
-    <String>製造奴隷どものミスで、 ポイントディフェンス・ドローンが部品を大量に欠いたまま出荷された。 だが性能にはまったく何の 差もなかった。 製造奴隷どもは、 そのミスについて罰と 褒美の両方を受けた。</String>
+    <String>製造奴隷どものミスで、 ポイントディフェンス・ドローンが大量の部品を積んだまま出荷された。 だが性能にはまったく何の 差もなかった。 製造奴隷どもは、 そのミスについて罰と 褒美の両方を受けた。</String>
   </StringTable>
  
   <StringTable>
@@ -3844,7 +3844,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPointDefenseSupportSystem_Dec</Label>
-    <String>この新しい長距離ミサイル 追跡システムがあれば、 艦隊のすべての艦船は、 これまで以上に敵の ミサイルを恐れずに 済むはずだ。</String>
+    <String>この新しい遠距離追跡 システムでミサイルを 追えるようになれば、 艦隊のすべての艦船で、 これまで以上に敵の ミサイルを恐れずに 済むはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -3949,7 +3949,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginArmorFocus1_Dec</Label>
-    <String>奴隷の一匹が装甲の 鍛造炉に落ち、 その残骸が装甲の2層の 間に面白い外皮を作って、 装甲が多少強くなった。 次に我々が何をしたかは 言うまでもない。 ヒントが 欲しいなら言っておくが、 奴隷が 残り少なくなっている。</String>
+    <String>奴隷の一匹が装甲の 鍛造炉に落ち、 その残骸が装甲の2層の 間に妙な硬い層を作って、 装甲が多少強くなった。 次に我々が何をしたかは 言うまでもない。 ヒントが 欲しいなら言っておくが、 奴隷が 残り少なくなっている。</String>
   </StringTable>
  
   <StringTable>
@@ -3994,7 +3994,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginKanviumLaminateTech_Dec</Label>
-    <String>カンビウム装甲は衝撃を 受けると部分的に 液状化し、 飛んでくる弾体を猛烈に 抱きしめて、 怖がらせて止める。 少なくとも、 我々はそういうことが 起きていると思いたい。</String>
+    <String>カンヴィウム装甲は衝撃を 受けると部分的に 液状化し、 飛んでくる弾体を猛烈に 抱きしめて、 怖がらせて止める。 少なくとも、 我々はそういうことが 起きていると思いたい。</String>
   </StringTable>
  
   <StringTable>
@@ -4309,7 +4309,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPoliticalMastery2_Dec</Label>
-    <String>理論上は、 戦争をせず、 隣人を 食おうともしない 文明もありうる。 いわゆる「戦前」政党は、 文化や社会福祉といった、 たわごとを推し 進めるのかもしれない。</String>
+    <String>理論上は、 戦争をせず、 隣人を 食おうともしない 文明もありうる。 「開戦前夜党」なる 政党は、 文化や 社会福祉といったたわごとを推し進めるのかもしれない。</String>
   </StringTable>
  
   <StringTable>
@@ -4334,7 +4334,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDiplomacyTech_ShortDec</Label>
-    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+    <String>大使館の建設と、 基本的な条約の締結が 可能になる。</String>
   </StringTable>
  
   <StringTable>
@@ -4369,7 +4369,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDiplomaticOptimization2_Dec</Label>
-    <String>ドレンジンの文化をほかの 種族の喉に押し込めれば、 隣人への影響力を 高められる。 いずれ征服するときに、 奴らをより良い 奴隷にもできるだろう。</String>
+    <String>ドレンジンの文化をほかの 種族に 無理やり飲み込ませれば、 近隣文明への影響力を 高められる。 いずれ征服するときに、 奴らをより良い 奴隷にもできるだろう。</String>
   </StringTable>
  
   <StringTable>
@@ -4384,7 +4384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginDiplomaticOptimization3_Dec</Label>
-    <String>食料種族と研究データを 共有するのは、 見返りが何であれ 危険な商売だ。 奴らはその知識を我々に 向けて使うかもしれない。 もっとも、 我々も奴らの知識を奴らに 向けて使えるのだが。 悩ましい決断だ。</String>
+    <String>食料種族と研究データを 共有するのは、 見返りが何であれ 危険な話だ。 奴らはその知識を使って 我々に 対抗するかもしれない。 もっとも、 我々も奴らの知識を使って 対抗できる。 悩ましい決断だ。</String>
   </StringTable>
  
   <StringTable>
@@ -4394,7 +4394,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造できる。 外交が上昇する。</String>
+    <String>改良型の外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
  
   <StringTable>
@@ -4454,7 +4454,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造できる。 外交が上昇する。</String>
+    <String>高度な外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
  
   <StringTable>
@@ -4474,7 +4474,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginUnitedPlanetsLobbyist_Dec</Label>
-    <String>選び抜いた言葉と、 きわめて力強い握手と、 一度の 激しいにらめっこのおかげで、 惑星連合での我々の権力は 以前よりはるかに 大きくなった。</String>
+    <String>選び抜いた言葉と、 きわめて力強い握手と、 一度の 激しいにらめっこのおかげで、 惑星連合での我々の 発言力は以前よりはるかに 大きくなった。</String>
   </StringTable>
  
   <StringTable>
@@ -4539,7 +4539,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCulturalOptimization3_Name</Label>
-    <String>自立した代表権</String>
+    <String>自立した代表活動</String>
   </StringTable>
  
   <StringTable>
@@ -4599,7 +4599,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCulturalFocus3_Name</Label>
-    <String>富重視の文化</String>
+    <String>財産重視の文化</String>
   </StringTable>
  
   <StringTable>
@@ -4609,7 +4609,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCulturalFocus3_Dec</Label>
-    <String>富裕層がいかに偉大か、 どれほど華麗に優雅に物を 食らい、 鞭打つかを 見せつける文化は、 我らの富裕層に 大人気となり、 彼らの影響力を広めるのに 役立つだろう。</String>
+    <String>いかに華麗に物を食らい、 鞭を振るうか。 裕福な者の偉大さを 見せつける文化は、 我らの富裕層に 大人気となり、 彼らの影響力を広めるのに 役立つだろう。</String>
   </StringTable>
  
   <StringTable>
@@ -4664,7 +4664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCulturalAffinity_ShortDec</Label>
-    <String>文明にアセンションの 準備をさせる。</String>
+    <String>文明がアセンションに 備えられるようにする。</String>
   </StringTable>
  
   <StringTable>
@@ -4679,7 +4679,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginXenoCommerce_ShortDec</Label>
-    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+    <String>基本的な経済施設を 建設し、 貨物船を建造できる。</String>
   </StringTable>
  
   <StringTable>
@@ -4689,7 +4689,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCommerceSpecialization1_Name</Label>
-    <String>裕福な人口</String>
+    <String>裕福な住民</String>
   </StringTable>
  
   <StringTable>
@@ -4704,7 +4704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginCommerceSpecialization2_Name</Label>
-    <String>協力的な人口</String>
+    <String>協力的な住民</String>
   </StringTable>
  
   <StringTable>
@@ -4789,7 +4789,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginEconomicFocus1_Dec</Label>
-    <String>トレーダーにもっと 大きな銃を持たせ、 目つきをもっと 神経質にさせれば、 交渉力が大幅に高まり、 我々の取り分が増える。</String>
+    <String>トレーダーにもっと 大きな銃を持たせ、 目をせわしなく 動かさせれば、 交渉力が大幅に高まり、 我々の取り分が増える。</String>
   </StringTable>
  
   <StringTable>
@@ -4799,7 +4799,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginEconomicFocus2_ShortDec</Label>
-    <String>外交による貿易収入が 増加する</String>
+    <String>外交取引の収入が増加する</String>
   </StringTable>
  
   <StringTable>
@@ -4859,17 +4859,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginInterstellarTrade_ShortDec</Label>
-    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>基本的な貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginInterstellarTrade_Dec</Label>
-    <String>多くのドレンジンを他の 惑星へ送り込む。 ただし銃ではなく、 素晴らしい品物を 持たせてだ。 奇妙に聞こえるが、 試す価値はある。 銃もいくらかは 持たせておいてよいだろう。</String>
+    <String>多くのドレンジンを他の 惑星へ送り込む。 今度の荷物は武器よりも 素晴らしい商品が中心だ。 奇妙に聞こえるが、 試す価値はある。 ついでに銃も 多少持っていくかもしれない。</String>
   </StringTable>
  
   <StringTable>
     <Label>Haven_DenginTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
  
   <StringTable>
@@ -4904,7 +4904,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginGalacticTrade_ShortDec</Label>
-    <String>改良型の貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>改良型の貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
  
   <StringTable>
@@ -4929,7 +4929,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTradeFocus2_Name</Label>
-    <String>交易ルート重視</String>
+    <String>貿易ルート重視</String>
   </StringTable>
  
   <StringTable>
@@ -4949,7 +4949,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginGalacticFacilitation_ShortDec</Label>
-    <String>高度な貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>高度な貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
  
   <StringTable>
@@ -4999,7 +4999,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginSaughtertoriumTech_Dec</Label>
-    <String>屠殺場は地元住民を 楽しませる 手段にとどまらない。 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を、 銀河中から呼び 寄せることにもなる。</String>
+    <String>スロータートリウムは 地元住民を楽しませ、 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を 銀河中から呼び寄せる。</String>
   </StringTable>
  
   <StringTable>
@@ -5034,7 +5034,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginApprovalFocus3_Name</Label>
-    <String>喜ばせ上手</String>
+    <String>喜ばせたがる民</String>
   </StringTable>
  
   <StringTable>
@@ -5104,7 +5104,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginHomageTech_Dec</Label>
-    <String>力の神殿は、 各地のドレンジンを 鼓舞し、 何事にも少しばかり強く、 凶悪に臨ませる。 特に兵士と育児の働き手が 恩恵を受けるだろう。</String>
+    <String>力の神殿は、 各地のドレンジンを 鼓舞し、 何事にも少しばかり強く、 凶悪に臨ませる。 特に兵士と保育従事者が 恩恵を受けるだろう。</String>
   </StringTable>
  
 <!-- Specialization Names and Descriptions -->
@@ -5136,7 +5136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginConstructionOptimization_Dec</Label>
-    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
+    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 あるいはより安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
   </StringTable>
  
   <StringTable>
@@ -5181,7 +5181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTechnologicalFocus_Dec</Label>
-    <String>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</String>
+    <String>研究奴隷から能力を 最大限に引き出すのには 技が要る。 奴隷たちはあまり 好きではないようだが。</String>
   </StringTable>
  
   <StringTable>
@@ -5211,7 +5211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalOptimization_Dec</Label>
-    <String>肉用作物と植物作物を 異星でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
+    <String>肉用作物も植物の作物も、 異星の 環境でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
   </StringTable>
  
   <StringTable>
@@ -5236,7 +5236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginAgriculturalMastery_ShortDec</Label>
-    <String>惑星にむりやり食料の 成長を最大化させる。</String>
+    <String>惑星にむりやり食料を 限界まで増産させる。</String>
   </StringTable>
  
   <StringTable>
@@ -5301,7 +5301,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginIonOptimization_Dec</Label>
-    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもによる 面倒な作業が大量に要る。 もしそれ(エンジン)を 少しでも効率化できれば、 それ(奴隷ども)は 少なくて済む。</String>
+    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもが 面倒な作業を 山ほどこなす必要がある。 連中の効率を少しでも 上げられれば、 連中は少なくて済む。 効率を上げるのは エンジンのほうで、 減らすのは 奴隷どものほうだ。</String>
   </StringTable>
  
   <StringTable>
@@ -5391,7 +5391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginPrecursorRelicFocus_Dec</Label>
-    <String>このプリカーサーの 遺物は、 我々の社会に 不可解な 恩恵をいくつももたらしている。 どういう 仕組みなのかはよく 分からないが、 もっとうまくやるよう 強制すべきだ。</String>
+    <String>このプリカーサーの 遺物は、 我々の社会に 不可解な 恩恵をいくつももたらしている。 仕組みはよく 分からないが、 もっと効き目を 上げさせるべきだ。</String>
   </StringTable>
  
   <StringTable>
@@ -5556,7 +5556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBeamWeaponOptimization_Dec</Label>
-    <String>研究奴隷どもは、 最新世代のマテリアルを 使えばビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
+    <String>研究奴隷どもは、 最新の素材を使えば ビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
   </StringTable>
  
   <StringTable>
@@ -5771,7 +5771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBarrierSystemFocus_Name</Label>
-    <String>障壁システム重視</String>
+    <String>バリアフィールド重視</String>
   </StringTable>
  
   <StringTable>
@@ -5781,7 +5781,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginBarrierSystemFocus_Dec</Label>
-    <String>新しい研究奴隷どもを 連れてきた。 奴らは 古い連中より シールドをうまく 扱えるし、 古い連中は 打ちのめすべきだと 言っている。 奴隷どもの間に 情けはない。</String>
+    <String>新しい研究奴隷どもを 連れてきた。 そいつらは、 前任の 連中よりシールドをうまく 扱えるし、 前任者は殴られるべきだと 言っている。 奴隷同士でずいぶん嫌い 合っているらしい。</String>
   </StringTable>
  
   <StringTable>
@@ -5796,7 +5796,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginShieldMastery_Dec</Label>
-    <String>古い研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
+    <String>前任の研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
   </StringTable>
  
   <StringTable>
@@ -6041,7 +6041,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTradeOptimization_Name</Label>
-    <String>取引最適化</String>
+    <String>貿易の最適化</String>
   </StringTable>
  
   <StringTable>
@@ -6051,7 +6051,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginTradeOptimization_Dec</Label>
-    <String>トレーダーどもを 説き伏せ、 お得さと 大きな価値という脅しで 特定の市場を 威嚇させれば、 収入を増やせるはずだ。</String>
+    <String>商人どもを説き伏せ、 値引きとお買い 得品をちらつかせて特定の 市場を脅させれば、 収入を増やせるはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -6081,7 +6081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Haven_DenginApprovalFocus_Dec</Label>
-    <String>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</String>
+    <String>定期的に殴って 激励するだけでは、 もはや期待どおりに 支持率が上がらない。 これからは 激励する相手をもっと 慎重に選ぶべきだ。</String>
   </StringTable>
  
 </StringTableList>

@@ -17,16 +17,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>RiseoftheTerrans_Haven_Dec</Label>
-    <String>2178年1月。 地球が アルシアン帝国からの 連絡を受けなくなって 10年が過ぎた。 待つことに疲れた 人類は今、 銀河への第一歩を 踏み出そうとしている。 最初のコロニーを築き、 最初の試練に立ち向かい、 銀河の最初の 隣人ーーゼンダーと 出会う人類を導こう。</String>
+    <String>2178年1月。 アルシアン帝国から 地球への連絡が途絶えて 10年が過ぎました。 待ちくたびれた人類は今、 銀河への第一歩を 踏み出そうとしています。 人類を導き、 最初のコロニーを築き、 最初の試練に立ち向かい、 銀河で初めて出会う隣人、 ゼンダーと 接触してください。</String>
   </StringTable>
  
   <StringTable>
     <Label>RiseoftheTerrans_Haven_ShortDec</Label>
-    <String>2178年1月。 地球が アルシアン帝国からの 連絡を受けなくなって 10年が過ぎた。 待つことに疲れた 人類は今、 銀河への第一歩を 踏み出そうとしている。 最初のコロニーを築き、 最初の試練に立ち向かい、 ゼンダーと出会う人類を 導こう。</String>
+    <String>2178年1月。 アルシアン帝国から 地球への連絡が途絶えて 10年が過ぎました。 待ちくたびれた人類は今、 銀河への第一歩を 踏み出そうとしています。 人類を導き、 最初のコロニーを築き、 最初の試練に立ち向かい、 ゼンダーと 接触してください。</String>
   </StringTable>
   <StringTable>
     <Label>RiseoftheTerrans_Haven_Haven_FACTION_TERRAN_Name</Label>
-    <String>地球連合</String>
+    <String>ユナイテッド・アース</String>
   </StringTable>
   <StringTable>
     <Label>RiseoftheTerrans_Haven_Haven_FACTION_GUILD_Name</Label>
@@ -69,16 +69,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>RiseoftheTerrans_Xendar_Dec</Label>
-    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーとしか 知られていない種族がこの 惑星を奪い、 入植者は全員失われた。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
+    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーと 呼ばれる正体不明の種族に 惑星を奪われ、 入植者を全員失った。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
   </StringTable>
  
   <StringTable>
     <Label>RiseoftheTerrans_Xendar_ShortDec</Label>
-    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーとしか 知られていない種族がこの 惑星を奪い、 入植者は全員失われた。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
+    <String>地球とそのコロニーは 統一された。 だが、 この新生テラン同盟は、 重要な惑星の 一つヘイヴンを失い、 脅威にさらされている。 ゼンダーと 呼ばれる正体不明の種族に 惑星を奪われ、 入植者を全員失った。 地球の主導のもと、 テラン同盟の残る惑星は 復讐を誓った。</String>
   </StringTable>
   <StringTable>
     <Label>RiseoftheTerrans_Xendar_Xendar_FACTION_TERRAN_Name</Label>
-    <String>地球連合</String>
+    <String>ユナイテッド・アース</String>
   </StringTable>
   <StringTable>
     <Label>RiseoftheTerrans_Xendar_Xendar_Xendar_Faction_Name</Label>

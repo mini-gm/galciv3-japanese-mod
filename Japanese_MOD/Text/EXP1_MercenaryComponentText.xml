@@ -14,7 +14,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier0Mercenary00_Dec</Label>
-    <String>テストメッセージのため省略</String>
+    <String>テンプレートの作成時に 仮配置する傭兵。 完成版ではプレイヤーに 表示されない。</String>
   </StringTable>
  
   <StringTable>
@@ -69,7 +69,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier1MercenaryComponent05_Dec</Label>
     <String>[ICON=ImmuneToNebula] 星雲の影響を受けない
-[ICON=Stat_Special_Icon] 海賊に無視される</String>
+[ICON=Stat_Special_Icon] 海賊の攻撃を受けない</String>
   </StringTable>
  
   <StringTable>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent08_Dec</Label>
-    <String>[ICON=Mining_Icon] 駐留している 採掘宇宙基地の資源の 収量+100%。</String>
+    <String>[ICON=Mining_Icon] +100% 駐留先の採掘宇宙基地の 資源収量。</String>
   </StringTable>
  
   <StringTable>
@@ -110,7 +110,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent09_Dec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している宇宙基地の 毎ターンの 影響力+100%。</String>
+    <String>[ICON=InfluenceGrowth_Icon] +100% 駐留先の宇宙基地の 毎ターンの影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent10_Dec</Label>
-    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+3。</String>
+    <String>[ICON=AreaofEffectIcon] +3 駐留先の宇宙基地の 効果範囲。</String>
   </StringTable>
  
   <StringTable>
@@ -131,7 +131,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier1MercenaryComponent11_Dec</Label>
     <String>[ICON=CanColonizeIcon] より多くの入植者を運べる
-[ICON=Stat_Manufacturing_Icon] この船で建設した コロニーの 原料生産量+20%。</String>
+[ICON=Stat_Manufacturing_Icon] +20% この船で開拓した コロニーの原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -141,7 +141,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent12_Dec</Label>
-    <String>[ICON=CanColonizeIcon] 水生惑星、 氷結型惑星、 砂漠型の極限惑星を コロニー化できる。</String>
+    <String>[ICON=CanColonizeIcon] 海洋型・氷結型・砂漠型の 極限惑星を コロニー化できる。</String>
   </StringTable>
  
   <StringTable>
@@ -151,7 +151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent13_Dec</Label>
-    <String>[ICON=CanInvadeIcon] 戦争時代前の惑星に 侵攻可能</String>
+    <String>[ICON=CanInvadeIcon] 戦争の 時代より前から惑星への 侵攻が可能</String>
   </StringTable>
  
   <StringTable>
@@ -171,7 +171,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent15_Dec</Label>
-    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+5。</String>
+    <String>[ICON=Stat_Raw_Productive_Icon] +5 駐留先の惑星の 原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -181,7 +181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent16_Dec</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+15%。</String>
+    <String>[ICON=Stat_Manufacturing_Icon] +15% 駐留先の惑星の製造。</String>
   </StringTable>
  
   <StringTable>
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent17_Dec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+    <String>[ICON=Stat_Research_Icon] +5 駐留先の惑星の 研究ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -201,7 +201,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent18_Dec</Label>
-    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 士気ポイント+5。</String>
+    <String>[ICON=ApprovalStatIcon] +5 駐留先の惑星の 士気ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -211,7 +211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent19_Dec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+    <String>[ICON=Stat_Credits_Icon] 駐留先の惑星に 毎ターン+5 クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -253,7 +253,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent23_Dec</Label>
-    <String>[ICON=Stat_Special_Icon] 受けたダメージをすべて 30%無効化。
+    <String>[ICON=Stat_Special_Icon] 受けるあらゆるダメージの 30%を無効化。
 [ICON=BeamAugmentIcon] 強力なプロトタイプの ビーム兵器。</String>
   </StringTable>
  
@@ -287,7 +287,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier1MercenaryComponent26_Dec</Label>
-    <String>[ICON=BeamAugmentIcon] 自艦と艦隊の全艦船の ビーム攻撃+50%。
+    <String>[ICON=BeamAugmentIcon] +50% 自艦と同じ艦隊の全艦船の ビーム攻撃。
 [ICON=Stat_Planetary_Defense_Icon] 防御とHPが高い。</String>
   </StringTable>
  
@@ -310,7 +310,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent02_Dec</Label>
-    <String>没データにつき省略</String>
+    <String>ゲームシステム変更に 伴い旧モジュールは 削除された。 (仮データとして残置)</String>
   </StringTable>
  
   <StringTable>
@@ -320,7 +320,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent03_Dec</Label>
-    <String>没データにつき省略</String>
+    <String>ゲームシステム変更に 伴い旧モジュールは 削除された。 (仮データとして残置)</String>
   </StringTable>
  
   <StringTable>
@@ -330,8 +330,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent04_Dec</Label>
-    <String>[ICON=StarbaseSupport] 建造時に即座に 影響力ポイント+100。
-[ICON=InfluenceGrowth_Icon] 以後、 毎ターンの 影響力+100%。</String>
+    <String>[ICON=StarbaseSupport] 建造時に即座に+100 影響力ポイント。
+[ICON=InfluenceGrowth_Icon] 以後、 毎ターン+100% 影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -342,7 +342,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Tier2MercenaryComponent05_Dec</Label>
     <String>[ICON=Stat_Credits_Icon] 通常の2倍の収益を 生む貿易ルートを 開設する。
-[ICON=Stat_Special_Icon] 破壊されると母星で 再スポーンする。</String>
+[ICON=Stat_Special_Icon] 貿易ルートが途絶えると 母星に再出現する。</String>
   </StringTable>
  
   <StringTable>
@@ -362,7 +362,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent07_Dec</Label>
-    <String>[ICON=ApprovalStatIcon] 駐留している惑星の 支持率+100%。</String>
+    <String>[ICON=ApprovalStatIcon] +100% 駐留先の惑星の支持率。</String>
   </StringTable>
  
   <StringTable>
@@ -372,7 +372,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent08_Dec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+5。</String>
+    <String>[ICON=Stat_Credits_Icon] 駐留先の惑星に 毎ターン+5 クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -382,7 +382,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent09_Dec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究ポイント+5。</String>
+    <String>[ICON=Stat_Research_Icon] +5 駐留先の惑星の 研究ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -392,7 +392,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent10_Dec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 毎ターンの 影響力+100%。</String>
+    <String>[ICON=InfluenceGrowth_Icon] +100% 駐留先の惑星の毎ターンの 影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -402,7 +402,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent11_Dec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 艦船が 駐留している[BR]コロニーの 基本影響力+150</String>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留中の艦船が [BR]コロニーに+150 基本影響力ポイント。</String>
   </StringTable>
  
   <StringTable>
@@ -476,7 +476,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent18_Dec</Label>
-    <String>[ICON=Moves_Icon] 艦隊の全艦船の 移動力+50%</String>
+    <String>[ICON=Moves_Icon] +50% 艦隊の全艦船の移動力</String>
   </StringTable>
  
   <StringTable>
@@ -486,7 +486,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent19_Dec</Label>
-    <String>[ICON=ShieldStrengthIcon] 艦隊の全艦船の シールド 防御+10(無償)</String>
+    <String>[ICON=ShieldStrengthIcon] +10 艦隊の全艦船の シールド防御(無償)</String>
   </StringTable>
  
   <StringTable>
@@ -496,8 +496,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent20_Dec</Label>
-    <String>[ICON=AllWeaponsIcon] 艦隊の全兵器の 射程+30%
-[ICON=AllWeaponsIcon] 艦隊の全兵器の 発射速度+30%。</String>
+    <String>[ICON=AllWeaponsIcon] +30% 艦隊の全兵器の射程
+[ICON=AllWeaponsIcon] +30% 艦隊の全兵器の発射速度。</String>
   </StringTable>
  
   <StringTable>
@@ -507,8 +507,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent21_Dec</Label>
-    <String>[ICON=BeamAugmentIcon]  艦隊の全艦船の 回避率+30%
-[ICON=BeamAugmentIcon]  艦隊の全兵器の 命中率+30%。</String>
+    <String>[ICON=BeamAugmentIcon]  +30% 艦隊の全艦船の回避率
+[ICON=BeamAugmentIcon]  +30% 艦隊の全兵器の命中率。</String>
   </StringTable>
  
   <StringTable>
@@ -528,7 +528,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent23_Dec</Label>
-    <String>[ICON=StatTooltipBreakdown_Military_Icon] 駐留している惑星の 軍事生産+100%。</String>
+    <String>[ICON=StatTooltipBreakdown_Military_Icon] +100% 駐留先の惑星の軍事生産。</String>
   </StringTable>
  
   <StringTable>
@@ -538,7 +538,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier2MercenaryComponent24_Dec</Label>
-    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避[BR]戦闘で 生存すると クレジット+250</String>
+    <String>[ICON=Stat_Credits_Icon] +50% 艦隊の回避率[BR]戦闘を 生き延びるたびに+250 クレジット</String>
   </StringTable>
  
   <StringTable>
@@ -548,7 +548,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent01_Dec</Label>
-    <String>[ICON=AreaofEffectIcon] 駐留している宇宙基地の 効果範囲+100%。</String>
+    <String>[ICON=AreaofEffectIcon] +100% 駐留先の宇宙基地の 効果範囲。</String>
   </StringTable>
  
   <StringTable>
@@ -578,7 +578,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent04_Dec</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 駐留している惑星の 製造+25%。</String>
+    <String>[ICON=Stat_Manufacturing_Icon] +25% 駐留先の惑星の製造。</String>
   </StringTable>
  
   <StringTable>
@@ -588,7 +588,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent05_Dec</Label>
-    <String>[ICON=Stat_Research_Icon] 駐留している惑星の 研究+25%。</String>
+    <String>[ICON=Stat_Research_Icon] +25% 駐留先の惑星の研究。</String>
   </StringTable>
  
   <StringTable>
@@ -598,7 +598,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent06_Dec</Label>
-    <String>[ICON=Stat_Credits_Icon] 駐留している惑星の 毎ターンの クレジット+25%。</String>
+    <String>[ICON=Stat_Credits_Icon] +25% 駐留先の惑星の毎ターンの クレジット。</String>
   </StringTable>
  
   <StringTable>
@@ -608,7 +608,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent07_Dec</Label>
-    <String>[ICON=Stat_Raw_Productive_Icon] 駐留している惑星の 原料生産量+10%。</String>
+    <String>[ICON=Stat_Raw_Productive_Icon] +10% 駐留先の惑星の 原料生産量。</String>
   </StringTable>
  
   <StringTable>
@@ -618,7 +618,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent08_Dec</Label>
-    <String>[ICON=InfluenceGrowth_Icon] 駐留している惑星の 基本影響力+250ポイント、 +100% 毎ターンの影響力。</String>
+    <String>[ICON=InfluenceGrowth_Icon] 駐留先の惑星に+250 基本影響力ポイント、 +100% 毎ターンの影響力。</String>
   </StringTable>
  
   <StringTable>
@@ -718,7 +718,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent17_Dec</Label>
-    <String>[ICON=Stat_Planetary_Defense_Icon] 艦隊のすべての防御に +50%
+    <String>[ICON=Stat_Planetary_Defense_Icon] +50% 艦隊のすべての防御
 [ICON=JammingIcon] 75% 回避
 [ICON=BeamAugmentIcon] 高速</String>
   </StringTable>
@@ -753,8 +753,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent20_Dec</Label>
-    <String>[ICON=Stat_Planetary_Defense_Icon] 艦隊のすべての防御に +10
-[ICON=Stat_Special_Icon] すべてのダメージを 75%無効化</String>
+    <String>[ICON=Stat_Planetary_Defense_Icon] +10 艦隊のすべての防御
+[ICON=Stat_Special_Icon] 受けるあらゆるダメージの 75%を無効化</String>
   </StringTable>
  
   <StringTable>
@@ -775,7 +775,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tier3MercenaryComponent22_Dec</Label>
-    <String>没データにつき省略</String>
+    <String>ゲームシステム変更に 伴い旧モジュールは 削除された。 (仮データとして残置)</String>
   </StringTable>
  
 </StringTableList>

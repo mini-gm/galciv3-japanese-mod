@@ -71,7 +71,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</Text>
+      <Text>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 あるいはより安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -171,7 +171,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 奴隷の人口はずっと 見栄えがよくなり、 製造の効率も上がる。</Text>
+      <Text>最も弱く醜い奴隷どもを 常に最も危険な役目に 就かせ続けることで、 数を間引くことができる。 その結果、 残った奴隷どもはずっと 見栄えがよくなり、 製造でも役に立つ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -221,7 +221,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>我々の製造能力は頂点に 達した。 奴隷どもから最大限を 搾り取っている。 ときには文字どおりの 意味で。</Text>
+      <Text>我々の製造能力は頂点に 達した。 奴隷どもから搾り 取れるだけ搾り 取っている。 ときには文字どおりの 意味で。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -371,7 +371,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</Text>
+      <Text>研究奴隷から能力を 最大限に引き出すのには 技が要る。 奴隷たちはあまり 好きではないようだが。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -671,7 +671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</Text>
+      <Text>定期的に殴って 激励するだけでは、 もはや期待どおりに 支持率が上がらない。 これからは 激励する相手をもっと 慎重に選ぶべきだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -741,7 +741,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>喜ばせ上手</Text>
+      <Text>喜ばせたがる民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -791,7 +791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_DLC_SNATHI</ListenerFaction>
       </Requirements>
-      <Text>屠殺場は地元住民を 楽しませる 手段にとどまらない。 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を、 銀河中から呼び 寄せることにもなる。</Text>
+      <Text>スロータートリウムは 地元住民を楽しませ、 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を 銀河中から呼び寄せる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

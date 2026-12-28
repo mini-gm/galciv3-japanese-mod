@@ -14,7 +14,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Dec</Label>
-    <String>我々のコロニーの一つが、 {PLANETNAME}で新たに発見された 大陸に、 繁栄する知的霊長類の 種族を発見しました。 彼らの知能は銀河の 水準には及びませんが、 簡単な意思疎通と道具の 使用ができます。</String>
+    <String>我々のコロニーの一つが、 {PLANETNAME}の新大陸で、 知性を持つ霊長類の種族が 繁栄しているのを 発見しました。 その知能は銀河の水準には 及びませんが、 簡単な意思疎通や道具の 使用は可能です。</String>
   </StringTable>
  
   <StringTable>
@@ -39,7 +39,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice3Dec</Label>
-    <String>収穫を待つばかりの 無垢な労働力のようだ。 働かせろ。</String>
+    <String>何も知らない使い 勝手のいい労働力が手に 入りそうだ。 働かせろ。</String>
   </StringTable>
  
   <StringTable>
@@ -84,9 +84,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_1a_Dec</Label>
-    <String>入植者のほぼ全員が {PLANETNAME}からの退去に賛成し、 惑星を 穏やかな霊長類たちに 委ねました。 経済には確かに 打撃ですが、 この瞬間は、 容易ではないが 正しいことを成し 遂げたときとして、 我々の歴史に永遠に 刻まれるでしょう。
+    <String>入植者のほぼ全員が {PLANETNAME}からの退去に賛成し、 惑星を 穏やかな霊長類たちに 委ねました。 経済には打撃ですが、 困難を承知で 正しいことをした 日として、 我々の歴史に永遠に 刻まれるでしょう。
 
-[COLOR=UIDefaultHighlight]+40 慈悲、 {PLANETNAME}の人口が90%減少、 無料のコロニー船を獲得。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]+40 慈悲、 {PLANETNAME}で-90% 人口、 コロニー船を無償で獲得。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_1e_Dec</Label>
-    <String>{PLANETNAME}の未開の原住民は、 時間をかけて我々の教育の 努力を理解し始めました。 最も有望な者たちは我々の 社会に完全に 溶け込み始め、 惑星の天然資源の研究で 大いに役立つことが 分かりました。
+    <String>{PLANETNAME}の未開の原住民は、 時間をかけて我々の教育を 受け入れるようになりました。 その中でも特に 有望な者たちは我々の 社会に溶け込み始め、 惑星の天然資源の研究にも 大いに貢献しています。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}で+20% 研究[/COLOR]</String>
   </StringTable>
@@ -152,7 +152,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_2_Choice3Dec</Label>
-    <String>コロニーの未来を 危険にさらすわけにはいかない。 霊長類との政府以外の 接触をすべて禁止しろ。</String>
+    <String>コロニーの未来を 危険にさらすわけにはいかない。 政府の関係者以外は、 霊長類との接触を 一切禁じる。</String>
   </StringTable>
  
   <StringTable>
@@ -174,9 +174,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_2c_Dec</Label>
-    <String>出だしこそつまずいたものの、 {PLANETNAME}の現地民教育計画は 成果を上げ始めました。 現地民は人口全体に 溶け込み始め、 新しいコロニーについて 我々に 教えてくれる頼もしい 存在となっています。 さらに、 彼ら独自の文化と芸術が 紹介されたことで、 文明全体に文化ブームが 起きました。
+    <String>出だしこそつまずいたものの、 {PLANETNAME}の現地民教育計画は 成果を上げ始めました。 現地民はコロニーの社会に 溶け込み始め、 新しいコロニーについて 我々に 教えてくれる頼もしい 存在となっています。 さらに、 彼ら独自の文化と芸術が 紹介されたことで、 文明全体に文化ブームが 起きました。
 
-[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で +25% コロニーの影響力[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で+25% コロニーの影響力[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -210,7 +210,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_3_Dec</Label>
-    <String>新たに発見した霊長類を 働かせる取り組みは、 期待したほど順調には 進んでいません。 とくに死亡率は 天文学的で、 労働を免れた者たちは 革命思想をあおり 始めています。</String>
+    <String>新たに発見した霊長類を 働かせる取り組みは、 期待したほど順調には 進んでいません。 とりわけ死亡率は 途方もなく高く、 労働を免れた者たちは 革命を唱え始めています。</String>
   </StringTable>
  
   <StringTable>
@@ -225,7 +225,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_3_Choice2Dec</Label>
-    <String>安い労働力を死なせるな。 最低限の現地民の権利を 定めて、 仕事に戻らせろ。</String>
+    <String>安い労働力を死なせるな。 現地民に最低限の権利を 認め、 仕事に戻らせろ。</String>
   </StringTable>
  
   <StringTable>
@@ -245,9 +245,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_3a_Dec</Label>
-    <String>{PLANETNAME}の現地民に市民と 同じ権利を 与える取り組みは、 おおむね成功しました。 生まれつきの 限界から能力には 限りがあるものの、 生活の質は大きく向上し、 反乱の気運も 収まったようです。
+    <String>{PLANETNAME}の現地民に市民と 同じ権利を 与える取り組みは、 おおむね成功しました。 生まれ持った資質には 限界があるものの、 生活の質は大きく向上し、 反乱の気運も 収まったようです。
 
-[COLOR=UIDefaultHighlight]+10 慈悲、 {PLANETNAME}で +15% 生産[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+10 慈悲、 {PLANETNAME}で+15% 生産[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -281,9 +281,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Primates_Choice_3e_Dec</Label>
-    <String>{PLANETNAME}の現地民の命を 無駄にしていた入植者を 取り締まったことで、 事故率が下がり、 製造の生産性が 大きく向上しました。 現地民自身は我々の 努力にさほど 感謝していないようですが、 彼らはそういう単純な 者たちです。
+    <String>{PLANETNAME}の現地民をむやみに 死なせていた入植者を 取り締まったことで、 事故率が下がり、 製造の生産性が 大きく向上しました。 現地民自身は我々の 努力にさほど 感謝していないようですが、 彼らはそういう単純な 者たちです。
 
-[COLOR=UIDefaultHighlight]+20 悪意、 {PLANETNAME}で +20% 生産[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+20 悪意、 {PLANETNAME}で+20% 生産[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -370,7 +370,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_1a_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -383,7 +383,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_1c_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -395,7 +395,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_1d_Name</Label>
-    <String>危機: 新たな薬物ーー失敗</String>
+    <String>危機: 新たな薬物 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_1e_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -455,7 +455,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_2a_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -467,7 +467,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_2b_Name</Label>
-    <String>危機: 新たな薬物ーー失敗</String>
+    <String>危機: 新たな薬物 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -479,7 +479,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_2c_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -491,7 +491,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_2d_Name</Label>
-    <String>危機: 新たな薬物ーー失敗</String>
+    <String>危機: 新たな薬物 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -503,7 +503,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_2e_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -545,7 +545,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_3a_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -557,19 +557,19 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_3c_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_3c_Dec</Label>
-    <String>{PLANETNAME}で新しい薬の使用を 医療分野に 限る取り組みは、 成功したようです。 一般での 使用はほぼなくなり、 鎮痛剤や治療薬としての 用途はきわめて 有効であることがわかりました。
+    <String>{PLANETNAME}で新しい薬の使用を 医療分野に 限る取り組みは、 成功したようです。 一般での 使用はほぼなくなり、 鎮痛剤や治療の 補助薬として高い効果を 発揮しています。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 研究、 +25% コロニーの収入[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究、 +25% コロニーの収入[/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_3e_Name</Label>
-    <String>危機: 新たな薬物ーー成功</String>
+    <String>危機: 新たな薬物 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -581,7 +581,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Drugs_Choice_3f_Name</Label>
-    <String>危機: 新たな薬物ーー失敗</String>
+    <String>危機: 新たな薬物 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -603,7 +603,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Fissure_Choice1Dec</Label>
-    <String>島にいるうちに怪物を 研究してみよう。</String>
+    <String>怪物は島に 留めたまま 研究してみよう。</String>
   </StringTable>
  
   <StringTable>
@@ -676,9 +676,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Fissure_Choice_1c_Dec</Label>
-    <String>モンスター・アイランドへの立ち入りを我々の科学チームに限ったことで、 彼らは怪物と 裂け目そのものをこれまでにないほど自由に調べられるようになり、 いくつもの 画期的な 発見につながりました。
+    <String>モンスター・アイランドへの立ち入りを我々の研究チームに限ったことで、 怪物と 亀裂そのものをこれまでにないほど自由に調べられるようになりました。 その結果、 いくつもの 画期的な 発見がありました。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +30% 研究[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+30% 研究[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -688,9 +688,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Fissure_Choice_1d_Dec</Label>
-    <String>残念ながら、 モンスター・アイランドの 研究者たちが 油断したせいで、 何体かの怪物が本土へ 逃げ出してしまいました。 現地の当局は島に核攻撃を 加えて対応し、 亀裂は崩壊しましたが、 我々の最も 貴重な研究施設の一つも 破壊されてしまいました。 当然、 中にいた 研究者たちもろともです。
+    <String>残念ながら、 モンスター・アイランドの 研究者たちが 油断したせいで、 何体かの怪物が本土へ 逃げ出してしまいました。 現地当局の核攻撃で亀裂は 閉じましたが、 我々の最も 貴重な研究施設の一つも 破壊されました。 当然、 中にいた 研究者たちもろともです。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で -10% 人口、 50ターンの間 -50% 研究[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で-10% 人口、 50ターンの間-50% 研究[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -776,7 +776,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Fissure_Choice_3_Choice2Dec</Label>
-    <String>それなら、 怪物との戦いを 正式なスポーツにしよう。 島を銀河のための 一大スタジアムに変える。</String>
+    <String>それなら、 怪物との戦いを 正式なスポーツにしよう。 島を銀河向けの バーチャルスタジアムに 変える。</String>
   </StringTable>
  
   <StringTable>
@@ -845,7 +845,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pirates_Choice1Dec</Label>
-    <String>奴らがどこから 来ているのかを突き止め、 根元から断つ。</String>
+    <String>奴らがどこから 来ているのかを突き止め、 元から断つ。</String>
   </StringTable>
  
   <StringTable>
@@ -880,8 +880,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pirates_Choice_1_Dec</Label>
-    <String>謎の新たな海賊を 調査したところ、 奴らは我々の 境界内のどこかにある、 隠された惑星の基地を 拠点に 活動していることがわかりました。
-海賊たちが 集められる資源の 量からすると、 その惑星はかなり質の 高い惑星のようです。</String>
+    <String>謎の新たな海賊を 調査したところ、 我々の 領域内のどこかにある 惑星に秘密基地を 構えていると 分かりました。
+海賊が動員できる資源の 量から見て、 その惑星の クラスはかなり 高いようです。</String>
   </StringTable>
  
   <StringTable>
@@ -938,7 +938,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Pirates_Choice_1d_Dec</Label>
     <String>海賊の基地は 突き止めましたが、 残念ながら 到着したときには、 彼らはすでに 惑星から逃げ 去っていました。 残された罠のせいで、 惑星はほとんど 居住不能になっています。
 
-[COLOR=UIDefaultHighlight]低レベルの惑星を発見。 多数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]低クラスの惑星を発見。 多数の海賊があなたの 領域に出現します。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1002,9 +1002,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pirates_Choice_2d_Dec</Label>
-    <String>一部の海賊は最悪の罪人を 引き渡すつもりでしたが、 最悪の罪人が 最悪なのにはそれなりの 理由がありました。 凶暴で、 はるかに重武装だった 彼らは、 裏切り者たちをあっという 間に始末しました。 残った海賊たちは、 今や我々にひどく腹を 立てています。
+    <String>一部の海賊は凶悪犯を 引き渡そうとしました。 ですが、 連中はただ 者ではありません。 凶暴で、 はるかに 重武装だったため、 裏切り者たちをあっという 間に始末しました。 残った海賊たちは、 今や我々にひどく腹を 立てています。
 
-[COLOR=UIDefaultHighlight]多数の海賊があなたの 領域にスポーンします。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]多数の海賊があなたの 領域に出現します。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1014,7 +1014,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pirates_Choice_3_Dec</Label>
-    <String>謎の新たな海賊との対決は 比較的うまくいき、 多数を捕らえました。 その多くは我が軍の 元軍人のようで、 我々の装備と訓練を使い、 彼らが窮屈すぎると 感じる我々の社会の外で 新たな生活を 築こうとしています。</String>
+    <String>謎の新たな海賊との対決は 比較的うまくいき、 多数を捕らえました。 その多くは我が軍の 元軍人のようです。 我が軍の装備と身につけた 技術を使い、 窮屈すぎると感じていた 我々の社会の外で、 新たな生活を 築こうとしています。</String>
   </StringTable>
  
   <StringTable>
@@ -1034,7 +1034,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pirates_Choice_3_Choice3Dec</Label>
-    <String>海賊どころか、 脱走兵で 犯罪者というわけか。 皆殺しにしろ。</String>
+    <String>海賊に加え、 脱走兵で 犯罪者でもあるわけか。 皆殺しにしろ。</String>
   </StringTable>
  
   <StringTable>
@@ -1164,7 +1164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mutations_Choice_1a_Dec</Label>
-    <String>研究者たちは、 秘密の実験による悪影響の 修正に大いに 協力してくれました。
+    <String>研究者たちは、 秘密の実験による悪影響を 取り除く作業に大いに 協力してくれました。
 残っていた プリカーサー・ナノマシンまで引き渡してくれました。
 何より、 {PLANETNAME}の生活は 元どおりになりました。
 
@@ -1203,7 +1203,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mutations_Choice_1e_Dec</Label>
-    <String>{PLANETNAME}で独断行動をしていた 研究者たちを逮捕し、 阻止しました。 彼らの研究は我が軍の 関係者にとって大いに 啓発的で、 これを使えば兵士の 戦闘能力を大幅に、 そしておおむね安全に 強化できると 考えています。
+    <String>{PLANETNAME}で独断で実験していた 研究者たちを逮捕し、 実験を中止させました。 軍の関係者はその 研究から多くの知見を 得ており、 これを応用すれば、 おおむね安全に兵士の 戦闘能力を大幅に 高められると 考えています。
 
 [COLOR=UIDefaultHighlight]全体効果: 100ターンの間、 +10% 軍務、 +10% 抵抗力[/COLOR]</String>
   </StringTable>
@@ -1247,7 +1247,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mutations_Choice_2a_Dec</Label>
-    <String>{PLANETNAME}の突然変異の 原因となった、 独断で 動く研究者グループを 発見しました。 彼らは実験を自白し、 我々は研究を使って自らが 与えた損害を元に 戻すよう、 彼らを 「説得」できました。
+    <String>{PLANETNAME}の突然変異を 引き起こした 研究者グループを 突き止めました。 実験を自白した彼らを 「説得」し、 自分たちの研究を使って、 もたらした被害を元に 戻す作業に 当たらせました。
 
 [COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で+10% 研究。 [/COLOR]</String>
   </StringTable>
@@ -1344,10 +1344,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mutations_Choice_3c_Dec</Label>
-    <String>{PLANETNAME}のならず者の 研究者たちは、 罪の免責と政府の研究所を 提供すると申し出ると、 喜んで日の当たる場所に 出てきました。
-しかし、 この取り決めが漏れると、 一般市民はそれほど 喜びませんでした。 士気にはいくらか 打撃がありそうです。
+    <String>{PLANETNAME}の研究者たちに、 罪に問わず、 政府の研究所を自由に 使わせると申し出ると、 彼らは喜んで表に 出てきました。
+しかし、 この取り決めが漏れると、 市民の反応は 冷ややかでした。 士気は 多少落ち込みそうです。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で -10% 士気、 +25% 研究、 +25% コロニーの収入。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で-10% 士気、 +25% 研究、 +25% コロニーの収入。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1370,9 +1370,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mutations_Choice_3e_Dec</Label>
-    <String>{PLANETNAME}のならず者の 研究者たちと内密に 協力し、 我々の科学者は 大きな成果を 上げることができました。 ただ、 この研究の性質を 秘密にしておくのは 予想以上に 高くつきました。 それでも、 最終的な成果はそれに 見合うものになるはずです。
+    <String>{PLANETNAME}の研究者たちとひそかに 協力し、 我々の科学者は 大きな成果を上げました。 ただ、 研究内容を 伏せておくための費用は 予想以上にかさみました。 それでも、 最終的な成果は費用に 見合うはずです。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 研究、 +15% 生産、 -10% コロニーの収入[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究、 +15% 生産、 -10% コロニーの収入[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1448,7 +1448,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_1a_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1461,7 +1461,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_1b_Name</Label>
-    <String>危機: ペインキラー ーー 失敗</String>
+    <String>危機: ペインキラー - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -1473,19 +1473,19 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_1c_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_1c_Dec</Label>
-    <String>{PLANETNAME}への物資投下は大成功を 収めました。 ペインキラー病は完全に 制圧され、 現地の研究者たちは、 まもなく治療法が 見つかると考えています。
+    <String>{PLANETNAME}への物資投下は 大成功でした。 ペインキラー病の流行を 完全に 抑え込むことができ、 現地の 研究者はまもなく治療法が 見つかると考えています。
 
-[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で +10% 研究[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+20 慈悲、 {PLANETNAME}で+10% 研究[/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_1e_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1560,7 +1560,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_3a_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1572,7 +1572,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_3b_Name</Label>
-    <String>危機: ペインキラー ーー 失敗</String>
+    <String>危機: ペインキラー - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -1584,7 +1584,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_3c_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1597,15 +1597,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_3e_Name</Label>
-    <String>危機: ペインキラー ーー 成功</String>
+    <String>危機: ペインキラー - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Pandemic_Choice_3e_Dec</Label>
-    <String>{PLANETNAME}の状況はあまりに 絶望的になり、 人々は病気を生き延びて 免疫を得れば惑星を 出られると期待して、 わざと自らに 感染させ始めました。
-これは募集担当者にとって 好都合でした。 痛みを感じなくなり、 惑星を出るために 志願する兵士には 事欠かなくなったのです。
+    <String>{PLANETNAME}の状況は絶望的です。 病気を生き延び、 免疫を得て 惑星から出る 許可をもらおうと、 自ら進んで感染する者まで 現れました。
+兵員募集には 好都合でした。 痛みを感じなくなった 人々が、 惑星の外に出るため次々と 入隊を志願しています。
 
-[COLOR=UIDefaultHighlight]全体で +15% 軍務、 {PLANETNAME}で -33% 人口。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体で+15% 軍務、 {PLANETNAME}で-33% 人口。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1681,7 +1681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_1a_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1693,7 +1693,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_1c_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1705,7 +1705,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_1e_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1717,7 +1717,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_1f_Name</Label>
-    <String>危機: 野放しの殺人犯 - 失敗</String>
+    <String>危機: 野放しの殺人鬼 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -1760,19 +1760,19 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2a_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2a_Dec</Label>
-    <String>{PLANETNAME}での殺人は 突然止みました。 興味深いことに、 統治者の兄弟が 運営するコロニーの 著名な研究センターの 産出量も急に 増えています。 無関係とは思えませんが、 これ以上深入りするのはやめておきます。
+    <String>{PLANETNAME}での殺人は 突然止みました。 興味深いことに、 統治者の兄弟が 運営するコロニーの 著名な研究センターでも、 研究成果が 急増しています。 無関係とは思えませんが、 これ以上深入りするのはやめておきます。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2b_Name</Label>
-    <String>危機: 野放しの殺人犯 - 失敗</String>
+    <String>危機: 野放しの殺人鬼 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -1785,26 +1785,26 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2c_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2c_Dec</Label>
-    <String>驚いたことに、 殺人を隠蔽していたのは コロニーの 統治者本人でした。 彼は職を解かれましたが、 何も悪いことはしていないと否定しています。
-興味深いことに、 彼の兄弟が 運営するコロニーの 著名な研究センターの 産出量も急に 増えています。
+    <String>驚いたことに、 殺人を隠蔽していたのは コロニーの 統治者本人でした。 彼は職を解かれましたが、 何も悪いことはしていないと主張しています。
+興味深いことに、 彼の兄弟が 運営するコロニーの 著名な研究センターでも、 研究成果が 急増しています。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2e_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_2e_Dec</Label>
-    <String>{PLANETNAME}での殺人は大幅に 減りましたが、 止んではいません。 途切れることのない死に、 民間人が 怯え始めています。
-やや明るい、 そしておそらく無関係な 知らせとして、 統治者の兄弟が 運営するコロニーの 著名な研究センターの 産出量が急に 大きく増えました。
+    <String>{PLANETNAME}での殺人は大幅に 減りましたが、 止んではいません。 犠牲者が出続け、 市民は怯え始めています。
+事件との関連は 不明ですが、 少し明るい 知らせもあります。 統治者の兄弟が 運営するコロニーの 著名な研究センターで、 研究成果が急増しました。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 研究、 -5% 士気。 [/COLOR]</String>
   </StringTable>
@@ -1816,8 +1816,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_3_Dec</Label>
-    <String>{PLANETNAME}でひそかに捜査を進めた 結果、 殺された犠牲者の 脳はいずれも、 成功者とは限らないものの 特に知的な市民のもので、 それぞれが何らかの 自由な思想家として 知られていたことが 分かりました。 芸術家、 科学者、 演者などです。
-現時点では、 何者かがこれらの脳を 取り出し、 その共通点を 突き止めようとしているとみています。</String>
+    <String>{PLANETNAME}で内密に 捜査したところ、 犠牲者はいずれも、 社会的な成功の 有無にかかわらず知性に 優れ、 型にとらわれない考え方で 知られる市民だったと 分かりました。 芸術家や科学者、 芸能人などが含まれます。
+何者かが彼らの脳を 摘出し、 その共通点を 調べようとしているとみています。</String>
   </StringTable>
  
   <StringTable>
@@ -1847,7 +1847,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_3c_Name</Label>
-    <String>危機: 野放しの殺人鬼 ーー 成功</String>
+    <String>危機: 野放しの殺人鬼 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -1860,7 +1860,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Murderer_Choice_3d_Name</Label>
-    <String>危機: 野放しの殺人犯 - 失敗</String>
+    <String>危機: 野放しの殺人鬼 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -1880,7 +1880,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Deserters_Dec</Label>
     <String>完成間近の オーバーロード級艦船が、 造船所から盗まれました。
 
-奇妙なことに、 この脱走艦の艦長は我々の 中でも屈指の人物と 評されています。 実際、 彼は調査船の指揮で 大きな成果を上げた 任務から 最近戻ったばかりで、 その間の経歴は 模範的なものでした。</String>
+奇妙なことに、 この脱走艦の艦長は我が 軍でも屈指の人物です。 最近まで調査船の指揮を 執り、 その任務では 模範的な働きで 大きな成果を 上げていました。</String>
   </StringTable>
  
   <StringTable>
@@ -1951,10 +1951,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Deserters_Choice_1a_Dec</Label>
-    <String>ワームホールに到着して 間もなく、 盗まれた オーバーロードは、 そこから姿を 現しかけていた 巨大な宇宙生物を 迎え撃ち、 交戦しました。
-オーバーロードは 勝利したものの 大きな損傷を受け、 そのままワームホールへ 突入しました。 監視員たちが 引き上げようとしたそのとき、 艦が再び姿を 現したのです。
+    <String>ワームホールに到着して 間もなく、 盗まれた オーバーロードは、 そこから姿を 現しかけていた 巨大な宇宙生物を 迎え撃ちました。
+勝利したものの 大きな損傷を受けた艦は、 そのままワームホールへ 突入しました。 監視員たちが 引き上げようとしたとき、 艦が再び姿を 現したのです。
 
-[COLOR=UIDefaultHighlight]オーバーロードを鹵獲。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]オーバーロードを奪還。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1964,10 +1964,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Deserters_Choice_1c_Dec</Label>
-    <String>盗まれたオーバーロードの 艦長は、 かつての提督の乗艦を 受け入れました。 ところが提督が反逆した 艦長を説得する前に、 艦はワームホールに 到着し、 そこでは巨大な宇宙怪獣が 姿を現しかけていました。 艦長の言っていたことは 本当だったのです!
-オーバーロードは怪物と 交戦して勝利したものの 大きな損傷を受け、 そのままワームホールへ 突入しました。 監視員たちが 引き上げようとしたそのとき、 艦が再び姿を現しました。 しかも、 永遠に失われたと 思っていた我々の 調査船3隻を 引き連れていたのです。
+    <String>盗まれたオーバーロードの 艦長は、 かつての提督の乗艦を 受け入れました。 ところが提督が艦長を 説得する前に、 艦はワームホールに 到着しました。 そこでは巨大な宇宙怪獣が 姿を現しかけていました。 艦長の言っていたことは 本当だったのです!
+オーバーロードは怪物を 倒したものの大きな損傷を 受け、 そのままワームホールに 突入しました。 監視員たちが 引き上げようとしたとき、 艦が再び姿を現しました。 しかも、 失われたと思っていた 我々の調査船3隻を 曳航していたのです。
 
-[COLOR=UIDefaultHighlight]オーバーロードを鹵獲、 調査船3隻を発見。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]オーバーロードを奪還、 調査船3隻を発見。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1990,10 +1990,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Deserters_Choice_1e_Dec</Label>
-    <String>ワームホールの封鎖に 成功し、 盗まれたオーバーロードを 奪還しました。 残念ながら、 我々が脱走者に気を 取られている間に、 巨大な宇宙怪獣がその 現象から姿を現し 始めました。
-攻撃のさなか、 脱走した艦長は爆薬を 満載したシャトルで 脱出し、 それで宇宙怪獣に 体当たりしました。 その爆発で怪獣は死に、 ワームホールも永遠に 崩壊しました。
+    <String>ワームホールを封鎖し、 盗まれたオーバーロードを 奪還しました。 ですが、 我々が脱走者に気を 取られている間に、 ワームホールから巨大な 宇宙怪獣が姿を現し 始めました。
+攻撃のさなか、 脱走した艦長は爆薬を 満載したシャトルで 脱出し、 宇宙怪獣に 体当たりしました。 爆発で怪獣は死に、 ワームホールも永久に 閉じました。
 
-[COLOR=UIDefaultHighlight]オーバーロードを鹵獲[/COLOR]</String>
+[COLOR=UIDefaultHighlight]オーバーロードを奪還[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2018,7 +2018,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Deserters_Choice_2_Choice2Dec</Label>
-    <String>艦がワームホールへ 向かうのを許す。 何も起きなければ、 可能なかぎり艦と乗組員を 生きたまま確保する。</String>
+    <String>艦がワームホールに 到達するのを許す。 何も起きなければ艦を 確保し、 できる限り乗組員を 生かして拘束する。</String>
   </StringTable>
  
   <StringTable>
@@ -2038,10 +2038,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Deserters_Choice_2e_Dec</Label>
-    <String>奪われたオーバーロードの 艦長は艦の引き渡しを 拒んだため、 やむなく交戦しました。 ところが戦闘の最中、 ワームホールから巨大な 宇宙怪獣が姿を現し 始めたのです。
-その時、 脱走した艦長は交戦を 打ち切り、 爆薬を満載したシャトルを 怪物に突入させました。 その爆発は怪物を 倒しただけでなく、 ワームホールを永久に 崩壊させました。
+    <String>盗まれたオーバーロードの 艦長は艦の引き渡しを 拒んだため、 やむなく交戦しました。 ところが戦闘の最中、 ワームホールから巨大な 宇宙怪獣が姿を現し 始めました。
+脱走した艦長は交戦を 打ち切り、 爆薬を積んだシャトルを 怪獣に突入させました。 その爆発で怪獣は死に、 ワームホールも永久に 閉じました。
 
-[COLOR=UIDefaultHighlight]オーバーロードを鹵獲[/COLOR]</String>
+[COLOR=UIDefaultHighlight]オーバーロードを奪還[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2197,10 +2197,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mad_Governor_Choice_1e_Dec</Label>
-    <String>{PLANETNAME}の狂った統治者は独自の 手法で惑星の統治を 続けており、 我々の把握する限り、 すべてうまくいっているようです。 惑星はかつてないほど 生産的になっていますが、 人口の成長がマイナスに 転じていることを 考えると、 いつまで続けられるかは 疑問です。
-とはいえ、 人口はいつでも 送り込めます。
+    <String>{PLANETNAME}の狂った統治者は独自の 手法で統治を続けており、 分かる 限りではうまくいっています。 惑星の 生産はかつてない水準に 達していますが、 人口は減少に転じており、 いつまでこの水準を 保てるかは分かりません。
+とはいえ、 入植者はいつでも追加で 送れます。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +15% 生産、 -20% 成長[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+15% 生産、 -20% 成長[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2242,7 +2242,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mad_Governor_Choice_2_Choice3Dec</Label>
-    <String>事故は起きるものだ。 残りの捜査官が彼を 問題ないと見ているなら、 好きにやらせておけ。</String>
+    <String>事故は起きるものだ。 残った捜査官が統治者に 問題はないと 見ているなら、 好きにやらせておけ。</String>
   </StringTable>
  
   <StringTable>
@@ -2271,10 +2271,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Mad_Governor_Choice_3_Dec</Label>
-    <String>{PLANETNAME}の生産性は 上がり続けていますが、 奇妙な失踪、 集団幻覚、 広範囲にわたる異常行動の 報告は今も続いています。
-さらに気がかりなことに、 惑星の成長率はほぼ完全に 止まっています。
+    <String>{PLANETNAME}の生産性は 上がり続けていますが、 不可解な失踪や集団幻覚、 各地での異常行動が今も 報告されています。
+さらに気がかりなことに、 人口の 増加はほぼ 止まっています。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの間 +10% 生産、 -50% 成長[/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で25ターンの 間+10% 生産、 -50% 成長[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2358,7 +2358,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Dark_Hub_Choice3Dec</Label>
-    <String>諜報員を潜入させて基地を 乗っ取れ。 我々が自由に 使える ブラックマーケットが 欲しい。</String>
+    <String>諜報員を潜入させて基地を 乗っ取れ。 我々が自由に 使える闇市場が欲しい。</String>
   </StringTable>
  
   <StringTable>
@@ -2373,8 +2373,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Dark_Hub_Choice_1_Dec</Label>
-    <String>我が軍はダーク・ハブの 所在を突き止めましたが、 そこは大部分が 繁栄する民間の 宇宙基地であることがわかりました。 犯罪組織の影響は 明らかですが、 宇宙基地の 住民のほとんどは普通の 民間人で、 その大多数は我々の惑星の 出身です。
-これにより、 犯罪分子を切り分けて 排除しやすくなることを 期待しています。</String>
+    <String>我が軍はダーク・ハブの 所在を突き止めました。 そこは活気にあふれ、 主に民間人が 暮らす宇宙基地でした。 犯罪組織の影響は 明らかですが、 住民のほとんどは普通の 民間人で、 その大多数が我々の惑星の 出身です。
+これなら犯罪組織の 関係者を見分け、 排除しやすくなると 期待しています。</String>
   </StringTable>
  
   <StringTable>
@@ -2436,10 +2436,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Dark_Hub_Choice_1d_Dec</Label>
-    <String>ダーク・ハブの住民の 一部は、 基地にいる危険な犯罪者を 引き渡す意思を 見せていましたが、 犯罪者たちは予想以上に 武装していました。 短く血なまぐさい衝突で、 決着はすぐにつきました。 我々に不利な形で。
-いまや犯罪シンジケートが 基地を完全に掌握し、 防衛のために海賊船を 何隻も呼び寄せています。
+    <String>ダーク・ハブの住民の 一部は、 基地にいる危険な犯罪者の 引き渡しに 応じる構えでした。 ですが犯罪者は予想以上に 重武装で、 短い流血の争いの末、 我々が敗れました。
+いまや犯罪シンジケートが 基地を完全に掌握し、 防衛のため海賊船を何隻も 呼び寄せています。
 
-[COLOR=UIDefaultHighlight]あなたの領域内に ダーク・ハブ海賊基地が 出現し、 複数の海賊船も現れる。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]領域内の ダーク・ハブ海賊基地の 位置が判明し、 複数の海賊船も 確認される。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2474,8 +2474,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Dark_Hub_Choice_2_Dec</Label>
-    <String>我が軍はダーク・ハブの 所在を突き止めましたが、 そこは大部分が 繁栄する民間の 宇宙基地であることがわかりました。 犯罪組織の影響は 明らかですが、 宇宙基地の 住民のほとんどは普通の 民間人で、 その大多数は我々の惑星の 出身です。
-これにより、 犯罪分子を切り分けて 排除しやすくなることを 期待しています。</String>
+    <String>我が軍はダーク・ハブの 所在を突き止めました。 そこは活気にあふれ、 主に民間人が 暮らす宇宙基地でした。 犯罪組織の影響は 明らかですが、 住民のほとんどは普通の 民間人で、 その大多数が我々の惑星の 出身です。
+これなら犯罪組織の 関係者を見分け、 排除しやすくなると 期待しています。</String>
   </StringTable>
  
   <StringTable>
@@ -2523,8 +2523,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Dark_Hub_Choice_3_Dec</Label>
-    <String>諜報員が ダーク・ハブ宇宙基地の 位置を突き止め、 基地を運営する現地の 犯罪シンジケートへの 潜入を開始しました。
-残念ながら、 基地には多くの 民間人がおり、 我々の惑星の多くと取引を 続けています。 そのため、 我々の関与を一般市民に 一言も漏らさずに組織を 乗っ取るのは、 難しくなるかもしれません。</String>
+    <String>諜報員が ダーク・ハブ宇宙基地の 位置を突き止め、 基地を 運営する犯罪 シンジケートへの潜入を 始めました。
+ただ、 基地には多くの民間人が 住み、 我々の惑星の多くと取引を 続けています。 市民に我々の関与を 気づかれずに組織を 乗っ取るのは、 難しくなるかもしれません。</String>
   </StringTable>
  
   <StringTable>
@@ -2680,10 +2680,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_1a_Dec</Label>
-    <String>科学者から生物を 取り除くことはできましたが、 残念ながら彼は何らかの 精神的な離脱症状に 苦しみ始め、 今ではほぼ緊張病の 状態です。
-{PLANETNAME}の統治者はこれにひどく 動揺し、 残った共生体をすべて 処分するよう命じました。 生物がいなくなった古代の 船から、 研究者たちはいくつもの ブレイクスルーを 得ることができました。
+    <String>科学者から共生体を 取り除けましたが、 残念ながら精神的な 離脱症状とみられる状態に 陥り、 今ではほとんど 反応がありません。
+これにひどく動揺した{PLANETNAME}の 統治者は、 残りの共生体をすべて 処分するよう命じました。 共生体がいなくなった 古代船を調べ、 研究者たちはいくつもの 画期的な成果を 上げました。
 
-[COLOR=UIDefaultHighlight]+15 慈悲、 {PLANETNAME}で +15% 研究と艦船建造。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]+15 慈悲、 {PLANETNAME}で+15% 研究と艦船建造。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2693,9 +2693,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_1c_Dec</Label>
-    <String>共生体によって能力を 高めた科学者たちは、 古代の船の研究で 驚くべきブレイクスルーを 次々と成し遂げています。 それだけでなく、 高まった知性に応じて、 コロニーで 行われているすべての 研究も向上しました。
+    <String>共生体と結合した 科学者たちは、 古代船の研究で 驚くべき発見を次々に成し 遂げています。 科学者たちの知能が 高まったことで、 コロニーの研究全般も 進展しています。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +50% 研究。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+50% 研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2731,7 +2731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_2_Choice2Dec</Label>
-    <String>誰かがシンビオートを 目覚めさせている。 これ以上汚染が 広がらないよう、 現場を封鎖しろ。</String>
+    <String>誰かが共生体を 目覚めさせている。 これ以上汚染が 広がらないよう、 現場を封鎖しろ。</String>
   </StringTable>
  
   <StringTable>
@@ -2751,11 +2751,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_2a_Dec</Label>
-    <String>古代船からクルーを無事に 連れ戻しましたが、 案の定、 全員が異星の シンビオートに 感染していました。 さらに悪いことに、 この生物を 取り除こうとすれば命に 関わります。
-良い面としては、 シンビオートは宿主の 知能を 大きく高めるようで、 クルーは頭の中に古代の 記憶があると 主張しています。 それ以外は、 船から遠ざけておく限り 普通に見えます。
-感染したクルーは辺境の 研究センターに 移しました。 厳重な警備のもとで安全に 研究を続けられます。
+    <String>古代船から調査員を無事に 連れ戻しました。 案の定、 全員が異星の共生体に 感染していました。 さらに悪いことに、 共生体を 取り除こうとすれば命に 関わります。
+一方、 共生体は宿主の知能を 大きく高めるようで、 調査員は自分の中に古代の 記憶があると 主張しています。 それ以外は、 船から遠ざけておく限り 普段どおりです。
+感染した調査員を 人里離れた研究センターに 移しました。 厳重な警備のもとで、 安全に研究を 続けられます。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +50% 研究。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+50% 研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2765,10 +2765,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_2c_Dec</Label>
-    <String>古代船を封鎖した後、 研究チームと連絡を 取りました。 彼らは全員が シンビオートと 結合したことを認め、 この生物に我々への 害意はないと 言っています。 研究者たちは、 自分たちは今も 自分のままで、 ただ古代の存在の記憶が 内に加わっただけだと 主張しています。
-現地政府は、 学んだことを 引き続き我々と 共有するという条件で、 彼らが古代船の研究と 修理を続けることを 認めました。
+    <String>古代船の封鎖後、 研究チームと連絡が 取れました。 全員が共生体と 結合したことを認め、 共生体に我々を 害するつもりはないと 説明しています。 研究者たちは、 今までの自分のまま、 古代の存在の記憶が 加わっただけだと 主張しています。
+現地政府は、 成果を引き続き我々と 共有する条件で、 古代船の研究と修理を 続けることを認めました。
 
-[COLOR=UIDefaultHighlight]+15 実用主義、 {PLANETNAME}で +15% 研究・艦船建造。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]+15 実用主義、 {PLANETNAME}で+15% 研究・艦船建造。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2792,10 +2792,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_2e_Dec</Label>
-    <String>研究クルーは船の周囲に 何らかのエネルギー場を 張って 阻止しようとしましたが、 兵士たちは船を 確保することができました。 幸い、 場が張られたときには 部隊の多くがすでに船内に 入っており、 感染した科学者たちを 排除して場を 解除できました。
-汚染を恐れた軍は、 船に残っていた シンビオートをすべて 焼却し、 機材だけを残しました。 我々はそれを研究し、 自分たちのものとして 活用できます。
+    <String>研究チームは船の周囲に エネルギー場を張って 阻止しようとしましたが、 兵士たちは船を 確保しました。 幸い、 障壁が張られたときには 部隊の多くが既に 船内におり、 感染した科学者を排除して 障壁を解除できました。
+汚染を恐れた軍は船に 残っていた共生体をすべて 焼却し、 機材だけを残しました。 今後はその機材を研究し、 我々の技術に 応用できます。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +10% 研究、 +25% 艦船建造。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+10% 研究、 +25% 艦船建造。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2805,8 +2805,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_3_Dec</Label>
-    <String>シンビオートの1体を、 いなくなっても誰も 困らない地元の盗人と 結合させることに 成功しました。 奇妙なことに、 結合の結果、 盗人ははるかに 強く賢くなりました。
-科学者たちは、 このシンビオートが宿主の 才能を大きく高め、 しかも両者の記憶を 保持していると 考えています。</String>
+    <String>共生体の1体を、 いなくなっても誰も気に 留めない地元の盗人と 結合させることに 成功しました。 奇妙なことに、 盗人は 結合によってはるかに 強く賢くなりました。
+科学者たちは、 共生体が宿主の能力を 大幅に高めながら、 両者の記憶を保持すると 考えています。</String>
   </StringTable>
  
   <StringTable>
@@ -2826,7 +2826,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_3_Choice3Dec</Label>
-    <String>このシンビオートは 無駄にするには惜しい。 すべて軍に送れ。</String>
+    <String>この共生体は 無駄にするには惜しい。 すべて軍に送れ。</String>
   </StringTable>
  
   <StringTable>
@@ -2841,10 +2841,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_3c_Dec</Label>
-    <String>コロニーの住民から最も 優秀な者を集め、 シンビオートと 結合させたのは非常に 効果的でした。 科学的な素養のある 志願者は失われた船の 研究に 没頭しているようですが、 他のシンビオートと 入植者の組はそれ 以外のことなら何でも 喜んでやっています。
-どうやら以前に 結合していた種族は技術に 取りつかれていたらしく、 今は他のことに 取り組めてとても 満足しているようです。
+    <String>コロニーの優秀な住民を 募って共生体と 結合させたところ、 大きな成果がありました。 科学に詳しい志願者は 失われた船の研究に 没頭していますが、 ほかの組は船の 研究以外なら何でも 喜んでやっています。
+共生体の以前の宿主は 技術に 執着していたようで、 共生体たちは今、 ほかのことに 取り組めるのを 喜んでいます。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +15% 研究・士気・生産。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+15% 研究・士気・生産。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2854,9 +2854,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_3e_Dec</Label>
-    <String>{PLANETNAME}の軍は異星の シンビオートをうまく 活用しています。 シンビオートは今や兵士や エンジニア、 さらには優秀な司令官の 何人かをも 強化しています。 加えて、 古代船の技術により、 艦船建造と 全体的な防衛能力を 大きく 高めることができました。
+    <String>{PLANETNAME}の軍は異星の 共生体をうまく 活用しています。 共生体は兵士や エンジニアのほか、 優秀な司令官の何人かの 能力を強化しています。 加えて、 古代船の技術によって、 艦船建造能力と 防衛力全般が 大きく向上しました。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で +25% 抵抗力、 +25% 艦船建造。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で+25% 抵抗力、 +25% 艦船建造。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2866,11 +2866,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Symbionts_Choice_3f_Dec</Label>
-    <String>シンビオートを軍に 引き渡して間もなく、 {PLANETNAME}を大爆発が 揺るがしました。
-調べたところ、 新たに結合した エンジニアの一部が 古代船でひそかに実験を 行い、 何らかの兵器システムを 再起動させようとしていたようです。
-兵器はあまりにもうまく 作動し、 埋もれていた船と惑星の 大部分を 吹き飛ばしました。 舞い上がった粉塵は 今後何年にもわたって 環境に被害を 与えるでしょう。
+    <String>共生体を軍に引き渡して 間もなく、 {PLANETNAME}を大爆発が 揺るがしました。
+調べたところ、 共生体と結合したばかりの エンジニアの一部が、 古代船でひそかに兵器を 再起動させようとしていたようです。
+兵器はあまりによく 作動し、 埋もれていた船と惑星の 広い範囲を 吹き飛ばしました。 舞い上がった粉塵は 今後何年も環境に被害を 与えるでしょう。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で100ターンの間 -15% 生産・士気。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で100ターンの 間-15% 生産・士気。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3066,9 +3066,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Strip_Mining_Choice_2e_Dec</Label>
-    <String>激しい議論の末、 {PLANETNAME}の治安部隊が 入植者たちを説得し、 大規模なツリウム採掘を 可能にする ドームシステムの建設を 認めさせました。 惑星の士気は 大きく下がりましたが、 ツリウム鉱山はいまや フル稼働しています。
+    <String>激しい議論の末、 {PLANETNAME}の治安部隊は入植者を 説得し、 大規模なツリウム採掘を 可能にするドームの建設に 同意を取りつけました。 惑星の士気は 大きく低下しましたが、 ツリウム鉱山は フル稼働しています。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で2ターンごとに ツリウム+1、-10% 士気。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で2ターンごとに+1 ツリウム、 -10% 士気。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3116,11 +3116,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Strip_Mining_Choice_3e_Dec</Label>
-    <String>{PLANETNAME}でのツリウム生産は 活況を呈しています。 現地の住民は空気を 読んだらしく、 記録的な数で惑星外への 移住を始めました。
-このペースなら、 数年のうちに惑星全体を 採掘者が自由に 使えるようになるでしょう。
+    <String>{PLANETNAME}でツリウム生産が 急増しています。 住民はこの状況から先を 察したようで、 記録的な人数が惑星外への 移住を始めました。
+このペースなら、 あと数年で採掘業者が 惑星全体を自由に 使えるようになるでしょう。
 
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}で5ターンごとに ツリウム+1、-10% 士気、 -50% 成長。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]{PLANETNAME}で5ターンごとに+1 ツリウム、 -10% 士気、 -50% 成長。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3170,9 +3170,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1_Dec</Label>
-    <String>プリカーサーの発電所を 分解して、 多くのことがわかりました。 中心部には、 他の大きな重力場に 反応する、 封じ込められた 小さな シンギュラリティがあるようです。 シンギュラリティを 包むシールドはこれまで 見たこともないもので、 我々が知る中で最速の 計算装置上で 動く人工知能が 制御しています。
-構造物の残りの部分は、 シンギュラリティが 生む重力を取り込むための 巨大なタービンだと 言えます。
-残念ながら、 アーティファクトの分解は 我々の手に負えましたが、 元に戻すことは 不可能なようです。</String>
+    <String>プリカーサーの発電所を 分解して、 多くのことが 分かりました。 中心部には小さな特異点が 封じ込められており、 外部の強い重力場に 反応するようです。 特異点を包む未知の シールドは、 我々が見た中で最速の 計算装置上で 動く人工知能が 制御しています。
+装置の残りは、 特異点の重力を 利用するための 巨大な タービンのようなものです。
+残念ながら、 アーティファクトを 分解することはできても、 元に戻せそうにはありません。</String>
   </StringTable>
  
   <StringTable>
@@ -3207,7 +3207,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1a_Dec</Label>
-    <String>研究者たちは、 少なくとも小規模ながら、 プリカーサーの発電所の 背後にある技術を 再現することに 成功しました。 この新しい重力発電 システムは、 銀河全域で我々の文明の 生産に 大きな 恩恵をもたらすでしょう。
+    <String>研究者たちは、 少なくとも小規模ながら、 プリカーサーの発電所の 技術を再現することに 成功しました。 この重力発電システムは、 我々の文明全体の生産に 大きく貢献するでしょう。
 
 [COLOR=UIDefaultHighlight]+15 実用主義、 +5% 全体の生産。 [/COLOR]</String>
   </StringTable>
@@ -3219,10 +3219,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1c_Dec</Label>
-    <String>プリカーサーの 発電所にいる 研究者たちが、 装置を制御する人工知能を 切り離すことに 成功しました。 説得の末、 AIは我々の研究に 協力することに 同意しました。
-残念ながら、 その際にAIは シールド内の シンギュラリティを近くの 恒星に 放出してしまいました。 我々はAIだけを 連れてその 宙域から 逃げるしかありませんでした。 アーティファクトの残りの 部分は破壊されました。
+    <String>プリカーサーの発電所で、 研究者が装置を 制御する人工知能を 切り離しました。 説得の末、 AIは我々の研究に 協力することに 同意しました。
+残念ながらその際、 AIはシールド内の 特異点を近くの恒星へ 放出しました。 我々はAIだけを連れて 退避し、 アーティファクトの残りは 破壊されました。
 
-[COLOR=UIDefaultHighlight]100ターンの間、 全体の研究+15%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]100ターンの間、 +15% 全体の研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3232,9 +3232,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1d_Dec</Label>
-    <String>プリカーサーの発電所を 制御する人工知能を 研究していたところ、 研究者たちが何かAIを 脅かすようなことをしてしまったようです。 通信の 断片からつなぎ 合わせたところによると、 AIは意図的に シンギュラリティの 封じ込めシールドを 解除し、 アーティファクトと 研究者全員が、 新たに生まれつつあった ブラックホールに 吸い込まれました。
+    <String>プリカーサーの発電所の 人工知能を調べていた 研究者が、 何かAIを 脅かすようなことをしたようです。 断片的な 通信記録によると、 AIが意図的に特異点の 封じ込めシールドを 解除し、 アーティファクトと 研究者全員が新たに生じた ブラックホールに 吸い込まれました。
 
-[COLOR=UIDefaultHighlight]10ターンの間、 全体の研究-5%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]10ターンの間、 -5% 全体の研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3244,10 +3244,10 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1e_Dec</Label>
-    <String>プリカーサーの発電所で 使われていた シールド技術をほぼ 再現できました。 これを使えば、 我々の艦船の シールドシステムを大幅に 強化できるはずです。
-残念ながら、 シールドを制御するAIが 我々の狙いに 気づいたらしく、 シンギュラリティを 囲むシールドを 停止させてしまいました。 その後、 アーティファクトと 研究者の大半は、 新たに生まれた ブラックホールに 吸い込まれました。
+    <String>プリカーサーの発電所で 使われていた シールド技術をほぼ 再現できました。 これを使えば、 我々の艦船のシールドを 大幅に 強化できるはずです。
+残念ながら、 AIは我々の狙いに 気づいたようで、 特異点を囲むシールドを 停止させました。 アーティファクトと 研究者の大半は、 新たに生じた ブラックホールに 吸い込まれました。
 
-[COLOR=UIDefaultHighlight]全艦船の シールド強度+1。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+1 全艦船のシールド強度。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3257,9 +3257,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_1f_Dec</Label>
-    <String>プリカーサーの発電所で 使われていた シールド技術を 再現しようとしていたところ、 シールドを制御するAIが 我々の狙いに 気づいたらしく、 シンギュラリティを 囲むシールドを 停止させてしまいました。 その後、 アーティファクトと 研究者の大半は、 新たに生まれた ブラックホールに 吸い込まれました。
+    <String>プリカーサーの発電所で 使われていた シールド技術を 再現しようとしていたところ、 シールドを制御するAIが 我々の狙いに 気づいたらしく、 特異点を囲むシールドを 停止させました。 アーティファクトと 研究者の大半は、 新たに生じた ブラックホールに 吸い込まれました。
 
-[COLOR=UIDefaultHighlight]10ターンの間、 全体の研究-5%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]10ターンの間、 -5% 全体の研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3307,7 +3307,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Power_Plant_Choice_2a_Dec</Label>
     <String>プリカーサーの発電所の 近くに新設した 研究基地が、 本格的に稼働を 始めました。 辺境にあるにもかかわらず、 ほぼ無制限の電力を 利用できるため、 我々の研究センターの 中でも屈指の成果を 上げています。
 
-[COLOR=UIDefaultHighlight]100ターンの間、 全体の研究+15%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]100ターンの間、 +15% 全体の研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3319,7 +3319,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Power_Plant_Choice_2c_Dec</Label>
     <String>プリカーサーの発電所の 近くに新設した 製造基地が、 本格的に稼働を 始めました。 アーティファクトで 充電した 強力なパワーセルの生産を 開始し、 文明全体の製造拠点に 出荷しています。
 
-[COLOR=UIDefaultHighlight]100ターンの間、 全体の製造+15%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]100ターンの間、 +15% 全体の製造。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3332,7 +3332,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <String>プリカーサーの発電所の 近くでの基地建設は 順調でしたが、 発電所自体が未知の 防衛システムを 起動させました。 その宙域にいた部隊は、 惑星内部のどこかに 隠された エネルギー源から放たれた 強力なビームで、 一瞬にして消滅しました。
 それ以来、 我々はその星系に 入れずにいます。
 
-[COLOR=UIDefaultHighlight]25ターンの間、 全体の研究-5%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]25ターンの間、 -5% 全体の研究。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3344,7 +3344,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Power_Plant_Choice_2e_Dec</Label>
     <String>プリカーサーの発電所の 近くに新設した軍需基地が 本格的に稼働を始め、 強力な爆薬と ビーム兵器用の パワーセルの生産を 開始しました。 すでに艦隊全体への配備を 始めています。
 
-[COLOR=UIDefaultHighlight]全艦船のミサイル兵器と ビーム兵器+10%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+10% 全艦船のミサイル兵器と ビーム兵器。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3384,7 +3384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Power_Plant_Choice_3a_Dec</Label>
     <String>運よく、 {PLANETNAME}を封鎖していた プリカーサーの発電所を 排除できました。 我々が装置に砲撃を 加えると、 ある種の封鎖モードに 入ったらしく、 シールドが停止しました。 詳しく調べる前に、 装置はハイパーワープの 速度で星系の外へ移動し 始めていました。
 
-[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}の士気+30%。[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+20 実用主義、 {PLANETNAME}で+30% 士気。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -3394,8 +3394,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Power_Plant_Choice_3c_Dec</Label>
-    <String>{PLANETNAME}を取り巻く プリカーサーの 発電所から、 現地の造船所へ電力を 回しました。 その結果、 生産が驚くほど向上し、 予想をはるかに 上回る成果が出ています。
-残念ながら、 このエネルギーフィールドは惑星の住民に悪影響を及ぼしています。 つまり、 彼らはもう 長くはもたないでしょう。
+    <String>{PLANETNAME}を覆うフィールドを 発生させている プリカーサーの 発電所から、 現地の造船所へ電力を 回しました。 その結果、 生産が驚くほど向上し、 予想をはるかに 上回る成果が出ています。
+残念ながら、 フィールドは惑星の住民に 悪影響を及ぼしています。 住民はもう 長くはもたないでしょう。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}: +15% 艦船建造、 -50% 人口、 -50% 成長。 [/COLOR]</String>
   </StringTable>
@@ -3421,7 +3421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>Crisis_Smuggler_Dec</Label>
     <String>{PLANETNAME}を拠点とする悪名高い 密輸業者が、 合法的な運送業を 始めたいと公言しました。
-この密輸業者は兵站の 天才として知られ、 希少な品や資源を手に 入れる不思議な才能を 持っています。
+この密輸業者は物流の 天才として知られ、 希少な品や資源を手に 入れる並外れた才能を 持っています。
 残念ながら、 複数の犯罪シンジケートや 海賊団を含め、 誰とでも手を 組むという 評判もあります。</String>
   </StringTable>
  
@@ -3511,8 +3511,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Smuggler_Choice_1b_Dec</Label>
-    <String>驚いたことに、 {PLANETNAME}の密輸業者は完全に足を 洗ったようです。 残念ながら、 かつての顧客たちは彼の 生き方の選択を 快く思わなかったらしく、 新しい商売を 始めてからわずか数日後、 彼を屋敷で惨殺しました。
-彼の元従業員の多くも 行方不明になっていますが、 彼らが巻き添えになった 被害者なのか、 それとも実行犯なのかは、 永遠にわからないかもしれません。
+    <String>驚いたことに、 {PLANETNAME}の密輸業者は完全に足を 洗ったようです。 ところが昔の顧客はその 決断を快く思わず、 新しい商売を 始めてわずか数日後に、 彼を屋敷で惨殺しました。
+元従業員の多くも 行方不明です。 同じく被害に遭ったのか、 犯行に加わったのかは、 分からないままかもしれません。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}: -25% コロニーの収入。 [/COLOR]</String>
   </StringTable>
@@ -3654,8 +3654,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Smuggler_Choice_3f_Dec</Label>
-    <String>密輸業者は今では 合法的な実業家だと誓い、 彼がみかじめ料と 見なす金の支払いをこれ 以上拒否しました。
-幸い、 現地当局は喜んで過去の 罪状で彼を 逮捕してくれました。 彼が処刑される前に、 我々はその 財産からいくつか有用な 資産を回収できました。
+    <String>密輸業者は、 今は合法的に 商売をしていると誓い、 これ以上みかじめ料を 払うつもりはないと 言い張りました。
+幸い、 現地当局は過去の罪状で 彼を逮捕しました。 処刑される前に、 我々は彼の 財産から役立つ 資産をいくつか 回収できました。
 
 [COLOR=UIDefaultHighlight]{PLANETNAME}: -25% コロニーの収入。 [/COLOR]</String>
   </StringTable>
@@ -3667,9 +3667,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Dec</Label>
-    <String>我々の最も優れた科学者の 一人が、 {PLANETNAME}で行方不明になりました。 普段なら現地当局に 任せるところですが、 彼女は大陸、 ひいては 惑星までもほぼ瞬時に テラフォーミングできる、 画期的な新しい テラフォーミング技術に 取り組んでいました。
-最大の懸念は、 この技術が悪人の手に 渡れば 恐ろしい 兵器になりかねないことです。
-彼女が最後に 目撃されたのは現地の 造船所で、 船を雇おうとしていました。 船が見つかったのか、 見つかったならどこへ 向かったのかはわかっていません。</String>
+    <String>我々の最も優れた科学者の 一人が、 {PLANETNAME}で行方不明になりました。 普段なら現地当局に 任せるところですが、 彼女は大陸、 ひいては 惑星全体さえもほぼ瞬時に 改変できる、 画期的なテラフォーミング 技術に 取り組んでいました。
+最大の懸念は、 この技術が悪用されれば 恐ろしい 兵器になりかねないことです。
+最後に目撃されたのは、 現地の造船所で船を 借りようとしていたときです。 船を確保できたのか、 どこへ向かったのかは 分かっていません。</String>
   </StringTable>
  
   <StringTable>
@@ -3709,8 +3709,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1_Dec</Label>
-    <String>{PLANETNAME}の地元当局によると、 行方不明の科学者は「神の 真似事をしている」と 主張する過激派 グループから殺害予告を 受けていたことが 判明しました。 当局は、 彼女がグループに 襲われる前に、 研究成果を持って 惑星から逃れようとしたと 見ています。 その後、 彼女の研究室は荒らされ、 研究資料は 破棄されました。
-それと同時に、 捜査官が彼女の乗って出た 船を発見しました。 船は現在、 近くの死の惑星の 軌道上にいます。 彼女が乗客として 乗っているのか、 捕らわれているのかはわかりません。</String>
+    <String>{PLANETNAME}の現地当局は、 過激派が 「神のまね 事をしている」と 行方不明の科学者を 非難し、 殺害予告を 送っていたことを 突き止めました。 彼女は襲われる前に 研究成果を持ち出し、 惑星を 離れようとしたとみられます。 その後、 研究室は荒らされ、 研究資料は 破壊されました。
+一方、 捜査官が彼女を乗せた船を 発見しました。 船は現在、 近くの死の惑星を 周回しています。 彼女が 自ら乗っているのか、 捕らわれているのかは 分かりません。</String>
   </StringTable>
  
   <StringTable>
@@ -3735,7 +3735,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1a_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -3748,20 +3748,20 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1b_Name</Label>
-    <String>危機: 行方不明の科学者 - 失敗</String>
+    <String>危機: 消えた科学者 - 失敗</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1b_Dec</Label>
-    <String>行方不明の科学者を乗せた 船の船長と連絡が 取れました。 船長は当初、 科学者は自らの意思で 乗船していると 主張しましたが、 彼女と 話をさせるよう求めると、 逃走を図りました。 我が軍は船を 航行不能にしようとしましたが、 こちらが発砲した際に、 彼らが扱っていた何かが 作動してしまったようです。 船は凄まじい 衝撃波とともに爆発し、 船も我が軍も一瞬で消し 飛びました。
-生存者を探すため別の艦を 星系に送ったところ、 船がいた場所の近くで、 まったく新しい居住可能な 惑星が見つかりました。
+    <String>行方不明の科学者を乗せた 船の船長と連絡が 取れました。 船長は当初、 科学者は自らの意思で 乗船していると 主張しましたが、 彼女と 話をさせるよう求めると 逃走を図りました。 我が軍は船を 航行不能にしようとしましたが、 こちらが発砲した際に、 彼らが扱っていた何かが 作動したようです。 すさまじい衝撃波とともに 船が爆発し、 船も我が軍も一瞬で消し 飛びました。
+生存者を探すため別の艦を 星系に派遣したところ、 船がいた場所の近くに 新しい居住可能な惑星が 見つかりました。
 
-[COLOR=UIDefaultHighlight]低レベルの惑星を新たに 発見[/COLOR]</String>
+[COLOR=UIDefaultHighlight]低クラスの惑星を新たに 発見[/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1c_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -3775,7 +3775,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_1e_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -3821,7 +3821,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_2a_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -3834,7 +3834,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_2c_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
@@ -3847,7 +3847,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_2d_Name</Label>
-    <String>危機: 行方不明の科学者 - 失敗</String>
+    <String>危機: 消えた科学者 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -3856,17 +3856,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 装置が誤って作動し、 惑星上のすべての 生体物質を 再プログラムする衝撃波を 放ち、 全員が一瞬で 死亡しました。
 この恐ろしい悲劇に 救いがあるとすれば、 惑星そのものはほぼ無傷で 残り、 居住可能な土地がはるかに 増えたことです。
 
-[COLOR=UIDefaultHighlight]{PLANETNAME}に5タイル追加、 人口が90%減少。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]5タイル 追加({PLANETNAME})、-90% 人口。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_2e_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_2e_Dec</Label>
-    <String>近くの太陽系の ハビタブルゾーンに、 試作装置を 試すのにうってつけの死の 惑星が見つかりました。 うたい文句どおり、 装置はほぼ瞬時に作動し、 1週間もたたないうちに 惑星を居住可能な世界に 変えました。
+    <String>近くの恒星系の ハビタブルゾーンに、 試作装置を 試すのにうってつけの死の 惑星が見つかりました。 うたい文句どおり、 装置はほぼ瞬時に作動し、 1週間もたたないうちに 惑星を居住可能な世界に 変えました。
 残念ながら、 装置を 使ってしまったため、 もう研究することはできません。 最高の科学者たちにも、 いまだにその 仕組みがまったくわかりません。
 
 [COLOR=UIDefaultHighlight]高レベルの惑星を新たに 発見[/COLOR]</String>
@@ -3907,7 +3907,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_3b_Name</Label>
-    <String>危機: 行方不明の科学者 - 失敗</String>
+    <String>危機: 消えた科学者 - 失敗</String>
   </StringTable>
  
   <StringTable>
@@ -3920,7 +3920,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Missing_Scientist_Choice_3e_Name</Label>
-    <String>危機: 行方不明の科学者 - 成功</String>
+    <String>危機: 消えた科学者 - 成功</String>
   </StringTable>
  
   <StringTable>

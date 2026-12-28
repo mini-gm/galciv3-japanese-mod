@@ -13,17 +13,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiplomacyStatBenevolent_Dec</Label>
-    <String>慈悲深い文明としての印象</String>
+    <String>慈悲深い文明からの評価</String>
   </StringTable>
  
   <StringTable>
     <Label>DiplomacyStatNeutral_Dec</Label>
-    <String>実用主義的な 文明としての印象</String>
+    <String>実用主義の文明からの評価</String>
   </StringTable>
  
   <StringTable>
     <Label>DiplomacyStatMerciless_Dec</Label>
-    <String>邪悪な文明としての印象</String>
+    <String>邪悪な文明からの評価</String>
   </StringTable>
  
   <StringTable>
@@ -38,17 +38,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SameCulture_Dec</Label>
-    <String>我々は同じ思想を 持っている</String>
+    <String>イデオロギーが同じだ</String>
   </StringTable>
 
   <StringTable>
     <Label>SameGovernment_Dec</Label>
-    <String>同じ政府を持っている</String>
+    <String>政体が同じだ</String>
   </StringTable>
  
   <StringTable>
     <Label>WarWithOpposingCulture_Dec</Label>
-    <String>対立するイデオロギーと 戦争中だ</String>
+    <String>イデオロギーが 対立する文明と交戦中</String>
   </StringTable>
  
   <StringTable>
@@ -73,7 +73,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PayingTribute_Dec</Label>
-    <String>あなた方は我々に敬意を 払っている</String>
+    <String>あなた方は我々に貢物を 納めている</String>
   </StringTable>
  
   <StringTable>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CommonAlly_Dec</Label>
-    <String>共通の同盟が居る</String>
+    <String>共通の同盟国</String>
   </StringTable>
  
   <StringTable>
@@ -98,7 +98,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SameVoteInUP_Dec</Label>
-    <String>あなた方は惑星連合で 我々に投票した</String>
+    <String>惑星連合で我々と同じ票を 投じた</String>
   </StringTable>
  
   <StringTable>
@@ -123,7 +123,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EmbargoOnRequest_Dec</Label>
-    <String>他の種族との禁輸の要請に 同意した</String>
+    <String>我々の求めで他種族への 禁輸に同意</String>
   </StringTable>
  
   <StringTable>
@@ -163,7 +163,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>StarbaseInZOCWithoutOpenBorders_Dec</Label>
-    <String>我々の支配圏に 宇宙基地がある</String>
+    <String>我々の支配圏に 宇宙基地を保有</String>
   </StringTable>
  
   <StringTable>
@@ -178,7 +178,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MilitaryShipNearMyPlanet_Dec</Label>
-    <String>我々の惑星の近くに 軍用艦がある</String>
+    <String>我々の惑星付近に貴国の 軍艦がいる</String>
   </StringTable>
  
   <StringTable>
@@ -213,7 +213,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WarWithWarVictim_Dec</Label>
-    <String>あなた方は外交種族と 戦っている</String>
+    <String>外交的な種族と交戦中だ</String>
   </StringTable>
  
   <StringTable>
@@ -228,12 +228,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SuccessfulInfluenceFlip_Dec</Label>
-    <String>コロニーが 影響力による 文化転向をされた</String>
+    <String>影響力で我々のコロニーを 1つ寝返らせた</String>
   </StringTable>
  
   <StringTable>
     <Label>EndedWar_Dec</Label>
-    <String>過去に戦争をしていた</String>
+    <String>我々と戦争をしていた</String>
   </StringTable>
  
   <StringTable>
@@ -248,7 +248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LargeFleetNearWorldOrStarbase_Dec</Label>
-    <String>大きな艦隊が近くにある</String>
+    <String>我々の近くに大艦隊を 展開している</String>
   </StringTable>
  
   <StringTable>
@@ -278,7 +278,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>RefusedWarSupportRequest_Dec</Label>
-    <String>戦争への協力を拒否された</String>
+    <String>我々への戦争協力を拒んだ</String>
   </StringTable>
  
   <StringTable>
@@ -288,7 +288,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>RefusedTributeRequest_Dec</Label>
-    <String>貢物を払うことを 拒否された</String>
+    <String>貢物を納めるのを拒んだ</String>
   </StringTable>
  
   <StringTable>
@@ -303,22 +303,22 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlacedAgent_Dec</Label>
-    <String>あなた方は我々に エージェントを配置した</String>
+    <String>我々の文明に エージェントを送り込んだ</String>
   </StringTable>
  
   <StringTable>
     <Label>RefusedCreditsDemand_Dec</Label>
-    <String>クレジットを与えることを 拒否された</String>
+    <String>クレジットの提供を拒んだ</String>
   </StringTable>
  
   <StringTable>
     <Label>RefusedTechDemand_Dec</Label>
-    <String>テクノロジーの提供を 拒否された</String>
+    <String>テクノロジーの提供を 拒んだ</String>
   </StringTable>
  
   <StringTable>
     <Label>RefusedWarOnOtherRequest_Dec</Label>
-    <String>戦争の要請を拒否された</String>
+    <String>我々の参戦要請を拒んだ</String>
   </StringTable>
  
   <StringTable>
@@ -328,7 +328,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ConquestVictoryGoal_Dec</Label>
-    <String>我々が銀河を征服する</String>
+    <String>我々は銀河の征服を 望んでいる</String>
   </StringTable>
  
   <StringTable>
@@ -348,7 +348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EasyTarget_Dec</Label>
-    <String>あなた方は征服の 準備をしている</String>
+    <String>あなた方は 征服しやすい相手だ</String>
   </StringTable>
  
   <StringTable>
@@ -368,7 +368,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>YourAlrightKid_Dec</Label>
-    <String>あなた方は我々を 強制徴募した</String>
+    <String>あなた方には感心した</String>
   </StringTable>
  
   <StringTable>
@@ -383,12 +383,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProclaimFriendship_Dec</Label>
-    <String>あなた方は我々との友情を 宣言した</String>
+    <String>我々との友好を宣言した</String>
   </StringTable>
  
   <StringTable>
     <Label>ProclaimFriendshipWithMyEnemy_Dec</Label>
-    <String>あなた方は敵との友情を 宣言した</String>
+    <String>あなた方は我々の敵との 友好を宣言した</String>
   </StringTable>
  
   <StringTable>
@@ -398,7 +398,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WarWithAlly_Dec</Label>
-    <String>あなた方は我々の同盟と 戦争をしている</String>
+    <String>あなた方は我々の同盟国と 交戦中だ</String>
   </StringTable>
  
   <StringTable>

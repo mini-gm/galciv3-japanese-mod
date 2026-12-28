@@ -47,7 +47,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EconomicLeader_Dec</Label>
-    <String>惑星の富の収入を高める。</String>
+    <String>惑星の収入を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -56,7 +56,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>InfluenceLeader_Dec</Label>
-    <String>惑星の影響力生成を 高める。</String>
+    <String>惑星が生み出す影響力を 高める。</String>
   </StringTable>
  
   <StringTable>
@@ -92,7 +92,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FleetLeader_Dec</Label>
-    <String>艦隊の耐久値を高める。</String>
+    <String>艦隊のHPを高める。</String>
   </StringTable>
  
   <StringTable>

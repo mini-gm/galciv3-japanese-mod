@@ -13,7 +13,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NormalStorm_Name</Label>
-    <String>塵の雲
+    <String>粉塵雲
 -100% 防御システム</String>
   </StringTable>
 

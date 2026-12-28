@@ -11,7 +11,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
 			</Requirements>
-		    <Text>お前に存在する許可は 与えられていない、 異星人。 我々がそれを処理する前に 手短に話せ。</Text>
+		    <Text>お前に存在する許可は 与えられていない、 異星人。 こちらがその件に 対処する前に、 手短に話せ。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -139,7 +139,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>素晴らしい! またあの 愉快な異星人さんたちね。 何かご用かしら、 子猫ちゃん?</Text>
+		    <Text>素晴らしい! またあの 愉快な 異星人さんたちだね。 何かご用かな、 かわいい子?</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -160,7 +160,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Scryve</SpeakerFaction>
 			</Requirements>
-			<Text>お前の鎖もここまでだ、 野蛮人。 今こそお前たちの 文明という汚れを 銀河から拭い去ってやる。</Text>
+			<Text>もうこれ以上は 好きにさせんぞ、 野蛮人。 今こそお前たちの 文明という汚れを 銀河から拭い去ってやる。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption>
 
@@ -176,7 +176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>ねえプリンちゃん、 ファミシュト卿の 結社でちょっとおしゃべりしたんだけど、 残念ながらあなた方と 戦争することに 決まったの。 心からお悔やみ申し 上げるわ。 長引かせるのはやめましょうね、 などなど。</Text>
+		    <Text>ねえプリンちゃん、 ファミシュト卿の結社で 少し話し合った結果、 残念ながらあなた方と 戦争することに 決まったよ。 心からお悔やみ申し 上げます。 長引かせずに 済ませようね、 などなど。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -215,7 +215,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>良い知らせよ、 あなた! この恐ろしい戦争はもう 過去のものにできるわ。 あなたが私達と 同じくらい終わらせる 気になってくれればね。 私達はとっても、 その気よ。</Text>
+		    <Text>いい知らせだよ、 愛しい人! このひどい戦争はもう 終わりにできる。 あなたが私達と 同じくらい 終わらせたがっていればね。 こっちはもう、 終わらせたくて 仕方がないんだ。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -253,7 +253,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>申し出を持ってきたわ、 美味しそうな異星人さん。 受けるのが賢明よ。</Text>
+		    <Text>申し出を持ってきたよ、 おいしそうな異星人さん。 受けるのが賢明だね。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -292,7 +292,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>なんて 思いがけないご馳走! 喜んで 条件をお受けするわ。</Text>
+		    <Text>これは 思いがけないごちそうだ! 喜んで 条件をお受けします。</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 
 
@@ -325,8 +325,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <SpeakerFaction>DLC12_FACTION_Measured</SpeakerFaction>
       </Requirements>
       <Text>文明間 チャットプロトコルを 開始。 全ログ記録を最大に設定。</Text>
-      <Text>会えて嬉しいです! そうじゃないなら 別ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
-      <Text>標準低誠意挨拶を 展開しました。</Text>
+      <Text>会えてうれしいです! うれしい用事なら、 ですが。 今日は私達を滅ぼしに 来たんですか?</Text>
+      <Text>標準の低誠意挨拶を 実行しました。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -335,8 +335,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<Requirements>
 				<SpeakerFaction>DLC12_FACTION_Phamysht</SpeakerFaction>
 			</Requirements>
-		    <Text>こんにちは、 愛しい人! また会えてなんて 素敵なの!</Text>
-		    <Text>あなた、 私達の画面にあなたが 映るのはいつだって 嬉しいわ。 見ているだけで食欲が 湧いてくるもの。</Text>
+		    <Text>こんにちは、 愛しい人! また会えて 本当にうれしいよ!</Text>
+		    <Text>愛しい人、 画面にあなたが 映るたびにうれしくなるよ。 見ているだけで食欲が 湧くね。</Text>
 		    <Text>あら、 私達の一番大切で、 一番美味しいお友達じゃない。 ああ、 なんて幸せな日!</Text>
 			<PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption> 

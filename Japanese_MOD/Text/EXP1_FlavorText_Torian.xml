@@ -106,7 +106,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
         <SpeakerFaction>FACTION_TORIAN</SpeakerFaction>
 		<ListenerFaction>FACTION_DRENGIN</ListenerFaction>
       </Requirements>
-      <Text>ドレンジンが口に食べ物を 詰め込む代わりに、 その口で話しているとは 驚きだ。 何の用だ、 {LEADERNAME:1}?</Text>
+      <Text>ドレンジンが口を 食べ物でいっぱいにせず、 言葉を発するとは驚きだ。 何の用だ、 {LEADERNAME:1}?</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 	

@@ -51,7 +51,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>高度な工場は製造能力を 高め、 我々の民が道を 歩み続けるのに 必要な道具を確実に 手にできるようにする。</Text>
+      <Text>高度な工場は製造能力を 高め、 我々の民がザ・パスを 歩み続けるのに 必要な道具を確実に 手にできるようにする。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -81,7 +81,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>クリンの内なる心が 秩序立っているほど、 その者は周囲の世界を 秩序立てる。 最も悟りを開いた 製造労働者を優先的に 昇進させれば、 製造部門の改善が 期待できるだろう。</Text>
+      <Text>自らの心を 律するクリンほど、 周囲にも秩序をもたらす。 製造現場で最も深い悟りを 得た者を優先して 昇進させれば、 製造部門の改善が 期待できるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -91,7 +91,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>まだ道を 見いだしていない クリンには、 軍隊の必要性が 必ずしもわかるとは 限らない。 だが、 すべての知的生命が道を 歩み始めるまで ーーたとえ 力ずくであっても ーーアセンションは 不可能なのだと 理解させれば、 その必要性ははっきりする。</Text>
+      <Text>まだザ・ウェイを 見いだしていない クリンには、 軍隊の必要性が 必ずしもわかるとは 限らない。 だが、 すべての知的生命が ザ・パスを 歩み始めるまで、 たとえ力ずくであっても、 アセンションは不可能だと 理解させれば、 その必要性ははっきりする。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -101,7 +101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>民生用の製造によって、 人々に道を示すのに 必要な文化的建造物や クリン教の施設を 建設できる。 種族やカースト、 氏族を問わず、 すべての クリンにそれがわかるはずだ。</Text>
+      <Text>民生用の製造によって、 人々にザ・パスを示すのに 必要な文化的建造物や クリン教の施設を 建設できる。 種族やカースト、 氏族を問わず、 すべての クリンにそれがわかるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -121,7 +121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>研究者たちが、 物質を個々の原子の単位で 操作する方法を発見した。 道の荘厳さを 理解する者にとっては 粗雑なものだが、 この物質の支配により、 製造能力をさらに 高めることができる。</Text>
+      <Text>研究者たちが、 物質を個々の原子の単位で 操作する方法を発見した。 ザ・ウェイの荘厳さを 理解する者にとっては 粗雑なものだが、 この物質の支配により、 製造能力をさらに 高めることができる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -131,7 +131,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の民は、 ウェイへと至るザ・パスを 極めたのとほぼ 同じように、 製造を極めた。 だが我々は 死すべき存在であり、 完璧からはほど遠い。 まだ見つけるべき改善点が 残っている。</Text>
+      <Text>我々の民は、 ザ・ウェイへと 至るザ・パスを 極めたのとほぼ 同じように、 製造を極めた。 だが我々は 死すべき存在であり、 完璧からはほど遠い。 まだ見つけるべき改善点が 残っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -141,7 +141,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の軍事製造は、 いまや限界まで 効率化された。 道の輝きに 抗ってきたすべての者の 心に、 まもなく道を力ずくで 刻み込むことになるだろう。</Text>
+      <Text>我々の軍事製造は、 いまや限界まで 効率化された。 ザ・パスの輝きに 抗ってきたすべての者の 心に、 まもなくザ・パスを 力ずくで 刻み込むことになるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -151,7 +151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>民の生活の質を保証し、 道の普及を 助ける建造物を、 はるかに少ない資源で 作れるようになった。</Text>
+      <Text>民の生活の質を保証し、 ザ・パスの普及を 助ける建造物を、 はるかに少ない資源で 作れるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -161,7 +161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>道を完全に 理解する我々にとって、 物質世界の 研究はささいなことに 思えるかもしれない。 だが道がすべての 知的生命に広まるまで、 我々はこの 物質世界にとどまらねばならない。 それにはしばらく 時間がかかるので、 研究に 長けておいたほうがよい。</Text>
+      <Text>ザ・ウェイを完全に 理解する我々にとって、 物質世界の 研究はささいなことに 思えるかもしれない。 だがザ・ウェイがすべての 知的生命に広まるまで、 我々はこの 物質世界にとどまらねばならない。 それにはしばらく 時間がかかるので、 研究に 長けておいたほうがよい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -181,7 +181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>道は多くの人が 思っているより 柔軟であり、 適切に調整すれば、 信心深い研究者たちに、 道が求める霊的な務めを 果たしつつ研究を 行うための時間を 与えることができる。</Text>
+      <Text>ザ・パスは多くの人が 思っているより 柔軟であり、 適切に調整すれば、 信心深い研究者たちに、 ザ・パスが 求める霊的な務めを 果たしつつ研究を 行うための時間を 与えることができる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -211,7 +211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>高度な研究施設は、 物質世界の闇のヴェールを 押し広げるのに 必要な手段を研究者に 与え、 この世界を、 ザ・ウェイという何にも 妨げられない光の 世界にほんの少し 近づけるだろう。</Text>
+      <Text>高度な研究施設があれば、 研究者は物質世界を 覆う闇のヴェールの 向こうを探り、 この世界を ザ・ウェイという何にも 妨げられない光の世界に 少し近づけられるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -391,7 +391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>影の道の者たちを農場の 周りに配置するのは 悲しいことだ。 だが、 それで破壊行為や恐喝の 脅しが減るのなら、 農場の運営費は 安くなるはずだ。</Text>
+      <Text>影の道の者たちを農場の 周りに配置するのは気が 進まない。 だが、 破壊行為や恐喝が 抑えられれば、 農場の運営費は 下がるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -421,7 +421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>研究者たちの 発見によれば、 農家に別の施肥法の規範を 実施させれば、 食料生産が 増えるはずだという。 ザ・パスのうち、 農家に関する部分を 改めるべきだろう。</Text>
+      <Text>研究者によると、 農家に別の施肥法を 義務づければ、 食料生産が 増えるはずだという。 教えの一つである「農家の 道」を改めるべきだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -491,7 +491,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>クリンの多くの 種族にさまざまな種類の 食料を分配することは、 我々が千年も前に 習得したことだ。 その道具と技法を 新しい惑星に 適応させることなど、 これほど啓蒙された 民にとっては 小さな課題にすぎない。</Text>
+      <Text>クリンの多くの 種族にさまざまな種類の 食料を配る仕組みは、 我々が数千年前に 確立した。 その道具と技法を 新しい惑星に 取り入れることなど、 これほど啓蒙された 民にとっては 小さな課題にすぎない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -531,7 +531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ザ・パスは、 ゆっくりとザ・ウェイに 近づいていく我々の 民がどのように 生きねばならないかを 定めている。 それは 不変のものではない。 賢明に調整すれば、 強固な人口を築くのに 必要な生殖医療院に 通うことを民に 義務づけることができる。</Text>
+      <Text>ザ・パスは、 人々がザ・ウェイに 少しずつ近づくために、 どのように暮らすべきかを 定めている。 規律は見直せる。 民に生殖医療院への通院を 義務づけ、 人口増加を 支えることもできる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -581,7 +581,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>環境研究と工学研究の 数多くの進歩が同時に 起きたおかげで、 水生惑星の生産が 減ることはなくなり、 クリンのすべての種族が 入植できるようになった。</Text>
+      <Text>環境科学と工学の 研究がともに 進んだおかげで、 海洋惑星の 生産ペナルティは 解消され、 クリンのすべての種族が 入植できるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -601,7 +601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>献身的な 研究者たちのおかげで、 不毛惑星での 暮らしははるかに 耐えやすくなった。 そうした惑星に住む者に 対しては、 ザ・パスの 特別な定めにより、 祈りを通じてその 研究者たちに 感謝することが 義務づけられた。</Text>
+      <Text>献身的な 研究者たちのおかげで、 不毛惑星でもずっと 暮らしやすくなった。 ザ・パスの 特別な定めにより、 そうした惑星に住む者は、 研究者たちに祈りで感謝を 捧げることを 義務づけられた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -671,7 +671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ほぼ無から土地を 作り出せるようになった。 これにより、 クリンはかつて 使えなかった 地形でもそれぞれのパスを 歩めるようになる。</Text>
+      <Text>ほぼ無から土地を 作り出せるようになった。 これにより、 クリンはかつて 使えなかった 地形でもそれぞれの ザ・パスを 歩めるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -741,7 +741,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>新しい イオンドライブシステムの 設計には、 修正が 必要な非効率な 点がいくつもあったらしい。 これが 正直な過ちであって、 研究者たちが異端の思想に 毒されている 兆候ではないことを祈る。</Text>
+      <Text>新しい イオンドライブシステムの 設計には、 修正が 必要な非効率な 点がいくつもあったらしい。 これが単なるミスであり、 研究者たちが異端の思想に 毒された兆候でないことを 祈る。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -751,7 +751,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>磁場捕獲装置に手を 加えれば、 イオンの捕獲率が上がり、 艦船の速度も 向上するはずだ。</Text>
+      <Text>磁場を 使うイオン捕獲装置に手を 加えれば、 捕獲率が上がり、 艦船の速度も 向上するはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -821,7 +821,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>発生装置を並列に 装備するようになった 現状に合わせて ハイパーフィールド 発生装置を再設計すれば、 システム全体の質量が 下がるはずだ。</Text>
+      <Text>ハイパーフィールド 発生装置を並列に 搭載するようになったため、 それに合わせて 再設計すれば、 システム全体の質量が 下がるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -841,7 +841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>クリンの推進機関は 銀河でも屈指の強力さを 誇る。 研究者たちの才気は、 我々が示せるほかの何にも 劣らず、 道の正しさを確かに 示すものだ。 それでも、 その祝福された 頭脳はもっと良くできると 言い張っている。</Text>
+      <Text>クリンの推進機関は 銀河屈指の強力さを誇る。 研究者たちの才気は、 ザ・ウェイの正しさを 示す確かな証だ。 それでも、 その祝福された 頭脳はもっと良くできると 言い張っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -931,7 +931,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>艦船の乗組員の多くは、 常日頃から道を冒涜し、 仕事のために支給された 装備をいじくり 回している。 普段は見て 見ぬふりをしているが、 その手直しが 改良につながるなら、 それを活かさないのは 愚か者のすることだ。</Text>
+      <Text>艦船の乗組員の多くは、 常日頃からザ・パスを 冒涜し、 仕事のために支給された 装備をいじくり 回している。 普段は見て 見ぬふりをしているが、 その手直しが 改良につながるなら、 それを活かさないのは 愚か者のすることだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -941,7 +941,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>搭載している艦船が 発するエネルギーから センサーを隔離する追加の シールドが、 センサーの能力を 向上させるようだ。</Text>
+      <Text>センサーに遮蔽を 追加して、 搭載艦が放つエネルギーの 干渉を抑えれば、 センサーの性能が 上がるようだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -971,7 +971,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>亜空間とは、 この現実の 下にある現実である。 知覚を持つ生命が 存在しないため、 ザ・ウェイを 広める者たちの関心の 対象には通常ならない。 だが研究者たちによれば、 亜空間を利用すれば センサーでより遠くまで 見通せるはずだという。</Text>
+      <Text>亜空間は、 我々の世界の下に 広がる別の世界だ。 知的生命が 存在しないため、 普段はザ・ウェイを 広める者たちの関心を 引かない。 だが研究者たちによれば、 亜空間を利用すれば センサーでより遠くまで 見通せるはずだという。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1031,7 +1031,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサーは、 大いなるクリスタルが 砕けたことで生まれた 最初の存在だった。 彼らの知識の多くは 失われてしまったが、 その遺物を分析すれば、 彼らの 歴史をさらにつなぎ 合わせ、 ザ・ウェイにさらなる光を 当てられるかもしれない。</Text>
+      <Text>プリカーサーは、 大いなるクリスタルが 砕けたことで生まれた 最初の存在だった。 彼らの知識の多くは 失われたが、 遺物を分析すればその 歴史をさらに解き明かし、 ザ・ウェイへの理解も 深められるかもしれない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1091,7 +1091,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサーの 研究者たちには、 遺物が 必要とする ダークエネルギーの流れを 扱うための、 非常に特殊な機器が 必要だ。 この機器を備えた 専用施設があれば、 これらの アーティファクトの 研究能力が高まるはずだ。</Text>
+      <Text>プリカーサーを 研究する我々の 研究者には、 遺物を 動かすダークエネルギーの 流れを扱える特殊な機器が 必要だ。 この機器を備えた 専用施設があれば、 これらの アーティファクトの研究を 進めやすくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1161,7 +1161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>空気の 循環・ろ過システムの 質量を減らせば、 艦船はその分の重量を、 より精神的な別の目的に 使えるようになるはずだ。</Text>
+      <Text>空気の 循環・ろ過システムを 軽くすれば、 その分だけ、 艦船に宗教上の 目的にかなう別の装備を 積めるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1181,7 +1181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>フィールドベースの 生命維持装置は、 少々散らかりやすい。 乗組員が我々の管理を 信頼しなくなる前に、 何とかする必要がある。</Text>
+      <Text>フィールド式の 生命維持装置は、 使うと少々汚れが出る。 乗組員が我々の管理を 信頼しなくなる前に、 何とかする必要がある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1211,7 +1211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>生命維持システムの フォースフィールド 放射装置の出力を 下げれば、 貴重な重量を節約できる。 研究者たちによれば、 余分な出力はそもそも 必要なく、 むしろ多くの汚れの 原因になっていたという。</Text>
+      <Text>生命維持システムの フォースフィールド 放射装置を低出力の機種に 替えれば、 装備を軽くできる。 研究者たちによれば、 余分な出力はそもそも 必要なく、 むしろ多くの汚れの 原因になっていたという。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1221,7 +1221,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>プロメシオン技術によって 生命維持の 注入・リサイクル能力が 向上し、 廃棄物から直接少量の 新たな食料を 生み出せるようになった。 クルーは抵抗を 示しているが、 ザ・パスに少し手を 加えるだけで、 それは彼らの 道徳的義務となるだろう。</Text>
+      <Text>プロメシオン技術によって 生命維持装置の栄養注入と 再利用の能力が向上し、 廃棄物から少量の食料を 直接作れるようになった。 クルーは抵抗を 示しているが、 ザ・パスに少し手を 加えるだけで、 それを食べることが彼らの 道徳的義務となるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1251,7 +1251,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>研究者たちは、 栄養素に 直接埋め込める新型の プロメシオン・フィールド 発生器を考案した。 重い固定式の従来品に 比べ、 かなりの重量を 節約できる。</Text>
+      <Text>研究者たちは、 栄養食に 直接埋め込める新型の プロメシオン・フィールド 発生器を考案した。 重い固定式の従来品に 比べ、 かなり軽量化できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1261,7 +1261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>損失のない システムというのは 居心地の悪い概念だ。 無駄から生まれる 利益こそ、 クリン文化の影の部分が 栄えてきた 場所なのだから。 とはいえ、 長距離航行できる艦船が ザ・ウェイをかつてないほど遠くまで広めてくれるという事実は無視できない。</Text>
+      <Text>無駄のない システムというのは 落ち着かない。 クリン社会の裏では、 無駄につけ込んで利益を 得る者たちが 栄えてきたからだ。 それでも、 航続距離の長い艦船が ザ・ウェイをかつてないほど遠くに広めてくれることは無視できない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1281,7 +1281,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の プロメシオン支援技術は、 艦隊支援艦でも 使えるようになった。 こうした艦船は艦隊全体の 命運と福祉を握るため、 最も腐敗しにくいクルーを 配置しなければならない。</Text>
+      <Text>我々の プロメシオン支援技術は、 艦隊支援艦でも 使えるようになった。 こうした艦船は艦隊全体の 命運と乗員の安否を 握るため、 最も腐敗しにくいクルーを 配置しなければならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1311,7 +1311,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>造船学校の運営を最も 忠実な者だけに任せれば、 現場に出る労働者が 腐敗しないようにできる。 その結果、 製造は向上し、 冒涜ははるかに 減るはずだ。</Text>
+      <Text>造船学校の運営を最も 忠実な者だけに任せれば、 現場に出る労働者が 腐敗しないようにできる。 その結果、 製造能力は高まり、 冒涜ははるかに 減るはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1381,7 +1381,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>忠実な造船工の一人が、 中空の構造材の 中にさまざまな小型の 艦船システムを 収められることに気づき、 他の装備のための スペースを節約した。 適切に設計すれば、 艦船の 耐久性にはまったく 影響しない。 彼の才覚には十分に 報いるつもりだ。</Text>
+      <Text>忠実な造船工の一人が、 中空の構造材に小型の 艦載システムを収め、 ほかの装備に使える空間を 確保する方法に気づいた。 適切に設計すれば、 艦船の 耐久性にはまったく 影響しない。 彼の才覚には十分に 報いるつもりだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1521,7 +1521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>戦闘機 パイロットはきわめて 敬虔で、 ほかに類を見ないほど道に 身を捧げている。 そのため彼らは腐敗とは 無縁であるだけでなく、 信頼できる知恵の 源でもある。 空母を改良するための 彼らの意見に耳を 傾けるべきだ。</Text>
+      <Text>戦闘機 パイロットはきわめて 敬虔で、 ほかに類を 見ないほどザ・パスに身を 捧げている。 そのため彼らは腐敗とは 無縁であり、 その意見は信頼できる。 空母を改良するための 彼らの意見に耳を 傾けるべきだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1561,7 +1561,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>相対論的な航行は、 信仰だけではほとんど 解決できない帳簿の悪夢を 生む。 これに対処するため、 我々は 新たな記録管理システムを 開発した。 これで兵站の能力が 向上するはずだ。</Text>
+      <Text>相対論的な航行には、 信仰だけでは 解決できない厄介な 記録管理の 問題がつきまとう。 これに対処するため、 新たな記録管理システムを 開発した。 これで兵站能力が 向上するはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1571,7 +1571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>鉱山は常に腐敗の温床だ。 そこで働くことを 選ぶクリンは、 ほぼ例外なく救済の 望みがない。 それでも 適切な管理があれば、 最悪の詐欺や汚職を 抑え込み、 間接的に採掘の出力を 高められる。</Text>
+      <Text>鉱山は常に腐敗の温床だ。 そこで働くことを 選ぶクリンは、 ほぼ例外なく救済の 望みがない。 それでも適切に 管理すれば、 特に悪質な詐欺や汚職を 抑え込み、 間接的に採掘量を 増やせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1591,7 +1591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>母星で数多くの 種族がそれぞれ知覚を 得たことから、 クリンは他の 文明にはまねできないほど 協調できる。 腐敗さえ抑えられれば、 我々の艦隊の兵站運用は 銀河の羨望の 的であり続けるだろう。</Text>
+      <Text>クリンは、 母星で知性を獲得した 数多くの種族から成り、 他の文明にはまねできないほど協調できる。 腐敗さえ抑えられれば、 我々の艦隊の兵站は銀河の 羨望の 的であり続けるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1641,7 +1641,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>採掘者を資源抽出探査船に 置き換えれば、 盗みの機会が 減るだけでなく、 かつては手間に 見合わないほど低濃度だと 考えられていた鉱物も 抽出できるようになる。</Text>
+      <Text>採掘者を資源抽出探査機に 置き換えれば、 盗みの機会が 減るだけでなく、 かつては採取の手間に 見合わないほど低濃度だと 考えられていた鉱物も 取り出せるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1671,7 +1671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>銀河は閉ざされた 心であふれている。 言葉が通じないなら、 力ずくでこの異端者どもに ザ・パスを 示さねばならない。 我々自身の 救済がそれにかかっている。</Text>
+      <Text>銀河には聞く耳を 持たぬ者があふれている。 言葉で説得できないなら、 この異端者どもに力ずくで ザ・パスを 示さねばならない。 我々自身の 救済はそれにかかっている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1771,7 +1771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>知的な(ただし知覚は 持たない)結晶育成 プロセスを使うことで、 はるかに 大きなエネルギーを 通せる集束クリスタルを 作れる。 これで全ビーム兵器が少し 強くなる。</Text>
+      <Text>知性を 持たない自動システムで 結晶を育てれば、 はるかに多くの エネルギーを 通せる集束クリスタルを 作れる。 これで全ビーム兵器が少し 強くなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1791,7 +1791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ビーム兵器の冷却装置の 質量を減らしたのは 見事な技だが、 兵器研究者たちはどうやって成し遂げたのか明かそうとしない。 何らかの 産業スパイがあったと 思われるが、 詮索はしないでおこう。</Text>
+      <Text>ビーム兵器の冷却装置を 軽量化したのは見事だが、 兵器研究者たちはどうやって成し遂げたのか明かそうとしない。 産業スパイが 関わったようだが、 詮索はしないでおこう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1811,7 +1811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>兵器研究者たちは、 我々の兵器が完璧な効率に 近づきつつあると 警告している。 だが道は、 たとえ影の道であっても、 休むことを許さない。 彼らは 常により良くすることを 目指さねばならない。</Text>
+      <Text>兵器研究者たちは、 我々の兵器が完璧な効率に 近づきつつあると 警告している。 だがザ・パスも、 影の道も、 歩みを止めることを 許さない。 彼らは常に改良を 求め続けなければならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1851,7 +1851,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ドゥーム・レイは 恐るべき構造物で、 これまでに 見たどんなものよりも 強力だ。 いまや秘密結社でさえ、 兵器研究者たちの正気を 案じている。 近いうちに彼らについて 手を打たねばならない。</Text>
+      <Text>ドゥーム・レイは、 これまでに見たどの 兵器よりも強力で 恐ろしい代物だ。 いまや秘密結社でさえ、 兵器研究者たちの正気を 案じている。 近いうちに彼らについて 手を打たねばならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1941,7 +1941,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ハープーンミサイルは、 不信心者の船体に 命中するとより大きな 爆発を起こし、 ただの言葉以上の重みを 我々の主張に 与えてくれる。</Text>
+      <Text>ハープーンミサイルは、 不信心者どもの艦に 命中するとより大きな 爆発を起こし、 ただの言葉以上の重みを 我々の主張に 与えてくれる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2021,7 +2021,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ある兵器研究者が、 弾薬保管ラックを フォースフィールドによる 封じ込めに 置き換えることを 思いついた。 これで各システムの質量が 減るはずだ。 彼女の才気は、 すでに影の 主人たちから報いを 受けている。</Text>
+      <Text>ある兵器研究者が、 弾薬保管ラックを フォースフィールドを 使った格納装置に 置き換えることを 思いついた。 これで各システムの質量が 減るはずだ。 彼女はその才覚を 認められ、 影の主人たちからすでに 褒美をもらっている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2071,7 +2071,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>協調する半知性の弾頭が、 ポイントディフェンス・システムを無力化できるようになった。 これで不信心者どもは 無防備になる。 ミサイルの 協調システムにも、 さらなる力が授けられた。</Text>
+      <Text>簡単な判断能力を 持つ弾頭が連携して ポイントディフェンス・システムを無力化できるようになった。 これで不信心者どもは 無防備になる。 ミサイルの 協調システムにも、 さらなる力が授けられた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2081,7 +2081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>投射兵器は単純で、 ザ・パスの中にもその 正しい使い方についての 教義がすでに 数多く確立されている。 この新型はさらに強力で、 ザ・パスの美しさを 見ようとしない者たちへの 説得力ある最後の 主張となるだろう。</Text>
+      <Text>投射兵器は単純で、 ザ・パスの中にもその 正しい使い方についての 教義がすでに 数多く確立されている。 この新型はさらに強力で、 ザ・ウェイの美しさを 見ようとしない者たちへの 説得力ある最後の 主張となるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2291,7 +2291,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>公民の義務と防衛の要件を 「道」の 不可欠な一部とすれば、 考えたくもない事態が 起きて不信心者が戸口に 現れた場合、 入植者たちはより効果的な 民兵になれるだろう。</Text>
+      <Text>市民としての義務と 防衛への参加を「道」の 教えに組み込めば、 万が一、 不信心者が押し 寄せたときにも、 入植者は 民兵としてよりよく 戦えるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2321,7 +2321,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々が救済に至るには、 すべての知的生命体に道を 受け入れさせなければならない。 それは説得と議論によって 成し遂げられる。 あるいは、 知的生命体を 減らすことによっても。</Text>
+      <Text>我々が救済に至るには、 すべての知的生命体に ザ・ウェイを 受け入れさせなければならない。 説得と議論で実現できる。 あるいは、 知的生命体を 減らしてもいい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2351,7 +2351,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>曖昧な態度は許されない。 我々はあらゆる生命を ザ・ウェイに 改宗させねばならない。 それを拒む者に銀河での 居場所はなく、 生物兵器のような 戦術さえも ザ・パスによって 許される。 彼らの死が、 我々の 救済につながるのだ。</Text>
+      <Text>迷いは許されない。 我々はあらゆる生命を ザ・ウェイに 改宗させねばならない。 それを拒む者に銀河での 居場所はなく、 生物戦さえも ザ・パスによって 許される。 彼らの死が、 我々の 救済につながるのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2401,7 +2401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>賢い(だが知覚は 持たない)ドローン 兵士は、 従来の部隊よりも 強い説得力を発揮し、 しかもそのためにクリンの 魂を危険にさらす 必要もない。</Text>
+      <Text>自我を 持たない高性能なドローン 兵士は、 従来の部隊よりも 強い説得力を発揮する。 しかも、 クリンの魂を 危険にさらす必要もない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2411,7 +2411,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>高密度の 兵員輸送艦があれば、 これまでにない速さで、 不信心者の 住処へより多くの説得力を 届けられる。</Text>
+      <Text>大容量の 兵員輸送艦があれば、 これまでにない速さで、 不信心者の 住処へより多くの 「説得力」を届けられる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2471,7 +2471,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>軌道防衛 プラットフォームは、 不信心者がコロニーの 神聖を脅かすはるか前に、 宇宙空間で彼らを 食い止めるだろう。</Text>
+      <Text>軌道防衛 プラットフォームが、 不信心者を宇宙で 食い止める。 神聖なコロニーに 手出しはさせない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2491,7 +2491,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の艦船に 乗り組むクリンの命を 守らねばならない。 ザ・ウェイを広める我々の 使命において、 彼らの任務は最も過酷で 最も重要なものであり、 それにふさわしい備えが 与えられてしかるべきだ。</Text>
+      <Text>艦船に乗り組むクリンの 命を守らねばならない。 ザ・ウェイを広める使命の 中でも、 彼らは最も過酷で 重要な任務を担っている。 その命を守るのは当然だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2521,7 +2521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ポイントディフェンス・システムの発射速度を上げるのは、 単純だが 効果的な性能向上の 手段だ。 ザ・パスは、 単純な解決策こそしばしば 最善であると説いている。</Text>
+      <Text>ポイントディフェンス・システムの連射速度を上げれば、 単純な改良で迎撃性能を 高められる。 ザ・パスは、 単純な解決策こそしばしば 最善であると説いている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2551,7 +2551,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>防衛研究者たちの 勤勉な働きのおかげで、 シールドは絶えず 良くなっている。 彼らの仕事は、 道に従う頭脳に 何ができるかを 示す輝かしい手本だ。</Text>
+      <Text>防衛研究者たちの 勤勉な働きのおかげで、 シールドは絶えず 良くなっている。 彼らの成果は、 ザ・パスに従う者に 何ができるかを 示す輝かしい手本だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2571,7 +2571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の シールドシステムはさまざまな供給業者によって作られているが、 その全員が 本来あるべきほど ザ・ウェイの布教に 熱心なわけではない。 そこで秘密結社の 協力者に、 もう少し世俗的な手段で 値下げを 納得させるよう 頼んでおいた。</Text>
+      <Text>我々のシールドシステムは 複数の供給業者が 作っているが、 みながザ・ウェイの布教に 十分熱心とは限らない。 そこで秘密結社の 協力者に、 もう少し世俗的な手段で 値下げを 承諾させるよう 頼んでおいた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2651,7 +2651,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>クリンの艦船のシールドは 銀河中で名高く、 不信心者でさえその効果を 否定できない。 だが道に終わりはなく、 防衛研究者たちはその 卓越した性能をさらに 高める方法を探し 続けている。</Text>
+      <Text>クリンの艦船のシールドは 銀河中で名高く、 不信心者でさえその効果を 否定できない。 だがザ・パスに 終わりはなく、 防衛研究者たちはその 卓越した性能をさらに 高める方法を探し 続けている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2721,7 +2721,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ポイントディフェンスは 小型のレールガンを 使って、 不信心者が 放つミサイルから身を 守る。 ただし、 ほかの種類の 兵器にはあまり役に 立たないため、 すべての信頼を 寄せるべきではない。</Text>
+      <Text>ポイントディフェンスは 小型のレールガンを 使って、 不信心者が 放つミサイルから身を 守る。 ただし、 ほかの種類の 兵器にはあまり役に 立たないため、 これだけを 頼りにするべきではない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2771,7 +2771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>電子対抗手段は、 ミサイルを混乱させて 邪悪な目的からそらす、 目に見えない聖域となる。</Text>
+      <Text>電子妨害装置は、 飛来するミサイルを 惑わせて目標からそらし、 目に見えない聖域を 作り出す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2811,7 +2811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>初期のECM装置は、 非常に非効率なやり方で 組み立てられていた。 努力と有能な仕事の 美徳についての 説教をいくつか 聞かせれば、 作業員たちも心を入れ 替え、 これらの重要な装備の 質量を減らせるはずだ。</Text>
+      <Text>初期のECM装置は、 非常に非効率なやり方で 組み立てられていた。 勤勉さと手際のよい仕事の 大切さを説けば、 作業員たちもやり方を 改め、 この重要な装備を 軽量化できるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2831,7 +2831,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>ドローンは知覚を 持たないにもかかわらず、 我々の最も 忠実な戦士であり、 クリンの乗組員の命を 守るために 休みなく働いている。 防衛研究者たちは ドローンを溺愛しており、 その性能を高めるために ドローンに 負けないほど精力的に 働いている。</Text>
+      <Text>ドローンは自我を 持たないが、 我々の最も 忠実な戦士であり、 クリンの乗組員の命を 守るために休みなく働く。 防衛研究者たちは ドローンを溺愛しており、 その性能を高めるために ドローンに 負けないほど精力的に 働いている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2861,7 +2861,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>アエレオン・ドローンは、 我々の最も 高度なレールガン、 ECM、 チャフを用いて艦を守る。 心を閉ざした 種族のうち最も 攻撃的な者たちでさえ、 これを突破するのは 難しいだろう。</Text>
+      <Text>エアリオン・ドローンは、 我々の最も 高度なレールガン、 ECM、 チャフを用いて艦を守る。 心を閉ざした 種族のうち最も 攻撃的な者たちでさえ、 これを突破するのは 難しいだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2891,7 +2891,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>艦隊規模の ドローンシステムは、 本来なら無防備なまま 残される艦船に ポイントディフェンスを 追加する。 そして 新しい対・対抗手段は、 不信心者の ポイントディフェンスシステムが示すもろい反論を、 より容易に 打ち破るだろう。</Text>
+      <Text>艦隊全体に 展開する ドローンシステムは、 本来なら無防備な艦にも ポイントディフェンスを 行き渡らせる。 そして 新しい迎撃妨害装置は、 不信心者の ポイントディフェンスが 示す貧弱な反論を、 より容易に 打ち破るだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2961,7 +2961,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>装甲システムが 複雑になるにつれ、 その科学についていけるのは、 最も啓蒙され、 最も敬虔な 研究者だけになった。 だがこのふるい 分けによって、 良い発想が頂点に 浮かび 上がりやすくなっている。</Text>
+      <Text>装甲システムが 複雑になるにつれ、 その科学についていけるのは、 最も深い悟りを得た 敬虔な 研究者だけになった。 だが、 こうして担い手が 絞られることで、 優れた発想が 採用されやすくなった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3101,7 +3101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々を 取り巻く不信心者たちの 歴史と文化を研究すれば、 彼らをよりよく理解し、 道に加わるよう巧みに 説得できるかもしれない。</Text>
+      <Text>我々を 取り巻く不信心者たちの 歴史と文化を研究すれば、 彼らをよりよく理解し、 ザ・パスを歩むよう巧みに 説得できるかもしれない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3121,7 +3121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>遠く離れた前哨基地まで 何週間もかかる文明を 統治することは、 正面から取り 組まねばならない課題だ。 銀河全体を 勝ち取るつもりなら、 自らの民を 手放すわけにはいかない。</Text>
+      <Text>遠く離れた前哨基地まで 何週間もかかる文明を 統治することは、 正面から取り 組まねばならない課題だ。 銀河全体を手に 入れるつもりなら、 まず自らの民への統制を 失ってはならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3181,7 +3181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>民に新しい政治理論を 植えつけるのはたやすいことだ。 我々が敷く道の 新たな分岐について、 信徒たちをどう導くのが 最善か、 聖職者たちに新しい指示を 届けるだけでよい。</Text>
+      <Text>民に新しい政治理論を 植えつけるのはたやすい。 我々が定めるザ・パスの 新たな分派へ 信徒をどう導くか、 聖職者に 指示するだけでよい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3311,7 +3311,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>正式な研究条約は、 我々自身の 研究ポテンシャルを 高める。 我々が隣人たちを精神的に 豊かにするのと 同じように、 彼らは物質世界の知識で 我々を 豊かにしてくれるだろう。</Text>
+      <Text>正式な研究条約は、 我々自身の研究能力を 高める。 我々が隣人たちを精神的に 豊かにするのと 同じように、 彼らは物質世界の知識で 我々を 豊かにしてくれるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3371,7 +3371,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の賢明さの評判は 銀河中に広まった。 どの交渉の場についても、 ほどなく天秤は我々の側に 傾き始める。</Text>
+      <Text>我々が英知に 優れるという評判は、 銀河中に広まった。 どんな交渉に臨んでも、 ほどなく我々の有利に話が 進み始める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3421,7 +3421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>銀河中の文明化された 精神がザ・パスを歩む旅を 始め、 ウェイは我々をさらに 近くへと招いている。 地平線の彼方に、 救済の光が昇りつつある。</Text>
+      <Text>銀河中の人々がザ・パスを 歩み始め、 ザ・ウェイは 我々をいっそう強く呼び 寄せている。 地平線の彼方に、 救済の光が昇りつつある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3451,7 +3451,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>貿易ルートを増やせば 国庫の成長が速まり、 秘密結社には彼らなりの 利益を追求する新たな道が 開ける。</Text>
+      <Text>貿易ルートを増やせば 国庫への収入が増え、 秘密結社には 独自のやり方で利益を 得る新たな道が開ける。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3521,7 +3521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>世俗の金融部門の複雑さは 我々には理解しがたい。 だが秘密結社は、 それが我々をウェイへ 導き、 新しい金融施設がその 到達を早めると 請け合っている。</Text>
+      <Text>世俗の金融部門は複雑で、 我々には理解しがたい。 だが秘密結社は、 それが我々をザ・ウェイへ 導き、 新しい金融施設がその 到達を早めると 請け合っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3581,7 +3581,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>貿易港がますます 大きくなるにつれ、 我々は今ようやくこうした 貿易の賢明さを悟った。 不信心者の手にあれば 無駄になっていたはずの 資金を、 ザ・パスを彼らの戸口へ 送り届けるために 使えるのだ。</Text>
+      <Text>貿易港がますます 大きくなり、 こうした貿易がいかに 賢明か、 今ではよく分かる。 不信心者の手では 無駄になっていたはずの 資金を、 彼らの戸口までザ・パスを 届けるために使えるのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3591,7 +3591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
       </Requirements>
-      <Text>我々の 貿易帝国はほぼ完成し、 今や銀河の隅々まで、 影の道の会員たちが利益の 源として手を 伸ばしている。 最新の貿易施設は、 我々の指をさらに遠くへ 伸ばすだけだ。</Text>
+      <Text>我々の 貿易帝国はほぼ完成し、 今や影の道の会員たちが 銀河の隅々まで利益の源を 探っている。 最新の貿易施設があれば、 我々はさらに遠くまで手を 伸ばせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

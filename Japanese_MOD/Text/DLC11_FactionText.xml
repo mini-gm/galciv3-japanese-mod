@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_TYWOM_LeaderDec</Label>
-    <String>生まれながらの リーダーである スプラムは、 タイウォムの政治を 形づくるぎこちない利害の 衝突の海を渡りきる、 類まれな能力を 示してきた。 卓越した外交官であり、 異星人たちは 彼をどことなく鬱陶しく 感じるものの、 一般的なタイウォムに 比べればはるかにましだという。</String>
+    <String>生まれながらの 指導者スプラムは、 複雑に利害が 対立するタイウォムの 政界を渡り歩く、 類まれな手腕を 示してきた。 卓越した外交官だが、 どこの異星人からも少し 鬱陶しいと思われている。 それでも、 普通の タイウォムほどではない。</String>
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_TYWOM_Callsign</Label>
@@ -62,7 +62,7 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_MUKAY_LeaderDec</Label>
-    <String>深淵評議会の スピーカーとして、 ヴァルアはムーケイと 同盟種族連邦の顔である。 心優しく、 知的で、 魚に対して根深い憎しみを 抱く彼女は、 ムーケイらしさのすべてを 体現する存在だ。</String>
+    <String>深淵評議会の代表として、 ヴァルアはムーケイと 同盟種族連邦の顔である。 心優しく、 知的で、 魚に対して根深い憎しみを 抱く彼女は、 ムーケイらしさのすべてを 体現する存在だ。</String>
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_MUKAY_Callsign</Label>
@@ -70,7 +70,7 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_MUKAY_StartupTitle</Label>
-    <String>ひとりきりの 連邦(今のところは)</String>
+    <String>一種族だけの連邦(今は)</String>
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_MUKAY_StartupDescription</Label>
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_FreeTrandals_StartupTitle</Label>
-    <String>ゼロからの再建</String>
+    <String>一からの再建</String>
   </StringTable>
   <StringTable>
     <Label>DLC11_FACTION_FreeTrandals_StartupDescription</Label>

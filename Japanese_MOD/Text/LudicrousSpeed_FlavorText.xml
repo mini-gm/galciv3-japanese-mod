@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>LudicrousSpeed_MegaEvent_Message_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>母星のある科学者が、 あらゆる種類の ハイパードライブシステムの効率を大幅に高める方法を発見しました。 残念ながら彼は、 相手の種族を問わず、 すべての研究仲間とこの 知識を 共有するつもりのようです。</Text>
+      <Text>母星にいる科学者が、 あらゆる種類の ハイパードライブシステムの効率を大幅に高める方法を発見しました。 残念ながら彼は、 相手の種族を問わず、 すべての研究仲間とこの 知識を 共有するつもりのようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

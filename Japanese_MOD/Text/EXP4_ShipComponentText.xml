@@ -11,7 +11,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SupplyModule_Dec</Label>
-    <String>送り込んだコロニーに 100の生産力を 提供する。</String>
+    <String>派遣先のコロニーに100 建設ポイントを供給する。</String>
   </StringTable>
  
   <StringTable>
@@ -20,7 +20,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EngineerComponent_Dec</Label>
-    <String>送り込んだコロニーに 100の宇宙船生産力を 提供する。</String>
+    <String>派遣先のコロニーに100 艦船建造ポイントを 供給する。</String>
   </StringTable>
  
   <StringTable>
@@ -38,7 +38,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SporeComponent_Dec</Label>
-    <String>無防備な惑星の全人口を 一掃できる胞子艦を 作り出す。</String>
+    <String>無防備な惑星の全住民を 一掃できる胞子艦を 作り出す。</String>
   </StringTable>
  
  

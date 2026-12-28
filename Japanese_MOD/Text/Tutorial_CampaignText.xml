@@ -17,12 +17,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Tutorial_Refuge_Dec</Label>
-    <String>あなたは辺境の惑星に 派遣された。 目的はコロニーを 発展させ、 敵軍に立ち向かう準備を 整えることだ。</String>
+    <String>あなたは辺境の惑星に 派遣されました。 コロニーを発展させ、 敵軍に立ち向かう準備を 整えてください。</String>
   </StringTable>
  
   <StringTable>
     <Label>Tutorial_Refuge_ShortDec</Label>
-    <String>あなたは辺境の惑星に 派遣された。 目的はコロニーを 発展させ、 敵軍に立ち向かう準備を 整えることだ。</String>
+    <String>あなたは辺境の惑星に 派遣されました。 コロニーを発展させ、 敵軍に立ち向かう準備を 整えてください。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_Refuge_EXP2_TUTORIAL_FACTION_RESISTANCE_Name</Label>

@@ -24,11 +24,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranColonizationTech_ShortDec</Label>
-    <String>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</String>
+    <String>コロニーモジュールと 基本的な[BR]コロニー施設を 建設できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranColonizationTech_Dec</Label>
-    <String>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 他の惑星に足が 踏み入れられている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</String>
+    <String>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 現に我々は他の惑星に足を 踏み入れている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoIndustrializationTech_Name</Label>
@@ -36,7 +36,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoIndustrializationTech_ShortDec</Label>
-    <String>改良型のコロニー建物を 建設できる。</String>
+    <String>改良型のコロニー施設を 建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoIndustrializationTech_Dec</Label>
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranManufacturingFocus1_Dec</Label>
-    <String>製造センターを軍事生産に 特化させれば、 我々を 注視している者には、 かなり友好的でない メッセージを 送ることになる。 だが、 適応迷彩の戦闘服を着た 連中は皆喜ぶだろう。</String>
+    <String>製造センターを軍事生産に 特化させれば、 我々の動向を 注視する者には 敵対的な姿勢と映る。 もっとも、 適応迷彩の戦闘服を着た 連中は喜ぶはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranManufacturingFocus2_Name</Label>
@@ -196,7 +196,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIndustrialMastery1_Dec</Label>
-    <String>軍事の製造工程から、 最後に残された効率を 少しずつ絞り出している。 我々の文明そのものが、 徐々に戦争機械と 化しつつある。</String>
+    <String>軍需品の製造工程に 残された改善の余地を 少しずつ探っている。 我々の文明そのものが、 徐々に戦争の機械と 化しつつある。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIndustrialMastery2_Name</Label>
@@ -204,7 +204,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIndustrialMastery2_ShortDec</Label>
-    <String>社会の製造能力を高める。</String>
+    <String>社会生産能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIndustrialMastery2_Dec</Label>
@@ -220,7 +220,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPracticalFusion_Dec</Label>
-    <String>多段式の核融合炉を、 頑丈で改ざんされにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
+    <String>多段式の核融合炉を、 頑丈で、 勝手にいじられても 壊れにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranQuantumPower_Name</Label>
@@ -376,7 +376,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranQuantumUnderstanding_Dec</Label>
-    <String>最新の施設は、 もはや素粒子の世界の縁を 手探りしているわけではない。 まず縁は20個あり、 それも縁というよりは トロイドに近く、 そして実は今では ゼロ個になった。 現実はとてつもなく 複雑だと判明したのだ。</String>
+    <String>最新の施設は、 もはや 原子より小さな世界の縁を 手探りしているわけではない。 まず縁は20か所あり、 それも 縁というよりトーラスに 近く、 しかも実は今では ゼロ個になった。 現実はとてつもなく 複雑だと判明したのだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeyondMortality_Name</Label>
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPlanetaryImprovement_ShortDec</Label>
-    <String>民間施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>民間施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPlanetaryImprovement_Dec</Label>
@@ -444,7 +444,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPlanetarySpecialization2_ShortDec</Label>
-    <String>人口の成長を高める。</String>
+    <String>人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPlanetarySpecialization2_Dec</Label>
@@ -532,7 +532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFarmingFocus1_Dec</Label>
-    <String>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
+    <String>異星の土壌に 含まれる微生物は、 栄養素に対して我々が 見慣れた微生物とは 異なる反応を示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFarmingFocus2_Name</Label>
@@ -568,7 +568,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLosslessFarming_Dec</Label>
-    <String>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 それを 少々鼻にかけるようになってきている。</String>
+    <String>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 今では手が汚れるのを少し 嫌がるほどだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAgriculturalMastery1_Name</Label>
@@ -588,7 +588,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAgriculturalMastery2_ShortDec</Label>
-    <String>農場が人口の成長を 高める。</String>
+    <String>農場が人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAgriculturalMastery2_Dec</Label>
@@ -604,7 +604,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFoodDistributionTech_Dec</Label>
-    <String>退屈そうに聞こえるし、 実際に退屈なのだが、 異星会計学の進歩と、 それによる食料配給 システムの物流の 改善のおかげで、 以前は無駄になっていた 大量の食料を 節約できるようになった。</String>
+    <String>退屈そうに聞こえるし、 実際に退屈なのだが、 異星会計学の進歩で 食料配給の仕組みが 改善し、 これまで無駄になっていた 食料を大量に 確保できるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoIrrigation_Name</Label>
@@ -636,7 +636,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoBiology_ShortDec</Label>
-    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>改良型の医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoBiology_Dec</Label>
@@ -648,7 +648,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPopulationEnhancement_ShortDec</Label>
-    <String>高度な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>高度な医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPopulationEnhancement_Dec</Label>
@@ -660,11 +660,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBioReplication_ShortDec</Label>
-    <String>特殊な医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>特殊な医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBioReplication_Dec</Label>
-    <String>生殖から楽しい 部分をすべて 取り除いたことで、 成長率を劇的に 高めることができた。 たしかに生体複製は、 画一主義と 駐車スペース不足に満ちた 悪夢のような世界へ我々を 導いているのかもしれない。 だが、 なんとかなるだろう。</String>
+    <String>生殖から楽しい 部分をすべて 取り除いたことで、 成長率を劇的に 高めることができた。 たしかにバイオ複製は、 画一主義と 駐車スペース不足に満ちた 悪夢のような世界へ我々を 導いているのかもしれない。 だが、 なんとかなるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnvironmentalEngineering_Name</Label>
@@ -688,7 +688,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnvironmentOptimization1_Dec</Label>
-    <String>製造部門の大量の エネルギーと資源の需要に 合わせて環境改変を 調整することで、 生産の向上が見込める。 そして、 環境の減少も。</String>
+    <String>製造部門が 求める膨大なエネルギーや 資源を 確保できるよう環境改変を 調整すれば、 生産は向上する見込みだ。 自然環境は減るだろうが。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnvironmentOptimization2_Name</Label>
@@ -712,7 +712,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnvironmentOptimization3_Dec</Label>
-    <String>民間企業の代表者たちは、 あの嫌な異星の植物や 岩をすべて取り除いた、 平らで更地の土地を 求め続けている。 それを与えてやれば、 彼らにうるさく 言われなくなるうえ、 地域経済も活性化する。</String>
+    <String>民間企業の代表者たちは、 あの厄介な異星の植物や 岩をすべて取り除いた、 平らな土地を 求め続けている。 土地を提供すれば、 彼らの催促も収まり、 地域経済も活性化する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranExtremeWorldColonization_Name</Label>
@@ -740,7 +740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranColonizationFocus2_Name</Label>
-    <String>氷結型惑星マスタリー</String>
+    <String>氷結惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranColonizationFocus2_ShortDec</Label>
@@ -776,11 +776,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection1_Name</Label>
-    <String>放射性惑星マスタリー</String>
+    <String>放射性惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection1_ShortDec</Label>
-    <String>放射性惑星の生産を 通常にし、 製造の出力を強化する。</String>
+    <String>放射性惑星の生産を 通常水準に戻し、 製造量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection1_Dec</Label>
@@ -792,7 +792,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection2_ShortDec</Label>
-    <String>有毒型惑星の生産を 通常にし、 研究の出力を強化する。</String>
+    <String>有毒型惑星の生産を 通常水準に戻し、 研究力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection2_Dec</Label>
@@ -852,7 +852,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEngineeringTech_ShortDec</Label>
-    <String>ハイパードライブと 超小型船体を 建造できるようになる。</String>
+    <String>ハイパードライブを 製造し、 超小型船体を 建造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEngineeringTech_Dec</Label>
@@ -888,7 +888,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarSpecialization2_ShortDec</Label>
-    <String>コロニー&amp;建設船 モジュールの質量を 減らす。</String>
+    <String>コロニー船用&amp;建設船用 モジュールの質量を 減らす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarSpecialization2_Dec</Label>
@@ -912,7 +912,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIonDriveTech_ShortDec</Label>
-    <String>改良型ハイパードライブを 建造できるようになる。</String>
+    <String>改良型ハイパードライブを 製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIonDriveTech_Dec</Label>
@@ -952,7 +952,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIonOptimization3_Dec</Label>
-    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+    <String>ハイパードライブは 年々小型化し、 効率も上がっている。 エンジンに必要な場所が 減れば、 ほかに使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWarpFieldTheory_Name</Label>
@@ -960,7 +960,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWarpFieldTheory_ShortDec</Label>
-    <String>高度なハイパードライブを 建造できるようになる。</String>
+    <String>高度なハイパードライブを 製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWarpFieldTheory_Dec</Label>
@@ -1000,7 +1000,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWarpFieldFocus3_Dec</Label>
-    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さなフィールド 発生装置でも、 かさばる旧型と同じ効果を 得られる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHyperwarpWaves_Name</Label>
@@ -1008,7 +1008,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHyperwarpWaves_ShortDec</Label>
-    <String>特殊なハイパードライブを 建造できるようになる。</String>
+    <String>特殊なハイパードライブを 製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHyperwarpWaves_Dec</Label>
@@ -1044,7 +1044,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStellarFoldingTech_ShortDec</Label>
-    <String>究極のハイパードライブを 建造できるようになる。</String>
+    <String>究極のハイパードライブを 製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStellarFoldingTech_Dec</Label>
@@ -1168,7 +1168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnergyFieldFocus1_Dec</Label>
-    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+    <String>技術者たちは、 つまみを一つ回して出力を 上げると、 センサーが少し遠くまで 届くことを発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnergyFieldFocus2_Name</Label>
@@ -1272,7 +1272,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorStudies_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorStudies_Dec</Label>
@@ -1280,7 +1280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus1_Name</Label>
-    <String>プリカーサー技術者</String>
+    <String>プリカーサー技術研究</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus1_ShortDec</Label>
@@ -1300,11 +1300,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus2_Dec</Label>
-    <String>大衆は プリカーサーという 考えそのものに 魅了されているようで、 発見したわずかな遺物は、 社会に 驚くほど幅広い影響を 与えている。 望むなら、 この文化的な恩恵を活用し 始めることもできる。 プリカーサーの土産物、 奇抜なプリカーサーの 決め台詞、 そういったものだ。</String>
+    <String>大衆はプリカーサーの 存在そのものに 魅了されているようだ。 発見された 遺物はわずかだが、 社会に 驚くほど幅広い影響を 与えている。 その文化的な恩恵を 活かすこともできる。 プリカーサーを題材にした 土産物や 奇抜な決め台詞などだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus3_Name</Label>
-    <String>プリカーサーの商業化</String>
+    <String>プリカーサー遺物の 商業利用</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus3_ShortDec</Label>
@@ -1320,11 +1320,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorExploitation_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorExploitation_Dec</Label>
-    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
+    <String>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサー研究の 専門家を配置した 専用施設を建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorEngineering_Name</Label>
@@ -1332,7 +1332,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorEngineering_ShortDec</Label>
-    <String>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</String>
+    <String>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorEngineering_Dec</Label>
@@ -1344,7 +1344,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorUnderstanding_ShortDec</Label>
-    <String>プリカーサー研究を 増やす。 文明がアセンションに 備える。</String>
+    <String>プリカーサー研究を 促進し、 文明がアセンションに 備えられるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorUnderstanding_Dec</Label>
@@ -1384,7 +1384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportOptimization2_Dec</Label>
-    <String>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+    <String>生命維持装置の 製造コストはしばしば 削らざるを得ないが、 あまり 大っぴらにはしたくない。 ただでさえ宇宙艦隊の 新兵集めには 苦労しているのだから。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportOptimization3_Name</Label>
@@ -1436,7 +1436,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSupportFieldFocus3_Name</Label>
-    <String>低質量支援システム</String>
+    <String>軽量生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSupportFieldFocus3_ShortDec</Label>
@@ -1444,11 +1444,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSupportFieldFocus3_Dec</Label>
-    <String>最新世代の 効率的な フィールドジェネレーターを使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</String>
+    <String>最新世代の 効率的なフィールド 発生装置を使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPromethionSupportSystems_Name</Label>
-    <String>プロメシオン支援システム</String>
+    <String>プロメシオン生命維持 システム</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPromethionSupportSystems_ShortDec</Label>
@@ -1460,7 +1460,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportMastery1_Name</Label>
-    <String>支援システム組立</String>
+    <String>生命維持装置の組立</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportMastery1_ShortDec</Label>
@@ -1484,7 +1484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLosslessSupportSystems_Name</Label>
-    <String>無損失支援システム</String>
+    <String>無損失生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLosslessSupportSystems_ShortDec</Label>
@@ -1504,7 +1504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSupportFieldMastery_Dec</Label>
-    <String>生命維持装置を フィールド式に 切り替えたことで、 一部の物資を他の艦船に 移せるようになった。 さらに、 適切な設備を 持つ施設から無人の 補給探査船を発進させ、 艦隊を 補給することもできるはずだ。</String>
+    <String>生命維持装置を フィールド式に 切り替えたことで、 一部の物資を他の艦船に 移せるようになった。 さらに、 適切な設備を備えた 施設から無人補給機を 発進させ、 艦隊に物資を 届けられるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranExplorationExtention_Name</Label>
@@ -1524,11 +1524,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalManufacturing_ShortDec</Label>
-    <String>改良型の製造施設と 小型船体を 建造できるようになる。</String>
+    <String>改良型の製造施設を 建設し、 小型船体を 建造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalManufacturing_Dec</Label>
-    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出す最初の 一歩が常に最大の 一歩なのだ。</String>
+    <String>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力井戸から抜け出す 最初の一歩が、 やはりいちばん大きな 一歩だった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalSpecialization1_Name</Label>
@@ -1684,11 +1684,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHullMastery2_Dec</Label>
-    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 その費用の安さだ。 我々ほど安上がりに敵を 脅かした者はいない。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHullMastery1_Name</Label>
-    <String>船体の最大化</String>
+    <String>船体容量の最大化</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHullMastery1_ShortDec</Label>
@@ -1740,7 +1740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCarrierTech_ShortDec</Label>
-    <String>空母モジュールを 構築できる[BR]ようになる。</String>
+    <String>空母モジュールを 製造できる[BR]ようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCarrierTech_Dec</Label>
@@ -1816,7 +1816,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLogisticalOptimization2_Dec</Label>
-    <String>小惑星採掘は、 掘削機、 鉱石運搬船、 修理ドローンがそこら中を 飛び回る、 驚くべきバレエのような 作業だ。 これらすべてを動かし 続けるのは 難しい仕事だが、 うまくこなせるようになれば、 採掘の出力が 上がるはずだ。</String>
+    <String>小惑星の採掘では、 掘削機、 鉱石運搬船、 修理ドローンがさながら バレエのように飛び交う。 すべてを動かし続けるのは 難しいが、 うまくこなせるようになれば、 採掘量が増えるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLogisticalOptimization3_Name</Label>
@@ -1840,7 +1840,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFleetLogisticsTech_Dec</Label>
-    <String>海軍作戦を複数の 艦艇からなる大艦隊にまで 拡大したことで、 兵站上の 新たな課題がいくつも 生じたが、 ようやく 対処できるようになってきた。 少なくとも、 酸素を積まずに艦船を 送り出すことはもうないだろう。</String>
+    <String>宇宙艦隊の作戦規模を 拡大し、 多数の 艦船からなる大艦隊を 運用するようになった 結果、 兵站上の 新たな課題がいくつも 生じた。 ようやく 対処できるようになってきたところだが、 酸素を積まずに艦船を 送り出すことは、 今度こそ絶対にない。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDeepSpaceLogistics_Name</Label>
@@ -1872,7 +1872,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarMining_ShortDec</Label>
-    <String>採掘施設の建造が 可能になる。</String>
+    <String>採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarMining_Dec</Label>
@@ -1884,11 +1884,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHighEfficiencyMining_ShortDec</Label>
-    <String>改良型採掘施設の建造が 可能になる。</String>
+    <String>改良型採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHighEfficiencyMining_Dec</Label>
-    <String>採掘作業は、 かつてないほど採掘者を 失わずに、 より多くの資源を 生み出せるようになった。 採掘者たちは 歓喜している! いや、 歓喜というほどではない。 いつもより不機嫌さが 少ないようだ。 それでも、 何もないよりはましだ。</String>
+    <String>以前より少ない犠牲で、 より多くの資源を 採掘できるようになった。 採掘者たちも大喜びだ! いや、 大喜びとまでは言えない。 いつもより 機嫌がいいようだ。 それでも上出来だ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranResourceExtraction_Name</Label>
@@ -1896,7 +1896,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranResourceExtraction_ShortDec</Label>
-    <String>高度な採掘施設の建造が 可能になる。</String>
+    <String>高度な採掘施設の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranResourceExtraction_Dec</Label>
@@ -1908,7 +1908,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLosslessMining_ShortDec</Label>
-    <String>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</String>
+    <String>採掘対象を絞った [BR]資源抽出モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLosslessMining_Dec</Label>
@@ -1984,7 +1984,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeapons_Dec</Label>
-    <String>光であれ、 粒子であれ、 その両方であれ、 大量のものを一か所へ 突然送り込むことには、 実にすさまじい 破壊力がある。</String>
+    <String>光であれ粒子であれ、 その両方であれ、 大量に一か所へ一気に 送り込めば、 すさまじい破壊力を 発揮する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponOptimization1_Name</Label>
@@ -1996,7 +1996,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponOptimization1_Dec</Label>
-    <String>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器の ダメージ出力を 高められるようになった。</String>
+    <String>集束クリスタルに 使う高透明度の素材が 新しくなり、 ビーム兵器の威力を 高められるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponOptimization2_Name</Label>
@@ -2008,7 +2008,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponOptimization2_Dec</Label>
-    <String>ビーム兵器が 安くなることは 決してないだろう。 だが規模の経済が働き、 これらの兵器に 欠かせない拡大・ 集束装置の価格は 下がりつつある。</String>
+    <String>ビーム兵器はこれからも 高価だが、 規模の経済が働き、 これらの兵器に 欠かせない増幅・ 集束装置の価格は 下がった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponOptimization3_Name</Label>
@@ -2140,7 +2140,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBeamWeaponAugmentation_Dec</Label>
-    <String>ビームの エネルギー貯蔵システムの 容量は、 外部からの場によって 増強できることがわかった。 これによりビームの出力を 高められる。 この場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
+    <String>ビーム兵器の エネルギー貯蔵容量は、 外部の力場で 増やせることが分かった。 これによりビームの出力を 高められる。 この力場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHighEnergyTransfer_Name</Label>
@@ -2184,7 +2184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMissileOptimization1_ShortDec</Label>
-    <String>ミサイル兵器の発射速度を 高める。</String>
+    <String>ミサイル兵器の発射間隔を 短くする。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMissileOptimization1_Dec</Label>
@@ -2200,7 +2200,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMissileOptimization2_Dec</Label>
-    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 それが今、 さらに 少しだけ高くなった。</String>
+    <String>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 今ではその 費用対効果がさらに少し 上がった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMissileOptimization3_Name</Label>
@@ -2368,7 +2368,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranKineticWeapons_Dec</Label>
-    <String>実体弾には、 どこか素朴で 誠実なところがあると 思わないか? しかも巨大な電磁石の 一団の助けを借りて、 極めて高速な弾体を 扱えるようになった。</String>
+    <String>実体弾には、 どこか素朴で 正直なところがあると 思わないか? 巨大な電磁石をいくつも 使い、 今や極めて高速で弾体を 飛ばせる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranKineticOptimization1_Name</Label>
@@ -2452,7 +2452,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranKineticAccelerationFocus3_Dec</Label>
-    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 どこに積むにせよ、 今までよりたくさん積み 込める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGravitonThrower_Name</Label>
@@ -2476,7 +2476,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranKineticMastery1_Dec</Label>
-    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+    <String>「キネティック 兵器をもっと 速く作る」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 実際、 今ではかなり速く安く 作っている。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranKineticMastery2_Name</Label>
@@ -2548,7 +2548,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInertialMagnification_Dec</Label>
-    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 密度の低い部分を 作ってひび割れを起こし、 構造全体を 粉砕することもある。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMilitarizationTech_Name</Label>
@@ -2636,11 +2636,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInvasionOptimization3_Name</Label>
-    <String>生物兵器</String>
+    <String>生物戦</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInvasionOptimization3_ShortDec</Label>
-    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+    <String>侵攻時に生物戦の戦術を 使えるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInvasionOptimization3_Dec</Label>
@@ -2648,7 +2648,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStallerMarines_Name</Label>
-    <String>星間海軍</String>
+    <String>恒星海兵隊</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStallerMarines_ShortDec</Label>
@@ -2748,7 +2748,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefensiveFocus3_ShortDec</Label>
-    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+    <String>すべてのコロニーが 生物兵器の影響を 受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefensiveFocus3_Dec</Label>
@@ -2776,7 +2776,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPlanetaryDefenseDome_Dec</Label>
-    <String>利用可能な資源と エネルギーを地上の [BR]構造物に使用して、 非常に多くの冗長層を [BR]備えた シールド・ドームを 建設できるように[BR]なる。 これにより、 軌道上のあらゆる爆撃に [BR]対して実質的に 無敵になる。</String>
+    <String>地上の 施設なら豊富な資源と エネルギーを [BR]使えるため、 いくつもの予備の防護層を [BR]備えた シールド・ドームを 建設できる。 [BR]これにより、 あらゆる軌道爆撃に [BR]対して実質的に 無敵になる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefenseSystemTech_Name</Label>
@@ -2788,7 +2788,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefenseSystemTech_Dec</Label>
-    <String>艦の士官は 悪名高いほど柔らかく、 真空の中で動く艦では 守るのが難しい。 だが手を尽くさなければ、 柔らかい士官たちは艦に 乗らなくなるだろう。</String>
+    <String>艦の士官たちが打たれ 弱いのはよく 知られているし、 真空中で動く艦の中で 彼らを守るのは難しい。 それでも手を 尽くさなければ、 そもそも艦に 乗ってもらえなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefensiveSpecialization1_Name</Label>
@@ -2876,7 +2876,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBarrierFieldGeneration_Name</Label>
-    <String>障壁フィールド生成</String>
+    <String>バリアフィールド生成</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBarrierFieldGeneration_ShortDec</Label>
@@ -2920,7 +2920,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBarrierSystemFocus3_Dec</Label>
-    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールド発生装置の重量を 大幅に削ることができた。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranForceFieldTech_Name</Label>
@@ -2980,7 +2980,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranShieldSupportSystems_Dec</Label>
-    <String>シールドジェネレーターの 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
+    <String>シールド発生装置の 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranShieldAugmentation_Name</Label>
@@ -3024,7 +3024,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPointDefenseOptimization1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPointDefenseOptimization1_Dec</Label>
@@ -3064,7 +3064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasures_Dec</Label>
-    <String>飛来するミサイル攻撃を 妨害して 混乱させる電子対抗手段を 配備し、 艦船と宇宙基地の生存性を 大きく高めた。 少なくとも、 ミサイルに対しては。 レーザーを混乱させるのは 難しい。</String>
+    <String>飛来するミサイルの誘導を 妨害する電子対抗手段を 配備し、 艦船と宇宙基地の生存性を 大きく高めた。 少なくともミサイルに 対しては。 レーザーの気を散らすのは 難しい。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasureFocus1_Name</Label>
@@ -3072,7 +3072,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasureFocus1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasureFocus1_Dec</Label>
@@ -3100,7 +3100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasureFocus3_Dec</Label>
-    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+    <String>初期のECM装置は、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSentrySystems_Name</Label>
@@ -3112,7 +3112,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSentrySystems_Dec</Label>
-    <String>艦船の周囲を離れて 周回する ドローン・プラットフォームにポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層を 一枚増やせる。</String>
+    <String>艦船から距離を取ってその 周りを飛ぶドローンに ポイントディフェンス・システムを搭載すれば、 ミサイル攻撃への 防御をもう一段増やせる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSystemMastery1_Name</Label>
@@ -3136,7 +3136,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSystemMastery2_Dec</Label>
-    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+    <String>ポイントディフェンス・ドローンは互いにさほど間隔を空けなくていいと分かり、 ずっと密に 配置できるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranArreonMissileDefenseTech_Name</Label>
@@ -3160,7 +3160,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPointDefenseSupportSystem_Dec</Label>
-    <String>小規模な ポイントディフェンスの 扱いで得た経験から、 艦隊全体の ポイントディフェンス 能力を高める一種の 長距離ミサイル追跡 システムが生まれた。</String>
+    <String>小規模な ポイントディフェンスの 運用経験から、 遠距離でミサイルを 追跡するシステムが 生まれた。 艦隊全体の ポイントディフェンス 能力を高められるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPointDefenseAugmentation_Name</Label>
@@ -3208,7 +3208,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranArmorOptimization1_Dec</Label>
-    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で 回復力のある装甲パネルが 生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 沈みにくくなるはずだ。</String>
+    <String>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で損傷に 強い装甲板が生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 撃破されにくくなるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranArmorOptimization2_Name</Label>
@@ -3364,7 +3364,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranIntegrityFieldProjection_Dec</Label>
-    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい インテグリティ・フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
+    <String>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい構造維持 フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCommunicationsTech_Name</Label>
@@ -3384,7 +3384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTranslatorTech_ShortDec</Label>
-    <String>異星人との意思疎通が 可能になる。 外交が上昇する。</String>
+    <String>異星人と意思疎通できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTranslatorTech_Dec</Label>
@@ -3472,7 +3472,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPoliticalSpecialization3_Dec</Label>
-    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+    <String>ユニバーサリスト政府は、 あらゆる人々の要望に 応えようとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticGovernance_Name</Label>
@@ -3576,7 +3576,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDiplomacyTech_ShortDec</Label>
-    <String>大使館の建造と、 基本的な条約の締結が 可能になる。</String>
+    <String>大使館の建設と、 基本的な条約の締結が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDiplomacyTech_Dec</Label>
@@ -3592,7 +3592,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDiplomaticOptimization1_Dec</Label>
-    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+    <String>経済条約は、 関税を引き下げ、 商取引を妨げるほかの 障壁も緩和する。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDiplomaticOptimization2_Name</Label>
@@ -3624,7 +3624,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造できるようになる。 外交を高める。</String>
+    <String>改良型の外交施設を 建設できるようになる。 外交を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarAlliances_Dec</Label>
@@ -3652,7 +3652,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAllianceFocus2_Dec</Label>
-    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+    <String>技術同盟を結べば、 同盟相手との研究成果の 共有を飛躍的に 拡大できる。 貴重な情報を 渡すことになるので、 協定を結ぶ前に、 相手が信頼できることを 確かめておかなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAllianceFocus3_Name</Label>
@@ -3664,7 +3664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAllianceFocus3_Dec</Label>
-    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+    <String>正式な文化同盟を結べば、 近隣文明との境界を 越える人の移動や思想の 交流を 妨げる 障壁はほぼすべてなくなる。 互いの距離が縮まり、 近隣文明の 文化により大きな影響を 与えられると期待できる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEminenceTech_Name</Label>
@@ -3672,7 +3672,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造できるようになる。 外交を高める。</String>
+    <String>高度な外交施設を 建設できるようになる。 外交を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEminenceTech_Dec</Label>
@@ -3720,7 +3720,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalInfluence_ShortDec</Label>
-    <String>基本的な文化施設を 建造できるようになる。 影響力を高める。</String>
+    <String>基本的な文化施設を 建設できるようになる。 影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalInfluence_Dec</Label>
@@ -3752,7 +3752,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalOptimization3_Name</Label>
-    <String>自立した代表権</String>
+    <String>自立した代表活動</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalOptimization3_ShortDec</Label>
@@ -3768,7 +3768,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalOutreach_ShortDec</Label>
-    <String>改良型の文化施設を 建造できるようになる。 影響力を高める。</String>
+    <String>改良型の文化施設を 建設できるようになる。 影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalOutreach_Dec</Label>
@@ -3800,7 +3800,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalFocus3_Name</Label>
-    <String>富重視の文化</String>
+    <String>財産重視の文化</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalFocus3_ShortDec</Label>
@@ -3816,7 +3816,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStellarEmigration_ShortDec</Label>
-    <String>高度な文化施設を 建造できるようになる。 影響力を高める。</String>
+    <String>高度な文化施設を 建設できるようになる。 影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranStellarEmigration_Dec</Label>
@@ -3828,11 +3828,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalAssimilation_ShortDec</Label>
-    <String>特殊な文化施設を 建造できるようになる。 影響力を高める。</String>
+    <String>特殊な文化施設を 建設できるようになる。 影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalAssimilation_Dec</Label>
-    <String>異文明の文化はあまりにも 遅れた 考え方をしているので、 新たにやって来た者たちを 速やかに同化させ、 その文化的な装飾を 取り除くことには 大きな価値がある。 そうすることで、 我々の文化の浸透と 受容をさらに進められる。</String>
+    <String>異文明の 考え方はあまりにも 遅れている。 新たにやって来た者たちを 速やかに同化させ、 従来の風習を 捨てさせれば、 我々の 文化はいっそう広まり、 受け入れられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalDomination_Name</Label>
@@ -3840,7 +3840,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalDomination_ShortDec</Label>
-    <String>究極の文化施設を 建造できるようになる。 影響力を高める。</String>
+    <String>究極の文化施設を 建設できるようになる。 影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalDomination_Dec</Label>
@@ -3864,15 +3864,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoCommerce_ShortDec</Label>
-    <String>基本的な経済施設を 建造できるようになる。 貿易ルートを 1本追加する。</String>
+    <String>基本的な経済施設を 建設できるようになる。 貿易ルートを 1本追加する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoCommerce_Dec</Label>
-    <String>星々にまたがる経済は、 かなり複雑な怪物だ。 もちろん全部を 理解する必要はない。 施設と緩やかな規制を 用意するだけで、 あとは自由市場が 得意なことをやってくれる。</String>
+    <String>星々にまたがる経済は、 実に複雑な代物だ。 すべてを 理解する必要はない。 施設を整え、 規制を 緩やかにしておけば、 後は自由市場がうまく 回してくれる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCommerceSpecialization1_Name</Label>
-    <String>裕福な人口</String>
+    <String>裕福な住民</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCommerceSpecialization1_ShortDec</Label>
@@ -3884,7 +3884,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCommerceSpecialization2_Name</Label>
-    <String>協力的な人口</String>
+    <String>協力的な住民</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCommerceSpecialization2_ShortDec</Label>
@@ -3912,11 +3912,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoEconomics_ShortDec</Label>
-    <String>改良型の経済施設を 建造できるようになる。</String>
+    <String>改良型の経済施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoEconomics_Dec</Label>
-    <String>この経済では買い手と 売り手の距離があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 あらゆる複雑な問題に 対処するには、 新たな銀行・経済の 仕組みが 必要になるだろう。</String>
+    <String>この経済では買い手と 売り手があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 複雑な問題の数々に 対処するには、 新たな銀行制度と経済の 仕組みが 必要になるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarBanking_Name</Label>
@@ -3924,7 +3924,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarBanking_ShortDec</Label>
-    <String>高度な経済施設を 建造できるようになる。</String>
+    <String>高度な経済施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarBanking_Dec</Label>
@@ -3964,7 +3964,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEconomicFocus3_Dec</Label>
-    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+    <String>異文明の観光客が 訪れる際の障壁を 減らせば、 より多くの客が訪れ、 こちらで使うお金も 増えるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFinancialSectorsTech_Name</Label>
@@ -3972,7 +3972,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFinancialSectorsTech_ShortDec</Label>
-    <String>特殊な経済施設を 建造できるようになる。</String>
+    <String>特殊な経済施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFinancialSectorsTech_Dec</Label>
@@ -3984,7 +3984,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticStockMarket_ShortDec</Label>
-    <String>究極の経済施設を 建造できるようになる。</String>
+    <String>究極の経済施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticStockMarket_Dec</Label>
@@ -3996,7 +3996,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarTrade_ShortDec</Label>
-    <String>基本的な交易施設を 建造できるようになる。 貿易ルートを 2本追加する。</String>
+    <String>基本的な交易施設を 建設できるようになる。 貿易ルートを 2本追加する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranInterstellarTrade_Dec</Label>
@@ -4004,7 +4004,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeOptimization1_ShortDec</Label>
@@ -4032,7 +4032,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticTrade_ShortDec</Label>
-    <String>改良型の交易施設を 建造できるようになる。 貿易ルートを 2本追加する。</String>
+    <String>改良型の交易施設を 建設できるようになる。 貿易ルートを 2本追加する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticTrade_Dec</Label>
@@ -4052,7 +4052,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeFocus2_Name</Label>
-    <String>交易ルート重視</String>
+    <String>貿易ルート重視</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeFocus2_ShortDec</Label>
@@ -4068,7 +4068,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticFacilitation_ShortDec</Label>
-    <String>高度な交易施設を 建造できるようになる。 貿易ルートを 2本追加する。</String>
+    <String>高度な交易施設を 建設できるようになる。 貿易ルートを 2本追加する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticFacilitation_Dec</Label>
@@ -4080,7 +4080,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeMasters_ShortDec</Label>
-    <String>特殊な交易施設を 建造できるようになる。 貿易ルートを 2本追加する。</String>
+    <String>特殊な交易施設を 建設できるようになる。 貿易ルートを 2本追加する。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeMasters_Dec</Label>
@@ -4092,7 +4092,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoEntertainment_ShortDec</Label>
-    <String>基本的な娯楽施設を 建造できるようになる。 支持率を高める。</String>
+    <String>基本的な娯楽施設を 建設できるようになる。 支持率を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranXenoEntertainment_Dec</Label>
@@ -4112,11 +4112,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPopulationDiversion_Name</Label>
-    <String>人口の気晴らし</String>
+    <String>住民の気晴らし</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPopulationDiversion_ShortDec</Label>
-    <String>高度な娯楽施設を 建造できるようになる。</String>
+    <String>高度な娯楽施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPopulationDiversion_Dec</Label>
@@ -4140,7 +4140,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranApprovalFocus2_ShortDec</Label>
-    <String>娯楽施設の建造コストを 大幅に下げる。</String>
+    <String>娯楽施設の建設コストを 大幅に下げる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranApprovalFocus2_Dec</Label>
@@ -4148,7 +4148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranApprovalFocus3_Name</Label>
-    <String>喜ばせ上手</String>
+    <String>喜ばせたがる民</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranApprovalFocus3_ShortDec</Label>
@@ -4164,7 +4164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSuperiorRecreation_ShortDec</Label>
-    <String>特殊な娯楽施設を 建造できるようになる。</String>
+    <String>特殊な娯楽施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSuperiorRecreation_Dec</Label>
@@ -4176,7 +4176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranContentmentTech_ShortDec</Label>
-    <String>究極の娯楽施設を 建造できるようになる。</String>
+    <String>究極の娯楽施設を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranContentmentTech_Dec</Label>
@@ -4188,7 +4188,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticCruseLines_ShortDec</Label>
-    <String>観光施設を 建造できるようになる。 観光収入を増やす。</String>
+    <String>観光施設を 建設できるようになる。 観光収入を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranGalacticCruseLines_Dec</Label>
@@ -4200,7 +4200,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWondersoftheGalaxy_ShortDec</Label>
-    <String>高度な観光施設を 建造できるようになる。 観光収入を増やす。</String>
+    <String>高度な観光施設を 建設できるようになる。 観光収入を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranWondersoftheGalaxy_Dec</Label>
@@ -4212,7 +4212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPilgrimageTech_ShortDec</Label>
-    <String>特殊な観光施設を 建造できるようになる。 観光収入を増やす。</String>
+    <String>特殊な観光施設を 建設できるようになる。 観光収入を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPilgrimageTech_Dec</Label>
@@ -4326,7 +4326,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranFarmingFocus_Dec</Label>
-    <String>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
+    <String>我々が農業技術の改良に 熱を入れると、 農家は時に 落ち着かなくなる。 慣れたやり方を 変えたがらないのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAgriculturalMastery_Name</Label>
@@ -4338,7 +4338,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranAgriculturalMastery_Dec</Label>
-    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
+    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が自らを 収穫する光景を初めて 目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranEnvironmentOptimization_Name</Label>
@@ -4370,7 +4370,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection_ShortDec</Label>
-    <String>極限惑星のポテンシャルを 高める。</String>
+    <String>過酷な惑星の潜在能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBiospherePerfection_Dec</Label>
@@ -4458,7 +4458,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSensorMastery_Dec</Label>
-    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+    <String>センサーの探知範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranPrecursorRelicFocus_Name</Label>
@@ -4482,7 +4482,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportOptimization_Dec</Label>
-    <String>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
+    <String>宇宙艦隊の乗員はみな、 生命維持装置の最適化の 取り組みに大いに 沸いている。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranSupportFieldFocus_Name</Label>
@@ -4506,7 +4506,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLifeSupportMastery_Dec</Label>
-    <String>我々は 栄養直接注入技術をほぼ 極めた。 これらの システムから絞り出せる 効率は、 残りわずかとなった。</String>
+    <String>我々は栄養を 直接注入する技術をほぼ 極めた。 このシステムをさらに 効率化できる余地は、 残りわずかだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalSpecialization_Name</Label>
@@ -4514,11 +4514,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalSpecialization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranOrbitalSpecialization_Dec</Label>
-    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+    <String>建造中の 構造物がいくつか事故で 崩れるのを目の 当たりにして、 軌道上での建造技術に 施せる改良点がいくつも 見つかった。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranZeroGravityOptimization_Name</Label>
@@ -4554,7 +4554,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranHullMastery_Dec</Label>
-    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+    <String>我々の造船所はすでに 銀河の文明圏の羨望の 的だが、 いまなお改良の余地が 見つかっている。 文明圏の 外ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCarrierFocus_Name</Label>
@@ -4574,7 +4574,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLogisticalOptimization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranLogisticalOptimization_Dec</Label>
@@ -4706,7 +4706,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMilitarySpecialization_ShortDec</Label>
-    <String>軍の効率を高める。</String>
+    <String>軍の戦力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranMilitarySpecialization_Dec</Label>
@@ -4742,7 +4742,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefensiveFocus_ShortDec</Label>
-    <String>高度な侵攻防御を アンロックする。</String>
+    <String>高度な侵攻対策を アンロックする。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDefensiveFocus_Dec</Label>
@@ -4774,7 +4774,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBarrierSystemFocus_Name</Label>
-    <String>障壁システム重視</String>
+    <String>バリアフィールド重視</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranBarrierSystemFocus_ShortDec</Label>
@@ -4818,7 +4818,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCounterMeasureFocus_Dec</Label>
-    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+    <String>ECM装置の実地での 性能データが 得られたので、 その設計と製造を 改善する方法をいくつも 特定できた。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSystemMastery_Name</Label>
@@ -4830,7 +4830,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranDroneSystemMastery_Dec</Label>
-    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+    <String>ドローンシステムの導入で ポイントディフェンス 能力が飛躍的に向上した。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranArmorOptimization_Name</Label>
@@ -4950,7 +4950,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalOptimization_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranCulturalFocus_Name</Label>
@@ -4990,7 +4990,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeOptimization_Name</Label>
-    <String>取引最適化</String>
+    <String>貿易の最適化</String>
   </StringTable>
   <StringTable>
     <Label>Tutorial_TerranTradeOptimization_ShortDec</Label>

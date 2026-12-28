@@ -88,29 +88,29 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrometheusStoneL1_Name</Label>
-    <String>プロメシオン抽出機</String>
+    <String>プロメテウス・ストーン 抽出機</String>
   </StringTable>
   <StringTable>
     <Label>PrometheusStoneL1_ShortDec</Label>
-    <String>交易でも 価値のあるプロメテウス 石の希少鉱床を 採掘できる。</String>
+    <String>交易でも 価値のある プロメテウス・ストーンの 希少鉱床を採掘できる。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrometheusStoneL2_Name</Label>
-    <String>プロメシオン鉱山</String>
+    <String>プロメテウス・ストーン鉱山</String>
   </StringTable>
   <StringTable>
     <Label>PrometheusStoneL2_ShortDec</Label>
-    <String>プロメテウス石鉱山の 産出量を増加させる。</String>
+    <String>プロメテウス・ストーン 鉱山の産出量を 増加させる。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrometheusStoneL3_Name</Label>
-    <String>高度なプロメシオン鉱山</String>
+    <String>高度な プロメテウス・ストーン鉱山</String>
   </StringTable>
   <StringTable>
     <Label>PrometheusStoneL3_ShortDec</Label>
-    <String>プロメテウス石鉱山の 産出量を増加させる。</String>
+    <String>プロメテウス・ストーン 鉱山の産出量を 増加させる。</String>
   </StringTable>
  
   <StringTable>
@@ -227,7 +227,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorNanites_ShortDec</Label>
-    <String>銀河の多くの惑星で 休眠状態で 見つかるこれら過去の 遺物は、 何らかのプリカーサーの システムの残骸と 考えられている。 失われた主人のために 銀河を整えようと 果てしなく働き続ける プリカーサー・ナナイトは、 効果的な 地上戦兵器となりうる。</String>
+    <String>銀河の多くの惑星で 休眠状態で 見つかるこれら過去の 遺物は、 何らかのプリカーサーの システムの残骸と 考えられている。 失われた主人のために 銀河を整えようと 果てしなく働き続ける プリカーサー・ナノマシンは、 効果的な 地上戦兵器となりうる。</String>
   </StringTable>
  
   <StringTable>
@@ -299,7 +299,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TechapodHive_ShortDec</Label>
-    <String>この6本肢の 小型半知性生物はほぼ 完璧な模倣者で、 簡単な作業を 教え込むことができ、 宇宙船の狭い艦内での 雑用によく使われている。</String>
+    <String>6本の肢を 持つ小型生物で、 ある程度の知性があり、 ものまねが極めて得意だ。 簡単な作業を 覚えられるため、 狭い宇宙船内での 雑用によく使われる。</String>
   </StringTable>
  
   <StringTable>
@@ -407,7 +407,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EpimetheusPollen_ShortDec</Label>
-    <String>この珍しい花の花粉は、 神経を [BR]曇らせる天然薬剤として 作用し、 [BR]より効果的な カモフラージュを [BR]可能にする。</String>
+    <String>この珍しい花の花粉は、 天然の [BR]神経撹乱物質として 作用し、 [BR]より効果的な カモフラージュを [BR]可能にする。</String>
   </StringTable>
  
   <StringTable>
@@ -538,7 +538,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MonsatiumDepositL3_Name</Label>
-    <String>高度なモンサチウム 鉱床精製所</String>
+    <String>高度なモンサチウム 鉱床精錬所</String>
   </StringTable>
   <StringTable>
     <Label>MonsatiumDepositL3_ShortDec</Label>

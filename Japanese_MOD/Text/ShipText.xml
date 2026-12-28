@@ -19,17 +19,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LostCutter_Name</Label>
-    <String>ロスト・カッター</String>
+    <String>遭難カッター</String>
   </StringTable>
  
   <StringTable>
     <Label>LostDefender_Name</Label>
-    <String>ロスト・ディフェンダー</String>
+    <String>遭難ディフェンダー</String>
   </StringTable>
  
   <StringTable>
     <Label>LostGunboat_Name</Label>
-    <String>ロスト・ガンボート</String>
+    <String>遭難ガンボート</String>
   </StringTable>
  
   <StringTable>
@@ -44,12 +44,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LostConstructor_Name</Label>
-    <String>ロスト建設船</String>
+    <String>遭難建設船</String>
   </StringTable>
  
   <StringTable>
     <Label>LostSurvey_Name</Label>
-    <String>ロスト調査船</String>
+    <String>遭難調査船</String>
   </StringTable>
  
   <StringTable>

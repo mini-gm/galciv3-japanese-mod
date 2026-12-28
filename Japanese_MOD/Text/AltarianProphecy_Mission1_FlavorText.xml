@@ -78,7 +78,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ご挨拶申し上げる、 テランの方々。 通信を 傍受していたことをお詫びする。
 この宙域を調査していて、 あなた方が 平和的かどうか 確かめたかったのだ。
-まさかあなた方だとは 気づかなかった。 我々の民は、 ハイパードライブという 贈り物に 大きな恩義がある。
+まさかあなた方だとは 気づかなかった。 我々の民は、 ハイパードライブを 贈ってくれたあなた方に 大きな恩義がある。
 もっとも、 あなた 方はあれほど気前よく分け 与えるつもりではなかったのではないかと、 我々は思い始めているが。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -230,7 +230,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission1_FaceToFace_R1and2_R1_R1_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>我々が似ていることは 興味深いが、 私の主な目的は両種族の 間のあらゆる衝突を 避けることだ。</Text>
+      <Text>我々が似ていることは 興味深いが、 我々の主な目的は両種族の 間のあらゆる衝突を 避けることだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -457,7 +457,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission1_NotInterestedInPeace_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>戦争は望んでいない。 だが、 お前たちは 自分のものではない コロニーを奪った。 話し合うつもりがないなら、 アルタリアンに 軍事支援するしかない。</Text>
+      <Text>戦争は望んでいない。 だが、 お前たちは 自分のものではない コロニーを奪った。 話し合うつもりがないなら、 アルタリアンを軍事的に 支援するしかない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -497,7 +497,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
       <Text>コルクスの通信を 傍受していた。 彼らが道理に耳を 貸さないのは 意外でもない。
 だが、 我々を 助けようとする貴殿らの 姿勢は、 指導者たちに好印象を 与えた。 [COLOR=PragmaticGold](境界開放条約)[/COLOR]
 我々の領域の惑星を コロニー化しないかぎり、 境界を貴殿らに開放する。
-また、 ハイパードライブを 授けてくれた礼として、 研究の一部を共有したい。 [COLOR=PragmaticGold](研究 ポイント2000)[/COLOR]</Text>
+また、 ハイパードライブを 授けてくれた礼として、 研究の一部を共有したい。 [COLOR=PragmaticGold](2000 研究ポイント)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -634,7 +634,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission1_EndTalk1_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>まことに、 アルノールは我々が 窮地にあるときにあなた 方と巡り会うよう 定めていたのだろう。
-あなた方が我々のために 成し遂げたことに、 テラン同盟には 大きな恩ができた。</Text>
+我々のために 尽くしてくれた テラン同盟には、 大きな恩がある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -675,7 +675,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission1_EndTalk4_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>残念ながら、 それは予言の最初の 部分にすぎない。 予言には多くの 節があるが、 最も気がかりなのはおそらくこの節だろう。
-『彼らは汝らの窮地を 救い、 最も恐ろしい敵を 打ち破るであろう。
+『彼らは汝らを 窮地から救い、 最も恐ろしい敵を 打ち破るであろう。
 だが善きものすべてを 救うことで、 彼らはこの宇宙に、 その破滅の 種をもたらすであろう』</Text>
     </FlavorTextOption>
   </FlavorTextDef>

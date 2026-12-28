@@ -6,7 +6,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>Unit Transport</Label>
-    <String>ユニット輸送船</String>
+    <String>ユニット輸送艦</String>
   </StringTable>
 
   <StringTable>
@@ -16,12 +16,12 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   
   <StringTable>
     <Label>Commander</Label>
-    <String>コマンダー</String>
+    <String>司令官</String>
   </StringTable>
   
   <StringTable>
     <Label>Admiral</Label>
-    <String>アドミラル</String>
+    <String>提督</String>
   </StringTable>
   
   <StringTable>
@@ -51,7 +51,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>Campaign Spore Transport (Drengin)</Label>
-    <String>キャンペーン 用胞子輸送船(ドレンジン)</String>
+    <String>キャンペーン 用胞子輸送艦(ドレンジン)</String>
   </StringTable>
 
   <StringTable>
@@ -61,7 +61,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
  
   <StringTable>
     <Label>DrenginSporeTransport_Dec</Label>
-    <String>胞子ウイルスを 散布するモジュールを 搭載した特殊輸送船。</String>
+    <String>胞子ウイルスを 散布するモジュールを 搭載した特殊輸送艦。</String>
   </StringTable>
   
   <StringTable>
@@ -76,17 +76,17 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>Disease Resistant Slyne Transport</Label>
-    <String>耐病性スライン輸送船</String>
+    <String>耐病性スライン輸送艦</String>
   </StringTable>
   
   <StringTable>
     <Label>CrusadeSlyneTransport_Class_Name</Label>
-    <String>耐病性スライン輸送船</String>
+    <String>耐病性スライン輸送艦</String>
   </StringTable>
  
   <StringTable>
     <Label>CrusadeSlyneTransport_Dec</Label>
-    <String>胞子ウイルスに免疫を 持つスラインの部隊を 乗せた特殊輸送船。</String>
+    <String>胞子ウイルスに免疫を 持つスラインの部隊を 乗せた特殊輸送艦。</String>
   </StringTable>
 
   <StringTable>
@@ -232,7 +232,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>Campaign Transport (Terran)</Label>
-    <String>キャンペーン 用輸送船(テラン)</String>
+    <String>キャンペーン 用輸送艦(テラン)</String>
   </StringTable>
   <StringTable>
     <Label>CampaignConstructor  (Terran)</Label>
@@ -546,7 +546,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>Juvenile SpaceMonster</Label>
-    <String>少年宇宙怪獣</String>
+    <String>幼生の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>DreadLord Tiny</Label>
@@ -610,7 +610,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>Xendar Campaign Transport</Label>
-    <String>ゼンダーキャンペーン 用輸送船</String>
+    <String>ゼンダーキャンペーン 用輸送艦</String>
   </StringTable>
   <StringTable>
     <Label>AF Campaign Sniper</Label>
@@ -1057,7 +1057,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   
   <StringTable>
     <Label>CampaignTerranGuardian_Class_Name</Label>
-	<String>守護</String>
+	<String>ガーディアン</String>
   </StringTable>  
 
   <StringTable>
@@ -1127,7 +1127,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   
   <StringTable>
     <Label>CampaignDrengin_Class_Name</Label>
-	<String>守護</String>
+	<String>ガーディアン</String>
   </StringTable>  
   
   <StringTable>
@@ -1200,7 +1200,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignThalanCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -1209,7 +1209,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseThalanCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -1218,7 +1218,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignThalanAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
 
   <StringTable>
@@ -1227,7 +1227,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseThalanAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
 
   <StringTable>
@@ -1415,7 +1415,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignYorCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -1424,7 +1424,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseYorCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
 
   <StringTable>
@@ -1433,7 +1433,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignYorAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
 
   <StringTable>
@@ -1442,7 +1442,7 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseYorAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>-->
 
   <StringTable>

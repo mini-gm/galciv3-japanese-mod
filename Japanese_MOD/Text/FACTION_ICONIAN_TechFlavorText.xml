@@ -11,7 +11,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>イコニアン・ツリー</Text>
+      <Text>アイコニアン・ツリー</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -61,7 +61,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>我々はもはや、 素粒子の世界の縁を 手探りでさまよってはいない。 まず、 研究者たちによれば、 素粒子の世界には実は縁が 28個あり、 それは 縁というよりむしろ トーラスであり、 しかも実際にはいまや ゼロ個になったのだという。 現実というのは、 とてつもなく 複雑なものらしい。</Text>
+      <Text>我々はもはや 原子より小さな世界の縁を 手探りでさまよってはいない。 まず研究者たちによれば、 その世界にはおそらく縁が 28か所あり、 縁というよりトーラスに 近く、 しかも実は今では 一つもないのだという。 現実というのはとてつもなく複雑らしい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -101,7 +101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>我々の農場は 今やほぼ無限の 恵みをもたらし、 きつい仕事の多くは 食料自身がこなしている。 とはいえ、 植物や動物が 自ら収穫される様子を 初めて目にすると少々気が 滅入り、 学校の社会見学は 難しくなった。</Text>
+      <Text>我々の農場は 今やほぼ無尽蔵に食料を 供給し、 重労働の多くは 食料そのものがこなす。 もっとも、 植物や動物が自分で自分を 収穫するのを初めて 目にすると、 少々気が滅入る。 おかげで学校の 社会見学もやりにくくなった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -201,7 +201,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</Text>
+      <Text>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサー研究の 専門家を配置した 専用施設を建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -231,7 +231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>栄養直接注入技術はほぼ 完成の域に達し、 機器の大きさとコストを 減らすために、 さらにいくつかの効率化を 絞り出しているところだ。</Text>
+      <Text>栄養素の 直接注入技術はほぼ 完成している。 今はさらに効率を上げ、 装置の小型化とコストの 削減を図っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -281,7 +281,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</Text>
+      <Text>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 その費用の安さだ。 我々ほど安上がりに敵を 脅かした者はいない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -391,7 +391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外面で 消費されてしまうことだ。 着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく 貫通できるようになり、 弾頭の破壊の潜在能力が 大幅に高まる。</Text>
+      <Text>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外側で失われることだ。 着弾と同時に 高エネルギーの光子を 放つ装置を弾頭に 組み込めば、 装甲とシールドの両方を 深く貫けるようになり、 弾頭の破壊力は大幅に 高まる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -461,7 +461,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>情報戦には本能に 訴える魅力が欠けている。 だがEMPと標的を絞った ハッキング攻撃を使えば、 敵の連携能力を麻痺させ、 防衛の効果を劇的に 下げられる。 それでも 戦い続けたいというなら、 そこからは本能に 訴える戦いになる。</Text>
+      <Text>情報戦には、 直接戦うような 生々しさはない。 だが、 EMPと標的を絞った ハッキング攻撃で敵の 連携を麻痺させ、 防御の効果を大幅に 削げる。 それでも 戦い続けるというなら、 そこから先は 生々しい戦いになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -521,7 +521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>現代の装甲システムでは、 艦船の形が装甲の設計を 決めるのと同じくらい、 装甲の設計が艦船の形を 決める。 艦船に適切な装甲を 施すのは、 装甲技師と 艦船デザイナーとの 複雑な駆け引きだ。 それは本質的に 芸術であり、 我々はその芸術を 極めたのだ。</Text>
+      <Text>現代の装甲システムでは、 艦船の形と装甲の設計は 互いに影響し合う。 艦船に適切な装甲を 施すには、 装甲技師と艦船設計者が 互いの 要件をすり合わせる 必要がある。 これは一種の技芸であり、 我々はそれを極めた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -531,7 +531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>我々は数えきれない世代の 装甲を作っては粉砕し、 射撃訓練で 試験場をいくつもまるごと 使い潰してきた。 重量あたりで見れば、 我々の装甲システムは今や 考えうる限り最高の効率に 達している。</Text>
+      <Text>我々は数えきれない世代の 装甲を作っては粉砕し、 試験射撃で 試験場をいくつも丸ごと 使い潰してきた。 重量あたりで見れば、 装甲システムは今やこれ 以上ない効率に 達している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -631,7 +631,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>我々はとうの昔に、 他の文化の 価値ある考えをすべて 自らの文化に取り込んだ。 今や、 他の文化は物事を 濁らせる以外に何の役にも 立たないと断言できる。 新たにやってきた者、 さらには通りすがりの 者からも、 すばやく文化的な 装飾をはぎ取って 同化させれば、 我々の文化の浸透と 受容をいっそう 高められる。</Text>
+      <Text>我々はとうの昔に、 他の文化の優れた 考えをすべて自らの文化に 取り込んだ。 今や、 他の文化は混乱を 招くだけだと断言できる。 新たにやってきた者も、 通り過ぎるだけの者も、 従来の風習を捨てさせ、 すみやかに同化させれば、 我々の 文化はいっそう広まり、 受け入れられるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -651,7 +651,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_ICONIAN</ListenerFaction>
       </Requirements>
-      <Text>税率を的を絞って 設定すれば、 経済のさまざまな分野を 促進できる。 たとえば、 事業と投資を 優遇する税制は、 最終的により豊かな 経済につながるはずだ。</Text>
+      <Text>分野ごとに税率を 調整すれば、 経済のさまざまな領域を 伸ばせる。 たとえば、 事業と投資を 優遇する税制は、 いずれ経済全体を 豊かにするはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

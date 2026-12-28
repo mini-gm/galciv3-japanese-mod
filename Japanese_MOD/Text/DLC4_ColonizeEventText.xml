@@ -14,8 +14,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ThuliumMoonEvent_Dec</Label>
-    <String>はるか昔、 プリカーサーは 小さなツリウム鉱床を 捕らえ、 この惑星の軌道に 置きました。 このすぐに 使えるツリウム源を 利用すれば、 我々の造船所で 建造する艦船のHPを 強化できます。
-また、 科学者たちはほかに 何がわかるか、 これを研究したいと 考えています。 人工月を 作り出せる技術は、 むだにしてよいものではありません。</String>
+    <String>はるか昔、 プリカーサーはツリウムを 含む小天体を捕獲し、 この惑星の軌道に 乗せました。 このツリウムを 利用すれば、 我々の造船所で 建造する艦船のHPを 増やせます。
+また、 科学者たちは、 ほかに 何がわかるか調べたいと 考えています。 人工月を 作り出せる技術は、 むだにしてよいものではありません。</String>
   </StringTable>
  
   <StringTable>
@@ -260,7 +260,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorSatellitesEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 全艦船とコロニーに +5 センサーパワー。</String>
+    <String>+10 慈悲、 +5 センサーパワー(全艦船・ 全コロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -280,12 +280,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorSatellitesEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 全艦船の全種類の兵器に +5% 命中率。</String>
+    <String>+10 悪意、 +5% 命中率(全艦船の 全兵器)。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorTreasuryEvent_Name</Label>
-    <String>プリカーサー宝庫の研究</String>
+    <String>プリカーサーの宝庫の研究</String>
   </StringTable>
  
   <StringTable>
@@ -306,7 +306,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorTreasuryEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 このコロニーに +10% 研究。</String>
+    <String>+10 慈悲、 +10% 研究(このコロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -316,7 +316,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorTreasuryEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 全艦船の全兵器に +5%。</String>
+    <String>+10 実用主義、 +5% 全兵器(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -326,7 +326,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorTreasuryEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 全艦船の全兵器に +5%。</String>
+    <String>+10 悪意、 +5% 全兵器(全艦船)。</String>
   </StringTable>
  
   <StringTable>
@@ -352,7 +352,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorFactoryWorldEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 このコロニーに +4 士気。</String>
+    <String>+10 慈悲、 +4 士気(このコロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -362,7 +362,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorFactoryWorldEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 このコロニーに +10% 社会生産。</String>
+    <String>+10 実用主義、 +10% 社会生産(この コロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -372,12 +372,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorFactoryWorldEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 +10% 造船所の建造。</String>
+    <String>+10 悪意、 +10% 造船所の生産。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorResearchWorldEvent_Name</Label>
-    <String>プリカーサー・ラボ 惑星の研究</String>
+    <String>プリカーサーの 研究惑星の研究</String>
   </StringTable>
  
   <StringTable>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorResearchWorldEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 このコロニーに +10% 研究。</String>
+    <String>+10 実用主義、 +10% 研究(このコロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -418,7 +418,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorResearchWorldEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 全兵器に +5% 射程。</String>
+    <String>+10 悪意、 +5% 射程(全兵器)。</String>
   </StringTable>
  
   <StringTable>
@@ -459,17 +459,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorPrisonEvent_Merciless_Bonus_Name</Label>
-    <String>発見の 性質などどうでもいい! より不穏な装置を使って、 兵士を 容赦のない存在にしろ。</String>
+    <String>何が見つかったかはどうでもいい! おぞましい装置のほうを 使って、 兵士を容赦なく戦わせろ。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorPrisonEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 文明全体に +5% 軍務。</String>
+    <String>+10 悪意、 +5% 軍務(文明全体)。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorExperimentalWorldEvent_Name</Label>
-    <String>プリカーサー実験場の研究</String>
+    <String>プリカーサーの 実験惑星の研究</String>
   </StringTable>
  
   <StringTable>
@@ -490,7 +490,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorExperimentalWorldEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 このコロニーに毎ターン +10 影響力。</String>
+    <String>+10 慈悲、 +10 影響力(このコロニー、 毎ターン)。</String>
   </StringTable>
  
   <StringTable>
@@ -500,7 +500,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorExperimentalWorldEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 毎ターン +10 研究ポイント。</String>
+    <String>+10 実用主義、 +10 研究ポイント(毎 ターン)。</String>
   </StringTable>
  
   <StringTable>
@@ -510,7 +510,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorExperimentalWorldEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 このコロニーに +8 生産ポイント。</String>
+    <String>+10 悪意、 +8 生産ポイント(この コロニー)。</String>
   </StringTable>
  
   <StringTable>
@@ -536,7 +536,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorQuarantineEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 この惑星に +10% 人口の成長。</String>
+    <String>+10 慈悲、 +10% 人口増加率(この惑星)。</String>
   </StringTable>
  
   <StringTable>
@@ -546,7 +546,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorQuarantineEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 この惑星に +6 人口上限。</String>
+    <String>+10 実用主義、 +6 人口上限(この惑星)。</String>
   </StringTable>
  
   <StringTable>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorQuarantineEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 この惑星に +2 惑星クラス。</String>
+    <String>+10 悪意、 +2 惑星クラス(この惑星)。</String>
   </StringTable>
  
 </StringTableList>

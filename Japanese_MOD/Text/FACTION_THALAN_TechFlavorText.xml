@@ -201,7 +201,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>大学生産重視</Text>
+      <Text>大学建設重視</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -231,7 +231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>トリアンの学者は 賢くなればなるほど 浪費家になるらしい。 かわいいヒレに免じて 許してやろう。 だが学問活動の 必要性をもう 少しだけきちんと 説明させれば、 研究施設の維持費を 減らせる。</Text>
+      <Text>トリアンの学者は 賢くなるほど 浪費家になるらしい。 あの小さなヒレが 愛らしいことだ。 学問に 何をどれだけ使うのか、 もう少しきちんと 説明させれば、 研究施設の維持費を 減らせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -361,7 +361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>以前から我々は、 プリカーサーと呼ぶ、 はるか昔に死に絶えた 異星の種族(あるいは 複数の種族)の存在を 知っていた。 彼らの技術力は明らかに 我々をはるかに 超えており、 その遺物を遺物として 識別するだけでも、 調査システムと手法を 適応させるのにかなり 苦労した。 だがそれを成し遂げた今、 彼らの 秘密をいくつか 学べることを 期待している。</Text>
+      <Text>以前から我々は、 プリカーサーと呼ぶ、 はるか昔に滅んだ異星の 一種族(あるいは複数の 種族)の存在を 知っていた。 彼らの技術は 我々のはるか先を 行っており、 プリカーサーの遺物だと 見分けるための調査手法や 設備を整えるだけでも 苦労した。 だがそれを成し遂げた今、 彼らの 秘密をいくつか解き 明かせるかもしれない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -381,7 +381,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>手に入れたプリカーサーの 遺物のほとんどについて、 我々はまだ表面をなぞり 始めたばかりだ。 その大半は、 きれいな光の模様を 作り出すことしかできないように見える。 もっとも、 それには 巨大な 消費者市場があることが 分かったので......</Text>
+      <Text>手に入れたプリカーサーの 遺物のほとんどは、 まだほんの 一部しか 解明できていない。 その大半は、 きれいな光の模様を 作り出すことしかできないように見える。 もっとも、 それを 欲しがる 市場はとてつもなく 大きいと 分かったので......</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -391,7 +391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>新たなプリカーサーの 遺物は、 ほぼ即座に物理的宇宙への 理解に 組み込まれるようになり、 我々は自ら遺物を 作り出す一歩手前まで 来ている。 プリカーサーの技術を、 プリカーサー自身とほぼ 同じくらい完全に 理解しているのだ。 彼らは我々と 友達になってくれるだろうか?</Text>
+      <Text>新たなプリカーサーの 遺物が見つかれば、 我々はそこから得た 知見をほぼ即座に 物理的宇宙への理解に 取り込める。 独自の遺物を 作り出すところまであと 一歩だ。 プリカーサーの技術を、 プリカーサー自身とほぼ 同じくらい深く 理解しているのだ。 彼らは我々と 友達になってくれるだろうか?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -411,7 +411,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>栄養直接注入技術はほぼ 完成の域に達し、 機器の大きさとコストを 減らすために、 さらにいくつかの効率化を 絞り出しているところだ。</Text>
+      <Text>栄養素の 直接注入技術はほぼ 完成している。 今はさらに効率を上げ、 装置の小型化とコストの 削減を図っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -521,7 +521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外面で 消費されてしまうことだ。 着弾の瞬間に 高エネルギーの光子を 放出する装置を弾頭に 組み込むことで、 装甲とシールドの両方を 大きく 貫通できるようになり、 弾頭の破壊の潜在能力が 大幅に高まる。</Text>
+      <Text>ミサイル技術の最大の 欠点の一つは、 エネルギーの多くが敵艦の 外側で失われることだ。 着弾と同時に 高エネルギーの光子を 放つ装置を弾頭に 組み込めば、 装甲とシールドの両方を 深く貫けるようになり、 弾頭の破壊力は大幅に 高まる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -621,7 +621,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>情報戦には本能に 訴える魅力が欠けている。 だがEMPと標的を絞った ハッキング攻撃を使えば、 敵の連携能力を麻痺させ、 防衛の効果を劇的に 下げられる。 それでも 戦い続けたいというなら、 そこからは本能に 訴える戦いになる。</Text>
+      <Text>情報戦には、 直接戦うような 生々しさはない。 だが、 EMPと標的を絞った ハッキング攻撃で敵の 連携を麻痺させ、 防御の効果を大幅に 削げる。 それでも 戦い続けるというなら、 そこから先は 生々しい戦いになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -681,7 +681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>現代の装甲システムでは、 艦船の形が装甲の設計を 決めるのと同じくらい、 装甲の設計が艦船の形を 決める。 艦船に適切な装甲を 施すのは、 装甲技師と 艦船デザイナーとの 複雑な駆け引きだ。 それは本質的に 芸術であり、 我々はその芸術を 極めたのだ。</Text>
+      <Text>現代の装甲システムでは、 艦船の形と装甲の設計は 互いに影響し合う。 艦船に適切な装甲を 施すには、 装甲技師と艦船設計者が 互いの 要件をすり合わせる 必要がある。 これは一種の技芸であり、 我々はそれを極めた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -691,7 +691,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>我々は数えきれない世代の 装甲を作っては粉砕し、 射撃訓練で 試験場をいくつもまるごと 使い潰してきた。 重量あたりで見れば、 我々の装甲システムは今や 考えうる限り最高の効率に 達している。</Text>
+      <Text>我々は数えきれない世代の 装甲を作っては粉砕し、 試験射撃で 試験場をいくつも丸ごと 使い潰してきた。 重量あたりで見れば、 装甲システムは今やこれ 以上ない効率に 達している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -741,7 +741,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>我々が国事を 管理(そしてしばしば 誤った管理を)し 続けるうちに、 これまで実現性がないと 考えていたいくつかの 政治理論が、 銀河規模で実践すると 実はきわめて 有意義かもしれないことが 明らかになってきた。</Text>
+      <Text>国の運営を続けるうちに、 失政も 少なからずあったが、 これまで実現性がないと 思っていた政治理論の 中には、 銀河規模でこそ役に 立つものがあると 分かってきた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -841,7 +841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>我々はとうの昔に、 他の文化の 価値ある考えをすべて 自らの文化に取り込んだ。 今や、 他の文化は物事を 濁らせる以外に何の役にも 立たないと断言できる。 新たにやってきた者、 さらには通りすがりの 者からも、 すばやく文化的な 装飾をはぎ取って 同化させれば、 我々の文化の浸透と 受容をいっそう 高められる。</Text>
+      <Text>我々はとうの昔に、 他の文化の優れた 考えをすべて自らの文化に 取り込んだ。 今や、 他の文化は混乱を 招くだけだと断言できる。 新たにやってきた者も、 通り過ぎるだけの者も、 従来の風習を捨てさせ、 すみやかに同化させれば、 我々の 文化はいっそう広まり、 受け入れられるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -861,7 +861,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
       </Requirements>
-      <Text>税率を的を絞って 設定すれば、 経済のさまざまな分野を 促進できる。 たとえば、 事業と投資を 優遇する税制は、 最終的により豊かな 経済につながるはずだ。</Text>
+      <Text>分野ごとに税率を 調整すれば、 経済のさまざまな領域を 伸ばせる。 たとえば、 事業と投資を 優遇する税制は、 いずれ経済全体を 豊かにするはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

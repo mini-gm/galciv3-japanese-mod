@@ -20,7 +20,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnColonizationTech_Dec</Label>
-    <String>銀河のすべての知的存在に 道を広めたいのなら、 いつまでも クリンにとどまっているわけにはいかない。 我々は 拡大しなければならない。</String>
+    <String>銀河のすべての知的存在に ザ・ウェイを 広めたいのなら、 いつまでも クリンにとどまっているわけにはいかない。 我々は 拡大しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnXenoIndustrializationTech_Dec</Label>
@@ -28,27 +28,27 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialSpecialization1_Dec</Label>
-    <String>宇宙へ 拡大していくにあたり、 製造能力は我々が 豊かになるために 欠かせないものとなる。 そしてもちろん、 力ずくで道を広める必要が 生じたときにも役に立つ。</String>
+    <String>宇宙へ 拡大していくにあたり、 製造能力は我々が 豊かになるために 欠かせないものとなる。 そしてもちろん、 力ずくでザ・パスを 広める必要が 生じたときにも役に立つ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialSpecialization2_Dec</Label>
-    <String>新しい技術は常に利益の 機会をもたらす。 人為的な 品不足によってであれ、 単純な 模造品によってであれ。 長い目で見れば、 物質世界を極めることは、 道をより遠く、 より速く広める 助けとなる。</String>
+    <String>新しい技術は常に利益の 機会をもたらす。 人為的な 品不足によってであれ、 単純な 模造品によってであれ。 長い目で見れば、 物質世界を極めることは、 ザ・パスをより遠く、 より速く広める 助けとなる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialSpecialization3_Dec</Label>
-    <String>道と影の道の両方を拒む、 我々の文明の 内なる冒涜者たちが、 長らく建設部門の力を 奪ってきた。 ついに彼らの影響力を 粉砕できれば、 国庫にはほかの用途に 回せる資金がより多く 残る。</String>
+    <String>ザ・パスと影の道の両方を 拒む、 我々の文明の 内なる冒涜者たちが、 長らく建設部門の力を 奪ってきた。 ついに彼らの影響力を 粉砕できれば、 国庫にはほかの用途に 回せる資金がより多く 残る。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnAdvancedConstruction_Dec</Label>
-    <String>高度な工場は製造能力を 高め、 我々の民が道を 歩み続けるのに 必要な道具を確実に 手にできるようにする。</String>
+    <String>高度な工場は製造能力を 高め、 我々の民がザ・パスを 歩み続けるのに 必要な道具を確実に 手にできるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnConstructionOptimization1_Dec</Label>
-    <String>適切な意欲向上の手法を 用いれば、 労働者ができる限り道に 身を捧げ、 道を広めるうえでの生産の 重要性を 理解するようにできる。 これで生産が 向上するはずだ。</String>
+    <String>適切な意欲向上の手法を 用いれば、 労働者ができる限り ザ・パスに身を捧げ、 ザ・パスを広めるうえでの 生産の重要性を 理解するようにできる。 これで生産が 向上するはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnConstructionOptimization2_Dec</Label>
-    <String>秘密結社の同志を使って 冒涜者を特定し、 粛清すれば、 製造部門の管理者たちを 道に忠実に身を捧げ、 製造コストの削減に 必要なあらゆる犠牲を 払う覚悟のある 者にできる。</String>
+    <String>秘密結社の同志を使って 冒涜者を特定し、 粛清すれば、 製造部門の管理者たちを ザ・パスに忠実に身を 捧げ、 製造コストの削減に 必要なあらゆる犠牲を 払う覚悟のある 者にできる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnConstructionOptimization3_Dec</Label>
@@ -60,11 +60,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnManufacturingFocus1_Dec</Label>
-    <String>まだ道を 見いだしていない クリンには、 軍隊の必要性が 必ずしもわかるとは 限らない。 だが、 すべての知的生命が道を 歩み始めるまで ーーたとえ 力ずくであっても ーーアセンションは 不可能なのだと 理解させれば、 その必要性ははっきりする。</String>
+    <String>まだザ・ウェイを 見いだしていない クリンには、 軍隊の必要性が 必ずしもわかるとは 限らない。 だが、 すべての知的生命が ザ・パスを 歩み始めるまで、 たとえ力ずくであっても、 アセンションは不可能だと 理解させれば、 その必要性ははっきりする。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnManufacturingFocus2_Dec</Label>
-    <String>民生用の製造によって、 人々に道を示すのに 必要な文化的建造物や クリン教の施設を 建設できる。 種族やカースト、 氏族を問わず、 すべての クリンにそれがわかるはずだ。</String>
+    <String>民生用の製造によって、 人々にザ・パスを示すのに 必要な文化的建造物や クリン教の施設を 建設できる。 種族やカースト、 氏族を問わず、 すべての クリンにそれがわかるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnManufacturingFocus3_Dec</Label>
@@ -72,15 +72,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialExpertise_Dec</Label>
-    <String>研究者たちが、 物質を個々の原子の単位で 操作する方法を発見した。 道の荘厳さを 理解する者にとっては 粗雑なものだが、 この物質の支配により、 製造能力をさらに 高めることができる。</String>
+    <String>研究者たちが、 物質を個々の原子の単位で 操作する方法を発見した。 ザ・ウェイの荘厳さを 理解する者にとっては 粗雑なものだが、 この物質の支配により、 製造能力をさらに 高めることができる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialMastery1_Dec</Label>
-    <String>我々の軍事製造は、 いまや限界まで 効率化された。 道の輝きに 抗ってきたすべての者の 心に、 まもなく道を力ずくで 刻み込むことになるだろう。</String>
+    <String>我々の軍事製造は、 いまや限界まで 効率化された。 ザ・パスの輝きに 抗ってきたすべての者の 心に、 まもなくザ・パスを 力ずくで 刻み込むことになるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialMastery2_Dec</Label>
-    <String>民の生活の質を保証し、 道の普及を 助ける建造物を、 はるかに少ない資源で 作れるようになった。</String>
+    <String>民の生活の質を保証し、 ザ・パスの普及を 助ける建造物を、 はるかに少ない資源で 作れるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPracticalFusion_Dec</Label>
@@ -92,11 +92,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnInstitutionalResearch_Dec</Label>
-    <String>道を完全に 理解する我々にとって、 物質世界の 研究はささいなことに 思えるかもしれない。 だが道がすべての 知的生命に広まるまで、 我々はこの 物質世界にとどまらねばならない。 それにはしばらく 時間がかかるので、 研究に 長けておいたほうがよい。</String>
+    <String>ザ・ウェイを完全に 理解する我々にとって、 物質世界の 研究はささいなことに 思えるかもしれない。 だがザ・ウェイがすべての 知的生命に広まるまで、 我々はこの 物質世界にとどまらねばならない。 それにはしばらく 時間がかかるので、 研究に 長けておいたほうがよい。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnResearchOptimization1_Dec</Label>
-    <String>道は多くの人が 思っているより 柔軟であり、 適切に調整すれば、 信心深い研究者たちに、 道が求める霊的な務めを 果たしつつ研究を 行うための時間を 与えることができる。</String>
+    <String>ザ・パスは多くの人が 思っているより 柔軟であり、 適切に調整すれば、 信心深い研究者たちに、 ザ・パスが 求める霊的な務めを 果たしつつ研究を 行うための時間を 与えることができる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnResearchOptimization2_Dec</Label>
@@ -108,7 +108,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnResearchCenters_Dec</Label>
-    <String>高度な研究施設は、 物質世界の闇のヴェールを 押し広げるのに 必要な手段を研究者に 与え、 この世界を、 ザ・ウェイという何にも 妨げられない光の 世界にほんの少し 近づけるだろう。</String>
+    <String>高度な研究施設があれば、 研究者は物質世界を 覆う闇のヴェールの 向こうを探り、 この世界を ザ・ウェイという何にも 妨げられない光の世界に 少し近づけられるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIntegratedResearch_Dec</Label>
@@ -148,7 +148,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCoordinationTempleTech_Dec</Label>
-    <String>献身的な労働者たちの 労働の調整と精神の 健康は、 ザ・パスの 重要な側面をすでに 極めた、 特別な訓練を受けた 司祭たちに 任せることができる。</String>
+    <String>献身的な労働者たちの 仕事の割り振りと心の ケアは、 ザ・パスの重要な教えを 修め、 特別な訓練を受けた司祭に 任せられる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLaborMissionTech_Name</Label>
@@ -204,7 +204,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnAgriculturalOptimization3_Dec</Label>
-    <String>影の道の者たちを農場の 周りに配置するのは 悲しいことだ。 だが、 それで破壊行為や恐喝の 脅しが減るのなら、 農場の運営費は 安くなるはずだ。</String>
+    <String>影の道の者たちを農場の 周りに配置するのは気が 進まない。 だが、 破壊行為や恐喝が 抑えられれば、 農場の運営費は 下がるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIntensiveFarming_Dec</Label>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnFarmingFocus1_Dec</Label>
-    <String>研究者たちの 発見によれば、 農家に別の施肥法の規範を 実施させれば、 食料生産が 増えるはずだという。 ザ・パスのうち、 農家に関する部分を 改めるべきだろう。</String>
+    <String>研究者によると、 農家に別の施肥法を 義務づければ、 食料生産が 増えるはずだという。 教えの一つである「農家の 道」を改めるべきだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnFarmingFocus2_Dec</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnFoodDistributionTech_Dec</Label>
-    <String>クリンの多くの 種族にさまざまな種類の 食料を分配することは、 我々が千年も前に 習得したことだ。 その道具と技法を 新しい惑星に 適応させることなど、 これほど啓蒙された 民にとっては 小さな課題にすぎない。</String>
+    <String>クリンの多くの 種族にさまざまな種類の 食料を配る仕組みは、 我々が数千年前に 確立した。 その道具と技法を 新しい惑星に 取り入れることなど、 これほど啓蒙された 民にとっては 小さな課題にすぎない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnXenoIrrigation_Dec</Label>
@@ -252,7 +252,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPopulationEnhancement_Dec</Label>
-    <String>ザ・パスは、 ゆっくりとザ・ウェイに 近づいていく我々の 民がどのように 生きねばならないかを 定めている。 それは 不変のものではない。 賢明に調整すれば、 強固な人口を築くのに 必要な生殖医療院に 通うことを民に 義務づけることができる。</String>
+    <String>ザ・パスは、 人々がザ・ウェイに 少しずつ近づくために、 どのように暮らすべきかを 定めている。 規律は見直せる。 民に生殖医療院への通院を 義務づけ、 人口増加を 支えることもできる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnBioReplication_Dec</Label>
@@ -268,7 +268,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnColonizationFocus1_Dec</Label>
-    <String>環境研究と工学研究の 数多くの進歩が同時に 起きたおかげで、 水生惑星の生産が 減ることはなくなり、 クリンのすべての種族が 入植できるようになった。</String>
+    <String>環境科学と工学の 研究がともに 進んだおかげで、 海洋惑星の 生産ペナルティは 解消され、 クリンのすべての種族が 入植できるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnColonizationFocus2_Dec</Label>
@@ -276,7 +276,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnColonizationFocus3_Dec</Label>
-    <String>献身的な 研究者たちのおかげで、 不毛惑星での 暮らしははるかに 耐えやすくなった。 そうした惑星に住む者に 対しては、 ザ・パスの 特別な定めにより、 祈りを通じてその 研究者たちに 感謝することが 義務づけられた。</String>
+    <String>献身的な 研究者たちのおかげで、 不毛惑星でもずっと 暮らしやすくなった。 ザ・パスの 特別な定めにより、 そうした惑星に住む者は、 研究者たちに祈りで感謝を 捧げることを 義務づけられた。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnAtmosphericCleansing_Dec</Label>
@@ -300,7 +300,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnSoilReclamation_Dec</Label>
-    <String>ほぼ無から土地を 作り出せるようになった。 これにより、 クリンはかつて 使えなかった 地形でもそれぞれのパスを 歩めるようになる。</String>
+    <String>ほぼ無から土地を 作り出せるようになった。 これにより、 クリンはかつて 使えなかった 地形でもそれぞれの ザ・パスを 歩めるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnEnvironmentalResequencing_Dec</Label>
@@ -328,7 +328,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnIonOptimization1_Dec</Label>
-    <String>磁場捕獲装置に手を 加えれば、 イオンの捕獲率が上がり、 艦船の速度も 向上するはずだ。</String>
+    <String>磁場を 使うイオン捕獲装置に手を 加えれば、 捕獲率が上がり、 艦船の速度も 向上するはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIonOptimization2_Dec</Label>
@@ -352,7 +352,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnWarpFieldFocus3_Dec</Label>
-    <String>発生装置を並列に 装備するようになった 現状に合わせて ハイパーフィールド 発生装置を再設計すれば、 システム全体の質量が 下がるはずだ。</String>
+    <String>ハイパーフィールド 発生装置を並列に 搭載するようになったため、 それに合わせて 再設計すれば、 システム全体の質量が 下がるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnHyperwarpWaves_Dec</Label>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnEnergyFieldFocus1_Dec</Label>
-    <String>搭載している艦船が 発するエネルギーから センサーを隔離する追加の シールドが、 センサーの能力を 向上させるようだ。</String>
+    <String>センサーに遮蔽を 追加して、 搭載艦が放つエネルギーの 干渉を抑えれば、 センサーの性能が 上がるようだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnEnergyFieldFocus2_Dec</Label>
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnSubspaceSensors_Dec</Label>
-    <String>亜空間とは、 この現実の 下にある現実である。 知覚を持つ生命が 存在しないため、 ザ・ウェイを 広める者たちの関心の 対象には通常ならない。 だが研究者たちによれば、 亜空間を利用すれば センサーでより遠くまで 見通せるはずだという。</String>
+    <String>亜空間は、 我々の世界の下に 広がる別の世界だ。 知的生命が 存在しないため、 普段はザ・ウェイを 広める者たちの関心を 引かない。 だが研究者たちによれば、 亜空間を利用すれば センサーでより遠くまで 見通せるはずだという。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnSensorMastery1_Dec</Label>
@@ -440,7 +440,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnXenoArcheology_Dec</Label>
-    <String>プリカーサーは、 大いなるクリスタルが 砕けたことで生まれた 最初の存在だった。 彼らの知識の多くは 失われてしまったが、 その遺物を分析すれば、 彼らの 歴史をさらにつなぎ 合わせ、 ザ・ウェイにさらなる光を 当てられるかもしれない。</String>
+    <String>プリカーサーは、 大いなるクリスタルが 砕けたことで生まれた 最初の存在だった。 彼らの知識の多くは 失われたが、 遺物を分析すればその 歴史をさらに解き明かし、 ザ・ウェイへの理解も 深められるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPrecursorStudies_Dec</Label>
@@ -460,7 +460,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPrecursorExploitation_Dec</Label>
-    <String>プリカーサーの 研究者たちには、 遺物が 必要とする ダークエネルギーの流れを 扱うための、 非常に特殊な機器が 必要だ。 この機器を備えた 専用施設があれば、 これらの アーティファクトの 研究能力が高まるはずだ。</String>
+    <String>プリカーサーを 研究する我々の 研究者には、 遺物を 動かすダークエネルギーの 流れを扱える特殊な機器が 必要だ。 この機器を備えた 専用施設があれば、 これらの アーティファクトの研究を 進めやすくなる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPrecursorEngineering_Dec</Label>
@@ -484,7 +484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnLifeSupportOptimization3_Dec</Label>
-    <String>空気の 循環・ろ過システムの 質量を減らせば、 艦船はその分の重量を、 より精神的な別の目的に 使えるようになるはずだ。</String>
+    <String>空気の 循環・ろ過システムを 軽くすれば、 その分だけ、 艦船に宗教上の 目的にかなう別の装備を 積めるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnSupportFieldGeneration_Dec</Label>
@@ -500,11 +500,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnSupportFieldFocus3_Dec</Label>
-    <String>生命維持システムの フォースフィールド 放射装置の出力を 下げれば、 貴重な重量を節約できる。 研究者たちによれば、 余分な出力はそもそも 必要なく、 むしろ多くの汚れの 原因になっていたという。</String>
+    <String>生命維持システムの フォースフィールド 放射装置を低出力の機種に 替えれば、 装備を軽くできる。 研究者たちによれば、 余分な出力はそもそも 必要なく、 むしろ多くの汚れの 原因になっていたという。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPromethionSupportSystems_Dec</Label>
-    <String>プロメシオン技術によって 生命維持の 注入・リサイクル能力が 向上し、 廃棄物から直接少量の 新たな食料を 生み出せるようになった。 クルーは抵抗を 示しているが、 ザ・パスに少し手を 加えるだけで、 それは彼らの 道徳的義務となるだろう。</String>
+    <String>プロメシオン技術によって 生命維持装置の栄養注入と 再利用の能力が向上し、 廃棄物から少量の食料を 直接作れるようになった。 クルーは抵抗を 示しているが、 ザ・パスに少し手を 加えるだけで、 それを食べることが彼らの 道徳的義務となるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLifeSupportMastery1_Dec</Label>
@@ -512,11 +512,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnLifeSupportMastery2_Dec</Label>
-    <String>研究者たちは、 栄養素に 直接埋め込める新型の プロメシオン・フィールド 発生器を考案した。 重い固定式の従来品に 比べ、 かなりの重量を 節約できる。</String>
+    <String>研究者たちは、 栄養食に 直接埋め込める新型の プロメシオン・フィールド 発生器を考案した。 重い固定式の従来品に 比べ、 かなり軽量化できる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLosslessSupportSystems_Dec</Label>
-    <String>損失のない システムというのは 居心地の悪い概念だ。 無駄から生まれる 利益こそ、 クリン文化の影の部分が 栄えてきた 場所なのだから。 とはいえ、 長距離航行できる艦船が ザ・ウェイをかつてないほど遠くまで広めてくれるという事実は無視できない。</String>
+    <String>無駄のない システムというのは 落ち着かない。 クリン社会の裏では、 無駄につけ込んで利益を 得る者たちが 栄えてきたからだ。 それでも、 航続距離の長い艦船が ザ・ウェイをかつてないほど遠くに広めてくれることは無視できない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnSupportFieldMastery_Dec</Label>
@@ -524,7 +524,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnExplorationExtention_Dec</Label>
-    <String>我々の プロメシオン支援技術は、 艦隊支援艦でも 使えるようになった。 こうした艦船は艦隊全体の 命運と福祉を握るため、 最も腐敗しにくいクルーを 配置しなければならない。</String>
+    <String>我々の プロメシオン支援技術は、 艦隊支援艦でも 使えるようになった。 こうした艦船は艦隊全体の 命運と乗員の安否を 握るため、 最も腐敗しにくいクルーを 配置しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnOrbitalManufacturing_Dec</Label>
@@ -532,7 +532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnOrbitalSpecialization1_Dec</Label>
-    <String>造船学校の運営を最も 忠実な者だけに任せれば、 現場に出る労働者が 腐敗しないようにできる。 その結果、 製造は向上し、 冒涜ははるかに 減るはずだ。</String>
+    <String>造船学校の運営を最も 忠実な者だけに任せれば、 現場に出る労働者が 腐敗しないようにできる。 その結果、 製造能力は高まり、 冒涜ははるかに 減るはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnOrbitalSpecialization3_Dec</Label>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnZeroGravityOptimization2_Dec</Label>
-    <String>忠実な造船工の一人が、 中空の構造材の 中にさまざまな小型の 艦船システムを 収められることに気づき、 他の装備のための スペースを節約した。 適切に設計すれば、 艦船の 耐久性にはまったく 影響しない。 彼の才覚には十分に 報いるつもりだ。</String>
+    <String>忠実な造船工の一人が、 中空の構造材に小型の 艦載システムを収め、 ほかの装備に使える空間を 確保する方法に気づいた。 適切に設計すれば、 艦船の 耐久性にはまったく 影響しない。 彼の才覚には十分に 報いるつもりだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLargeScaleConstruction_Dec</Label>
@@ -612,11 +612,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnLogisticalOptimization1_Dec</Label>
-    <String>相対論的な航行は、 信仰だけではほとんど 解決できない帳簿の悪夢を 生む。 これに対処するため、 我々は 新たな記録管理システムを 開発した。 これで兵站の能力が 向上するはずだ。</String>
+    <String>相対論的な航行には、 信仰だけでは 解決できない厄介な 記録管理の 問題がつきまとう。 これに対処するため、 新たな記録管理システムを 開発した。 これで兵站能力が 向上するはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLogisticalOptimization2_Dec</Label>
-    <String>鉱山は常に腐敗の温床だ。 そこで働くことを 選ぶクリンは、 ほぼ例外なく救済の 望みがない。 それでも 適切な管理があれば、 最悪の詐欺や汚職を 抑え込み、 間接的に採掘の出力を 高められる。</String>
+    <String>鉱山は常に腐敗の温床だ。 そこで働くことを 選ぶクリンは、 ほぼ例外なく救済の 望みがない。 それでも適切に 管理すれば、 特に悪質な詐欺や汚職を 抑え込み、 間接的に採掘量を 増やせる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLogisticalOptimization3_Dec</Label>
@@ -624,7 +624,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnFleetLogisticsTech_Dec</Label>
-    <String>母星で数多くの 種族がそれぞれ知覚を 得たことから、 クリンは他の 文明にはまねできないほど 協調できる。 腐敗さえ抑えられれば、 我々の艦隊の兵站運用は 銀河の羨望の 的であり続けるだろう。</String>
+    <String>クリンは、 母星で知性を獲得した 数多くの種族から成り、 他の文明にはまねできないほど協調できる。 腐敗さえ抑えられれば、 我々の艦隊の兵站は銀河の 羨望の 的であり続けるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDeepSpaceLogistics_Dec</Label>
@@ -644,7 +644,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnResourceExtraction_Dec</Label>
-    <String>採掘者を資源抽出探査船に 置き換えれば、 盗みの機会が 減るだけでなく、 かつては手間に 見合わないほど低濃度だと 考えられていた鉱物も 抽出できるようになる。</String>
+    <String>採掘者を資源抽出探査機に 置き換えれば、 盗みの機会が 減るだけでなく、 かつては採取の手間に 見合わないほど低濃度だと 考えられていた鉱物も 取り出せるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLosslessMining_Dec</Label>
@@ -652,7 +652,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnWarfareTech_Dec</Label>
-    <String>銀河は閉ざされた 心であふれている。 言葉が通じないなら、 力ずくでこの異端者どもに ザ・パスを 示さねばならない。 我々自身の 救済がそれにかかっている。</String>
+    <String>銀河には聞く耳を 持たぬ者があふれている。 言葉で説得できないなら、 この異端者どもに力ずくで ザ・パスを 示さねばならない。 我々自身の 救済はそれにかかっている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnWeaponsSystemsTech_Dec</Label>
@@ -680,7 +680,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnHighEnergyFocus1_Dec</Label>
-    <String>知的な(ただし知覚は 持たない)結晶育成 プロセスを使うことで、 はるかに 大きなエネルギーを 通せる集束クリスタルを 作れる。 これで全ビーム兵器が少し 強くなる。</String>
+    <String>知性を 持たない自動システムで 結晶を育てれば、 はるかに多くの エネルギーを 通せる集束クリスタルを 作れる。 これで全ビーム兵器が少し 強くなる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnHighEnergyFocus2_Dec</Label>
@@ -688,7 +688,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnHighEnergyFocus3_Dec</Label>
-    <String>ビーム兵器の冷却装置の 質量を減らしたのは 見事な技だが、 兵器研究者たちはどうやって成し遂げたのか明かそうとしない。 何らかの 産業スパイがあったと 思われるが、 詮索はしないでおこう。</String>
+    <String>ビーム兵器の冷却装置を 軽量化したのは見事だが、 兵器研究者たちはどうやって成し遂げたのか明かそうとしない。 産業スパイが 関わったようだが、 詮索はしないでおこう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPlasmaProjection_Dec</Label>
@@ -708,7 +708,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDoomRayTech_Dec</Label>
-    <String>ドゥーム・レイは 恐るべき構造物で、 これまでに 見たどんなものよりも 強力だ。 いまや秘密結社でさえ、 兵器研究者たちの正気を 案じている。 近いうちに彼らについて 手を打たねばならない。</String>
+    <String>ドゥーム・レイは、 これまでに見たどの 兵器よりも強力で 恐ろしい代物だ。 いまや秘密結社でさえ、 兵器研究者たちの正気を 案じている。 近いうちに彼らについて 手を打たねばならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnBeamWeaponAugmentation_Dec</Label>
@@ -740,7 +740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnHarpoonTech_Dec</Label>
-    <String>ハープーンミサイルは、 不信心者の船体に 命中するとより大きな 爆発を起こし、 ただの言葉以上の重みを 我々の主張に 与えてくれる。</String>
+    <String>ハープーンミサイルは、 不信心者どもの艦に 命中するとより大きな 爆発を起こし、 ただの言葉以上の重みを 我々の主張に 与えてくれる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnWarheadFocus1_Dec</Label>
@@ -764,7 +764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPayloadMastery2_Dec</Label>
-    <String>ある兵器研究者が、 弾薬保管ラックを フォースフィールドによる 封じ込めに 置き換えることを 思いついた。 これで各システムの質量が 減るはずだ。 彼女の才気は、 すでに影の 主人たちから報いを 受けている。</String>
+    <String>ある兵器研究者が、 弾薬保管ラックを フォースフィールドを 使った格納装置に 置き換えることを 思いついた。 これで各システムの質量が 減るはずだ。 彼女はその才覚を 認められ、 影の主人たちからすでに 褒美をもらっている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPhotonTorpedos_Dec</Label>
@@ -784,11 +784,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnIntelligentWarheads_Dec</Label>
-    <String>協調する半知性の弾頭が、 ポイントディフェンス・システムを無力化できるようになった。 これで不信心者どもは 無防備になる。 ミサイルの 協調システムにも、 さらなる力が授けられた。</String>
+    <String>簡単な判断能力を 持つ弾頭が連携して ポイントディフェンス・システムを無力化できるようになった。 これで不信心者どもは 無防備になる。 ミサイルの 協調システムにも、 さらなる力が授けられた。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnKineticWeapons_Dec</Label>
-    <String>投射兵器は単純で、 ザ・パスの中にもその 正しい使い方についての 教義がすでに 数多く確立されている。 この新型はさらに強力で、 ザ・パスの美しさを 見ようとしない者たちへの 説得力ある最後の 主張となるだろう。</String>
+    <String>投射兵器は単純で、 ザ・パスの中にもその 正しい使い方についての 教義がすでに 数多く確立されている。 この新型はさらに強力で、 ザ・ウェイの美しさを 見ようとしない者たちへの 説得力ある最後の 主張となるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnKineticOptimization1_Name</Label>
@@ -856,7 +856,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnMilitarizationTech_Dec</Label>
-    <String>言葉が通じないときは、 ほかの手段に 頼らねばならない。 救済を得るには ザ・ウェイを 広めねばならず、 それに力が 必要だというのなら、 その試練に 正面から立ち向かい、 ただちにインフラを 軍事化せねばならない。</String>
+    <String>言葉で 説得できないときは、 ほかの手段に 頼らねばならない。 救済を得るには ザ・ウェイを 広めねばならず、 それに力が必要なら、 正面から立ち向かい、 ただちにインフラを 軍事化せねばならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPlanetaryInvasion_Dec</Label>
@@ -872,7 +872,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnInvasionOptimization3_Dec</Label>
-    <String>曖昧な態度は許されない。 我々はあらゆる生命を ザ・ウェイに 改宗させねばならない。 それを拒む者に銀河での 居場所はなく、 生物兵器のような 戦術さえも ザ・パスによって 許される。 彼らの死が、 我々の 救済につながるのだ。</String>
+    <String>迷いは許されない。 我々はあらゆる生命を ザ・ウェイに 改宗させねばならない。 それを拒む者に銀河での 居場所はなく、 生物戦さえも ザ・パスによって 許される。 彼らの死が、 我々の 救済につながるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnStallerMarines_Dec</Label>
@@ -888,11 +888,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDroneSoldiers_Dec</Label>
-    <String>賢い(だが知覚は 持たない)ドローン 兵士は、 従来の部隊よりも 強い説得力を発揮し、 しかもそのためにクリンの 魂を危険にさらす 必要もない。</String>
+    <String>自我を 持たない高性能なドローン 兵士は、 従来の部隊よりも 強い説得力を発揮する。 しかも、 クリンの魂を 危険にさらす必要もない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnAdvancedInvasionTactics_Dec</Label>
-    <String>高密度の 兵員輸送艦があれば、 これまでにない速さで、 不信心者の 住処へより多くの説得力を 届けられる。</String>
+    <String>大容量の 兵員輸送艦があれば、 これまでにない速さで、 不信心者の 住処へより多くの 「説得力」を届けられる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnJihadTech_Name</Label>
@@ -900,11 +900,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnJihadTech_ShortDec</Label>
-    <String>聖戦を許可する。</String>
+    <String>聖戦を開始できる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnJihadTech_Dec</Label>
-    <String>銀河にはザ・パスを拒み、 あるいは抵抗さえ[BR]する、 心を閉ざした 人々があふれている。 [BR]彼らには 厳しく 対処しなければならない。 [BR]我々自身の救いは、 彼らの改心にかかって [BR]いるのだ。</String>
+    <String>銀河にはザ・パスを拒み、 あるいは抵抗さえ[BR]する、 心を閉ざした 人々があふれている。 [BR]彼らには 厳しく 対処しなければならない。 [BR]我々自身の救いは、 彼らの改宗にかかって [BR]いるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnJihadFocus1_Name</Label>
@@ -916,7 +916,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnJihadFocus1_Dec</Label>
-    <String>ザ・パス・オブ・シャドウズに従う者は、 力が求められるとき、 それは徹底的で、 圧倒的で、 止めようのないものでなければならないと理解している。 我々の影の戦士と 対峙したとき、 不信心者はザ・パスの 真理を身をもって 知ることになるだろう。</String>
+    <String>影の道に従う者は、 武力が必要なら徹底的に 行使し、 圧倒的で 止めようのないものにすべきだと心得ている。 我々の影の戦士と 対峙したとき、 不信心者はザ・パスの 真理を身をもって 知ることになるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnJihadFocus2_Name</Label>
@@ -948,7 +948,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDevineFleets_ShortDec</Label>
-    <String>神殿モジュールが [BR]構築できるようになる。</String>
+    <String>神聖神殿支援モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDevineFleets_Dec</Label>
@@ -980,7 +980,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDefenseSystemTech_Dec</Label>
-    <String>我々の艦船に 乗り組むクリンの命を 守らねばならない。 ザ・ウェイを広める我々の 使命において、 彼らの任務は最も過酷で 最も重要なものであり、 それにふさわしい備えが 与えられてしかるべきだ。</String>
+    <String>艦船に乗り組むクリンの 命を守らねばならない。 ザ・ウェイを広める使命の 中でも、 彼らは最も過酷で 重要な任務を担っている。 その命を守るのは当然だ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDefensiveSpecialization1_Dec</Label>
@@ -988,7 +988,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDefensiveSpecialization2_Dec</Label>
-    <String>ポイントディフェンス・システムの発射速度を上げるのは、 単純だが 効果的な性能向上の 手段だ。 ザ・パスは、 単純な解決策こそしばしば 最善であると説いている。</String>
+    <String>ポイントディフェンス・システムの連射速度を上げれば、 単純な改良で迎撃性能を 高められる。 ザ・パスは、 単純な解決策こそしばしば 最善であると説いている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDefensiveSpecialization3_Dec</Label>
@@ -1004,7 +1004,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnShieldOptimization2_Dec</Label>
-    <String>我々の シールドシステムはさまざまな供給業者によって作られているが、 その全員が 本来あるべきほど ザ・ウェイの布教に 熱心なわけではない。 そこで秘密結社の 協力者に、 もう少し世俗的な手段で 値下げを 納得させるよう 頼んでおいた。</String>
+    <String>我々のシールドシステムは 複数の供給業者が 作っているが、 みながザ・ウェイの布教に 十分熱心とは限らない。 そこで秘密結社の 協力者に、 もう少し世俗的な手段で 値下げを 承諾させるよう 頼んでおいた。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnShieldOptimization3_Dec</Label>
@@ -1056,7 +1056,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPointDefenses_Dec</Label>
-    <String>ポイントディフェンスは 小型のレールガンを 使って、 不信心者が 放つミサイルから身を 守る。 ただし、 ほかの種類の 兵器にはあまり役に 立たないため、 すべての信頼を 寄せるべきではない。</String>
+    <String>ポイントディフェンスは 小型のレールガンを 使って、 不信心者が 放つミサイルから身を 守る。 ただし、 ほかの種類の 兵器にはあまり役に 立たないため、 これだけを 頼りにするべきではない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPointDefenseOptimization1_Dec</Label>
@@ -1072,7 +1072,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCounterMeasures_Dec</Label>
-    <String>電子対抗手段は、 ミサイルを混乱させて 邪悪な目的からそらす、 目に見えない聖域となる。</String>
+    <String>電子妨害装置は、 飛来するミサイルを 惑わせて目標からそらし、 目に見えない聖域を 作り出す。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnCounterMeasureFocus1_Dec</Label>
@@ -1084,7 +1084,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCounterMeasureFocus3_Dec</Label>
-    <String>初期のECM装置は、 非常に非効率なやり方で 組み立てられていた。 努力と有能な仕事の 美徳についての 説教をいくつか 聞かせれば、 作業員たちも心を入れ 替え、 これらの重要な装備の 質量を減らせるはずだ。</String>
+    <String>初期のECM装置は、 非常に非効率なやり方で 組み立てられていた。 勤勉さと手際のよい仕事の 大切さを説けば、 作業員たちもやり方を 改め、 この重要な装備を 軽量化できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDroneSentrySystems_Dec</Label>
@@ -1100,7 +1100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnArreonMissileDefenseTech_Dec</Label>
-    <String>アエレオン・ドローンは、 我々の最も 高度なレールガン、 ECM、 チャフを用いて艦を守る。 心を閉ざした 種族のうち最も 攻撃的な者たちでさえ、 これを突破するのは 難しいだろう。</String>
+    <String>エアリオン・ドローンは、 我々の最も 高度なレールガン、 ECM、 チャフを用いて艦を守る。 心を閉ざした 種族のうち最も 攻撃的な者たちでさえ、 これを突破するのは 難しいだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPointDefenseSupportSystem_Dec</Label>
@@ -1112,7 +1112,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPointDefenseManipulation_Dec</Label>
-    <String>艦隊規模の ドローンシステムは、 本来なら無防備なまま 残される艦船に ポイントディフェンスを 追加する。 そして 新しい対・対抗手段は、 不信心者の ポイントディフェンスシステムが示すもろい反論を、 より容易に 打ち破るだろう。</String>
+    <String>艦隊全体に 展開する ドローンシステムは、 本来なら無防備な艦にも ポイントディフェンスを 行き渡らせる。 そして 新しい迎撃妨害装置は、 不信心者の ポイントディフェンスが 示す貧弱な反論を、 より容易に 打ち破るだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnArmorSystems_Dec</Label>
@@ -1192,7 +1192,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnInterstellarGovernance_Dec</Label>
-    <String>遠く離れた前哨基地まで 何週間もかかる文明を 統治することは、 正面から取り 組まねばならない課題だ。 銀河全体を 勝ち取るつもりなら、 自らの民を 手放すわけにはいかない。</String>
+    <String>遠く離れた前哨基地まで 何週間もかかる文明を 統治することは、 正面から取り 組まねばならない課題だ。 銀河全体を手に 入れるつもりなら、 まず自らの民への統制を 失ってはならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPoliticalSpecialization1_Dec</Label>
@@ -1260,7 +1260,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDiplomaticOptimization3_Dec</Label>
-    <String>正式な研究条約は、 我々自身の 研究ポテンシャルを 高める。 我々が隣人たちを精神的に 豊かにするのと 同じように、 彼らは物質世界の知識で 我々を 豊かにしてくれるだろう。</String>
+    <String>正式な研究条約は、 我々自身の研究能力を 高める。 我々が隣人たちを精神的に 豊かにするのと 同じように、 彼らは物質世界の知識で 我々を 豊かにしてくれるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnInterstellarAlliances_Dec</Label>
@@ -1280,7 +1280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnEminenceTech_Dec</Label>
-    <String>我々の賢明さの評判は 銀河中に広まった。 どの交渉の場についても、 ほどなく天秤は我々の側に 傾き始める。</String>
+    <String>我々が英知に 優れるという評判は、 銀河中に広まった。 どんな交渉に臨んでも、 ほどなく我々の有利に話が 進み始める。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnMajestyTech_Dec</Label>
@@ -1304,7 +1304,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnThePathTech_Dec</Label>
-    <String>ザ・パスは 古代クリニアック宗教の 根本[BR]教義である。 クリンが宇宙の真の道を [BR]学ぶために 従わなければならない 核となる[BR]教え、 理想、 そして法則の集合体だ。</String>
+    <String>ザ・パスは 古代クリニアック宗教の 根本[BR]教義である。 クリンが宇宙の真の ザ・ウェイに [BR]近づくために従うべき、 基本の[BR]教えと理想、 規律をまとめたものだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnThePathSpecialization1_Name</Label>
@@ -1352,7 +1352,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization1_Dec</Label>
-    <String>秩序の召命を聞いた者は、 遠い星々へ旅して他者に ザ・パスを示し、 偏狭な生き方を捨てて クリンに 加わるよう説き 伏せたいという特別な 衝動に駆られる。</String>
+    <String>秩序の呼び声を聞いた 者は、 遠い星々へ旅して他者に ザ・パスを示し、 偏狭な生き方を捨てて クリンに 加わるよう説き 伏せたいという特別な 衝動に駆られる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization2_Name</Label>
@@ -1364,7 +1364,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization2_Dec</Label>
-    <String>平和の召命を聞いた者は、 あふれんばかりの喜びに 満たされ、 それをすべての 同胞クリンと 分かち合おうと 倦むことなく働く。</String>
+    <String>平和の呼び声を聞いた 者は、 あふれんばかりの喜びに 満たされ、 それをすべての 同胞クリンと 分かち合おうと 倦むことなく働く。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization3_Name</Label>
@@ -1372,11 +1372,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization3_ShortDec</Label>
-    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+    <String>クリニアック施設の 維持費と建設コストを 下げる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization3_Dec</Label>
-    <String>行動への召命を聞いた 者は、 敬虔な同胞たちの働きを 大いに誇りとし、 その働きを支えてウェイを 広めるため、 資産と労働を捧げる。</String>
+    <String>行動への呼びかけを聞いた 者は、 敬虔な同胞たちの働きを 誇りに思い、 それを支えてザ・ウェイを 広めるため、 資産と労働力を捧げる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderTech_Name</Label>
@@ -1388,7 +1388,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderTech_Dec</Label>
-    <String>クリニアック教団は、 クリンがザ・パスの [BR]最後の一歩を踏み出し、 ザ・ウェイを [BR]見つけるのを 助けるために設立された。 [BR]この教団は クリンをひとつに 結びつける[BR]接着剤のような存在であり、 最終的に[BR]全ての人々が クリニアック・ウェイを [BR]見つけることを 確かなものにする。</String>
+    <String>クリニアックの修道会は、 クリンがザ・パスの [BR]最後の一歩を踏み出し、 ザ・ウェイを [BR]見いだせるように 設立された。 [BR]修道会は クリンをひとつに 結びつけ、 [BR]いつか誰もが [BR]クリニアック・ウェイに [BR]たどり 着けるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus1_Name</Label>
@@ -1412,7 +1412,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus2_Dec</Label>
-    <String>希望の修道会の会員は、 悟りが 内側から始まることを 理解しており、 母星の必要に 奉仕することに力を注ぐ。 ザ・パスを歩む者が 誰一人、 無用な苦しみを 味わわないようにするためだ。</String>
+    <String>希望の修道会の会員は、 悟りが自らの 内から始まると 心得ており、 それぞれの故郷の 惑星のために働く。 ザ・パスを歩む者が 誰一人、 無用な苦しみを 味わわないようにするためだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus3_Name</Label>
@@ -1420,7 +1420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus3_ShortDec</Label>
-    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+    <String>クリニアック施設の 維持費と建設コストを 下げる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus3_Dec</Label>
@@ -1436,7 +1436,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheWayTech_Dec</Label>
-    <String>ザ・パスの果てに、 ザ・ウェイがある。 [BR]ザ・ウェイは、 それを見る者に宇宙の 真理を[BR]明らかにし、 悟りを開いた者たちに、 他の[BR]人々がザ・ウェイを 歩むよう永遠に 助け[BR]続けなければならないことを教え、 遂には [BR]宇宙のあらゆる 存在がひとつとなって [BR]生きるようになるのである。</String>
+    <String>ザ・パスの果てに、 ザ・ウェイがある。 [BR]ザ・ウェイは、 それを見る者に宇宙の 真理を[BR]明らかにし、 悟りを開いた者たちに、 他の[BR]人々がザ・パスを 歩めるよう助け続けよと [BR]教える。 やがて [BR]宇宙のあらゆる 存在がひとつとなって [BR]生きるその日まで。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheWayPerfection1_Name</Label>
@@ -1448,7 +1448,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheWayPerfection1_Dec</Label>
-    <String>ウェイに従う者は、 迷える者を教え導き、 影響を 与えられなければならない。 選ばれたわずかな者は、 クリンとすべての 知的生命の未来を 守るための力を 身につけるため、 指導のウェイを歩むことを 選ぶ。</String>
+    <String>ザ・ウェイに従う者は、 迷える者を教え導く力を 持たなければならない。 その中のわずかな者が、 クリンとすべての 知的生命の未来を守る力を 身につけるため、 統率の教えを選ぶ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheWayPerfection2_Name</Label>
@@ -1460,7 +1460,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheWayPerfection2_Dec</Label>
-    <String>至福のウェイの 教えによれば、 クリンがすべての 知的生命をザ・パスへ 導くには、 まず我々自身の文明の中で 完全な調和を 実現しなければならない。</String>
+    <String>至福の教えによれば、 クリンがすべての 知的生命をザ・パスへ 導くには、 まず我々自身の文明の中で 完全な調和を 実現しなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnThePathofShadows_Name</Label>
@@ -1472,7 +1472,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnThePathofShadows_Dec</Label>
-    <String>ザ・パスを 見つけられない者、 更には[BR]その存在を 脅かす者さえもが常に 存在[BR]してきた。 こうした影響に 対抗するため、 [BR]クリニアックの信仰は ザ・パス・オブ・[BR]シャドウズを確立し、 信奉者たちは[BR]それぞれの 方法でクリンの繁栄を 守るのだ。</String>
+    <String>ザ・パスを 見いだせない者も、 [BR]その存在を脅かす者も、 昔から[BR]いた。 こうした影響に 対抗するため、 [BR]クリニアックの信仰は [BR]影の道を設けた。 その信奉者たちは [BR]それぞれのやり方で クリンの繁栄を守る。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnStellarEmigration_Dec</Label>
@@ -1488,11 +1488,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCulturalAffinity_Dec</Label>
-    <String>銀河中の文明化された 精神がザ・パスを歩む旅を 始め、 ウェイは我々をさらに 近くへと招いている。 地平線の彼方に、 救済の光が昇りつつある。</String>
+    <String>銀河中の人々がザ・パスを 歩み始め、 ザ・ウェイは 我々をいっそう強く呼び 寄せている。 地平線の彼方に、 救済の光が昇りつつある。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnXenoCommerce_Dec</Label>
-    <String>我々の経済は、 たいていのクリンにとって 世俗的すぎ、 秘密結社を除く誰もが 長らく関心を 払ってこなかった。 とはいえ、 信仰だけでウェイを 広めることはできない。 経済施設を改良すれば、 国庫を満たす助けになる。</String>
+    <String>大半のクリンには経済は 世俗的すぎて、 長らく秘密結社しか関心を 払ってこなかった。 だが信仰だけで ザ・ウェイを 広めることはできない。 改良された経済施設が 国庫を潤すだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnCommerceSpecialization1_Dec</Label>
@@ -1500,7 +1500,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCommerceSpecialization3_Dec</Label>
-    <String>貿易ルートを増やせば 国庫の成長が速まり、 秘密結社には彼らなりの 利益を追求する新たな道が 開ける。</String>
+    <String>貿易ルートを増やせば 国庫への収入が増え、 秘密結社には 独自のやり方で利益を 得る新たな道が開ける。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnXenoEconomics_Dec</Label>
@@ -1516,7 +1516,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnShadowEnforcers_Dec</Label>
-    <String>ザ・パスは、 許可なき搾取を認めない。 許可は ザ・パス・オブ・シャドウズを歩む者に与えられる。 彼らは信心深い商人や 銀行家から自由に十分の 一税を徴収し、 その事業に災いが 降りかからないよう取り 計らう。</String>
+    <String>ザ・パスは、 許可なき搾取を認めない。 許可は影の道を歩む者に 与えられる。 彼らは信心深い商人や 銀行家から自由に十分の 一税を徴収し、 その事業に災いが 降りかからないよう取り 計らう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnInterstellarBanking_Dec</Label>
@@ -1536,7 +1536,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnFinancialSectorsTech_Dec</Label>
-    <String>世俗の金融部門の複雑さは 我々には理解しがたい。 だが秘密結社は、 それが我々をウェイへ 導き、 新しい金融施設がその 到達を早めると 請け合っている。</String>
+    <String>世俗の金融部門は複雑で、 我々には理解しがたい。 だが秘密結社は、 それが我々をザ・ウェイへ 導き、 新しい金融施設がその 到達を早めると 請け合っている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnGalacticStockMarket_Dec</Label>
@@ -1552,11 +1552,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnGalacticFacilitation_Dec</Label>
-    <String>貿易港がますます 大きくなるにつれ、 我々は今ようやくこうした 貿易の賢明さを悟った。 不信心者の手にあれば 無駄になっていたはずの 資金を、 ザ・パスを彼らの戸口へ 送り届けるために 使えるのだ。</String>
+    <String>貿易港がますます 大きくなり、 こうした貿易がいかに 賢明か、 今ではよく分かる。 不信心者の手では 無駄になっていたはずの 資金を、 彼らの戸口までザ・パスを 届けるために使えるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTradeMasters_Dec</Label>
-    <String>我々の 貿易帝国はほぼ完成し、 今や銀河の隅々まで、 影の道の会員たちが利益の 源として手を 伸ばしている。 最新の貿易施設は、 我々の指をさらに遠くへ 伸ばすだけだ。</String>
+    <String>我々の 貿易帝国はほぼ完成し、 今や影の道の会員たちが 銀河の隅々まで利益の源を 探っている。 最新の貿易施設があれば、 我々はさらに遠くまで手を 伸ばせる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnShadowTrade_Name</Label>
@@ -1564,11 +1564,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnShadowTrade_ShortDec</Label>
-    <String>疑わしい商品の取引を 許可し、 [BR]貿易ルートの収入が 増加する。</String>
+    <String>いかがわしい商品の取引を 認めることで、 [BR]貿易ルートの収入が 増加する。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnShadowTrade_Dec</Label>
-    <String>ザ・パス・オブ・シャドウズは、 不信心者は[BR]最も 望むものを与えられれば 自らを滅ぼすと [BR]教えている。 適切な「商品」を適切に [BR]揃えれば、 トレーダーたちは顧客の 暴食から[BR]利益を 得られるのである。</String>
+    <String>影の道は、 不信心者は[BR]最も 欲しいものを与えられれば 自滅する、 と[BR]教えている。 適切な「商品」を [BR]そろえれば、 トレーダーは顧客の 欲深さを[BR]利用して利益を 得られる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnKrynnTourismTech_Name</Label>
@@ -1594,11 +1594,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnManufacturingFocus_Dec</Label>
-    <String>クリンの内なる心が 秩序立っているほど、 その者は周囲の世界を 秩序立てる。 最も悟りを開いた 製造労働者を優先的に 昇進させれば、 製造部門の改善が 期待できるだろう。</String>
+    <String>自らの心を 律するクリンほど、 周囲にも秩序をもたらす。 製造現場で最も深い悟りを 得た者を優先して 昇進させれば、 製造部門の改善が 期待できるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnIndustrialMastery_Dec</Label>
-    <String>我々の民は、 ウェイへと至るザ・パスを 極めたのとほぼ 同じように、 製造を極めた。 だが我々は 死すべき存在であり、 完璧からはほど遠い。 まだ見つけるべき改善点が 残っている。</String>
+    <String>我々の民は、 ザ・ウェイへと 至るザ・パスを 極めたのとほぼ 同じように、 製造を極めた。 だが我々は 死すべき存在であり、 完璧からはほど遠い。 まだ見つけるべき改善点が 残っている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnResearchOptimization_Dec</Label>
@@ -1638,7 +1638,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnIonOptimization_Dec</Label>
-    <String>新しい イオンドライブシステムの 設計には、 修正が 必要な非効率な 点がいくつもあったらしい。 これが 正直な過ちであって、 研究者たちが異端の思想に 毒されている 兆候ではないことを祈る。</String>
+    <String>新しい イオンドライブシステムの 設計には、 修正が 必要な非効率な 点がいくつもあったらしい。 これが単なるミスであり、 研究者たちが異端の思想に 毒された兆候でないことを 祈る。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnWarpFieldFocus_Dec</Label>
@@ -1646,7 +1646,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnHyperwarpMastery_Dec</Label>
-    <String>クリンの推進機関は 銀河でも屈指の強力さを 誇る。 研究者たちの才気は、 我々が示せるほかの何にも 劣らず、 道の正しさを確かに 示すものだ。 それでも、 その祝福された 頭脳はもっと良くできると 言い張っている。</String>
+    <String>クリンの推進機関は 銀河屈指の強力さを誇る。 研究者たちの才気は、 ザ・ウェイの正しさを 示す確かな証だ。 それでも、 その祝福された 頭脳はもっと良くできると 言い張っている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnSensorOptimization_Dec</Label>
@@ -1654,7 +1654,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnEnergyFieldFocus_Dec</Label>
-    <String>艦船の乗組員の多くは、 常日頃から道を冒涜し、 仕事のために支給された 装備をいじくり 回している。 普段は見て 見ぬふりをしているが、 その手直しが 改良につながるなら、 それを活かさないのは 愚か者のすることだ。</String>
+    <String>艦船の乗組員の多くは、 常日頃からザ・パスを 冒涜し、 仕事のために支給された 装備をいじくり 回している。 普段は見て 見ぬふりをしているが、 その手直しが 改良につながるなら、 それを活かさないのは 愚か者のすることだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnSensorMastery_Dec</Label>
@@ -1670,7 +1670,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnSupportFieldFocus_Dec</Label>
-    <String>フィールドベースの 生命維持装置は、 少々散らかりやすい。 乗組員が我々の管理を 信頼しなくなる前に、 何とかする必要がある。</String>
+    <String>フィールド式の 生命維持装置は、 使うと少々汚れが出る。 乗組員が我々の管理を 信頼しなくなる前に、 何とかする必要がある。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLifeSupportMastery_Dec</Label>
@@ -1694,7 +1694,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnCarrierFocus_Dec</Label>
-    <String>戦闘機 パイロットはきわめて 敬虔で、 ほかに類を見ないほど道に 身を捧げている。 そのため彼らは腐敗とは 無縁であるだけでなく、 信頼できる知恵の 源でもある。 空母を改良するための 彼らの意見に耳を 傾けるべきだ。</String>
+    <String>戦闘機 パイロットはきわめて 敬虔で、 ほかに類を 見ないほどザ・パスに身を 捧げている。 そのため彼らは腐敗とは 無縁であり、 その意見は信頼できる。 空母を改良するための 彼らの意見に耳を 傾けるべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnLogisticalOptimization_Dec</Label>
@@ -1714,7 +1714,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnBeamWeaponMastery_Dec</Label>
-    <String>兵器研究者たちは、 我々の兵器が完璧な効率に 近づきつつあると 警告している。 だが道は、 たとえ影の道であっても、 休むことを許さない。 彼らは 常により良くすることを 目指さねばならない。</String>
+    <String>兵器研究者たちは、 我々の兵器が完璧な効率に 近づきつつあると 警告している。 だがザ・パスも、 影の道も、 歩みを止めることを 許さない。 彼らは常に改良を 求め続けなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnMissileOptimization_Dec</Label>
@@ -1742,7 +1742,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnInvasionOptimization_Dec</Label>
-    <String>我々が救済に至るには、 すべての知的生命体に道を 受け入れさせなければならない。 それは説得と議論によって 成し遂げられる。 あるいは、 知的生命体を 減らすことによっても。</String>
+    <String>我々が救済に至るには、 すべての知的生命体に ザ・ウェイを 受け入れさせなければならない。 説得と議論で実現できる。 あるいは、 知的生命体を 減らしてもいい。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnGravitationalFocus_Dec</Label>
@@ -1758,7 +1758,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnJihadFocus_Dec</Label>
-    <String>道に従う者は恐れを 知らない。 信仰が彼らを自信と力で 満たし、 その力はさまざまな形で 不信心者に対して 振るうことができる。</String>
+    <String>ザ・パスに従う者は恐れを 知らない。 信仰が彼らに自信と力を 与え、 その力はさまざまな形で 不信心者に対して 振るうことができる。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDevineMastery_Name</Label>
@@ -1770,7 +1770,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDevineMastery_Dec</Label>
-    <String>道を完全に極め、 その美しさのすべてを 理解した乗組員と士官は、 不信心者の 兵器がさほど 脅威ではなくなったことに 気づくだろう。</String>
+    <String>ザ・パスを完全に極め、 ザ・ウェイの美しさを 余すところなく理解した 乗組員と士官は、 不信心者の 兵器がさほど 脅威でなくなったことに 気づくだろう。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnDefensiveSpecialization_Dec</Label>
@@ -1778,7 +1778,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnShieldOptimization_Dec</Label>
-    <String>防衛研究者たちの 勤勉な働きのおかげで、 シールドは絶えず 良くなっている。 彼らの仕事は、 道に従う頭脳に 何ができるかを 示す輝かしい手本だ。</String>
+    <String>防衛研究者たちの 勤勉な働きのおかげで、 シールドは絶えず 良くなっている。 彼らの成果は、 ザ・パスに従う者に 何ができるかを 示す輝かしい手本だ。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnBarrierSystemFocus_Dec</Label>
@@ -1786,7 +1786,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnShieldMastery_Dec</Label>
-    <String>クリンの艦船のシールドは 銀河中で名高く、 不信心者でさえその効果を 否定できない。 だが道に終わりはなく、 防衛研究者たちはその 卓越した性能をさらに 高める方法を探し 続けている。</String>
+    <String>クリンの艦船のシールドは 銀河中で名高く、 不信心者でさえその効果を 否定できない。 だがザ・パスに 終わりはなく、 防衛研究者たちはその 卓越した性能をさらに 高める方法を探し 続けている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPointDefenseOptimization_Dec</Label>
@@ -1798,7 +1798,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDroneSystemMastery_Dec</Label>
-    <String>ドローンは知覚を 持たないにもかかわらず、 我々の最も 忠実な戦士であり、 クリンの乗組員の命を 守るために 休みなく働いている。 防衛研究者たちは ドローンを溺愛しており、 その性能を高めるために ドローンに 負けないほど精力的に 働いている。</String>
+    <String>ドローンは自我を 持たないが、 我々の最も 忠実な戦士であり、 クリンの乗組員の命を 守るために休みなく働く。 防衛研究者たちは ドローンを溺愛しており、 その性能を高めるために ドローンに 負けないほど精力的に 働いている。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnArmorOptimization_Dec</Label>
@@ -1806,7 +1806,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnArmorFocus_Dec</Label>
-    <String>装甲システムが 複雑になるにつれ、 その科学についていけるのは、 最も啓蒙され、 最も敬虔な 研究者だけになった。 だがこのふるい 分けによって、 良い発想が頂点に 浮かび 上がりやすくなっている。</String>
+    <String>装甲システムが 複雑になるにつれ、 その科学についていけるのは、 最も深い悟りを得た 敬虔な 研究者だけになった。 だが、 こうして担い手が 絞られることで、 優れた発想が 採用されやすくなった。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnArmorMastery_Dec</Label>
@@ -1814,7 +1814,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnDiplomaticSpecialization_Dec</Label>
-    <String>我々を 取り巻く不信心者たちの 歴史と文化を研究すれば、 彼らをよりよく理解し、 道に加わるよう巧みに 説得できるかもしれない。</String>
+    <String>我々を 取り巻く不信心者たちの 歴史と文化を研究すれば、 彼らをよりよく理解し、 ザ・パスを歩むよう巧みに 説得できるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPoliticalSpecialization_Dec</Label>
@@ -1822,7 +1822,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnPoliticalFocus_Dec</Label>
-    <String>民に新しい政治理論を 植えつけるのはたやすいことだ。 我々が敷く道の 新たな分岐について、 信徒たちをどう導くのが 最善か、 聖職者たちに新しい指示を 届けるだけでよい。</String>
+    <String>民に新しい政治理論を 植えつけるのはたやすい。 我々が定めるザ・パスの 新たな分派へ 信徒をどう導くか、 聖職者に 指示するだけでよい。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnPoliticalMastery_Dec</Label>
@@ -1850,7 +1850,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization_Name</Label>
-    <String>クリニアックの天職</String>
+    <String>クリニアックの召命</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization_ShortDec</Label>
@@ -1858,7 +1858,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnTheCallingOptimization_Dec</Label>
-    <String>すべての天職が 等しく 生まれるわけではない。 文明が 直面する課題によっては、 特定の天職を 選んだ者たちを 支援したほうがよい 場合もある。</String>
+    <String>召命にはそれぞれ 異なる役割がある。 文明が 直面する課題によっては、 特定の召命を 選んだ者たちを 支援したほうがよい 場合もある。</String>
   </StringTable>
   <StringTable>
     <Label>KrynnTheOrderFocus_Name</Label>

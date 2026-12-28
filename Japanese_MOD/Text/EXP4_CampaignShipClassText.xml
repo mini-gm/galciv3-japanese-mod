@@ -19,7 +19,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignTerranCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignTerranCruiserD_Name</Label>
@@ -27,7 +27,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignTerranCruiserD_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignTerranPaladin_Name</Label>
@@ -99,7 +99,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginBattleshipD_Name</Label>
@@ -107,23 +107,23 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginBattleshipD_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginFrigate_Name</Label>
-    <String>D.E.S. トーター</String>
+    <String>D.E.S. トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginFrigateD_Name</Label>
-    <String>D.E.S. トーター D</String>
+    <String>D.E.S. トーチャラー D</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginFrigateD_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginGunboat_Name</Label>
@@ -131,7 +131,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginGunboatD_Name</Label>
@@ -139,7 +139,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignDrenginGunboatD_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>EXP3CampaginAwardThalanLarge_Name</Label>
@@ -163,7 +163,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4M1CampaignFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4M1CampaignGuardian_Name</Label>
@@ -179,7 +179,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignValkrie_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignRanger_Name</Label>
@@ -203,7 +203,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4CampaignAltarianOverlord_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4M4CampaignDefenseThalanAvatar_Name</Label>
@@ -211,7 +211,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4M4CampaignDefenseThalanAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4M1CampaignTransport_Name</Label>
@@ -219,6 +219,6 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4M1CampaignTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
 </StringTableList>

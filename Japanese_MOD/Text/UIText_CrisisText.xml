@@ -226,7 +226,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation2b_Dec</Label>
     <String>どのシミュレーションでも、 どれほど完璧であっても、 仮想市民は落ち込み、 堕落していく。 暴力と 無気力こそがあらゆる 実験の結末であり、 生命の唯一の 究極的結論であるようだ。 科学者たちはこの結果に 深く動揺している。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-25% 研究(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -236,9 +236,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_TheSimulation2c_Dec</Label>
-    <String>あなたのゲームは成長を 続けて銀河中でファンを 獲得し、 日常生活をそっちのけにしてプレイする者が続出するほどの人気となった。
+    <String>あなたのゲームは人気を 伸ばし続けて銀河中で ファンを獲得し、 日常生活をそっちのけにしてプレイする者が続出するほどの人気となった。
 
-[COLOR=UIDefaultHighlight]全体効果:50ターンの間、 生産-10%、 影響力+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 生産、 +25% 影響力(いずれも 50ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -260,7 +260,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation2e_Dec</Label>
     <String>軍事シミュレーションにより、 過去10年、 さらにはここ数年の 軍事モデルでさえ、 いかに 嘆かわしいほど 時代遅れであるかが 明らかになった。 軍事戦略と能力の 変化はあまりに速く、 指揮官の訓練は 卒業する頃にはほぼ役に 立たなくなっている。 幸い、 このシミュレーションにより新たな進展があるたびに戦略を適応させ、 戦場でより効果的に 戦えるようになった。
 
-[COLOR=UIDefaultHighlight]全体効果:兵士能力と 抵抗力が恒久的に +10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+10% 軍務・抵抗力(恒久)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -270,7 +270,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_TheSimulation2f_Dec</Label>
-    <String>軍事シミュレーションは 順調だったが、 隔離が破綻し、 製造施設の一つを 乗っ取られてしまった。 止めた時には、 すでに非常に 攻撃的な軍艦の艦隊が 作り出されていた。</String>
+    <String>軍事シミュレーションは 順調だったが、 隔離が破られ、 シミュレーションが我々の 製造施設の一つを 乗っ取った。 停止させた時には、 すでに極めて 攻撃的な軍艦の艦隊が 造られていた。</String>
   </StringTable>
  
   <StringTable>
@@ -329,7 +329,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation3b_Dec</Label>
     <String>科学者たちは コンピューターを 局所時間から 隔離するための部屋を 用意した。 しかし計算が 間違っていた。 フィールドを起動すると、 コンピューターと研究所の 大部分が完全に消え失せ、 どこか別の現実へと 失われた。 いつか未来に 再び現れるかもしれない。 それまでは、 研究の大部分が 失われたままだ。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究-50%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-50% 研究(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -341,7 +341,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation3c_Dec</Label>
     <String>他の文明があなたの 新しい軍艦に気づいた。 物理法則を無視することで 銀河そのものを 損なう危険を冒していると 考えている。
 
-[COLOR=UIDefaultHighlight]全体効果:外交-2。 無料の「タイムレス」艦。 [/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-2 外交。 無料の「タイムレス」艦。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -353,7 +353,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation3d_Dec</Label>
     <String>科学者たちは軍艦の周囲に 時間フィールドを 展開することに成功し、 驚異的な速度で 移動できるようにした。 彼らがまだ成功を祝って 乾杯している間に、 軍は艦の速度を 見誤るという無能ぶりを 発揮し、 初飛行で衛星に 突っ込ませて 破壊してしまった。 軍と科学者たちは互いに 悲劇の 責任をなすりつけ合い、 怒鳴り合いになった。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 研究と軍事生産-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-25% 研究・ 軍事生産(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -365,7 +365,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheSimulation3e_Dec</Label>
     <String>閣僚たちは、 あなたが自国の必要よりも 銀河の必要を 優先したことに感銘を 受けた。 これに触発され、 彼らも他勢力との 交渉においてあなたの 模範に倣うようになった。
 
-[COLOR=UIDefaultHighlight]全体効果:外交+2[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+2 外交[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -377,7 +377,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution_Dec</Label>
     <String>覆面の革命家たちの 小さいながらも 拡大しつつある集団が、 抗議活動を扇動し、 政府庁舎に放火している。 最新の襲撃では火が 集合住宅に燃え広がり、 2人が死亡した。 革命家たちは、 自分たちが火をつけたと 認めながらも、 この死は国家が延焼を 防ぐことすらできないほど 無能である証拠だと 主張している。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 士気(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -419,7 +419,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution1_Dec</Label>
     <String>革命家たちとの会合は 実りあるものとなり、 話し合いからいくつかの 新たな施策が生まれた。 残念ながら、 これは他の 過激派グループにも、 交渉の席に着くために 暴力的な行動を 取るよう促してしまった。 そして彼らの 無謀さはさらなる死者を 生んでいる。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 成長-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 成長(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -429,12 +429,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_TheRevolution1_Choice1BonusDec</Label>
-    <String>{STATCHANCE}% 慈悲判定、 25ターンの間 社会生産力-5%</String>
+    <String>{STATCHANCE}% 慈悲判定、 -5% 社会生産(25ターン)</String>
   </StringTable>
  
   <StringTable>
     <Label>Crisis_TheRevolution1_Choice2Dec</Label>
-    <String>この連鎖を断ち切る。 過激派グループに 厳しく対処し、 これが影響力を 得る手段ではないことを 明確にする。</String>
+    <String>この連鎖を断ち切る。 過激派に厳しく対処し、 暴力で交渉を有利に 運ぶことはできないと 分からせる。</String>
   </StringTable>
  
   <StringTable>
@@ -468,7 +468,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution1b_Dec</Label>
     <String>暴力的な過激派グループに 屈したことで、 正当な団体が 無視されるようになった。 多くの良いアイデアが 埋もれ、 一部の平和的な組織は 順番を早めようと暴力に 走った。 かつて市民が請願書を 書いていたところで、 今では火が放たれている。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 支持率-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 支持率(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -502,7 +502,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution1e_Dec</Label>
     <String>革命家たちを支持したかと 思えば 投獄するという急な 方針転換に、 市民は混乱している。 帝国中で暴動が 起きている。 だが時が経てば 収まるだろう。
 
-[COLOR=UIDefaultHighlight]全体効果:5ターンの間、 士気-50%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-50% 士気(5ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -514,7 +514,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2_Dec</Label>
     <String>警察の 努力にもかかわらず、 革命家たちの 襲撃はより頻繁かつ 攻撃的になっている。 捕まった数少ない者たちは 組織全体について何も 知らず、 指導者たちは依然として 活動し逃亡を続けている。 警察長官は無能か、 あるいは革命家たちとの 関わりにおいて 共犯ではないかと多くの 者が主張している。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 士気(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -524,7 +524,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_TheRevolution2_Choice1BonusDec</Label>
-    <String>{STATCHANCE}% 慈悲判定、 10ターンの間 収入-10%</String>
+    <String>{STATCHANCE}% 慈悲判定、 -10% 収入(10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -551,7 +551,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2a_Dec</Label>
     <String>追加の資源が功を奏した。 警察は革命家たちの襲撃に 終止符を打ち、 追加予算を使って全惑星に 治安対策を展開した。
 
-[COLOR=UIDefaultHighlight]全体効果:抵抗力+10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+10% 抵抗力[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -563,7 +563,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2b_Dec</Label>
     <String>数週間が過ぎても、 革命家たちを止めるための 大きな進展はない。 市民にとって、 これは政府がいかに 無力になったかを 示すさらなる証拠だ。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 士気(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -575,7 +575,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2c_Dec</Label>
     <String>いかがわしいリアリティ 配信を見ていることを 除けば、 警察長官はごく普通の 市民のようだった。 だが1週間近く 経ったころ、 彼は使わない移動 チケットを買い、 代わりに近くの倉庫へ 向かった。 そこで エージェントたちが、 次の襲撃を計画中の彼と 革命指導者全員を 捕らえた。 襲撃が止み、 市民はあなたの成功を 称賛している。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+10% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -587,7 +587,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2d_Dec</Label>
     <String>エージェントたちは長官を 尾行したが、 いかがわしいリアリティ 配信を見ていることを 除けば、 ごく普通の 市民のようだった。 しかし長官は尾行に 気づいたに違いなく、 姿を消してしまった。 その間にも革命家たちの 襲撃は激化している。 市民にとって、 これは政府がいかに 無力になったかを 示すさらなる証拠だ。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -599,7 +599,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution2e_Dec</Label>
     <String>軍事行動によって 革命家たちの襲撃は 終わったが、 市民はその強権的な対応に 疑問を抱いている。 いずれにせよ、 軍を警察活動に 駆り出したことで本来の 任務の時間が奪われ、 外部の脅威に対して惑星の 安全が 損なわれるかもしれないのは間違いない。
 
-[COLOR=UIDefaultHighlight]全体効果:抵抗力-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 抵抗力[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -651,7 +651,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution3a_Dec</Label>
     <String>革命家たちの襲撃は 終わった。 だが長官の自己犠牲は、 彼を過激派グループの 殉教者にした。 グラフィティアーティストたちは政府庁舎に彼の肖像を描き、 彼の物語は他の文明にまで 届いた。 場所によっては、 それが我々について 唯一知られていることになるほどの人気だ。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 影響力+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 影響力(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -663,7 +663,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution3b_Dec</Label>
     <String>革命家たちの襲撃は 終わった。 だが長官の自己犠牲は、 彼を過激派グループの 殉教者にした。 彼の生き様は、 必要とあらば 暴力をもってでも 抵抗するよう彼らを 鼓舞している。 襲撃の後にはしばしば彼の 肖像のグラフィティが 残され、 あなたに反対する者たちを 団結させる 象徴となっている。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 支持率-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 支持率(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -687,7 +687,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_TheRevolution3d_Dec</Label>
     <String>裏切り者の 長官がいなくなり、 警察は革命家たちの 一斉検挙を始めた。 だが革命家たちは簡単には 諦めない。 最後の反撃として工場に 爆弾を仕掛け、 生産を麻痺させた。 しかし警察がついに最後の 一人まで捕らえ、 彼らの抵抗は長くは 続かなかった。
 
-[COLOR=UIDefaultHighlight]全体効果:10ターンの間、 社会生産力-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-25% 社会生産(10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -731,7 +731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Apophis_Choice1BonusDec</Label>
-    <String>+5 慈悲、 10ターンの間 全生産-50%</String>
+    <String>+5 慈悲、 -50% 全生産(10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -751,7 +751,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Apophis_Choice3BonusDec</Label>
-    <String>+5 悪意、 10ターンの間 全生産-50%</String>
+    <String>+5 悪意、 -50% 全生産(10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -798,7 +798,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Apophis1a_Dec</Label>
     <String>日ごとに新たな当選者が 発表される。 市民は大半が死ぬことを 理解しながらも、 生き残る少数の者に意識を 向け、 当選者たちを無事に コロニー船まで 送り届けた。 死を前にした彼らの犠牲と 思いやりの記憶は、 宇宙中で 語り継がれる 物語となった。
 
-[COLOR=UIDefaultHighlight]全体効果:50ターンの間 影響力+25%、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 影響力(50ターン)、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -822,7 +822,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Apophis1c_Dec</Label>
     <String>選ばれる可能性を 高めようと、 市民が優先されそうな者を 狙ったことで、 {PLANETNAME}を凶悪な殺人の嵐が 襲った。 軍が介入して脱出者に 選ばれた者たちを 隔離するまでに、 何千人もの科学者、 発明家、 起業家が殺された。 コロニー船が離陸した時、 それは我々の最高の 可能性を乗せていた。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間 研究+25%、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 研究(25ターン)、 無料のコロニー船、 {PLANETNAME}が壊滅[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -905,7 +905,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Apophis2b_Dec</Label>
     <String>意外にも、 教団は多くの惑星で大量の 信者を獲得した。 残念ながら、 彼らは小惑星がもたらした 大量死に少々熱狂しすぎ、 その例に倣って我々の 惑星で人々を殺し始めた。
 
-[COLOR=UIDefaultHighlight]全体効果:50ターンの間 成長-10%、{PLANETNAME}が壊滅[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-10% 成長(50ターン)、{PLANETNAME}が 壊滅[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -941,7 +941,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Apophis2e_Dec</Label>
     <String>小惑星が{PLANETNAME}に衝突すると、 他の文明はお悔やみの 言葉を寄せた。 残念ながら、 それ以外にはほとんど何も 寄せてくれなかった。
 
-[COLOR=UIDefaultHighlight]全体効果:外交+2、{PLANETNAME}が壊滅[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+2 外交、 {PLANETNAME}が壊滅[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -956,7 +956,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Apophis3_Choice1Dec</Label>
-    <String>兵器だ。 小惑星を小さな破片に 砕くだけでなく、 粉砕しなければならない。</String>
+    <String>兵器だ。 小惑星を小さな破片に 砕くだけでは足りない。 完全に 消滅させなければならない。</String>
   </StringTable>
  
   <StringTable>
@@ -1036,7 +1036,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Apophis3e_Dec</Label>
     <String>計画は成功し、 試作艦が小惑星に激突して 軌道を逸らした。 艦のパイロットたちは{PLANETNAME}を 救うために命を捧げた。 各惑星で市民があなたの 成功に歓声を上げている。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1056,7 +1056,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Secession_Choice1BonusDec</Label>
-    <String>+5 慈悲、 25ターンの間 成長-10%</String>
+    <String>+5 慈悲、 -10% 成長(25ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -1066,7 +1066,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_Secession_Choice2BonusDec</Label>
-    <String>+5 実用主義、 収入+10%</String>
+    <String>+5 実用主義、 +10% 収入</String>
   </StringTable>
  
   <StringTable>
@@ -1249,7 +1249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Secession2c_Dec</Label>
     <String>アスパイアに 小規模な製造業務を回し 始めた。 彼らは我々の国境内に 留まる見返りとして、 原価で請け負っている。 これにより製造の生産性は 大幅に向上したが、 多くの者がアスパイアの 提供する粗悪な部品を 疑問視し、 軍艦に使えば 将来問題になるのではと 懸念している。
 
-[COLOR=UIDefaultHighlight]製造宇宙基地が出現、 100ターンの間 艦船耐久値-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]製造宇宙基地が出現、 -10% 艦船の HP(100ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1325,7 +1325,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Secession3a_Dec</Label>
     <String>アスパイアは 何事もなく兵士たちを 解放し、 独立を祝った。 報道は、 勝ち誇った様子で我が 帝国に 立ち向かい屈服させたと 語るアスパイア 指導者たちの インタビューで 溢れている。 あなたが赤ん坊や鳩や プリンの器にひれ 伏す風刺漫画が人気を 博している。 これにより、 さらに多くの市民が我々の 惑星を離れアスパイアへ 移住している。
 
-[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 25ターンの間 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 -10% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1349,7 +1349,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_Secession3c_Dec</Label>
     <String>何日も交渉したが 進展はない。 アスパイアの指導部は、 要求を呑まなければ捕虜の 兵士の一人を エアロックから放り出すと 脅した。 大使は毅然とした態度を 崩さず、 彼らは脅しを実行した。 我々は直ちに大使を 召還した。 兵士の一人が死んだ。 これはもはや外交の 問題ではない。
 
-[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 25ターンの間 士気-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]海賊宇宙基地が出現、 -25% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1484,7 +1484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_SpaceMonster1c_Dec</Label>
     <String>奇跡的に、 土壇場の防衛が功を 奏した。 獣に損傷は 与えられなかったが、 十分に驚かせて、 より楽な獲物を求めて 他所へ 向かわせることができた。 戦いに関わった全員が 貴重な教訓を得た。
 
-[COLOR=UIDefaultHighlight]全体効果:艦船の 航続距離+3[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+3 艦船の航続距離[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1494,7 +1494,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_SpaceMonster1d_Dec</Label>
-    <String>防衛を 準備する 時間がほとんどなく、 艦隊に勝ち目はなかった。 生物はコロニーの 防衛をやすやすと破壊し、 今や我々の艦船に食欲を 抱くようになった。</String>
+    <String>防衛の 準備にほとんど 時間がなく、 艦隊に勝ち目はなかった。 怪獣はコロニーの 防衛網をやすやすと破り、 今度は我々の艦船を獲物と 見なすようになった。</String>
   </StringTable>
  
   <StringTable>
@@ -1575,7 +1575,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_SpaceMonster2c_Dec</Label>
     <String>兵器はほとんど損傷を 与えられなかったが、 獣をひるませることはできたようだ。 獣は進路を変え、 より楽な獲物を求めて 我々の 文明から離れていった。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1605,7 +1605,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_SpaceMonster3_Dec</Label>
-    <String>研究船が接近し、 爆薬や電気ショックを 使った多くの実験の末、 獣がニュートリノ 放射装置に 引き寄せられることを 発見した。 捕獲したとはとても 言えないが、 これでパンくずを撒いて 誘導できるようになった。</String>
+    <String>研究船が接近し、 爆薬や電気ショックを 使った数々の実験の末、 怪獣が ニュートリノ放射装置に 引き寄せられることを 突き止めた。 捕獲には程遠いが、 これで怪獣を狙った方向へ 誘導できる。</String>
   </StringTable>
  
   <StringTable>
@@ -1640,9 +1640,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_SpaceMonster3a_Dec</Label>
-    <String>ニュートリノの痕跡が、 新たに開発した 制御装置へと生物を 引き寄せた。 装置は無事に生物に 取り付けられ、 文明全体が見守る中、 科学者たちが生物に最初の 命令を下した。 文明全体が見守る中、 生物は命令に従い、 科学者たちが指し 示す場所へ嬉々として 移動し、 あらゆるものを攻撃した。
+    <String>ニュートリノの痕跡が 怪獣を新開発の 制御装置へと導いた。 装置の取り付けに成功し、 文明全体が見守る中、 科学者たちは怪獣に最初の 指令を出した。 怪獣は命令に従い、 指示された場所へ 嬉々として向かい、 目標を攻撃した。
 
-[COLOR=UIDefaultHighlight]無料の宇宙怪獣[/COLOR]</String>
+[COLOR=UIDefaultHighlight]宇宙怪獣を無償で獲得[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1684,7 +1684,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_SpaceMonster3e_Dec</Label>
-    <String>ニュートリノのパンくずを 使い、 獣を既知宇宙の果てまで 誘導した。 獣はさまよい 去っていった。</String>
+    <String>ニュートリノを 目印にして、 怪獣を既知の宇宙の果てへ 誘導した。 怪獣はそのままさまよい 去った。</String>
   </StringTable>
  
   <StringTable>
@@ -1771,7 +1771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral1a_Dec</Label>
     <String>まさにあなたの 言うとおりだった。 数日のうちに将軍は姿を 消した。 間違いなく忠実な臣民の 一人が始末したのだろう。 この件を知る者は皆、 あなたの対処の 仕方にひそかに 感心している。
 
-[COLOR=UIDefaultHighlight]50ターンの間、 士気+10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+10% 士気(50ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1783,7 +1783,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral1b_Dec</Label>
     <String>あなたの考えは 半分しか 当たっていなかった。 放置された将軍は、 あなたの統治に多くの 疑念を投げかけた。 しばらく後、 彼は配下の者に 暗殺された。 裏切り者は誰にも忠誠を 誓わないものだ。 だが、 損害はすでに出ていた。
 
-[COLOR=UIDefaultHighlight]50ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]-10% 士気(50ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1807,7 +1807,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral1d_Dec</Label>
     <String>将軍は金を受け取ったが、 それを弱さの表れと 受け取り、 扇動をいくらか 控えただけだった。 あなたの支持基盤は日に 日に削られていく。
 
-[COLOR=UIDefaultHighlight]50ターンの間、 士気-10%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]-10% 士気(50ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1859,7 +1859,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_RogueGeneral2_Choice3BonusDec</Label>
-    <String>収入-10%、 軍事+5%</String>
+    <String>-10% 収入、 +5% 軍事</String>
   </StringTable>
  
   <StringTable>
@@ -1871,7 +1871,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral2a_Dec</Label>
     <String>臣民は期待どおり忠実で、 まもなく将軍を帝国の 国境の外へと完全に 追放した。 むしろこの経験によって、 あなたへの支持は 一層強まった。
 
-[COLOR=UIDefaultHighlight]25ターンの間 士気+10%、+20 慈悲[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+10% 士気(25ターン)、+20 慈悲[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1895,7 +1895,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral2c_Dec</Label>
     <String>部隊は{PLANETNAME}の 反乱軍をやすやすと 鎮圧し、 その過程での損害は取るに 足らないものだった。 帝国中の誰もが、 あなたに逆らう代償を 思い知った。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気と影響力+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 士気・ 影響力(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1907,7 +1907,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral2d_Dec</Label>
     <String>部隊は反乱軍を 鎮圧したが、 民間人に多大な犠牲を 出さずには済まなかった。 報道は破壊された学校や、 患者と死者の対応に 追われる病院の映像で 溢れている。 破壊の光景は帝国中で 不評を買った。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気と影響力-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-25% 士気・ 影響力(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1919,7 +1919,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_RogueGeneral2e_Dec</Label>
     <String>将軍はあなたの提案を 受け入れ、 支持者たちと成功を祝して 乾杯した。 差し迫った危機は 回避されたものの、 市民は一人の反逆将軍に 政策を強要させるとは 政府は弱体に違いないと 囁き合っている。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 士気-5%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-5% 士気(25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -1968,7 +1968,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 判決が発表されると、 顧問は法廷に有罪判決を 下させるのに 十分な働きをしたことが 分かった。 将軍はこれは不当だと 叫んでいるが、 あなたは正義の天秤を 狂わせたわけではないと 知って安心している。 少しばかり自分に有利に 傾けたかもしれないとしても。
 
-[COLOR=UIDefaultHighlight]全体効果:25ターンの間、 コロニー毎に影響力+5[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+5 影響力(コロニーごと、 25ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2300,7 +2300,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainParasites3a_Dec</Label>
     <String>銀河中の文明があなたの 新兵器に大いに 警戒している。 今後、 我々に逆らう前に誰もが 二の足を踏むだろう。
 
-[COLOR=UIDefaultHighlight]全体効果:外交+2[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+2 外交[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2312,7 +2312,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainParasites3b_Dec</Label>
     <String>銀河中の文明があなたの 新兵器に大いに 警戒している。 残念ながら、 これは恐怖よりも、 あなたの悪行を 止めようという決意を 呼び起こした。
 
-[COLOR=UIDefaultHighlight]全体効果:外交-2[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-2 外交[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2324,7 +2324,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainParasites3c_Dec</Label>
     <String>軍は他文明の者たちを 捕獲した 脳寄生体にゆっくりとさらしていった。 彼らは自らの帝国の 忠実な市民を 装いながら生活を 続けるが、 ひそかにあなたへの忠誠を 植え付ける寄生体を 宿している。 外交官、 商人、 兵士ーー皆、 時が来れば仮面を 捨ててあなたに 仕える準備ができている。 これで敵の惑星への侵攻は 確実に容易になるだろう。
 
-[COLOR=UIDefaultHighlight]全体効果:兵士能力+25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+25% 軍務[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2336,7 +2336,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainParasites3d_Dec</Label>
     <String>科学者たちは異星人の 生理学的な違いを 考慮していなかった。 1か月近く経つと、 脳寄生体は宿主の制御を 失い、 宿主を殺人的な激情に 駆り立てた。 あなたの関与を 証明することは 決してできなかったが、 いくつかの文明は、 被害者が皆、 発狂する 数週間前にあなたの エージェントと 接触していたことに 気づいている。
 
-[COLOR=UIDefaultHighlight]全体効果:外交-2[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:-2 外交[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -2348,7 +2348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainParasites3e_Dec</Label>
     <String>科学者たちは、 宿主を支配できないが 気分を 和らげることはできる 弱毒株の寄生体を 作り出すことに成功した。 これを観光地に散布して 多幸感を生み出し、 あなたの行楽地を 宇宙最高のものにした。 時折、 殺人的な激情を 誘発する副作用があるが、 科学者たちによれば正常の 範囲内だという。
 
-[COLOR=UIDefaultHighlight]全体効果:観光+1%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+1% 観光[/COLOR]</String>
   </StringTable>
  
 </StringTableList>

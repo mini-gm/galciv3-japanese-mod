@@ -114,7 +114,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALPHA_DESPLAY_STRING</Label>
-    <String>ベータ版、 テスト目的のみ。</String>
+    <String>テスト用のベータ版です。</String>
   </StringTable>
 
   <StringTable>
@@ -144,7 +144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BATTLE_VIEWER_RESOLVE_TITLE</Label>
-    <String>決意</String>
+    <String>決着</String>
   </StringTable>
 
   <StringTable>
@@ -309,7 +309,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHOW_FACTION_IN_MP_OPTION_LABEL</Label>
-    <String>マルチプレイヤーの 勢力を表示</String>
+    <String>マルチプレイで勢力を表示</String>
   </StringTable>
 
   <StringTable>
@@ -429,7 +429,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>HOSTILEENTITIESFREQUENCYLABEL</Label>
-    <String>敵対的な組織</String>
+    <String>敵対勢力</String>
   </StringTable>
 
   <StringTable>
@@ -599,7 +599,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Conquest_Description</Label>
-    <String>敵を倒して銀河を 支配せよ!</String>
+    <String>敵を倒して銀河を 支配しましょう!</String>
   </StringTable>
 
   <StringTable>
@@ -669,7 +669,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TechBrokering</Label>
-    <String>テックブローカーを無効化</String>
+    <String>技術の転売を禁止</String>
   </StringTable>
 
   <StringTable>
@@ -694,7 +694,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TransferColoniesOnSurrender_Description</Label>
-    <String>コロニーは降伏すると 所有権が移転します。</String>
+    <String>降伏時にコロニーの 所有権が移ります。</String>
   </StringTable>
 
   <StringTable>
@@ -729,7 +729,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Medium</Label>
-    <String>やや高</String>
+    <String>中型</String>
   </StringTable>
 
   <StringTable>
@@ -744,7 +744,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Gigantic</Label>
-    <String>巨大</String>
+    <String>超巨大</String>
   </StringTable>
 
   <StringTable>
@@ -904,7 +904,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UNITED_PLANETS_FREQUENCY_LABEL</Label>
-    <String>惑星連合の多さ</String>
+    <String>惑星連合の開催頻度</String>
   </StringTable>
 
   <StringTable>
@@ -949,7 +949,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LOBBY_INFO_NUMPLAYERS_TITLE</Label>
-    <String>人間の最大数:</String>
+    <String>人間プレイヤー上限:</String>
   </StringTable>
 
   <StringTable>
@@ -1009,7 +1009,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>METAVERSE_ONLINE</Label>
-    <String>メタバースを スクロールして [BR]統計情報を確認します。</String>
+    <String>メタバースを スクロールして [BR]統計情報を 確認してください。</String>
   </StringTable>
 
   <StringTable>
@@ -1044,12 +1044,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LOBBYENTRY_CLAIMBUTTON_DISABLED_TOOLTIP</Label>
-    <String>他のプレイヤーがこの 文明を[BR]獲得し、 自分のものとして [BR]プレイできます。</String>
+    <String>他のプレイヤーもこの 文明を[BR]選んで担当し、 [BR]プレイできます。</String>
   </StringTable>
 
   <StringTable>
     <Label>LOBBYENTRY_CLAIMBUTTON_TOOLTIP</Label>
-    <String>この文明として プレイするには[BR]それを 獲得してください。</String>
+    <String>この文明でプレイするには [BR]担当に選んでください。</String>
   </StringTable>
 
   <StringTable>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ADDED_AIS_LABEL</Label>
-    <String>AIプレイヤーを追加</String>
+    <String>追加済みAIプレイヤー</String>
   </StringTable>
 
   <StringTable>
@@ -1079,12 +1079,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UNCLAIMED_HUMANS_LABEL</Label>
-    <String>未獲得の人間プレイヤー</String>
+    <String>人間枠・担当未定</String>
   </StringTable>
 
   <StringTable>
     <Label>UNCLAIMED_AIS_LABEL</Label>
-    <String>未獲得のAIプレイヤー</String>
+    <String>AI枠・担当未定</String>
   </StringTable>
 
   <StringTable>
@@ -1319,7 +1319,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EnableLayeredMusic</Label>
-    <String>レイヤー音楽を有効化</String>
+    <String>レイヤード音楽を有効化</String>
   </StringTable>
 
   <StringTable>
@@ -1484,7 +1484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CHOOSE_HOME_WORLD_TEXT</Label>
-    <String>この貨物船は複数の 支援元の [BR]造船所から発進します。 [BR]母星を 選択してください。</String>
+    <String>この貨物船を 発進させる造船所には [BR]複数の 支援元があります。 [BR]母星を 選択してください。</String>
   </StringTable>
 
   <StringTable>
@@ -1609,7 +1609,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FLEETS_GAMEOBJECT_NAME_LABEL</Label>
-    <String>%s軌道の艦隊</String>
+    <String>%sの艦隊</String>
   </StringTable>
 
   <StringTable>
@@ -1719,27 +1719,27 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CONSTRUCTOR_ADMINSTRATION_TOOLTIP</Label>
-    <String>管理者を%d / %d人使用中です。</String>
+    <String>行政官を%d / %d人使用中です。</String>
   </StringTable>
 
   <StringTable>
     <Label>ADMINISTRATION_MAINWND_TOOLTIP</Label>
-    <String>利用可能な管理者のうち、 使用済みの管理者の 数です。</String>
+    <String>利用できる行政官の総数と 使用中の人数です。</String>
   </StringTable>
 
   <StringTable>
     <Label>ADMINISTRATION_NOT_ENOUGH_MESSAGE</Label>
-    <String>新しい宇宙基地を 建造するには、 管理者が更に必要です。</String>
+    <String>新たな宇宙基地の 建造には、 さらに行政官が必要です。</String>
   </StringTable>
 
   <StringTable>
     <Label>ADMINISTRATION_AVAILABLE_ADMINISTRATORS</Label>
-    <String>利用可能な管理者</String>
+    <String>利用可能な行政官</String>
   </StringTable>
 
   <StringTable>
     <Label>ADMINISTRATION_AVAILABLE_ADMINISTRATORS_CRUSADE</Label>
-    <String>管理キャパシティ</String>
+    <String>行政官の上限</String>
   </StringTable>
 
   <StringTable>
@@ -1794,7 +1794,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Special</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
 
   <StringTable>
@@ -1859,7 +1859,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PROJECT_RESEARCH_PROJECT_DESCRIPTION</Label>
-    <String>全ての製造施設を、 特に重要な[BR]研究 プロジェクト 専用にすることで [BR]科学者の効率が大幅に 向上します。</String>
+    <String>すべての製造施設を特に 重要な[BR]研究 プロジェクトに 振り向けると、 [BR]科学者たちの研究効率が 大幅に上がる。</String>
   </StringTable>
 
   <StringTable>
@@ -1879,7 +1879,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PROJECT_BIRTHING_SUBSIDIES_DESCRIPTION</Label>
-    <String>新しいコロニーは成長に 多くの支援を [BR]必要とする。 家庭環境の安全確保を [BR]支援するために我々の 製造[BR]資源を 転用することで、 彼らの成長と[BR]繁栄を 確実なものにできる。</String>
+    <String>新しいコロニーの 成長には、 しばしば[BR]支援が要る。 製造資源の一部を[BR]家庭の 生活基盤の整備に回せば、 [BR]家族が安心して 暮らせるようになり、 [BR]コロニーの成長と 繁栄につながる。</String>
   </StringTable>
 
   <StringTable>
@@ -1889,7 +1889,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PROJECT_JUBILEE_DESCRIPTION</Label>
-    <String>働きすぎの住民に希望を 取り戻し、 コロニーの支持率を 上げるための、 惑星全体を挙げた祝祭。</String>
+    <String>過労の住民が希望を 取り戻せるよう、 惑星全体で催す祝祭。 コロニーの支持率も 上がる。</String>
   </StringTable>
 
   <StringTable>
@@ -1954,7 +1954,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hypergate_Linked_Tooltip</Label>
-    <String>{OBJECTNAME:1}は {OBJECTNAME:2}に リンクされています。</String>
+    <String>{OBJECTNAME:1}は{OBJECTNAME:2}に 接続されています。</String>
   </StringTable>
 
   <StringTable>
@@ -2006,7 +2006,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STARBASE_AUTOMATE_LABEL</Label>
-    <String>インストールされた モジュールの アップグレードを 自動的に命令</String>
+    <String>設置済みモジュールの アップグレードを自動発注</String>
   </StringTable>
 
   <StringTable>
@@ -2081,7 +2081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ATTACKER_SUCCESS_MESSAGE</Label>
-    <String>よくやった。 侵攻は大成功だ。</String>
+    <String>お見事です。 侵攻は大成功でした。</String>
   </StringTable>
 
   <StringTable>
@@ -2096,7 +2096,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DEFENDER_FAILURE_MESSAGE</Label>
-    <String>惑星が侵攻されました。</String>
+    <String>惑星が侵攻を受けました。</String>
   </StringTable>
 
   <StringTable>
@@ -2116,7 +2116,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TECH_AGE_REQUIRED</Label>
-    <String>これを研究するには {CONDITION}が 必要です。</String>
+    <String>これを研究するには{CONDITION}が 必要です。</String>
   </StringTable>
 
   <StringTable>
@@ -2456,7 +2456,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ProductionSubWnd_Military_Tooltip</Label>
-    <String>造船所が艦船の建造に 使う製造。</String>
+    <String>造船所が艦船の建造に 使う製造力です。</String>
   </StringTable>
 
   <StringTable>
@@ -2496,12 +2496,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ProductionSubWnd_Welth_Icon_Tooltip</Label>
-    <String>スライダーをここに 動かすと[BR]クレジットの 節約と財産の構築に [BR]フォーカスします。</String>
+    <String>スライダーをここに 動かすと、 [BR]クレジットの節約と [BR]財産の蓄積を 重視します。</String>
   </StringTable>
 
   <StringTable>
     <Label>ProductionSubWnd_Manufacturing_Icon_Tooltip</Label>
-    <String>スライダーをここに 動かすと[BR]施設と艦船に 製造を [BR]フォーカスします。</String>
+    <String>スライダーをここに 動かすと、 [BR]施設の建設と[BR]艦船の 建造を重視します。</String>
   </StringTable>
 
   <StringTable>
@@ -2671,7 +2671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TREATY_EMBARGO</Label>
-    <String>第三者による禁輸措置</String>
+    <String>第三者への禁輸</String>
   </StringTable>
 
   <StringTable>
@@ -2721,7 +2721,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DIPLOMACY_WAITFORTRADE_MESSAGE</Label>
-    <String>%sが 取引オファーを [BR]承諾または拒否するのを 待っています...</String>
+    <String>%sが取引オファーを [BR]承諾または拒否するのを 待っています...</String>
   </StringTable>
 
   <StringTable>
@@ -2781,7 +2781,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Allies_Diplomacy_Filter_Label</Label>
-    <String>同盟</String>
+    <String>同盟国</String>
   </StringTable>
 
   <StringTable>
@@ -2811,7 +2811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UP_Resolutions_Votes_Label</Label>
-    <String>投票による惑星連合文明</String>
+    <String>惑星連合文明の得票順</String>
   </StringTable>
 
   <StringTable>
@@ -2916,7 +2916,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GasGiant</Label>
-    <String>[ICON=Stat_Temp_Icon] ガス巨星</String>
+    <String>[ICON=Stat_Temp_Icon] 巨大ガス惑星</String>
   </StringTable>
 
   <StringTable>
@@ -2996,7 +2996,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BuildError_UnusableTile</Label>
-    <String>タイルを構築できません。</String>
+    <String>このタイルには 建設できません。</String>
   </StringTable>
 
   <StringTable>
@@ -3011,7 +3011,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANETSUMMARY_SPECIAL_LABEL</Label>
-    <String>[ICON=Stat_Special_Icon] 専門</String>
+    <String>[ICON=Stat_Special_Icon] 特殊</String>
   </StringTable>
 
   <StringTable>
@@ -3296,7 +3296,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>USEGOVERNOR_BUTTON_ALREADYSELECTED_TOOLTIP</Label>
-    <String>この統治者は既にこの コロニーに [BR]選出されています。</String>
+    <String>このコロニーには既に [BR]この統治者が 設定されています。</String>
   </StringTable>
 
   <StringTable>
@@ -3513,7 +3513,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_CATEGORY_SurveyModule</Label>
-    <String>調査船モジュール</String>
+    <String>調査モジュール</String>
   </StringTable>
 
   <StringTable>
@@ -3613,12 +3613,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_BTN_FLIP_HOR</Label>
-    <String>選択した部分を水平に 反転します。</String>
+    <String>選択したパーツを水平に 反転します。</String>
   </StringTable>
 
   <StringTable>
     <Label>SHIP_DESIGNER_BTN_FLIP_VERT</Label>
-    <String>選択した部分を垂直に 反転します。</String>
+    <String>選択したパーツを垂直に 反転します。</String>
   </StringTable>
 
   <StringTable>
@@ -3748,7 +3748,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_CATEGORY_Medium</Label>
-    <String>やや高</String>
+    <String>中型</String>
   </StringTable>
 
   <StringTable>
@@ -4061,7 +4061,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EDIT_PALLETE_TITLE_LABLE</Label>
-    <String>選択した部分を 編集します。</String>
+    <String>選択したパーツを 編集します。</String>
   </StringTable>
 
   <StringTable>
@@ -4071,12 +4071,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MOVMENT_PALLETE_TITLE_LABEL</Label>
-    <String>アニメーションモーション</String>
+    <String>移動アニメーション</String>
   </StringTable>
 
   <StringTable>
     <Label>SIZEING_PALLETE_TITLE_LABEL</Label>
-    <String>アニメーションスケール</String>
+    <String>拡大縮小アニメーション</String>
   </StringTable>
 
   <StringTable>
@@ -4101,7 +4101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANETARY_SPONSOR_LABEL</Label>
-    <String>惑星の支援元</String>
+    <String>支援元の惑星</String>
   </StringTable>
 
   <StringTable>
@@ -4146,7 +4146,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SPONSOR_MANUFACTURING_LABEL</Label>
-    <String>製造利用可能</String>
+    <String>利用可能な製造力</String>
   </StringTable>
 
   <StringTable>
@@ -4176,7 +4176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SPONSOR_PROVIDES_LABEL</Label>
-    <String>宇宙船製造提供</String>
+    <String>造船への製造力</String>
   </StringTable>
 
   <StringTable>
@@ -4341,7 +4341,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DECISION_REACHED_LABEL</Label>
-    <String>決定に到達</String>
+    <String>決定済み</String>
   </StringTable>
 
   <StringTable>
@@ -4641,7 +4641,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>VICTORY_STATUS_LABEL</Label>
-    <String>勝利条件</String>
+    <String>勝利への進捗</String>
   </StringTable>
 
   <StringTable>
@@ -4691,7 +4691,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Conquest_Requirement_1_Label</Label>
-    <String>征服勝利の達成には残りの 文明%iつを倒す必要がある</String>
+    <String>征服勝利までに 倒す必要がある文明は 残り%iつです。</String>
   </StringTable>
 
   <StringTable>
@@ -4706,17 +4706,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Tech_Requirement_1_Label</Label>
-    <String>ビヨンド・モータリティの アンロックが必要</String>
+    <String>ビヨンド・モータリティの アンロックが必要です。</String>
   </StringTable>
 
   <StringTable>
     <Label>Tech_Requirement_2_Label</Label>
-    <String>プリカーサーの知力の アンロックが必要</String>
+    <String>プリカーサーの知力の アンロックが必要です。</String>
   </StringTable>
 
   <StringTable>
     <Label>Tech_Requirement_3_Label</Label>
-    <String>文化の親和性の アンロックが必要</String>
+    <String>文化の親和性の アンロックが必要です。</String>
   </StringTable>
 
   <StringTable>
@@ -4756,7 +4756,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Diplomatic_Requirement_1_Label</Label>
-    <String>同盟勝利の達成には更に %iつの文明との 同盟関係が必要</String>
+    <String>同盟勝利にはあと%iつの 文明と同盟を 結ぶ必要があります。</String>
   </StringTable>
 
   <StringTable>
@@ -4776,7 +4776,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>United_Planets_Requirement_2_Label</Label>
-    <String>%iつの主要文明が 惑星連合に反抗しており、 惑星連合勝利の 達成にはこれらの 排除が必要</String>
+    <String>%iつの主要文明が 惑星連合に 反抗しています。 惑星連合勝利にはこれらの 文明を 排除する必要があります。</String>
   </StringTable>
 
   <StringTable>
@@ -4806,7 +4806,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Influence_Requirement_1_Label</Label>
-    <String>あなたの文化的影響力は 銀河の%i%%を支配するに 至っていない</String>
+    <String>勝利には、 文化の影響力で 銀河をさらに %i%%支配する 必要があります。</String>
   </StringTable>
 
   <StringTable>
@@ -4886,7 +4886,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Battle_Viewer_Shots_Fired_Label</Label>
-    <String>砲撃</String>
+    <String>発射数</String>
   </StringTable>
 
   <StringTable>
@@ -4936,7 +4936,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Battle_Viewer_Defender_Label</Label>
-    <String>防衛</String>
+    <String>防衛側</String>
   </StringTable>
 
   <StringTable>
@@ -4976,7 +4976,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Battle_Viewer_Resolve_ToolTip_Label</Label>
-    <String>戦闘を終了して分析</String>
+    <String>戦闘を決着させる</String>
   </StringTable>
 
   <StringTable>
@@ -5106,7 +5106,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DESIGNINGSHIPS</Label>
-    <String>エンジニアリング艦</String>
+    <String>艦船を設計中</String>
   </StringTable>
 
   <StringTable>
@@ -5351,7 +5351,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BattlePrediction_LowRisk</Label>
-    <String>[ICON=Battle_Green] [COLOR=Green]勝算[/COLOR]</String>
+    <String>[ICON=Battle_Green] [COLOR=Green]勝利濃厚[/COLOR]</String>
   </StringTable>
 
   <StringTable>
@@ -5366,7 +5366,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BattlePrediction_HighRisk</Label>
-    <String>[ICON=Battle_Red] [COLOR=BrightRed]敗色[/COLOR]</String>
+    <String>[ICON=Battle_Red] [COLOR=BrightRed]敗北濃厚[/COLOR]</String>
   </StringTable>
 
   <StringTable>
@@ -5491,7 +5491,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LivingPlayers</Label>
-    <String>生きているプレイヤー:</String>
+    <String>残存プレイヤー:</String>
   </StringTable>
 
   <StringTable>
@@ -5873,7 +5873,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CLOSEBUTTON</Label>
-    <String>近い</String>
+    <String>閉じる</String>
   </StringTable>
 
   <StringTable>
@@ -6038,7 +6038,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BENEVOLENT_LABEL</Label>
-    <String>慈悲深い</String>
+    <String>慈悲</String>
   </StringTable>
 
   <StringTable>
@@ -6258,7 +6258,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FLEETREMOVESHIP</Label>
-    <String>艦船を削除</String>
+    <String>艦船を外す</String>
   </StringTable>
 
   <StringTable>
@@ -6288,7 +6288,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FLEETTOOLTIP_SPECIAL</Label>
-    <String>専門</String>
+    <String>特殊</String>
   </StringTable>
 
   <StringTable>
@@ -6528,7 +6528,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TAXESSPENDINGRATIOLABEL</Label>
-    <String>税金の 徴収/上限:</String>
+    <String>徴税額/上限:</String>
   </StringTable>
 
   <StringTable>
@@ -6878,7 +6878,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAINLISTSHIPFILTER_Fun</Label>
-    <String>ファン</String>
+    <String>楽しい</String>
   </StringTable>
 
   <StringTable>
@@ -6943,7 +6943,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SATURATION_LABEL</Label>
-    <String>飽和:</String>
+    <String>彩度:</String>
   </StringTable>
 
   <StringTable>
@@ -7113,7 +7113,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CONTEXT_SHIPSPECIAL</Label>
-    <String>専門:</String>
+    <String>特殊:</String>
   </StringTable>
 
   <StringTable>
@@ -7178,7 +7178,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DURATION_LABEL</Label>
-    <String>間隔:</String>
+    <String>期間:</String>
   </StringTable>
 
   <StringTable>
@@ -7453,7 +7453,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DISSENTLABEL</Label>
-    <String>反抗:</String>
+    <String>不満:</String>
   </StringTable>
 
   <StringTable>
@@ -7666,7 +7666,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NEED_SHIPYARD_TOOLTIP</Label>
-    <String>造船所を建造して[BR]造船に アクセスします。</String>
+    <String>造船所を建造すると [BR]艦船を 建造できるようになります。</String>
   </StringTable>
 
   <StringTable>
@@ -7776,7 +7776,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PODS_EVENT_MERC_LABEL</Label>
-    <String>素晴らしい! 入植者は全員、 このさやに 「紹介」させろ!</String>
+    <String>素晴らしい! 入植者全員と、 このさやを 「引き合わせる」ことを 義務づけろ!</String>
   </StringTable>
 
   <StringTable>
@@ -7811,7 +7811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SWAMPED_EVENT_NEUTRAL_BONUS</Label>
-    <String>プリカーサーの船を無償で 入手、 人口上限-25%、 惑星の大部分が水没する。</String>
+    <String>プリカーサーの船を無償で 入手、 -25% 人口上限、 惑星の大部分が水没する。</String>
   </StringTable>
 
   <StringTable>
@@ -7831,7 +7831,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GOLDEN_AGE_EVENT_DESC_LABEL</Label>
-    <String>銀河全体に黄金時代が 訪れました。 商業は活況を呈し、 あらゆる帝国の市民の 生活水準はかつてない 速さで向上し、 税収は最も 楽観的な予測さえ 上回っています。 一流の 経済専門家によれば、 これが新たな常態であり、 何かがうまくいかなくなることなどありえないそうです。 (経済+20%)</String>
+    <String>銀河全体に黄金時代が 訪れました。 商業は活況を呈し、 あらゆる帝国の市民の 生活水準はかつてない 速さで向上し、 税収は最も 楽観的な予測さえ 上回っています。 一流の 経済専門家によれば、 これが新たな常態であり、 何かがうまくいかなくなることなどありえないそうです。 (+20% 経済)</String>
   </StringTable>
 
   <StringTable>
@@ -7841,7 +7841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHADES_INFRARED_EVENT_DESC_LABEL</Label>
-    <String>数人の考古学者が古代の 小説を発掘しました。 翻訳してみると、 あまりに 官能的な内容だったため、 研究者たちはこれを売れば 夢にも思わなかったほどの 大金持ちになれるとすぐに 気づきました。 予想どおり、 小説はたちまち大 ヒットとなり、 いまや 既知のあらゆる言語で 出版されています。 予想外だったのは、 最近になって銀河中で 出生率が 急上昇していることです。 (成長+50%)</String>
+    <String>数人の考古学者が古代の 小説を発掘しました。 翻訳してみると、 あまりに 官能的な内容だったため、 研究者たちはこれを売れば 夢にも思わなかったほどの 大金持ちになれるとすぐに 気づきました。 予想どおり、 小説はたちまち大 ヒットとなり、 いまや 既知のあらゆる言語で 出版されています。 予想外だったのは、 最近になって銀河中で 出生率が 急上昇していることです。 (+50% 成長)</String>
   </StringTable>
 
   <StringTable>
@@ -7896,12 +7896,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>OUTBREAK_EVENT_BENEV_LABEL</Label>
-    <String>ウイルスを根絶しろ。 得られるものが何であれ、 1人の命でも失われれば 多すぎる。</String>
+    <String>ウイルスを根絶しろ。 どんな利益があろうと、 犠牲者を1人も 出してはならない。</String>
   </StringTable>
 
   <StringTable>
     <Label>OUTBREAK_EVENT_BENEV_BONUS</Label>
-    <String>+20 慈悲、 影響を受けた惑星に +10% 研究</String>
+    <String>+20 慈悲、 +10% 研究(対象の惑星)</String>
   </StringTable>
 
   <StringTable>
@@ -7911,7 +7911,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>OUTBREAK_EVENT_NEUTRAL_BONUS</Label>
-    <String>+10 実用主義、 影響を受けた惑星で +50% 研究、 -20% 成長</String>
+    <String>+10 実用主義、 +50% 研究、 -20% 成長(いずれも対象の 惑星)</String>
   </StringTable>
 
   <StringTable>
@@ -7955,7 +7955,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CANNOT_RUSH_COMPLETED_TOOLTIP</Label>
-    <String>アイテムは既に 完了する[BR]準備ができています。</String>
+    <String>この項目は既に [BR]完了できる状態です。</String>
   </StringTable>
 
   <StringTable>
@@ -8155,12 +8155,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>IMPROVEMENT_TOOLTIP_FREE_AWARD_TYPE_FORMAT</Label>
-    <String>(コロニーに %d個の無料の[BR]通常施設が 利用可能) %s</String>
+    <String>(コロニーでは通常施設を %d個[BR]無料で利用可能) %s</String>
   </StringTable>
 
   <StringTable>
     <Label>IMPROVEMENT_TOOLTIP_FREE_AWARD_PLURAL_TYPE_FORMAT</Label>
-    <String>(コロニーに %d個の無料の[BR]通常施設が 利用可能) %s</String>
+    <String>(コロニーでは通常施設を %d個[BR]無料で利用可能) %s</String>
   </StringTable>
 
   <StringTable>
@@ -8235,7 +8235,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EXPLORE_ACTION_LABEL</Label>
-    <String>探検</String>
+    <String>探検中</String>
   </StringTable>
 
   <StringTable>
@@ -8245,7 +8245,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GUARD_ACTION_LABEL</Label>
-    <String>防衛</String>
+    <String>防衛中</String>
   </StringTable>
 
   <StringTable>
@@ -8255,7 +8255,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MOVE_ACTION_LABEL</Label>
-    <String>移動</String>
+    <String>移動中</String>
   </StringTable>
 
   <StringTable>
@@ -8315,7 +8315,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CONSTRUCT_ERROR_CANNOTBUILDINASTEROIDS</Label>
-    <String>小惑星には 建造できません。</String>
+    <String>小惑星帯の中には 建造できません。</String>
   </StringTable>
 
   <StringTable>
@@ -8345,7 +8345,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CONSTRUCT_ERROR_NOTENOUGHADMINISTRATION</Label>
-    <String>管理者が足りません。 [BR]%d/%d</String>
+    <String>行政官が足りません。 [BR]%d/%d</String>
   </StringTable>
 
   <StringTable>
@@ -8355,7 +8355,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RAID_ERROR_NOTRADEROUTES</Label>
-    <String>貿易ルートに移動して 襲撃します。</String>
+    <String>襲撃するには 貿易ルート上に 移動してください。</String>
   </StringTable>
 
   <StringTable>
@@ -8400,7 +8400,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LOBBY_QUERY_FAILED</Label>
-    <String>ロビーのクエリに 失敗しました。</String>
+    <String>ロビー一覧の取得に 失敗しました。</String>
   </StringTable>
 
   <StringTable>
@@ -8445,7 +8445,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PEER_TO_PEER_CONNECTION_FAILED_DESTINATION_NOT_LOGGED_IN</Label>
-    <String>ピアツーピア接続に 失敗:[BR]相手に ログインしていません。 [BR]ホストは マルチプレイヤー 画面から[BR]セッションを 復元して、 最後の [BR]セーブからゲームを 再開できます。 [BR]プレイヤーはAIに 置き換えます。</String>
+    <String>ピアツーピア接続に 失敗しました。 [BR]接続先が ログインしていません。 [BR]ホストは マルチプレイヤー 画面から[BR]セッションを 復元して、 最後の [BR]セーブからゲームを 再開できます。 [BR]プレイヤーのAIへの 置き換えを試みています。</String>
   </StringTable>
 
   <StringTable>
@@ -8620,7 +8620,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_SCALE_PROPORTIONALLY</Label>
-    <String>スケールの拡大縮小</String>
+    <String>比率を保って拡大縮小</String>
   </StringTable>
 
   <StringTable>
@@ -8700,7 +8700,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SnathiLostScoutAnomoly_Dec</Label>
-    <String>テランの艦船に 到着すると、 ほぼ無傷だと[BR]分かった。 我々の回収クルーは非常に [BR]短時間で艦船を 稼働させた。 どうやら乗組員が [BR]死亡したことで、 艦船を閉じ込めていた [BR]エネルギーフィールドが 消滅したようだ。</String>
+    <String>テランの艦船に到着し、 ほぼ無傷だと [BR]確認しました。 我々の回収班は、 驚くほど[BR]短時間で艦船を 稼働させました。 乗組員の[BR]死亡後、 艦船を閉じ込めていた [BR]エネルギーフィールドが 消滅したようです。</String>
   </StringTable>
 
   <StringTable>
@@ -8830,17 +8830,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DESIGNER_TOOLTIP_MISSING_REQUIRED_COMPONENT_TYPE</Label>
-    <String>船種の部品が必要</String>
+    <String>指定種別の部品が必要</String>
   </StringTable>
 
   <StringTable>
     <Label>DESIGNER_TOOLTIP_PRECLUDED_COMPONENT</Label>
-    <String>部品に妨げられている</String>
+    <String>併用不可の部品あり</String>
   </StringTable>
 
   <StringTable>
     <Label>DESIGNER_TOOLTIP_PRECLUDED_COMPONENT_TYPE</Label>
-    <String>船種の部品に 妨げられている</String>
+    <String>指定種別の部品と併用不可</String>
   </StringTable>
 
   <StringTable>
@@ -8850,7 +8850,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DESIGNER_TOOLTIP_PRECLUDED_STAT</Label>
-    <String>除外された統計</String>
+    <String>併用不可の能力値</String>
   </StringTable>
 
   <StringTable>
@@ -9090,7 +9090,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CANNOT_RUSH_ALREADY_RUSHED</Label>
-    <String>このターンはすでに 即時完了を使用しました。</String>
+    <String>このターンは既に ラッシュを使用しました。</String>
   </StringTable>
 
   <StringTable>
@@ -9170,12 +9170,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STATTOOLTIP_BREAKDOWN_SOCIAL_LABEL</Label>
-    <String>[ICON=StatTooltipBreakdown_Social_Icon] [COLOR=UIDefaultHighlight]社交[/COLOR]</String>
+    <String>[ICON=StatTooltipBreakdown_Social_Icon] [COLOR=UIDefaultHighlight]社会[/COLOR]</String>
   </StringTable>
 
   <StringTable>
     <Label>STATTOOLTIP_BREAKDOWN_SOCIAL_LABEL_NONCOLORIZED</Label>
-    <String>[ICON=StatTooltipBreakdown_Social_Icon] 社交</String>
+    <String>[ICON=StatTooltipBreakdown_Social_Icon] 社会</String>
   </StringTable>
 
   <StringTable>
@@ -9225,7 +9225,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>GOVERN_PLANET_WAIT_UPGRADE</Label>
-    <String>惑星がいっぱいになるまで [BR]アップグレードしない</String>
+    <String>惑星の建設用タイルが 埋まるまで [BR]アップグレードしない</String>
   </StringTable>
 
   <StringTable>
@@ -9280,7 +9280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANET_WND_NO_TILE_FEATURE_DESCRIPTION</Label>
-    <String>大体の建設に適した 平坦な耕作地で、 突出した要素はない。</String>
+    <String>ほとんどの施設を 建てられる平坦な 耕作地だが、 特に目立った特徴はない。</String>
   </StringTable>
 
   <StringTable>
@@ -9295,12 +9295,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EJECT_ERROR_UPGRADING</Label>
-    <String>アップグレード</String>
+    <String>アップグレード中</String>
   </StringTable>
 
   <StringTable>
     <Label>Upgrading</Label>
-    <String>アップグレード</String>
+    <String>アップグレード中</String>
   </StringTable>
 
   <StringTable>
@@ -9560,7 +9560,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLAYER_NOT_FOREIGN</Label>
-    <String>このプレイヤーは 宣戦布告の条件を 満たしていません。</String>
+    <String>このプレイヤーへの 宣戦布告に必要な条件を 満たしていません。</String>
   </StringTable>
 
   <StringTable>
@@ -9595,7 +9595,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NO_DECLARE_WAR_THEIR_GOVERNMENT</Label>
-    <String>彼らは現政府に 宣戦布告できません。</String>
+    <String>相手の現在の政体では 宣戦布告できません。</String>
   </StringTable>
 
   <StringTable>
@@ -9610,7 +9610,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ERROR_PLANET_NOT_COLONIZABLE</Label>
-    <String>この惑星は 植民不可能です。 [BR]死の惑星に我々の種族は 住めません。 [BR]クラス1以上の惑星を [BR]選択してください。</String>
+    <String>この惑星は コロニー化できません。 [BR]死の惑星に我々の種族は 住めません。 [BR]クラス1以上の惑星を [BR]選択してください。</String>
   </StringTable>
 
   <StringTable>
@@ -9720,7 +9720,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ERROR_QUEUE_ORDER_CHANGE_VIOLATES_REQUIREMENTS</Label>
-    <String>再オーダーすると アイテム要件に [BR]違反します。</String>
+    <String>順序を変えると項目の 要件を [BR]満たせなくなります。</String>
   </StringTable>
 
   <StringTable>
@@ -9870,12 +9870,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STAT_BREAKDOWN_TradeRouteInitiator</Label>
-    <String>[ICON=Stat_Blank_Icon] 創始者</String>
+    <String>[ICON=Stat_Blank_Icon] 開設者</String>
   </StringTable>
 
   <StringTable>
     <Label>STAT_BREAKDOWN_TradeRouteRaided</Label>
-    <String>[ICON=Stat_Blank_Icon] 襲撃中</String>
+    <String>[ICON=Stat_Blank_Icon] 被襲撃中</String>
   </StringTable>
 
 
@@ -9961,7 +9961,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ZOOM_FIT_LABEL</Label>
-    <String>フィットするようにズーム</String>
+    <String>全体を表示</String>
   </StringTable>
 
   <StringTable>
@@ -10021,7 +10021,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_EXPLORATION</Label>
-    <String>視界(戦争の霧の クリア状況)を [BR]共有します。</String>
+    <String>戦場の霧が晴れた範囲を [BR]互いに共有します。</String>
   </StringTable>
 
   <StringTable>
@@ -10031,27 +10031,27 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_CULTURAL</Label>
-    <String>文化を共有することで、 両文明の毎ターンの 影響力に25%の ボーナスを与えます。</String>
+    <String>文化を共有すると、 両文明が毎ターン+25% 影響力のボーナスを 得ます。</String>
   </StringTable>
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_FREETRADE</Label>
-    <String>市場を共有することで、 両文明の財産に25%の ボーナスを与えます。</String>
+    <String>市場を共有すると、 両文明が+25% 財産のボーナスを得ます。</String>
   </StringTable>
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_SLAVE</Label>
-    <String>奴隷市場の開設に 同意することで、 相手の文明のコロニーの 製造と財産に25%の ボーナスを与えます。</String>
+    <String>奴隷市場の開設に 同意すると、 相手の文明のコロニーに +25% 製造・財産のボーナスを 与えます。</String>
   </StringTable>
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_ResearchTradeTreaty</Label>
-    <String>テクノロジーを 共有することで、 両文明の研究に25%の ボーナスを与えます。</String>
+    <String>テクノロジーを 共有すると、 両文明が+25% 研究のボーナスを得ます。</String>
   </StringTable>
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_STRATEGICRESOURCE</Label>
-    <String>戦略資源の所有者の 代わりに、 [BR]他の文明がその資源の 一部を [BR]使えるようにします。</String>
+    <String>戦略資源の一部を、 [BR]所有者に代わって 相手文明が [BR]使えるようにします。</String>
   </StringTable>
 
   <StringTable>
@@ -10131,7 +10131,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DIPLOMACY_MOOD_OVERJOYED</Label>
-    <String>近い</String>
+    <String>親密</String>
   </StringTable>
 
   <StringTable>
@@ -10141,7 +10141,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DIPLOMACY_MOOD_WARM</Label>
-    <String>熱心</String>
+    <String>好意的</String>
   </StringTable>
 
   <StringTable>
@@ -10286,7 +10286,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>VOTE_FAILED_LABEL</Label>
-    <String>投票は 可決されませんでした!</String>
+    <String>決議案は否決されました!</String>
   </StringTable>
 
   <StringTable>
@@ -10306,7 +10306,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVADED_CONFIRM_TITLE</Label>
-    <String>惑星を侵攻します。</String>
+    <String>惑星が侵攻を 受けています。</String>
   </StringTable>
 
   <StringTable>
@@ -10492,7 +10492,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_CATEGORY_UnitedEarth</Label>
-    <String>地球連合</String>
+    <String>ユナイテッド・アース</String>
   </StringTable>
 
   <StringTable>
@@ -10622,7 +10622,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CANNOT_TRADE_EMBARGO</Label>
-    <String>貿易禁輸措置が 実施されています。</String>
+    <String>禁輸措置が 実施されています。</String>
   </StringTable>
 
   <StringTable>
@@ -10637,7 +10637,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CANNOT_ATTACK_NEED_ATTACK_SHIPS</Label>
-    <String>惑星は防衛されています。 攻撃艦で防衛を 破壊してください。</String>
+    <String>惑星は防衛されています。 攻撃艦で守りを 突破してください。</String>
   </StringTable>
 
   <StringTable>
@@ -10942,7 +10942,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAX_SPONORS_REACHED_WARNING_MESSAGE</Label>
-    <String>造船所ごとに支援元は 最大%dつ[BR]までしか割り 当てらないため、 [BR]別の支援元を 割り当てられません。</String>
+    <String>造船所ごとの支援元は 最大%dつ[BR]までです。 [BR]これ以上は 割り当てられません。</String>
   </StringTable>
 
   <StringTable>
@@ -10952,7 +10952,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SINGLE_MILITARY_TOOLTIP_TITLE</Label>
-    <String>製造利用可能</String>
+    <String>利用可能な製造力</String>
   </StringTable>
 
   <StringTable>
@@ -10977,7 +10977,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIPYARD_SPONSOR_TOOLTIP_MANUFACTURING_LABEL</Label>
-    <String>製造を提供</String>
+    <String>製造力の供給</String>
   </StringTable>
 
   <StringTable>
@@ -11147,7 +11147,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_ART_LABEL</Label>
-    <String>アーティファクト:</String>
+    <String>外観:</String>
   </StringTable>
 
   <StringTable>
@@ -11172,7 +11172,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_SYSTEMOUTOFBOUNDS_TITLE</Label>
-    <String>星系が境界外</String>
+    <String>天体が境界外</String>
   </StringTable>
 
   <StringTable>
@@ -11227,7 +11227,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_VALIDATION_NOHABITABLEPLANETS_MESSAGE</Label>
-    <String>このマップには スポーン地点が 1つ[BR]または少ないため、 充分な数の[BR]プレイヤーが スポーンされません。 [BR]居住可能な惑星または 星系を[BR]少なくとも 2つ追加してください。</String>
+    <String>このマップには開始地点が [BR]1つ以下しかないため、 [BR]必要な人数で 開始できません。 [BR]居住可能な惑星または 星系を[BR]少なくとも 2つ追加してください。</String>
   </StringTable>
 
   <StringTable>
@@ -11237,7 +11237,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_VALIDATION_SHIPSWITHOUTOWNER_MESSAGE</Label>
-    <String>このマップには所有者が 居ない[BR]艦船が 1隻以上存在します。 [BR]そのため、 キャンペーンでは [BR]出現しません。 各艦船のオーナーを [BR]選択してください。</String>
+    <String>このマップには 所有者がいない[BR]艦船が 1隻以上あります。 [BR]その艦船は キャンペーンに [BR]出現しません。 各艦船の所有者を [BR]選択してください。</String>
   </StringTable>
 
   <StringTable>
@@ -11307,7 +11307,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_FACING_LABEL</Label>
-    <String>フェイシング:</String>
+    <String>向き:</String>
   </StringTable>
 
   <StringTable>
@@ -11342,7 +11342,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAPEDITOR_CAMPAIGN_DATA_FULL_DESCRIPTION</Label>
-    <String>カスタムシナリオデータに アクセス[BR]するには、 データが 配置されている[BR]対応する シナリオを選択すると [BR]マップエディターに [BR]読み込まれます。</String>
+    <String>カスタムシナリオデータを [BR]使用するには、 データを含む[BR]シナリオを 選択してください。 [BR]マップエディターに データが [BR]読み込まれます。</String>
   </StringTable>
 
   <StringTable>
@@ -11482,7 +11482,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANET_CLASS_FANTASTIC_SHORT</Label>
-    <String>良い</String>
+    <String>優良</String>
   </StringTable>
 
   <StringTable>
@@ -11512,12 +11512,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>OutreachTier_Dec</Label>
-    <String>慈悲深いの文明は銀河を 平和的に[BR]探索し コロニー化できると信じ、 [BR]アウトリーチはそれを 実現する[BR]ために 必要なツールを 提供します。</String>
+    <String>慈悲の文明は、 平和的に銀河を[BR]探索し コロニー化できると 信じる。 [BR]アウトリーチは、 その実現に[BR]必要な手段を 与える。</String>
   </StringTable>
 
   <StringTable>
     <Label>AffinityTier_Dec</Label>
-    <String>慈悲深き文明は、 人々や遭遇する[BR]文明との 深い親和性を通じて、 [BR]ほぼ全ての内紛を 回避できます。</String>
+    <String>慈悲の文明は、 自国の民や[BR]出会った 文明と深い親和性を築き、 [BR]ほぼすべての内紛を 回避できる。</String>
   </StringTable>
 
   <StringTable>
@@ -11634,12 +11634,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Campaign_01_Scenario_02_Description</Label>
-    <String>反撃が開始されました。 敵の領域を攻撃します。 [BR]我々の 持つ全兵器がそこへ 向かっています。 [BR]我々の部隊の 指揮をお願いします。</String>
+    <String>反撃が始まりました。 敵の領域を攻撃します。 [BR]全戦力がそこへ 向かっています。 [BR]部隊の 指揮をお願いします。</String>
   </StringTable>
 
   <StringTable>
     <Label>Campaign_01_Scenario_02_ShortDescription</Label>
-    <String>反撃が開始されました。 敵の領域を攻撃します。 [BR]我々の 持つ全兵器がそこへ 向かっています。 [BR]我々の部隊の 指揮をお願いします。</String>
+    <String>反撃が始まりました。 敵の領域を攻撃します。 [BR]全戦力がそこへ 向かっています。 [BR]部隊の 指揮をお願いします。</String>
   </StringTable>
 
   <StringTable>
@@ -11664,12 +11664,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Campaign_01_Scenario_04_Description</Label>
-    <String>ドレンジンが帰ってきた。</String>
+    <String>またドレンジンが 戻ってきた。</String>
   </StringTable>
 
   <StringTable>
     <Label>Campaign_01_Scenario_04_ShortDescription</Label>
-    <String>ドレンジンが帰ってきた。</String>
+    <String>またドレンジンが 戻ってきた。</String>
   </StringTable>
 
   <StringTable>
@@ -11679,12 +11679,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Campaign_02_Scenario_01_Description</Label>
-    <String>困難な勢力を 倒す腕試しができる[BR]シンプルな単独シナリオです。</String>
+    <String>強敵を 倒せるか腕試しするための [BR]シンプルな単独 シナリオです。</String>
   </StringTable>
 
   <StringTable>
     <Label>Campaign_02_Scenario_01_ShortDescription</Label>
-    <String>困難な勢力を 倒す腕試しができる[BR]シンプルな単独シナリオです。</String>
+    <String>強敵を 倒せるか腕試しするための [BR]シンプルな単独 シナリオです。</String>
   </StringTable>
 
   <StringTable>
@@ -11846,7 +11846,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INFORMATION_WARFARE_DESCRIPTION</Label>
-    <String>非常に高コストだが惑星を 無傷の[BR]まま保存し、 生き残った人口で [BR]運営させたい場合に 役立つ。</String>
+    <String>非常に高くつくが、 惑星を無傷で[BR]確保し、 生き残った住民に[BR]運営を 続けさせたい場合に 役立つ。</String>
   </StringTable>
 
   <StringTable>
@@ -11868,7 +11868,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANETARY_BOMBARDMENT_DESCRIPTION</Label>
-    <String>近くの小惑星を惑星の 表面に[BR]衝突させる。 決意は弱まるものの[BR]後に 市民の不幸を 招くことになる。 [BR]しかし、 比較的安価である。</String>
+    <String>近くの小惑星を惑星の 地表に[BR]衝突させる。 抵抗の意志をくじくが、 [BR]後に住民の不満が 高まる。 [BR]費用は比較的安い。</String>
   </StringTable>
 
   <StringTable>
@@ -11879,7 +11879,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TIDAL_DISRUPTION_DESCRIPTION</Label>
-    <String>非常に 高コストなオプションで、 [BR]ダメージが少なく残りの 人口を[BR]脅して従わせる。</String>
+    <String>非常に高くつくが、 [BR]被害を 抑えつつ生き残った住民を [BR]衝撃で従わせる。</String>
   </StringTable>
 
   <StringTable>
@@ -11910,7 +11910,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Invasion_Viewer_Defender_Label</Label>
-    <String>防衛</String>
+    <String>防衛側</String>
   </StringTable>
 
   <StringTable>
@@ -11920,7 +11920,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Invasion_Viewer_Resolve_ToolTip_Label</Label>
-    <String>侵攻を終了し分析</String>
+    <String>侵攻を決着させる</String>
   </StringTable>
 
   <StringTable>
@@ -11955,7 +11955,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>WAITBUTTON</Label>
-    <String>待った</String>
+    <String>待機</String>
   </StringTable>
 
   <StringTable>
@@ -12065,7 +12065,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_LOG_SURFACE_DESTROYED</Label>
-    <String>破壊された表面</String>
+    <String>地表が破壊された</String>
   </StringTable>
 
   <StringTable>
@@ -12095,7 +12095,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DEFENDER_TITLE</Label>
-    <String>防衛</String>
+    <String>防衛側</String>
   </StringTable>
 
   <StringTable>
@@ -12135,7 +12135,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_INITIATION_TRANSPORTS</Label>
-    <String>輸送:</String>
+    <String>輸送艦:</String>
   </StringTable>
 
   <StringTable>
@@ -12155,7 +12155,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CUSTOM_FACTION_WND_OVERVIEW_DESCRIPTION</Label>
-    <String>あなたの 文明はどれですか?</String>
+    <String>どんな文明ですか?</String>
   </StringTable>
 
   <StringTable>
@@ -12360,12 +12360,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CUSTOM_FACTION_WND_PERSONALITY_TRAITS_HEADER</Label>
-    <String>キャラクター特性</String>
+    <String>性格特性</String>
   </StringTable>
 
   <StringTable>
     <Label>CUSTOM_FACTION_WND_PERSONALITY_TRAITS_SUBTEXT</Label>
-    <String>この文明を説明するのに 使用できる[BR]全ての 性格特性を選択します。</String>
+    <String>この文明に 当てはまる[BR]性格特性をすべて選択します。</String>
   </StringTable>
 
   <StringTable>
@@ -12375,7 +12375,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CUSTOM_FACTION_WND_PERSONALITY_PRIORITIES_SUBTEXT</Label>
-    <String>次の優先順位を、 この文明に[BR]とっての 重要度順に並べます。</String>
+    <String>次の項目を、 この文明に[BR]とっての 重要度順に並べます。</String>
   </StringTable>
 
   <StringTable>
@@ -12560,7 +12560,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_CONQUERED_MESSAGE</Label>
-    <String>%s は %sを %sから 取得しました。</String>
+    <String>%sが%sを %sから奪取しました。</String>
   </StringTable>
 
   <StringTable>
@@ -12580,7 +12580,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_REPORT_SURVIVING_POPULATION</Label>
-    <String>生存した人口:</String>
+    <String>生存者数:</String>
   </StringTable>
 
   <StringTable>
@@ -12640,7 +12640,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_MATERIAL_Brushed_Adamantium</Label>
-    <String>ブラッシュドアダマンティウム</String>
+    <String>ブラッシュドアダマンチウム</String>
   </StringTable>
 
   <StringTable>
@@ -12775,7 +12775,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ONYX_MATERIAL_02_NAME</Label>
-    <String>オニキス・アダマンティウム</String>
+    <String>オニキス・アダマンチウム</String>
   </StringTable>
 
   <StringTable>
@@ -13235,7 +13235,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Ship_Color_Relic</Label>
-    <String>レリック</String>
+    <String>遺物</String>
   </StringTable>
 
   <StringTable>
@@ -13250,7 +13250,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Ship_Color_Relic_Approval</Label>
-    <String>支持の遺物</String>
+    <String>支持率の遺物</String>
   </StringTable>
 
   <StringTable>
@@ -13275,17 +13275,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PersonalityType_Desc_Benevolent</Label>
-    <String>善意のイデオロギーの [BR]選択を支持する。</String>
+    <String>慈悲のイデオロギーに 沿う[BR]選択を好む。</String>
   </StringTable>
 
   <StringTable>
     <Label>PersonalityType_Neutral</Label>
-    <String>[ICON=Pragmatic_Icon] 実用主義的</String>
+    <String>[ICON=Pragmatic_Icon] 実用主義</String>
   </StringTable>
 
   <StringTable>
     <Label>PersonalityType_Desc_Neutral</Label>
-    <String>実用主義的な イデオロギーの[BR]選択を 支持する。</String>
+    <String>実用主義のイデオロギーに 沿う[BR]選択を好む。</String>
   </StringTable>
 
   <StringTable>
@@ -13295,7 +13295,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PersonalityType_Desc_Merciless</Label>
-    <String>悪意的なイデオロギーの [BR]選択を支持する。</String>
+    <String>悪意のイデオロギーに 沿う[BR]選択を好む。</String>
   </StringTable>
 
   <StringTable>
@@ -13365,7 +13365,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PersonalityType_Desc_Scientific</Label>
-    <String>テクノロジーの研究と [BR]貿易を優先する。</String>
+    <String>テクノロジーの研究と [BR]取引を優先する。</String>
   </StringTable>
 
   <StringTable>
@@ -13375,7 +13375,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PersonalityType_Desc_Diplomatic</Label>
-    <String>外交関係の有効性を 優先する。</String>
+    <String>外交交渉の成果を 重視する。</String>
   </StringTable>
 
   <StringTable>
@@ -13455,7 +13455,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>AIPriority_Desc_Diplomacy</Label>
-    <String>他文明や惑星連合との 戦争無き交流。</String>
+    <String>他文明や惑星連合との 平時の交流。</String>
   </StringTable>
 
   <StringTable>
@@ -13485,7 +13485,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>AIPriority_Desc_Influence</Label>
-    <String>支配圏の拡大と文化の 占拠。</String>
+    <String>支配圏の拡大と 文化による併合。</String>
   </StringTable>
 
   <StringTable>
@@ -13675,12 +13675,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>IsImmuneToInvasion0_Label</Label>
-    <String>惑星は通常戦争の影響を 受けません。</String>
+    <String>惑星は通常戦の影響を 受けません。</String>
   </StringTable>
 
   <StringTable>
     <Label>IsImmuneToInvasion1_Label</Label>
-    <String>惑星は情報戦争の影響を 受けません。</String>
+    <String>惑星は情報戦の影響を 受けません。</String>
   </StringTable>
 
   <StringTable>
@@ -13735,7 +13735,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Repeat_Queue_Label</Label>
-    <String>新たに指示をするまで [BR]この設計を 繰り返します。</String>
+    <String>次の指示があるまで[BR]この 設計の艦船を建造し 続けます。</String>
   </StringTable>
 
   <StringTable>
@@ -13895,7 +13895,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Campaign1_Objective_AgeOfWar_Dec</Label>
-    <String>テクノロジー 戦争時代に到達</String>
+    <String>戦争の時代に到達</String>
   </StringTable>
 
   <StringTable>
@@ -13910,12 +13910,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FACTION_INVASION_OF_PLANET</Label>
-    <String>{PLAYERFACTIONLONG}が {PLANETNAME}を侵攻中</String>
+    <String>{PLAYERFACTIONLONG}が{PLANETNAME}に侵攻中</String>
   </StringTable>
 
   <StringTable>
     <Label>FACTION_DEFENSE_OF_PLANET</Label>
-    <String>{PLAYERFACTIONLONG}が 我々の{PLANETNAME}を 侵攻しています!</String>
+    <String>{PLAYERFACTIONLONG}が我々の{PLANETNAME}に 侵攻しています!</String>
   </StringTable>
 
   <StringTable>
@@ -13985,7 +13985,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Ship_Behavior_Label</Label>
-    <String>艦船の役割は、 この艦船が [BR]戦闘中にどのように 行動するか、 [BR]また艦隊内の他の 艦船とどのように [BR]インタラクトするかを 決定します。</String>
+    <String>艦船の役割によって、 [BR]戦闘中の行動や、 [BR]艦隊内の他の艦船との [BR]連携方法が決まります。</String>
   </StringTable>
 
   <StringTable>
@@ -14000,12 +14000,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Starbase_Constructor_OnRoute_Label</Label>
-    <String>建設船のルート</String>
+    <String>移動中の建設船</String>
   </StringTable>
 
   <StringTable>
     <Label>Starbase_Constructor_Request_Label</Label>
-    <String>建設船をリクエスト</String>
+    <String>発注済みの建設船</String>
   </StringTable>
 
   <StringTable>
@@ -14020,7 +14020,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Starbase_Sponsor_Manufacturing_Label</Label>
-    <String>スポンサーの製造合計</String>
+    <String>支援元の総製造力</String>
   </StringTable>
 
   <StringTable>
@@ -14070,7 +14070,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Tooltip_Interceptor</Label>
-    <String>戦闘において、 迎撃機は敵の 支援[BR]船をできるだけ早く 撃破することを [BR]主な目標として、 価値が高く[BR]耐久力の 低い標的を探し出して [BR]破壊しようとします。</String>
+    <String>戦闘において、 迎撃機は敵の 支援[BR]艦をできるだけ早く 撃破することを [BR]主な目標として、 価値が高く[BR]耐久力の 低い標的を探し出して [BR]破壊しようとします。</String>
   </StringTable>
 
   <StringTable>
@@ -14120,7 +14120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ColonyListEntry_NoShipyard</Label>
-    <String>造船所なし</String>
+    <String>造船所を支援していない</String>
   </StringTable>
 
   <StringTable>
@@ -14185,7 +14185,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Designer_Hide_Tooltip</Label>
-    <String>一部を非表示</String>
+    <String>パーツを非表示</String>
   </StringTable>
 
   <StringTable>
@@ -14225,7 +14225,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INFLUENCE_TOOLTIP_RADIUS_LABEL</Label>
-    <String>[ICON=Stat_Influence_Icon] 自然な影響力の半径</String>
+    <String>[ICON=Stat_Influence_Icon] 基本影響半径</String>
   </StringTable>
 
   <StringTable>
@@ -14290,12 +14290,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>InvaderCasualtyRate</Label>
-    <String>侵攻側の損傷率</String>
+    <String>侵攻側の損耗率</String>
   </StringTable>
 
   <StringTable>
     <Label>DefenderCasualtyRate</Label>
-    <String>防御側の損傷率</String>
+    <String>防衛側の損耗率</String>
   </StringTable>
 
   <StringTable>
@@ -14495,7 +14495,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIP_DESIGNER_CATEGORY_MissileSupport1</Label>
-    <String>ミサイルの精度</String>
+    <String>ミサイルの命中率</String>
   </StringTable>
 
   <StringTable>
@@ -14675,7 +14675,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALERT_OtherResearchedVictoryTech</Label>
-    <String>%sが テクノロジー勝利に備えて %sを 研究している。</String>
+    <String>%sがテクノロジー勝利に 備えて%sの研究を 終えました。</String>
   </StringTable>
 
   <StringTable>
@@ -14685,7 +14685,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALERT_OtherGotMajorityAscensionCrystals</Label>
-    <String>%sが アセンション・クリスタルの大部分を 獲得し アセンション勝利圏内。</String>
+    <String>%sがアセンション・クリスタルの過半数を確保し、 アセンション勝利を 目指せるようになりました。</String>
   </StringTable>
 
   <StringTable>
@@ -14745,7 +14745,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DEFY_UP_CONFIRM_MESSAGE</Label>
-    <String>本当に惑星連合に 反抗しますか? 「結果」が 出るかもしれません。</String>
+    <String>本当に惑星連合に 反抗しますか? 報いを 受けるかもしれません。</String>
   </StringTable>
 
   <StringTable>
@@ -14795,7 +14795,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALERT_OtherCloseToInfluenceVictory</Label>
-    <String>%sは 影響力勝利から %ldターン離れました。</String>
+    <String>%sは影響力勝利まであと %ldターンです。</String>
   </StringTable>
 
   <StringTable>
@@ -15112,7 +15112,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RETIRE_MP_TOOLTIP</Label>
-    <String>マルチプレイヤーゲームからは[BR]退出できません。 [BR]メインメニューまたは 終了を[BR]クリックすると、 AIが代わりに[BR]ゲームを 制御できるようになります。</String>
+    <String>マルチプレイヤーゲームでは[BR]リタイアできません。 [BR]「メインメニュー」か「終了」を[BR]押すと、 AIがあなたに代わって [BR]プレイを続けます。</String>
   </StringTable>
 
   <StringTable>
@@ -15122,7 +15122,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RETIRE_CONFIRM_MSG</Label>
-    <String>リタイアすると ゲームから[BR]除外されます。 [BR]本当に リタイアしますか?</String>
+    <String>リタイアすると [BR]敗北扱いになります。 [BR]本当に リタイアしますか?</String>
   </StringTable>
 
   <StringTable>
@@ -15232,12 +15232,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EndGameSummarySubWnd_Label_MostValuableTechSold</Label>
-    <String>最も価値のある テクノロジーの売却</String>
+    <String>最高値で売った テクノロジー</String>
   </StringTable>
 
   <StringTable>
     <Label>EndGameSummarySubWnd_Label_MostValuableTechBought</Label>
-    <String>最も価値のある テクノロジーの購入</String>
+    <String>最高値で買った テクノロジー</String>
   </StringTable>
 
   <StringTable>
@@ -15262,7 +15262,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EndGameRankingSubWnd_Label_OverallScore</Label>
-    <String>総合評価</String>
+    <String>総合スコア</String>
   </StringTable>
 
   <StringTable>
@@ -15297,7 +15297,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EndGameRankingSubWnd_Label_PlanetsColonized</Label>
-    <String>植民した惑星</String>
+    <String>コロニー化した惑星</String>
   </StringTable>
 
   <StringTable>
@@ -15472,7 +15472,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>THULIUM_RESOURCE_DESCRIPTION</Label>
-    <String>ツリウムは密度を 変化させる[BR]珍しい性質を 持っているため、 [BR]キネティック兵器として 非常に[BR]価値があり、 貴重な建築材料でも [BR]ある。</String>
+    <String>ツリウムは密度を 変えられる[BR]珍しい性質を 持つため、 [BR]キネティック兵器の 材料として[BR]きわめて 有用で、 建材としても [BR]貴重である。</String>
   </StringTable>
 
   <StringTable>
@@ -15487,27 +15487,27 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CULTURE_RELIC_TOOLTIP_DESC_MSG</Label>
-    <String>文化の遺物はコロニーと 宇宙基地の[BR]影響力の 増大を促進します。</String>
+    <String>文化の遺物はコロニーと 宇宙基地の[BR]影響力の 伸びを高める。</String>
   </StringTable>
 
   <StringTable>
     <Label>ECONOMIC_RELIC_TOOLTIP_DESC_MSG</Label>
-    <String>経済の遺物はコロニーの [BR]総収入を増加させます。</String>
+    <String>経済の遺物はコロニーの [BR]総収入を増やす。</String>
   </StringTable>
 
   <StringTable>
     <Label>RESEARCH_RELIC_TOOLTIP_DESC_MSG</Label>
-    <String>研究の遺物はコロニーの [BR]研究を増加させます。</String>
+    <String>研究の遺物はコロニーの [BR]研究力を高める。</String>
   </StringTable>
 
   <StringTable>
     <Label>MANUFACTURING_RELIC_TOOLTIP_DESC_MSG</Label>
-    <String>製造の遺物はコロニーの [BR]製造を増加させます。</String>
+    <String>製造の遺物はコロニーの [BR]製造力を高める。</String>
   </StringTable>
 
   <StringTable>
     <Label>APPROVAL_RELIC_TOOLTIP_DESC_MSG</Label>
-    <String>支持率の遺物はコロニーの 士気を高めます。</String>
+    <String>支持率の遺物はコロニーの 士気を高める。</String>
   </StringTable>
 
   <StringTable>
@@ -15547,7 +15547,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STARBASE_ONROUTE_CONSTRUCTOR_SHIPS</Label>
-    <String>建設船のルート</String>
+    <String>移動中の建設船</String>
   </StringTable>
 
   <StringTable>
@@ -15612,7 +15612,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STARBASE_EFFECTS_AVAILABLE_COLONY_TOOLTIP</Label>
-    <String>経済リングまたは 文化リングを[BR]建造して、 このコロニーへの [BR]ボーナス適用を 開始します。</String>
+    <String>経済リングか文化リングを [BR]建造すると、 このコロニーに [BR]ボーナスが 付与されます。</String>
   </StringTable>
 
   <StringTable>
@@ -15717,7 +15717,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STACKED_SHIP_POPUP_SHIP_HEADER</Label>
-    <String>タイル内の単一の艦船</String>
+    <String>タイル内の単独艦船</String>
   </StringTable>
 
   <StringTable>
@@ -15732,7 +15732,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STACKED_SHIP_ERROR_UPGRADING</Label>
-    <String>艦船のアップグレード</String>
+    <String>艦船をアップグレード中</String>
   </StringTable>
 
   <StringTable>
@@ -15997,7 +15997,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_Main_CenterView</Label>
-    <String>選択したオブジェクトを [BR]マップの中心に配置</String>
+    <String>選択したオブジェクトを [BR]マップ表示の中心にする</String>
   </StringTable>
 
   <StringTable>
@@ -16042,7 +16042,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_ShipDesigner_CenterView</Label>
-    <String>艦船デザイナー・中央 ビュー</String>
+    <String>艦船デザイナー・視点を 中央に戻す</String>
   </StringTable>
 
   <StringTable>
@@ -16067,7 +16067,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_ShipYard_NextAvailable</Label>
-    <String>造船所・次の待機中</String>
+    <String>造船所・次の待機中の 造船所へ</String>
   </StringTable>
 
   <StringTable>
@@ -16077,7 +16077,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_ShipYard_PrevAvailable</Label>
-    <String>造船所・前の待機中</String>
+    <String>造船所・前の待機中の 造船所へ</String>
   </StringTable>
 
   <StringTable>
@@ -16207,7 +16207,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_PlanetNextIdle</Label>
-    <String>惑星・次の待機中</String>
+    <String>惑星・次の待機惑星へ</String>
   </StringTable>
 
   <StringTable>
@@ -16217,7 +16217,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_PlanetPrevIdle</Label>
-    <String>惑星・前の待機中</String>
+    <String>惑星・前の待機惑星へ</String>
   </StringTable>
 
   <StringTable>
@@ -16232,12 +16232,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hotkey_StarbaseNextIdle</Label>
-    <String>宇宙基地・次の待機中</String>
+    <String>宇宙基地・次の待機基地へ</String>
   </StringTable>
 
   <StringTable>
     <Label>Hotkey_StarbasePrevIdle</Label>
-    <String>宇宙基地・前の待機中</String>
+    <String>宇宙基地・前の待機基地へ</String>
   </StringTable>
 
   <StringTable>
@@ -16328,12 +16328,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STAT_BREAKDOWN_MaxManufacturingToMilitary</Label>
-    <String>軍事建設分割</String>
+    <String>軍事生産への配分</String>
   </StringTable>
 
   <StringTable>
     <Label>STAT_BREAKDOWN_FoodBonus_LABEL</Label>
-    <String>食料品店</String>
+    <String>食料備蓄</String>
   </StringTable>
   
   <StringTable>
@@ -16453,12 +16453,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_DEFENDER_TOOLTIP_FORMAT</Label>
-    <String>レジスタンス人口 [COLOR=UIDefaultHighlight]%s[/COLOR][COLOR=White]/%d[/COLOR]タイル</String>
+    <String>抵抗する住民 [COLOR=UIDefaultHighlight]%s[/COLOR][COLOR=White]/%d[/COLOR]タイル</String>
   </StringTable>
 
   <StringTable>
     <Label>INVASION_ATTACKER_TOOLTIP_FORMAT</Label>
-    <String>有効な兵士 [COLOR=UIDefaultHighlight]%s[/COLOR][COLOR=White]/%d[/COLOR]大隊</String>
+    <String>戦闘可能な兵士 [COLOR=UIDefaultHighlight]%s[/COLOR][COLOR=White]/%d[/COLOR]大隊</String>
   </StringTable>
 
   <StringTable>
@@ -16488,7 +16488,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MULTIPLAYER_MAP_SIZES_DISABLED_ABOVE_GIGANTIC</Label>
-    <String>現在、 マルチプレイヤーでは [BR]「巨大」を 超える[BR]マップサイズは 無効です。</String>
+    <String>現在、 マルチプレイヤーでは [BR]「超巨大」を 超える[BR]マップサイズは 無効です。</String>
   </StringTable>
 
   <StringTable>
@@ -16498,7 +16498,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NO_INTRIGUE_NO_CRISIS</Label>
-    <String>危機を発生させるには 陰謀が必要です。</String>
+    <String>危機を有効にするには イントリーグ拡張パックが 必要です。</String>
   </StringTable>
 
   <StringTable>
@@ -16533,7 +16533,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Map_Editor_Tab_Nebula_Label</Label>
-    <String>ネビュラ</String>
+    <String>星雲</String>
   </StringTable>
 
   <StringTable>
@@ -16893,7 +16893,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MOD_TYPE_FACTION</Label>
-    <String>派閥</String>
+    <String>勢力</String>
   </StringTable>
 
   <StringTable>
@@ -16968,7 +16968,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UPLOADMOD_UPLOADING_UNABLETOCREATEFACTIONBINARY</Label>
-    <String>%s フォルダに [BR]Civilizationバイナリを作成[BR]できません。 フォルダへの 書込[BR]権限があることを 確認してから、 [BR]もう 一度お試しください。</String>
+    <String>%s フォルダに[BR]文明の バイナリを 作成[BR]できません。 フォルダへの 書き込み[BR]権限があることを確認してから、 [BR]もう 一度お試しください。</String>
   </StringTable>
 
   <StringTable>
@@ -17073,7 +17073,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Map_Mode_Sandbox_Text</Label>
-    <String>サンドボックスマップは、 この[BR]モードで サンドボックスモードの [BR]ゲーム用に設計された マップを[BR]作成するために 使用します。 [BR]マップはゲームの デフォルトの[BR]データを 使用します。</String>
+    <String>サンドボックスモードの [BR]ゲームで使うマップを 作成[BR]するための モードです。 [BR]作成したマップは、 [BR]ゲームのデフォルトの [BR]データを使用します。</String>
   </StringTable>
 
   <StringTable>
@@ -17369,7 +17369,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UISize_Medium</Label>
-    <String>やや高</String>
+    <String>中型</String>
   </StringTable>
 
   <StringTable>
@@ -17449,7 +17449,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLAYERREVIEW_YES_BUTTON_TOOLTIP</Label>
-    <String>レビューを入力するには [BR]Steamページに 移動します。</String>
+    <String>レビューを 入力できる[BR]Steamページに移動します。</String>
   </StringTable>
 
   <StringTable>
@@ -17514,7 +17514,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TITLEWND_GETFREEDLC_MESSAGE</Label>
-    <String>Stardock Gamesにご登録いただき[BR]ありがとうございます。 [BR]特典を受け取るには、 [BR]Stardock Gamesへのご登録時に [BR]使用した メールアドレスを [BR]ご確認ください。</String>
+    <String>Stardock Gamesにご登録いただき[BR]ありがとうございます。 [BR]特典を受け取るには、 [BR]Stardock Gamesに登録した [BR]メールアドレスの 受信箱を [BR]ご確認ください。</String>
   </StringTable>
 
   <StringTable>
@@ -17529,12 +17529,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TITLEWND_TACHYON_EPIC_INACCESSIBLE_MESSAGE</Label>
-    <String>Tachyonは 現在利用できません。 インターネットに 接続され、 Epicを オンラインモードで 使用していることを 確認してから、 もう一度お試しください。</String>
+    <String>タキオンは 現在利用できません。 インターネットに 接続され、 Epicを オンラインモードで 使用していることを 確認してから、 もう一度お試しください。</String>
   </StringTable>
 	
   <StringTable>
     <Label>TITLEWND_TACHYON_XBOXLIVE_INACCESSIBLE_MESSAGE</Label>
-    <String>Tachyonは 現在利用できません。 インターネットに 接続されていることを 確認してから、 もう一度お試しください。</String>
+    <String>タキオンは 現在利用できません。 インターネットに 接続されていることを 確認してから、 もう一度お試しください。</String>
   </StringTable>
   
   <StringTable>
@@ -17619,7 +17619,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BlockedByGovernment</Label>
-    <String>[COLOR=BrightRed]あなたの政府は 非軍事艦船を [BR]ブロックしています[/COLOR]</String>
+    <String>[COLOR=BrightRed]現在の政体では 非軍事艦船を [BR]建造できません。 [/COLOR]</String>
   </StringTable>
 
   <StringTable>
@@ -17654,7 +17654,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EXPORT_SUCCESSFUL_MESSAGE</Label>
-    <String>艦船設計は以下の フォルダに[BR]正常に エクスポートされました [BR]%s\%s</String>
+    <String>艦船設計を以下の場所に [BR]エクスポートしました。 [BR]%s\%s</String>
   </StringTable>
 
   <StringTable>
@@ -17764,7 +17764,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>DLC_TITLE_FOUNDERS_PARTS</Label>
-    <String>艦船パーツ発射パック</String>
+    <String>艦船パーツ・ローンチパック</String>
   </StringTable>
 
   <StringTable>
@@ -17834,7 +17834,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EXP3_TITLE_INTRIGUE</Label>
-    <String>陰謀拡張パック</String>
+    <String>イントリーグ拡張パック</String>
   </StringTable>
 
   <StringTable>
@@ -17844,7 +17844,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>EXP4_TITLE_RETRIBUTION</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
 
   <StringTable>
@@ -17954,7 +17954,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>VALIDATE_FACTION_SHIP_STYLE</Label>
-    <String>+ 不明な船体</String>
+    <String>+ 不明な艦船スタイル</String>
   </StringTable>
 
   <StringTable>
@@ -18049,7 +18049,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STATBREAKDOWN_TOOLTIP_PRODUCTION</Label>
-    <String>[ICON=StatTooltipBreakdown_IndentEnd_Icon] %s 原料の生産</String>
+    <String>[ICON=StatTooltipBreakdown_IndentEnd_Icon] %s 原料生産量</String>
   </StringTable>
 
   <StringTable>
@@ -18094,12 +18094,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANETTILE_BONUSENTRY_BONUS_TOOLTIP</Label>
-    <String>このタイルの%s施設は レベルボーナス%+iを得る</String>
+    <String>このタイルの%s施設に%+i レベルボーナス</String>
   </StringTable>
 
   <StringTable>
     <Label>PLANETTILE_BONUSENTRY_ADJACENCY_TOOLTIP</Label>
-    <String>隣接する%s施設は レベルボーナス%+iを得る</String>
+    <String>隣接する%s施設に%+i レベルボーナス</String>
   </StringTable>
 
   <StringTable>
@@ -18164,7 +18164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TechTree_Precursor_Extreme_Desc</Label>
-    <String>過酷なプリカーサーの 惑星すべてのボーナスを 大きく高める。</String>
+    <String>極限環境のプリカーサーの 惑星すべてのボーナスを 大きく高める。</String>
   </StringTable>
 
   <StringTable>
@@ -18209,7 +18209,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>BAZAAR_MERCENARY_COMMANDER_LABEL</Label>
-    <String>コマンダー</String>
+    <String>司令官</String>
   </StringTable>
 
   <StringTable>
@@ -18345,7 +18345,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TECH_TOOLTIP_BLOCKED_TRADE_ERROR</Label>
-    <String>彼らはあなたをあまり 好きでは[BR]ないため、 このテクノロジーの [BR]取引を拒否します。</String>
+    <String>相手文明との関係が [BR]十分に良好でないため、 [BR]このテクノロジーは 取引できません。</String>
   </StringTable>
 
   <StringTable>
@@ -18355,7 +18355,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STARBASESPONSOR_ENTRY_SPENDING_TOOLTIP</Label>
-    <String>製造を支援</String>
+    <String>支援元の製造力</String>
   </StringTable>
 
   <StringTable>
@@ -18490,7 +18490,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Guardian</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
 
   <StringTable>
@@ -18640,7 +18640,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
     <StringTable>
         <Label>Colony</Label>
-        <String>コロニー船</String>
+        <String>コロニー</String>
     </StringTable>
 
   <StringTable>
@@ -18675,7 +18675,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Nebula</Label>
-    <String>ネビュラ</String>
+    <String>星雲</String>
   </StringTable>
 
   <StringTable>
@@ -18740,7 +18740,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ColonizablePlanet</Label>
-    <String>植民可能な惑星</String>
+    <String>コロニー化可能な惑星</String>
   </StringTable>
 
   <StringTable>
@@ -18840,7 +18840,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>STARBASE_DO_NOT_NOTIFY_TOOLTIP</Label>
-    <String>宇宙基地は アップグレードが [BR]利用可能になったときに [BR]通知しなくなりました</String>
+    <String>宇宙基地の アップグレードが [BR]可能になっても[BR]通知は 表示されません。</String>
   </StringTable>
 
   <StringTable>
@@ -18890,7 +18890,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INTERACTION_WND_DISABLE_TREATY_INSTANCE_COUNT</Label>
-    <String> %ldの インスタンス制限に到達</String>
+    <String>設置数の上限(%ld)に 達しました</String>
   </StringTable>
 
   <StringTable>
@@ -18995,7 +18995,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ASTEROID_BUILDMININGBASE_ERROR_CURRENTLYBUILDING</Label>
-    <String>採掘基地が進行中です。</String>
+    <String>採掘基地を建造中です。</String>
   </StringTable>
 
   <StringTable>
@@ -19015,7 +19015,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ASTEROID_BUILDMININGBASE_ERROR_NOTENOUGHCREDITS</Label>
-    <String>クレジットが足りません。 [BR]採掘基地を建造するには [BR]%dクレジット必要です。</String>
+    <String>クレジットが足りません。 [BR]採掘基地を建造するには [BR]%dクレジットが 必要です。</String>
   </StringTable>
 
   <StringTable>
@@ -19105,7 +19105,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SHIPLEVEL_TOOLTIP_XP_TO_NEXT_LEVEL</Label>
-    <String>XPで次のレベル</String>
+    <String>次のレベルまでのXP</String>
   </StringTable>
 
   <StringTable>
@@ -19140,7 +19140,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TREATY_DESCRIPTION_MilitaryAlliance</Label>
-    <String>同盟関係の文明が追加の 軍事同盟を [BR]締結できるようになり、 両文明の[BR]軍事力が大幅に 向上します。</String>
+    <String>同盟関係の文明が追加の 軍事同盟を [BR]締結できるようになり、 両文明の[BR]軍事生産が 大幅に増えます。</String>
   </StringTable>
 
   <StringTable>
@@ -19300,7 +19300,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Designer_Save_Design_As</Label>
-    <String>設計の保存先:</String>
+    <String>設計の保存名:</String>
   </StringTable>
 
   <StringTable>
@@ -19335,7 +19335,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Custom_Race_Type_Text</Label>
-    <String>あなたの 文明がどのような生命体に [BR]なるかを 選択してください。 [BR]これは、 あなたの 文明がどのような[BR]食料を 使用するか、 どのような[BR]種類の惑星に 容易に植民できるかに [BR]影響します。</String>
+    <String>文明の生命形態を [BR]選択してください。 [BR]選んだ生命形態は、 文明が利用する[BR]食料の 種類や、 [BR]コロニー化しやすい 惑星の種類に [BR]影響します。</String>
   </StringTable>
 
   <StringTable>
@@ -19370,7 +19370,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MAY</Label>
-    <String>メイ</String>
+    <String>5月</String>
   </StringTable>
 
   <StringTable>
@@ -19525,7 +19525,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SINGLE_GENERAL_TOOLTIP_MANUFACTURING_LABEL</Label>
-    <String>全製造</String>
+    <String>全生産</String>
   </StringTable>
 
   <StringTable>
@@ -19585,12 +19585,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>SURFACE_30_NAME</Label>
-    <String>サーフェス #30</String>
+    <String>表面 #30</String>
   </StringTable>
 
   <StringTable>
     <Label>SURFACE_31_NAME</Label>
-    <String>サーフェス #31</String>
+    <String>表面 #31</String>
   </StringTable>
 
   <StringTable>
@@ -19968,7 +19968,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>United_Planets_Vote_Tooltip_Format</Label>
-    <String>[B]%sに投票:[/B][BR]%s</String>
+    <String>[B]%sへの投票:[/B][BR]%s</String>
   </StringTable>
 
   <StringTable>
@@ -20133,7 +20133,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Unit_Manager_Recall_Title</Label>
-    <String>リコール</String>
+    <String>呼び戻す</String>
   </StringTable>
 
   <StringTable>
@@ -20158,7 +20158,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Remove_Agent_Screen_Button_Title</Label>
-    <String>諜報員を削除</String>
+    <String>諜報員を解除</String>
   </StringTable>
 
   <StringTable>
@@ -20199,17 +20199,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Recall_Agent_Button_Title</Label>
-    <String>エージェントを呼び戻す</String>
+    <String>諜報員を呼び戻す</String>
   </StringTable>
 
   <StringTable>
     <Label>Espionage_Agent_Training_Title</Label>
-    <String>エージェント訓練</String>
+    <String>諜報員の訓練</String>
   </StringTable>
 
   <StringTable>
     <Label>Active_Agents_Title</Label>
-    <String>アクティブなエージェント</String>
+    <String>活動中の諜報員</String>
   </StringTable>
 
   <StringTable>
@@ -20219,17 +20219,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Espionage_Place_Surveillance_Title</Label>
-    <String>監視エージェントの 割り当て</String>
+    <String>監視に諜報員を配属</String>
   </StringTable>
 
   <StringTable>
     <Label>Espionage_Destabilization_Agent_Title</Label>
-    <String>不安定化エージェント</String>
+    <String>不安定化担当の諜報員</String>
   </StringTable>
 
   <StringTable>
     <Label>Espionage_Total_Agent_Title</Label>
-    <String>[ICON=Stat_Manufacturing_Icon] 利用可能な エージェントの総数</String>
+    <String>[ICON=Stat_Manufacturing_Icon] 利用可能な諜報員の総数</String>
   </StringTable>
 
   <StringTable>
@@ -20259,7 +20259,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ESPIONAGE_EFFORTS_PERCENT</Label>
-    <String>%ld%%実行</String>
+    <String>進捗%ld%%</String>
   </StringTable>
 
   <StringTable>
@@ -20269,7 +20269,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Espionage_Filter_Allies_Title</Label>
-    <String>同盟</String>
+    <String>同盟国</String>
   </StringTable>
 
   <StringTable>
@@ -20324,7 +20324,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ColonyManufacturing_Desc</Label>
-    <String>施設の建設に使用された 製造です。</String>
+    <String>施設の建設に充てた 製造力です。</String>
   </StringTable>
 
   <StringTable>
@@ -20339,7 +20339,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ShipyardConstruction_Desc</Label>
-    <String>造船所で造船に使用された 製造です。</String>
+    <String>造船所で艦船の建造に 充てた製造力です。</String>
   </StringTable>
 
   <StringTable>
@@ -20454,7 +20454,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LegionsTransport</Label>
-    <String>輸送</String>
+    <String>輸送艦</String>
   </StringTable>
 
   <StringTable>
@@ -20519,7 +20519,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>AGENT_ENTRY_FORMAT_SHORT</Label>
-    <String>レベル%i エージェント</String>
+    <String>レベル%i 諜報員</String>
   </StringTable>
 
   <StringTable>
@@ -20554,7 +20554,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Notification_NewAgent_Short</Label>
-    <String>新しいエージェント</String>
+    <String>新しい諜報員</String>
   </StringTable>
 
   <StringTable>
@@ -20629,7 +20629,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LOAD_TRANSPORT_LABEL</Label>
-    <String>荷物輸送</String>
+    <String>輸送艦に乗せる</String>
   </StringTable>
 
   <StringTable>
@@ -20649,7 +20649,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CapitalParsecs</Label>
-    <String>首都の パーセク(1pc=約3.26光年)</String>
+    <String>首都のパーセク</String>
   </StringTable>
 
   <StringTable>
@@ -20664,7 +20664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PLANET_TOOLTIP_CANT_SEND_UNIT</Label>
-    <String>市民を専門家に訓練し、 この惑星に送る</String>
+    <String>市民を専門家に育成し、 この惑星に派遣します。</String>
   </StringTable>
 
   <StringTable>
@@ -20699,7 +20699,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>REMOVING_WOULD_MAKE_NEGATIVE</Label>
-    <String>このリーダーが離職すると [BR]悲惨な結果を招くため、 [BR]離職できません。</String>
+    <String>このリーダーが任地を 離れると[BR]重大な事態が 起こるため、 [BR]移動できません。</String>
   </StringTable>
 
   <StringTable>
@@ -20964,7 +20964,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NOT_SPONSORING_SHIPYARD</Label>
-    <String>支援されていない造船所</String>
+    <String>造船所を支援していない</String>
   </StringTable>
 
   <StringTable>
@@ -21014,7 +21014,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Crusade_Overview_Tab_Text</Label>
-    <String>あなたの 文明はどれですか?</String>
+    <String>どんな文明ですか?</String>
   </StringTable>
 
   <StringTable>
@@ -21099,7 +21099,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Crusade_Defender_Title</Label>
-    <String>防衛</String>
+    <String>防衛側</String>
   </StringTable>
 
   <StringTable>
@@ -21149,7 +21149,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Crusade_Invasion_Defending_Resistance</Label>
-    <String>[ICON=Stat_Defending_Legion_Icon] レジスタンス:</String>
+    <String>[ICON=Stat_Defending_Legion_Icon] 抵抗力:</String>
   </StringTable>
 
   <StringTable>
@@ -21159,17 +21159,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Crusade_Invasion_Tactic_Status_PlaceLegion</Label>
-    <String>軍隊を配置します。 戦闘終了時に %sの 都市を支配した者が [BR]惑星を支配します。</String>
+    <String>軍隊を配置してください。 戦闘終了時に%sの都市を 押さえた側が[BR]惑星を 支配します。</String>
   </StringTable>
 
   <StringTable>
     <Label>Crusade_Invasion_Tactic_Status_PlaceLegion_Defending</Label>
-    <String>防御軍を配置 - %sを防衛します!</String>
+    <String>防衛側の軍隊を配置して %sを守ってください!</String>
   </StringTable>
 
   <StringTable>
     <Label>Crusade_Invasion_Tactic_Status_Surrender</Label>
-    <String>防衛軍が残っていない。 惑星は降伏する!</String>
+    <String>防衛側の 軍隊がいなくなりました。 惑星が降伏します!</String>
   </StringTable>
 
   <StringTable>
@@ -21189,17 +21189,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Crusade_Invasion_No_Defenders_Victory</Label>
-    <String>この惑星には防衛軍が 存在しません。 勝利は確実です!</String>
+    <String>この惑星には防衛側の 軍隊がいません。 勝利は確実です!</String>
   </StringTable>
 
   <StringTable>
     <Label>Crusade_Invasion_No_Defenders_Defeat</Label>
-    <String>我々の惑星に防衛軍が 存在しません。 降伏せざるを 得ないでしょう!</String>
+    <String>我々の惑星には 防衛にあたる 軍隊がいません。 降伏せざるを得ません!</String>
   </StringTable>
 
   <StringTable>
     <Label>HOTLOADING DISABLED_TITLE</Label>
-    <String>ホットローディング無効</String>
+    <String>ホットロード無効</String>
   </StringTable>
 
   <StringTable>
@@ -21214,7 +21214,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>HOTLOADING_IN_PROGRESS_TITLE</Label>
-    <String>ホットローディング</String>
+    <String>ホットロード</String>
   </StringTable>
 
   <StringTable>
@@ -21234,7 +21234,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Invasion_Remove_Button_Title</Label>
-    <String>軍隊を削除</String>
+    <String>軍隊の配置を取り消す</String>
   </StringTable>
 
   <StringTable>
@@ -21249,7 +21249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>HOTLOADING_SCREEN_DATA</Label>
-    <String>ホットロード画面データ</String>
+    <String>画面データのホットロード</String>
   </StringTable>
 
   <StringTable>
@@ -21294,7 +21294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>POSTINVASION_TITLE_SUCCESS</Label>
-    <String>軍隊が成功しました</String>
+    <String>自軍が勝利しました</String>
   </StringTable>
 
   <StringTable>
@@ -21324,7 +21324,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_REPORT_TILES_CAPTURED</Label>
-    <String>捕獲されたタイル:</String>
+    <String>占領したタイル:</String>
   </StringTable>
 
   <StringTable>
@@ -21334,12 +21334,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TACTIC_RESULT_PLANETARY_RESISTANCE</Label>
-    <String>惑星の抵抗力が %ld%%減少</String>
+    <String>-%ld%% 惑星の抵抗力</String>
   </StringTable>
 
   <StringTable>
     <Label>INVASION_TACTIC_RESULT_PLANETARY_DEFENSE</Label>
-    <String>惑星の防衛力が %ld%%減少</String>
+    <String>-%ld%% 惑星の防衛力</String>
   </StringTable>
 
   <StringTable>
@@ -21369,7 +21369,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASIONREPORT_AttackerCasualties</Label>
-    <String>攻撃者の損害:</String>
+    <String>攻撃側の損害:</String>
   </StringTable>
 
   <StringTable>
@@ -21429,7 +21429,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ENABLED_TRANSFER_TAB</Label>
-    <String>より良い修正を 適用するため、 市民を惑星に 移転しましょう!</String>
+    <String>市民を惑星に派遣して、 より大きな補正を 得ましょう!</String>
   </StringTable>
 
   <StringTable>
@@ -21484,7 +21484,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ON_PLANET_UNIT</Label>
-    <String>惑星上</String>
+    <String>惑星に駐在</String>
   </StringTable>
 
   <StringTable>
@@ -21540,7 +21540,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Avalible_Defenders_Title</Label>
-    <String>[ICON=DefendingAgent_Icon] 防諜スパイ</String>
+    <String>[ICON=DefendingAgent_Icon] 防諜員</String>
   </StringTable>
 
   <StringTable>
@@ -21560,7 +21560,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UnitManager_Filter_Colony</Label>
-    <String>コロニー船</String>
+    <String>コロニー</String>
   </StringTable>
 
   <StringTable>
@@ -21660,7 +21660,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NotEnoughSnuggler</Label>
-    <String>[COLOR=BrightRed]スナグラーが不足[/COLOR]</String>
+    <String>[COLOR=BrightRed]スナッグラーが不足[/COLOR]</String>
   </StringTable>
 
   <StringTable>
@@ -21800,7 +21800,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Espionage_Colony_Name_Filter_Label</Label>
-    <String>コロニー船</String>
+    <String>コロニー</String>
   </StringTable>
 
   <StringTable>
@@ -21840,17 +21840,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALERT_AquiredStolenTech</Label>
-    <String>研究 %sを  %sから 盗みました。</String>
+    <String>研究成果「%s」を %sから盗みました。</String>
   </StringTable>
 
   <StringTable>
     <Label>ALERT_StolenTechFromUs</Label>
-    <String>%sが 我々から 研究 %sを 盗みました。</String>
+    <String>%sが我々の 研究成果「%s」を 盗みました。</String>
   </StringTable>
 
   <StringTable>
     <Label>ALERT_SomeoneStolenTechFromUs</Label>
-    <String>誰かが我々から 研究 %sを 盗みました。</String>
+    <String>何者かが我々の 研究成果「%s」を 盗みました。</String>
   </StringTable>
 
   <StringTable>
@@ -21885,12 +21885,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CHOOSE_MALE_LABEL</Label>
-    <String>男性を追加</String>
+    <String>男性の肖像を追加</String>
   </StringTable>
 
   <StringTable>
     <Label>CHOOSE_FEMALE_LABEL</Label>
-    <String>女性を追加</String>
+    <String>女性の肖像を追加</String>
   </StringTable>
 
   <StringTable>
@@ -21935,7 +21935,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LEGIONS_CARRIED</Label>
-    <String>軍隊を運搬</String>
+    <String>輸送中の軍隊</String>
   </StringTable>
 
   <StringTable>
@@ -21990,12 +21990,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_INVADING_LEGIONS</Label>
-    <String>侵攻軍の部隊です。</String>
+    <String>侵攻側の軍隊です。</String>
   </StringTable>
 
   <StringTable>
     <Label>INVASION_TOOLTIP_DEFENDING_LEGIONS</Label>
-    <String>防衛軍の部隊です。</String>
+    <String>防衛側の軍隊です。</String>
   </StringTable>
 
   <StringTable>
@@ -22010,7 +22010,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_SOLDIERING_YOURINVADING</Label>
-    <String>敵軍との交戦時、 あなたの軍隊は +%lu%% の強さで攻撃します。</String>
+    <String>敵軍との交戦時、 自軍に+%lu%% 戦力の補正が付きます。</String>
   </StringTable>
 
   <StringTable>
@@ -22020,7 +22020,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_SOLDIERING_ENEMYINVADING</Label>
-    <String>この戦闘で敵軍は +%lu%% の強さで攻撃します。</String>
+    <String>この戦闘では、 敵軍に+%lu%% 戦力の補正が付きます。</String>
   </StringTable>
 
   <StringTable>
@@ -22030,7 +22030,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_RESISTANCE_YOURINVADING</Label>
-    <String>侵攻が始まると敵軍と 交戦した際に[BR]部隊の 強さが +%lu%% 増加します。</String>
+    <String>侵攻開始後、 敵軍との交戦時に[BR]自軍に +%lu%% 戦力の補正が付きます。</String>
   </StringTable>
 
   <StringTable>
@@ -22040,7 +22040,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_RESISTANCE_ENEMYINVADING</Label>
-    <String>惑星の抵抗力は防衛軍の [BR]強さを +%lu%%増加させます。</String>
+    <String>惑星の抵抗力により、 防衛側に[BR]+%lu%% 戦力の補正が付きます。</String>
   </StringTable>
 
   <StringTable>
@@ -22060,12 +22060,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>INVASION_TOOLTIP_TECH_ADVANTAGE_PLAYERLEADS</Label>
-    <String>「技術的優位性」は、 文明の [BR]テクノロジーツリーの 進捗状況に[BR]基づき軍隊の 戦力を強化するものです。 [BR]現在、 あなたの軍隊は敵に対して [BR]%lu~%luの 優位性があります。</String>
+    <String>「技術的優位性」は、 文明の [BR]テクノロジーツリーの 進捗状況に[BR]基づき軍隊の 戦力を強化するものです。 [BR]現在、 あなたの軍隊は敵に対して [BR]%lu対%luで優位に 立っています。</String>
   </StringTable>
 
   <StringTable>
     <Label>INVASION_TOOLTIP_TECH_ADVANTAGE_ENEMYLEADS</Label>
-    <String>「技術的優位性」は、 文明の [BR]テクノロジーツリーの 進捗状況に[BR]基づき軍隊の 戦力を強化するものです。 [BR]敵は技術的に 優れており、 あなたの[BR]軍隊に対して %lu~%luの優位性が [BR]あります。</String>
+    <String>「技術的優位性」は、 文明の [BR]テクノロジーツリーの 進捗状況に[BR]基づき軍隊の 戦力を強化するものです。 [BR]敵は技術的に 優れており、 あなたの[BR]軍隊に対して %lu対%luで優位に [BR]立っています。</String>
   </StringTable>
 
   <StringTable>
@@ -22100,7 +22100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>MaxManufacturing</Label>
-    <String>全製造</String>
+    <String>全生産</String>
   </StringTable>
 
   <StringTable>
@@ -22120,7 +22120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>UnitTransport</Label>
-    <String>ユニット輸送船</String>
+    <String>ユニット輸送艦</String>
   </StringTable>
 
   <StringTable>
@@ -22205,7 +22205,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RESEARCH_WND_FILTER_TOOLTIP_2</Label>
-    <String>銀河の 探索をより良いものにし、 [BR]その富を引き出すことを 可能にする[BR]テクノロジーのみ表示します。</String>
+    <String>銀河を効率よく探索し、 [BR]その資源を 採取するための [BR]テクノロジーのみ 表示します。</String>
   </StringTable>
 
   <StringTable>
@@ -22230,17 +22230,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NoTransportPopulation</Label>
-    <String>艦船に人が搭乗しないと 植民不可</String>
+    <String>入植者のいない艦船では コロニー化不可</String>
   </StringTable>
 
   <StringTable>
     <Label>NoPopulationToLoad</Label>
-    <String>未予約のコロニー人口が [BR]艦船の 最小積載量より少ない</String>
+    <String>割り当て可能なコロニーの 人口が[BR]最小乗船人数に 達していません。</String>
   </StringTable>
 
   <StringTable>
     <Label>PLANET_LEGIONS_TOOLTIP</Label>
-    <String>この惑星には防衛軍が居る</String>
+    <String>この惑星には防衛側の 軍隊がいる</String>
   </StringTable>
 
   <StringTable>
@@ -22445,7 +22445,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>StrategicResourceType_Relic</Label>
-    <String>レリック</String>
+    <String>遺物</String>
   </StringTable>
 
   <StringTable>
@@ -22455,7 +22455,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Counter_Agents_Title</Label>
-    <String>防諜スパイ</String>
+    <String>防諜員</String>
   </StringTable>
 
   <StringTable>
@@ -22530,12 +22530,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CustomFaction_ErrorOpening_Message</Label>
-    <String>フレーバーテキストファイルの[BR]作成または展開中にエラー発生:</String>
+    <String>フレーバーテキストファイルの[BR]作成または読み込み中にエラー発生:</String>
   </StringTable>
 
   <StringTable>
     <Label>CustomFaction_MissingData_Title</Label>
-    <String>データ見つかりません</String>
+    <String>データが見つかりません</String>
   </StringTable>
 
   <StringTable>
@@ -22645,12 +22645,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>CustomFaction_SaveAndContinueEditing_Message</Label>
-    <String>フレーバーテキストを 編集する[BR]前に、 勢力データを 保存する必要が [BR]あります。 現在のデータを 保存[BR]して、 陣営データを 編集しますか?</String>
+    <String>フレーバーテキストを 編集する[BR]前に、 勢力データを 保存する必要が [BR]あります。 現在のデータを 保存[BR]して、 勢力データを 編集しますか?</String>
   </StringTable>
 
   <StringTable>
     <Label>CustomFaction_CannotSaveandContinueEditing_RaceTraits</Label>
-    <String>背景テキストを 編集する前に文明データを 保存する 必要がありますが、 種族特性または アビリティのポイントが マイナスのままでは 保存できません。 パーソナリティのタブに 戻ります。</String>
+    <String>フレーバーテキストを 編集する前に勢力データを 保存する 必要がありますが、 種族特性または アビリティのポイントが マイナスのままでは 保存できません。 パーソナリティのタブに 戻ります。</String>
   </StringTable>
 
   <StringTable>
@@ -22710,7 +22710,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RequestWarHelpMe</Label>
-    <String>戦争の補助をリクエスト</String>
+    <String>戦争での援助を求める</String>
   </StringTable>
 
   <StringTable>
@@ -22720,7 +22720,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>PayTechForDeclareWarOnOther</Label>
-    <String>他国への宣戦布告で テクノロジーを支払う</String>
+    <String>他国への宣戦布告の 見返りに技術を渡す</String>
   </StringTable>
 
   <StringTable>
@@ -22775,7 +22775,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>OnPlayerDead</Label>
-    <String>プレイヤーが死亡した場合</String>
+    <String>プレイヤー勢力の滅亡時</String>
   </StringTable>
 
   <StringTable>
@@ -23397,7 +23397,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Megalopolis_ShortDec</Label>
-    <String>食料を使用して、 コロニーが [BR]サポート可能な人口を 増やす[BR]都市を 建設します。</String>
+    <String>食料を使って都市を 建設し、 [BR]コロニーが養える人口の [BR]上限を引き上げる。</String>
   </StringTable>
 
   <!--******************PREREQUISITE REASON STRINGS********************************-->
@@ -23434,7 +23434,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>RequiredGovernment</Label>
-    <String>{CONDITION}政府が必要</String>
+    <String>政体「{CONDITION}」が必要</String>
   </StringTable>
 
   <StringTable>
@@ -23474,17 +23474,17 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>NumPlayers_REQLABEL</Label>
-    <String>勢力の最小アクティブ</String>
+    <String>活動中の勢力数の下限</String>
   </StringTable>
 
   <StringTable>
     <Label>NumAIPlayers_REQLABEL</Label>
-    <String>最小アクティブ 非人間勢力数</String>
+    <String>活動中のAI勢力数の下限</String>
   </StringTable>
 
   <StringTable>
     <Label>NumHumanPlayers_REQLABEL</Label>
-    <String>人間の勢力の 最小アクティブ</String>
+    <String>活動中の人間勢力数の下限</String>
   </StringTable>
 
   <StringTable>
@@ -23504,7 +23504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>FactionPowerMultipleOfAverage_REQLABEL</Label>
-    <String>平均に対するあなたの 勢力の力</String>
+    <String>平均と比較した自勢力の 総合力</String>
   </StringTable>
 
   <StringTable>
@@ -23694,12 +23694,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ScienceCheckDisplayName</Label>
-    <String>研究専門技術チェック</String>
+    <String>研究技能の判定</String>
   </StringTable>
 
   <StringTable>
     <Label>DiplomacyCheckDisplayName</Label>
-    <String>外交専門技術チェック</String>
+    <String>外交技能の判定</String>
   </StringTable>
 
   <StringTable>
@@ -23807,7 +23807,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ColorPaletteMapFaction</Label>
-    <String>派閥</String>
+    <String>勢力</String>
   </StringTable>
 
   <StringTable>
@@ -23942,7 +23942,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Campaign_Timeline_Retribution_Title</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
 
   <StringTable>
@@ -24034,12 +24034,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     
       <StringTable>
         <Label>POWER_RESTRICTIONS_TOOLTIP</Label>
-        <String>パワーは制限を 超えません。</String>
+        <String>パワーの使用条件を 満たしていません。</String>
     </StringTable>
 
     <StringTable>
         <Label>POWER_OUT_OF_CHARGE_TOOLTIP</Label>
-        <String>パワーに チャージがありません。</String>
+        <String>パワーの使用回数が 残っていません。</String>
     </StringTable>
 <!--Restriction Types-->
 
@@ -24082,7 +24082,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
     <StringTable>
         <Label>Hotkey_Repeat_Invalid</Label>
-        <String>期間プロジェクトを 繰り返せるのは [BR]キュー内の最後の プロジェクトの [BR]場合のみです。</String>
+        <String>継続型プロジェクトに 限り、 [BR]キューの 最後にある場合だけ[BR]繰り 返し実行できます。</String>
     </StringTable>
 
   <StringTable>
@@ -24102,7 +24102,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>AscensionStatusTooltip_CrystalReq</Label>
-    <String>制御されたクリスタル</String>
+    <String>確保したクリスタル</String>
   </StringTable>
   
   <StringTable>
@@ -24152,7 +24152,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <StringTable>
     <Label>ImperialEffect_Label</Label>
-    <String>インペリアル(最大HPボーナス)</String>
+    <String>帝国(最大HPボーナス)</String>
   </StringTable>
   
   <StringTable>

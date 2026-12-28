@@ -167,11 +167,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>NightmareDeliverySystemModule_Dec</Label>
-    <String>攻撃者にナイトメアを 届ける</String>
+    <String>襲ってきた敵に悪夢を 見せる</String>
   </StringTable>
   <StringTable>
     <Label>NightmareDeliverySystemModule_ShortDec</Label>
-    <String>攻撃者にナイトメアを 届ける</String>
+    <String>襲ってきた敵に悪夢を 見せる</String>
   </StringTable>
  
   <StringTable>
@@ -271,11 +271,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ForceFieldProjectorModule_Dec</Label>
-    <String>フォースフィールド・プロジェクターを追加</String>
+    <String>フォースフィールド 投射機を追加</String>
   </StringTable>
   <StringTable>
     <Label>ForceFieldProjectorModule_ShortDec</Label>
-    <String>フォースフィールド・プロジェクターを追加</String>
+    <String>フォースフィールド 投射機を追加</String>
   </StringTable>
  
   <StringTable>
@@ -349,11 +349,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TitaniumPlateModule_Dec</Label>
-    <String>チタニウムメッキを 追加する</String>
+    <String>チタニウム装甲板を 追加する</String>
   </StringTable>
   <StringTable>
     <Label>TitaniumPlateModule_ShortDec</Label>
-    <String>チタニウムメッキを 追加する</String>
+    <String>チタニウム装甲板を 追加する</String>
   </StringTable>
  
   <StringTable>
@@ -427,11 +427,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PerimeterScannersModule_Dec</Label>
-    <String>センサー範囲+4</String>
+    <String>+4 センサー範囲</String>
   </StringTable>
   <StringTable>
     <Label>PerimeterScannersModule_ShortDec</Label>
-    <String>センサー範囲+4</String>
+    <String>+4 センサー範囲</String>
   </StringTable>
  
   <StringTable>
@@ -440,11 +440,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SectorScannerModule_Dec</Label>
-    <String>センサー範囲+8</String>
+    <String>+8 センサー範囲</String>
   </StringTable>
   <StringTable>
     <Label>SectorScannerModule_ShortDec</Label>
-    <String>センサー範囲+8</String>
+    <String>+8 センサー範囲</String>
   </StringTable>
  
   <StringTable>
@@ -453,11 +453,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SurveillanceSystemModule_Dec</Label>
-    <String>センサー範囲+12</String>
+    <String>+12 センサー範囲</String>
   </StringTable>
   <StringTable>
     <Label>SurveillanceSystemModule_ShortDec</Label>
-    <String>センサー範囲+12</String>
+    <String>+12 センサー範囲</String>
   </StringTable>
  
   <StringTable>
@@ -466,11 +466,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThuliumSensorArrayModule_Dec</Label>
-    <String>センサー範囲+16</String>
+    <String>+16 センサー範囲</String>
   </StringTable>
   <StringTable>
     <Label>ThuliumSensorArrayModule_ShortDec</Label>
-    <String>センサー範囲+16</String>
+    <String>+16 センサー範囲</String>
   </StringTable>
  
   <StringTable>
@@ -479,11 +479,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArnorianRelicStudy_Dec</Label>
-    <String>プリカーサーの遺物の 恩恵+25%。</String>
+    <String>+25% プリカーサーの遺物の 恩恵。</String>
   </StringTable>
   <StringTable>
     <Label>ArnorianRelicStudy_ShortDec</Label>
-    <String>プリカーサーの遺物の 恩恵+25%。</String>
+    <String>+25% プリカーサーの遺物の 恩恵。</String>
   </StringTable>
  
   <StringTable>
@@ -514,7 +514,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AscensionStudies_Name</Label>
-    <String>アセンションゲート研究</String>
+    <String>アセンション・ゲート研究</String>
   </StringTable>
   <StringTable>
     <Label>AscensionStudies_Dec</Label>
@@ -540,7 +540,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XenoArcheologyInstituteModule_Name</Label>
-    <String>異星考古学研究所</String>
+    <String>異星考古学研究院</String>
   </StringTable>
   <StringTable>
     <Label>XenoArcheologyInstituteModule_Dec</Label>
@@ -826,7 +826,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DroneInterceptorModule_Name</Label>
-    <String>ドローン迎撃機</String>
+    <String>迎撃ドローン</String>
   </StringTable>
   <StringTable>
     <Label>DroneInterceptorModule_Dec</Label>
@@ -934,11 +934,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EconomicRingModule_Dec</Label>
-    <String>宇宙基地をコア惑星の 経済構築に[BR]特化する。</String>
+    <String>宇宙基地を周辺惑星の [BR]経済支援に特化させる。</String>
   </StringTable>
   <StringTable>
     <Label>EconomicRingModule_ShortDec</Label>
-    <String>宇宙基地をコア惑星の 経済構築に[BR]特化する。</String>
+    <String>宇宙基地を周辺惑星の [BR]経済支援に特化させる。</String>
   </StringTable>
  
   <StringTable>
@@ -1272,11 +1272,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>InterstelerDefenseModule_Dec</Label>
-    <String>自文明の全艦船の移動力を [BR]ブーストし、 宇宙基地の効果範囲[BR]内の 敵艦船の移動力を 減少させる。</String>
+    <String>宇宙基地の効果範囲内で、 [BR]味方艦船の移動力を 高め、 [BR]敵艦船の移動力を 下げる。</String>
   </StringTable>
   <StringTable>
     <Label>InterstelerDefenseModule_ShortDec</Label>
-    <String>自文明の全艦船の移動力を [BR]ブーストし、 宇宙基地の効果範囲[BR]内の 敵艦船の移動力を 減少させる。</String>
+    <String>宇宙基地の効果範囲内で、 [BR]味方艦船の移動力を 高め、 [BR]敵艦船の移動力を 下げる。</String>
   </StringTable>
  
   <StringTable>
@@ -1311,11 +1311,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MiningBarrackModule_Dec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
   <StringTable>
     <Label>MiningBarrackModule_ShortDec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
  
   <StringTable>
@@ -1324,11 +1324,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MiningHeadquarterModule_Dec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
   <StringTable>
     <Label>MiningHeadquarterModule_ShortDec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
  
   <StringTable>
@@ -1337,11 +1337,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ExtractionCenterModule_Dec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
   <StringTable>
     <Label>ExtractionCenterModule_ShortDec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
  
   <StringTable>
@@ -1350,11 +1350,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ResourceSectorModule_Dec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
   <StringTable>
     <Label>ResourceSectorModule_ShortDec</Label>
-    <String>資源の収量をブースト</String>
+    <String>接続した資源の産出量を 高める</String>
   </StringTable>
  
   <StringTable>
@@ -1363,11 +1363,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PromethionExtractorModule_Dec</Label>
-    <String>プロメシオン資源の収量を ブースト</String>
+    <String>接続した プロメシオン資源の 産出量を高める</String>
   </StringTable>
   <StringTable>
     <Label>PromethionExtractorModule_ShortDec</Label>
-    <String>プロメシオン資源の収量を ブースト</String>
+    <String>接続した プロメシオン資源の 産出量を高める</String>
   </StringTable>
  
   <StringTable>
@@ -1376,11 +1376,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThuliumExtractorModule_Dec</Label>
-    <String>ツリウム資源の収量を ブースト</String>
+    <String>接続したツリウム資源の 産出量を高める</String>
   </StringTable>
   <StringTable>
     <Label>ThuliumExtractorModule_ShortDec</Label>
-    <String>ツリウム資源の収量を ブースト</String>
+    <String>接続したツリウム資源の 産出量を高める</String>
   </StringTable>
  
   <StringTable>
@@ -1402,11 +1402,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DurantiumExtractorModule_Dec</Label>
-    <String>デュランティウム資源の 収量をブースト</String>
+    <String>接続した デュランティウム資源の 産出量を高める</String>
   </StringTable>
   <StringTable>
     <Label>DurantiumExtractorModule_ShortDec</Label>
-    <String>デュランティウム資源の 収量をブースト</String>
+    <String>接続した デュランティウム資源の 産出量を高める</String>
   </StringTable>
  
   <StringTable>
@@ -1415,11 +1415,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EleriumExtractorModule_Dec</Label>
-    <String>エレリウム資源の収量を ブースト</String>
+    <String>接続したエレリウム資源の 産出量を高める</String>
   </StringTable>
   <StringTable>
     <Label>EleriumExtractorModule_ShortDec</Label>
-    <String>エレリウム資源の収量を ブースト</String>
+    <String>接続したエレリウム資源の 産出量を高める</String>
   </StringTable>
  
  

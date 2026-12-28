@@ -312,22 +312,22 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <!--<StringTable>
     <Label>UnitedEarthModel_081_Dec</Label>
-    <String>クラシックモデル 032</String>
+    <String>クラシック・モデル 032</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_081_Name</Label>
-    <String>クラシックモデル 032</String>
+    <String>クラシック・モデル 032</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_082_Dec</Label>
-    <String>クラシックモデル 033</String>
+    <String>クラシック・モデル 033</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_082_Name</Label>
-    <String>クラシックモデル 033</String>
+    <String>クラシック・モデル 033</String>
   </StringTable>-->
 
   <StringTable>
@@ -342,12 +342,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <!--<StringTable>
     <Label>UnitedEarthModel_084_Dec</Label>
-    <String>クラシックモデル 035</String>
+    <String>クラシック・モデル 035</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_084_Name</Label>
-    <String>クラシックモデル 035</String>
+    <String>クラシック・モデル 035</String>
   </StringTable>-->
   
   <StringTable>
@@ -522,12 +522,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <!--<StringTable>
     <Label>UnitedEarthModel_102_Dec</Label>
-    <String>クラシックモデル 053</String>
+    <String>クラシック・モデル 053</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_102_Name</Label>
-    <String>クラシックモデル 053</String>
+    <String>クラシック・モデル 053</String>
   </StringTable>-->
 
   <StringTable>
@@ -542,12 +542,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <!--<StringTable>
     <Label>UnitedEarthModel_104_Dec</Label>
-    <String>クラシックモデル 055</String>
+    <String>クラシック・モデル 055</String>
   </StringTable>
 
   <StringTable>
     <Label>UnitedEarthModel_104_Name</Label>
-    <String>クラシックモデル 055</String>
+    <String>クラシック・モデル 055</String>
   </StringTable>-->
 
   <StringTable>
@@ -607,12 +607,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <!--<StringTable>
     <Label>UnitedEarthModel_115_Name</Label>
-    <String>クラシックモデル 065</String>
+    <String>クラシック・モデル 065</String>
   </StringTable>-->
 
   <!--<StringTable>
     <Label>UnitedEarthModel_116_Name</Label>
-    <String>クラシックモデル 066</String>
+    <String>クラシック・モデル 066</String>
   </StringTable>-->
 
   <StringTable>
@@ -632,7 +632,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <!--<StringTable>
     <Label>UnitedEarthModel_120_Name</Label>
-    <String>クラシックモデル 070</String>
+    <String>クラシック・モデル 070</String>
   </StringTable>-->
  
   <StringTable>
@@ -667,7 +667,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   
   <!--<StringTable>
     <Label>LegacyModel_001_Name</Label>
-    <String>クラシックモデル 070</String>
+    <String>クラシック・モデル 070</String>
   </StringTable>
 
   <StringTable>
@@ -702,37 +702,37 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>LegacyModel_008_Name</Label>
-    <String>クラシックモデル 077</String>
+    <String>クラシック・モデル 077</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_009_Name</Label>
-    <String>クラシックモデル 078</String>
+    <String>クラシック・モデル 078</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_010_Name</Label>
-    <String>クラシックモデル 079</String>
+    <String>クラシック・モデル 079</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_011_Name</Label>
-    <String>クラシックモデル 080</String>
+    <String>クラシック・モデル 080</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_012_Name</Label>
-    <String>クラシックモデル 081</String>
+    <String>クラシック・モデル 081</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_013_Name</Label>
-    <String>クラシックモデル 082</String>
+    <String>クラシック・モデル 082</String>
   </StringTable>
 
   <StringTable>
     <Label>LegacyModel_014_Name</Label>
-    <String>クラシックモデル 083</String>
+    <String>クラシック・モデル 083</String>
   </StringTable>-->  
   
 </StringTableList>

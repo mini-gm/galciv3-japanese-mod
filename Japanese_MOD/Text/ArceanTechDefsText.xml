@@ -32,11 +32,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanManufacturingFocus1_Dec</Label>
-    <String>製造拠点を軍事生産に 特化させれば、 こちらに目を 光らせている者には、 かなり友好的でない メッセージとして 伝わるだろう。 だが、 適応迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
+    <String>製造拠点を軍事生産に 特化させれば、 こちらの動向を 注視する者には、 かなり敵対的な姿勢と 映るだろう。 だが、 適応迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanIndustrialMastery1_Dec</Label>
-    <String>我々は軍事製造の 工程から最後の効率まで 絞り出している。 我々の文明は、 少しずつそれ自体が 戦争機械へと 変わりつつある。</String>
+    <String>軍需品の製造工程に 残された改善の余地を 少しずつ探っている。 我々の文明そのものが、 徐々に戦争の機械と 化しつつある。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanPracticalFusion_Dec</Label>
@@ -44,11 +44,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanQuantumPower_Dec</Label>
-    <String>アルシアンの 物理学者たちは、 真空の 量子ゼロ点エネルギーを 利用する方法を発見した。 これにより我々は、 この銀河のあらゆる劣った 種族のはるか先を行く、 膨大なエネルギー源を手に 入れた。</String>
+    <String>アルシアンの 物理学者たちは、 真空の 量子ゼロ点エネルギーを 利用する方法を発見した。 我々は 膨大なエネルギー源を手に 入れ、 この銀河の劣った 種族にはるかに 先んじることになる。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanIntegratedResearch_Dec</Label>
-    <String>我々は宇宙の理解を 大きく前進させた。 そして今、 そのヴェールをさらにめくるのに必要な学際的研究のため、 より大きな学術機関を 必要としている。</String>
+    <String>我々は宇宙への理解を 大きく深めた。 未知をさらに 解き明かすには 学際的な研究が 必要であり、 それを支えるには、 より大きな学術機関が 欠かせない。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanResearchCoordination_Name</Label>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanWeatherControlZenithTech_Dec</Label>
-    <String>新たな気象制御ゼニスの システムがあれば、 コロニーの天候を 安定させるだけでなく、 天候を意のままに 曲げることもできる。 これにより、 どの惑星でも全体の 生産性が大きく向上する。</String>
+    <String>新たな気象制御 ゼニスがあれば、 コロニーの天候を 安定させ、 さらには意のままに 操ることもできる。 これにより、 どの惑星でも全体の 生産性が大きく向上する。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanPlanetaryImprovement_Name</Label>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanFarmingFocus1_Dec</Label>
-    <String>異星の土壌の微生物は、 我々の知る栄養素とは 異なる反応を示すため、 作物を育てる施肥技術の 微調整にしばらく 時間がかかった。 だが、 それを成し遂げた今、 食料生産はさらに 増えるだろう。</String>
+    <String>異星の土壌に 含まれる微生物は、 我々が見慣れた微生物とは 栄養素への反応が異なり、 作物を育てる施肥技術の 調整には時間がかかった。 だが、 それを成し遂げた今、 食料生産はさらに 増えるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanAgriculturalMastery1_Dec</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanFoodDistributionTech_Dec</Label>
-    <String>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと 容赦のない割当制度が、 それを確実にするだろう。</String>
+    <String>アルシアンはドレンジンに 長く占領されていた時代に 飢えを知った。 二度とそれを 味わうことはない。 改良された 食料配給システムと、 食料割当量の 厳格な順守が、 それを確実にするだろう。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanXenoBiology_Dec</Label>
@@ -156,7 +156,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanAtmosphericCleansing_Dec</Label>
-    <String>最も劣悪で有毒な惑星の 環境さえ、 今や我々は コロニー化できる。 挑む勇敢なアルシアンの 幸運を祈る。 少なくとも、 彼らにも勝ち目はできた。</String>
+    <String>最も劣悪で有毒な惑星の 環境さえ、 今や我々は コロニー化できる。 挑む勇敢なアルシアンの 幸運を祈る。 少なくとも、 彼らにも 生き延びる 見込みができた。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanTerraformingTech_Dec</Label>
@@ -200,7 +200,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanNavagation Network_Dec</Label>
-    <String>我々の星間航海士たちは、 銀河全体に 広がる[BR]広大な ネットワークを構築した。 [BR]このネットワークを 統率し、 知識を更に[BR]効果的に 統合できる本部があれば、 星間の [BR]スペースにおける彼らの 支配力は高まり、 [BR]我々の艦船は 下等な種族が夢にも [BR]思わなかったほどの 確実性をもって銀河を [BR]航行できるようになる。</String>
+    <String>我々の星間航海士たちは、 銀河全体に 広がる[BR]広大な ネットワークを構築した。 [BR]このネットワークを 運用し、 知識をより[BR]効果的に 共有できる本部があれば、 星間の [BR]航行技術はいっそう 向上し、 [BR]我々の艦船は 下等な種族が夢にも [BR]思わないほど確実に 銀河を [BR]航行できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanNavigationalExpertise_Name</Label>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanNavigationalExpertise_Dec</Label>
-    <String>銀河最高の ナビゲーターたちも、 我々の航行ネットワークに 完全に依存している。 その利用を管理するために 彼らが結成したギルドを 通じて、 我々は銀河中の 航行ノウハウを 得られるようになった。 これにより、 我らが帝国は銀河最高の 航行技術を手にしている。</String>
+    <String>銀河最高の航海士たちも、 我々の航行ネットワークに 完全に依存している。 その利用を管理するために 彼らが結成したギルドを 通じて、 我々は銀河中の 航行ノウハウを 得られるようになった。 これにより、 我らが帝国は銀河最高の 航行技術を手にしている。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanSensorOptimization2_Dec</Label>
@@ -284,7 +284,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanRobustHullConstruction_Dec</Label>
-    <String>ステラーフォージの チームが、 艦船の建造時に 使うインテグリティ・フィールドの携帯版を、 艦船そのものに 組み込む方法を見つけた。 これにより各艦船のHPが 増え、 修理速度も大幅に上がる。</String>
+    <String>ステラーフォージの チームが、 艦船の建造に 使うインテグリティ・フィールドを小型化し、 艦そのものに 組み込む方法を見つけた。 これにより各艦船のHPが 増え、 修理速度も大幅に上がる。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanHullMastery1_Dec</Label>
@@ -340,7 +340,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanNightmareTorpedoTech_Dec</Label>
-    <String>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さなシンギュラリティが 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</String>
+    <String>ナイトメア魚雷には、 ポケット宇宙に閉じ込めた 小さな特異点が 入っている。 これが解き放たれると、 ナイトメア魚雷などという 名前のものを撃ち込まれた 不運な相手に、 恐ろしい損害を与える。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanKineticMastery1_Dec</Label>
@@ -348,7 +348,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanInertialMagnification_Dec</Label>
-    <String>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
+    <String>弾体が装甲そのものを 攻撃できるようになった。 密度の低い部分を 作ってひび割れを起こし、 構造全体を 粉砕することもある。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanTempleofValorTech_Name</Label>
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanTerritorialReinforcement_ShortDec</Label>
-    <String>どの宇宙基地にも 建造できる、 特別な軍事宇宙基地 モジュールを建造できる。</String>
+    <String>どの宇宙基地にも 搭載できる特殊な軍事 モジュールを製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanTerritorialReinforcement_Dec</Label>
@@ -480,11 +480,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanStarbaseFortificationFocus2_ShortDec</Label>
-    <String>全宇宙基地の防衛を高める</String>
+    <String>全宇宙基地の防衛力を 高める</String>
   </StringTable>
   <StringTable>
     <Label>ArceanStarbaseFortificationFocus2_Dec</Label>
-    <String>インテグリティ・フィールド強化技術を新たに大型化した版により、 全宇宙基地の防衛を 全体的に高められる。</String>
+    <String>インテグリティ・フィールド強化技術を大型化し、 全宇宙基地の防衛力を 総合的に 高められるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanZalonDefenseSystemTech_Name</Label>
@@ -516,7 +516,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanTranslatorTech_Dec</Label>
-    <String>汚らわしいドレンジンの 言語や、 手に入れた異星の文字の 例を徹底的に 研究したことで、 ユニバーサル翻訳機を 作れるようになった。 これで、 今後出会うどんな新しい 種族とも意思疎通できる。</String>
+    <String>汚らわしいドレンジンの 言語と、 入手したほかの異星言語の 文書資料を徹底的に 研究し、 ユニバーサル翻訳機を 作れるようになった。 これで、 今後出会うどんな新しい 種族とも意思疎通できる。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanInterstellarGovernance_Name</Label>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanCulturalAffinity_Dec</Label>
-    <String>他の宇宙もアルシアンの 知恵と文化の恩恵を 受けるべきだ。 実際、 彼らがまだそれに 気づいていないのは 少々不愉快である。 思想家たちは、 次の惑星、 そしてその先へと我々の 光を届ける計画の準備に 取りかかっている。</String>
+    <String>他の宇宙もアルシアンの 知恵と文化の恩恵を 受けるべきだ。 実際、 彼らがまだそれに 気づいていないのは 少々不愉快である。 思想家たちは、 次の世界、 そしてその先へと我々の 光を届ける計画を 練り始めている。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanXenoCommerce_Name</Label>
@@ -568,7 +568,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>ArceanTradeFocus2_Dec</Label>
@@ -606,7 +606,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanReinforcementOptimization_Name</Label>
-    <String>増援の最適化</String>
+    <String>補強の最適化</String>
   </StringTable>
   <StringTable>
     <Label>ArceanReinforcementOptimization_ShortDec</Label>

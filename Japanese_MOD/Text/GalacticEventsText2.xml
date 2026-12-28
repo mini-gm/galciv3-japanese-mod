@@ -19,6 +19,6 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>ALittleHelp_Bonus_Dec</Label>
-    <String>造船所のプロジェクトが 予定より早く完了した。</String>
+    <String>造船所のプロジェクトが 予定より早く 完了しました。</String>
   </StringTable>
 </StringTableList>

@@ -140,7 +140,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_ArceanTerritorialReinforcement_ShortDec</Label>
-    <String>どの宇宙基地にも 建造できる、 特別な軍事宇宙基地 モジュールを建造できる。</String>
+    <String>どの宇宙基地にも 搭載できる特殊な軍事 モジュールを製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_ArceanReinforcementOptimization1_Name</Label>
@@ -180,7 +180,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_ArceanStarbaseFortificationFocus2_ShortDec</Label>
-    <String>全宇宙基地の防衛を高める</String>
+    <String>全宇宙基地の防衛力を 高める</String>
   </StringTable>
   <StringTable>
     <Label>Mercenaries_ArceanZalonDefenseSystemTech_Name</Label>
@@ -200,7 +200,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Mercenaries_ArceanTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
  
 <!-- Specialization Names and Descriptions -->

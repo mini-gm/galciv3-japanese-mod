@@ -11,7 +11,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OutreachTrait1_Dec</Label>
-    <String>装備が整ったコロニー船を 1隻無償で得る。</String>
+    <String>入植者を満載した コロニー船を1隻無償で 得る。</String>
   </StringTable>
   <StringTable>
     <Label>OutreachTrait1_ShortDec</Label>
@@ -67,7 +67,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OutreachTrait5_ShortDec</Label>
-    <String>銀河の他の 地域から長く隠れていた 隠遁の惑星が、 我々の文明こそ啓蒙の 灯台であり、 手を結ぶ価値があると 判断した。</String>
+    <String>長らく銀河の他の地域と 接触を避けてきた惑星が、 我々の文明を啓蒙の手本と 認め、 手を結ぶ価値があると 判断した。</String>
   </StringTable>
  
   <StringTable>
@@ -80,7 +80,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AffinityTrait1_ShortDec</Label>
-    <String>エレベーション・ファウンデーションは、 あなたの文明を訪れた 者が、 あなたの種族の 文化により深く 同化するよう促す。 コロニーの士気を 100%高め、 10ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
+    <String>エレベーション・ファウンデーションは、 あなたの文明を訪れた 者が、 その文化により深く 同化するよう促す。 コロニーに+100% 士気を付与し、 10ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
@@ -89,7 +89,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AffinityTrait2_Dec</Label>
-    <String>母星の支持率が 50%上がる。</String>
+    <String>+50% 母星の支持率</String>
   </StringTable>
   <StringTable>
     <Label>AffinityTrait2_ShortDec</Label>
@@ -115,7 +115,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AffinityTrait4_Dec</Label>
-    <String>すべてのコロニーが 抵抗力に10%の ボーナスを得る。</String>
+    <String>すべてのコロニーに +10% 抵抗力のボーナス。</String>
   </StringTable>
   <StringTable>
     <Label>AffinityTrait4_ShortDec</Label>
@@ -128,11 +128,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AffinityTrait5_Dec</Label>
-    <String>すべてのコロニーが 支持率に50%の ボーナスを得る。</String>
+    <String>すべてのコロニーに +50% 支持率のボーナス。</String>
   </StringTable>
   <StringTable>
     <Label>AffinityTrait5_ShortDec</Label>
-    <String>政府は市民の力を 隷属させ、 その精神を 支配することはできても、 その心は 勝ち取ることでしか 得られない。</String>
+    <String>政府は市民に労働を強い、 考え方を 支配することはできる。 だが心からの支持は、 自ら勝ち取るしかない。</String>
   </StringTable>
  
   <StringTable>
@@ -158,7 +158,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProminenceTrait2_ShortDec</Label>
-    <String>母星の文明の文化と 生活水準は、 銀河中で称賛され、 羨まれている。</String>
+    <String>母星の文化と生活水準は、 銀河中で称賛され、 羨まれている。</String>
   </StringTable>
  
   <StringTable>
@@ -176,7 +176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProminenceTrait4_Name</Label>
-    <String>魅惑</String>
+    <String>引きつける輝き</String>
   </StringTable>
   <StringTable>
     <Label>ProminenceTrait4_Dec</Label>
@@ -210,7 +210,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait1_ShortDec</Label>
-    <String>開かれた心で 受け入れるあなたの 文化は、 偉大な思想家の誕生を常に 促している。 そうした頭脳の持ち主の 一人が名乗り出て、 宇宙への理解を 大きく前進させた。</String>
+    <String>異なる考えを 受け入れる寛容な 文化から、 偉大な思想家がたびたび 生まれる。 その一人が名乗り出て、 宇宙についての理解を 大きく前進させた。</String>
   </StringTable>
  
   <StringTable>
@@ -219,7 +219,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait2_Dec</Label>
-    <String>すべての惑星が研究に 10%のボーナスを得る。</String>
+    <String>すべての惑星に+10% 研究のボーナス。</String>
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait2_ShortDec</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait3_ShortDec</Label>
-    <String>啓発の寺院を建設できる。 コロニーの研究に 200%のボーナスを 与え、 5ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
+    <String>啓発の寺院を建設できる。 コロニーに+200% 研究のボーナスを付与し、 5ターンごとに慈悲の イデオロギーポイントを 1生み出す。</String>
   </StringTable>
  
   <StringTable>
@@ -249,7 +249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait4_ShortDec</Label>
-    <String>我々の文明はあまりに 魅力的になったため、 銀河中の偉大な頭脳が 我々の惑星へ 移り住み始め、 科学の進歩の 新たな黄金時代が幕を 開けた。</String>
+    <String>我々の文明の 魅力にひかれ、 銀河中の優れた研究者が 我々の惑星へ 移り住み始めた。 こうして、 科学の新たな黄金時代が 幕を開けた。</String>
   </StringTable>
  
   <StringTable>
@@ -258,7 +258,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait5_Dec</Label>
-    <String>600研究ポイントを 無償で得る。 すべてのコロニーの研究が 毎ターン5増える。</String>
+    <String>600研究ポイントを 無償で得る。 すべてのコロニーに 毎ターン+5 研究。</String>
   </StringTable>
   <StringTable>
     <Label>EnlightenmentTrait5_ShortDec</Label>
@@ -284,7 +284,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>VigilantTrait2_Dec</Label>
-    <String>我々と戦争中の相手は、 支持率に25%の ペナルティを受ける。</String>
+    <String>我々と戦争中の相手に -25% 支持率。</String>
   </StringTable>
   <StringTable>
     <Label>VigilantTrait2_ShortDec</Label>
@@ -297,7 +297,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>VigilantTrait3_Dec</Label>
-    <String>我々の 支配圏にいる敵艦は、 センサーと航続距離に 25%のペナルティを 受ける。</String>
+    <String>我々の支配圏にいる敵艦に -25% センサー範囲・航続距離。</String>
   </StringTable>
   <StringTable>
     <Label>VigilantTrait3_ShortDec</Label>
@@ -362,7 +362,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>BuilderTrait3_Dec</Label>
-    <String>すべての宇宙基地の 効果範囲が2広がる</String>
+    <String>すべての宇宙基地に+2 効果範囲。</String>
   </StringTable>
   <StringTable>
     <Label>BuilderTrait3_ShortDec</Label>
@@ -375,7 +375,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>BuilderTrait4_Dec</Label>
-    <String>採掘するすべての資源の 収量が毎ターン. 1増える。</String>
+    <String>採掘するすべての資源に 毎ターン+0.1 収量。</String>
   </StringTable>
   <StringTable>
     <Label>BuilderTrait4_ShortDec</Label>
@@ -401,7 +401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradersTrait1_Dec</Label>
-    <String>貨物船と交易許可証を 無償で得る。</String>
+    <String>貨物船と貿易ライセンスを 無償で得る。</String>
   </StringTable>
   <StringTable>
     <Label>TradersTrait1_ShortDec</Label>
@@ -414,7 +414,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradersTrait2_Dec</Label>
-    <String>すべての貿易収入が 25%増える。</String>
+    <String>+25% すべての貿易収入。</String>
   </StringTable>
   <StringTable>
     <Label>TradersTrait2_ShortDec</Label>
@@ -453,7 +453,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradersTrait5_Dec</Label>
-    <String>クレジットを 受け取る外交取引で、 25%が上乗せされる。</String>
+    <String>外交取引で 受け取るクレジットに +25%の上乗せ。</String>
   </StringTable>
   <StringTable>
     <Label>TradersTrait5_ShortDec</Label>
@@ -596,7 +596,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MotivationTrait1_Dec</Label>
-    <String>脅迫センターの施設を アンロックする。 この施設は 10ターンごとに悪意の イデオロギーポイントを 1生み出す。</String>
+    <String>施設「脅迫センター」を アンロックする。 この施設は 10ターンごとに悪意の イデオロギーポイントを 1生み出す。</String>
   </StringTable>
   <StringTable>
     <Label>MotivationTrait1_ShortDec</Label>
@@ -648,11 +648,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MotivationTrait5_Dec</Label>
-    <String>すべてのコロニーが、 原料生産量に20%の ボーナスを得る。</String>
+    <String>すべてのコロニーに +20% 原料生産量。</String>
   </StringTable>
   <StringTable>
     <Label>MotivationTrait5_ShortDec</Label>
-    <String>もっとも愉快で苦痛に 満ちた「怠惰への制裁」を 文明全体に 放送するようになってから、 あらゆる場所の労働者が 110%の力を 出さないことを恐れて 暮らしている。</String>
+    <String>我々が、 特に愉快で苦痛に満ちた 「怠惰への制裁」を 文明全体に放送し 始めてから、 どこの労働者も110%の 力を出さなければどうなるかと怯えて暮らしている。</String>
   </StringTable>
  
   <StringTable>
@@ -661,7 +661,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GreedTrait1_Dec</Label>
-    <String>惑星の収入が 10%増える。</String>
+    <String>+10% 惑星の収入。</String>
   </StringTable>
   <StringTable>
     <Label>GreedTrait1_ShortDec</Label>
@@ -678,7 +678,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GreedTrait2_ShortDec</Label>
-    <String>我々のコア惑星は、 土地とは 開発されるためにあり、 種族の生産性を最大限に 高めるには最低限の 地形でさえ 搾取しなければならないことを理解している。</String>
+    <String>中核惑星の住民は、 土地は 開発するためにあると 考えている。 我々の種族の生産性を 最大限に高めるには、 利用しにくい土地でさえ 活用する必要があると 承知している。</String>
   </StringTable>
  
   <StringTable>
@@ -704,7 +704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GreedTrait4_ShortDec</Label>
-    <String>少々創意に 富んだ管理によって、 我々のトレーダーは 異文明の惑星から奴隷を 輸入しはじめることができた。 たいていは 貿易パートナーに 気づかれずに。</String>
+    <String>少しやり方を工夫した 結果、 我々の商人は異文明の 惑星から奴隷を輸入し 始めた。 取引相手にはたいてい 気づかれていない。</String>
   </StringTable>
  
   <StringTable>
@@ -752,11 +752,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AweTrait3_Dec</Label>
-    <String>我々の 支配圏にいる敵艦は、 HPに25%の ペナルティを受ける。</String>
+    <String>我々の支配圏にいる敵艦に -25% HP。</String>
   </StringTable>
   <StringTable>
     <Label>AweTrait3_ShortDec</Label>
-    <String>我々の領域にいる敵艦は 極度の疑心暗鬼に陥り、 文字どおり恐怖で自らを 揺さぶってばらばらにしてしまうかのようだ。</String>
+    <String>我々の領域にいる敵艦の 乗組員は疑心暗鬼に陥り、 恐怖で震えて 文字どおり 艦がばらばらになりそうだ。</String>
   </StringTable>
  
   <StringTable>

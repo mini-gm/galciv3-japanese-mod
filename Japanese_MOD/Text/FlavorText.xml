@@ -25,8 +25,8 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <PersonalityType>Benevolent</PersonalityType>
       </Requirements>
-      <Text>互いに何を 分かち合えるか 見てみましょう。 [COLOR=UIDefaultHighlight](交易を開く)[/COLOR]</Text>
-      <Text>見合う対価があれば、 欲しいものを力ずくで 奪う代わりに 取引してやってもいい。 [COLOR=UIDefaultHighlight](交易を開く)[/COLOR]</Text>
+      <Text>互いに何を 分かち合えるか 見てみましょう。 [COLOR=UIDefaultHighlight](取引画面へ)[/COLOR]</Text>
+      <Text>見合う対価があれば、 欲しいものを力ずくで 奪う代わりに 取引してやってもいい。 [COLOR=UIDefaultHighlight](取引画面へ)[/COLOR]</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
      
@@ -34,7 +34,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <PersonalityType>Merciless</PersonalityType>
       </Requirements>
-      <Text>見合う対価があれば、 欲しいものを力ずくで 奪う代わりに 取引してやってもいい。 [COLOR=UIDefaultHighlight](交易を開く)[/COLOR]</Text>
+      <Text>見合う対価があれば、 欲しいものを力ずくで 奪う代わりに 取引してやってもいい。 [COLOR=UIDefaultHighlight](取引画面へ)[/COLOR]</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
    
@@ -86,9 +86,9 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>ASCENSION_WARNING</InternalName>
     <FlavorTextOption>
-      <Text>別の種族が [COLOR=UIDefaultHighlight]アセンション[/COLOR]に 近づいています。 死すべき運命の先に 何があるのか、 プリカーサーの 道をたどることが何を 意味するのか、 我々には分かりません。 しかし彼らが成功すれば、 その報酬は 彼らだけのものとなり、 我々は彼らが残した銀河の 片隅のちりほどの 存在になってしまうでしょう。
-		
-		銀河を支配する望みを 少しでも持つのなら、 彼らの試みを 阻止しなければなりません。</Text>
+      <Text>別の種族が [COLOR=UIDefaultHighlight]アセンション[/COLOR]に 近づいています。 死を超えた先に 何があるのか、 プリカーサーの 道をたどることが何を 意味するのか、 我々には分かりません。 しかし彼らが成功すれば、 その報酬は 彼らだけのものとなり、 我々は彼らが我々に 残す銀河の片隅で、 ちりも同然の 存在になってしまうでしょう。
+  
+  銀河を支配する望みを 少しでも持つのなら、 彼らの試みを 阻止しなければなりません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -118,7 +118,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>ECONOMY_WARNING_RESPONSE_ECONOMY</InternalName>
     <FlavorTextOption>
-      <Text>税率の選択肢を 確認しよう。 [COLOR=UIDefaultHighlight](経済画面を開く)[/COLOR]</Text>
+      <Text>税率の設定を確認しよう。 [COLOR=UIDefaultHighlight](経済画面を開く)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -188,7 +188,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerRaceTrait>EntrepreneursAbility</SpeakerRaceTrait>
       </Requirements>
-      <Text>素晴らしい、 新しい市場だ! [BR]{PLAYERFACTION:1}は またの取引を 心待ちにしている。 [BR]... あなた方が 何者であろうとね。</Text>
+      <Text>素晴らしい、 新しい市場だ! [BR]{PLAYERFACTION:1}はお取引を 心待ちにしている。 [BR]... あなた方が 何者であろうとね。</Text>
       <PreferenceWeight>12</PreferenceWeight>
     </FlavorTextOption>
 
@@ -219,7 +219,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerRaceTrait>Hopeful</SpeakerRaceTrait>
         <ListenerRaceTrait>ConquerorAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>あなた方の評判は既に 広まっている。 我々は[BR]ただ平和だけを 願おう。 あなた方にとってそれが [BR]何であろうと。</Text>
+      <Text>あなた方の 評判はかねがね 聞いている。 我々が[BR]望むのは 平和だけだ。 それがあなた方にとって [BR]どれほどの 価値があるかは 知らないが。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -377,7 +377,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerFaction>FACTION_IRIDIUM</SpeakerFaction>
         <ListenerRaceTrait>AmphibiousAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>なんて男前なのかしら。 お取引を 楽しみにしているわ。 水はそちらで 持ってきてね。</Text>
+      <Text>おや、 なかなかの男前。 取引を 楽しみにしているよ。 水はそちらで 持ってきてね。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -417,7 +417,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerRaceTrait>EntrepreneursAbility</SpeakerRaceTrait>
         <ListenerRaceTrait>TimeTravelersAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>この次元へようこそ。 当店の価格は 過去・現在・未来を通じて 最安値です。</Text>
+      <Text>この次元へようこそ。 我々の価格は 過去・現在・未来を通じて 最安値です。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -477,7 +477,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerRaceTrait>DevoutAbility</SpeakerRaceTrait>
         <ListenerRaceTrait>SyntheticLife</ListenerRaceTrait>
       </Requirements>
-      <Text>私達の 神学はあらゆる種類の 信者を受け入れます。 肉体は非物質的で 一時的なものにすぎません。</Text>
+      <Text>私達の 神学はあらゆる種類の 信者を受け入れます。 肉体は一時的なもので、 重要ではありません。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -668,7 +668,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_ALTARIAN</ListenerFaction>
       </Requirements>
       <Text>私達は自らの 次元からあなた方を 見守ってきました。 あなた方の歴史は人を 鼓舞しますが、 その未来はそれほど 確かではありません。</Text>
-      <Text>あの災厄をミスリラーに 渡すべきではなかった。 破壊すべきだったのだ。</Text>
+      <Text>ベインをミスリラーに 渡すべきではなかった。 破壊すべきだったのだ。</Text>
       <Text>この宇宙の荒廃は、 機会があったときにお前たちがマードスに対処しなかったことの直接の結果だ。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
@@ -699,7 +699,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerRaceTrait>TimeTravelersAbility</SpeakerRaceTrait>
         <ListenerRaceTrait>SyntheticLife</ListenerRaceTrait>
       </Requirements>
-      <Text>お前たちは自らを生命の 次の段階だと 信じているが、 知性を持つ鋼鉄にとって 惑星や宇宙船や肉体に何の 意味がある? お前たちは生命の 進化ではなく、 その模倣にすぎない。</Text>
+      <Text>お前たちは自らを生命の 次の段階だと 信じているが、 知性を持つ鋼鉄にとって 惑星や宇宙船や肉体に何の 意味がある? お前たちは生命の 進化ではなく、 進化のまがい物だ。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -719,8 +719,8 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerRaceTrait>TimeTravelersAbility</SpeakerRaceTrait>
         <ListenerRaceTrait>EntrepreneursAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>あらゆる次元、 あらゆる時代に商人は 存在する。 ここでもそれ以下は 期待していなかった。</Text>
-      <Text>私達の並行宇宙では、 商人の役割を 担っているのは コークスです。</Text>
+      <Text>あらゆる次元、 あらゆる時代に商人は 存在する。 ここにもいるだろうと 思っていた。</Text>
+      <Text>私達の並行宇宙では、 商人の役割を 担っているのは コルクスです。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -740,7 +740,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <SpeakerFaction>FACTION_ICONIAN</SpeakerFaction>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>あなた方の歴史にも 残虐な面はありますが、 絶滅が人類にとっての 脅威となったことは 一度もありません。 今後もそうでないことを 願います。</Text>
+      <Text>あなた方の歴史にも 残虐な面はありますが、 絶滅が人類にとっての 脅威となったことは 一度もありません。 これからも絶滅の危機が 訪れないことを願います。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -760,7 +760,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <PersonalityType>Peaceful</PersonalityType>
         <ListenerRaceTrait>ConquerorAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>私達は平和的な種族です。 しかし、 かつては侵略者に対して 備えがありませんでしたが、 二度とそうはなりません。</Text>
+      <Text>私達は平和的な種族です。 かつては侵略者に 対する 備えがありませんでしたが、 二度と同じ過ちは 繰り返しません。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -790,7 +790,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_THALAN</ListenerFaction>
         <SpeakerRaceTrait>AncientAbility</SpeakerRaceTrait>
       </Requirements>
-      <Text>人類の聖戦を 防ぐためにこの次元に 来たと主張しているが、 ヨルが我々を絶滅寸前まで 追い込んだとき、 お前たちは 何もしなかった。</Text>
+      <Text>人類の十字軍を 止めるためにこの次元に 来たと主張しているが、 ヨルが我々を絶滅寸前まで 追い込んだとき、 お前たちは 何もしなかった。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -837,7 +837,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>MINOR_BURRAN</SpeakerFaction>
       </Requirements>
-      <Text>私達は自らの哲学の修練を 追求しており、 あなた方の旅があなた 方自身の道を行くことも 理解しています。</Text>
+      <Text>私達は自らの哲学を厳格に 実践しています。 あなた方にはあなた方の 歩む道があることも 理解しています。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -929,7 +929,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerRaceTrait>SyntheticLife</ListenerRaceTrait>
       </Requirements>
       <Text>全ての生命体が 肉でできているわけではないと知って嬉しく思う。</Text>
-      <Text>もう一つの真の生命体に 会えて良かった。</Text>
+      <Text>我々と同じ真の生命体に 出会えてよかった。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1018,7 +1018,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <ResponseTo>GAULOX_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>ああ、 審査中だ。</Text>
+      <Text>ああ、 批判しているとも。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1039,7 +1039,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <ListenerRaceTrait>TimeTravelersAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>前回のことを 覚えているぞ。</Text>
+      <Text>前に会ったときのお前を 覚えているぞ。</Text>
       <Text>また会ったな。</Text>
       <Text>今度はうまくやっていけるといいのですが。</Text>
       <Text>これから何が 起こるか我々が知らないと 思ったら大間違いだ。</Text>
@@ -1125,7 +1125,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <PersonalityType>Cruel</PersonalityType>
       </Requirements>
       <Text>お前はどんな 味がするのだろうな、 {LEADERNAME:1}。</Text>
-      <Text>ああ、 未来の僕に会えて 何よりだ。</Text>
+      <Text>ああ、 いずれ我が下僕となる者に 会えて何よりだ。</Text>
       <PreferenceWeight>20</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1361,7 +1361,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <ResponseTo>KRYNN_TO_DRENGIN_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>興味深い。 あなた方が私達を 「救って」くれるのを 楽しみにしています。</Text>
+      <Text>興味深いですね。 あなた方が私達を 「救って」くれるのを 楽しみにしています。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1451,7 +1451,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <ResponseTo>TERRAN_TO_ALTARIAN_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>答えはいずれ 見つかるでしょう、 従兄弟よ。 まずは友好的な関係を 築くことから 始めましょう。</Text>
+      <Text>答えはいずれ 見つかるでしょう、 同胞よ。 まずは友好的な関係を 築くことから 始めましょう。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1614,7 +1614,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_YOR</ListenerFaction>
       </Requirements>
-      <Text>引き続きコンピューターに データを 入力してください。 後で我々の役に立つ。</Text>
+      <Text>引き続きコンピューターに データを 入力してください。 後で我々の役に立ちます。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -1638,7 +1638,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_KRYNN</ListenerFaction>
         <ResponseTo>ALTARIAN_TO_KRYNN_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>こんにちは。 私達の目的は「道」を 広めることですーー 平和的に、 あるいはそうでない 方法で。</Text>
+      <Text>こんにちは。 私達の目的は「道」を 広めることです。 できれば平和的に、 必要なら別の方法で。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -1662,7 +1662,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_IRIDIUM</ListenerFaction>
         <ResponseTo>DRENGIN_TO_IRIDIUM_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>なんて 愉快な方々なのかしら。 こちらもじっくり 観察させてもらうわ。</Text>
+      <Text>なんて愉快な方々だろう。 こちらもじっくり 観察させてもらうよ。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -1726,7 +1726,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_DRENGIN</ListenerFaction>
         <ResponseTo>KRYNN_TO_DRENGIN_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>これは新しい。 普通は我々が食料種族を 「救う」側なのだがな...... 残り物という形で。</Text>
+      <Text>これは珍しい。 普通は我々のほうが 食料になる種族を 取っておくのだがな...... 食べ残しとして。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -1742,7 +1742,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
         <ResponseTo>KRYNN_TO_TERRAN_FIRST_CONTACT</ResponseTo>
       </Requirements>
-      <Text>ご挨拶申し上げる。 我々の救済は我々自身で 面倒を見る。 結構だ。</Text>
+      <Text>ご挨拶申し上げる。 我々が救われる道は 自分たちで見つけるので 結構だ。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -1872,7 +1872,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>FACTION_YOR</SpeakerFaction>
       </Requirements>
-      <Text>お前たちはこれを戦争と 呼ぶが、 我々は宇宙に巣食う害虫の 消毒と呼ぶ。 いずれにせよ、 お前たちの時代は 終わった。</Text>
+      <Text>お前たちはこれを戦争と 呼ぶが、 我々は宇宙に巣食う害虫の 駆除と呼ぶ。 いずれにせよ、 お前たちの時代は 終わった。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2044,7 +2044,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
 
     <FlavorTextOption>
       <Text>残念です。 戦争からは何も 得られないのに。</Text>
-      <Text>そうするがよい。</Text>
+      <Text>仕方あるまい。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -2221,7 +2221,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     </FlavorTextOption>
 
     <FlavorTextOption>
-      <Text>結構。 これで過去のこととして 水に流せるのはうれしい。</Text>
+      <Text>結構。 これで水に 流せるのはうれしい。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -2242,13 +2242,13 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>受け入れるとでも?</Text>
+      <Text>断るよ。</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
     <FlavorTextOption>
       <Text>お前たちの破滅以外に、 我々を 満足させるものはない。</Text>
-      <Text>我々はこの道をあまりに 深く進みすぎた。</Text>
+      <Text>我々はもう引き 返せないところまで 来てしまった。</Text>
       <Text>今さら和平を求めても 遅すぎる。</Text>
       <Text>あまりに 多くのことがありすぎた。</Text>
     </FlavorTextOption>
@@ -2263,13 +2263,13 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Metinu harb plah...
-        (万能翻訳機の研究が 必要です)</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
     <FlavorTextOption>
       <Text>大変結構。</Text>
-      <Text>そうするがよい。</Text>
+      <Text>仕方あるまい。</Text>
       <Text>ならば、 起こるべきことが 起こるだけだ。</Text>
     </FlavorTextOption>
 
@@ -2416,7 +2416,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
       </Requirements>
-      <Text>我々が怒らせた種族を 喰らう傾向があるのは 知っているよな?</Text>
+      <Text>我々を怒らせた種族を 喰らう傾向があるのは 知っているよな?</Text>
       <Text>これは 夕食へのお誘いかな?</Text>
       <PreferenceWeight>15</PreferenceWeight>
     </FlavorTextOption>
@@ -2478,7 +2478,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Erasuto ki nakeduc menurit! {LEADERNAME:2}, lesasa uwetadel ise neforal {PLAYERFACTION:1}  babenat adonecie si podotic!
-        (万能翻訳機の研究が 必要です)</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2489,7 +2489,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RelationsStateOrList>Trading</RelationsStateOrList>
       </Requirements>
       <Text>結構。 では取引を。</Text>
-      <Text>これで決まりだ。</Text>
+      <Text>これで終わりにしよう。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -2837,7 +2837,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>{PLAYERFACTION:1}, obis iwiwilam oce geme {LEADERNAME:2}. Oti rini pe roni oten latuher ver inegur!
-        (万能翻訳機の研究が 必要です)</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2908,7 +2908,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         </TradeValueRatio>
       </Requirements>
       <Text>興味を持つには、 それよりずっと多くが 必要だ。</Text>
-      <Text>十分には程遠い。</Text>
+      <Text>話にならないほど 足りない。</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -2951,7 +2951,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Inibero opilide bo somufat nunor pieta oril!
-        (万能翻訳機の研究が 必要です</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3078,7 +3078,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>La yol ele po. Sa riras tenalac hasec?
-        (万能翻訳機の研究が 必要です)</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3096,7 +3096,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       </Requirements>
       <Text>提案を入力してください。</Text>
       <Text>あなた方の提案を 待っています。</Text>
-      <Text>送信の受信待機中。</Text>
+      <Text>通信を 受信する 準備はできています。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3123,7 +3123,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       </Requirements>
       <Text>今日はどのようなご用件でしょう?</Text>
       <Text>大胆な提案をしてくれ、 {LEADERNAME:2}</Text>
-      <Text>始まりだ。</Text>
+      <Text>始めよう。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3166,7 +3166,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerRaceTrait>EntrepreneursAbility</SpeakerRaceTrait>
       </Requirements>
-      <Text>我々は取引が大好きだ。 それは...... 我々を刺激する。</Text>
+      <Text>我々は取引が大好きだ。 こう...... 刺激的でな。</Text>
       <Text>交渉の準備はできている。</Text>
       <Text>ビジネスの話をしよう。</Text>
       <Text>もうゾクゾクしてきた。</Text>
@@ -3240,7 +3240,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Text>あなたが 持っているものも、 していることも、 私達はすべて 知っています。 画面を 見る時間を...... 一人きりで...... 少し減らした 方がいいでしょうね。 それについてはこれ 以上言いません。</Text>
       <Text>1ティロン先からあなた 方が来るのが 見えていましたよ。 何についてお話ししたいですか?</Text>
       <Text>誰にも知られていないと 思っているあの件、 知っていますよ。</Text>
-      <Text>こうして 話している間にも、 あなた方のファイルを スキャンしています。 ソリッドステート万歳。 音すら 聞こえないでしょう。</Text>
+      <Text>こうして 話している間にも、 あなた方のファイルを スキャンしています。 半導体 ストレージさまさまです。 音すら 聞こえないでしょう。</Text>
       <Text>誕生日を パスワードにしてるんですか? 本気で? 仲間たちが 仕事をしている間に、 取引の話をしましょう。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
@@ -3259,7 +3259,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <RequiredDiplomacyFlag>AtWar</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>話し合おう。</Text>
+      <Text>折り合いをつけよう。</Text>
       <Text>戦争を 終わらせる方法について 話し合う用意がある。</Text>
       <PreferenceWeight>400</PreferenceWeight>
     </FlavorTextOption>
@@ -3317,7 +3317,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
       <Text>Inibero opilide bo somufat nunor pieta oril!
-        (万能翻訳機の研究が 必要です)</Text>
+        (ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3346,7 +3346,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
       </Requirements>
-      <Text>これと交換で 取引してやろう。 お前たちから奪うより 楽そうだからな。 ほんの少しだけだが。</Text>
+      <Text>その品は取引で 譲ってもらおう。 お前たちから奪うより 楽そうだからな。 ほんの少しだけだが。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3354,7 +3354,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>FACTION_IRIDIUM</SpeakerFaction>
       </Requirements>
-      <Text>イリジウムと友好関係を 結ぶ最大の利点は、 私達がご提供する 素晴らしいオファーです。 こちらのように。</Text>
+      <Text>イリジウムと友好を 結ぶ一番の利点は、 私達がご用意するお得な 取引です。 たとえばこちらのような。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3423,7 +3423,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <RequiredDiplomacyFlag>SameCulture</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>宣戦を布告する。 互いの違いを 正せなかったのは残念だ。</Text>
+      <Text>宣戦を布告する。 意見の食い違いを 解消できなかったのは 残念だ。</Text>
       <PreferenceWeight>5</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3446,7 +3446,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>この戦争は疲れる。 互いの違いを 乗り越えられれば...[BR](和平交渉にはユニバーサル翻訳機の研究が必要)</Text>
+      <Text>この戦争は疲れる。 互いの違いを 乗り越えられれば...[BR](和平交渉にはユニバーサル翻訳機の研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3479,14 +3479,14 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     </FlavorTextOption>
 
     <FlavorTextOption>
-      <Text>結構。 我々は戦争状態だと 考えてもらおう。</Text>
+      <Text>いいだろう。 これで我々は戦争だ。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
       <Requirements>
         <SpeakerFaction>FACTION_DRENGIN</SpeakerFaction>
       </Requirements>
-      <Text>わざわざこちらから 宣戦布告する手間が 省けた。 いずれ我々の奴隷穴での 滞在を 楽しんでもらいたい。</Text>
+      <Text>わざわざこちらから 宣戦布告する手間が 省けた。 いずれ我々の奴隷坑での 滞在を 楽しんでもらいたい。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3494,7 +3494,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ResponseTo>SAME_CULTURE_TOO_BAD</ResponseTo>
       </Requirements>
-      <Text>まあ、 少なくとも大して 悩みはしなかったようだな。 後悔することになるぞ。</Text>
+      <Text>まあ、 少なくとも大した 努力はしなかったようだな。 後悔することになるぞ。</Text>
       <PreferenceWeight>2</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3541,7 +3541,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>話す気分ではない。</Text>
+      <Text>そちらは 話す気がないようだ。</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3580,7 +3580,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <PersonalityType>Trader</PersonalityType>
       </Requirements>
-      <Text>やめろ! 私の利益が! 私の利益が!</Text>
+      <Text>そんな! 私の儲けが! 儲けが!</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3702,7 +3702,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
-      <Text>「事件」が起きる前に、 我々の領域から艦船を 退去させてもらいたい。</Text>
+      <Text>「事件」が起きる前に、 我々の領域から艦船を 引き揚げてもらいたい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3782,7 +3782,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>あなたの友情を、 それ相応の価値を持って 受け止めよう。</Text>
+      <Text>友好の表明は、 それなりに 評価しておこう。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -3800,7 +3800,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       </Requirements>
       <Text>我々の友好を求めるとは 賢明だな、 {LEADERNAME:2}。 銀河が我々のものとなった 暁には、 お前は我々の傍らに 立つだろう。 いや、 立つわけではない。 厳密にはな。 だが何らかの 形で...... 確実にその 部屋にはいるだろう。</Text>
       <Text>立ったまま死ぬ 方がましだと 考える者もいる。 膝をついてでも生きる方を 選ぶお前の姿勢を 評価しよう、 {LEADERNAME:2}。</Text>
-      <Text>銀河を我らの踵の下に 置いた暁には、 おこぼれを分けてやろう、 {LEADERNAME:2}。 たぶんな。</Text>
+      <Text>銀河を我らの支配下に 置いた暁には、 おこぼれを分けてやろう、 {LEADERNAME:2}。 たぶんな。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -3881,7 +3881,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
-      <Text>{LEADERNAME:2}よ、 ここは非常に 広大な銀河だ。 [BR]偏執的なあなたの領土を 避けて時間を 無駄にする余裕は無い。 [BR]我々の艦隊は任務を 継続する。 邪魔をしないことを 勧める。</Text>
+      <Text>{LEADERNAME:2}よ、 ここは非常に 広大な銀河だ。 [BR]お前の 被害妄想のために、 領土を迂回して時間を 無駄にする余裕はない。 [BR]我々の艦隊は任務を 継続する。 邪魔をしないことを 勧める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3896,7 +3896,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
-      <Text>彼らには気をつけた 方がいい。 さもないと[BR]あなた方の 艦隊は 縮小してしまうだろう。</Text>
+      <Text>その艦船には 気をつけさせることだ。 さもないと[BR]あなた方の 艦隊は艦を 失うことになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3906,11 +3906,11 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>そ ん な こ と は あ り え な い (翻訳機参照不可)</Text>
+      <Text>想定外のエラーです (翻訳機がありません)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
-      <Text>当面の間は セキュリティ対策費用を 支払おう。 他に優先すべき[BR]重要な 問題が山積みだからな。 これ以上の運試しは 勧めないが。</Text>
+      <Text>当面は安全を買うために 支払おう。 他に優先すべき[BR]重要な 問題が山積みだからな。 これ以上つけ 上がらないことだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4001,7 +4001,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     </FlavorTextOption>
 
     <FlavorTextOption>
-      <Text>申し訳ないが現時点では 支援を差し控える。 より緊密な関係が [BR]あればまだしも... 現状、 資産は自分たちで 管理するのが賢明だ。</Text>
+      <Text>申し訳ないが現時点では 支援を差し控える。 より緊密な関係が[BR]あれば 資金を 工面できたかもしれないが... 現状では手元に 残しておくのが賢明だ。</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4102,7 +4102,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
     <FlavorTextOption>
-      <Text>そんな風に 感じさせてしまって 残念だ。</Text>
+      <Text>そう思われたのは残念だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4117,7 +4117,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(取引するには ユニバーサル翻訳機の 研究が必要)</Text>
+      <Text>(取引するには ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4171,12 +4171,12 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(会話するには ユニバーサル翻訳機の 研究が必要)</Text>
+      <Text>(会話するには ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
     <FlavorTextOption>
-      <Text>少々お話したいことが。</Text>
+      <Text>少々お話ししたいことが。</Text>
     </FlavorTextOption>
 
   </FlavorTextDef>
@@ -4189,7 +4189,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>(会話するには ユニバーサル翻訳機の 研究が必要)</Text>
+      <Text>(会話するには ユニバーサル翻訳機の 研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4229,7 +4229,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <PersonalityType>Benevolent</PersonalityType>
       </Requirements>
-      <Text>ごきげんよう、 {LEADERNAME:2}。[BR]我々{PLAYERFACTIONLONG:1}の 影に隠れる文明として、 [BR]{AMOUNT:2}クレジットを払って 敬意を表するのが [BR]適切なのではないかな。</Text>
+      <Text>ごきげんよう、 {LEADERNAME:2}。[BR]我々{PLAYERFACTIONLONG:1}の威勢に 押される文明なら、 [BR]{AMOUNT:2}クレジットを払って 敬意を表するのが [BR]適切なのではないかな。</Text>
     </FlavorTextOption>
 
     <FlavorTextOption>
@@ -4240,7 +4240,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <SpeakerFaction>FACTION_KRYNN</SpeakerFaction>
       </Requirements>
-      <Text>我々の目的に対するあなた 方の十分の一税と[BR]して、 {AMOUNT:2}クレジットを頂こう。</Text>
+      <Text>我々の大義に 尽くす証として、 [BR]{AMOUNT:2}クレジットを十分の 一税だと思って 納めてもらおう。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4266,7 +4266,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerRaceTrait>SyntheticLife</ListenerRaceTrait>
       </Requirements>
-      <Text>我々の種族には無限の メモリが有る。 [BR]この暗黙の脅迫を決して 忘れない。</Text>
+      <Text>我々の種族には無限の 記憶力がある。 [BR]この暗黙の脅迫を決して 忘れない。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4274,7 +4274,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerRaceTrait>TimeTravelersAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>かつてあなた方は我々に 代償を支払わせた。 しかし[BR]あなた方にとって 良い結果にはならなかった。</Text>
+      <Text>以前もあなた方は我々に 支払いを強いた。 我々は払った。 [BR]だが、 あなた方にとって 良い結果にはならなかった。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4283,7 +4283,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerRaceTrait>AngryAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>タダで何かを 支払わされても怒りは 収まらぬ。 [BR]だが死にはしない。 いいだろう、 受け取れ。</Text>
+      <Text>タダでよこせと言われて、 怒りが 収まるわけじゃない。 [BR]だが、 死んだところでそれも 同じだ。 いいだろう、 受け取れ。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4384,7 +4384,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>DEMAND_TECH_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>我々はあなた方と比べて 圧倒的な力を持って [BR]いるにもかかわらず、 あなた方には 我々がまだ[BR]持ち 合わせていない 知識があると分かった。 [BR]{TECHNAME:2}に 関する情報を [BR]提供していただければ、 あなた方の 相対的な[BR]弱点につけ込む 誘惑を見過ごしてやっても [BR]いいかもしれないな。</Text>
+      <Text>我々はあなた 方より圧倒的に強い。 [BR]しかし、 あなた方が持つ知識の 中には我々が [BR]まだ 知らないものもある。 [BR]{TECHNAME:2}に関する情報を [BR]渡してくれれば、 この力の 差につけ込むことは [BR]思いとどまって [BR]やってもいい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4434,7 +4434,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <PersonalityType>Greedy</PersonalityType>
       </Requirements>
-      <Text>{LEADERNAME:2}よ、 [BR]嘘は無しでいこう。 [BR]我々{PLAYERFACTIONLONG:1}はお金が [BR]大好きだ。 かなりね。 夢にも見るし、 寝る時も[BR]お金と一緒に 寝る。 そして... まあ、 お金で [BR]色々なことをする。 もっともっとお金が 必要[BR]なのだ。 {AMOUNT:2}クレジットをいただければ、 [BR]我々の関係は 良くなるだろう。</Text>
+      <Text>{LEADERNAME:2}よ、 [BR]嘘は無しでいこう。 [BR]我々{PLAYERFACTIONLONG:1}はお金が [BR]大好きだ。 かなりね。 夢にも見るし、 寝る時も[BR]お金と一緒に 寝る。 そして... まあ、 お金と [BR]色々なことをする。 もっともっとお金が 必要[BR]なのだ。 {AMOUNT:2}クレジットをいただければ、 [BR]我々の関係は 良くなるだろう。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4452,7 +4452,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <PersonalityType>Xenophobic</PersonalityType>
       </Requirements>
-      <Text>我々は部外者には 警戒している。 しかしながら[BR]我々{PLAYERFACTIONLONG:1}の 民は[BR]少々苦境に 立たされている。 [BR]{AMOUNT:2}クレジットをご提供いただければ、 [BR]我々の 絆はより 強固なものとなるだろう。</Text>
+      <Text>我々は部外者を 警戒している。 しかしながら[BR]我々{PLAYERFACTIONLONG:1}の 民は[BR]少々苦境に 立たされている。 [BR]{AMOUNT:2}クレジットをご提供いただければ、 [BR]我々の 絆はより 強固なものとなるだろう。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4493,7 +4493,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerHasUniversalTranslator>true</ListenerHasUniversalTranslator>
         <PersonalityType>Scientific</PersonalityType>
       </Requirements>
-      <Text>あなた方の{TECHNAME:2}技術を大いに 称賛しています、 {LEADERNAME:2}。{PLAYERFACTIONLONG:1}はこの技術を 共有していただければ 幸いです。</Text>
+      <Text>あなた方の{TECHNAME:2}技術を大いに 称賛しています、 {LEADERNAME:2}。 この技術を我々{PLAYERFACTIONLONG:1}に 分けていただければ 幸いです。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4744,7 +4744,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>GIVE_TECH_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>{PLAYERFACTIONLONG:1}は、 [BR]{TECHNAME:1}の 知識を贈ることで[BR]我々の 友情の記念にしたいと 考えている。</Text>
+      <Text>{PLAYERFACTIONLONG:1}は、 [BR]{TECHNAME:1}の知識を[BR]友好の 証として贈りたい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4788,7 +4788,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>DEMAND_STARBASE_REMOVAL_RESPONSE_ACCEPT_COUNTER</InternalName>
     <FlavorTextOption>
-      <Text>素晴らしい。 {PLAYERFACTIONLONG:1}は[BR]あなた方を 評価する。</Text>
+      <Text>素晴らしい。 {PLAYERFACTIONLONG:1}は[BR]あなた方に 感謝する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4802,7 +4802,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>DEMAND_STARBASE_REMOVAL_RESPONSE_REJECT_COUNTER</InternalName>
     <FlavorTextOption>
-      <Text>{LEADERNAME:2}よ、 あなたはこれが[BR]あなた 方の意図に疑問を 投げかけるものだと [BR]理解しているだろう。</Text>
+      <Text>{LEADERNAME:2}よ、 これでは[BR]あなた方が何を 企んでいるのか、 [BR]疑わざるを得ないな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4818,7 +4818,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>DEMAND_ASCENSION_STARBASE_RESPONSE_ACCEPT</InternalName>
     <FlavorTextOption>
-      <Text>まあ落ち着いて。 こちらでやる。</Text>
+      <Text>まあ落ち着いて。 こちらで撤去する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4861,7 +4861,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>OFFER_ASCENSION_STARBASE_TRADE_RESPONSE_ACCEPT_COUNTER</InternalName>
     <FlavorTextOption>
-      <Text>素晴らしい。 {PLAYERFACTIONLONG:1}は[BR]あなた方を 評価する。</Text>
+      <Text>素晴らしい。 {PLAYERFACTIONLONG:1}は[BR]あなた方に 感謝する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4900,7 +4900,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>WARN_MILITARY_BUILDUP_MAIN</InternalName>
 
     <FlavorTextOption>
-      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]あなた方が 我々のすぐ外で勢力を 拡大しているのを [BR]確認している。 それを止めるのだ。</Text>
+      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]我々の目と鼻の先で 軍備を増強していることは [BR]分かっている。 やめてもらおう。</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4911,7 +4911,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
           <RangeMax>-4</RangeMax>
         </RelationsRange>
       </Requirements>
-      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]あなた方が 我々のすぐ外で勢力を 拡大しているのを [BR]確認している。 それを止めるのだ。</Text>
+      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]我々の目と鼻の先で 軍備を増強していることは [BR]分かっている。 やめてもらおう。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4922,7 +4922,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
           <RangeMax>3</RangeMax>
         </RelationsRange>
       </Requirements>
-      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]あなた方が 我々のすぐ外で勢力を 拡大しているのを [BR]確認している。 それを止めるのだ。</Text>
+      <Text>{PLAYERFACTIONLONG:2}よ、 [BR]我々の目と鼻の先で 軍備を増強していることは [BR]分かっている。 やめてもらおう。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4946,7 +4946,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
     <InternalName>WARN_MILITARY_BUILDUP_ACCEPT</InternalName>
 
     <FlavorTextOption>
-      <Text>ここに 見るべきものなど 無いだろう...</Text>
+      <Text>気にすることは 何もない...</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4957,7 +4957,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
           <RangeMax>-4</RangeMax>
         </RelationsRange>
       </Requirements>
-      <Text>なぜ止めない?</Text>
+      <Text>止められるものなら 止めてみろ。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -4968,7 +4968,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
           <RangeMax>3</RangeMax>
         </RelationsRange>
       </Requirements>
-      <Text>ここに 見るべきものなど 無いだろう...</Text>
+      <Text>気にすることは 何もない...</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5046,7 +5046,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>WARN_DANGEROUS_PLAYER_ACCEPT_COUNTER</InternalName>
     <FlavorTextOption>
-      <Text>いつでもどうぞ。</Text>
+      <Text>いつも用心している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5088,7 +5088,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>PLAYER_SURRENDER_WITH_BENEFICIARY_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>{LEADERNAME:2}よ、 [BR]我々は 終わったかもしれないが、 我々が仲間を[BR]あなた方の 手に引き渡すと 思っているなら[BR]愚か 者だ。 残りの資産は全て、 我々の友人である[BR]{PLAYERFACTIONLONG:3}に 引き渡す。</Text>
+      <Text>{LEADERNAME:2}よ、 [BR]我々は 終わったかもしれないが、 我々が国民を[BR]あなた方の 手に引き渡すと 思っているなら[BR]愚か 者だ。 残りの資産は全て、 我々の友人である[BR]{PLAYERFACTIONLONG:3}に 引き渡す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5116,7 +5116,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_BUILDSHIPYARDHINT_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>惑星をコロニー化した今、 そこに留まるつもりが [BR]ないことを証明しよう。 造船所を建造しよう。</Text>
+      <Text>惑星を コロニー化しました。 [BR]次は造船所を建造し、 宇宙へ進出しましょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5137,28 +5137,28 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_BUILDSHIPYARDHINT_COUNTERRESPONSE_2</InternalName>
     <FlavorTextOption>
-      <Text>これで状況が明確になる。</Text>
+      <Text>これで分かるはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_BUILDCONSTRUCTORHINT_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>遂に。 建設船を建造して拡張を 開始しよう。</Text>
+      <Text>いよいよ建設船を建造し、 勢力を広げましょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_BUILDCONSTRUCTORHINT_RESPONSE</InternalName>
     <FlavorTextOption>
-      <Text>大丈夫だ...</Text>
+      <Text>わかった...</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_BUILDSTARBASEHINT_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>指示に従うのが本当に 上手だ。 その建設船で[BR]宇宙基地を 作ってみて... それから、 いいかな? [BR]好きな場所に 置いていい。 ご褒美としてね。</Text>
+      <Text>指示どおりに 進められていますね。 [BR]その建設船で宇宙基地を 建てましょう。 [BR]今回はご褒美に、 好きな場所に 建ててかまいません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5221,7 +5221,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>CAMPAIGN1_TESTING_MAIN</InternalName>
     <FlavorTextOption>
-      <Text>テスト</Text>
+      <Text>喜べ。 テストは成功だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5242,7 +5242,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ListenerHasUniversalTranslator>false</ListenerHasUniversalTranslator>
       </Requirements>
-      <Text>Tallas orda cullan bana.[BR](ユニバーサル翻訳機の研究が必要)</Text>
+      <Text>Tallas orda cullan bana.[BR](ユニバーサル翻訳機の研究が必要です)</Text>
       <PreferenceWeight>1</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5264,7 +5264,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RevisitedTopicBarrierCount>50</RevisitedTopicBarrierCount>
         <RequiredDiplomacyFlag>SameCulture</RequiredDiplomacyFlag>    
       </Requirements>
-      <Text>同じ哲学を持つ我々文明が 団結し、 我々に敵対する[BR]者を 滅ぼさなければならない 時が来ているのだ。</Text>
+      <Text>同じ哲学を持つ我々が 団結し、 敵対する勢力を [BR]滅ぼさなければならない 時が来ているのだ。</Text>
       <Text>{LEADERNAME:2}よ、 銀河はまもなく[BR]何らかの 形で統一されるだろう。</Text>
       <PreferenceWeight>5</PreferenceWeight>
     </FlavorTextOption>
@@ -5287,7 +5287,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>SameCulture</RequiredDiplomacyFlag>
         <PersonalityType>Merciless</PersonalityType>
       </Requirements>
-      <Text>あなた方には感銘を 受けた。 弱者は強者の餌食で [BR]あるというその理解は、 我々の尊敬の的だ。</Text>
+      <Text>あなた方には感銘を 受けた。 弱者は強者の餌食で [BR]あると 理解しているお前たちには 敬意を表する。</Text>
       <Text>弱者を 苦しみながら生かすのが 慈悲深いのか? [BR]彼らを根絶することで 苦しみから解放する方が [BR]慈悲深いのか? あなた方の行動を 見る限り我々と [BR]同じ考えのようだ。 弱者は根絶されなければ [BR]ならない。</Text>
       <PreferenceWeight>5</PreferenceWeight>
     </FlavorTextOption>
@@ -5298,7 +5298,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <PersonalityType>Cruel</PersonalityType>
         <ListenerRaceTrait>HeroicAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>お前の民は 英雄的だそうだな、 {LEADERNAME:2}。 我々の 文明はお前たちのものと 似た、 だがはるかに多くの悲鳴を 伴う別の基準に 従っている。</Text>
+      <Text>お前の民は 英雄的だそうだな、 {LEADERNAME:2}。 我々の文明にも 似たような基準がある。 もっと 悲鳴がたくさん上がる 基準だがね。</Text>
       <Text>銀河は強者のものだ、 {LEADERNAME:2}。 お前たちの 名高い戦争大学の技術も、 ここではほとんど 意味をなさない。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
@@ -5308,7 +5308,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <PersonalityType>Aggressive</PersonalityType>
         <ListenerRaceTrait>DeterminedAbility</ListenerRaceTrait>
       </Requirements>
-      <Text>お前たちの種族は我々の 問題に首を 突っ込まない方が 身のためだ、 {LEADERNAME:2}。 我々は銀河を我らの種族で 満たすつもりだ。 お前たちがどれほど「決意」していようと、 この銀河を支配するのは 我々の運命なのだ。</Text>
+      <Text>お前たちの種族は我々の 問題に首を 突っ込まない方が 身のためだ、 {LEADERNAME:2}。 我々は銀河を我らの種族で 満たすつもりだ。 お前たちがどれほど 阻止しようと 固く決意していようと、 この銀河を支配するのは 我々の運命なのだ。</Text>
       <Text>用心しろ、 {LEADERNAME:2}。 我々の計画にお前たちが 干渉することは望まない。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
@@ -5369,7 +5369,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>CommonEnemy</RequiredDiplomacyFlag>
         <PersonalityType>Cruel</PersonalityType>
       </Requirements>
-      <Text>{PLAYERFACTION:2}と {PLAYERFACTION:1}は[BR]共に共通の敵を 倒す! 連中とそのペットを拷問に [BR]かけるのが楽しみだ!</Text>
+      <Text>{PLAYERFACTION:2}と {PLAYERFACTION:1}は[BR]力を合わせて共通の 敵を倒す! 連中とそのペットを拷問に [BR]かけるのが楽しみだ!</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5396,7 +5396,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>YouAreWarMonger</RequiredDiplomacyFlag>
         <PersonalityType>Peaceful</PersonalityType>
       </Requirements>
-      <Text>早期に宣戦布告することで 得られるかもしれない[BR]利点は、 遥かに 大きな代償としてあなたの 信頼を [BR]損なうことになるだろう。</Text>
+      <Text>早く宣戦布告して 得られる利点より、 [BR]そのせいで 失う信頼のほうが、 [BR]はるかに大きいだろう。</Text>
       <PreferenceWeight>2</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5429,7 +5429,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <PersonalityType>Benevolent</PersonalityType>
       </Requirements>
       <Text>自分の力がすごいとでも 思っているのか? [BR]お前たちの文明が 繁栄したのは常に 手っ取り早く[BR]楽な道を 選んできたからだ。</Text>
-      <Text>選択の 倫理的な問題ゆえに、 我々はあなた方に [BR]どれだけ力があろうと 劣った存在として [BR]見続けている。</Text>
+      <Text>あなた 方にどれだけ 力があろうと、 [BR]その 倫理的な選択ゆえに、 我々は相変わらず[BR]あなた 方を劣った存在と 見ている。</Text>
       <Text>あなた方の文明の中枢に 蔓延する腐敗は 一時的な[BR]力の優位性を 与えた。 しかし、 やがてあなた方の[BR]文明は 崩壊し、 我々がそこで 笑うことになる。</Text>
       <PreferenceWeight>100</PreferenceWeight>
     </FlavorTextOption>
@@ -5440,7 +5440,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <RequiredDiplomacyFlag>WarWithAlly</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>あなた方は、 我々の同盟である[BR]{LEADERNAME:2}と 戦争をしている。 [BR]和平の道を探すか、 報いを 受けるか選ぶがよい。</Text>
+      <Text>あなた方は我々の同盟国と [BR]戦争をしている、 {LEADERNAME:2}。[BR]和平の道を探すか、 報いを 受けるか選ぶがよい。</Text>
       <PreferenceWeight>10</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5489,7 +5489,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RelationsStateOrList>Enemy</RelationsStateOrList>
         <RequiredDiplomacyFlag>CloseToInfluenceFlip</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>娘が私の所へ来て、 あなた方の 素晴らしい習慣に[BR]ついて 話してくれた。 どうやって聞いたのかと [BR]尋ねたら、 我々の勢力圏内にあなた 方の通信[BR]宇宙基地があることが分かった! [BR]撤去してくれたまえ。</Text>
+      <Text>娘が私の所へ来て、 あなた方の 素晴らしい習慣に[BR]ついて 話してくれた。 どうやって聞いたのかと [BR]尋ねたら、 我々の勢力圏内にあなた 方の[BR]文化宇宙基地があることが分かった! [BR]撤去してくれたまえ。</Text>
       <Text>人類を文化で支配できると 本気でお思いか? [BR]我々には チョコレートがあるのだぞ!</Text>
       <PreferenceWeight>20</PreferenceWeight>
     </FlavorTextOption>
@@ -5518,7 +5518,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>CloseToInfluenceFlip</RequiredDiplomacyFlag>
       </Requirements>
       <Text>我々の民はタイタンにも、 魔術王にも、 堕ちた魔女にも 抵抗してきた。 チョコレートなんかで 釣られると本気で 思っているのか?</Text>
-      <Text>我々の惑星は 文字通り魔法だ。 本当に彼らが[BR]あなた方の 文明に 参加するとお思いか?</Text>
+      <Text>我々の惑星には 文字通り魔法がある。 本当に彼らが[BR]あなた方の 文明に 参加するとお思いか?</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5530,8 +5530,8 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RelationsStateOrList>Enemy</RelationsStateOrList>
         <RequiredDiplomacyFlag>CloseToInfluenceFlip</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>我らが民は巨人、 魔王、 堕ちたエンチャントレスに [BR]抵抗してきた。 お前たちの 忌まわしい文化にも [BR]抵抗する。</Text>
-      <Text>我々の惑星は 文字通り魔法だ。 本当に彼らが[BR]あなた方の 文明に 参加するとお思いか?</Text>
+      <Text>我らが民はタイタン、 魔術王、 堕ちた魔女に [BR]抵抗してきた。 お前たちの 忌まわしい文化にも [BR]抵抗する。</Text>
+      <Text>我々の惑星には 文字通り魔法がある。 本当に彼らが[BR]あなた方の 文明に 参加するとお思いか?</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5556,7 +5556,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RelationsStateOrList>Enemy</RelationsStateOrList>
         <RequiredDiplomacyFlag>CloseToInfluenceFlip</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>時間の無駄だ。 我々の民は 文化的な同化はできぬ。</Text>
+      <Text>時間の無駄だ。 我々の民を文化的に 同化させることはできぬ。</Text>
       <Text>非生物的な存在である 我々はあなた方の文化を [BR]必要としない。 我々はそれに免疫を 持っている。 [BR]我々の惑星が反乱を 起こすことは決して無い。</Text>
       <PreferenceWeight>20</PreferenceWeight>
     </FlavorTextOption>
@@ -5634,7 +5634,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>CloseToResearchVictory</RequiredDiplomacyFlag>
       </Requirements>
       <Text>お前たちが技術的に我々を 支配するのを、 我々が黙って見ていると 本気で思っているのか?</Text>
-      <Text>あなた方が 技術的優位にどれほど 近づいているか、 私達は非常に 懸念しています。 直ちにこの道を 断念すべきです。</Text>
+      <Text>あなた方が技術で他文明を 圧倒する 寸前であることを、 私達は 強く懸念しています。 直ちにその道を 断念してください。</Text>
       <PreferenceWeight>20</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5699,7 +5699,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RelationsStateOrList>Enemy</RelationsStateOrList>
         <RequiredDiplomacyFlag>SharedBorders</RequiredDiplomacyFlag>
       </Requirements>
-      <Text>境界を接していることで 顧問たちは苛立っている。 [BR]ご自身の 領地のしっかり 留まっていただこう。</Text>
+      <Text>境界を接していることで 顧問たちは苛立っている。 [BR]ご自身の 領地にとどまっていただこう。</Text>
       <Text>我々はあなた方の境界を 尊重していないことを [BR]認めよう。 そろそろ境界開放条約を 締結すべき[BR]時なのではないだろうか。</Text>
       <Text>境界が近いため緊張が 高まっている。 境界開放[BR]条約を 締結すれば、 この緊張は 緩和されるだろう。</Text>
       <PreferenceWeight>10</PreferenceWeight>
@@ -5789,7 +5789,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       </Requirements>
       <Text>あなた方の長期的な計画は 具体的にどのようなもの [BR]なのだ? 我々の軍事顧問によれば、 あなた方の[BR]文明は 軍事力が乏しく、 我々の支配下の方が [BR]安全だということだが。</Text>
       <Text>あなた方の惑星を我々に 譲ることを検討したことは [BR]あるか? 我々の保護下であれば、 あなた方の民は[BR]ずっと 安全になるだろう。</Text>
-      <Text>あなた方の軍事力の 不足は、 侵略を企む者たちに [BR]とって格好の 標的となっているぞ。</Text>
+      <Text>軍事力が乏しいため、 あなた方は侵略を企む者の [BR]格好の 標的になっているぞ。</Text>
       <PreferenceWeight>90</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5823,7 +5823,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>EasyTarget</RequiredDiplomacyFlag>
         <PersonalityType>Spiritual</PersonalityType>
       </Requirements>
-      <Text>あなた方の市民は、 我々に正しい生き方を [BR]学ぶよう 呼びかけてきている。</Text>
+      <Text>あなた方の市民は、 正しい生き方を[BR]我々に 教えてほしいと 求めている。</Text>
       <Text>あなた方の惑星には冒涜が 蔓延している。 [BR]そろそろそこに 正しい 道徳秩序をもたらすべき[BR]時が来ているかもしれない。</Text>
       <Text>あなた方の民は罪からの 救済を叫び求めている。 [BR]我々は彼らの救済の 手段となれるかもしれないな。</Text>
       <PreferenceWeight>120</PreferenceWeight>
@@ -5841,7 +5841,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <RequiredDiplomacyFlag>EasyTarget</RequiredDiplomacyFlag>
         <PersonalityType>Cruel</PersonalityType>
       </Requirements>
-      <Text>お前たちの惑星は、 熟して餌にされるのを 待つ[BR]生物で 満ちあふれている。 まるで屠殺されるのを [BR]待つ牛だな。</Text>
+      <Text>お前たちの惑星には 喰うのにうってつけの [BR]生き物があふれている。 まるで屠殺を 待つ[BR]牛だな。</Text>
       <Text>お前たちの惑星は 我々にとって非常に 魅力的だ。 [BR]我々の精鋭部隊は 少々サディスティックだが、 [BR]いずれあなた方も彼らの 魅力に気づくだろう。</Text>
       <Text>お前たちの惑星は 奪うのにうってつけだ。 [BR]我々は伝統的に、 犠牲者を生きたまま皮を 剥ぐ。 [BR]だが、 もしお前たちが自らの 惑星を我々に 明け渡す[BR]ことを 望むなら...... まあ、 真面目な話、 それでも[BR]生きたまま皮を 剥ぐだろう。</Text>
       <PreferenceWeight>120</PreferenceWeight>
@@ -5868,7 +5868,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       </Requirements>
       <Text>弱小勢力による 大言壮語だな。</Text>
       <Text>我々に滅ぼされたいのか?</Text>
-      <Text>お前たちは本当に運命を 弄んでいるな。</Text>
+      <Text>お前たち、 ずいぶん危ない橋を 渡るんだな。</Text>
       <PreferenceWeight>910</PreferenceWeight>
     </FlavorTextOption>
 
@@ -5877,7 +5877,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ResponseTo>TAUNTING_TALK_GENERAL</ResponseTo>
       </Requirements>
       <Text>今回は 聞かなかったことにしておこう。</Text>
-      <Text>あなた方は自分の無礼を 一生[BR]後悔することになるかもしれないな。</Text>
+      <Text>あなた方は自分の無礼を [BR]後悔する日が 来るかもしれないぞ。</Text>
       <Text>残念な態度だ。</Text>
       <PreferenceWeight>332</PreferenceWeight>
     </FlavorTextOption>
@@ -5888,7 +5888,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ResponseTo>TAUNTING_TALK_GENERAL</ResponseTo>
       </Requirements>
       <Text>オイルをさしたほうがいいのではないかな?</Text>
-      <Text>宇宙ロボットにしては 大した態度だ。</Text>
+      <Text>宇宙ロボットにしてはずいぶん生意気だな。</Text>
       <Text>そろそろトーストを 焼いてくれるか?</Text>
       <PreferenceWeight>5</PreferenceWeight>
     </FlavorTextOption>
@@ -5989,7 +5989,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
       <Requirements>
         <ResponseTo>TALK_ASCENSIONVICTORYWORRY_GENERAL</ResponseTo>
       </Requirements>
-      <Text>パンフレットによれば アセンションとは ライオンや子羊たちと [BR]過ごし、 果物のテーブルに 着くことを意味する。</Text>
+      <Text>パンフレットによれば アセンションとは ライオンや子羊たちと [BR]過ごし、 果物が並ぶ食卓を 囲むことを意味する。</Text>
       <PreferenceWeight>20</PreferenceWeight>
     </FlavorTextOption>
 
@@ -6008,7 +6008,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
         <ListenerFaction>FACTION_YOR</ListenerFaction>
         <ResponseTo>CULTURE_FLIP_TALK_GENERAL</ResponseTo>
       </Requirements>
-      <Text>あなた方バイオ生物は 機械の優位性について [BR]教育を 受ける必要があるのだ。</Text>
+      <Text>お前たち有機生命体は 機械の優位性について [BR]教育を 受ける必要があるのだ。</Text>
       <PreferenceWeight>50</PreferenceWeight>
     </FlavorTextOption>
 
@@ -6088,28 +6088,28 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_RESEARCH</InternalName>
     <FlavorTextOption>
-      <Text>強力な頭脳を駆使し、 あなたの文化はこの 宇宙だけでなく、 彼方の宇宙の秘密を 解き明かしました。 [BR]銀河の愚か者たちが、 彼らが腰を据えて 暮らす塵や岩の 破片をめぐって 争うのをよしとしましょう。 [BR]あなたの民には、 遥かに偉大な何かが 待ち受けているのですから。</Text>
+      <Text>強力な頭脳を駆使し、 あなたの文化はこの 宇宙だけでなく、 彼方の宇宙の秘密を 解き明かしました。 [BR]銀河の愚か者たちには、 自らの住みかである塵や 岩のかけらをめぐって 争わせておきましょう。 [BR]あなたの民には、 遥かに偉大な何かが 待ち受けているのですから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_ASCENSION</InternalName>
     <FlavorTextOption>
-      <Text>プリカーサーの習性に 関する研究は完了し、 あなたの 民はまもなくプリカーサー 自身と区別が [BR]つかなくなるでしょう。 彼らの技術と思考を 習得したあなたの民は、 この銀河の 凡庸な者たちには [BR]到底理解できないような 旅に出ようとしているのです。</Text>
+      <Text>プリカーサーのあり方に 関する研究は完了し、 あなたの 民はまもなくプリカーサー 自身と区別が [BR]つかなくなるでしょう。 彼らの技術と思考を 習得したあなたの民は、 この銀河の 凡庸な者たちには [BR]到底理解できないような 旅に出ようとしているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_ASCENSION_DEFEAT</InternalName>
     <FlavorTextOption>
-      <Text>別の種族がプリカーサーの 道をたどり、 アセンションを 遂げました。 滅亡が 目前というわけではないものの、 [BR]あなたは進化において 時代遅れのものへと 導いたのです。 我々の宇宙船やレーザーは 死を超越した 種族にとっては [BR]ほとんど 意味をなしません。 彼らにとって時間と空間は 子供のおもちゃです。 彼らにとって我々は真の 意味で[BR]知覚力を 持つ存在ですらなく銀河を 舞い散る塵であり、 彼らの気まぐれに無視され 滅ぼされるような 存在です。</Text>
+      <Text>別の種族がプリカーサーの 道をたどり、 アセンションを 遂げました。 滅亡が 目前というわけではないものの、 [BR]あなたの指導の結果、 我々は進化の点で 取り残されたのです。 我々の宇宙船やレーザーは 死を超越した 種族にとっては [BR]ほとんど 意味をなしません。 彼らにとって時間と空間は 子供のおもちゃです。 彼らにとって我々は真の 意味で[BR]知性を 持つ存在ですらなく、 銀河を 舞う塵にすぎません。 彼らの気まぐれ次第で、 見向きもされず、 あるいは消し去られます。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_ALLIANCE</InternalName>
     <FlavorTextOption>
-      <Text>やがて、 たった一筆の署名によって 遂に平和が訪れました。 それは相互の信頼と 尊敬という土台の上に 築かれた、 [BR]永続的な平和です。 もはや 戦争という終わりなき 渇望に時間と資源を 浪費する 必要がなくなったことで 間もなく、 [BR]あなたの民とその同盟に 新たな黄金時代の繁栄が 訪れるでしょう。</Text>
+      <Text>やがて、 たった一筆の署名によって 遂に平和が訪れました。 それは相互の信頼と 尊敬という土台の上に 築かれた、 [BR]永続的な平和です。 もはや 飽くことのない戦争に 知恵や資源を 浪費する必要は、 もうありません。 間もなく、 [BR]あなたの民とその同盟に 新たな黄金時代の繁栄が 訪れるでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6123,7 +6123,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_UNITEDPLANETS</InternalName>
     <FlavorTextOption>
-      <Text>あなたはこれを 見るべきではありません。</Text>
+      <Text>この画面は 本来表示されません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6137,14 +6137,14 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>END_GAME_PARAGRAPH_RETIRED</InternalName>
     <FlavorTextOption>
-      <Text>銀河規模の文明を築くには 長い時間がかかり、 誰もがその忍耐力を 持っているわけではありません。 あなたの民は[BR]あなたが 最善を尽くしたことを 理解してくれるでしょうか? それとも、 異星人が彼らの骨を 貪り食っている間に [BR]見捨てたあなたを 呪うでしょうか? 夜も眠れぬほど 悩むのはやめましょう(でも、 悩まされるべきです)。</Text>
+      <Text>銀河規模の文明を築くには 長い時間がかかり、 誰もがその忍耐力を 持っているわけではありません。 あなたの民は[BR]あなたが 最善を尽くしたことを 理解してくれるでしょうか? それとも、 異星人が彼らの骨を 貪り食っている間に [BR]見捨てたあなたを 呪うでしょうか? 夜も眠れぬほど 悩むのはやめましょう(いえ、 眠れぬほど 悩むべきです)。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
   <FlavorTextDef>
     <InternalName>STOLE_TECH</InternalName>
     <FlavorTextOption>
-      <Text>我々の諜報員が{PLAYERFACTION:3}から{TECHNAME:2}を 盗み出した。</Text>
+      <Text>我々の諜報員が{PLAYERFACTION:3}から{TECHNAME:2}を 盗み出しました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

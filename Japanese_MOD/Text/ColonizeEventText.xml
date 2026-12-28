@@ -35,7 +35,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PodsEvent_Merciless_Bonus_Name</Label>
-    <String>素晴らしい! 入植者は全員、 このさやに 「紹介」させろ!</String>
+    <String>素晴らしい! 入植者全員と、 このさやを 「引き合わせる」ことを 義務づけろ!</String>
   </StringTable>
   <StringTable>
     <Label>PodsEvent_Merciless_Bonus_Dec</Label>
@@ -44,7 +44,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SentientPlanetEvent_Name</Label>
-    <String>知覚を持つ惑星</String>
+    <String>意思を持つ惑星</String>
   </StringTable>
   <StringTable>
     <Label>SentientPlanetEvent_Dec</Label>
@@ -105,7 +105,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EarthquakesEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 -10% 人口増加、 +10% 経済、 +10% 生産力</String>
+    <String>+10 実用主義、 -10% 人口増加、 +10% 経済、 +10% 製造</String>
   </StringTable>
   <StringTable>
     <Label>EarthquakesEvent_Merciless_Bonus_Name</Label>
@@ -113,7 +113,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EarthquakesEvent_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 -10% 人口増加、 +10% 経済、 +10% 生産力</String>
+    <String>+10 悪意、 -10% 人口増加、 +10% 経済、 +10% 製造</String>
   </StringTable>
  
   <StringTable>
@@ -192,7 +192,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SmartPlants_Name</Label>
-    <String>スマート・プラント</String>
+    <String>知性を持つ植物</String>
   </StringTable>
   <StringTable>
     <Label>SmartPlants_Dec</Label>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SmartPlants_Neutral_Bonus_Name</Label>
-    <String>入植者の必要が最優先だ。 植物が彼らの面倒を 見てくれるわけではない。 それでも 被害はできるだけ抑え、 植物が我々に邪魔されずに 生きられる保護区を 設けろ。</String>
+    <String>入植者が 必要としているものを 最優先にする。 植物が彼らの面倒を 見てくれるわけではない。 それでも 被害はできるだけ抑え、 植物が我々に邪魔されずに 生きられる保護区を 設けろ。</String>
   </StringTable>
   <StringTable>
     <Label>SmartPlants_Neutral_Bonus_Dec</Label>
@@ -270,7 +270,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Disease_Dec</Label>
-    <String>この惑星の奇妙な菌類が、 入植者たちに謎の病を 感染させ始めました。 ワクチンでは 予防できないようです。 医師たちは 症状なら難なく 治療できますが、 治療法が 見つかる見込みはなく、 感染の危険も 高いままです。 この病に 苦しめられている限り、 コロニーが成長の可能性を 十分に 発揮することはないでしょう。 いかがいたしましょう?</String>
+    <String>この惑星の奇妙な菌類が 原因で、 入植者たちの間に謎の病が 広がり始めました。 ワクチンでは 予防できないようです。 医師たちは症状を 抑えることはできますが、 根治の見込みはなく、 感染の危険も 高いままです。 この病が続く限り、 コロニーは 本来見込まれるほどには 成長できないでしょう。 いかがいたしましょう?</String>
   </StringTable>
   <StringTable>
     <Label>Disease_Title</Label>
@@ -344,7 +344,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Dec</Label>
-    <String>この惑星には、 かつて千年前に姿を消した 異星文明が 住んでいました。 彼らの技術に 目新しいものはありませんが、 娯楽作品の多くが無傷で 残っており、 入植者たちの大きな関心を 集めています。 残念ながら、 そうした 番組のほぼすべてがひどく 幼稚で低俗で、 体の穴にまつわる冗談が 困ったほど多く 含まれています。 おかげでコロニーの 職場はいたずらであふれ、 生産性が落ちています。 いかがいたしましょう?</String>
+    <String>この惑星は、 千年前に姿を消した 異星文明の故郷でした。 彼らの技術に 目新しいものはありませんが、 娯楽作品の多くが無傷で 残っており、 入植者たちの大きな関心を 集めています。 残念ながら、 そうした 番組のほぼすべてがひどく 幼稚で低俗で、 体の穴にまつわる冗談が 困ったほど多く 含まれています。 おかげでコロニーの 職場はいたずらであふれ、 生産性が落ちています。 いかがいたしましょう?</String>
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Title</Label>
@@ -356,7 +356,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 +10% 支持率、 -10% 生産力</String>
+    <String>+10 慈悲、 +10% 支持率、 -10% 製造</String>
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Neutral_Bonus_Name</Label>
@@ -364,7 +364,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 +10% 支持率、 -10% 生産力、 +10% 経済</String>
+    <String>+10 実用主義、 +10% 支持率、 -10% 製造、 +10% 経済</String>
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Merciless_Bonus_Name</Label>
@@ -372,7 +372,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AlienCulturalTrash_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 -10% 支持率、 +10% 生産力</String>
+    <String>+10 悪意、 -10% 支持率、 +10% 製造</String>
   </StringTable>
  
   <StringTable>
@@ -426,7 +426,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haunted_Benevolent_Bonus_Name</Label>
-    <String>コロニーを、 もう少し 呪われていない場所に移し 始めろ。 莫大な費用がかかり、 何年も生産に支障が 出るだろうが、 ほかにどうしようもないだろう?</String>
+    <String>コロニーを、 もう少し幽霊の 少ない場所へ移し始めろ。 莫大な費用がかかり、 何年も生産に支障が 出るだろうが、 ほかにどうしようもないだろう?</String>
   </StringTable>
   <StringTable>
     <Label>Haunted_Benevolent_Bonus_Dec</Label>
@@ -446,16 +446,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Haunted_Merciless_Bonus_Dec</Label>
-    <String>+10 悪意、 +10% 生産力、 -10% 支持率</String>
+    <String>+10 悪意、 +10% 製造、 -10% 支持率</String>
   </StringTable>
  
   <StringTable>
     <Label>PowerfulDrug_Name</Label>
-    <String>強力な薬</String>
+    <String>強力な麻薬</String>
   </StringTable>
   <StringTable>
     <Label>PowerfulDrug_Dec</Label>
-    <String>この惑星に 生えるある植物の花は、 すり潰したり、 煙にして吸ったり、 あちこちに 挿入したりすると 強力な 酩酊作用をもたらす。 この麻薬を摂取した 者は皆、 強烈な満足感を覚えるが、 中には満ち足りた 様子のまま強力な機械に 自ら歩み入ってしまった 者もいる。 いかが致しますか?</String>
+    <String>この惑星に 生えるある植物の花は、 すり潰したり、 煙を吸ったり、 体のあちこちに 挿入したりすると、 強い酩酊作用をもたらします。 この麻薬を摂取した 者はみな強烈な満足感を 覚えますが、 中には満ち足りたまま、 稼働中の機械に歩いて 突っ込んだ者もいます。 いかがいたしましょう?</String>
   </StringTable>
   <StringTable>
     <Label>PowerfulDrug_Title</Label>
@@ -578,7 +578,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SolarFlare_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 -10% 生産力、 -10% 支持率、 +10% 観光</String>
+    <String>+10 慈悲、 -10% 製造、 -10% 支持率、 +10% 観光</String>
   </StringTable>
   <StringTable>
     <Label>SolarFlare_Neutral_Bonus_Name</Label>
@@ -603,7 +603,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Dec</Label>
-    <String>この惑星には、 かつてかなり高度な 異星種族が住んでおり、 きわめて 長持ちする 準知性AIシステムを 作り上げていました。 我々の何らかの行動がこの システムの 防衛プロトコルを 起動させてしまい、 いまではコロニーの外に 出た者は誰でも、 原始的なロボット生物に 襲われる危険があります。 いかがいたしましょう?</String>
+    <String>この惑星には、 かつてかなり高度な 異星種族が住んでおり、 完全な知性には 至らないものの、 きわめて長寿命の AIシステムを 作り上げていました。 我々の何らかの行動がこの システムの 防衛プロトコルを 起動させてしまい、 いまではコロニーの外に 出た者は誰でも、 原始的なロボット生物に 襲われる危険があります。 いかがいたしましょう?</String>
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Title</Label>
@@ -611,7 +611,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Benevolent_Bonus_Name</Label>
-    <String>準知性にすぎないと 確かなら、 防御策を講じて コロニー周辺のロボットを 減らしても問題はない。 ただ、 少しは 後ろめたく 思うようにしよう。 研究のための博物館を 作ってもいいかもしれない。</String>
+    <String>完全な知性を持たないと 確認できれば、 防御策を講じて コロニー周辺のロボットを 減らしても問題はない。 ただ、 少しは 後ろめたく 思うようにしよう。 研究のための博物館を 作ってもいいかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Benevolent_Bonus_Dec</Label>
@@ -623,7 +623,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 +10% 研究、 +10% 生産力</String>
+    <String>+10 実用主義、 +10% 研究、 +10% 製造</String>
   </StringTable>
   <StringTable>
     <Label>LeftoverRobots_Merciless_Bonus_Name</Label>
@@ -652,7 +652,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SwarmLikeFish_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 +10% 研究、 -10% 生産力</String>
+    <String>+10 慈悲、 +10% 研究、 -10% 製造</String>
   </StringTable>
   <StringTable>
     <Label>SwarmLikeFish_Neutral_Bonus_Name</Label>
@@ -685,7 +685,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SuperShark_Benevolent_Bonus_Name</Label>
-    <String>ここで 無謀なことはできない。 何らかの受動的な防御策を 考え出せるまで、 科学者たちにあの生物の 研究を続けさせろ。 それまでは全員、 屋内にいるように。</String>
+    <String>ここで 無謀なことはできない。 怪物を攻撃せずに身を 守る方法が見つかるまで、 科学者たちに研究を 続けさせろ。 それまでは全員、 屋内に待機させろ。</String>
   </StringTable>
   <StringTable>
     <Label>SuperShark_Benevolent_Bonus_Dec</Label>
@@ -763,7 +763,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CollapsingIceBridge_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲、 -5% 生産力、 +10% 支持率</String>
+    <String>+10 慈悲、 -5% 製造、 +10% 支持率</String>
   </StringTable>
   <StringTable>
     <Label>CollapsingIceBridge_Neutral_Bonus_Name</Label>
@@ -784,7 +784,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>WaterReclamation_Name</Label>
-    <String>水をまた使えるように</String>
+    <String>地下水の活用</String>
   </StringTable>
   <StringTable>
     <Label>WaterReclamation_Dec</Label>
@@ -862,7 +862,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MysteriousNatives_Dec</Label>
-    <String>この惑星には謎めいた 遊牧の原住民がいます。 彼らは、 その他の 技術水準よりはるかに 進んだ遺物を 携えています。 口伝の歴史によれば、 彼らは数百年前に長い旅を 経てここにたどり 着いたらしく、 科学者たちは、 彼らが失敗したコロニーの 末裔で、 産業化以前の水準まで 退化したのではないかと 考えています。 遺物の中には研究者の 関心を 引くものもあるかもしれませんが、 原住民にとっては非常に 大切なものです。 ご命令を。</String>
+    <String>この惑星には謎めいた 遊牧の原住民がいます。 彼らは、 普段使っている 技術よりはるかに 高度な遺物を 携えています。 口伝によれば、 彼らは数百年前に長い旅を 経てここにたどり 着いたようです。 科学者たちは、 彼らが失敗したコロニーの 末裔で、 産業化以前の水準に 戻ったのではないかと 考えています。 遺物の中には研究者の 関心を 引くものもあるかもしれませんが、 原住民にとっては非常に 大切なものです。 ご命令を。</String>
   </StringTable>
   <StringTable>
     <Label>MysteriousNatives_Title</Label>
@@ -870,7 +870,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MysteriousNatives_Benevolent_Bonus_Name</Label>
-    <String>原住民と彼らの宝には手を 出すな。 ただし、 彼らの興味深い口伝の 歴史を記録し始めろ。 我々の文化の他の者たちも 関心を持つかもしれない。</String>
+    <String>原住民と彼らの宝には手を 出すな。 ただし、 彼らが語り継いできた 興味深い歴史は 記録しておけ。 我々の文明の人々も関心を 持つかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>MysteriousNatives_Benevolent_Bonus_Dec</Label>
@@ -932,7 +932,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>IntelligentRadiation_Name</Label>
-    <String>知能宇宙線</String>
+    <String>知性を持つ放射線</String>
   </StringTable>
   <StringTable>
     <Label>IntelligentRadiation_Dec</Label>
@@ -973,7 +973,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MiningAccidents_Dec</Label>
-    <String>地質学者たちが、 希少鉱物の非常に 豊かな鉱脈を 発見しました。 このコロニーの経済出力を 劇的に 高められる 可能性があります。 しかし、 採掘は極めて 危険な作業になり、 自動化された機材を 使っても、 最終的にはコロニー全体が 放射性物質にさらされやすくなります。 ご命令は?</String>
+    <String>地質学者たちが、 希少鉱物を豊富に 含む鉱脈を発見しました。 このコロニーの経済規模を 大きく拡大できる 可能性があります。 しかし採掘はきわめて 危険で、 自動化された機材を 使っても、 いずれ コロニー全体がより多くの 放射性元素にさらされます。 ご命令は?</String>
   </StringTable>
   <StringTable>
     <Label>MiningAccidents_Title</Label>
@@ -997,7 +997,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MiningAccidents_Merciless_Bonus_Name</Label>
-    <String>全て採掘しよう。 希少な鉱物は[BR]人民とは 違う意味で希少なのだ。</String>
+    <String>すべて採掘しろ。 希少鉱物と違って、 [BR]人間ならいくらでもいる。</String>
   </StringTable>
   <StringTable>
     <Label>MiningAccidents_Merciless_Bonus_Dec</Label>
@@ -1006,7 +1006,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FunnyTastingFood_Name</Label>
-    <String>面白い味の食料</String>
+    <String>変な味の食料</String>
   </StringTable>
   <StringTable>
     <Label>FunnyTastingFood_Dec</Label>
@@ -1043,11 +1043,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LeakingSeals_Name</Label>
-    <String>密封漏れ</String>
+    <String>密閉部の漏れ</String>
   </StringTable>
   <StringTable>
     <Label>LeakingSeals_Dec</Label>
-    <String>この惑星で嵐の活動が 急増し、 コロニーの建物の密閉材の 風化が劇的に 進んでいます。 新世代の 自己修復型密閉材を使えば 被害を最小限に 抑えられますが、 すべて 交換するとかなり 高くつきそうです。 ご命令は?</String>
+    <String>この惑星で嵐が急増し、 コロニーの建物の密閉材が 急速に劣化しています。 新世代の 自己修復型密閉材なら 被害を抑えられますが、 すべての建物で 交換するとかなり 高くつきそうです。 ご命令は?</String>
   </StringTable>
   <StringTable>
     <Label>LeakingSeals_Title</Label>

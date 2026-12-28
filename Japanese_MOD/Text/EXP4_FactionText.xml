@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_KORATH_LeaderName</Label>
-    <String>キンダー・アアゴール</String>
+    <String>キンダー・アゴール</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_KORATH_Dec</Label>
@@ -41,7 +41,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_KORATH_StartupTraitsDescription</Label>
-    <String>コラスは兵士能力と 艦船戦闘にボーナスを 持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
+    <String>コラスは軍務と艦船戦闘に ボーナスを持つが、 過度に 軍国主義的な性質のため、 経済発展はいくらか 制限される。</String>
   </StringTable>
  
   <StringTable>
@@ -58,11 +58,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_DRATH_Dec</Label>
-    <String>影の中で動くことを 好む謎めいた生物、 ドラスは欺瞞と操作の 達人である。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 その噂を広めているのも 彼ら自身である可能性が 高い。</String>
+    <String>暗躍を好む謎めいた種族、 ドラスは欺瞞と策略の 達人だ。 銀河のあらゆる大きな 紛争の裏に彼らがいると 噂されているが、 彼ら自身がその噂を広めた 可能性も同じくらいある。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_DRATH_LeaderDec</Label>
-    <String>ドラス軍団で権力の座に 上り詰めるには、 自らが目くらましの 達人でなければならない。 それゆえ、 エンブレイズ・ドレイケンと彼女の経歴にまつわる数多くの話のうち、 どれが真実かを言うのは 難しい。 彼女自身が巧妙な操作の 達人であることは 間違いなさそうだ。</String>
+    <String>ドラス・レギオンで権力の 座に上り詰めるには、 自らが欺きの 達人でなければならない。 エンブレイズ・ドレイケンと彼女の経歴をめぐる多くの噂も、 どれが真実かは 分からない。 彼女が人を巧みに 操ることに長けているのは 確かだろう。</String>
   </StringTable>
   <StringTable>
     <Label>EXP4_FACTION_DRATH_Callsign</Label>

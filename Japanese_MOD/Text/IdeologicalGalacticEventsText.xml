@@ -31,7 +31,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>RuthlessVisionEvent_Merciless_Bonus_Name</Label>
-    <String>各艦船でもっとも 嫌われている乗組員を 強制的に「志願」させて 変換させろ。 自分を何か価値あるものに 変える機会を与えてやれ。</String>
+    <String>各艦船で最も 嫌われている乗組員を 無理やり「志願者」にして、 センサーに変えろ。 自分が役に立つと 証明する 機会をくれてやるんだ。</String>
   </StringTable>
   <StringTable>
     <Label>RuthlessVisionEvent_Merciless_Bonus_Dec</Label>
@@ -60,7 +60,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradeSecretsEvent_Neutral_Bonus_Dec</Label>
-    <String>+20 実用主義、 +25% 交易収入、 -5% 研究</String>
+    <String>+20 実用主義、 +25% 貿易収入、 -5% 研究</String>
   </StringTable>
   <StringTable>
     <Label>TradeSecretsEvent_Merciless_Bonus_Name</Label>
@@ -68,7 +68,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradeSecretsEvent_Merciless_Bonus_Dec</Label>
-    <String>+20 悪意、 +25% 交易収入</String>
+    <String>+20 悪意、 +25% 貿易収入</String>
   </StringTable>
  
   <StringTable>
@@ -81,7 +81,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PublicEducationEvent_Benevolent_Bonus_Name</Label>
-    <String>もちろんだ。 もうやっていたのではなかったか? やっていたとしても、 もっとやろう。 はるかに多くだ。 ただし、 誰の職業選択も 制限する必要はない。 民には自分にとって最善の 生き方を選ばせよう。</String>
+    <String>もちろんだ。 もう予算は 出していたはずだが、 出していたとしても大幅に 増やそう。 進路を 制限する必要はない。 民には、 自分に合った生き方を 選んでもらおう。</String>
   </StringTable>
   <StringTable>
     <Label>PublicEducationEvent_Benevolent_Bonus_Dec</Label>
@@ -118,7 +118,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DesignRevolutionEvent_Benevolent_Bonus_Dec</Label>
-    <String>+20 慈悲、 +10% 社会の製造</String>
+    <String>+20 慈悲、 +10% 社会製造</String>
   </StringTable>
   <StringTable>
     <Label>DesignRevolutionEvent_Neutral_Bonus_Name</Label>
@@ -134,7 +134,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DesignRevolutionEvent_Merciless_Bonus_Dec</Label>
-    <String>+20 悪意、 艦船に積める質量 +10%</String>
+    <String>+20 悪意、 +10% 艦船の搭載可能質量</String>
   </StringTable>
  
   <StringTable>
@@ -151,7 +151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EavesdroppingEvent_Benevolent_Bonus_Dec</Label>
-    <String>+20 慈悲。 全コロニーの 影響力+10%。</String>
+    <String>+20 慈悲、 +10% 影響力(全コロニー)。</String>
   </StringTable>
   <StringTable>
     <Label>EavesdroppingEvent_Neutral_Bonus_Name</Label>
@@ -159,7 +159,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EavesdroppingEvent_Neutral_Bonus_Dec</Label>
-    <String>+20 実用主義、 全コロニーで +10% 支持率</String>
+    <String>+20 実用主義、 +10% 支持率(全コロニー)</String>
   </StringTable>
   <StringTable>
     <Label>EavesdroppingEvent_Merciless_Bonus_Name</Label>
@@ -184,7 +184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TheScoutEvent_Benevolent_Bonus_Dec</Label>
-    <String>+20 慈悲、 全艦船で +10% センサーパワー</String>
+    <String>+20 慈悲、 +10% センサーパワー(全艦船)</String>
   </StringTable>
   <StringTable>
     <Label>TheScoutEvent_Neutral_Bonus_Name</Label>
@@ -192,7 +192,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TheScoutEvent_Neutral_Bonus_Dec</Label>
-    <String>+20 実用主義、 全艦船に +25% センサーパワー</String>
+    <String>+20 実用主義、 +25% センサーパワー(全艦船)</String>
   </StringTable>
   <StringTable>
     <Label>TheScoutEvent_Merciless_Bonus_Name</Label>
@@ -217,7 +217,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FlagWavingEvent_Benevolent_Bonus_Dec</Label>
-    <String>+10 慈悲。 全コロニーで +20% 支持率</String>
+    <String>+10 慈悲、 +20% 支持率(全コロニー)</String>
   </StringTable>
   <StringTable>
     <Label>FlagWavingEvent_Neutral_Bonus_Name</Label>
@@ -225,7 +225,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FlagWavingEvent_Neutral_Bonus_Dec</Label>
-    <String>+20 実用主義、 全コロニーで +10% 支持率</String>
+    <String>+20 実用主義、 +10% 支持率(全コロニー)</String>
   </StringTable>
   <StringTable>
     <Label>FlagWavingEvent_Merciless_Bonus_Name</Label>
@@ -247,11 +247,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Benevolent_Bonus_Name</Label>
-    <String>ウイルスを根絶する。 どれほどの 利益があろうと、 失われる命は一つでも 多すぎる。</String>
+    <String>ウイルスを根絶する。 どれほどの 利益があろうと、 犠牲者は一人も出せない。</String>
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Benevolent_Bonus_Dec</Label>
-    <String>+20 慈悲、 影響を受けた惑星に +10% 研究</String>
+    <String>+20 慈悲、 +10% 研究(対象の惑星)</String>
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Neutral_Bonus_Name</Label>
@@ -259,7 +259,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Neutral_Bonus_Dec</Label>
-    <String>+10 実用主義、 影響を受けた惑星で 研究+25%、 影響を受けた惑星で 成長-80%</String>
+    <String>+10 実用主義、 +25% 研究、 -80% 成長(いずれも対象の 惑星)</String>
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Merciless_Bonus_Name</Label>
@@ -267,7 +267,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OutbreakEvent_Merciless_Bonus_Dec</Label>
-    <String>+20 悪意、 文明全体の研究+10%、 成長-10%。</String>
+    <String>+20 悪意、 +10% 研究(文明全体)、-10% 成長。</String>
   </StringTable>
  
  

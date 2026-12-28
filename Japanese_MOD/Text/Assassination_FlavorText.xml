@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Assassination_Assassination_Warning_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>{PLAYERFACTIONLONG:3}よ、 貴様らの裏切りは 暴かれた。 我々の諜報部は、 貴様らの哀れな文明に 派遣していた我々の大使の 暗殺に、 貴様らが 関与していたことを 突き止めた。 この瞬間から、 我々は戦争状態に入る。 {PLAYERFACTIONLONG:1}を裏切ったことを、 心底後悔させてやろう。</Text>
+      <Text>{PLAYERFACTIONLONG:3}よ、 貴様らの裏切りは 暴かれた。 我々の諜報部は、 貴様らの哀れな文明に 派遣していた我々の大使の 暗殺を、 貴様らが裏で 仕組んだことを 突き止めた。 この瞬間から、 我々は戦争状態に入る。 {PLAYERFACTIONLONG:1}を裏切ったことを、 心底後悔させてやろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -38,13 +38,13 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Assassination_Assassination_Warning_Response3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>いずれ裏切るのは時間の 問題だった。 今がちょうどいい 頃合いだ。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
+      <Text>我々がお前たちを 裏切るのは時間の 問題だった。 今がちょうどいい 頃合いだ。 [COLOR=WarRed](+30 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Assassination_Assassination_Warning_Counter3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>貴様らが裏切り者の本性を 持つことは 警告されていた。 真実を知った今、 貴様らを銀河から完全に 消し去ってやる。</Text>
+      <Text>貴様らは 裏切りをいとわぬ 連中だと、 警告を受けていた。 真実を知った今、 貴様らを銀河から完全に 消し去ってやる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

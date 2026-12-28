@@ -390,7 +390,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>YivenIIIName</Label>
-    <String>イヴェン III</String>
+    <String>イーヴェンIII</String>
   </StringTable>
 
 <!-- merged from other versions -->

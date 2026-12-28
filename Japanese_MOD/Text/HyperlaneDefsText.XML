@@ -10,7 +10,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>Hyperlane_Bonus_Description</Label>
-    <String>ハイパーレーン 移動力+{VALUE}%</String>
+    <String>ハイパーレーン +{VALUE}% 移動力</String>
   </StringTable>
   
 </StringTableList>

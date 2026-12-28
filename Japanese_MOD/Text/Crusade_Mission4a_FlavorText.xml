@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_EndingFlavorText_Success</InternalName>
     <FlavorTextOption>
-      <Text>母星まで 追い詰められてもなお、 ドレンジンは降伏を 拒んだ。 人類を彼らの 脅威から守る他の 手段がない中、 D.L. ブラッドリーは災厄の 全力を彼らに解き放ち、 遥か昔に記された運命を 成就させた......</Text>
+      <Text>母星まで 追い詰められてもなお、 ドレンジンは降伏を 拒んだ。 人類を彼らの 脅威から守る他の 手段がない中、 D.L. ブラッドリーはベインの 全力を彼らに解き放ち、 遥か昔に記された運命を 成就させた......</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -22,7 +22,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_TurnOneMessage_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ブラッドリー提督。 人類が災厄に関する私達の 警告を無視したことを 残念に思います。</Text>
+      <Text>ブラッドリー提督。 人類がベインに 関する私達の警告を 無視したことを残念に 思います。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -35,9 +35,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_TurnOneMessage2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>いいえ。 これまでの 全てがあっても、 人類は今なお私達の 従兄弟です。 この銀河の他の誰よりも、 私達はあなた方と多くを 共有しています。 あなた方の悲劇は 私達自身の悲劇です。 最後まであなた方と共に 立ちましょう。
+      <Text>いいえ。 これまでの 全てがあっても、 人類は今なお私達の 同胞です。 この銀河の他の誰よりも、 私達はあなた方と多くを 共有しています。 あなた方の悲劇は 私達自身の悲劇です。 最後まであなた方と共に 立ちましょう。
 
-それに正直に言えば? 災厄の物語の結末を、 この目で 見届けたいのです。</Text>
+それに、 正直に言うと、 ベインの物語の結末を、 この目で 見届けたいのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -71,7 +71,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>近いですが、 十分ではありません。 どのみちもう 手遅れでしょう。 今にもドレンギへ 送信するはずです。
 
-待ってください。 災厄です。 欠片を放射コイルの前に 配置し直せば...... その力を集束させて、 この距離からでも偵察艦を 攻撃できるかもしれません。 ただし、 今すぐ 行動しなければなりません。</Text>
+待ってください。 ベインです。 欠片を放射コイルの前に 配置し直せば...... そのエネルギーを 集束させて、 この距離からでも偵察艦を 攻撃できるかもしれません。 ただし、 今すぐ 行動しなければなりません。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -90,7 +90,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_ScoutUnhide3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>災厄を起動します、 提督。 欠片が予想どおり力を 集束させています。 この配置では当然出力は 大幅に 落ちますが......
+      <Text>ベインを起動します、 提督。 欠片が予想どおり力を 集束させています。 この配置では当然出力は 大幅に 落ちますが......
 
 ドカン。
 
@@ -158,9 +158,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_ColonyUnhide3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>まあ、 災厄という手もあります、 提督。 クルセイダーを惑星の 射程内に移動させれば、 研究施設を 破壊できるでしょう...... その惑星の 民間人全員もろともですが。
+      <Text>まあ、 ベインという 手もあります、 提督。 クルセイダーを惑星を 射程に収める位置まで 移動させれば、 研究施設を 破壊できるでしょう...... その惑星の 民間人全員もろともですが。
 
-大きな一歩です。</Text>
+重大な決断になります。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -198,7 +198,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_CrusaderAttacksColony2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>了解。 災厄を起動します。 欠片は 予想どおり 共鳴しています。 出力を40%に設定。
+      <Text>了解。 ベインを起動します。 欠片は 予想どおり 共鳴しています。 出力を40%に設定。
 
 そして...... 待ってください! アルタリアンから 通信です!</Text>
     </FlavorTextOption>
@@ -213,7 +213,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_CrusaderAttacksColony2A_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>どうかこのように災厄を 使わないでください、 ブラッドリー提督。 これが 後戻りできない 道へとあなたを導くことは 分かっているはずです。</Text>
+      <Text>どうかこのようにベインを 使わないでください、 ブラッドリー提督。 これが 後戻りできない 道へとあなたを導くことは 分かっているはずです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -239,7 +239,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_CrusaderAttacksColony3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>災厄のチャージが 完了しました。 発射します。
+      <Text>ベインのチャージが 完了しました。 発射します。
  
 完了しました。 地表はほぼ完全に 壊滅しています。 ご自分が 何をしているか 分かっていることを 願います、 提督。</Text>
     </FlavorTextOption>
@@ -281,7 +281,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_ColonyConquered_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>提督! なぜあの 輸送船にあそこへの着陸を 命じたのですか!? 地表に降り立った 海兵隊員は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
+      <Text>提督! なぜあの 輸送艦にあそこへの着陸を 命じたのですか!? 地表に降り立った 海兵隊員は 全員発病しました! さらに悪いことに、 この胞子ウイルスの変種の 奥深くには何らかの 異星心理学的作用が コードされているようです。 軌道上の人類、 さらには宙域全体の 人類までもが発病し 始めています。
 
 我々は 何ということを......</Text>
     </FlavorTextOption>
@@ -298,7 +298,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>あれがドレンギです、 提督。
 
-なんてことだ。 これまで見た中で最も 堅固な惑星です。 何年侵攻輸送船を投入し 続けても、 びくともしないでしょう。</Text>
+なんてことだ。 これまで見た中で最も 堅固な惑星です。 何年侵攻用の輸送艦を 投入し続けても、 びくともしないでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -317,7 +317,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_DrengiUnhide2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そうでした。 災厄ですね。
+      <Text>そうでした。 ベインですね。
 
 あの惑星にいるドレンジン 全てを相手にするには、 全力を 使う必要があります。 惑星そのものすら 残らないでしょう。 そのためには クルセイダーをドレンギの 真正面に 配置する必要があります。</Text>
     </FlavorTextOption>
@@ -366,7 +366,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_DrenginBeat2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ここにいる 怪物はお前だけだ、 コナ卿。</Text>
+      <Text>ここにいる 怪物はお前だけだ、 ロード・コナ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -392,9 +392,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission4a_DrengiAttack2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>災厄を起動します、 提督。
+      <Text>ベインを起動します、 提督。
 
-この機会に 何か一言ありますか?</Text>
+この場で 何かお言葉はありますか?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -415,7 +415,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>了解しました。
 
-災厄が最大出力に 達します、 提督。 メインスクリーンに......</Text>
+ベインが最大出力に 達します、 提督。 メインスクリーンに......</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

@@ -149,12 +149,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorFabricatorP_ShortDec</Label>
-    <String>一つのコロニーの 原料生産量を強化する。</String>
+    <String>1つのコロニーの 原料生産量を増やす。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorFabricatorP_Dec</Label>
-    <String>一つのコロニーの 原料生産量を強化する。</String>
+    <String>1つのコロニーの 原料生産量を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -179,12 +179,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorResearchNodeB_ShortDec</Label>
-    <String>一つのコロニーの 原料研究量を強化する。</String>
+    <String>1つのコロニーの 原料研究量を増やす。</String>
   </StringTable>
  
   <StringTable>
     <Label>PrecursorResearchNodeB_Dec</Label>
-    <String>一つのコロニーの 原料研究量を強化する。</String>
+    <String>1つのコロニーの 原料研究量を増やす。</String>
   </StringTable>
  
   <StringTable>

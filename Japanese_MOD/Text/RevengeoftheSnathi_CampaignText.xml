@@ -17,12 +17,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>RevengeoftheSnathi_Revenge_Dec</Label>
-    <String>千年にわたって自分たちを 閉じ込めてきた 刑務所惑星から脱出する、 無慈悲なスナティの種族を 率いよ。 彼らの 神であるドレッドロードを 打ち倒した種族に復讐を 果たすよう、 彼らを導け。</String>
+    <String>何千年も監獄惑星に 閉じ込められてきた 無慈悲な種族、 スナティを率いて 脱出してください。 彼らが神と 崇めるドレッドロードを 打ち倒した種族に、 復讐を果たしましょう。</String>
   </StringTable>
  
   <StringTable>
     <Label>RevengeoftheSnathi_Revenge_ShortDec</Label>
-    <String>千年にわたって自分たちを 閉じ込めてきた 刑務所惑星から脱出する、 無慈悲なスナティの種族を 率いよ。 彼らの 神であるドレッドロードを 打ち倒した種族に復讐を 果たすよう、 彼らを導け。</String>
+    <String>何千年も監獄惑星に 閉じ込められてきた 無慈悲な種族、 スナティを率いて 脱出してください。 彼らが神と 崇めるドレッドロードを 打ち倒した種族に、 復讐を果たしましょう。</String>
   </StringTable>
   <StringTable>
     <Label>RevengeoftheSnathi_Revenge_Snathi_DLC_SNATHI_Name</Label>

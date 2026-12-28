@@ -40,7 +40,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_AltarianPrecursorHistory2_ShortDec</Label>
-    <String>軍事生産と軍務を強化する</String>
+    <String>軍事生産と兵士の 戦闘能力を高める</String>
   </StringTable>
   <StringTable>
     <Label>Return_AltarianDarkEnergeyReseach_Name</Label>
@@ -68,7 +68,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_AltarianOrbitalSpecialization1_ShortDec</Label>
-    <String>宇宙港の製造を増やす。</String>
+    <String>宇宙港の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>Return_AltarianLogisticalOptimization3_ShortDec</Label>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_AltarianXenoCommerce_ShortDec</Label>
-    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+    <String>基本的な経済施設を 建設し、 貨物船を建造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_AltarianEnjoymentTech_Name</Label>

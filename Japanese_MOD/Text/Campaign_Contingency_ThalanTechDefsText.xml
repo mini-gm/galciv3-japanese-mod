@@ -48,7 +48,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanHiveSpecialization2_ShortDec</Label>
-    <String>すべての施設の 製造コストを下げる。</String>
+    <String>すべての施設の 建設コストを下げる。</String>
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanHiveSpecialization3_Name</Label>
@@ -120,7 +120,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanGravitonicSpecialization1_Name</Label>
-    <String>攻撃的重力子工学</String>
+    <String>攻撃用重力子工学</String>
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanGravitonicSpecialization1_ShortDec</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanGravitonicSpecialization2_Name</Label>
-    <String>防御的重力子工学</String>
+    <String>防御用重力子工学</String>
   </StringTable>
   <StringTable>
     <Label>Contingency_ThalanGravitonicSpecialization2_ShortDec</Label>

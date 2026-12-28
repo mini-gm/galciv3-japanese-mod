@@ -76,7 +76,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_IridiumAcquisitionTech_ShortDec</Label>
-    <String>軍の効率を高める。</String>
+    <String>軍の戦力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Return_IridiumAcquisitionSpecialization1_Name</Label>
@@ -88,7 +88,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_IridiumAcquisitionSpecialization2_Name</Label>
-    <String>防衛の品質</String>
+    <String>防衛システムの品質</String>
   </StringTable>
   <StringTable>
     <Label>Return_IridiumAcquisitionSpecialization2_ShortDec</Label>
@@ -172,7 +172,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_IridiumXenoCommerce_Name</Label>
-    <String>顧客関係</String>
+    <String>顧客との関係</String>
   </StringTable>
   <StringTable>
     <Label>Return_IridiumCommerceSpecialization2_Name</Label>

@@ -14,7 +14,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiseaseEvent_Dec</Label>
-    <String>改良型抗生物質の開発を 試みたところ、 逆に我々の治療法が 効かない細菌が 生まれてしまった。 細菌は研究所から流出し、 科学者たちは{PLANETNAME}で感染が 広がっていると 警告している。 乳幼児や高齢者には 致命的となりうる。</String>
+    <String>改良型の抗生物質を 作ろうとした結果、 逆に治療が効かない細菌が 生まれてしまいました。 細菌は研究所から流出し、 科学者たちは{PLANETNAME}で感染が 広がっていると 警告しています。 乳幼児や高齢者には 命取りになることがあります。</String>
   </StringTable>
  
   <StringTable>
@@ -24,7 +24,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiseaseEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 対象の惑星で 10ターンの間 -25% 生産</String>
+    <String>+5 慈悲、 -25% 生産(対象の惑星、 10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -34,7 +34,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiseaseEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 対象の惑星で 20ターンの間 -25% 成長</String>
+    <String>+5 実用主義、 -25% 成長(対象の惑星、 20ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -44,7 +44,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DiseaseEvent_Merciless_Bonus_Dec</Label>
-    <String>+5 悪意、 対象の惑星で5ターンの間 -25% 士気</String>
+    <String>+5 悪意、 -25% 士気(対象の惑星、 5ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -89,7 +89,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FamineEvent_Name</Label>
-    <String>食料不足</String>
+    <String>飢饉</String>
   </StringTable>
  
   <StringTable>
@@ -104,7 +104,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FamineEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 影響を受けた惑星で 10ターンの間 成長-25%、 収入-10%</String>
+    <String>+5 慈悲、 -25% 成長、 -10% 収入(いずれも対象の 惑星、 10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -114,7 +114,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FamineEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 影響を受けた惑星で 10ターンの間 成長-25%、 士気-10%</String>
+    <String>+5 実用主義、 -25% 成長、 -10% 士気(いずれも対象の 惑星、 10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -124,7 +124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FamineEvent_Merciless_Bonus_Dec</Label>
-    <String>+5 悪意、 対象の惑星で -1 人口</String>
+    <String>+5 悪意、 -1 人口(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -154,7 +154,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>NewGenerationEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 影響を受けた惑星で 研究+10%、 収入-10%</String>
+    <String>+5 実用主義、 +10% 研究、 -10% 収入(いずれも対象の 惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -194,7 +194,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AlienBeaconEvent_Neutral_Bonus_Dec</Label>
-    <String>影響を受けた惑星で 25ターンの間 研究+25%</String>
+    <String>+25% 研究(対象の惑星、 25ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -224,12 +224,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LegacyEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 対象の惑星で +5% 研究</String>
+    <String>+5 慈悲、 +5% 研究(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
     <Label>LegacyEvent_Neutral_Bonus_Name</Label>
-    <String>ノスタルジーには何の 価値もない。 [BR]部品として解体しよう。</String>
+    <String>ノスタルジーには何の 価値もない。 [BR]解体して部品を 回収しよう。</String>
   </StringTable>
  
   <StringTable>
@@ -244,7 +244,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LegacyEvent_Merciless_Bonus_Dec</Label>
-    <String>+5 悪意、 スカウトを無償で獲得</String>
+    <String>+5 悪意、 偵察艦を無償で獲得</String>
   </StringTable>
  
   <StringTable>
@@ -274,7 +274,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CultEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 対象の惑星で +5% 経済</String>
+    <String>+5 実用主義、 +5% 経済(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -284,7 +284,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CultEvent_Merciless_Bonus_Dec</Label>
-    <String>+5 悪意、 対象の惑星で +5% 士気</String>
+    <String>+5 悪意、 +5% 士気(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -304,7 +304,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtestEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 対象の惑星で -5% 収入</String>
+    <String>+5 慈悲、 -5% 収入(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -319,12 +319,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtestEvent_Merciless_Bonus_Name</Label>
-    <String>惑星環境を改善したいと 願うなら[BR]そのための 仕事をさせればいい。</String>
+    <String>惑星の暮らしを 良くしたいなら[BR]そのために働かせればいい。</String>
   </StringTable>
  
   <StringTable>
     <Label>ProtestEvent_Merciless_Bonus_Dec</Label>
-    <String>+5 悪意、 対象の惑星で +5% 生産</String>
+    <String>+5 悪意、 +5% 生産(対象の惑星)</String>
   </StringTable>
  
   <StringTable>
@@ -339,12 +339,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BudgetSurplusEvent_Benevolent_Bonus_Name</Label>
-    <String>市民に減税をしろ。</String>
+    <String>市民の税を軽くしろ。</String>
   </StringTable>
  
   <StringTable>
     <Label>BudgetSurplusEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 10ターンの間 +25% 士気</String>
+    <String>+5 慈悲、 +25% 士気(10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -379,22 +379,22 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BiographerEvent_Benevolent_Bonus_Name</Label>
-    <String>我々は偉大さを成し 遂げた。 それを銀河と 分かち合うのは我々の 責任だ。</String>
+    <String>我々は偉業を成し遂げた。 その成果を銀河の文明と 分かち合うのは我々の 責任だ。</String>
   </StringTable>
  
   <StringTable>
     <Label>BiographerEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 10ターンの間 +25% 影響力</String>
+    <String>+5 慈悲、 +25% 影響力(10ターン)</String>
   </StringTable>
  
   <StringTable>
     <Label>BiographerEvent_Neutral_Bonus_Name</Label>
-    <String>我々は宇宙が 提示するモノのほんの 一部しか[BR]見ていない。 まだ多くのモノが我々を 待っている。</String>
+    <String>我々が見てきたのは、 この広い宇宙の[BR]ほんの 一部だ。 まだ多くの発見が 待っている。</String>
   </StringTable>
  
   <StringTable>
     <Label>BiographerEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 スカウト船を無償で獲得</String>
+    <String>+5 実用主義、 偵察艦を無償で獲得</String>
   </StringTable>
  
   <StringTable>
@@ -414,7 +414,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MuseumEvent_Dec</Label>
-    <String>あなたの人生に 関する展示をする博物館が [BR]開設されます。 そこで、 あなたがこれまで[BR]成し 遂げた最大の功績は 何かお伺いします。</String>
+    <String>博物館があなたの生涯を 紹介する[BR]展示を 始めます。 あなたご自身が[BR]最大の 功績だと考えていることを 知りたいそうです。</String>
   </StringTable>
  
   <StringTable>
@@ -424,7 +424,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MuseumEvent_Benevolent_Bonus_Dec</Label>
-    <String>+5 慈悲、 10ターンの間 +25% 士気</String>
+    <String>+5 慈悲、 +25% 士気(10ターン)</String>
   </StringTable>
  
   <StringTable>
@@ -434,7 +434,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MuseumEvent_Neutral_Bonus_Dec</Label>
-    <String>+5 実用主義、 10ターンの間 +25% 研究</String>
+    <String>+5 実用主義、 +25% 研究(10ターン)</String>
   </StringTable>
  
   <StringTable>

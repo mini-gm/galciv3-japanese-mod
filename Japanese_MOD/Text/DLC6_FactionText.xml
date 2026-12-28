@@ -7,11 +7,11 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FACTION_DLC_EARTH_Name</Label>
-    <String>地球連合</String>
+    <String>ユナイテッド・アース</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DLC_EARTH_ShortName</Label>
-    <String>地球連合</String>
+    <String>ユナイテッド・アース</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DLC_EARTH_LeaderName</Label>
@@ -35,9 +35,9 @@ xsi:noNamespaceSchemaLocation="../../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FACTION_DLC_EARTH_StartupDescription</Label>
-    <String>テラン同盟の 前身である ユナイテッド・アース 政府は、 銀河に ハイパードライブをもたらし、 銀河を永遠に変えた 大宇宙開発競争を始めた 種族だ。 彼らの 驚異的な推進システムは 瞬く間に銀河中に広まり、 何世代も 出会うことのない 文明にまで届いた。
+    <String>テラン同盟の 前身である ユナイテッド・アース 政府は、 銀河に ハイパードライブをもたらし、 銀河を永遠に変えた 大宇宙開発競争を始めた。 彼らの 驚異的な推進システムは 瞬く間に銀河中に広まり、 実際に出会うのは何世代も 先になる文明にまで 届いた。
 
-外交の 担い手としてはまだ 知られていないが、 銀河の他の 文明から注視されている。 素早く革新する 能力ですでに尊敬に 値する 種族となっているが、 ゼンダーに 対する残忍かつ決定的な 勝利によって、 恐れるべき 種族ともなった。</String>
+外交手腕はまだ 知られていないが、 銀河の他の 文明から注視されている。 次々と革新を 起こす力はすでに敬意を 集めているが、 ゼンダーに 対する残忍かつ決定的な 勝利によって、 恐れるべき 勢力ともなった。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DLC_EARTH_StartupTraitsDescription</Label>

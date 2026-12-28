@@ -10,14 +10,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ドレンギへの ハイパーゲートに到達した ケイシー大佐は、 テレナンスの欠片を携えて 第一艦隊へと急ぐ。 手遅れでなければよいのだが。
 
-欠片には災厄を 無力化する 力があるかもしれない。 だが復讐への渇望と災厄の 力は、 D.L. ブラッドリーが 抗うにはあまりに 強すぎるのではないか? ドレンジンは人類が 登場するずっと 前から宇宙の疫病だった。 数え切れない文明を 隷属させ、 何十億もの命を 奪ってきた。 D.L. がその罪の報復を 果たすのを、 我々は本当に 阻止しようとすべきなのだろうか?</Text>
+欠片にはベインを 無力化する 力があるかもしれない。 だが復讐への渇望と ベインの力は、 D.L. ブラッドリーが 抗うにはあまりに 強すぎるのではないか? ドレンジンは人類が 登場するずっと 前から宇宙の疫病だった。 数え切れない文明を 隷属させ、 何十億もの命を 奪ってきた。 D.L. がその罪の報復を 果たすのを、 我々は本当に 阻止しようとすべきなのだろうか?</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_EndingFlavorText_Failure</InternalName>
     <FlavorTextOption>
-      <Text>テレナンスの最後の欠片は 失われ、 それと共に、 D.L. ブラッドリーが災厄を 使ってドレンジンを 滅ぼすのを止める望みも 潰えた。 こうして、 この宇宙の 破滅によってのみ終わる 一連の 出来事ーードラジノールの 循環ーーが始まる。</Text>
+      <Text>テレナンスの最後の欠片は 失われ、 それと共に、 D.L. ブラッドリーがベインを 使ってドレンジンを 滅ぼすのを止める望みも 潰えた。 こうして、 この宇宙の 破滅によってのみ終わる 一連の出来事、 ドラジノールの循環が 始まる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -79,7 +79,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_BriefingResponse2Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>最優先の目標は欠片を 艦隊に届けることです。 全力を挙げて ヴァルキリーを ハイパーゲートまで 護衛すべきです。 他のことはどうでもいい。</Text>
+      <Text>最優先の目標は欠片を 艦隊に届けることです。 全力を挙げて ヴァルキリーを ハイパーゲートまで 護衛すべきです。 何をおいてもこれを 優先すべきです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -92,7 +92,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_BriefingResponse3Award_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>彼らの戦力は手強い。 全ての基地を 根こそぎにするには 時間がかかるでしょう。</Text>
+      <Text>彼らの戦力は手強いです。 全ての基地を 根こそぎにするには 時間がかかるでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -105,7 +105,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_ThalanContact1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ケイシー大佐、 ついに私達の警告の真実に 気づいてくださって 嬉しく思います。
+      <Text>ケイシー大佐、 ついに私達の警告が 事実だったと 認めてくださって 嬉しく思います。
 
 しばらく前からあなたの 到着をお待ちしていました。</Text>
     </FlavorTextOption>
@@ -135,7 +135,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_ThalanContact3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>この最後の日々についての 私達の知識は 曇っています。 この任務を他のどの 種族にも 任せるわけにはいきません。
+      <Text>終末に至るこの数日間に 何が起こるかは、 私達にもはっきりとは 分かりません。 この任務を他のどの 種族にも 任せるわけにはいきません。
 
 欠片を引き渡せば友として 別れましょう。 抵抗するなら、 どんな犠牲を払ってでも 奪うほかありません。</Text>
     </FlavorTextOption>
@@ -168,7 +168,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_ThalanContactResponse1Award_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ならば我々の間は戦争だ。</Text>
+      <Text>ならば戦争だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -258,7 +258,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_UncoverHGRelic_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ハイパーゲートから 大規模なエネルギーの 急上昇を検出。 主力艦が向かってきます。</Text>
+      <Text>ハイパーゲートから エネルギー反応の 急激な上昇を 検知しました。 主力艦が向かってきます。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_ReachHypergate2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私達はドラジノールの 循環を永遠に 終わらせる運命にあると 信じていました。 どうやら私達は 間違っていて、 傲慢と見当違いの誇りに 狂信で 目をくらまされていたようです。
+      <Text>私達はドラジノールの 循環を永遠に 終わらせる運命にあると 信じていました。 どうやら私達は 間違っていたようです。 傲慢さと見当違いの 誇りから、 自分たちの使命を 盲信していました。
 
 今やあなた次第です、 ケイシー大佐。 銀河の運命はあなたの手の 中にあります。</Text>
     </FlavorTextOption>
@@ -288,7 +288,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_ReachHypergate2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>正すのに 遅すぎることはない。 我々に続いて ハイパーゲートを通り、 ブラッドリーと 対峙する我々の側に 立ってくれ。</Text>
+      <Text>正すのに 遅すぎることはない。 我々に続いて ハイパーゲートを通り、 ともにブラッドリーに 立ち向かってくれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -314,7 +314,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission3_HypergateLost_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>愚か者め、 これでどちらも災厄を 阻止するのに間に 合わなくなった。 あなた方は私達全員を 破滅させたのです。</Text>
+      <Text>愚か者め、 これでどちらもベインを 阻止するのに間に 合わなくなった。 あなた方は私達全員を 破滅させたのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

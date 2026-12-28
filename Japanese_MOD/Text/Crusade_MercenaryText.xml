@@ -15,7 +15,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CrusadeMercenary_Dec</Label>
-    <String>密輸業者は、 銀河中の港を誰にも 見られずに 移動するという奇妙な 能力を持っている。 その能力はおそらく「賄賂」と呼ぶ方が適切だろうが、 密輸業者はそれについて 謎めかしておくのを 好むので、 こういうことになっている。</String>
+    <String>密輸業者には、 銀河中の港で人目を避けて 動くという妙な 特技がある。 正確には「賄賂」と 呼ぶべきだろうが、 本人は手口を 謎にしておきたいらしい。</String>
   </StringTable>
  
   <StringTable>

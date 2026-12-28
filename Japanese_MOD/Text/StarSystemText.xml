@@ -141,7 +141,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TorusSystem_Dec</Label>
-    <String>トリアン・レジームの 母星系。 クラス5とクラス11の 水の惑星がある。 水生でない 種族にはおすすめしない。</String>
+    <String>トリアン・レジームの 母星系。 クラス5とクラス11の 海洋型惑星がある。 水生でない 種族にはおすすめしない。</String>
   </StringTable>
  
   <StringTable>
@@ -161,7 +161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>OnyxSystem_Dec</Label>
-    <String>オニキスの母星系。 小惑星の多い星系で、 クラス11とクラス5の 惑星があり、 どちらも活動中のコアを 持つ。</String>
+    <String>オニキスの母星系。 小惑星の多い星系で、 クラス11とクラス5の 惑星があり、 どちらも活発な核を持つ。</String>
   </StringTable>
  
   <StringTable>
@@ -171,7 +171,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SlyneSystem_Dec</Label>
-    <String>スラインの母星系。 クラス11の覆われた 惑星と、 クラス9の 氷結型惑星がある。</String>
+    <String>スラインの母星系。 クラス11の塵雲に 覆われた惑星と、 クラス9の 氷結型惑星がある。</String>
   </StringTable>
  
   <StringTable>
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>KoraSystem_Dec</Label>
-    <String>コラスの母星系です。</String>
+    <String>コラスの母星系。</String>
   </StringTable>
  
   <StringTable>
@@ -211,7 +211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TywomSystem_Dec</Label>
-    <String>タイウォムの太陽系。 クラス11とクラス5の 惑星がある。</String>
+    <String>タイウォムの母星系。 クラス11とクラス5の 惑星がある。</String>
   </StringTable>
  
   <StringTable>
@@ -221,7 +221,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MukaySystem_Dec</Label>
-    <String>ムーケイの太陽系。 クラス11とクラス5の 惑星がある。</String>
+    <String>ムーケイの母星系。 クラス11とクラス5の 惑星がある。</String>
   </StringTable>
  
   <StringTable>
@@ -231,7 +231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MowlingsSystem_Dec</Label>
-    <String>モーリングの太陽系。 クラス11とクラス5の 惑星がある。</String>
+    <String>モーリングの母星系。 クラス11とクラス5の 惑星がある。</String>
   </StringTable>
  
   <StringTable>
@@ -241,7 +241,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FreeTrandalsSystem_Dec</Label>
-    <String>フリー・トランダルの 太陽系。 クラス11とクラス5の 惑星がある。</String>
+    <String>フリー・トランダルの 母星系。 クラス11とクラス5の 惑星がある。</String>
   </StringTable>
  
   <StringTable>

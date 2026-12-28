@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>SpaceMonsters_SpaceMonsters_Warning_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>スカウトが、 深宇宙から現れた 巨大な宇宙生物を 目撃したと 報告しています。 繁殖しているようで、 抑えなければ 銀河のすべての 文明にとって現実の 脅威になるおそれがあります。</Text>
+      <Text>偵察隊が、 深宇宙から現れた 巨大な宇宙生物を 目撃したと 報告しています。 繁殖しているようで、 抑えなければ 銀河のすべての 文明にとって 深刻な 脅威になるおそれがあります。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

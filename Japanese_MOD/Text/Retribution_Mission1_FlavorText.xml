@@ -26,7 +26,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>大佐、 太陽系を確保する間に、 セイランの 大使からもたらされた 気がかりな情報を 調査してほしい。
 
-彼らは、 我々のドレンジンとの 戦争が銀河の 破滅をもたらすと 主張している。</Text>
+彼らは、 我々とドレンジンの戦争が 銀河の破滅をもたらすと 主張している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -60,7 +60,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
 
 もし邪魔をしてきたら、 どう対処するのが最善かは 君の判断に任せる。
 
-だが、 焦点を見失うな。 我々の最終目標は、 イーヴェンIIIに 何があるかを突き止め、 できる限りのことを 学ぶことだ。</Text>
+だが、 本来の目的を見失うな。 我々の最終目標は、 イーヴェンIIIに 何があるかを突き止め、 できる限りのことを 学ぶことだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -72,7 +72,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_Orders3_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>イーヴェンIIIはまもなくあなたのものです。 必要なことは 何でもします。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+      <Text>イーヴェンIIIはまもなく確保できます。 必要なことは 何でもします。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -119,13 +119,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_UncoverNewDrath1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ご挨拶申し上げます、 人類よ。 あなた方が ドレッドロードの到来を 生き延びたのは 喜ばしいことですが、 私達の新しい住処に 出くわさないでいてくれた 方がよかった。</Text>
+      <Text>ご挨拶申し上げます、 人類よ。 あなた方が ドレッドロードの到来を 生き延びたのは 喜ばしいことですが、 私達の新しい住処に 出くわさないでいてくれたほうがありがたかったです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_UncoverNewDrath1_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>我々の情報源では、 あなた方の種族は戦争で 失われたとされていた。 それが誤りだったと知って 嬉しく思う。</Text>
+      <Text>我々の情報源では、 あなた方の種族は戦争で 滅びたとされていた。 それが誤りだったと知って 嬉しく思う。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -145,7 +145,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_UncoverNewDrath2_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>他人に戦いを 任せたくなるのはいつものことだな。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
+      <Text>自分たちの戦いを他人に 任せるのは、 いつだって魅力的だな。 [COLOR=WarRed](+15 悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -198,7 +198,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_DrathHelp2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>私達の宿敵コラスも、 ドレッドロード戦争を 生き延びていたのです。 不運にも、 彼らはイーヴェンIIIの 近くの惑星に 植民しています。 彼らは、 ドレンジン帝国の指導権を 取り戻せる遺物を イーヴェンIIIで 探していると私達は 考えています。</Text>
+      <Text>私達の宿敵コラスも、 ドレッドロード戦争を 生き延びていたのです。 不運にも、 彼らはイーヴェンIIIの 近くの惑星に 植民しています。 彼らは、 ドレンジン帝国の指導権を 取り戻せる アーティファクトを イーヴェンIIIで 探していると私達は 考えています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -263,7 +263,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>見えているぞ、 肉塊ども。
 
-来るのが遅すぎたな。 我が軍はすでに イーヴェンIIIに 上陸した。 調査チームが展開し、 すでに 惑星をくまなく 探している。 まもなく遺物は 我々のものになる。</Text>
+来るのが遅すぎたな。 我が軍はすでに イーヴェンIIIに 上陸した。 調査チームが展開し、 すでに 惑星をくまなく 探している。 まもなく アーティファクトは 我々のものになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -278,7 +278,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>奴らは試みたが、 コラスは常に帝国の 心臓だった。 我々は劣った者どもの 餌食になるには 知りすぎていたのだ。
 
-イーヴェンIIIで 発見する驚異で、 あの成り上がりの コナをすぐに身の程に 戻してやる。</Text>
+イーヴェンIIIで 発見する驚異で、 あの成り上がりの コナをすぐに身の程を 思い知らせてやる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -293,13 +293,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>最後の警告だ、 肉塊め。 これ以上目障りになって 即座に排除が 必要になる前に、 この宙域から部隊を 引き上げ、 D.L. ブラッドリーのもとへ 帰れ。
 
-イーヴェンIIIは 我々のものだ。 この宙域の残りもな。 ブラッドリーとコナ閣下に 伝えるがいい。 次はお前たちの番だとな。</Text>
+イーヴェンIIIは 我々のものだ。 この宙域の残りもな。 ブラッドリーと ロード・コナに 伝えるがいい。 次はお前たちの番だとな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_CaptureYivenKorath3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>お返しに言ってやろう。 これが最後の警告だ。 我々はイーヴェンIIIを 取りに行く。 我々が着いた 時にはそこにいるな。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
+      <Text>お返しに言ってやろう。 これが最後の警告だ。 我々はイーヴェンIIIを 取りに行く。 我々が着くまでに 立ち去れ。 [COLOR=PragmaticGold](+15 実用主義)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -465,7 +465,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_DestroyKorath_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ゴキブリらしく影の 中にいるべきだったな。 そうしないなら、 喜んでまた 叩き潰してやる。</Text>
+      <Text>ゴキブリらしく影に 潜んだままでいろ。 そうしないなら、 喜んでまた 叩き潰してやる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -474,9 +474,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>大佐、 イーヴェンIIIを 制圧しました。
 
-遺物の外側の環を突破した 瞬間、 地表で 大規模なエネルギーの 急上昇を探知しました。
+アーティファクトの 外周リングを突破した 瞬間、 地表でエネルギーが急激に 増大するのを 検知しました。
 
-何かが地下で 目覚めつつあります! 通信が 圧倒されて......</Text>
+何かが地下で 目覚めつつあります! 強い信号で 通信がかき 消されて......</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -491,7 +491,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ご挨拶申し上げる。 我はゾラン、 最後の ドレッドロードである。 最後の警告を伝えるため、 この牢獄で何千年も 待っていた。
 
-お前たちの指導者は、 ポケット宇宙から恐るべき 道具を持ち帰った。 それは 恐るべき目的にしか 使えない。 災厄の力はあまりに 強大で、 あまりに堕落をもたらし、 あまりに邪悪だ。 それによって彼は銀河を 滅ぼすだろう。 以前にもそうしたように。</Text>
+お前たちの指導者は、 ポケット宇宙から恐るべき 道具を持ち帰った。 それは 恐るべき目的にしか 使えない。 ベインの力はあまりに 強大で、 あまりに堕落をもたらし、 あまりに邪悪だ。 それによって彼は銀河を 滅ぼすだろう。 以前にもそうしたように。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -506,7 +506,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>彼はこの銀河の 破滅から逃れ、 また別の宇宙へと 逃げ込み、 再び循環を始めるだろう。
 
-それを許してはならない。 エレメンタルの惑星へ 行け。 そこで、 これが再び起こるのを 防ぐのに必要なもの ーーテレナンスの最後の 欠片ーーを 見つけるだろう。 それを手にして初めて、 災厄は無力化され、 循環は断ち切られる。 だが、 それを使うのはD.L. ブラッドリー次第だ。
+それを許してはならない。 惑星エレメンタルへ行け。 そこで、 これが再び起こるのを 防ぐのに必要なもの、 テレナンスの最後の欠片を 見つけるだろう。 それを手にして初めて、 ベインは無力化され、 循環は断ち切られる。 だが、 それを使うのはD.L. ブラッドリー次第だ。
 
 これが彼と我々にとって 唯一の贖罪の希望なのだ。</Text>
     </FlavorTextOption>
@@ -521,9 +521,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Retribution_Mission1_CaptureYiven3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>お前たちはそれを アルタリアとして 知っている。
+      <Text>お前たちがアルタリアと 呼ぶ惑星だ。
 
-さあ行け。 この務めを果たし、 我はついに完結し、 忘却へと解き放たれる。</Text>
+さあ行け。 この務めを果たし、 我が役目はようやく 終わり、 忘却の彼方へと 解き放たれる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  

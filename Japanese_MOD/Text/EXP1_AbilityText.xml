@@ -47,7 +47,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AmphibiousAbility_Dec</Label>
-    <String>序盤から海洋惑星を ペナルティなしで コロニー化できる。 テクノロジーの 時代ごとに、 水のタイルを追加で 1つテラフォームできる。</String>
+    <String>序盤から海洋惑星を ペナルティなしで コロニー化できる。 各テクノロジー時代に水の タイルを追加で 1つテラフォーミングできる。</String>
   </StringTable>
   <StringTable>
     <Label>DiscreetAbility_Name</Label>

@@ -71,7 +71,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>EXP4_FACTION_DRATH</ListenerFaction>
       </Requirements>
-      <Text>異星種族が我々の惑星を 訪れることを認めれば 成長は加速するが、 最も好戦的な市民の怒りを 買う。</Text>
+      <Text>異星種族の訪問を認めれば 我々の惑星の成長が 速まるが、 とりわけ好戦的な市民の 怒りを買う。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

@@ -60,7 +60,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization1_Name</Label>
-    <String>製造容量</String>
+    <String>製造能力</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization1_ShortDec</Label>
@@ -68,7 +68,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization2_Name</Label>
-    <String>技術容量</String>
+    <String>研究能力</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization2_ShortDec</Label>
@@ -76,11 +76,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization3_Name</Label>
-    <String>繁殖容量</String>
+    <String>増産能力</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorPowerSpecialization3_ShortDec</Label>
-    <String>より多くのヨルを アセンブリできるようになる。</String>
+    <String>より多くのヨルを 組み立てられるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorResearchArrayTech_Name</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorPlanetarySpecialization2_ShortDec</Label>
-    <String>より多くのヨルを アセンブリできるようになる。</String>
+    <String>より多くのヨルを 組み立てられるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorPlanetarySpecialization4_Name</Label>
@@ -196,7 +196,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorAntiMatterMastery2_Name</Label>
-    <String>繁殖の有効性</String>
+    <String>組立の効率化</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorAntiMatterMastery2_ShortDec</Label>
@@ -220,7 +220,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorSparkofLife_Name</Label>
-    <String>生命のスパーク</String>
+    <String>ライフスパーク</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorSparkofLife_ShortDec</Label>
@@ -328,7 +328,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorLogisticalSupport_ShortDec</Label>
-    <String>効率的な艦船と、 自己完結型の艦隊を 建造できるようになる。</String>
+    <String>効率的な艦船を建造し、 自力で運用を 続けられる艦隊を 編成できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorCommunicationsTech_Name</Label>
@@ -340,7 +340,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_YorEconomicEfficiency_ShortDec</Label>
-    <String>効率センターを 建造できるようになる</String>
+    <String>効率センターを 建設できるようになる</String>
   </StringTable>
   <StringTable>
     <Label>Return_YorEfficiencyStudies_Name</Label>

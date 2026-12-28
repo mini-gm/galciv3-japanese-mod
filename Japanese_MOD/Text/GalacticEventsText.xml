@@ -12,7 +12,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>GoldenAgeEvent_Dec</Label>
     <String>銀河全体が新たな繁栄の 時代に突入した。 企業は活況を呈し、 あらゆる文明で生活水準が 驚異的な速度で向上し、 各地で税収が 転がり込んでいる。 銀河の経済専門家たちは 言う。 「これが新たな常態だ。 何も問題が 起きるはずがない!」
-[COLOR=UIDefaultHighlight]全体効果:全種族の 経済+20%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+20% 経済(全種族)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -23,7 +23,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>SpawnPirates_Dec</Label>
     <String>宇宙の辺境で、 新たな犯罪勢力が探知され 始めた。 海賊である。
 
-この卑劣な者たちは 無防備な者や油断した者を 食い物にする。 巣を見つけ次第探し出して 破壊しなければ、 我々の 通商にとってますます 大きな脅威となるだろう。</String>
+この卑劣な者たちは 無防備な者や油断した者を 食い物にする。 アジトを探し、 見つけ 次第つぶさなければ、 我々の 通商にとってますます 大きな脅威となるだろう。</String>
   </StringTable>
  
   <StringTable>
@@ -33,7 +33,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   <StringTable>
     <Label>InfiniteShadesOfInfraredEvent_Dec</Label>
     <String>考古学者たちが古代の 小説を発掘した。 翻訳してみると、 それは 多種多様な種族にとって 強烈に 官能的な内容であることが 判明した。 この小説が一般に 流出すると瞬く間に 銀河中に広まり、 今では 既知のあらゆる言語で 出版され、 中には非常に 色鮮やかな 挿絵入りのものまである。 最近の出生率の急上昇は 銀河の歴史上前例がない。
-[COLOR=UIDefaultHighlight]全体効果:全種族の 成長+50%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]全体効果:+50% 成長(全種族)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -42,11 +42,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>BooooooooooooEvent_Dec</Label>
-    <String>ある異星のコロニーで、 探検隊が 奇妙な古代異星遺物を 起動したところ、 それが 強力な送信機であることが 判明した。 まもなく銀河中の 知的生命体が頭痛と 奇妙な不満感を 訴え始めた。 どうやら、 民衆を指導者に不満を 抱かせるための超兵器が 誤って発射され、 既知宇宙の各地で暴動を 引き起こしたらしい。</String>
+    <String>ある異星のコロニーで、 探検隊が奇妙な古代の 異星アーティファクトを 起動したところ、 それが 強力な送信機であることが 判明した。 まもなく銀河中の 知的生命体が頭痛と 奇妙な不満感を 訴え始めた。 どうやら、 民衆を指導者に不満を 抱かせるための超兵器が 誤って発射され、 既知宇宙の各地で暴動を 引き起こしたらしい。</String>
   </StringTable>
 <StringTable>
   <Label>BooooooooooooEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:全種族の 支持率-20%[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:-20% 支持率(全種族)[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -59,7 +59,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>HelpfulDustEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:造船所の 効率が 向上(軍事支出+20%)、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:造船所の 効率が向上(+20% 軍事支出)、 全種族[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -72,7 +72,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>BloodLustEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:兵士能力+20%、 外交-2、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:+20% 軍務、 -2 外交(全種族)[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -85,7 +85,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>NeighborsEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:既存の 隣接ボーナスすべてに +1、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:+1 既存の隣接ボーナスすべて (全種族)[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -98,7 +98,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>GivePeaceAChanceEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:外交+1、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:+1 外交(全種族)[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -111,7 +111,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>TourismBoonEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:観光収入+50%、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:+50% 観光収入(全種族)[/COLOR]</String>
 </StringTable>
  
   <StringTable>
@@ -124,7 +124,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
 <StringTable>
   <Label>SlowdownEvent_Bonus_Dec</Label>
-  <String>[COLOR=UIDefaultHighlight]全体効果:艦船速度-25%、 全種族[/COLOR]</String>
+  <String>[COLOR=UIDefaultHighlight]全体効果:-25% 艦船の速度(全種族)[/COLOR]</String>
 </StringTable>
  
  

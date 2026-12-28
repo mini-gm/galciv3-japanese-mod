@@ -68,7 +68,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_ThalanUnhideA_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+      <Text>大事な話なんだろうな、 セイラン。 こちらはドレンジンへの 対応を 後回しにしているんだぞ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -87,7 +87,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_ThalanUnhideB_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+      <Text>大事な話なんだろうな、 セイラン。 こちらはドレンジンへの 対応を 後回しにしているんだぞ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -106,7 +106,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_ThalanUnhideC_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>大事な話なんだろうな、 セイラン。 ドレンジンの脅威から気を 逸らされているんだぞ。</Text>
+      <Text>大事な話なんだろうな、 セイラン。 こちらはドレンジンへの 対応を 後回しにしているんだぞ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -143,7 +143,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_ThalanUnhide4_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ヨルの問題は、 私達も 今になってようやく 気づいたことです。 誰もが知るように、 ヨルは 長らくシンギュラリティの 達成を計画してきました。 私達の次元では、 人類が全現実をずたずたに 引き裂いたことで 阻止され、 それは 実現しませんでした。 この新しく、 より良い未来において、 彼らは差し迫った 脅威であり 続けているのです。</Text>
+      <Text>ヨルの問題は、 私達も 今になってようやく 気づいたことです。 誰もが知るように、 ヨルは 長らくシンギュラリティの 達成を計画してきました。 私達の次元では、 人類が世界そのものを 破壊したことで阻止され、 それは 実現しませんでした。 この新しく、 より良い未来において、 彼らは差し迫った 脅威であり 続けているのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -156,7 +156,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_ThalanUnhide5_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>それは 未知へとつながります。 さらに悪いことに、 知り得ないものへと。 ヨルがシンギュラリティに 到達すれば、 彼らの技術は 指数関数的な速度で 加速し、 宇宙の他の存在が 対処することも、 予見することさえできないほど速くなります。 計り知れない破壊の エネルギーがほぼ確実に 解き放たれるでしょう。 私達が回避したばかりの 道へと 再び導きかねない エネルギーが。
+      <Text>それは 未知へとつながります。 さらに悪いことに、 知り得ないものへと。 ヨルがシンギュラリティに 到達すれば、 彼らの技術の進歩は 指数関数的に加速し、 宇宙の他の存在が 対処することも、 予見することさえできないほど速くなります。 計り知れない破壊の エネルギーがほぼ確実に 解き放たれるでしょう。 私達が回避したばかりの 道へと 再び導きかねない エネルギーが。
 
 だからこそ、 今彼らを 止めなければならないのです。</Text>
     </FlavorTextOption>
@@ -177,7 +177,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_YorUnhideA_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類よ。 もうヨルと 接触しましたか? 何かが 非常におかしいのです。 彼らの技術。 本来あるべきよりもはるかにシンギュラリティの達成に近づいています。</Text>
+      <Text>人類よ。 もうヨルと 接触しましたか? 何かが 非常におかしいのです。 彼らの技術は、 予想をはるかに 上回る速さで シンギュラリティの達成に 近づいています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -190,7 +190,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_YorUnhide2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そうです。 ですが私達は自分たちの 未来がどう展開したかを 知っていますし、 私達の時代の ヨルはこれほどの レベルには程遠かった。 何かしたに 違いありません。
+      <Text>そうです。 ですが私達は自分たちの 未来がどう展開したかを 知っていますし、 私達の時代のヨルはこの 水準には 遠く及びませんでした。 何かしたに 違いありません。
 
 スラインです! そうに決まっています! あなた方が彼らの復讐の 道を拒んだとき、 彼らは同じ取引をヨルに 持ちかけたに 違いありません。 テレナンスの 欠片はもう 一つあったのです。 そして今、 それはヨルの 手にあります。</Text>
     </FlavorTextOption>
@@ -211,7 +211,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission3b_YorUnhide3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>災厄がなければ、 ヨルはまだ欠片の力を 完全には引き出せません。 ですが、 ひとたび シンギュラリティに 到達すれば......
+      <Text>ベインがなければ、 ヨルはまだ欠片の力を 完全には引き出せません。 ですが、 ひとたび シンギュラリティに 到達すれば......
 
 彼らを 止めなければなりません。 今すぐに。</Text>
     </FlavorTextOption>
@@ -343,7 +343,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>君ではない、 大佐。 ヨルは君には 理解できない力を 追い求めている。 私がクルセイダーで単独で 追跡する。 奴らを 捕らえれば...... 君の過ちを 正せるかもしれん。
 
-災厄の力なしで人類を 守れると思うなら、 証明してみせろ。 ドレンギへ行け。 ドレンジンを止めろ。</Text>
+ベインの力なしで人類を 守れると思うなら、 証明してみせろ。 ドレンギへ行け。 ドレンジンを止めろ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

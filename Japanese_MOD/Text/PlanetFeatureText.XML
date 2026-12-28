@@ -53,7 +53,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Planetfall_Dec</Label>
-    <String>[COLOR=UIDefaultHot]この惑星に足を 踏み入れた最初の [BR]偵察隊が報告された 場所。 [/COLOR]</String>
+    <String>[COLOR=UIDefaultHot]最初の偵察隊がこの 惑星に [BR]降り立ったとされる 場所。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>

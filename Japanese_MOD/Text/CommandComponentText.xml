@@ -7,18 +7,18 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Basic_Commander_Name</Label>
-    <String>コマンダー</String>
+    <String>司令官</String>
   </StringTable>
   <StringTable>
     <Label>Basic_Commander_Dec</Label>
-    <String>[ICON=Moves_Icon] 艦隊の移動力が2倍
-[ICON=Hitpoints_Icon] 艦隊の耐久値+50%
-[ICON=ShipLogistics_Icon] 兵站+25%</String>
+    <String>[ICON=Moves_Icon] 2倍 艦隊の移動力
+[ICON=Hitpoints_Icon] +50% 艦隊のHP
+[ICON=ShipLogistics_Icon] +25% 兵站</String>
   </StringTable>
  
   <StringTable>
     <Label>Admiral_Commander_Name</Label>
-    <String>アドミラル</String>
+    <String>提督</String>
   </StringTable>
   <StringTable>
     <Label>Admiral_Commander_Dec</Label>
@@ -67,7 +67,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Exterminator_Commander_Dec</Label>
-    <String>指揮艦を胞子船に変換し、 [BR]防衛されていない惑星の [BR]全人口を一掃できます。</String>
+    <String>指揮艦を胞子艦に 改造する。 [BR]胞子艦は 防衛されていない惑星の [BR]全住民を一掃できる。</String>
   </StringTable>
  
  

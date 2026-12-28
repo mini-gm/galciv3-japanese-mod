@@ -360,7 +360,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLosslessFarming_ShortDec</Label>
-    <String>異種肉農場の建設が 可能になる。</String>
+    <String>特殊な肉農場の建設が 可能になる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginAgriculturalMastery1_Name</Label>
@@ -376,7 +376,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginAgriculturalMastery2_ShortDec</Label>
-    <String>肉農場が人口の成長を 高める</String>
+    <String>肉農場が人口増加を促す</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSlaveringRecycling_Name</Label>
@@ -400,7 +400,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginXenoBiology_ShortDec</Label>
-    <String>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</String>
+    <String>改良型の医療施設の建設が 可能になる。 人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPopulationEnhancement_Name</Label>
@@ -408,7 +408,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPopulationEnhancement_ShortDec</Label>
-    <String>人口を無理やり強く、 長生きにする。</String>
+    <String>住民を無理やり丈夫にし、 長生きさせる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBioReplication_Name</Label>
@@ -464,15 +464,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginColonizationFocus1_ShortDec</Label>
-    <String>水生型惑星の生産を 標準化し、 その財産と観光を高める。</String>
+    <String>海洋惑星の生産を 通常水準に戻し、 財産と観光を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginColonizationFocus2_Name</Label>
-    <String>氷結型惑星マスタリー</String>
+    <String>氷結惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginColonizationFocus2_ShortDec</Label>
-    <String>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</String>
+    <String>氷結型惑星の生産を 通常水準に戻し、 研究と影響力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginColonizationFocus3_Name</Label>
@@ -480,7 +480,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginColonizationFocus3_ShortDec</Label>
-    <String>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</String>
+    <String>不毛型惑星の生産を 通常水準に戻し、 製造と軍事を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginAtmosphericCleansing_Name</Label>
@@ -492,11 +492,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBiospherePerfection1_Name</Label>
-    <String>放射性惑星マスタリー</String>
+    <String>放射性惑星の熟達</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBiospherePerfection1_ShortDec</Label>
-    <String>放射性惑星の生産を 標準化し、 その製造の出力を高める。</String>
+    <String>放射性惑星の生産を 通常水準に戻し、 製造能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBiospherePerfection2_Name</Label>
@@ -504,7 +504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBiospherePerfection2_ShortDec</Label>
-    <String>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</String>
+    <String>有毒型惑星の生産を 通常水準に戻し、 研究能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTerraformingTech_Name</Label>
@@ -552,7 +552,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarTravel_ShortDec</Label>
-    <String>軟弱者どもに空気を 増やし、 センサーと ハイパードライブも 改良する。</String>
+    <String>軟弱者どもに 供給する空気を増やし、 センサーと ハイパードライブも 改良する。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarSpecialization1_Name</Label>
@@ -720,7 +720,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSensorOptimization1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSensorOptimization2_Name</Label>
@@ -752,7 +752,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginEnergyFieldFocus1_ShortDec</Label>
-    <String>センサーを無理やりもっと 遠くまで 見えるようにする。</String>
+    <String>センサーの探知範囲を 無理やり広げる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginEnergyFieldFocus2_Name</Label>
@@ -808,7 +808,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTargetingSupport_ShortDec</Label>
-    <String>艦隊全体の 照準モジュールと 妨害モジュールを 建造できる。</String>
+    <String>艦隊全体に効果が 及ぶ照準モジュールと 妨害モジュールを 建造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginXenoArcheology_Name</Label>
@@ -828,7 +828,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPrecursorRelicFocus1_Name</Label>
-    <String>プリカーサー技術者</String>
+    <String>プリカーサー技術研究</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPrecursorRelicFocus1_ShortDec</Label>
@@ -844,7 +844,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPrecursorRelicFocus3_Name</Label>
-    <String>プリカーサーの商業化</String>
+    <String>プリカーサー遺物の 商業利用</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPrecursorRelicFocus3_ShortDec</Label>
@@ -912,7 +912,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSupportFieldGeneration_ShortDec</Label>
-    <String>高度な生命維持装置で、 クルーに 少ない物資でより多く 働かせる。</String>
+    <String>高度な生命維持装置で、 クルーをこれまで以上に 少ない 物資でやりくりさせる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSupportFieldFocus1_Name</Label>
@@ -932,7 +932,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSupportFieldFocus3_Name</Label>
-    <String>低質量支援システム</String>
+    <String>軽量生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginSupportFieldFocus3_ShortDec</Label>
@@ -940,7 +940,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPromethionSupportSystems_Name</Label>
-    <String>プロメシオン支援システム</String>
+    <String>プロメシオン生命維持 システム</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPromethionSupportSystems_ShortDec</Label>
@@ -948,7 +948,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLifeSupportMastery1_Name</Label>
-    <String>支援システム組立</String>
+    <String>生命維持装置の組立</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLifeSupportMastery1_ShortDec</Label>
@@ -964,7 +964,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLosslessSupportSystems_Name</Label>
-    <String>無損失支援システム</String>
+    <String>無損失生命維持装置</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLosslessSupportSystems_ShortDec</Label>
@@ -1100,7 +1100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginHullMastery1_Name</Label>
-    <String>船体の最大化</String>
+    <String>船体容量の最大化</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginHullMastery1_ShortDec</Label>
@@ -1168,7 +1168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarLogistics_ShortDec</Label>
-    <String>兵站を無理やり高める。 採掘施設を建造できる。</String>
+    <String>兵站能力を 無理やり高める。 採掘施設を建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLogisticalOptimization1_Name</Label>
@@ -1184,7 +1184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLogisticalOptimization2_ShortDec</Label>
-    <String>鉱山を無理やりもっと 生産的にする。</String>
+    <String>鉱山の産出量を 無理やり増やす。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLogisticalOptimization3_Name</Label>
@@ -1224,7 +1224,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarMining_ShortDec</Label>
-    <String>採掘施設を建造できる。</String>
+    <String>採掘施設を建設できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginHighEfficiencyMining_Name</Label>
@@ -1248,7 +1248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginLosslessMining_ShortDec</Label>
-    <String>標的型の資源抽出機を 建造できる。</String>
+    <String>採掘対象を絞った 資源抽出機を製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginWarfareTech_Name</Label>
@@ -1264,7 +1264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginWeaponsSystemsTech_ShortDec</Label>
-    <String>基本的な銃を建造できる。</String>
+    <String>基本的な銃を製造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginWeaponsSpecializationTech1_Name</Label>
@@ -1432,7 +1432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginMissileOptimization1_ShortDec</Label>
-    <String>ミサイルランチャーを 無理やり速く撃たせる。</String>
+    <String>ミサイルランチャーの 連射速度を 無理やり上げる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginMissileOptimization2_Name</Label>
@@ -1704,7 +1704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginMilitarySpecialization3_ShortDec</Label>
-    <String>コロニーが侵攻者に 抵抗する力を高める。</String>
+    <String>コロニーの侵攻への 抵抗力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginWarMachine_Name</Label>
@@ -1740,15 +1740,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInvasionOptimization3_Name</Label>
-    <String>生物兵器</String>
+    <String>生物戦</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInvasionOptimization3_ShortDec</Label>
-    <String>侵攻時に生物兵器の戦術を 使えるようになる。</String>
+    <String>侵攻時に生物戦の戦術を 使えるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginStallerMarines_Name</Label>
-    <String>星間海軍</String>
+    <String>恒星海兵隊</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginStallerMarines_ShortDec</Label>
@@ -1800,7 +1800,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginDefensiveFocus1_ShortDec</Label>
-    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+    <String>すべてのコロニーが 惑星爆撃の影響を 受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginDefensiveFocus2_Name</Label>
@@ -1816,7 +1816,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginDefensiveFocus3_ShortDec</Label>
-    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+    <String>全コロニーが生物戦の 影響を受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginOrbitalDefencePlatform_Name</Label>
@@ -1892,7 +1892,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBarrierFieldGeneration_Name</Label>
-    <String>障壁フィールド生成</String>
+    <String>バリアフィールド生成</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginBarrierFieldGeneration_ShortDec</Label>
@@ -2248,7 +2248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalSpecialization1_ShortDec</Label>
-    <String>奴隷主党を 利用可能にする。</String>
+    <String>奴隷主党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalSpecialization2_Name</Label>
@@ -2256,7 +2256,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalSpecialization2_ShortDec</Label>
-    <String>甘やかし党を 利用可能にする。</String>
+    <String>甘やかし党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalSpecialization3_Name</Label>
@@ -2264,7 +2264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalSpecialization3_ShortDec</Label>
-    <String>支配党を利用可能にする。</String>
+    <String>支配党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginGalacticGovernance_Name</Label>
@@ -2280,7 +2280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalFocus1_ShortDec</Label>
-    <String>略奪党を利用可能にする。</String>
+    <String>略奪党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalFocus2_Name</Label>
@@ -2288,7 +2288,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalFocus2_ShortDec</Label>
-    <String>盗賊党を利用可能にする。</String>
+    <String>盗賊党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalFocus3_Name</Label>
@@ -2296,7 +2296,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalFocus3_ShortDec</Label>
-    <String>知恵者党を 利用可能にする。</String>
+    <String>知恵者党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarDemocracyTech_Name</Label>
@@ -2312,7 +2312,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalMastery1_ShortDec</Label>
-    <String>主戦党を利用可能にする。</String>
+    <String>主戦党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalMastery2_Name</Label>
@@ -2320,7 +2320,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginPoliticalMastery2_ShortDec</Label>
-    <String>開戦前夜党を 利用可能にする。</String>
+    <String>開戦前夜党を選択できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginStarFederationTech_Name</Label>
@@ -2336,7 +2336,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginDiplomacyTech_ShortDec</Label>
-    <String>大使館を建造し、 基本的な条約を結べる。</String>
+    <String>大使館を建設し、 基本的な条約を結べる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginDiplomaticOptimization1_Name</Label>
@@ -2368,7 +2368,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarAlliances_ShortDec</Label>
-    <String>改良型の外交施設を 建造できる。 外交が上昇する。</String>
+    <String>改良型の外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginAllianceFocus1_Name</Label>
@@ -2400,7 +2400,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginEminenceTech_ShortDec</Label>
-    <String>高度な外交施設を 建造できる。 外交が上昇する。</String>
+    <String>高度な外交施設を 建設できる。 外交力が上がる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginUnitedPlanetsLobbyist_Name</Label>
@@ -2444,7 +2444,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCulturalOptimization3_Name</Label>
-    <String>自立した代表権</String>
+    <String>自立した代表活動</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCulturalOptimization3_ShortDec</Label>
@@ -2476,7 +2476,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCulturalFocus3_Name</Label>
-    <String>富重視の文化</String>
+    <String>財産重視の文化</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCulturalFocus3_ShortDec</Label>
@@ -2512,7 +2512,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCulturalAffinity_ShortDec</Label>
-    <String>文明にアセンションの 準備をさせる。</String>
+    <String>文明がアセンションに 備えられるようにする。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginXenoCommerce_Name</Label>
@@ -2520,11 +2520,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginXenoCommerce_ShortDec</Label>
-    <String>基本的な経済施設と 貨物船を建設可能にする。</String>
+    <String>基本的な経済施設を 建設し、 貨物船を建造できる。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCommerceSpecialization1_Name</Label>
-    <String>裕福な人口</String>
+    <String>裕福な住民</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCommerceSpecialization1_ShortDec</Label>
@@ -2532,7 +2532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCommerceSpecialization2_Name</Label>
-    <String>協力的な人口</String>
+    <String>協力的な住民</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginCommerceSpecialization2_ShortDec</Label>
@@ -2584,7 +2584,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginEconomicFocus2_ShortDec</Label>
-    <String>外交による貿易収入が 増加する</String>
+    <String>外交取引の収入が増加する</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginEconomicFocus3_Name</Label>
@@ -2616,11 +2616,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginInterstellarTrade_ShortDec</Label>
-    <String>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</String>
+    <String>基本的な貿易施設を 建設可能にする。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTradeOptimization1_ShortDec</Label>
@@ -2640,7 +2640,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginGalacticTrade_ShortDec</Label>
-    <String>改良型の貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>改良型の貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTradeFocus1_Name</Label>
@@ -2652,7 +2652,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTradeFocus2_Name</Label>
-    <String>交易ルート重視</String>
+    <String>貿易ルート重視</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginTradeFocus2_ShortDec</Label>
@@ -2664,7 +2664,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginGalacticFacilitation_ShortDec</Label>
-    <String>高度な貿易施設を 建造できる。 貿易ルートが2本増える。</String>
+    <String>高度な貿易施設を 建設できる。 +2 貿易ルート。</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginFightingPits_Name</Label>
@@ -2708,7 +2708,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginApprovalFocus3_Name</Label>
-    <String>喜ばせ上手</String>
+    <String>喜ばせたがる民</String>
   </StringTable>
   <StringTable>
     <Label>Snathi_DrenginApprovalFocus3_ShortDec</Label>

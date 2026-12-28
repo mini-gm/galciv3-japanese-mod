@@ -116,13 +116,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission2_Bitching_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>コルクスの領域に早々と 踏み込めば、 コア惑星を奪うどころか、 生きて帰るだけの 火力すら 足りなくなるのではないかと、 一部の指揮官たちが 懸念しています。
-マシューズ長官が アルタリアへ発ってから、 艦船間で暗号化された 通信が盛んに 交わされています。</Text>
+マシューズ事務総長が アルタリアへ発ってから、 艦船間で暗号化された 通信が盛んに 交わされています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_Bitching_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>新しいコロニーの守りを 固めるまで、 コルクス・ドミニオンする 領域には踏み込まない。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
+      <Text>新しいコロニーの守りを 固めるまで、 コルクスの支配領域には 踏み込まない。 [COLOR=BenevolentBlue](+10 慈悲)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -238,7 +238,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission2_DrenginWarning1_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>誰を信じようと勝手だが、 これだけは覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
-警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人は、 なおさら肝に 銘じておくことだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -258,7 +258,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <InternalName>AltarianProphecy_Mission2_DrenginWarning2_FlavorText</InternalName>
     <FlavorTextOption>
       <Text>一介の司令官にしては、 ずいぶん大きな艦隊を 自由に動かせるようだな。 だが、 これだけは覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
-警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人は、 なおさら肝に 銘じておくことだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -279,7 +279,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>そうするのが賢明だろう。
 だが、 これも覚えておけ。 我々は ヴォルからそう遠くない 場所にいくつかコロニーを 持っている。 貴様らの軍備増強に彼らが 脅威を感じはじめたら、 我々はためらうことなくその宙域を「確保」する。
-警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人にも、 同じことが言える。</Text>
+警告はこれきりだ。 貴様らの 大切なアルタリアンの 友人は、 なおさら肝に 銘じておくことだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -388,7 +388,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_AllianceUnhide2_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>素晴らしい知らせです。 引き続き敵のコア惑星への 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
+      <Text>素晴らしい知らせです。 敵のコア惑星に向けて 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -403,7 +403,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_AllianceUnhide3_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>素晴らしい知らせです。 引き続き敵のコア惑星への 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
+      <Text>素晴らしい知らせです。 敵のコア惑星に向けて 進撃を続けます。 いざというとき背後を 守ってもらえるのは 心強いですね。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -540,7 +540,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_TakeHarborSecond_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ブラッドリー司令官、 ハーバーを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+      <Text>ブラッドリー司令官、 ハーバーを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 彼らが惑星を離れる前に 我が軍が追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
 今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -554,7 +554,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_TakeCommerceSecond_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ブラッドリー司令官、 コマースを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+      <Text>ブラッドリー司令官、 コマースを制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 彼らが惑星を離れる前に 我が軍が追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
 今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -568,7 +568,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_TakeWilsonSecond_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ブラッドリー司令官、 ウィルソンを 制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 我が軍が惑星を離れる前に 追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
+      <Text>ブラッドリー司令官、 ウィルソンを 制圧しました。 さらに、 コルクスの司令部を 発見しました。 彼らは 星系から 逃げようとしていましたが、 彼らが惑星を離れる前に 我が軍が追い詰めました。 現在、 彼らは地下壕に 立てこもっています。
 今、 その内部から通信が 入っています。 ようやく交渉に 応じる 気になったようです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -627,7 +627,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_TheDrath_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ああ、 ドレンジンは我々で足を 拭くことすら 潔しとしない。 奴らにとって、 我々は奴隷の 供給源であり、 たまのおやつにすぎない。
+      <Text>ああ、 ドレンジンにしてみれば、 我々は足拭きにも 値しない。 奴らにとって、 我々は奴隷の 供給源であり、 たまのおやつにすぎない。
 ドラスの仕業だ! いつものように、 奴らは影に潜み、 他者を言いくるめて汚れ 仕事をさせる。 奴らの言葉に耳を貸すなと 何度も警告したが、 聞き入れられず、 厄介払いのためにこの 見捨てられたコロニーへ 送られたのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
@@ -685,7 +685,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>AltarianProphecy_Mission2_KillDrengin_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>我らの最も弱い辺境の コロニーとの 小競り合いには 勝ったかもしれん。 だが、 貴様らがしたことといえば、 貴様らの哀れな肉の頭を 切り落とすための剣を、 我らのために 鍛えてやったことにすぎない。
+      <Text>我らの最も弱い辺境の コロニーとの 小競り合いには 勝ったかもしれん。 だが、 貴様らがしたことといえば、 貴様ら軟弱な肉の塊の首を 切り落とすための剣を、 我らのために 鍛えてやったことにすぎない。
 このセクターは貴様らと アルタリアンの 友人にくれてやる。 せいぜい奴らのそばを 離れぬことだ。 次に会うとき、 貴様らはドレンジン帝国の 真の力を 思い知ることになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>

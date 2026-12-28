@@ -20,7 +20,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianTorianColonizationTech_Dec</Label>
-    <String>何世代にもわたり、 トリアンは他の惑星に足と ヒレを踏み入れることを 夢見てきた。 その夢はいま 現実となった。 他の惑星に足が 踏み入れられ、 ヒレが浸されつつある。</String>
+    <String>何世代にもわたり、 トリアンは他の惑星に足を 踏み入れ、 ヒレを水に浸すことを 夢見てきた。 その夢は今や 現実となった。 他の惑星では、 もう足もヒレも 活躍している。</String>
   </StringTable>
   <StringTable>
     <Label>TorianInfrastructureTech_Name</Label>
@@ -44,7 +44,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianHydromechanicalMining_Dec</Label>
-    <String>面倒な排水作業なしに 地下水面より下を 掘れるため、 ほとんどの 大気呼吸種族には 不可能なほど深く、 大きな鉱山を作れる。</String>
+    <String>大がかりな排水設備なしに 地下水面より下を 掘れるため、 空気を呼吸する種族の 多くには 造れないほど深く、 大きな鉱山を造れる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianPracticalFusion_Name</Label>
@@ -56,7 +56,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianPracticalFusion_Dec</Label>
-    <String>多段式の核融合炉を、 頑丈で改ざんされにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
+    <String>多段式の核融合炉を、 頑丈で、 勝手にいじられても 壊れにくく、 大惨事も 起こしにくいものにするには大変な労力がかかった。 だがそれを成し 遂げたいま、 製造能力の向上と、 ごく最小限の大惨事が 見込める。</String>
   </StringTable>
   <StringTable>
     <Label>TorianEducationalResearch_Name</Label>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianResearchCities_ShortDec</Label>
-    <String>学問専用の学術都市を 建設できるようになる。</String>
+    <String>学術都市を 建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianResearchCities_Dec</Label>
@@ -116,7 +116,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianTechnologicalFocus2_Name</Label>
-    <String>大学生産重視</String>
+    <String>大学建設重視</String>
   </StringTable>
   <StringTable>
     <Label>TorianTechnologicalFocus2_Dec</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianTechnologicalFocus3_Dec</Label>
-    <String>トリアンの学者は 賢くなればなるほど 浪費家になるらしい。 かわいいヒレに免じて 許してやろう。 だが学問活動の 必要性をもう 少しだけきちんと 説明させれば、 研究施設の維持費を 減らせる。</String>
+    <String>トリアンの学者は 賢くなるほど 浪費家になるらしい。 あの小さなヒレが 愛らしいことだ。 学問に 何をどれだけ使うのか、 もう少しきちんと 説明させれば、 研究施設の維持費を 減らせる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianResearchCommunes_Name</Label>
@@ -204,7 +204,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianAdvancedHydroponicFarming_Dec</Label>
-    <String>乾いた陸地で食料を 育てるのは 不愉快な考えだが、 最新の 高度な 水耕栽培施設のおかげで、 平均的なトリアンの 食卓では違いに 気づくことはないはずだ。</String>
+    <String>乾いた陸で作物を 育てるなど気が 進まないが、 最新の 水耕栽培施設のおかげで、 普通の トリアンなら食べてもその 違いに気づかないはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>TorianFarmingFocus1_Name</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianAutomatedHydroponicFarming_Dec</Label>
-    <String>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 湿らせる必要すらなく、 むしろそのことに 少々気取るようになっている。</String>
+    <String>リサイクルと養分供給の システムの改良によって、 農場はほぼ完璧な 効率になった。 農家はもはや手を 濡らす必要すらなく、 今では手が濡れるのを少し 嫌がるほどだ。</String>
   </StringTable>
   <StringTable>
     <Label>TorianAgriculturalMastery1_Name</Label>
@@ -244,7 +244,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianAgriculturalMastery1_Dec</Label>
-    <String>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまでイソギンチャクの 養殖に多くの容量を 無駄にしてきたが、 トリアンが 再び食べるようになったことで、 実質的な食料生産は 大きく伸びた。</String>
+    <String>養殖家たちがついに、 イソギンチャクのあの 妙な味を取り除いた。 これまで誰も 食べないイソギンチャクの 養殖に生産能力を 割いてきたが、 トリアンが 再び食べるようになり、 実質的な食料生産は 大きく伸びた。</String>
   </StringTable>
   <StringTable>
     <Label>TorianAgriculturalMastery2_Name</Label>
@@ -304,7 +304,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianAquaticSupportSystems_Dec</Label>
-    <String>水棲支援システムは、 高度なろ過・リサイクル 技術を用いて、 トリアンのクルーが宇宙で 生きるのに必要な水、 空気、 食料を効率よく供給する。 これにより、 大気だけを 呼吸する種族よりも 遠くまで旅できる。</String>
+    <String>水棲支援システムは、 高度なろ過・リサイクル 技術を用いて、 トリアンのクルーが宇宙で 生きるのに必要な水、 空気、 食料を効率よく供給する。 これにより、 空気でしか呼吸できない 種族より遠くまで 航行できる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianLifeSupportOptimization1_Name</Label>
@@ -316,7 +316,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianLifeSupportOptimization2_Name</Label>
-    <String>水棲支援製造</String>
+    <String>水棲支援装置の製造</String>
   </StringTable>
   <StringTable>
     <Label>TorianLifeSupportOptimization2_Dec</Label>
@@ -340,11 +340,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianRecyclingAquaticSupportSystems_Dec</Label>
-    <String>水棲支援システムを、 ほぼ自給自足できるほどまで最適化できた。 これでかつてなく銀河の 遠くまで旅でき、 小型の艦でさえ、 システムを補充するまでに 銀河の広い範囲を 横断できる。</String>
+    <String>水棲支援システムを、 ほぼ自給自足できるほどまで最適化できた。 これでかつてなく銀河の 奥深くまで航行でき、 小型艦でさえ、 補給なしで銀河の 広い範囲を横断できる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianSupportFieldFocus1_Dec</Label>
-    <String>現在、 水棲生命維持装置の最大の 障害は排泄物の処理だ。 簡単に言えば、 トリアンはどこででも 「して」しまう。 大も小も、 そしてその次のものも 専用の 容器でさせるようにすれば、 艦の生命維持装置はより 効果的になり、 航続距離も伸びる。</String>
+    <String>現在、 水棲支援システムの最大の 課題は排泄物の処理だ。 簡単に言えば、 トリアンはどこででも 「して」しまう。 大も小も、 その次のものも専用の 容器でさせるようにすれば、 艦内の装置の効率が 上がり、 航続距離も伸びる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianSupportFieldFocus2_Dec</Label>
@@ -352,7 +352,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianSupportFieldFocus3_Dec</Label>
-    <String>簡単なエアレーション 装置と、 水を模倣する フィールドジェネレーターによって、 トリアンが水を 用いる実用的・文化的な 用途のほとんどを 再現できる。 これで艦船は、 以前に比べてごく一部の 水の質量だけで 航行できる。</String>
+    <String>簡単なエアレーション 装置と、 水を模倣するフィールド 発生装置で、 トリアンが生活や文化の 中で水を 使う場面のほとんどを 再現できる。 艦船に積む水は、 以前の何分の一かで 済むようになる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianLosslessAquaticSupportSystems_Name</Label>
@@ -416,7 +416,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianKineticMastery1_Dec</Label>
-    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 考えた トリアンたちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+    <String>「キネティック 兵器をもっと 速く作る」はおそらく 史上もっとも 間抜けなスローガンだが、 考えた トリアンたちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 実際、 今ではかなり速く安く 作っている。</String>
   </StringTable>
   <StringTable>
     <Label>TorianMilitarizationTech_Name</Label>
@@ -532,7 +532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianCommunicationsTech_Dec</Label>
-    <String>この銀河に 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</String>
+    <String>この銀河にいるのが 我々だけではないことは、 すでに分かっている。 実際、 我々はこの銀河の他の 者たちに 奴隷にされたことがある。 再びそうなる前に、 潜在的な敵を味方に 変える技術を開発しよう。</String>
   </StringTable>
   <StringTable>
     <Label>TorianTranslatorTech_Dec</Label>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianUnitedPlanetsClout_Dec</Label>
-    <String>同盟国は以前から、 我々との友好の利点を 確信している。 そして今、 我々の英知と指導力の 利点も理解した。 惑星連合のあらゆる 案件で、 彼らの揺るぎない支持を 当てにできるようになった。</String>
+    <String>同盟国は以前から、 我々との友好の利点を 確信している。 そして今、 我々の英知と指導力の 利点も理解した。 それでも、 惑星連合のあらゆる案件で 彼らの揺るぎない支持を 当てにすることは、 もはやできない。</String>
   </StringTable>
   <StringTable>
     <Label>TorianCulturalInfluence_Name</Label>
@@ -568,7 +568,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianCulturalFocus1_Dec</Label>
-    <String>我々の文化作品を、 科学者や 学者をより好意的に 描くよう改めれば、 研究者の間で 好意的な観客を 得られるかもしれない。</String>
+    <String>文化作品で科学者や 学者をもっと好意的に 描けば、 研究者の間にも作品を 評価する観客が 現れるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>TorianStellarEmigration_Dec</Label>
@@ -576,7 +576,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianCulturalAffinity_Dec</Label>
-    <String>他の世界も、 トリアンの英知と文化の 恩恵を受けるに値する。 実際、 彼らがまだそれに 気づいていないのは 少々心外だ。 思想家たちは、 次の惑星、 そしてその先を我々の光で 照らす計画を 練り始めている。</String>
+    <String>ほかの宇宙にも、 トリアンの英知と文化の 恩恵を受ける資格がある。 実際、 まだそれに 気づいていないとは 少々心外だ。 思想家たちは、 次の世界、 そしてその先を我々の光で 照らす計画を 練り始めている。</String>
   </StringTable>
   <StringTable>
     <Label>TorianTradeOptimization2_Dec</Label>
@@ -592,11 +592,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianHealingWatersTech_ShortDec</Label>
-    <String>癒やしの水の施設を 建造できるようになる</String>
+    <String>施設「癒やしの水」を 建設できるようになる</String>
   </StringTable>
   <StringTable>
     <Label>TorianHealingWatersTech_Dec</Label>
-    <String>空気を呼吸する惑星でも 暮らせるようになったが、 我々は今も祖先の癒やしの 水を永遠に 恋い焦がれている。 今やその水を 新たな惑星へもたらし、 民が浸かって英気を 養えるようになった。</String>
+    <String>空気を吸って暮らす惑星に 住めるようになっても、 我々は祖先の癒やしの水を 恋しく思う。 今やその水を新たな惑星へ 運び、 民が浸かって英気を 養えるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>TorianWellnessFallsTech_Name</Label>
@@ -604,7 +604,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianWellnessFallsTech_ShortDec</Label>
-    <String>ウェルネス・フォールズの 施設を 建造できるようになる。</String>
+    <String>施設「ウェルネス・フォールズ」を建設できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>TorianWellnessFallsTech_Dec</Label>
@@ -662,7 +662,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianLifeSupportOptimization_Dec</Label>
-    <String>海軍の誰もが、 我々が生命維持システムの 最適化に 取り組んでいることに 大喜びしている。 どうやら彼らの水が少し 臭い始めているらしい。</String>
+    <String>宇宙艦隊の乗員はみな、 我々が生命維持システムの 最適化に 取り組んでいることを 大いに喜んでいる。 どうやら彼らの水が少し 臭い始めているらしい。</String>
   </StringTable>
   <StringTable>
     <Label>TorianSupportFieldFocus_Name</Label>
@@ -678,7 +678,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianLifeSupportMastery_Dec</Label>
-    <String>トリアンの 生命維持システムは銀河に 並ぶものがなく、 わずかな費用でクルーを 潤いのある幸せな状態に 保っている。 このシステムから絞り 出せる効率は、 もうわずかしか 残っていない。</String>
+    <String>トリアンの 生命維持システムは銀河に 並ぶものがない。 わずかな費用でクルーを 水に浸からせ、 快適に過ごさせられる。 さらに効率を 高める余地は、 もうわずかしか 残っていない。</String>
   </StringTable>
   <StringTable>
     <Label>TorianWeaponsSpecialization_Dec</Label>
@@ -686,7 +686,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianBeamWeaponOptimization_Dec</Label>
-    <String>兵器の学者たちは、 発明を最大限に 生かすため、 他の多くの分野の進歩にも 遅れずについていかなければならない。 今は材料科学の最近の 進歩が、 より効率的な新世代の 兵器への扉を 開きつつある。</String>
+    <String>兵器を研究する学者は、 発明を最大限に 生かすため、 ほかの多くの分野の 進歩にもついていく 必要がある。 材料科学の近年の 進歩によって、 より効率的な新世代の 兵器が実現しつつある。</String>
   </StringTable>
   <StringTable>
     <Label>TorianBeamWeaponMastery_Dec</Label>

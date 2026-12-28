@@ -29,7 +29,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
 			<SpeakerFaction>FACTION_RESISTANCE</SpeakerFaction>
 			<ListenerFaction>FACTION_TERRAN</ListenerFaction>
 		  </Requirements>
-		  <Text>長らく隠れていた 従兄弟たちじゃないか。 銀河は 記憶にあるより 少々荒れているだろう?</Text>
+		  <Text>長らく隠れていた 同胞たちじゃないか。 銀河は 記憶にあるより 少々荒れているだろう?</Text>
 		  <PreferenceWeight>100</PreferenceWeight>
 		</FlavorTextOption>	
    

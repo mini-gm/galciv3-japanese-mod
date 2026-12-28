@@ -11,8 +11,8 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tiny_Dec</Label>
-    <String>壊れやすいものの 安価な船体サイズ[BR]です。 偵察船や戦闘機などの [BR]小型艦船
-に最適です。</String>
+    <String>もろいが安価な船体。 [BR]偵察船や戦闘機などの [BR]超小型艦船
+に最適だ。</String>
   </StringTable>
  
   <StringTable>
@@ -21,7 +21,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Small_Dec</Label>
-    <String>小型の強襲艦や護衛艦に 最適な[BR]船体サイズです。</String>
+    <String>小型の強襲艦や護衛艦に 最適な[BR]船体だ。</String>
   </StringTable>
  
   <StringTable>
@@ -30,7 +30,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Medium_Dec</Label>
-    <String>小型の主力艦や大型の 護衛艦に [BR]最適な船体サイズです。</String>
+    <String>小型の主力艦や大型の 護衛艦に[BR]最適な船体だ。</String>
   </StringTable>
  
   <StringTable>
@@ -39,7 +39,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Large_Dec</Label>
-    <String>高価なものの頑丈な船体は 頑丈で、 [BR]ほとんど何でもこなせる 積載能力を [BR]備えています。</String>
+    <String>高価だが頑丈な船体で、 [BR]ほとんどどんな用途にも 足りる[BR]積載容量を 備える。</String>
   </StringTable>
  
   <StringTable>
@@ -48,7 +48,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Huge_Dec</Label>
-    <String>究極の軍艦用に設計された [BR]船体サイズです。 高価ですが、 [BR]武装した艦隊並みの 兵器を[BR]単独で 搭載できます。</String>
+    <String>究極の軍艦を想定して [BR]設計された船体。 高価だが、 [BR]小艦隊に匹敵する兵器を [BR]1隻で搭載できる。</String>
   </StringTable>
  
   <StringTable>
@@ -57,7 +57,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Cargo_Dec</Label>
-    <String>もろい船体サイズで、 戦闘には [BR]適していません。 コロニー船や [BR]建設船などの艦船の 建造に[BR]使用されます。</String>
+    <String>もろい船体で、 戦闘には[BR]向かない。 コロニー船や [BR]建設船などの艦船の 建造に[BR]使われる。</String>
   </StringTable>
  
   <StringTable>
@@ -66,7 +66,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Starbase_Dec</Label>
-    <String>新しい宇宙基地の設計に [BR]使用される船体です。</String>
+    <String>新しい宇宙基地の設計に [BR]用いる船体だ。</String>
   </StringTable>
  
  

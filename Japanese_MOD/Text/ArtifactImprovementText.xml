@@ -47,7 +47,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>NanoFabricatorArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した惑星の生産を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した惑星の生産を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AcientShipyardArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した造船所の 軍事生産を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した造船所の 軍事生産を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -119,7 +119,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorTempleArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した惑星の影響力を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した惑星の影響力を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -133,7 +133,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorTempleArtifact02_Name</Label>
-    <String>共鳴する ハートストーン・センター</String>
+    <String>エコーイング・ハートストーン・センター</String>
   </StringTable>
   <StringTable>
     <Label>PrecursorTempleArtifact02_ShortDec</Label>
@@ -142,7 +142,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PrecursorTempleArtifact03_Name</Label>
-    <String>共鳴する ハートストーンを研究</String>
+    <String>エコーイング・ハートストーンを研究</String>
   </StringTable>
   <StringTable>
     <Label>PrecursorTempleArtifact03_ShortDec</Label>
@@ -155,7 +155,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorTerraformerArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した惑星のタイルを テラフォームする チャージが解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した惑星のタイルを テラフォーミングする チャージが解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorTerraformerArtifact01_ShortDec</Label>
-    <String>選択した惑星のタイルを テラフォームする チャージを1つ提供する。</String>
+    <String>選択した惑星のタイルを テラフォーミングする チャージを1つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -173,7 +173,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorTerraformerArtifact02_ShortDec</Label>
-    <String>選択した惑星のタイルを テラフォームする チャージを2つ提供する。</String>
+    <String>選択した惑星のタイルを テラフォーミングする チャージを2つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -182,7 +182,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PrecursorTerraformerArtifact03_ShortDec</Label>
-    <String>選択した惑星のタイルを テラフォームする チャージを4つ提供する。</String>
+    <String>選択した惑星のタイルを テラフォーミングする チャージを4つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FleetMovesArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した艦隊の移動力を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した艦隊の移動力を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -227,7 +227,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FleetAttackArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した艦隊の攻撃力を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した艦隊の攻撃力を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -263,7 +263,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FleetDefenseArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した艦隊の防御力を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した艦隊の防御力を 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -299,7 +299,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HitPointArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 選択した艦隊の耐久値を 高めるチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 選択した艦隊のHPを 高めるチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -308,7 +308,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HitPointArtifact01_ShortDec</Label>
-    <String>選択した艦隊の耐久値を 高めるチャージを 1つ提供する。</String>
+    <String>選択した艦隊のHPを 高めるチャージを 1つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -317,7 +317,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HitPointArtifact02_ShortDec</Label>
-    <String>選択した艦隊の耐久値を 高めるチャージを 2つ提供する。</String>
+    <String>選択した艦隊のHPを 高めるチャージを 2つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -326,7 +326,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HitPointArtifact03_ShortDec</Label>
-    <String>選択した艦隊の耐久値を 高めるチャージを 4つ提供する。</String>
+    <String>選択した艦隊のHPを 高めるチャージを 4つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -335,7 +335,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WormholeArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 艦隊を銀河の ランダムな地点へ 送るチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 艦隊を銀河の ランダムな地点へ 送るチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -344,7 +344,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WormholeArtifact01_ShortDec</Label>
-    <String>艦隊を銀河の ランダムな地点へ 送るチャージを遺物に 1つ提供する。</String>
+    <String>艦隊を銀河の ランダムな地点へ 送るチャージを アーティファクトに 1つ提供する。</String>
   </StringTable>
  
   <StringTable>
@@ -353,7 +353,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WormholeArtifact02_ShortDec</Label>
-    <String>艦隊を銀河の ランダムな地点へ 送る追加使用回数を遺物に チャージする。</String>
+    <String>艦隊を銀河の ランダムな地点へ 送るチャージを アーティファクトに 1つ追加する。</String>
   </StringTable>
  
   <StringTable>
@@ -371,7 +371,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DimensionalMirrorArtifact_ShortDec</Label>
-    <String>この遺物を強化すると、 銀河の一部を 明らかにするチャージが 解放される。</String>
+    <String>このアーティファクトを 強化すると、 銀河の一部を 明らかにするチャージが 解放される。</String>
   </StringTable>
  
   <StringTable>
@@ -385,11 +385,11 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DimensionalMirrorArtifact02_Name</Label>
-    <String>次元の鏡センター</String>
+    <String>次元鏡センター</String>
   </StringTable>
   <StringTable>
     <Label>DimensionalMirrorArtifact02_ShortDec</Label>
-    <String>銀河の一部を 明らかにするチャージを 3つ提供する。</String>
+    <String>銀河の一部を 可視化するチャージを 3つ得る。</String>
   </StringTable>
  
   <StringTable>
@@ -398,7 +398,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DimensionalMirrorArtifact03_ShortDec</Label>
-    <String>鏡のコンプレックス遺物に 追加使用回数を チャージする。</String>
+    <String>鏡のコンプレックスの アーティファクトをもう1回使えるようにする。</String>
   </StringTable>
  
   <StringTable>
@@ -457,7 +457,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>NaniteTransmitterArtifact02_Name</Label>
-    <String>ナナイト・トランスミッター・センター</String>
+    <String>ナノマシン・トランスミッター・センター</String>
   </StringTable>
   <StringTable>
     <Label>NaniteTransmitterArtifact02_ShortDec</Label>
@@ -466,7 +466,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>NaniteTransmitterArtifact03_Name</Label>
-    <String>ナナイト・トランスミッター・コンプレックス</String>
+    <String>ナノマシン・トランスミッター・コンプレックス</String>
   </StringTable>
   <StringTable>
     <Label>NaniteTransmitterArtifact03_ShortDec</Label>
@@ -529,7 +529,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlanetPopulationArtifact02_Name</Label>
-    <String>バナール球センター</String>
+    <String>ベルナル・スフィア・センター</String>
   </StringTable>
   <StringTable>
     <Label>PlanetPopulationArtifact02_ShortDec</Label>
@@ -538,7 +538,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>PlanetPopulationArtifact03_Name</Label>
-    <String>バナール球コンプレックス</String>
+    <String>ベルナル・スフィア・コンプレックス</String>
   </StringTable>
   <StringTable>
     <Label>PlanetPopulationArtifact03_ShortDec</Label>
@@ -565,7 +565,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>GlobalApprovalArtifact02_Name</Label>
-    <String>エンパシー・エンジン・センター</String>
+    <String>共感エンジン・センター</String>
   </StringTable>
   <StringTable>
     <Label>GlobalApprovalArtifact02_ShortDec</Label>
@@ -574,7 +574,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>GlobalApprovalArtifact03_Name</Label>
-    <String>エンパシー・エンジン・コンプレックス</String>
+    <String>共感エンジン・コンプレックス</String>
   </StringTable>
   <StringTable>
     <Label>GlobalApprovalArtifact03_ShortDec</Label>
@@ -628,7 +628,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ConvertDeadWorldArtifact01_Name</Label>
-    <String>世界の窯研究</String>
+    <String>惑星の窯を研究</String>
   </StringTable>
   <StringTable>
     <Label>ConvertDeadWorldArtifact01_ShortDec</Label>
@@ -637,7 +637,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ConvertDeadWorldArtifact02_Name</Label>
-    <String>世界の窯センター</String>
+    <String>惑星の窯センター</String>
   </StringTable>
   <StringTable>
     <Label>ConvertDeadWorldArtifact02_ShortDec</Label>
@@ -646,7 +646,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ConvertDeadWorldArtifact03_Name</Label>
-    <String>世界の窯コンプレックス</String>
+    <String>惑星の窯コンプレックス</String>
   </StringTable>
   <StringTable>
     <Label>ConvertDeadWorldArtifact03_ShortDec</Label>

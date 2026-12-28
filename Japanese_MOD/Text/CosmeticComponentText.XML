@@ -8108,12 +8108,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Energy_Accelerator_01_Name</Label>
-    <String>エネルギーアクセラレータ</String>
+    <String>エネルギー・アクセラレータ</String>
   </StringTable>
  
   <StringTable>
     <Label>Energy_Accelerator_01_Dec</Label>
-    <String>エネルギーアクセラレータ</String>
+    <String>エネルギー・アクセラレータ</String>
   </StringTable>
  
   <StringTable>

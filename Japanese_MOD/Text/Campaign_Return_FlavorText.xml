@@ -12,7 +12,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
 
 長い幽閉の間、 地球も 手をこまねいていたわけではない。
 
-十字軍の戦いが始まった。</Text>
+テランの十字軍が 始まった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -129,13 +129,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Return_SteppingStones_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>了解しました。 ドレンジンに同じ目を 味わわせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+      <Text>了解しました。 ドレンジンに同じ目に 遭わせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Campaign_Return_SteppingStones_Counter2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>了解しました。 ドレンジンに同じ目を 味わわせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
+      <Text>了解しました。 ドレンジンに同じ目に 遭わせてやれるのは、 実に気分がいいものです。 [COLOR=WarRed](悪意)[/COLOR]</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -228,7 +228,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ドレンジンはこの惑星を、 資源採掘の大部分を 担う拠点として 使っていたようです。
 
-近くのブラックホールの 向こう側に特に 豊かな領域があり、 調査すべきでしょう。</Text>
+近くのブラックホールの 向こう側に特に資源が 豊富な領域があり、 調査すべきでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

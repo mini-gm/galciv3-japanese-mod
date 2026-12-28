@@ -115,7 +115,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>SurveyModule_Name</Label>
-    <String>調査船モジュール</String>
+    <String>調査モジュール</String>
   </StringTable>
   <StringTable>
     <Label>SurveyModule_Dec</Label>
@@ -342,16 +342,16 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>RapidRecharger_Dec</Label>
-    <String>ビーム兵器の 発射速度+30%、 ダメージ-15%</String>
+    <String>+30% ビーム兵器の発射速度、 -15% ダメージ</String>
   </StringTable>
  
   <StringTable>
     <Label>EnergyAccelerator_Name</Label>
-    <String>エネルギーアクセラレータ</String>
+    <String>エネルギー・アクセラレータ</String>
   </StringTable>
   <StringTable>
     <Label>EnergyAccelerator_Dec</Label>
-    <String>ビームの射程+30%</String>
+    <String>+30% ビームの射程</String>
   </StringTable>
  
   <StringTable>
@@ -474,7 +474,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MissleAssister_Dec</Label>
-    <String>ミサイル兵器の 発射速度+25%</String>
+    <String>+25% ミサイル兵器の発射速度</String>
   </StringTable>
  
   <StringTable>
@@ -483,7 +483,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlingshotBooster_Dec</Label>
-    <String>ミサイルの射程+25%</String>
+    <String>+25% ミサイルの射程</String>
   </StringTable>
  
   <StringTable>
@@ -501,7 +501,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>LaunchAssister_Dec</Label>
-    <String>ミサイル兵器の 発射速度+50%</String>
+    <String>+50% ミサイル兵器の発射速度</String>
   </StringTable>
  
   <StringTable>
@@ -597,7 +597,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>RapidReload_Dec</Label>
-    <String>キネティック兵器の 発射速度+50%、 キネティックの 命中率-15%</String>
+    <String>+50% キネティック兵器の 発射速度、 -15% 命中率</String>
   </StringTable>
  
   <StringTable>
@@ -606,7 +606,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KineticAccelerator_Dec</Label>
-    <String>キネティック兵器の 射程+50%</String>
+    <String>+50% キネティック兵器の射程</String>
   </StringTable>
  
   <StringTable>
@@ -831,7 +831,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CargoModule_Dec</Label>
-    <String>艦船が貿易ルートを [BR]作成できるようになる。</String>
+    <String>艦船が貿易ルートを [BR]開設できるようになる。</String>
   </StringTable>
  
   <StringTable>
@@ -840,7 +840,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianCargoModule_Dec</Label>
-    <String>艦船が貿易ルートを [BR]作成できるようになる。</String>
+    <String>艦船が貿易ルートを [BR]開設できるようになる。</String>
   </StringTable>
  
   <StringTable>
@@ -885,7 +885,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GuardianCarrierModule_Dec</Label>
-    <String>小型だが 頑丈な ガーディアン・ドローンを 2機搭載する</String>
+    <String>小型だが 頑丈な守護ドローンを 2機搭載する</String>
   </StringTable>
  
   <StringTable>
@@ -917,7 +917,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>LeachingField_Name</Label>
-    <String>浸出フィールド</String>
+    <String>シールド減衰場</String>
   </StringTable>
   <StringTable>
     <Label>LeachingField_Dec</Label>
@@ -1173,7 +1173,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnvironmentalShieldModule_Dec</Label>
-    <String>艦隊内の全ての艦船が、 [BR]ダメージを与える星雲の [BR]効果を 受けないようにする。</String>
+    <String>艦隊内の全艦船が [BR]星雲による[BR]悪影響を 受けなくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -1216,7 +1216,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 <!-- merged from other versions -->
   <StringTable>
     <Label>PrototypeSurveyModule_Name</Label>
-    <String>プロトタイプ調査船 モジュール</String>
+    <String>試作型調査モジュール</String>
   </StringTable>
   <StringTable>
     <Label>PrototypeSurveyModule_Dec</Label>

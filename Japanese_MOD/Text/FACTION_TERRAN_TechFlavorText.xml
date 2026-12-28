@@ -51,7 +51,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ハイパードライブや 小型船体が [BR]構築できるようになる。</Text>
+      <Text>ハイパードライブや 小型船体を [BR]製造できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -151,7 +151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>製造センターの設備を 軍事生産に特化させれば、 こちらを 注視している者には 相当な敵意の メッセージとして伝わる。 とはいえ、 迷彩服に身を 包んだ兵士たちは 喜ぶはずだ。</Text>
+      <Text>製造センターの設備を 軍事生産に特化させれば、 こちらを 注視している者には 相当な敵意の メッセージとして伝わる。 とはいえ、 環境に適応する迷彩服に 身を包んだ兵士たちは 喜ぶはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -301,7 +301,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>軍事の製造工程から、 最後に残された効率を 少しずつ絞り出している。 我々の文明そのものが、 徐々に戦争機械と 化しつつある。</Text>
+      <Text>軍需品の製造工程に 残された改善の余地を 少しずつ探っている。 我々の文明そのものが、 徐々に戦争の機械と 化しつつある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -321,7 +321,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>社会の製造能力を高める。</Text>
+      <Text>社会生産能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -951,7 +951,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>人口の成長を高める。</Text>
+      <Text>人口増加を促す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1111,7 +1111,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>異星で食料を育てる経験を 積んだことで、 農業エンジニアは コロニーの設立前に、 そこで 必要になる農業機材を 予測できるようになった。 これにより立ち上げの コストが下がる。</Text>
+      <Text>異星で作物を育てる経験を 積んだことで、 農業エンジニアは コロニーの設立前に、 そこで 必要になる農業機材を 予測できるようになった。 これにより立ち上げの コストが下がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1201,7 +1201,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</Text>
+      <Text>我々が農業技術の改良に 熱を入れると、 農家は時に 落ち着かなくなる。 慣れたやり方を 変えたがらないのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1231,7 +1231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</Text>
+      <Text>異星の土壌に 含まれる微生物は、 栄養素に対して我々が 見慣れた微生物とは 異なる反応を示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1321,7 +1321,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 それを 少々鼻にかけるようになってきている。</Text>
+      <Text>リサイクルと養分供給の 仕組みが改良され、 農場はほぼ完璧な効率を 実現した。 農家はもはや手を 汚す必要すらなく、 今では手が汚れるのを少し 嫌がるほどだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1351,7 +1351,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</Text>
+      <Text>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が自らを 収穫する光景を初めて 目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1401,7 +1401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>農場が人口の成長を 高める。</Text>
+      <Text>農場が人口増加を促す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1441,7 +1441,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>退屈そうに聞こえるし、 実際に退屈なのだが、 異星会計学の進歩と、 それによる食料流通の 物流の改善のおかげで、 これまで無駄になっていた 大量の食料を 節約できるようになった。</Text>
+      <Text>退屈そうに聞こえるし、 実際に退屈なのだが、 異星会計学の進歩で食料の 流通が改善し、 これまで無駄になっていた 食料を大量に 確保できるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1521,7 +1521,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良型の医療施設の建設が 可能になる。 人口の成長を高める。</Text>
+      <Text>改良型の医療施設の建設が 可能になる。 人口増加を促す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1551,7 +1551,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高度な医療施設の建設が 可能になる。 人口の成長を高める。</Text>
+      <Text>高度な医療施設の建設が 可能になる。 人口増加を促す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1581,7 +1581,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>特殊な医療施設の建設が 可能になる。 人口の成長を高める。</Text>
+      <Text>特殊な医療施設の建設が 可能になる。 人口増加を促す。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1591,7 +1591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>生殖から楽しい 部分をすべて 取り除いたことで、 成長率を劇的に 高めることができた。 たしかに生体複製は、 画一主義と 駐車スペース不足に満ちた 悪夢のような世界へ我々を 導いているのかもしれない。 だが、 なんとかなるだろう。</Text>
+      <Text>生殖から楽しい 部分をすべて 取り除いたことで、 成長率を劇的に 高めることができた。 たしかにバイオ複製は、 画一主義と 駐車スペース不足に満ちた 悪夢のような世界へ我々を 導いているのかもしれない。 だが、 なんとかなるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1701,7 +1701,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>水生型惑星の生産を 標準化し、 その財産と観光を高める。</Text>
+      <Text>海洋惑星の生産を 通常水準に戻し、 財産と観光を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1711,7 +1711,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>水生型惑星での生活の 困難に 取り組んだ経験により、 そこでの暮らしを文明内の 他の場所とほぼ同じくらい 快適にできるようになった。 水泳帽の着用義務も 撤廃された。</Text>
+      <Text>海洋惑星での生活の困難に 取り組んだ経験により、 そこでの暮らしを文明内の 他の場所とほぼ同じくらい 快適にできるようになった。 水泳帽の着用義務も 撤廃された。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1721,7 +1721,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>氷結型惑星マスタリー</Text>
+      <Text>氷結惑星の熟達</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1731,7 +1731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>氷結型惑星の生産を 標準化し、 その研究と影響力を 高める。</Text>
+      <Text>氷結型惑星の生産を 通常水準に戻し、 研究と影響力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1761,7 +1761,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>不毛型惑星の生産を 標準化し、 その製造と軍事を高める。</Text>
+      <Text>不毛型惑星の生産を 通常水準に戻し、 製造と軍事を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1771,7 +1771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高価で 大がかりな水リサイクル 技術が必要だったが、 不毛型惑星での生活は 今やほかの 場所とほぼ同じくらい 生産的になった。 カテーテルの 着け心地もずいぶん 良くなった。</Text>
+      <Text>高価で、 入植者の体に 大きな負担をかける水の 再利用技術が 必要だったが、 不毛型惑星での生産性は 今やほかの 場所とほぼ変わらない。 カテーテルの 着け心地もずいぶん 良くなった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1841,7 +1841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>放射性惑星マスタリー</Text>
+      <Text>放射性惑星の熟達</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1851,7 +1851,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>放射性惑星の生産を 標準化し、 その製造の出力を高める。</Text>
+      <Text>放射性惑星の生産を 通常水準に戻し、 製造能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -1881,7 +1881,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>有毒型惑星の生産を 標準化し、 その研究の出力を高める。</Text>
+      <Text>有毒型惑星の生産を 通常水準に戻し、 研究能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2121,7 +2121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>植民モジュールと 建設船モジュールの質量を 減らす。</Text>
+      <Text>コロニー船用モジュールと 建設船用モジュールの 質量を減らす。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2311,7 +2311,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</Text>
+      <Text>ハイパードライブは 年々小型化し、 効率も上がっている。 エンジンに必要な場所が 減れば、 ほかに使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2461,7 +2461,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</Text>
+      <Text>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さなフィールド 発生装置でも、 かさばる旧型と同じ効果を 得られる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2751,7 +2751,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>索敵範囲を 広げられるようになる。</Text>
+      <Text>センサーの探知範囲を 広げられるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -2971,7 +2971,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</Text>
+      <Text>技術者たちは、 つまみを一つ回して出力を 上げると、 センサーが少し遠くまで 届くことを発見した。 今まで気づかなかったのが 少し恥ずかしい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3091,7 +3091,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</Text>
+      <Text>センサーの探知範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3231,7 +3231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー研究を 増やし、 アセンションへの道を 開く。</Text>
+      <Text>プリカーサー研究を 促進し、 アセンションへの道を 開く。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3261,7 +3261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</Text>
+      <Text>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3311,7 +3311,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー技術者</Text>
+      <Text>プリカーサー技術研究</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3371,7 +3371,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサーの商業化</Text>
+      <Text>プリカーサー遺物の 商業利用</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3411,7 +3411,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</Text>
+      <Text>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3421,7 +3421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサーの専門家を 配置した専用施設を 建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</Text>
+      <Text>プリカーサーの遺物の 研究には、 非常に専門的な設備が 必要だ。 プリカーサー研究の 専門家を配置した 専用施設を建設すれば、 これらの 驚くべき アーティファクトを 最大限に活用できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3441,7 +3441,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー研究と アセンション・クリスタルの採掘を増やす。</Text>
+      <Text>プリカーサー研究を 促進し、 アセンション・クリスタルの採掘量を増やす。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3471,7 +3471,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー研究を 増やす。 文明がアセンションに 備える。</Text>
+      <Text>プリカーサー研究を 促進し、 文明がアセンションに 備えられるようにする。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3541,7 +3541,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</Text>
+      <Text>宇宙艦隊の乗員はみな、 生命維持装置の最適化の 取り組みに大いに 沸いている。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3601,7 +3601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</Text>
+      <Text>生命維持装置の 製造コストはしばしば 削らざるを得ないが、 あまり 大っぴらにはしたくない。 ただでさえ宇宙艦隊の 新兵集めには 苦労しているのだから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3761,7 +3761,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>低質量支援システム</Text>
+      <Text>軽量生命維持装置</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3781,7 +3781,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>最新世代の 効率的な フィールドジェネレーターを使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</Text>
+      <Text>最新世代の 効率的なフィールド 発生装置を使い、 さらに乗員に ダイエットをさせることで、 生命維持装置の 質量をいっそう 減らすことができた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3791,7 +3791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プロメシオン支援システム</Text>
+      <Text>プロメシオン生命維持 システム</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3841,7 +3841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々は 栄養直接注入技術をほぼ 極めた。 これらの システムから絞り出せる 効率は、 残りわずかとなった。</Text>
+      <Text>我々は栄養を 直接注入する技術をほぼ 極めた。 このシステムをさらに 効率化できる余地は、 残りわずかだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3851,7 +3851,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>支援システム組立</Text>
+      <Text>生命維持装置の組立</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3911,7 +3911,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>無損失支援システム</Text>
+      <Text>無損失生命維持装置</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -3961,7 +3961,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>フィールド式の 生命維持装置に 切り替えたことで、 物資の一部を他の艦船に 分担させられるようになった。 さらに、 適切な設備を備えた 施設から無人の 補給探査機を発射し、 艦隊を 補給できるようになるはずだ。</Text>
+      <Text>フィールド式の 生命維持装置に 切り替えたことで、 物資の一部を他の艦船に 積めるようになった。 さらに、 適切な設備を備えた 施設から無人補給機を 発射し、 艦隊に物資を 補給できるようになるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4011,7 +4011,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良された製造施設と 小型船体を 建造できるようになる。</Text>
+      <Text>改良型の製造施設を 建設でき、 小型船体を 建造できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4021,7 +4021,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力の 井戸から抜け出す最初の 一歩が常に最大の 一歩なのだ。</Text>
+      <Text>艦船の建造作業を 微小重力環境に移せば、 いずれは巨大な構造物を 建造できるようになる。 まだそこまでは 至っていないが、 重力井戸から抜け出す 最初の一歩が、 やはりいちばん大きな 一歩だった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4041,7 +4041,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站を改良する。</Text>
+      <Text>兵站能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4051,7 +4051,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</Text>
+      <Text>建造中の 構造物がいくつか事故で 崩れるのを目の 当たりにして、 軌道上での建造技術に 施せる改良点がいくつも 見つかった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4071,7 +4071,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>造船所の製造を増やす。</Text>
+      <Text>造船所の製造能力を 高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4101,7 +4101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站を増やす。</Text>
+      <Text>兵站能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4321,7 +4321,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>大型の船体を造るのは、 ただ中身を増やすよりも 手間がかかる。 加速の際に 崩壊しないようにするのは 大きな課題だ。 そして、 加速の際に乗組員が崩れ 落ちないようにする 座席も、 意外な難題だった。</Text>
+      <Text>大型の船体を造るには、 ただ部品を 増やせばいいわけではない。 加速時に船体が 壊れないようにするのは 大きな課題だ。 乗組員が加速に 耐えられる座席を 用意するのも、 意外な難題だった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4501,7 +4501,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</Text>
+      <Text>我々の造船所はすでに 銀河の文明圏の羨望の 的だが、 いまなお改良の余地が 見つかっている。 文明圏の 外ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4531,7 +4531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</Text>
+      <Text>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 その費用の安さだ。 我々ほど安上がりに敵を 脅かした者はいない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4541,7 +4541,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>船体の最大化</Text>
+      <Text>船体容量の最大化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4671,7 +4671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>空母モジュールを 構築できる[BR]ようになる。</Text>
+      <Text>空母モジュールを 製造できる[BR]ようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4771,7 +4771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>この頑丈な小型 ドローンは、 サポート艦と主力艦を 最後まで守り抜く。 破壊されても、 失われる命はない。</Text>
+      <Text>この頑丈な小型 ドローンは、 支援艦と主力艦を最後まで 守り抜く。 破壊されても、 失われる命はない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4821,7 +4821,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>採掘施設の建造が 可能になる。 兵站が増加する。</Text>
+      <Text>採掘施設の建設が 可能になる。 兵站能力が向上する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4851,7 +4851,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站を改良する。</Text>
+      <Text>兵站能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4881,7 +4881,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站を増やす。</Text>
+      <Text>兵站能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4921,7 +4921,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>小惑星の採掘作業は、 掘削機、 鉱石運搬船、 修理ドローンが 小惑星のまわりを群れ 飛ぶ、 活動のバレエだ。 これらを動かし続けるのは 難しく、 組織化を改善すれば確実に 産出量が上がる。</Text>
+      <Text>小惑星の採掘作業では、 掘削機、 鉱石運搬船、 修理ドローンが バレエのように小惑星の 周りを飛び交う。 すべてを動かし続けるのは 難しいが、 作業の連携を改善すれば 確実に産出量が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4971,7 +4971,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站が大きく増加する。</Text>
+      <Text>兵站能力が大幅に 向上する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -4981,7 +4981,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>海軍作戦を複数の 艦艇からなる大艦隊にまで 拡大したことで、 兵站上の 新たな課題がいくつも 生じたが、 ようやく 対処できるようになってきた。 少なくとも、 酸素を積まずに艦船を 送り出すことはもうないだろう。</Text>
+      <Text>宇宙艦隊の作戦規模を 拡大し、 多数の 艦船からなる大艦隊を 運用するようになった 結果、 兵站上の 新たな課題がいくつも 生じた。 ようやく 対処できるようになってきたところだが、 酸素を積まずに艦船を 送り出すことは、 今度こそ絶対にない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5001,7 +5001,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站が大きく増加する。</Text>
+      <Text>兵站能力が大幅に 向上する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5031,7 +5031,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>兵站が大きく増加する。</Text>
+      <Text>兵站能力が大幅に 向上する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5041,7 +5041,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>大規模兵站における我々の 熟達ぶりは、 銀河の羨望の的だ。 まあ、 兵站に熱を上げる一部の 銀河の、 だが。</Text>
+      <Text>大規模な兵站を 使いこなす我々は、 銀河中の羨望の的だ。 まあ、 銀河のうち兵站に 夢中な人々の間では、 だが。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5061,7 +5061,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>採掘施設の建造が 可能になる。</Text>
+      <Text>採掘施設の建設が 可能になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5091,7 +5091,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良型採掘施設の建造が 可能になる。</Text>
+      <Text>改良型採掘施設の建設が 可能になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5121,7 +5121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高度な採掘施設の建造が 可能になる。</Text>
+      <Text>高度な採掘施設の建設が 可能になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5151,7 +5151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ターゲットを絞った [BR]資源抽出モジュールを [BR]構築できるようになる。</Text>
+      <Text>採掘対象を絞った [BR]資源抽出モジュールを [BR]製造できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5361,7 +5361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>光であれ、 粒子であれ、 その両方であれ、 大量のものを一か所へ 突然送り込むことには、 実にすさまじい 破壊力がある。</Text>
+      <Text>光であれ粒子であれ、 その両方であれ、 大量に一か所へ一気に 送り込めば、 すさまじい破壊力を 発揮する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5421,7 +5421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>集束クリスタルに 使う超透明素材の 新世代によって、 ビーム兵器の ダメージ出力を 高められるようになった。</Text>
+      <Text>集束クリスタルに 使う高透明度の素材が 新しくなり、 ビーム兵器の威力を 高められるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5451,7 +5451,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ビーム兵器が 安くなることは 決してないだろう。 だが規模の経済が働き、 これらの兵器に 欠かせない拡大・ 集束装置の価格は 下がりつつある。</Text>
+      <Text>ビーム兵器はこれからも 高価だが、 規模の経済が働き、 これらの兵器に 欠かせない増幅・ 集束装置の価格は 下がった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5841,7 +5841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ビームの エネルギー貯蔵システムの 容量は、 外部からの場によって 増強できることがわかった。 これによりビームの出力を 高められる。 この場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</Text>
+      <Text>ビーム兵器の エネルギー貯蔵容量は、 外部の力場で 増やせることが分かった。 これによりビームの出力を 高められる。 この力場は離れた場所にも 投射できるため、 艦隊全体のビーム出力を 向上させられるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -5981,7 +5981,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ミサイル兵器の発射速度を 上げる。</Text>
+      <Text>ミサイル兵器の連射速度を 上げる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6021,7 +6021,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 それが今、 さらに 少しだけ高くなった。</Text>
+      <Text>ミサイルはもともと、 相手に痛手を 与えるもっとも 費用対効果の 高い手段だった。 今ではその 費用対効果がさらに少し 上がった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6321,7 +6321,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</Text>
+      <Text>着弾直前の進路調整を 力場で行う、 新しい誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6501,7 +6501,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>実体弾には、 どこか素朴で 誠実なところがあると 思わないか? しかも巨大な電磁石の 一団の助けを借りて、 極めて高速な弾体を 扱えるようになった。</Text>
+      <Text>実体弾には、 どこか素朴で 正直なところがあると 思わないか? 巨大な電磁石をいくつも 使い、 今や極めて高速で弾体を 飛ばせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6771,7 +6771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</Text>
+      <Text>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 どこに積むにせよ、 今までよりたくさん積み 込める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6861,7 +6861,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</Text>
+      <Text>「キネティック 兵器をもっと 速く作る」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 実際、 今ではかなり速く安く 作っている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -6951,7 +6951,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>キネティック兵器技術の 頂点。 着弾の直後に崩壊して 出現するマイクロ特異点を 撃ち出す。 避けられない者にとっては 悪い知らせーーいや、 最悪の知らせだ。</Text>
+      <Text>キネティック兵器技術の 頂点。 撃ち出された弾は、 着弾直後に収縮して 微小な特異点となる。 避けられない者にとっては 凶報、 それも最悪の知らせだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7041,7 +7041,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>弾体が装甲そのものを 攻撃できるようになった。 低密度の亀裂を作り出し、 構造全体を粉砕する。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</Text>
+      <Text>弾体が装甲そのものを 攻撃できるようになった。 密度の低い部分を 作ってひび割れを起こし、 構造全体を 粉砕することもある。 さらに キネティック強化 システムの 射程増加効果もまた 向上した。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7091,7 +7091,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>軍の効率を高める。</Text>
+      <Text>軍の戦力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7181,7 +7181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>コロニーが侵攻者に 抵抗する力を高める。</Text>
+      <Text>コロニーの侵攻への 抵抗力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7211,7 +7211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>指揮官を 訓練できるようになる</Text>
+      <Text>司令官を 訓練できるようになる</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7221,7 +7221,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>戦争大学に入れるのは 精鋭中の精鋭のみ。 その成果が、 エリートたる指導者、 指揮官である。</Text>
+      <Text>戦争大学に入れるのは 精鋭中の精鋭だけだ。 この大学が育て 上げるのが、 エリートの指導者、 司令官である。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7351,7 +7351,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>生物兵器</Text>
+      <Text>生物戦</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7361,7 +7361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>侵攻時に生物兵器の戦術を 使えるようになる。</Text>
+      <Text>侵攻時に生物戦の戦術を 使えるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7381,7 +7381,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>星間海軍</Text>
+      <Text>恒星海兵隊</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7601,7 +7601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高度な侵攻防御を アンロックする。</Text>
+      <Text>高度な侵攻対策を アンロックする。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7631,7 +7631,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>すべてのコロニーが 惑星爆撃を受けなくなる。</Text>
+      <Text>すべてのコロニーが 惑星爆撃の影響を 受けなくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7671,7 +7671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>防衛専門家たちが、 地上の 指揮統制 システムにいくつかの 脆弱性を特定し、 早急に 強化するよう 勧告している。</Text>
+      <Text>防衛の専門家たちは地上の 指揮統制 システムにいくつか弱点を 見つけ、 早急な強化を 勧告している。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7691,7 +7691,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>すべてのコロニーが 生物兵器耐性を得る。</Text>
+      <Text>全コロニーが生物戦の 影響を受けなくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7761,7 +7761,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>利用可能な資源と エネルギーを地上の [BR]構造物に使用して、 非常に多くの冗長層を [BR]備えた シールド・ドームを 建設できるように[BR]なる。 これにより、 軌道上のあらゆる爆撃に [BR]対して実質的に 無敵になる。</Text>
+      <Text>地上の 施設なら豊富な資源と エネルギーを [BR]使えるため、 いくつもの予備の防護層を [BR]備えた シールド・ドームを 建設できる。 [BR]これにより、 あらゆる軌道爆撃に [BR]対して実質的に 無敵になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -7791,7 +7791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦のクルーは 悪名高いほど柔らかく、 真空の中で動く艦では 守るのが難しい。 だが何か手を 打たなければ、 彼らは艦に 乗らなくなるだろう。</Text>
+      <Text>艦の乗員は何しろ生身で、 真空を行く艦内では 守るのが難しい。 だが何か手を 打たなければ、 彼らは艦に 乗らなくなるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8071,7 +8071,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>障壁フィールド生成</Text>
+      <Text>バリアフィールド生成</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8101,7 +8101,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>障壁システム重視</Text>
+      <Text>バリアフィールド重視</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8211,7 +8211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</Text>
+      <Text>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールド発生装置の重量を 大幅に削ることができた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8391,7 +8391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>シールドジェネレーターの 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</Text>
+      <Text>シールド発生装置の 集束能力が向上し、 友軍艦船のシールドを 生成・ 増強できるようになった。 艦隊運用における戦術・ 戦略の選択肢が 大きく広がるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8531,7 +8531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ポイントディフェンスの 強度を上げる。</Text>
+      <Text>ポイントディフェンスの 防御力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8661,7 +8661,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</Text>
+      <Text>ECM装置の実地での 性能データが 得られたので、 その設計と製造を 改善する方法をいくつも 特定できた。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8681,7 +8681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ポイントディフェンスの 強度を上げる。</Text>
+      <Text>ポイントディフェンスの 防御力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8721,7 +8721,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</Text>
+      <Text>初期のECM装置は 細かく調整できる反面、 性能を引き出すには何度も 手作業で 調整する必要があった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8751,7 +8751,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</Text>
+      <Text>初期のECM装置は、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8781,7 +8781,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦船の周囲を離れて 周回する ドローン・プラットフォームにポイントディフェンス・システムを搭載することで、 ミサイル攻撃に 対する貴重な防御層を 一枚増やせる。</Text>
+      <Text>艦船から距離を取ってその 周りを飛ぶドローンに ポイントディフェンス・システムを搭載すれば、 ミサイル攻撃への 防御をもう一段増やせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8811,7 +8811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</Text>
+      <Text>ドローンシステムの導入で ポイントディフェンス 能力が飛躍的に向上した。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8871,7 +8871,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</Text>
+      <Text>ポイントディフェンス・ドローンは互いにさほど間隔を空けなくていいと分かり、 ずっと密に 配置できるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -8931,7 +8931,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>小規模な ポイントディフェンスの 運用経験から、 長距離ミサイル追跡 システムが生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</Text>
+      <Text>小規模な ポイントディフェンスの 運用経験から、 遠距離からミサイルを 追跡するシステムが 生まれた。 艦隊全体の ポイントディフェンス 能力を高めるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9081,7 +9081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で 回復力のある装甲パネルが 生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 沈みにくくなるはずだ。</Text>
+      <Text>製造担当者の一人が犯した 単純なミスから、 これまでよりわずかに 高密度で損傷に 強い装甲板が生まれた。 そのミスを再現するのに 長い時間がかかったが、 ついに成功した今、 我々の艦船は少し 撃破されにくくなるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9501,7 +9501,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の物質内での 硬化効果の向きを 変えられる。 その結果、 はるかに強く、 回復力のある素材が 生まれる。</Text>
+      <Text>硬化効果を 生み出すフィールドには 27の 異なる「極」があり、 これを順に 切り替えることで、 対象の素材内で硬化の 方向を変えられる。 その結果、 はるかに強く、 損傷に強い素材が 生まれる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9531,7 +9531,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい インテグリティ・フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</Text>
+      <Text>最新世代の 装甲フィールドは、 離れた位置から硬化効果を 与えるだけでなく、 物質の流動化と 形状回復まで 引き起こせる。 この新しい構造維持 フィールドがあれば、 最強クラスの攻撃以外は 我々の艦隊に 通用しなくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9581,7 +9581,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>異星人との意思疎通が 可能になる。 外交が上昇する。</Text>
+      <Text>異星人と意思疎通できる。 外交力が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9641,7 +9641,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>外交が上昇する。</Text>
+      <Text>外交力が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -9791,7 +9791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</Text>
+      <Text>ユニバーサリスト政府は、 あらゆる人々の要望に 応えようとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10011,7 +10011,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>大使館の建造と、 基本的な条約の締結が 可能になる。</Text>
+      <Text>大使館の建設と、 基本的な条約の締結が 可能になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10081,7 +10081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</Text>
+      <Text>経済条約は、 関税を引き下げ、 商取引を妨げるほかの 障壁も緩和する。 うまく設計すれば、 双方の財産が 増えるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10161,7 +10161,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良型の外交施設を 建造可能になる。 外交が上昇する。</Text>
+      <Text>改良型の外交施設を 建設できる。 外交力が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10261,7 +10261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</Text>
+      <Text>技術同盟を結べば、 同盟相手との研究成果の 共有を飛躍的に 拡大できる。 貴重な情報を 渡すことになるので、 協定を結ぶ前に、 相手が信頼できることを 確かめておかなければならない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10291,7 +10291,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</Text>
+      <Text>正式な文化同盟を結べば、 近隣文明との境界を 越える人の移動や思想の 交流を 妨げる 障壁はほぼすべてなくなる。 互いの距離が縮まり、 近隣文明の 文化により大きな影響を 与えられると期待できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10311,7 +10311,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高度な外交施設を 建造可能になる。 外交が上昇する。</Text>
+      <Text>高度な外交施設を 建設できる。 外交力が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10411,7 +10411,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</Text>
+      <Text>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10451,7 +10451,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>エージェント訓練</Text>
+      <Text>諜報員の訓練</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10561,7 +10561,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</Text>
+      <Text>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10681,7 +10681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</Text>
+      <Text>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10731,7 +10731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>監視中の ランダムな種族から ランダムな技術を1つ盗む</Text>
+      <Text>監視中の種族を無作為に 1つ選び、 技術を無作為に1つ盗む</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10741,7 +10741,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>監視中の ランダムな種族から ランダムな技術を1つ盗む</Text>
+      <Text>監視中の種族を無作為に 1つ選び、 技術を無作為に1つ盗む</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10791,7 +10791,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>基本的な文化施設を 建造可能になる。 影響力が上昇する。</Text>
+      <Text>基本的な文化施設を 建設できる。 影響力が上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10831,7 +10831,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</Text>
+      <Text>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -10901,7 +10901,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>自立した代表権</Text>
+      <Text>自立した代表活動</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11051,7 +11051,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>富重視の文化</Text>
+      <Text>財産重視の文化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11181,7 +11181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>文明にアセンションの 準備をさせる。</Text>
+      <Text>文明がアセンションに 備えられるようにする。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11231,7 +11231,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>裕福な人口</Text>
+      <Text>裕福な住民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11251,7 +11251,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</Text>
+      <Text>政策に合わせて税率を 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11261,7 +11261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>協力的な人口</Text>
+      <Text>協力的な住民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11301,7 +11301,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>貿易ルート+1。</Text>
+      <Text>+1 貿易ルート</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11341,7 +11341,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>この経済では買い手と 売り手の距離があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 あらゆる複雑な問題に 対処するには、 新たな銀行・経済の 仕組みが 必要になるだろう。</Text>
+      <Text>この経済では買い手と 売り手があまりにも 離れているため、 経済学のさまざまな理論を 書き直す必要に迫られた。 少なくとも、 複雑な問題の数々に 対処するには、 新たな銀行制度と経済の 仕組みが 必要になるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11451,7 +11451,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>外交による貿易収入が 増加する</Text>
+      <Text>外交取引の収入が増加する</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11491,7 +11491,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</Text>
+      <Text>異文明の観光客が 訪れる際の障壁を 減らせば、 より多くの客が訪れ、 こちらで使うお金も 増えるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11571,7 +11571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>基本的な貿易施設を 建設可能にする。 貿易ルート+2。</Text>
+      <Text>基本的な貿易施設を 建設可能にする。 +2 貿易ルート。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11591,7 +11591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>取引最適化</Text>
+      <Text>貿易の最適化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11621,7 +11621,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>交易ルートの最適化</Text>
+      <Text>貿易ルートの最適化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11691,7 +11691,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良型の貿易施設を 建設可能にする。 貿易ルート+2。</Text>
+      <Text>改良型の貿易施設を 建設可能にする。 +2 貿易ルート。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11771,7 +11771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>交易ルート重視</Text>
+      <Text>貿易ルート重視</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11811,7 +11811,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>高度な貿易施設を 建設可能にする。 貿易ルート+2。</Text>
+      <Text>高度な貿易施設を 建設可能にする。 +2 貿易ルート。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11841,7 +11841,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>エキゾチックな貿易施設を 建設可能にする。 貿易ルート+2。</Text>
+      <Text>エキゾチックな貿易施設を 建設可能にする。 +2 貿易ルート。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -11891,7 +11891,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>人口の気晴らし</Text>
+      <Text>住民の気晴らし</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12011,7 +12011,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>喜ばせ上手</Text>
+      <Text>喜ばせたがる民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12331,7 +12331,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>屠殺場は地元住民を 楽しませる 手段にとどまらない。 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を、 銀河中から呼び 寄せることにもなる。</Text>
+      <Text>スロータートリウムは 地元住民を楽しませ、 さまざまな生き物の 中身がどうなっているかに 興味を持つ観光客を 銀河中から呼び寄せる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12361,7 +12361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</Text>
+      <Text>定期的に殴って 激励するだけでは、 もはや期待どおりに 支持率が上がらない。 これからは 激励する相手をもっと 慎重に選ぶべきだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12431,7 +12431,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>喜ばせ上手</Text>
+      <Text>喜ばせたがる民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12571,7 +12571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>先駆者たるアルノールの 英知と知性を尊ぶことで、 我々の文明のすべての 惑星で研究が促進され、 近隣に対する影響力も 高まるだろう。</Text>
+      <Text>我々の 先駆者である プリカーサー、 アルノールの英知と知性を 尊ぶことで、 我々の文明のすべての 惑星で研究が促進され、 近隣に対する影響力も 高まるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12591,7 +12591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>軍事生産と軍務を強化する</Text>
+      <Text>軍事生産と兵士の 戦闘能力を高める</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12741,7 +12741,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>改良型のコロニー建物を 建設できる。</Text>
+      <Text>改良型のコロニー施設を 建設できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12751,7 +12751,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>新たな惑星に 秩序をもたらすのは 難しい。 既存の生物の 残骸がはびこっていることが多いからだ。 この汚物は 破壊せねばならないが、 しばしば逃げようとする。 腹立たしい。</Text>
+      <Text>新たな惑星に 秩序をもたらすのは 難しい。 たいてい、 忌まわしい 有機生命体がはびこっているからだ。 この汚物は 一掃せねばならないが、 しばしば逃げようとする。 腹立たしい。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -12891,7 +12891,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>創造的なヨルが、 製造用の肢の 新たな改訂版を作った。 製造ヨルに取り付ければ、 出力が向上する。</Text>
+      <Text>創造型のヨルが、 製造用の腕を改良した。 製造型のヨルに 取り付ければ、 製造量が増える。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13001,7 +13001,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>製造肢が機能するには 整備が必要だ。 使用者による 整備のしやすさを高めた 新たな改訂版の肢により、 製造センターの維持費が 下がる。</Text>
+      <Text>製造用の腕を 使い続けるには整備が 必要だ。 装着したヨルが 自ら整備しやすい新型の 腕によって、 製造センターの維持費が 下がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13141,7 +13141,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>製造ヨルの ネットワーク化に 注力したことで、 彼らは機能を見事に 同期させ、 各惑星の製造がほぼ一つの 存在のようにふるまうようになった。 その結果、 新たなプロジェクトの 創出と維持がはるかに 安くなった。</Text>
+      <Text>製造型のヨルの ネットワークを 強化したことで、 動作が精密に同期し、 各惑星の 製造部門がほぼ一つの 個体のように 機能するようになった。 その結果、 新たな事業の立ち上げや 維持にかかる費用は大幅に 下がった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13251,7 +13251,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>社会の製造能力を高める。</Text>
+      <Text>社会生産能力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13331,7 +13331,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>製造容量</Text>
+      <Text>製造能力</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13361,7 +13361,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>技術容量</Text>
+      <Text>研究能力</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13391,7 +13391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>繁殖容量</Text>
+      <Text>増産能力</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13401,7 +13401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>より多くのヨルを アセンブリできるようになる。</Text>
+      <Text>より多くのヨルを 組み立てられるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13561,7 +13561,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>電力配分のプロトコルを 調整し、 個々のヨルへの電力と 維持の供給を優先すれば、 惑星でより多くの人口を 維持できる。</Text>
+      <Text>電力配分のプロトコルを 調整し、 個々のヨルの稼働と 生命維持に必要な電力を 優先すれば、 各惑星でより多くのヨルが 暮らせる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13661,7 +13661,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>繁殖の有効性</Text>
+      <Text>組立の効率化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13821,7 +13821,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>より多くのヨルを アセンブリできるようになる。</Text>
+      <Text>より多くのヨルを 組み立てられるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13891,7 +13891,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>特定の資源を 支配することの重要性は、 未知の変数が 多すぎるため正確には 算出できない。 だが算出された確率の 範囲は、 これらの資源が我々の 安定した成長を 確保するうえで 不可欠であることを 示している。</Text>
+      <Text>個々の資源を 確保する重要性は、 未知の変数が多すぎて 正確には算出できない。 だが、 試算で得られた値が 示す限り、 こうした資源は安定した 成長に不可欠だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13901,7 +13901,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>生命のスパーク</Text>
+      <Text>ライフスパーク</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -13921,7 +13921,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>知覚という贈り物は、 ヨル一体ごとに固有の スパークという形をとる。 繁殖用の培養槽は、 我々にも 一部しか理解できない 謎めいた過程によって 新たなスパークを 生み出せる。 だが我々は、 あらゆるものに 対してそうしてきたように、 その過程を繰り返し改良し 続ける。</Text>
+      <Text>知性という贈り物は、 ヨル一体ごとに固有の スパークという形をとる。 繁殖用の培養槽は、 我々にも 一部しか理解できない 謎めいた過程によって 新たなスパークを 生み出せる。 我々は、 あらゆるものに 対してそうしてきたように、 その過程を繰り返し改良し 続ける。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14031,7 +14031,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ハイヴがさまざまな方向に 特化し、 成長してこの宇宙に 適応できるようになる。</Text>
+      <Text>各ハイブが異なる分野に 特化し、 成長してこの宇宙に 適応できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14081,7 +14081,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>すべての施設の 製造コストを下げる。</Text>
+      <Text>すべての施設の 建設コストを下げる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14091,7 +14091,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の巣は、 自ら進んで新しい施設の 建設を 手伝うようになった。 これで クレジットだけでなく、 時間も節約できる。</Text>
+      <Text>我々のハイヴは、 自ら進んで新しい施設の 建設を 手伝うようになった。 これでクレジットも時間も 節約できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14151,7 +14151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>この宇宙に完全に 適応すれば、 我々の巣は驚異の 存在となり、 この宇宙と我々の宇宙との 間で自由に思考を 交わせるようになる。</Text>
+      <Text>この宇宙に完全に 適応すれば、 我々のハイヴは 驚くべき力を発揮し、 この宇宙と故郷の宇宙との 間で自由に思考を 伝え合えるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14241,7 +14241,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>攻撃的重力子工学</Text>
+      <Text>攻撃用重力子工学</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14271,7 +14271,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>防御的重力子工学</Text>
+      <Text>防御用重力子工学</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14511,7 +14511,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦船の兵站を減らす。</Text>
+      <Text>艦船が消費する兵站を 減らす。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14571,7 +14571,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]構築できるようになる。</Text>
+      <Text>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]製造できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14601,7 +14601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦船のメンテナンスが 不要になり、 [BR]自己修復するようになる。</Text>
+      <Text>艦船の維持費が 不要になり、 [BR]自己修復するようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14661,7 +14661,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>軍の効率を高める。</Text>
+      <Text>軍の戦力を高める。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14671,7 +14671,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々のビジネスは 成長しなければならない。 [BR]そして銀河が我々に 成長のための空っぽの [BR]惑星を 提供してくれなくなったら、 他から[BR]それを 獲得しなければならないかも[BR]しれない。 そのためのツールと技術を [BR]今のうちに 開発しておくことは 賢明な選択と [BR]言えるだろう。</Text>
+      <Text>我々の事業は 成長しなければならない。 [BR]そして事業を 広げられる無人の惑星が [BR]銀河に 残っていなければ、 ほかの勢力から[BR]惑星を 取得しなければならないかも[BR]しれない。 そのための装備と技術を [BR]今のうちに 開発しておくのは 賢明な判断だと [BR]言えるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14681,7 +14681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>調達の特化</Text>
+      <Text>買収特化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14701,7 +14701,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>保安部隊が使う道具が 最高のものであれば、 他の資産の買収ははるかに 容易になる。</Text>
+      <Text>警備部隊に最良の装備を 持たせれば、 他社の資産をはるかに 容易に買収できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14851,7 +14851,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>最新の製品とサービスを 最高の形で披露するには、 新世代の小売拠点が 必要だ。 イリジウム・センターは、 建設されたすべての惑星の 経済出力を高める。</Text>
+      <Text>最新の製品とサービスを 最も魅力的に見せるには、 新世代の小売拠点が 必要だ。 イリジウム・センターを 建設すれば、 その惑星の経済活動が 活発になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -14931,7 +14931,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>外交による貿易収入が 増加する</Text>
+      <Text>外交取引の収入が増加する</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15001,7 +15001,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>銀河全域で、 知的生命体は イリジウム 惑星[BR]複合施設に 存在する驚異について 語り[BR]合っている。 究極の消費体験を 提供する[BR]イリジウム 惑星は、 他の建造物にはない[BR]ほど、 ホスト惑星の経済を 活性化させる。</Text>
+      <Text>銀河じゅうの 知的生命体が、 イリジウム・ワールドの [BR]複合施設の素晴らしさを 語り合っている。 [BR]究極の買い物体験を 提供する[BR]イリジウム・ワールドは、 ほかのどの施設にも 劣らないほど[BR]建設先の 惑星の経済を 活性化させる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15031,7 +15031,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>献身的な労働者たちの 労働の調整と精神の 健康は、 ザ・パスの 重要な側面をすでに 極めた、 特別な訓練を受けた 司祭たちに 任せることができる。</Text>
+      <Text>献身的な労働者たちの 仕事の割り振りと心の ケアは、 ザ・パスの重要な教えを 修め、 特別な訓練を受けた司祭に 任せられる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15111,7 +15111,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>聖戦を許可する。</Text>
+      <Text>聖戦を開始できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15121,7 +15121,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>銀河にはザ・パスを拒み、 あるいは抵抗さえ[BR]する、 心を閉ざした 人々があふれている。 [BR]彼らには 厳しく 対処しなければならない。 [BR]我々自身の救いは、 彼らの改心にかかって [BR]いるのだ。</Text>
+      <Text>銀河にはザ・パスを拒み、 あるいは抵抗さえ[BR]する、 心を閉ざした 人々があふれている。 [BR]彼らには 厳しく 対処しなければならない。 [BR]我々自身の救いは、 彼らの改宗にかかって [BR]いるのだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15151,7 +15151,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>道に従う者は恐れを 知らない。 信仰が彼らを自信と力で 満たし、 その力はさまざまな形で 不信心者に対して 振るうことができる。</Text>
+      <Text>ザ・パスに従う者は恐れを 知らない。 信仰が彼らに自信と力を 与え、 その力はさまざまな形で 不信心者に対して 振るうことができる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15181,7 +15181,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ザ・パス・オブ・シャドウズに従う者は、 力が求められるとき、 それは徹底的で、 圧倒的で、 止めようのないものでなければならないと理解している。 我々の影の戦士と 対峙したとき、 不信心者はザ・パスの 真理を身をもって 知ることになるだろう。</Text>
+      <Text>影の道に従う者は、 武力が必要なら徹底的に 行使し、 圧倒的で 止めようのないものにすべきだと心得ている。 我々の影の戦士と 対峙したとき、 不信心者はザ・パスの 真理を身をもって 知ることになるだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15261,7 +15261,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>神殿モジュールが [BR]構築できるようになる。</Text>
+      <Text>神聖神殿支援モジュールを [BR]製造できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15301,7 +15301,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>道を完全に極め、 その美しさのすべてを 理解した乗組員と士官は、 不信心者の 兵器がさほど 脅威ではなくなったことに 気づくだろう。</Text>
+      <Text>ザ・パスを完全に極め、 ザ・ウェイの美しさを 余すところなく理解した 乗組員と士官は、 不信心者の 兵器がさほど 脅威でなくなったことに 気づくだろう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15391,7 +15391,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ザ・パスを 見つけられない者、 更には[BR]その存在を 脅かす者さえもが常に 存在[BR]してきた。 こうした影響に 対抗するため、 [BR]クリニアックの信仰は ザ・パス・オブ・[BR]シャドウズを確立し、 信奉者たちは[BR]それぞれの 方法でクリンの繁栄を 守るのだ。</Text>
+      <Text>ザ・パスを 見いだせない者も、 [BR]その存在を脅かす者も、 昔から[BR]いた。 こうした影響に 対抗するため、 [BR]クリニアックの信仰は [BR]影の道を設けた。 その信奉者たちは [BR]それぞれのやり方で クリンの繁栄を守る。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15421,7 +15421,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ザ・パスは、 許可なき搾取を認めない。 許可は ザ・パス・オブ・シャドウズを歩む者に与えられる。 彼らは信心深い商人や 銀行家から自由に十分の 一税を徴収し、 その事業に災いが 降りかからないよう取り 計らう。</Text>
+      <Text>ザ・パスは、 許可なき搾取を認めない。 許可は影の道を歩む者に 与えられる。 彼らは信心深い商人や 銀行家から自由に十分の 一税を徴収し、 その事業に災いが 降りかからないよう取り 計らう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15441,7 +15441,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>疑わしい商品の取引を 許可し、 [BR]貿易ルートの収入が 増加する。</Text>
+      <Text>いかがわしい商品の取引を 認めることで、 [BR]貿易ルートの収入が 増加する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15451,7 +15451,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ザ・パス・オブ・シャドウズは、 不信心者は[BR]最も 望むものを与えられれば 自らを滅ぼすと [BR]教えている。 適切な「商品」を適切に [BR]揃えれば、 トレーダーたちは顧客の 暴食から[BR]利益を 得られるのである。</Text>
+      <Text>影の道は、 不信心者は[BR]最も 欲しいものを与えられれば 自滅する、 と[BR]教えている。 適切な「商品」を [BR]そろえれば、 トレーダーは顧客の 欲深さを[BR]利用して利益を 得られる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15481,7 +15481,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の 観光業における卓越した 技術が、 [BR]遂に実を結び始めた。 我々の惑星を 訪れる[BR]者は皆、 母星に戻ってザ・パスの 徳を[BR]同胞に 讃えたいという衝動に 駆られる。</Text>
+      <Text>我々が磨いてきた観光の 技術が、 [BR]ついに実を結び始めた。 我々の惑星を 訪れる[BR]者は皆、 故郷に 帰ったら「道」のすばらしさを[BR]同胞に語りたくなる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15591,7 +15591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>癒やしの水の施設を 建造できるようになる</Text>
+      <Text>施設「癒やしの水」を 建設できるようになる</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15601,7 +15601,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>空気を呼吸する惑星でも 暮らせるようになったが、 我々は今も祖先の癒やしの 水を永遠に 恋い焦がれている。 今やその水を 新たな惑星へもたらし、 民が浸かって英気を 養えるようになった。</Text>
+      <Text>空気を吸って暮らす惑星に 住めるようになっても、 我々は祖先の癒やしの水を 恋しく思う。 今やその水を新たな惑星へ 運び、 民が浸かって英気を 養えるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15621,7 +15621,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ウェルネス・フォールズの 施設を 建造できるようになる。</Text>
+      <Text>施設「ウェルネス・フォールズ」を建設できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15731,7 +15731,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>喜ばせ上手</Text>
+      <Text>喜ばせたがる民</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15771,7 +15771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>浄化の潮の施設を 建造できるようになる。</Text>
+      <Text>施設「浄化の潮」を 建設できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15871,7 +15871,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>新たな気象制御ゼニスの システムがあれば、 コロニーの天候を 安定させるだけでなく、 天候を意のままに 曲げることもできる。 これにより、 どの惑星でも全体の 生産性が大きく向上する。</Text>
+      <Text>新たな気象制御 ゼニスがあれば、 コロニーの天候を 安定させ、 さらには意のままに 操ることもできる。 これにより、 どの惑星でも全体の 生産性が大きく向上する。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15931,7 +15931,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>我々の星間航海士たちは、 銀河全体に 広がる[BR]広大な ネットワークを構築した。 [BR]このネットワークを 統率し、 知識を更に[BR]効果的に 統合できる本部があれば、 星間の [BR]スペースにおける彼らの 支配力は高まり、 [BR]我々の艦船は 下等な種族が夢にも [BR]思わなかったほどの 確実性をもって銀河を [BR]航行できるようになる。</Text>
+      <Text>我々の星間航海士たちは、 銀河全体に 広がる[BR]広大な ネットワークを構築した。 [BR]このネットワークを 運用し、 知識をより[BR]効果的に 共有できる本部があれば、 星間の [BR]航行技術はいっそう 向上し、 [BR]我々の艦船は 下等な種族が夢にも [BR]思わないほど確実に 銀河を [BR]航行できるようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -15961,7 +15961,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>銀河最高の ナビゲーターたちも、 我々の航行ネットワークに 完全に依存している。 その利用を管理するために 彼らが結成したギルドを 通じて、 我々は銀河中の 航行ノウハウを 得られるようになった。 これにより、 我らが帝国は銀河最高の 航行技術を手にしている。</Text>
+      <Text>銀河最高の航海士たちも、 我々の航行ネットワークに 完全に依存している。 その利用を管理するために 彼らが結成したギルドを 通じて、 我々は銀河中の 航行ノウハウを 得られるようになった。 これにより、 我らが帝国は銀河最高の 航行技術を手にしている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16111,7 +16111,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>ステラーフォージの チームが、 艦船の建造時に 使うインテグリティ・フィールドの携帯版を、 艦船そのものに 組み込む方法を見つけた。 これにより各艦船のHPが 増え、 修理速度も大幅に上がる。</Text>
+      <Text>ステラーフォージの チームが、 艦船の建造に 使うインテグリティ・フィールドを小型化し、 艦そのものに 組み込む方法を見つけた。 これにより各艦船のHPが 増え、 修理速度も大幅に上がる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16191,7 +16191,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>どの宇宙基地にも 建造できる、 特別な軍事宇宙基地 モジュールを建造できる。</Text>
+      <Text>どの宇宙基地にも 搭載できる特殊な軍事 モジュールを製造できる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16211,7 +16211,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>増援の最適化</Text>
+      <Text>補強の最適化</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16401,7 +16401,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>全宇宙基地の防衛を高める</Text>
+      <Text>全宇宙基地の防衛力を 高める</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16411,7 +16411,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>インテグリティ・フィールド強化技術を新たに大型化した版により、 全宇宙基地の防衛を 全体的に高められる。</Text>
+      <Text>インテグリティ・フィールド強化技術を大型化し、 全宇宙基地の防衛力を 総合的に 高められるようになった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16591,7 +16591,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>回収した敵の 艦船をいくつか慎重に 分解すると、 楽しい新技をいくつか 学べることが分かった。 これで研究の倍率が 大きく上がるはずだ。</Text>
+      <Text>回収した敵の 艦船をいくつか慎重に 分解すれば、 面白い新技術をいくつか 学べると分かった。 これで研究が大幅に 速まるはずだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16651,7 +16651,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する新しく刺激的な 方法を見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</Text>
+      <Text>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する画期的な方法を 見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16681,7 +16681,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦隊は敵の艦船の スカベンジにすっかり 熟達し、 それらの艦船を リサイクルするより良い 方法を見つけた。 これにより、 すべてのコロニーで製造が 大幅に向上した。</Text>
+      <Text>艦隊は敵艦の スカベンジにすっかり 熟達し、 回収した 艦をよりうまく再利用する 方法も見つけた。 これにより、 すべてのコロニーの 製造能力が大幅に 向上した。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16711,7 +16711,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は全期間で 最高に達している。</Text>
+      <Text>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は過去最高に 達した。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16761,7 +16761,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>コロニーモジュールと 基本的な[BR]コロニー 構造物が 構築できる[BR]ようになる。</Text>
+      <Text>コロニーモジュールと 基本的な[BR]コロニー施設を 建設できる[BR]ようになる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 
@@ -16771,7 +16771,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
       <Requirements>
         <ListenerFaction>FACTION_TERRAN</ListenerFaction>
       </Requirements>
-      <Text>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 他の惑星に足が 踏み入れられている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</Text>
+      <Text>人類は何世代にもわたり、 他の惑星に足を 踏み入れることを 夢見てきた。 その夢がいま 現実となった。 現に我々は他の惑星に足を 踏み入れている。 実のところ、 足以外にもいろいろなものを他の惑星に置いている。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
 

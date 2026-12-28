@@ -34,7 +34,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginConstructionOptimization_Dec</Label>
-    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 より安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
+    <String>使い潰す奴隷を少しでも 減らせれば、 物をより速く、 あるいはより安く作れる。 心配はいらない。 それでも 奴隷はたくさん使い 潰すのだから。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginManufacturingFocus_Name</Label>
@@ -70,7 +70,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginTechnologicalFocus_Dec</Label>
-    <String>研究用の奴隷から最大限を 引き出すのは一つの 芸術だ。 ただ、 奴隷たちはあまり 好きではないようだが。</String>
+    <String>研究奴隷から能力を 最大限に引き出すのには 技が要る。 奴隷たちはあまり 好きではないようだが。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginPlanetarySpecialization_ShortDec</Label>
@@ -86,7 +86,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginAgriculturalOptimization_Dec</Label>
-    <String>肉用作物と植物作物を 異星でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
+    <String>肉用作物も植物の作物も、 異星の 環境でもっとよく 育つようにすれば、 働かせる奴隷が増える。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginFarmingFocus_ShortDec</Label>
@@ -98,7 +98,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginAgriculturalMastery_ShortDec</Label>
-    <String>惑星にむりやり食料の 成長を最大化させる。</String>
+    <String>惑星にむりやり食料を 限界まで増産させる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginAgriculturalMastery_Dec</Label>
@@ -106,7 +106,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginEnvironmentOptimization_Name</Label>
-    <String>環境のぶん殴り</String>
+    <String>環境の荒療治</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginEnvironmentOptimization_ShortDec</Label>
@@ -146,7 +146,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginIonOptimization_Dec</Label>
-    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもによる 面倒な作業が大量に要る。 もしそれ(エンジン)を 少しでも効率化できれば、 それ(奴隷ども)は 少なくて済む。</String>
+    <String>イオンドライブの性能を 最大限に引き出すには、 几帳面な奴隷どもが 面倒な作業を 山ほどこなす必要がある。 連中の効率を少しでも 上げられれば、 連中は少なくて済む。 効率を上げるのは エンジンのほうで、 減らすのは 奴隷どものほうだ。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginWarpFieldFocus_ShortDec</Label>
@@ -282,7 +282,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginBeamWeaponOptimization_Dec</Label>
-    <String>研究奴隷どもは、 最新世代のマテリアルを 使えばビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
+    <String>研究奴隷どもは、 最新の素材を使えば ビーム兵器をもっと ビームっぽくできると 確信しているらしい。 もっとも、 奴らはもっと 専門的な言葉を 使っていたが。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginHighEnergyFocus_ShortDec</Label>
@@ -402,7 +402,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginBarrierSystemFocus_Dec</Label>
-    <String>新しい研究奴隷どもを 連れてきた。 奴らは 古い連中より シールドをうまく 扱えるし、 古い連中は 打ちのめすべきだと 言っている。 奴隷どもの間に 情けはない。</String>
+    <String>新しい研究奴隷どもを 連れてきた。 そいつらは、 前任の 連中よりシールドをうまく 扱えるし、 前任者は殴られるべきだと 言っている。 奴隷同士でずいぶん嫌い 合っているらしい。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginShieldMastery_ShortDec</Label>
@@ -410,7 +410,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginShieldMastery_Dec</Label>
-    <String>古い研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
+    <String>前任の研究奴隷どもを 呼び戻した。 後任の連中を十分に 鞭打てば、 シールドをさらに 改良する方法を 見つけられると 言うからだ。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginPointDefenseOptimization_ShortDec</Label>
@@ -550,7 +550,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginTradeOptimization_Dec</Label>
-    <String>トレーダーどもを 説き伏せ、 お得さと 大きな価値という脅しで 特定の市場を 威嚇させれば、 収入を増やせるはずだ。</String>
+    <String>商人どもを説き伏せ、 値引きとお買い 得品をちらつかせて特定の 市場を脅させれば、 収入を増やせるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>Return_DrenginTradeFocus_ShortDec</Label>
@@ -566,7 +566,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_DrenginApprovalFocus_Dec</Label>
-    <String>定期的に行ってきた激励の 殴打では、 もはや必要な支持率の 効果を得られなくなった。 激励の対象をもっと慎重に 絞り始めるべきだ。</String>
+    <String>定期的に殴って 激励するだけでは、 もはや期待どおりに 支持率が上がらない。 これからは 激励する相手をもっと 慎重に選ぶべきだ。</String>
   </StringTable>
  
 </StringTableList>

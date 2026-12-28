@@ -8,9 +8,9 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_EndingFlavorText_Success</InternalName>
     <FlavorTextOption>
-      <Text>ドレンジンに勝利した 人類は、 本来自らのものであったものを取り戻し、 憎き敵の鼻を明かした。
+      <Text>ドレンジンに勝利した 人類は、 本来自らのものであったものを取り戻し、 憎き敵に一矢報いた。
 
-だがドレンジンは 依然として 驚異的な脅威である。 アルタリアンからもたらされた、 ドレンジンの脅威を永久に 終わらせうる遺物の 知らせは、 調査する価値がある。</Text>
+だがドレンジンは 依然として 恐るべき脅威だ。 アルタリアンからもたらされた、 ドレンジンの脅威に 終止符を 打てるアーティファクトの 情報は、 調べる価値がある。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
@@ -24,13 +24,13 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_TurnOneMessage_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>D.L. ブラッドリーだ。 見事な艦隊を揃えたな、 アラン将軍。 プリカーサー・シールドの 向こうでの時間を有効に 使ったようだな。</Text>
+      <Text>D.L. ブラッドリーだ。 見事な艦隊を揃えたな、 アラン将軍。 プリカーサー・シールドの 内側で過ごした時間を 有効に使ったようだな。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_TurnOneMessage_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>絶妙な タイミングでのご帰還です。 これ以上置き 場所がなくなるところでした。</Text>
+      <Text>絶妙な タイミングでのご帰還です。 これ以上、 艦船を 停泊させる 場所がなくなるところでした。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -72,7 +72,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>やる気十分のようだな、 将軍。 さらに良いことに、 有能でもあるようだ。 ならば任務を与えよう。 ついに 銀河からドレンジンを 一掃するための任務だ。 地球周辺の星系を 確保せよ。
 
-その間、 私はクルセイダーで アルシアへ戻り、 彼らを 追い回す敵から 守るつもりだ。</Text>
+その間、 私はクルセイダーで アルシアへ戻り、 彼らを執拗に 狙う敵から守るつもりだ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -112,7 +112,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_TurnOneResponse3a_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>それは分かっている、 将軍。 だがドレンジンとのこの 戦争に勝ったとしても、 全員と 戦うことはできない。 いずれ友が必要になる。</Text>
+      <Text>それは分かっている、 将軍。 だがドレンジンとのこの 戦争に勝ったとしても、 すべての種族を敵に 回しては戦えない。 いずれ友が必要になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -125,7 +125,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_TurnOneResponse3b_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>思わないな、 将軍。 ドレンジンとのこの戦争に 勝ったとしても、 全員と 戦うことはできない。 いずれ友が必要になる。</Text>
+      <Text>思わないな、 将軍。 ドレンジンとのこの戦争に 勝ったとしても、 すべての種族を敵に 回しては戦えない。 いずれ友が必要になる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -159,7 +159,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_DrenginFleet1Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>将軍、 あのドレンジン・エクスターミネーター艦の残骸を分析したところ、 胞子モジュールを 搭載していたことが 判明しました。 コラスの 滅亡以来見られなかったものです。 ただし 今回のものははるかに 強力なようです。 この装置に攻撃された 惑星は、 二度と生命を 維持できなくなるでしょう。
+      <Text>将軍、 あのドレンジン・エクスターミネーター艦の残骸を分析したところ、 胞子モジュールを 搭載していたとみられます。 コラスの 滅亡以来見られなかったものです。 ただし 今回のものははるかに 強力なようです。 この装置に攻撃された 惑星は、 二度と生命を 維持できなくなるでしょう。
 
 さらに悪いことに、 もう1隻接近中です。 それが地球に到達すれば、 人類のゆりかごは永遠に 消し去られてしまいます。</Text>
     </FlavorTextOption>
@@ -174,7 +174,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_DrenginFleet2Destroyed_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>将軍、 あのドレンジン・エクスターミネーター艦の残骸を分析したところ、 胞子モジュールを 搭載していたことが 判明しました。 コラスの 滅亡以来見られなかったものです。 ただし 今回のものははるかに 強力なようです。 この装置に攻撃された 惑星は、 二度と生命を 維持できなくなるでしょう。
+      <Text>将軍、 あのドレンジン・エクスターミネーター艦の残骸を分析したところ、 胞子モジュールを 搭載していたとみられます。 コラスの 滅亡以来見られなかったものです。 ただし 今回のものははるかに 強力なようです。 この装置に攻撃された 惑星は、 二度と生命を 維持できなくなるでしょう。
 
 さらに悪いことに、 もう1隻接近中です。 それが地球に到達すれば、 人類のゆりかごは永遠に 消し去られてしまいます。</Text>
     </FlavorTextOption>
@@ -234,7 +234,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianMessage_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>人類の皆さん。 私はアルタリア連合の アカリ・マララ大使です。 従兄弟たるあなた方が、 長年あのシールドの 向こうで 生き延びてくれたことを、 どれほど嬉しく 思っているか言葉では 言い表せません。
+      <Text>人類の皆さん。 私はアルタリアン・コンフェデレーションのアカリ・マレイラ大使です。 同胞であるあなた方が、 長年あのシールドの 向こうで 生き延びてくれたことを、 どれほど嬉しく 思っているか言葉では 言い表せません。
 
 極めて 重要なお話があります。 ただし、 内密にしていただく 必要があります。 この会談は私自身の 民にすら 秘密にしなければならないのです。</Text>
     </FlavorTextOption>
@@ -268,7 +268,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianMessage2NoBazaar_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>素晴らしい。 私達が 契約しているある 傭兵がいます。 並外れた才能を 持つ密輸業者です。 彼と接触するには 銀河バザールを 見つける必要があります。 見つけたら、 私を迎えに 来ていただく場所を 伝えてくれるでしょう。</Text>
+      <Text>素晴らしい。 私達が 契約しているある 傭兵がいます。 並外れた才能を 持つ密輸業者です。 彼と接触するには 銀河バザーを 見つける必要があります。 見つけたら、 私を迎えに 来ていただく場所を 伝えてくれるでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -283,7 +283,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>よう、 人間。 密輸業者だ。 俺を見つけるのにずいぶん 時間がかかったな。
 
-アカリ・マララにはもう 雇われてるから、 まだ財布は 開かなくていいぜ。 ここから少し離れた 中継地点で彼女を 拾ってこいとのことだ。 どうやるのが 一番いいかは、 あんたに任せるよ。</Text>
+アカリ・マレイラにはもう 雇われてるから、 まだ財布は 開かなくていいぜ。 ここから少し離れた 中継地点で彼女を 拾ってこいとのことだ。 どうやるのが 一番いいかは、 あんたに任せるよ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -295,14 +295,14 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_HireMercenary_Response2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ありがとう、 ミスター・密輸業者。</Text>
+      <Text>ありがとう、 密輸業者殿。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
  
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_CollectAltarianLeaderTrigger_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>アカリ・マララを 乗せたぜ、 人間。 彼女を地球へ連れて 帰る時間だ。</Text>
+      <Text>アカリ・マレイラを 乗せたぜ、 人間。 彼女を地球へ連れて 帰る時間だ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -336,7 +336,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ありがとうございます。
 
-正直、 あなたの落ち着きぶりには 驚いています、 将軍。 プリカーサー・シールドの 向こうでの 長い幽閉生活で、 すっかり心が 荒んでいるものと 思っていました。</Text>
+正直、 あなたの落ち着きぶりには 驚いています、 将軍。 プリカーサー・シールドの 内側での長い幽閉生活で、 すっかり心が 荒んでいるものと 思っていました。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -378,7 +378,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>分かりました。 本来お伝えするつもりだった話から逸れてしまいましたね。
 
-D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダーは、 「災厄」と 呼ばれる恐ろしい遺物を 動力源としています。 私の民はこの遺物と 因縁があります。 私達の 歴史における数多くの 大災厄の中心に、 常にそれがあったのです。</Text>
+D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダーは、 「ベイン」と 呼ばれる恐ろしい遺物を 動力源としています。 私の民はこの遺物と 因縁があります。 私達の 歴史における数多くの 大災厄の中心に、 常にそれがあったのです。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -397,7 +397,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianResponse1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ええ。 さらに悪いことに、 この宇宙に災厄が 存在することで、 ドレッドロードの他の 強力な遺物が 目覚めてしまいました。 これらの遺物が災厄と 組み合わされれば、 銀河を滅ぼすほどの力を 持つことになります。
+      <Text>ええ。 さらに悪いことに、 この宇宙にベインが 存在することで、 ドレッドロードの他の 強力な遺物が 目覚めてしまいました。 これらの遺物がベインと 組み合わされれば、 銀河を滅ぼすほどの力を 持つことになります。
 
 私達はそれを 阻止すべきだと 考えています。</Text>
     </FlavorTextOption>
@@ -418,7 +418,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianResponse2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>そう思うべきではありません。 この宇宙に災厄が 存在することで、 ドレッドロードの他の 強力な遺物が 目覚めてしまいました。 これらの遺物が災厄と 組み合わされれば、 銀河を滅ぼすほどの力を 持つことになります。
+      <Text>そう思うべきではありません。 この宇宙にベインが 存在することで、 ドレッドロードの他の 強力な遺物が 目覚めてしまいました。 これらの遺物がベインと 組み合わされれば、 銀河を滅ぼすほどの力を 持つことになります。
 
 私達はそれを 阻止すべきだと 考えています。</Text>
     </FlavorTextOption>
@@ -441,7 +441,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
     <FlavorTextOption>
       <Text>私達はあなた方と同盟を 結び、 文明の再建を 手助けするつもりです。 ただ、 私達のコロニーの防衛に 少々ご協力いただく 必要がありますが、 あなた 方ほど強大な 艦隊にとっては 些細なことでしょう。
 
-ですが何より重要なのは、 これらのドレッドロードの 遺物を一切追い求めないと 約束していただくことです。 災厄だけでも十分に 危険なのですから。</Text>
+ですが何より重要なのは、 これらのドレッドロードの 遺物を一切追い求めないと 約束していただくことです。 ベインだけでも十分に 危険なのですから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -462,7 +462,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
     <FlavorTextOption>
       <Text>私達はあなた方と同盟を 結び、 文明の再建を 手助けするつもりです。 ただ、 私達のコロニーの防衛に 少々ご協力いただく 必要がありますが、 あなた 方ほど強大な 艦隊にとっては 些細なことでしょう。
 
-ですが何より重要なのは、 これらのドレッドロードの 遺物を一切追い求めないと 約束していただくことです。 災厄だけでも十分に 危険なのですから。</Text>
+ですが何より重要なのは、 これらのドレッドロードの 遺物を一切追い求めないと 約束していただくことです。 ベインだけでも十分に 危険なのですから。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -532,7 +532,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianGift2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>またお会いしましたね。 この領域の ドレンジンをまだ 倒せていないようですね。 気にすることはありません! あなた方はまだ銀河の 舞台で 立ち直りつつあるところなのですから。 お手伝いとして、 さらにクレジットと 研究データをお送りします。</Text>
+      <Text>またお会いしましたね。 この領域の ドレンジンをまだ 倒せていないようですね。 気にすることはありません! あなた方は銀河の舞台に 復帰したばかりなのですから。 お手伝いとして、 さらにクレジットと 研究データをお送りします。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -551,7 +551,7 @@ D.L. ブラッドリーがこの宇宙に 持ち帰った 巨艦クルセイダ�
   <FlavorTextDef>
     <InternalName>Crusade_Mission1_AltarianGift3_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ドレンジンはまだこの 宙域をうろついていますね、 人間。 あなた方ほど強大な艦隊を 足止めするとは、 手強い相手に 違いありません。 さらにクレジットと 研究データをお送りします。 これで 決定打になるといいのですが。</Text>
+      <Text>ドレンジンはまだこの 宙域をうろついていますね、 人間。 あなた 方のような強大な艦隊を 足止めするとは、 手強い相手に 違いありません。 さらにクレジットと 研究データをお送りします。 これで 決定打になるといいのですが。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

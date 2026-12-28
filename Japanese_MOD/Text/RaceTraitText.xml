@@ -429,7 +429,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Traders1_Dec</Label>
-    <String>交易ルートから得られる クレジット量を変更する</String>
+    <String>貿易ルートで 得られるクレジット量が 変わる</String>
   </StringTable>
   <StringTable>
     <Label>Traders2_Name</Label>
@@ -437,7 +437,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Traders2_Dec</Label>
-    <String>交易ルートから得られる クレジット量を変更する</String>
+    <String>貿易ルートで 得られるクレジット量が 変わる</String>
   </StringTable>
   <StringTable>
     <Label>Traders3_Name</Label>
@@ -445,7 +445,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Traders3_Dec</Label>
-    <String>交易ルートから得られる クレジット量を変更する</String>
+    <String>貿易ルートで 得られるクレジット量が 変わる</String>
   </StringTable>
   <StringTable>
     <Label>Traders4_Name</Label>
@@ -453,7 +453,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Traders4_Dec</Label>
-    <String>交易ルートから得られる クレジット量を変更する</String>
+    <String>貿易ルートで 得られるクレジット量が 変わる</String>
   </StringTable>
  
   <StringTable>

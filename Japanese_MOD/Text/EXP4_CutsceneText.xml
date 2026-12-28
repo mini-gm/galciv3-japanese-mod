@@ -20,17 +20,17 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
 
     <StringTable>
         <Label>FIRST_HYPERLANE_DESC</Label>
-        <String>準備は完了し、 目に見える脈動とともに ハイパーゲートが 接続された。 2つの端点間の移動時間は 大幅に短縮される。 一撃のもとに、 計り知れない広大な宇宙は 少しだけ小さくなった。 少しだけ文明的に。</String>
+        <String>準備は完了し、 目に見える脈動とともに ハイパーゲートが 接続された。 2つの端点間の移動時間は 大幅に短縮される。 この一度の接続で、 計り知れない広大な宇宙は 少しだけ小さくなった。 文明の手が届く範囲も 少しだけ広がった。</String>
     </StringTable>
 
     <StringTable>
         <Label>FIRST_ARTIFACT_POWER_USED_NAME</Label>
-        <String>最初の アーティファクトパワー</String>
+        <String>初めての アーティファクト使用</String>
     </StringTable>
 
     <StringTable>
         <Label>FIRST_ARTIFACT_POWER_USED_DESC</Label>
-        <String>この銀河は 数十億年もの間、 知性を持つ異星人たちの 住処となってきた。 我々が 知るより多くのものが 発明され、 忘れ去られてきた。 [BR]しかし、 これは違う。 これは... 何であれ、 我々のものとなるのだ。 あなたが命令を出せば、 エネルギーが 流れはじめる。</String>
+        <String>この銀河は 数十億年もの間、 知性を持つ異星人たちの 住処となってきた。 我々が 知るより多くのものが 発明され、 忘れ去られてきた。 [BR]しかし、 これは違う。 これは... 何であれ、 我々のものとなるのだ。 あなたが命令を出すと、 エネルギーが 流れはじめる。</String>
     </StringTable>
  
 </StringTableList>

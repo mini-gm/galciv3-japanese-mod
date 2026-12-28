@@ -47,7 +47,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>InspirationExtractor_ShortDec</Label>
-    <String>入植者から本人の意思に 関わらずあらゆる アイデアを抽出する。</String>
+    <String>入植者の 意思にかかわらず、 あらゆるアイデアを 引き出す。</String>
   </StringTable>
  
   <StringTable>
@@ -56,7 +56,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TempleOfDespair_ShortDec</Label>
-    <String>偉業。 我々の帰還を宇宙に 知らしめる。 指揮官を1人採用する。</String>
+    <String>偉業。 我々の帰還を宇宙に 知らしめる。 司令官を1人採用する。</String>
   </StringTable>
  
   <StringTable>
@@ -83,7 +83,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>StripMine_ShortDec</Label>
-    <String>楽しみと利益のために 惑星を採掘する。 [BR]主に利益のために。</String>
+    <String>楽しみと利益のために 惑星で露天掘りをする。 [BR]主に利益のために。</String>
   </StringTable>
  
   <StringTable>
@@ -92,7 +92,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PlanetaryAdapter_ShortDec</Label>
-    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>改良可能なタイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>RareMetalExtractor_ShortDec</Label>
-    <String>環境を荒廃させるが、 コロニーに富をもたらす。</String>
+    <String>環境を荒廃させるが、 コロニーに 財産をもたらす。</String>
   </StringTable>
  
   <StringTable>
@@ -227,7 +227,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ColonizationCenter_ShortDec</Label>
-    <String>これまで記録になかった 市民を植民用に登録し、 利用可能な人口を増やす。</String>
+    <String>名簿に載っていなかった 市民を入植者として 登録し、 入植に回せる人口を 増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -290,7 +290,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FusionPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -299,7 +299,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>QuantumPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -380,7 +380,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TechnologicalCapital_ShortDec</Label>
-    <String>研究と影響力を大幅に 向上させる[BR]ユニーク 施設。</String>
+    <String>研究と影響力を大幅に 向上させる[BR]固有施設。</String>
   </StringTable>
  
   <StringTable>
@@ -425,7 +425,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AscensionGate_ShortDec</Label>
-    <String>完成すると、 種族は存在の次の次元へと 到達できる。 「死を超えて」の技術が 必要。</String>
+    <String>完成すると、 種族はより高次の存在へ 移行できる。 テクノロジー「ビヨンド・モータリティ」が必要。</String>
   </StringTable>
  
   <StringTable>
@@ -434,7 +434,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperSpaceProject_ShortDec</Label>
-    <String>艦船の最大速度を 1増加させる。</String>
+    <String>+1 艦船の最大速度</String>
   </StringTable>
  
   <StringTable>
@@ -556,7 +556,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>FertilityCenter_Name</Label>
-    <String>不妊治療センター</String>
+    <String>生殖医療センター</String>
   </StringTable>
   <StringTable>
     <Label>FertilityCenter_ShortDec</Label>
@@ -587,7 +587,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PlanetaryUpgrade_ShortDec</Label>
-    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>改良可能なタイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -596,7 +596,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SoilEngineering_ShortDec</Label>
-    <String>回収可能なタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>改良可能なタイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -623,7 +623,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ResequencingStation_ShortDec</Label>
-    <String>低品質のタイルを 1つ[BR]テラフォーミングする。</String>
+    <String>ほとんど利用できない タイルを 1つ[BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -632,7 +632,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Biospheres_ShortDec</Label>
-    <String>残っている回収可能な タイルを [BR]テラフォーミングする。</String>
+    <String>残っている改良可能な タイルを [BR]テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -641,7 +641,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperionSensorSystem_ShortDec</Label>
-    <String>この惑星の造船所で 建造された艦船の 索敵範囲を拡大する。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
+    <String>この惑星の造船所で 建造した艦船の センサー範囲を広げる。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -650,7 +650,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperionLogisticsSystem_ShortDec</Label>
-    <String>この惑星の造船所で 建造された艦船の 艦隊編成コストを 削減する。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
+    <String>この惑星の造船所で 建造した艦船の 兵站コストを下げる。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -668,7 +668,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperionSupplySystem_ShortDec</Label>
-    <String>この惑星の造船所で 建造された艦船の 航続距離を延長する。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
+    <String>この惑星の造船所で 建造した艦船の航続距離を 延ばす。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -677,7 +677,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HyperionShipyard_ShortDec</Label>
-    <String>この惑星の造船所で 建造された艦船の耐久値を 増加させる。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
+    <String>この惑星の造船所で 建造した艦船のHPを 増やす。 軍事生産と 全生産からレベルを得る。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -695,7 +695,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MilitaryAcadamyTech_ShortDec</Label>
-    <String>軍団を 訓練できるようになる。 軍事生産と 全生産からレベルを得る。</String>
+    <String>軍隊を 訓練できるようになる。 軍事生産と 全生産からレベルを得る。</String>
   </StringTable>
  
   <StringTable>
@@ -704,7 +704,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>OrbitalDefensePlatform_ShortDec</Label>
-    <String>突撃戦闘機による 防衛部隊を提供する。 軍事生産と 全生産からレベルを得る。</String>
+    <String>防衛にあたる 突撃戦闘機部隊を 配備する。 軍事生産と 全生産からレベルを得る。</String>
   </StringTable>
  
   <StringTable>
@@ -790,7 +790,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EmigrationCenter_Name</Label>
-    <String>移民センター</String>
+    <String>移出センター</String>
   </StringTable>
   <StringTable>
     <Label>EmigrationCenter_ShortDec</Label>
@@ -812,7 +812,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CulturalBeacon_ShortDec</Label>
-    <String>この惑星の影響力を高め、 セレブリティを 訓練できるようになる。 破壊不可。</String>
+    <String>この惑星の影響力を高め、 セレブを 訓練できるようになる。 破壊不可。</String>
   </StringTable>
  
   <StringTable>
@@ -889,7 +889,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TradePost_Name</Label>
-    <String>交易所</String>
+    <String>貿易拠点</String>
   </StringTable>
   <StringTable>
     <Label>TradePost_ShortDec</Label>
@@ -920,7 +920,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>GalacticBazar_ShortDec</Label>
-    <String>文明全体の 交易ルートからの 交易収入を増加させる。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
+    <String>文明全体で、 貿易ルートからの収入を 増やす。 [COLOR=UIDefaultHot]破壊不可。 [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -983,7 +983,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PaxtonsEmporium_ShortDec</Label>
-    <String>唯一無二の銀河間見本市。 所有する影響圏の 全タイルのわずかな割合を 観光収入に変換する。</String>
+    <String>唯一無二の銀河間見本市。 影響圏内の各タイルから、 わずかな観光収入が 得られる。</String>
   </StringTable>
  
   <StringTable>
@@ -1028,7 +1028,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>RestaurantEternity_ShortDec</Label>
-    <String>起業家を 採用できるようになる。 所有する全タイルを 観光収入に変換する。</String>
+    <String>起業家を 採用できるようになる。 所有するすべての タイルから観光収入を 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -1037,7 +1037,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WorkCampKorath_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。 コロニーを軌道に 乗せるのに最適。</String>
+    <String>コロニーの製造力を 高める。 収容所には奴隷も住む。 コロニーの立ち上げに 適している。</String>
   </StringTable>
  
   <StringTable>
@@ -1046,7 +1046,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WorkCamp_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。</String>
+    <String>コロニーの製造を高める。 奴隷も収容所で暮らす。</String>
   </StringTable>
  
   <StringTable>
@@ -1055,7 +1055,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ForcedLaborCamp_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。</String>
+    <String>コロニーの製造を高める。 奴隷も収容所で暮らす。</String>
   </StringTable>
  
   <StringTable>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlaveCamp_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。</String>
+    <String>コロニーの製造を高める。 奴隷も収容所で暮らす。</String>
   </StringTable>
  
   <StringTable>
@@ -1073,7 +1073,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlaveWorks_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。</String>
+    <String>コロニーの製造を高める。 奴隷も収容所で暮らす。</String>
   </StringTable>
  
   <StringTable>
@@ -1082,7 +1082,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DevilsForge_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 奴隷も収容所で暮らす。</String>
+    <String>コロニーの製造を高める。 奴隷も収容所で暮らす。</String>
   </StringTable>
  
   <StringTable>
@@ -1091,7 +1091,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlavePit_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 全生産と研究からレベルを 得る。</String>
+    <String>コロニーの製造力を 高める。 全生産と研究からレベルを 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -1100,7 +1100,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlaveMill_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 全生産と研究からレベルを 得る。</String>
+    <String>コロニーの製造力を 高める。 全生産と研究からレベルを 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -1109,7 +1109,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SlaveFactory_ShortDec</Label>
-    <String>コロニーの生産力を 高める。 全生産と研究からレベルを 得る。</String>
+    <String>コロニーの製造力を 高める。 全生産と研究からレベルを 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -1235,7 +1235,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SocialMatrix_ShortDec</Label>
-    <String>惑星の生産力と研究を 高める。 研究と全生産からレベルを 得る。</String>
+    <String>惑星の製造力と研究を 高める。 研究と全生産からレベルを 得る。</String>
   </StringTable>
  
   <StringTable>
@@ -1406,7 +1406,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>EnforcementTemple_ShortDec</Label>
-    <String>惑星の富を増加させる。</String>
+    <String>惑星の財産を増やす。</String>
   </StringTable>
  
   <StringTable>
@@ -1420,7 +1420,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>KrynnConsulate_Name</Label>
-    <String>クリン領事館</String>
+    <String>クリン・コンシュレート</String>
   </StringTable>
   <StringTable>
     <Label>KrynnConsulate_ShortDec</Label>
@@ -1645,11 +1645,11 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>DreamConclave_Name</Label>
-    <String>夢の集会所</String>
+    <String>ドリーム・コンクラーベ</String>
   </StringTable>
   <StringTable>
     <Label>DreamConclave_ShortDec</Label>
-    <String>すべてのコロニーの 士気と、 設置した惑星の影響力と 研究の倍率を高める。</String>
+    <String>すべてのコロニーの士気を 高め、 建設先の惑星の影響力と 研究速度を上げる。</String>
   </StringTable>
  
   <StringTable>
@@ -1708,7 +1708,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AeroponicFarm_Name</Label>
-    <String>空中栽培農場</String>
+    <String>エアロポニック農場</String>
   </StringTable>
   <StringTable>
     <Label>AeroponicFarm_ShortDec</Label>
@@ -1829,7 +1829,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WeatherControlCenter_ShortDec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
@@ -1838,7 +1838,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>WeatherControlZenith_ShortDec</Label>
-    <String>士気を高め、 維持費を下げ、 生産を増やして、 惑星を全体的に 向上させる。</String>
+    <String>惑星の士気と生産を高め、 維持費を抑える。</String>
   </StringTable>
  
   <StringTable>
@@ -1870,7 +1870,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MissionaryCenter_Name</Label>
-    <String>ミッショナリー・センター</String>
+    <String>宣教センター</String>
   </StringTable>
   <StringTable>
     <Label>MissionaryCenter_ShortDec</Label>
@@ -1879,7 +1879,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ElevationFoundation_Name</Label>
-    <String>高揚財団</String>
+    <String>エレベーション・ファウンデーション</String>
   </StringTable>
   <StringTable>
     <Label>ElevationFoundation_ShortDec</Label>
@@ -1915,7 +1915,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>IntimidationCenter_Name</Label>
-    <String>威圧センター</String>
+    <String>脅迫センター</String>
   </StringTable>
   <StringTable>
     <Label>IntimidationCenter_ShortDec</Label>
@@ -1924,7 +1924,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>CitadelofRevenue_Name</Label>
-    <String>歳入の城塞</String>
+    <String>収益のシタデル</String>
   </StringTable>
   <StringTable>
     <Label>CitadelofRevenue_ShortDec</Label>
@@ -1946,25 +1946,25 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AquaticBiospheres1_ShortDec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres2_Name</Label>
-    <String>高度水生生物圏</String>
+    <String>高度水中バイオスフィア</String>
   </StringTable>
   <StringTable>
     <Label>AquaticBiospheres2_ShortDec</Label>
-    <String>残っている回復可能な タイルを 1つテラフォームする。</String>
+    <String>改良可能なタイルが 残っていれば、 1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
     <Label>AquaticBiospheres3_Name</Label>
-    <String>ウルトラ水生生物圏</String>
+    <String>ウルトラ水中 バイオスフィア</String>
   </StringTable>
   <StringTable>
     <Label>AquaticBiospheres3_ShortDec</Label>
-    <String>各コロニーで、 回収可能なタイルが 残っていれば1つを テラフォーミングする。</String>
+    <String>各コロニーで、 改良可能なタイルが 残っていれば1つを テラフォーミングする。</String>
   </StringTable>
  
   <StringTable>
@@ -1973,7 +1973,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MonumentResistance_ShortDec</Label>
-    <String>この記念碑はこの惑星の 市民を侵略者に対して 奮い立たせ、 新たな部隊5個軍団を 生み出す。</String>
+    <String>この記念碑は惑星の市民を 奮い立たせ、 侵略者に対抗する軍隊を 新たに5部隊編成する。</String>
   </StringTable>
  
   <StringTable>
@@ -1991,7 +1991,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MonumentSoldiering_ShortDec</Label>
-    <String>すでに滅ぼした者たちへの 記念碑。 新たな部隊5個軍団を 編成する。</String>
+    <String>我々が滅ぼした者たちの 記念碑。 新たな軍隊を 5部隊編成する。</String>
   </StringTable>
  
   <StringTable>
@@ -2077,20 +2077,20 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TrainCelebrity_Name</Label>
-    <String>セレブリティを訓練</String>
+    <String>セレブを訓練</String>
   </StringTable>
   <StringTable>
     <Label>TrainCelebrity_ShortDec</Label>
-    <String>文明にセレブリティを 1人迎え入れる。</String>
+    <String>文明にセレブを 1人迎え入れる。</String>
   </StringTable>
  
   <StringTable>
     <Label>TrainLegion_Name</Label>
-    <String>軍団を訓練</String>
+    <String>軍隊を訓練</String>
   </StringTable>
   <StringTable>
     <Label>TrainLegion_ShortDec</Label>
-    <String>文明のために 兵士1個軍団を訓練する。</String>
+    <String>文明のために軍隊を 1部隊訓練する。</String>
   </StringTable>
  
   <StringTable>
@@ -2099,7 +2099,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>StationGarrisonProject_ShortDec</Label>
-    <String>この惑星の防衛に 1個軍団を恒久的に 配置する。</String>
+    <String>この惑星を守るため、 軍隊を1部隊常駐させる。</String>
   </StringTable>
  
  
@@ -2134,7 +2134,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SolarPowerPlant_ShortDec</Label>
-    <String>工場の効率を高め、 生産性を向上させる。</String>
+    <String>工場の効率を高め、 生産を増やす。</String>
   </StringTable>
   <StringTable>
     <Label>BasicLab_Name</Label>
@@ -2202,7 +2202,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TradeCapital_Name</Label>
-    <String>貿易の首都</String>
+    <String>貿易中心地</String>
   </StringTable>
   <StringTable>
     <Label>TradeCapital_ShortDec</Label>
@@ -2254,7 +2254,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Assembly_ShortDec</Label>
-    <String>人口を1増やす。</String>
+    <String>+1 人口。</String>
   </StringTable>
   <StringTable>
     <Label>FastAssembly_Name</Label>
@@ -2262,7 +2262,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>FastAssembly_ShortDec</Label>
-    <String>人口を1.5増やす。</String>
+    <String>+1.5 人口。</String>
   </StringTable>
   <StringTable>
     <Label>HighCapacityAssembly_Name</Label>
@@ -2270,7 +2270,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>HighCapacityAssembly_ShortDec</Label>
-    <String>人口を2増やす。</String>
+    <String>+2 人口。</String>
   </StringTable>
   <StringTable>
     <Label>UltimateAssembly_Name</Label>
@@ -2278,7 +2278,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UltimateAssembly_ShortDec</Label>
-    <String>人口を3増やす。</String>
+    <String>+3 人口。</String>
   </StringTable>
   <StringTable>
     <Label>Hive_Name</Label>
@@ -2286,7 +2286,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Hive_ShortDec</Label>
-    <String>惑星全体の生産を高める。</String>
+    <String>すべての惑星の生産全般を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>MotherHive_Name</Label>
@@ -2294,7 +2294,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MotherHive_ShortDec</Label>
-    <String>惑星全体の生産を 大きく高める。</String>
+    <String>すべての惑星の生産全般を 大幅に高める。</String>
   </StringTable>
   <StringTable>
     <Label>GaiaVortex_Name</Label>
@@ -2342,7 +2342,7 @@ xsi:noNamespaceSchemaLocation="../../../../Data/Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AidResearch_Dec</Label>
-    <String>25 研究を供給する</String>
+    <String>25 研究ポイントを得る</String>
   </StringTable>
 
   </StringTableList>

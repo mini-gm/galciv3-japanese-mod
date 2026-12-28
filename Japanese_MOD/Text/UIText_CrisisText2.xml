@@ -19,7 +19,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_BrainTrust_Choice1Dec</Label>
-    <String>飛躍的成果をまず我々に 共有するという条件で、 彼らのささやかな プロジェクトに資金提供を 申し出る。</String>
+    <String>成果が出たら真っ先に 我々に知らせることを 条件に、 彼らのささやかな プロジェクトへの 資金提供を申し出る。</String>
   </StringTable>
  
   <StringTable>
@@ -54,7 +54,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_BrainTrust1_Dec</Label>
-    <String>「ブレイン・トラスト」に 注ぎ込んできた クレジットがついに実を 結んだ。 彼らは新型の デュランティウム遮蔽を 作り出したと 主張しており、 それを使えば建設した 惑星の基本生産量を大幅に 高める発電所を 建設できるはずだという。
+    <String>「ブレイン・トラスト」に 注ぎ込んできた クレジットがついに実を 結んだ。 彼らは新型の デュランティウム遮蔽を 作り出したと 主張しており、 それを使えば建設した 惑星の原料生産量を大幅に 高める発電所を 建設できるはずだという。
 
 研究者たちに彼らの 研究結果を 検証させているが、 正直なところ、 その数式は研究者たちの 理解をはるかに 超えている。</String>
   </StringTable>
@@ -81,7 +81,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_BrainTrust1_Choice3Dec</Label>
-    <String>とにかく作ってみて、 どうなるか見てみよう。 何が悪くなるっていうんだ?</String>
+    <String>とにかく作って、 どうなるか見てみよう。 何か問題でも起きると 思うか?</String>
   </StringTable>
  
   <StringTable>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 それでも、 研究の一部は 救い出すことができ、 既存の 電力システムをわずかに 効率化することができた。
 
-[COLOR=UIDefaultHighlight]全コロニーの 基本生産量+5%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+5% 原料生産量(全 コロニー)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -114,7 +114,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 結果は 予想外のものだった。 実際、 試験中の電力システムが 爆発し、 その衝撃波で 「ブレイン・トラスト」の 全員と周囲の民間人が 分解されてしまったのだ。
 
-[COLOR=UIDefaultHighlight]10ターンの間、 {PLANETNAME}の基本生産量-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]-25% 原料生産量({PLANETNAME}、10ターン)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -171,7 +171,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 ブレイン・トラストの メンバーは今や 全員有名人となり、 文明中で 儲かる講演ツアーを 始めている。
 
- [COLOR=UIDefaultHighlight]10ターンの間、 全コロニーの 研究+10%。[/COLOR]</String>
+ [COLOR=UIDefaultHighlight]+10% 研究(全コロニー、 10ターン)。[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -220,7 +220,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Crisis_BrainTrust2_Choice3Dec</Label>
-    <String>全員逮捕しろ。 搾り取れるだけ搾り 取ったら、 泥棒志願者への 見せしめとして処刑しろ。</String>
+    <String>全員逮捕しろ。 搾り取れるだけ搾り 取ったら、 同じように盗みを 働こうとする者への 見せしめに処刑しろ。</String>
   </StringTable>
  
   <StringTable>
@@ -239,7 +239,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 その見返りとして、 彼らを船なしで宇宙に 放り出さないことに 同意した。
 
-[COLOR=UIDefaultHighlight]全コロニーの 研究+5%、+5 実用主義、 +5 デュランティウム[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+5% 研究(全コロニー)、+5 実用主義、 +5 デュランティウム[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -265,7 +265,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainTrust2c_Dec</Label>
     <String>「ブレイン・トラスト」の 一斉検挙に成功し、 研究の大部分を 押収できた。 科学者たちによれば、 それは非常に有用で、 既存の電力システムの 出力を大幅に 高められるという。 ただし、 横領した デュランティウムは 売り払われてしまったようだ。
 
-[COLOR=UIDefaultHighlight]全コロニーの 基本生産量+3%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+3% 原料生産量(全 コロニー)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -280,7 +280,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 研究の一部は押収できた。 だが残りのメンバーを 尋問できなければ、 彼らのプロジェクトを 完成させることはできない。
 
 
-[COLOR=UIDefaultHighlight]全コロニーの 研究+1%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+1% 研究(全コロニー)[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -294,7 +294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 研究者たちはその成果に 大いに興奮しており、 すでに 新型デュランティウム 遮蔽技術を 実装する方法をいくつも 見つけている。
 
-[COLOR=UIDefaultHighlight]全コロニーの 研究+5%、+10 悪意、 +5 デュランティウム[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+5% 研究(全 コロニー)、+10 悪意、 +5 デュランティウム[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -364,7 +364,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 さらに驚いたことに、 彼らはより頑丈な船体を 作れる新型の デュランティウム遮蔽を 提供してくれた。
 
-[COLOR=UIDefaultHighlight]全艦船の耐久値+20% [/COLOR]</String>
+[COLOR=UIDefaultHighlight]+20% HP(全艦船) [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -390,7 +390,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <Label>Crisis_BrainTrust3c_Dec</Label>
     <String>「ブレイン・トラスト」の 監視は非常に 実りあるものとなった。 横領された デュランティウムの一部の 在処を 突き止められただけでなく、 彼らがより強力な マスドライバー技術に 使うつもりの 新型デュランティウム 遮蔽を開発していたことも 判明した。
 
-[COLOR=UIDefaultHighlight]全艦船の マスドライバーダメージ+1、+3 デュランティウム[/COLOR]</String>
+[COLOR=UIDefaultHighlight]+1 マスドライバーの ダメージ(全艦船)、+3 デュランティウム[/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -418,7 +418,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 あまり友好的とは 言えない尋問の末、 彼らが新型の デュランティウム遮蔽を 最高値の入札者に 売るつもりだったことが 判明した。
 
-[COLOR=UIDefaultHighlight]+10 悪意、 全艦船の耐久値+5% [/COLOR]</String>
+[COLOR=UIDefaultHighlight]+10 悪意、 +5% HP(全艦船) [/COLOR]</String>
   </StringTable>
  
   <StringTable>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
 残念ながら、 彼らが 何をしていたのかはいまだに見当もつかない。 敵の手に渡らないことを 祈るしかない。
 
-[COLOR=UIDefaultHighlight]10ターンの間、 研究-25%[/COLOR]</String>
+[COLOR=UIDefaultHighlight]-25% 研究(10ターン)[/COLOR]</String>
   </StringTable>
  
 </StringTableList>

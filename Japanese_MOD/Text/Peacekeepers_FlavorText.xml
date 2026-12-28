@@ -8,7 +8,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Peacekeepers_Peacekeepers_Warning_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>スカウトから奇妙な 知らせが届きました。 深宇宙を 巡回する巨大な宇宙航行 ロボット艦を何隻も 発見したとのことです。
+      <Text>偵察隊から奇妙な知らせが 届きました。 深宇宙を 巡回する巨大なロボット 艦を数隻発見したとのことです。
 彼らは「我々は平和を 守る」という一つの メッセージを絶えず発信し 続けています。 そして、 現在戦争中のあらゆる 種族の艦船を攻撃し 始めています。</Text>
     </FlavorTextOption>
   </FlavorTextDef>

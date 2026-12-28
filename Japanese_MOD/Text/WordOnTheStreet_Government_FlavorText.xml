@@ -11,7 +11,7 @@
 			<Text>{PLANETNAME:1}で搾取できる美味しい 新種の動物が 見つかったんだってさ。 よかったね。</Text>
 			<Text>{PLAYERFACTIONLONG:1}は銀河一の文明だ。 もしかしたら他の銀河を 含めても。</Text>
 			<Text>{PLANETNAME:1}は美しい。 {LEADERNAME:1}にちなんだ名前に 変えるべきだと思う。</Text>
-			<Text>{PLAYERFACTIONLONG:1}で暮らせない 異星人がかわいそう。 何を逃しているか 分かってないんだから。</Text>
+			<Text>{PLAYERFACTIONLONG:1}で暮らせない 異星人がかわいそう。 ここで暮らす良さを 知らないんだから。</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -25,7 +25,7 @@
 			<Requirements>
 				<ListenerGovernment>Colonial</ListenerGovernment>
 			</Requirements>
-			<Text>ここ{PLANETNAME:1}は本当に気に 入ってる。 手つかずの自然が 残っていて。 次の丘の向こうに 何があるか 分からないのもいい。</Text>
+			<Text>ここ{PLANETNAME:1}は本当に気に 入ってる。 手つかずの自然が 残ってるからね。 次の丘の向こうに 何があるか 分からないのもいい。</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -68,7 +68,7 @@
 			<Requirements>
 				<ListenerGovernment>Jihad</ListenerGovernment>
 			</Requirements>
-			<Text>早く大人になって軍団に 志願したい! {LEADERNAME:1}を讃えよ! その敵に死を!</Text>
+			<Text>早く大人になって軍隊に 志願したい! {LEADERNAME:1}を讃えよ! その敵に死を!</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -117,7 +117,7 @@
 			<Requirements>
 				<ListenerGovernment>Federation</ListenerGovernment>
 			</Requirements>
-			<Text>{PLAYERFACTIONLONG:1}の外から引っ 越してきたばかりなの。 期待以上によかったわ。 みんなとても 温かく迎えてくれて。</Text>
+			<Text>{PLAYERFACTIONLONG:1}の外から引っ 越してきたばかりなんだ。 期待以上だよ。 みんな本当に 温かく迎えてくれた。</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -152,7 +152,7 @@
 			<Requirements>
 				<ListenerGovernment>Utopian</ListenerGovernment>
 			</Requirements>
-			<Text>不満は何もない。 昔、 不満がある男の話を 聞いたことがあるが、 その後どこかへ 行ってしまった。 よかった。</Text>
+			<Text>不満は何もない。 前に、 不満をこぼしていた 男がいたが、 その後どこかへ 行ってしまった。 よかった。</Text>
 		</FlavorTextOption>
 
 	</FlavorTextDef>
@@ -178,7 +178,7 @@
 			<Requirements>
 				<ListenerGovernment>Colonial</ListenerGovernment>
 			</Requirements>
-			<Text>植民ばかりに力を 入れていることの問題は、 人をただの数字だと 思っていることだ。 本物の人生があちこちに 振り回されているんだぞ!</Text>
+			<Text>植民ばかり優先して、 人を数字でしか 見ていないのが問題だ。 一人ひとりに 生活があるのに、 あちこちに 移されてるんだぞ!</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -315,7 +315,7 @@
 			<Text>{LEADERNAME:1}を支持しているけど、 そうしているのは 私だけみたいな気がする。</Text>
 			<Text>{PLANETNAME:1}はひどい有様だ! 政府は優先順位を 間違えている。 誰のせいなんだ?</Text>
 			<Text>{PLANETNAME:1}は醜悪だ。 {LEADERNAME:1}にちなんだ名前に 変えるべきだと思う。</Text>
-			<Text>{PLAYERFACTIONLONG:1}ではうまくいっていない。 そう思っているのは 私だけじゃない!</Text>
+			<Text>{PLAYERFACTIONLONG:1}の現状はうまくいっていない。 そう思っているのは 私だけじゃない!</Text>
 			<Text>この果てしない事故や 災害はもう長く 続きすぎだ。 誰かが止めなきゃ。</Text>
 		</FlavorTextOption>
 
@@ -379,7 +379,7 @@
 			<Requirements>
 				<ListenerGovernment>Oligarchy</ListenerGovernment>
 			</Requirements>
-			<Text>本当に思っていることを 話してもいいけど、 どうせ 記事にはしないでしょう。</Text>
+			<Text>どうせ 記事にできないだろうから、 本音は黙っておくよ。</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -442,7 +442,7 @@
 			<Requirements>
 				<ListenerGovernment>Theocracy</ListenerGovernment>
 			</Requirements>
-			<Text>{LEADERNAME:1}は弱い。 天に選ばれようが 選ばれまいが、 変化の時だ。 別の者が選ばれればいい。</Text>
+			<Text>{LEADERNAME:1}は弱い。 天に選ばれようが 選ばれまいが、 そろそろ交代の時だ。 別の者を選べばいい。</Text>
 		</FlavorTextOption>
 
 		<FlavorTextOption>
@@ -456,7 +456,7 @@
 			<Requirements>
 				<ListenerGovernment>Utopian</ListenerGovernment>
 			</Requirements>
-			<Text>全てが完璧で良くて、 それは良いことで、 私は承認していて...... 引っ越そうかと 考えている。 全てが完璧なら、 何をすればいいの?</Text>
+			<Text>全てが完璧で良くて、 それは良いことで、 私もそう 思っていて...... 引っ越そうかと 考えている。 全てが完璧なら、 何をすればいいの?</Text>
 		</FlavorTextOption>
 
 	</FlavorTextDef>

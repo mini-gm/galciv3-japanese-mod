@@ -52,7 +52,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnshackledAbility_Desc</Label>
-    <String>合成生物の艦隊と 戦うとき、 艦船のダメージ、 機動性、 命中率が+30%。</String>
+    <String>合成生物の艦隊との 戦闘時、 +30% 艦船の 与ダメージ・機動性・ 命中率</String>
   </StringTable>
  
 </StringTableList>

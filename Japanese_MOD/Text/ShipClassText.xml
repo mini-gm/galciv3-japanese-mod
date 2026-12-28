@@ -51,7 +51,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranBomber_Dec</Label>
-    <String>ミサイルを装備した 短距離の宇宙制圧戦闘艇。</String>
+    <String>ミサイルを搭載した 短射程の制宙戦闘機。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranBomber_Name</Label>
@@ -67,7 +67,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranBomber_Dec</Label>
-    <String>ミサイルを装備した 短距離の宇宙制圧戦闘艇。</String>
+    <String>ミサイルを搭載した 短射程の制宙戦闘機。</String>
   </StringTable>
   <StringTable>
     <Label>TerranGuardian_Name</Label>
@@ -75,7 +75,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranGuardian_Dec</Label>
-    <String>キネティック系の 攻撃手段を装備した 短距離の宇宙制圧戦闘艇。</String>
+    <String>キネティック兵器を 搭載した短射程の 制宙戦闘機。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranGuardian_Name</Label>
@@ -91,7 +91,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranGuardian_Dec</Label>
-    <String>キネティック系の 攻撃手段を装備した 短距離の宇宙制圧戦闘艇。</String>
+    <String>キネティック兵器を 搭載した短射程の 制宙戦闘機。</String>
   </StringTable>
   <StringTable>
     <Label>TerranKnight_Name</Label>
@@ -175,7 +175,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranDefender_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
   <StringTable>
     <Label>TerranDefender_Dec</Label>
@@ -191,7 +191,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranDefender_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranDefender_Dec</Label>
@@ -199,7 +199,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranDefenderL_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
   <StringTable>
     <Label>TerranDefenderL_Dec</Label>
@@ -207,7 +207,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AITerranDefenderL_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
   <StringTable>
     <Label>AITerranDefenderL_Dec</Label>
@@ -219,7 +219,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranGunboat_Name</Label>
@@ -227,7 +227,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>TerranGunboatL_Name</Label>
@@ -243,7 +243,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>TerranFury_Name</Label>
@@ -363,7 +363,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranFrigate_Name</Label>
@@ -371,7 +371,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>TerranFrigateL_Name</Label>
@@ -395,7 +395,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseTerranFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>TerranPaladin_Name</Label>
@@ -419,7 +419,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranCruiser_Name</Label>
@@ -427,7 +427,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>TerranCruiserL_Name</Label>
@@ -499,7 +499,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranBattleship_Name</Label>
@@ -507,7 +507,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>TerranBattleshipL_Name</Label>
@@ -555,7 +555,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranAvatar_Name</Label>
@@ -563,7 +563,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTerranAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>TerranAvatarL_Name</Label>
@@ -691,7 +691,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
   <StringTable>
     <Label>TerranConstructor_Name</Label>
@@ -711,11 +711,11 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranUnitTransport_Name</Label>
-    <String>ユニット輸送船</String>
+    <String>ユニット輸送艦</String>
   </StringTable>
   <StringTable>
     <Label>TerranUnitTransport_Dec</Label>
-    <String>重要な市民を惑星間で 輸送するために [BR]使用する、 非武装の輸送船。</String>
+    <String>重要な市民を惑星間で 運ぶための、 [BR]非武装の輸送艦。</String>
   </StringTable>
   <StringTable>
     <Label>TerranWorkerShip_Name</Label>
@@ -723,7 +723,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranWorkerShip_Dec</Label>
-    <String>目標の惑星に100の 社会生産を届ける。</String>
+    <String>目標の惑星に100 社会生産を供給する。</String>
   </StringTable>
   <StringTable>
     <Label>TerranEngineerShip_Name</Label>
@@ -755,7 +755,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranCommandShip_Dec</Label>
-    <String>司令官が指揮を 執る指揮艦は、 艦隊内のすべての艦船に 艦隊全体のボーナスを 与える。</String>
+    <String>司令官が乗艦した 指揮艦は、 艦隊内の全艦船に ボーナスを与える。</String>
   </StringTable>
   <StringTable>
     <Label>TerranFlagship_Name</Label>
@@ -763,7 +763,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranFlagship_Dec</Label>
-    <String>提督が艦隊を 率いる旗艦は、 艦隊内のすべての艦船に 強力な艦隊全体の ボーナスを与える。</String>
+    <String>提督が率いる旗艦は、 艦隊内の全艦船に 強力なボーナスを与える。</String>
   </StringTable>
   <StringTable>
     <Label>TerranStarSurferShip_Name</Label>
@@ -803,7 +803,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranExterminatorShip_Dec</Label>
-    <String>指揮艦を胞子船に変換し、 [BR]防衛されていない惑星の [BR]全人口を一掃できます。</String>
+    <String>指揮艦を胞子艦に 改造する。 [BR]胞子艦は 防衛されていない惑星の [BR]全住民を一掃できる。</String>
   </StringTable>
   <StringTable>
     <Label>TerranFreighter_Name</Label>
@@ -819,15 +819,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
   <StringTable>
     <Label>TerranSporeShip_Name</Label>
-    <String>スポア</String>
+    <String>胞子艦</String>
   </StringTable>
   <StringTable>
     <Label>TerranSporeShip_Dec</Label>
-    <String>胞子船。 犠牲にすることで、 無防備な惑星の 人口をすべて消し去る。</String>
+    <String>胞子艦。 艦を犠牲にすることで、 無防備な惑星の全住民を 一掃する。</String>
   </StringTable>
   <StringTable>
     <Label>TerranDroneCarrier_Name</Label>
@@ -835,7 +835,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranDroneCarrier_Dec</Label>
-    <String>敵の支援艇を探し出して 破壊する、 高速で 強力なドローン迎撃機を 搭載する。</String>
+    <String>敵の支援艦を探し出して 破壊する、 高速で 強力な迎撃ドローンを 搭載する。</String>
   </StringTable>
   <StringTable>
     <Label>TerranBeamSupport_Name</Label>
@@ -891,7 +891,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TerranStartingColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranScout_Name</Label>
@@ -911,7 +911,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranDefender_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranDefender_Dec</Label>
@@ -923,7 +923,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranSurvey_Name</Label>
@@ -939,7 +939,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranOverlord_Name</Label>
@@ -955,7 +955,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
   <StringTable>
     <Label>AwardTerranConstructor_Name</Label>
@@ -979,7 +979,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardTerranTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
   <StringTable>
     <Label>TutorialTerranStartingScout_Name</Label>
@@ -1003,7 +1003,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TutorialTerranStartingColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
   <StringTable>
     <Label>TutorialTerranStartingCutter_Name</Label>
@@ -1107,7 +1107,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignTerranTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignTerranCruiser_Name</Label>
@@ -1115,7 +1115,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignTerranCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignTerranRanger_Name</Label>
@@ -1283,7 +1283,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginDroneInterceptor_Dec</Label>
-    <String>遠隔操縦式で接近戦向けの 設計。 敵の支援艦を探知して 破壊する。</String>
+    <String>遠隔操縦式で接近戦向けの 設計。 敵の支援船を探し出して 破壊する。</String>
   </StringTable>
   <StringTable>
     <Label>DrenginGuardianFighter_Name</Label>
@@ -1315,7 +1315,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginDefender_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeDrenginDefender_Name</Label>
@@ -1323,15 +1323,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDrenginDefender_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>DrenginDefenderL_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>AIDrenginDefenderL_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>DrenginGunboat_Name</Label>
@@ -1407,7 +1407,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginFrigate_Name</Label>
-    <String>トーター</String>
+    <String>トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeDrenginFrigate_Name</Label>
@@ -1415,15 +1415,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginFrigateL_Name</Label>
-    <String>トーター</String>
+    <String>トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>DrenginFrigateP_Name</Label>
-    <String>トーター</String>
+    <String>トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDrenginFrigate_Name</Label>
-    <String>トーター</String>
+    <String>トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>DrenginPaladin_Name</Label>
@@ -1455,7 +1455,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginDestroyer_Name</Label>
-    <String>監督官</String>
+    <String>オーバーシーア</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeDrenginDestroyer_Name</Label>
@@ -1463,15 +1463,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginDestroyerL_Name</Label>
-    <String>監督官</String>
+    <String>オーバーシーア</String>
   </StringTable>
   <StringTable>
     <Label>DrenginDestroyerP_Name</Label>
-    <String>監督官</String>
+    <String>オーバーシーア</String>
   </StringTable>
   <StringTable>
     <Label>DrenginDestroyerD_Name</Label>
-    <String>監督官</String>
+    <String>オーバーシーア</String>
   </StringTable>
   <StringTable>
     <Label>DrenginBattleship_Name</Label>
@@ -1567,7 +1567,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DrenginAssaultCarrier_Name</Label>
-    <String>アサイラー空母</String>
+    <String>アセイラー空母</String>
   </StringTable>
   <StringTable>
     <Label>DrenginColony_Name</Label>
@@ -1615,7 +1615,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardDrenginDefender_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>AwardDrenginGunboat_Name</Label>
@@ -1627,7 +1627,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardDrenginFrigate_Name</Label>
-    <String>トーター</String>
+    <String>トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>AwardDrenginOverlord_Name</Label>
@@ -1671,7 +1671,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginBattleship_Name</Label>
@@ -1679,23 +1679,23 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginFrigate_Name</Label>
-    <String>D.E.S. トーター</String>
+    <String>D.E.S. トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginFrigate_Name</Label>
-    <String>D.E.S. トーター D</String>
+    <String>D.E.S. トーチャラー D</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginGunboat_Name</Label>
@@ -1703,7 +1703,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginGunboat_Name</Label>
@@ -1711,7 +1711,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseDrenginGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDrenginBomber_Name</Label>
@@ -2235,7 +2235,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignAltarianCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseAltarianCruiser_Name</Label>
@@ -2243,7 +2243,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseAltarianCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignAltarianAvatar_Name</Label>
@@ -2251,7 +2251,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignAltarianAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseAltarianAvatar_Name</Label>
@@ -2259,7 +2259,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseAltarianAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>AFStartingAltarianSniper_Name</Label>
@@ -2319,7 +2319,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AFDefenseAltarianCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
   <StringTable>
     <Label>AFStartingAltarianAvatar_Name</Label>
@@ -2327,7 +2327,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AFStartingAltarianAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>AFDefenseAltarianAvatar_Name</Label>
@@ -2335,7 +2335,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AFDefenseAltarianAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumScout_Name</Label>
@@ -3087,7 +3087,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnBattleship_Name</Label>
-    <String>メーカー</String>
+    <String>メイカー</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeKrynnBattleship_Name</Label>
@@ -3095,15 +3095,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>KrynnBattleshipL_Name</Label>
-    <String>メーカー</String>
+    <String>メイカー</String>
   </StringTable>
   <StringTable>
     <Label>KrynnBattleshipP_Name</Label>
-    <String>メーカー</String>
+    <String>メイカー</String>
   </StringTable>
   <StringTable>
     <Label>KrynnBattleshipD_Name</Label>
-    <String>メーカー</String>
+    <String>メイカー</String>
   </StringTable>
   <StringTable>
     <Label>KrynnOverlord_Name</Label>
@@ -3283,7 +3283,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignKrynnGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseKrynnGunboat_Name</Label>
@@ -3291,7 +3291,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseKrynnGunboat_Dec</Label>
-    <String>キネティック兵器と装甲を 備えた、 中射程射撃手。 凶悪な艦である。</String>
+    <String>キネティック兵器と装甲を 備える中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignKrynnFrigate_Name</Label>
@@ -3307,7 +3307,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignKrynnBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseKrynnBattleship_Name</Label>
@@ -3315,7 +3315,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignDefenseKrynnBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignKrynnDreadnought_Name</Label>
@@ -3387,7 +3387,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorAssaultFighter_Name</Label>
-    <String>突撃戦闘機</String>
+    <String>アサート戦闘機</String>
   </StringTable>
   <StringTable>
     <Label>YorDroneInterceptor_Name</Label>
@@ -3679,7 +3679,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>YorConstructor_Name</Label>
-    <String>作成</String>
+    <String>ビルド</String>
   </StringTable>
   <StringTable>
     <Label>YorBasicConstructor_Name</Label>
@@ -3743,7 +3743,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardYorConstructor_Name</Label>
-    <String>作成</String>
+    <String>ビルド</String>
   </StringTable>
   <StringTable>
     <Label>AwardYorFreighter_Name</Label>
@@ -4019,7 +4019,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianDestroyer_Name</Label>
-    <String>山岳型惑星</String>
+    <String>マウンテン</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeIconianDestroyer_Name</Label>
@@ -4027,15 +4027,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianDestroyerL_Name</Label>
-    <String>山岳型惑星</String>
+    <String>マウンテン</String>
   </StringTable>
   <StringTable>
     <Label>IconianDestroyerP_Name</Label>
-    <String>山岳型惑星</String>
+    <String>マウンテン</String>
   </StringTable>
   <StringTable>
     <Label>IconianDestroyerD_Name</Label>
-    <String>山岳型惑星</String>
+    <String>マウンテン</String>
   </StringTable>
   <StringTable>
     <Label>IconianBattleship_Name</Label>
@@ -4379,7 +4379,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanRanger_Name</Label>
-    <String>オウス</String>
+    <String>オース</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeThalanRanger_Name</Label>
@@ -4387,15 +4387,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ThalanRangerL_Name</Label>
-    <String>オウス</String>
+    <String>オース</String>
   </StringTable>
   <StringTable>
     <Label>ThalanRangerP_Name</Label>
-    <String>オウス</String>
+    <String>オース</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseThalanRanger_Name</Label>
-    <String>オウス</String>
+    <String>オース</String>
   </StringTable>
   <StringTable>
     <Label>ThalanFrigate_Name</Label>
@@ -4711,11 +4711,11 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>PirateGuardian_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>AIDefensePirateGuardian_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>PirateKnight_Name</Label>
@@ -4803,7 +4803,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TutorialPirateStartingGuardian_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>TutorialPirateStartingFrigate_Name</Label>
@@ -4811,7 +4811,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TutorialPirateStartingFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>PirateStartingSniper_Name</Label>
@@ -4835,7 +4835,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MegaPirateFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>MegaPirateOverlord_Name</Label>
@@ -5147,7 +5147,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiFortress_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeSnathiFortress_Name</Label>
@@ -5155,15 +5155,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiFortressL_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
   <StringTable>
     <Label>SnathiFortressP_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
   <StringTable>
     <Label>SnathiFortressD_Name</Label>
-    <String>報復</String>
+    <String>リトリビューション</String>
   </StringTable>
   <StringTable>
     <Label>SnathiDreadnought_Name</Label>
@@ -5355,7 +5355,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanGuardianFighter_Dec</Label>
-    <String>小さいが頑丈なこの ドローンは、 支援船を最後まで 守り抜く。</String>
+    <String>小さいが頑丈なこの ドローンは、 支援艦を最後まで 守り抜く。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeArceanSurvey_Name</Label>
@@ -5419,11 +5419,11 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ArceanGunboat_Name</Label>
-    <String>メース</String>
+    <String>メイス</String>
   </StringTable>
   <StringTable>
     <Label>ArceanGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeArceanGunboat_Name</Label>
@@ -5431,19 +5431,19 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>ProtoTypeArceanGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanGunboatL_Name</Label>
-    <String>メース</String>
+    <String>メイス</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseArceanGunboat_Name</Label>
-    <String>メース</String>
+    <String>メイス</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseArceanGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>ArceanFury_Name</Label>
@@ -5735,11 +5735,11 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AwardArceanGunboat_Name</Label>
-    <String>メース</String>
+    <String>メイス</String>
   </StringTable>
   <StringTable>
     <Label>AwardArceanGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>AwardArceanSurvey_Name</Label>
@@ -5987,7 +5987,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianRanger_Name</Label>
-    <String>スケル</String>
+    <String>スキール</String>
   </StringTable>
   <StringTable>
     <Label>ProtoTypeTorianRanger_Name</Label>
@@ -5995,15 +5995,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>TorianRangerL_Name</Label>
-    <String>スケル</String>
+    <String>スキール</String>
   </StringTable>
   <StringTable>
     <Label>TorianRangerP_Name</Label>
-    <String>スケル</String>
+    <String>スキール</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseTorianRanger_Name</Label>
-    <String>スケル</String>
+    <String>スキール</String>
   </StringTable>
   <StringTable>
     <Label>TorianFrigate_Name</Label>
@@ -6255,15 +6255,15 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CampaignTorianBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignTorianFrigate_Name</Label>
-    <String>D.E.S. トーター</String>
+    <String>D.E.S. トーチャラー</String>
   </StringTable>
   <StringTable>
     <Label>CampaignTorianFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>CampaignTorianGunboat_Name</Label>
@@ -6327,7 +6327,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthFreighter_Name</Label>
@@ -6351,7 +6351,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignUnitedEarthGuardian_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignUnitedEarthGuardian_Dec</Label>
@@ -6359,7 +6359,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignAIDefenseUnitedEarthGuardian_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignAIDefenseUnitedEarthGuardian_Dec</Label>
@@ -6371,7 +6371,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignUnitedEarthGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignAIDefenseUnitedEarthGunboat_Name</Label>
@@ -6379,7 +6379,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignAIDefenseUnitedEarthGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignUnitedEarthFrigate_Name</Label>
@@ -6395,7 +6395,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UnitedEarthCampaignTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
   <StringTable>
     <Label>XendarCampaignDefenseUnitedEarthSniper_Name</Label>
@@ -6643,7 +6643,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>UniversalUnitTransport_Dec</Label>
-    <String>恐怖の王たちの復讐。</String>
+    <String>ドレッドロードの復讐。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordScout_Name</Label>
@@ -6659,7 +6659,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordSniper_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordSniper_Name</Label>
@@ -6667,7 +6667,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordSniper_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordGuardian_Name</Label>
@@ -6675,7 +6675,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordGuardian_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordGuardian_Name</Label>
@@ -6683,7 +6683,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordGuardian_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordKnight_Name</Label>
@@ -6691,7 +6691,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordKnight_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordKnight_Name</Label>
@@ -6699,7 +6699,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordKnight_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordAssaultFighter_Name</Label>
@@ -6707,7 +6707,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordAssaultFighter_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordDroneInterceptor_Name</Label>
@@ -6715,7 +6715,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordDroneInterceptor_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordGuardianFighter_Name</Label>
@@ -6723,7 +6723,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordGuardianFighter_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordCutter_Name</Label>
@@ -6731,7 +6731,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordCutter_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordCutter_Name</Label>
@@ -6739,7 +6739,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordCutter_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordGunboat_Name</Label>
@@ -6747,7 +6747,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordGunboat_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordGunboat_Name</Label>
@@ -6755,7 +6755,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordGunboat_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordFury_Name</Label>
@@ -6763,7 +6763,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordFury_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordFury_Name</Label>
@@ -6771,7 +6771,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AIDefenseDreadLordFury_Dec</Label>
-    <String>恐怖の王たちの拳。</String>
+    <String>ドレッドロードの拳。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordCorvette_Name</Label>
@@ -6851,7 +6851,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordAvatar_Dec</Label>
-    <String>恐怖の王たちの復讐。</String>
+    <String>ドレッドロードの復讐。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordDreadnought_Name</Label>
@@ -6859,7 +6859,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordDreadnought_Dec</Label>
-    <String>恐怖の王たちの復讐。</String>
+    <String>ドレッドロードの復讐。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordTitan_Name</Label>
@@ -6867,7 +6867,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordTitan_Dec</Label>
-    <String>恐怖の王たちの復讐。</String>
+    <String>ドレッドロードの復讐。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordTransport_Name</Label>
@@ -6875,7 +6875,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordTransport_Dec</Label>
-    <String>恐怖の王たちの復讐。</String>
+    <String>ドレッドロードの復讐。</String>
   </StringTable>
   <StringTable>
     <Label>DreadLordStartingScout_Name</Label>
@@ -6891,7 +6891,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>DreadLordStartingExplorer_Dec</Label>
-    <String>恐怖の王たちの爪。</String>
+    <String>ドレッドロードの爪。</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterScout_Name</Label>
@@ -6899,7 +6899,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterScout_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterGuardian_Name</Label>
@@ -6907,7 +6907,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterGuardian_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterAssaultFighter_Name</Label>
@@ -6915,7 +6915,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterAssaultFighter_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterDroneInterceptor_Name</Label>
@@ -6923,7 +6923,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterDroneInterceptor_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterGuardianFighter_Name</Label>
@@ -6931,7 +6931,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterGuardianFighter_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterGunboat_Name</Label>
@@ -6971,7 +6971,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>StartingSpaceMonsterFrigate_Dec</Label>
-    <String>少年宇宙怪獣</String>
+    <String>幼生の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterStartingGuardian_Name</Label>
@@ -6979,7 +6979,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SpaceMonsterStartingGuardian_Dec</Label>
-    <String>幼児宇宙怪獣</String>
+    <String>幼体の宇宙怪獣</String>
   </StringTable>
   <StringTable>
     <Label>PeacekeeperSniper_Name</Label>
@@ -7091,7 +7091,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip05_Dec</Label>
-    <String>傭兵ランソの偵察船。 海賊を撃退する。</String>
+    <String>傭兵ランソの偵察船。 海賊を寄せつけない。</String>
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip06_Name</Label>
@@ -7107,7 +7107,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip07_Dec</Label>
-    <String>傭兵シザー・セインの 遠望偵察船。</String>
+    <String>傭兵シザー・セインの、 広いセンサー範囲を 持つ偵察船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip08_Name</Label>
@@ -7227,7 +7227,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip22_Dec</Label>
-    <String>傭兵王子ヴィチュリアンの [BR]小型でビーム耐性に 優れた軍艦。</String>
+    <String>傭兵ヴィトゥリアン王子の [BR]ビーム耐性に優れた 小型軍艦。</String>
   </StringTable>
   <StringTable>
     <Label>Tier1MercenaryShip23_Name</Label>
@@ -7307,7 +7307,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip06_Dec</Label>
-    <String>傭兵ジョンディ・イアンス 博士の [BR]プリカーサー 研究科学船。</String>
+    <String>傭兵ジョンディ・イアンズ 博士の [BR]プリカーサー研究船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip07_Name</Label>
@@ -7315,7 +7315,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip07_Dec</Label>
-    <String>傭兵審問官の [BR]支持率上昇惑星支援船。</String>
+    <String>傭兵審問官の、 [BR]惑星の支持率を 高める支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip08_Name</Label>
@@ -7323,7 +7323,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip08_Dec</Label>
-    <String>傭兵カリ・ダトゥンの [BR]経済促進惑星支援船。</String>
+    <String>傭兵カリ・ダトゥンの、 [BR]惑星の経済を 活性化させる支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip09_Name</Label>
@@ -7331,7 +7331,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip09_Dec</Label>
-    <String>傭兵メルキウル・サヴァンテの[BR]研究促進惑星支援船。</String>
+    <String>傭兵メルキウル・サヴァンテの、 [BR]惑星の研究を 促進する支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip10_Name</Label>
@@ -7339,7 +7339,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip10_Dec</Label>
-    <String>傭兵グフスクの [BR]影響力増大惑星支援船。</String>
+    <String>傭兵グースクの、 [BR]惑星の影響力を 高める支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip11_Name</Label>
@@ -7347,7 +7347,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip11_Dec</Label>
-    <String>傭兵マスター・オブ・タンガスの[BR]影響力増大惑星支援船。</String>
+    <String>傭兵マスター・オブ・タンの、 [BR]惑星の影響力を 高める支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip12_Name</Label>
@@ -7363,7 +7363,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip13_Dec</Label>
-    <String>傭兵キプリアトの ザ・ラッシュの、 捕捉しにくいビーム軍艦。</String>
+    <String>傭兵キプリアトの ラッシュが操る、 捕捉しにくいビーム軍艦。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip14_Name</Label>
@@ -7427,7 +7427,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip21_Dec</Label>
-    <String>回避力と命中精度が 強化された [BR]傭兵 ストラッフォード・リートの[BR]支援船。</String>
+    <String>傭兵ストラッフォード・リートの[BR]回避力と命中率を[BR]強化する支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier2MercenaryShip22_Name</Label>
@@ -7523,7 +7523,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier3MercenaryShip09_Dec</Label>
-    <String>傭兵フロックリーダー・ジャットの[BR]詰め込み過ぎの空母。</String>
+    <String>傭兵フロックリーダー・ジャットの[BR]満載の空母。</String>
   </StringTable>
   <StringTable>
     <Label>Tier3MercenaryShip10_Name</Label>
@@ -7603,7 +7603,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Tier3MercenaryShip19_Dec</Label>
-    <String>傭兵ケルピー・ウィットクの[BR]速度と航続距離を増強した支援船。</String>
+    <String>傭兵ケルピー・ウィットクの[BR]速度と航続距離を増強する支援船。</String>
   </StringTable>
   <StringTable>
     <Label>Tier3MercenaryShip20_Name</Label>
@@ -7643,6 +7643,6 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>CommandShip_Dec</Label>
-    <String>コマンダーが 指揮する艦船。 所属する艦隊全体に ボーナスを与える。</String>
+    <String>司令官が指揮する艦船。 所属する艦隊全体に ボーナスを与える。</String>
   </StringTable>
 </StringTableList>

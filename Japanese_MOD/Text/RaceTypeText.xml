@@ -28,7 +28,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>AmphibiousAbility_Dec</Label>
-    <String>水棲種族は生涯の大半を 深海で過ごし、 複数の水棲専用技術を 利用できる。 ゲーム序盤から ペナルティなしで 海洋惑星に植民でき、 各技術時代ごとに 水タイルを1つ追加で テラフォームできる。</String>
+    <String>水生種族は生涯の大半を 深海で過ごし、 複数の水生種族専用技術を 利用できる。 序盤から海洋惑星を ペナルティなしで コロニー化でき、 各テクノロジー時代に水の タイルを追加で 1つテラフォーミングできる。</String>
   </StringTable>
  
   <StringTable>
@@ -54,7 +54,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SyntheticLife_Dec</Label>
-    <String>合成生物はロボットの 生命体で、 生存に食料を必要とせず、 さまざまな環境で 活動できる。 柔らかい有機生命体の 種族と違い、 合成生物は人口を 製造するので、 ほぼ際限なく 増えることができる。 全員が「銀河を 支配する」という 目的意識を持って 造られているため、 士気は彼らにとって何の 意味もない。</String>
+    <String>合成生物は ロボット生命体で、 生きるために食料を 必要とせず、 さまざまな環境で 活動できる。 柔らかい有機生命体と 違い、 自分たちの仲間を 製造できるため、 ほぼ際限なく数を 増やせる。 全員が銀河を 支配するという共通の 目的を持って 造られているため、 士気は彼らにとって何の 意味もない。</String>
   </StringTable>
  
 </StringTableList>

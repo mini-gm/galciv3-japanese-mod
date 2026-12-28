@@ -36,7 +36,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>APMission1_AltarianPrecursorHistory2_ShortDec</Label>
-    <String>軍事生産と軍務を強化する</String>
+    <String>軍事生産と兵士の 戦闘能力を高める</String>
   </StringTable>
   <StringTable>
     <Label>APMission1_AltarianDarkEnergeyReseach_Name</Label>
@@ -64,7 +64,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>APMission1_AltarianOrbitalSpecialization1_ShortDec</Label>
-    <String>宇宙港の製造を増やす。</String>
+    <String>宇宙港の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>APMission1_AltarianLogisticalOptimization3_ShortDec</Label>

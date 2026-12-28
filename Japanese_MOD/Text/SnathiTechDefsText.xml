@@ -88,7 +88,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiSlaveringRecycling_ShortDec</Label>
-    <String>食料生産と人口の成長を 強化する</String>
+    <String>食料生産を増やし、 人口増加を促す</String>
   </StringTable>
   <StringTable>
     <Label>SnathiSlaveringRecycling_Dec</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiScavengingSpecialization1_Dec</Label>
-    <String>回収した敵の 艦船をいくつか慎重に 分解すると、 楽しい新技をいくつか 学べることが分かった。 これで研究の倍率が 大きく上がるはずだ。</String>
+    <String>回収した敵の 艦船をいくつか慎重に 分解すれば、 面白い新技術をいくつか 学べると分かった。 これで研究が大幅に 速まるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>SnathiScavengingSpecialization2_Name</Label>
@@ -152,7 +152,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiScavengingSpecialization3_Dec</Label>
-    <String>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する新しく刺激的な 方法を見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</String>
+    <String>クルーたちは、 スカベンジした艦船を 記録的な速さで 修理する画期的な方法を 見つけた。 おまけに、 自分たちの艦船の修理も 効率的になった。</String>
   </StringTable>
   <StringTable>
     <Label>SnathiCreativeRecycling_Name</Label>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiCreativeRecycling_Dec</Label>
-    <String>艦隊は敵の艦船の スカベンジにすっかり 熟達し、 それらの艦船を リサイクルするより良い 方法を見つけた。 これにより、 すべてのコロニーで製造が 大幅に向上した。</String>
+    <String>艦隊は敵艦の スカベンジにすっかり 熟達し、 回収した 艦をよりうまく再利用する 方法も見つけた。 これにより、 すべてのコロニーの 製造能力が大幅に 向上した。</String>
   </StringTable>
   <StringTable>
     <Label>SnathiUltimateScavengers_Name</Label>
@@ -176,7 +176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>SnathiUltimateScavengers_Dec</Label>
-    <String>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は全期間で 最高に達している。</String>
+    <String>艦隊は、 艦船を 無力化するにはどこを 狙えばよいかを正確に 学んだ。 その結果、 スカベンジ率は過去最高に 達した。</String>
   </StringTable>
   <StringTable>
     <Label>SnathiVicious_Name</Label>

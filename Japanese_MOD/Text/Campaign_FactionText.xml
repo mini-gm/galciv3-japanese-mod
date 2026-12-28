@@ -17,7 +17,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Arcea_FACTION_TERRAN_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
  
   <StringTable>
@@ -27,7 +27,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Arcea_FACTION_TERRAN_LeaderDec</Label>
-    <String>DL ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
+    <String>D.L. ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
   </StringTable>
  
   <StringTable>
@@ -98,7 +98,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Arcea_FACTION_DRENGIN_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
   <StringTable>
@@ -113,7 +113,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Contingency_FACTION_TERRAN_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
  
   <StringTable>
@@ -192,7 +192,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Contingency_FACTION_DRENGIN_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
   <StringTable>
@@ -212,7 +212,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Contingency_FACTION_THALAN_Dec</Label>
-    <String>セイラン・コンティンジェンシーは、 彼らが「テランの聖戦」と 呼ぶものを止めるため、 別の宇宙からやって来た。 彼らは、 この聖戦を放置すれば 宇宙の破滅につながると 信じている。</String>
+    <String>セイラン・コンティンジェンシーは、 彼らが「テランの 十字軍」と呼ぶものを 止めるため、 別の宇宙からやって来た。 この十字軍を放置すれば 宇宙の破滅につながると 信じている。</String>
   </StringTable>
  
   <StringTable>
@@ -254,7 +254,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_TERRAN_LeaderName</Label>
-    <String>DL ブラッドリー</String>
+    <String>D.L. ブラッドリー</String>
   </StringTable>
  
   <StringTable>
@@ -264,7 +264,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_TERRAN_LeaderDec</Label>
-    <String>DL ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
+    <String>D.L. ブラッドリーは、 テラン同盟第1艦隊の 悪名高き司令官である。 彼はポケット宇宙から、 銀河を永遠に 変えることになる謎の アーティファクトを 持ち帰った。</String>
   </StringTable>
  
   <StringTable>
@@ -333,7 +333,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_DRENGIN_StartupTraitsDescription</Label>
-    <String>ドレンジンの兵士は 地上戦闘において 猛烈な[BR]戦闘力を発揮し、 宙軍艦艇は堅牢さで 有名だ。 [BR]軍事的な製造能力も 驚異的だが、 ドレンジンの[BR]コロニーは 時として不満に 悩まされる。 [BR]彼らの名高き創意工夫の 多くは、 奴隷の[BR]反乱を 鎮圧するために 注がれているからだ。</String>
+    <String>ドレンジンの兵士は 地上戦で猛烈な[BR]戦闘力を 発揮し、 艦船は堅牢さで知られる。 [BR]軍事製造能力も高いが、 ドレンジンの [BR]コロニーでは住民の 不満が高まることもある。 [BR]彼らは名高い創意工夫の 多くを、 奴隷の[BR]反乱を 鎮圧するために 費やしている。</String>
   </StringTable>
  
   <StringTable>
@@ -373,9 +373,9 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_ALTARIAN_StartupDescription</Label>
-    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在に 触れられたと 主張する独特の歴史を 持つ。 親切で 寛大すぎるほどだが、 その独特の歴史ゆえに、 ほかの劣った種族と 接する際には少なからず 独善的にふるまいがちだ。
+    <String>アルタリアンは信仰心の 篤い種族で、 プリカーサーと 呼ばれる強大な存在が 自らの歴史に 関わっていたと主張する。 親切で 寛大すぎるほどだが、 そうした 特別な歴史ゆえに、 自分たちより劣ると 考える種族には少なからず 独善的に振る舞う。
 
-いまだ解明されていない 理由により、 アルタリアンの外見は テランとほとんど 見分けがつかない。 アルタリアンの予言は、 いつの日か同胞と 出会う日が来ると 語っていたが、 その後に何が起こるかまで 予言が語っていたのかを 知る者はほとんどいない。</String>
+理由はまだ 分かっていないが、 アルタリアンは外見では テランとほとんど 見分けがつかない。 アルタリアンには、 いつか自分たちと 血縁のある種族に 出会うという 予言があった。 その先に何が起きるかまで 予言されているのか、 知る者はほとんどいない。</String>
   </StringTable>
  
   <StringTable>
@@ -474,7 +474,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_KRYNN_StartupTraitsDescription</Label>
-    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事製造も 限られているため、 最も強引な改宗活動は 慎重に 検討しなければならない。</String>
+    <String>クリンは繁殖が速く、 艦船も高速で航続距離が 長いため、 領土の拡大に向いている。 ただし、 遠慮のない物言いのせいで 嫌われやすく、 軍事物資を 製造する能力にも 限りがあるため、 特に強引な改宗活動は 慎重に 検討しなければならない。</String>
   </StringTable>
  
   <StringTable>
@@ -514,14 +514,14 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Return_FACTION_YOR_StartupDescription</Label>
-    <String>ヨルは知性を 持つ人工生命体で、 もとはアイコニアンと 呼ばれる種族の 従者だった。 ドレッドロードによって 知覚を与えられたヨルは、 創造主アイコニアンに 反逆し、 彼らを 銀河から 一掃したとされる。 それ以来ヨルは 激しい異文明嫌悪に陥り、 あらゆる生物学的な 生命体を蔑んでいる。
+    <String>ヨルは知性を 持つ人工生命体で、 もとはアイコニアンと 呼ばれる種族の 従者だった。 ドレッドロードから意識を 授かったヨルは、 創造主アイコニアンに 反逆し、 彼らを 銀河から 一掃したとされる。 それ以来ヨルは 激しく異文明を嫌悪し、 あらゆる有機生命体を 蔑んでいる。
 
 長期的な計画を 立てる能力と驚くほどの 狡猾さを備えたヨルは、 有機生命体とたびたび 言葉を交わし、 交渉もする。 だが相手は、 それが 短期的な策略にすぎず、 新たな「友人」は 自分たちを含むすべての 有機生命を滅ぼすまで 決して手を緩めないことを 理解しておくべきだ。</String>
   </StringTable>
  
   <StringTable>
     <Label>Return_FACTION_YOR_StartupTraitsDescription</Label>
-    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]大規模な艦隊を 建造できる。 しかし、 彼らは[BR]極めて評判が 悪く、 友好関係を築く種族は [BR]少ない。 また、 有機種族とは異なり彼らの [BR]成長率は生産能力に 左右される。</String>
+    <String>ヨルは生産性が高く、 自己修復能力を 持つ[BR]艦船を多数建造して 大艦隊を編成できる。 [BR]しかし、 彼らは極めて評判が悪く、 [BR]友好関係を築く種族は 少ない。 有機種族と違い、 [BR]ヨルの成長率は 生産能力に左右される。</String>
   </StringTable>
  
 </StringTableList>

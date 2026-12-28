@@ -7,7 +7,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EXP4_Campaign_TerranShipStyleSet_Name</Label>
-    <String>テラン船スタイル</String>
+    <String>テラン艦船スタイル</String>
   </StringTable>
  
   <StringTable>
@@ -32,7 +32,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EXP4_M4_Campaign_TerranShipStyleSet_Name</Label>
-    <String>テラン船スタイル</String>
+    <String>テラン艦船スタイル</String>
   </StringTable>
  
   <StringTable>
@@ -42,7 +42,7 @@ xsi:noNamespaceSchemaLocation="../../../../data/Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>EXP4_Campaign_CrusadeShipStyleSet_Name</Label>
-    <String>テラン船スタイル</String>
+    <String>テラン艦船スタイル</String>
   </StringTable>
  
  

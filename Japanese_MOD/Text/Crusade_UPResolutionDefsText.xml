@@ -16,7 +16,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
 
   <StringTable>
     <Label>TechnologyOutreach_Question</Label>
-    <String>全員が現在の 研究プロジェクトを 完了すべきか?</String>
+    <String>全文明の進行中の研究を 完了させるべきか?</String>
   </StringTable>
 
   <StringTable>

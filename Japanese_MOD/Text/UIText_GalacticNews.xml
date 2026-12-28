@@ -109,7 +109,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>BottomFivePlanetApproval_NewsDescription</Label>
-    <String>ポスト倫理的苦情 ハブ「ヴァイルラント」が、 銀河で最も強圧的で 無能な政府の年次集計を 発表した。</String>
+    <String>倫理をかなぐり捨てた 苦情サイト「ヴァイルラント」が、 銀河で最も強圧的で 無能な政府の 年次ランキングを 発表した。</String>
   </StringTable>
  
   <StringTable>
@@ -154,7 +154,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>TopFiveCivProduction_NewsDescription</Label>
-    <String>ルークレ研究所が銀河で 最も熱い経済の集計を 発表し、 利用者にさらなる 投資機会を提供した。</String>
+    <String>ルクレ研究所が銀河で最も 活況を呈する経済圏を 発表し、 利用者にさらなる 投資機会を提供した。</String>
   </StringTable>
  
   <StringTable>

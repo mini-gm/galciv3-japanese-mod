@@ -43,7 +43,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>セイラン・コンティンジェンシーは、 我々が ポケット宇宙にいた間、 地球を 解放させてはならないとかつての同盟者たちを説得して回っていたらしい。
 
-小規模な部隊を率いて タリス星系へ向かい、 いずれにせよ彼らと 決着をつけてくれ。</Text>
+小規模な部隊を率いて タリス星系へ向かい、 何らかの形で彼らとの 問題に決着をつけてくれ。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -139,7 +139,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Contingency_ThalanWarningResponse2_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>我々はお前たちにとって 与しやすいほど 弱くはない。
+      <Text>我々はお前たちがたやすく 倒せるほど弱くない。
 
 お前たちを 止めるためなら、 なすべきことをなす。</Text>
     </FlavorTextOption>
@@ -177,7 +177,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
     <FlavorTextOption>
       <Text>ハイヴの交感が終わった。 お前たちが自らの運命を 変えられることを 証明する機会を 与えるべきだという結論に 至った。
 
-我々と協力して ドレンジンの波を 食い止めよ。 そうすれば、 共に未来の崩壊を 止める道が 見つかるかもしれない。</Text>
+我々と協力して ドレンジンの攻勢を 食い止めよ。 そうすれば、 共に未来の崩壊を 止める道が 見つかるかもしれない。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -189,7 +189,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Contingency_WillingToWorkTogether_Counter1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>共に戦おう。 手遅れになる前に、 お前たちが我々の警告の 真実に気づくことを 願って。</Text>
+      <Text>共に戦おう。 手遅れになる前に、 お前たちが我々の警告が 正しかったと気づくことを 願う。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

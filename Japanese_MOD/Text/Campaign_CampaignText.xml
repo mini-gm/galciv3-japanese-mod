@@ -82,12 +82,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>Campaign_Contingency_Dec</Label>
-    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 いずれにせよ、 彼らと決着をつけるときが 来た。</String>
+    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 どういう形であれ、 彼らとの問題に 決着をつけるときが来た。</String>
   </StringTable>
  
   <StringTable>
     <Label>Campaign_Contingency_ShortDec</Label>
-    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 いずれにせよ、 彼らと決着をつけるときが 来た。</String>
+    <String>セイラン・コンティンジェンシーは、 テラン第1艦隊の 帰還について何年も 前から銀河に 警告してきた。 どういう形であれ、 彼らとの問題に 決着をつけるときが来た。</String>
   </StringTable>
   <StringTable>
     <Label>Campaign_Contingency_Contingency_FACTION_TERRAN_Name</Label>

@@ -36,7 +36,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization1_ShortDec</Label>
-    <String>コロニーの製造を増やす</String>
+    <String>コロニーの製造能力を 高める</String>
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization1_Dec</Label>
@@ -52,7 +52,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization2_Dec</Label>
-    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 農場の出力を大幅に 高められた。</String>
+    <String>分子製造の技法を 使うことで、 資源や費用を追加せずに 農場の生産量を大幅に 増やせた。</String>
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization3_Name</Label>
@@ -60,11 +60,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization3_ShortDec</Label>
-    <String>コロニーの研究の出力を 増やす。</String>
+    <String>コロニーの研究力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>IconianMolecularSpecialization3_Dec</Label>
-    <String>分子製造の技法を 使うことで、 追加の資源やコストなしに 研究施設の出力を大幅に 高められた。</String>
+    <String>分子製造の技法を 使うことで、 資源や費用を追加せずに 研究施設の成果を大幅に 高められた。</String>
   </StringTable>
   <StringTable>
     <Label>IconianIndustrialReplicationTech_Name</Label>
@@ -100,7 +100,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianRoboticFarming_Dec</Label>
-    <String>従順でありながら有能な ロボットの召使いを 使うことで、 農場の出力を大幅に 高められる。</String>
+    <String>従順で有能なロボットの 働きで、 農場の生産量を大幅に 増やせる。</String>
   </StringTable>
   <StringTable>
     <Label>IconianUltimateAdaptability_Name</Label>
@@ -144,7 +144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianPrecursorTraditionSpecialization2_ShortDec</Label>
-    <String>艦船の兵站を減らす。</String>
+    <String>艦船が消費する兵站を 減らす。</String>
   </StringTable>
   <StringTable>
     <Label>IconianPrecursorTraditionSpecialization2_Dec</Label>
@@ -168,7 +168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianPrecursorMysteries_ShortDec</Label>
-    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]構築できるようになる。</String>
+    <String>プリカーサー保護 フィールドの [BR]支援モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>IconianPrecursorMysteries_Dec</Label>
@@ -180,7 +180,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IconianLivingShipsTech_ShortDec</Label>
-    <String>艦船のメンテナンスが 不要になり、 [BR]自己修復するようになる。</String>
+    <String>艦船の維持費が 不要になり、 [BR]自己修復するようになる。</String>
   </StringTable>
   <StringTable>
     <Label>IconianLivingShipsTech_Dec</Label>

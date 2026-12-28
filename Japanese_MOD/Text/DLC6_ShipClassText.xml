@@ -89,7 +89,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarGuardian_Class_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
  
   <StringTable>
@@ -109,7 +109,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIDefenseXendarGuardian_Class_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
  
   <StringTable>
@@ -164,7 +164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarGuardianFighter_Dec</Label>
-    <String>小さいが頑丈なこの ドローンは、 支援船を最後まで 守り抜く。</String>
+    <String>小さいが頑丈なこの ドローンは、 支援艦を最後まで 守り抜く。</String>
   </StringTable>
  
   <StringTable>
@@ -184,7 +184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarExplorer_Dec</Label>
-    <String>非武装だが快速で、 探検に特化している。 戦うよりも逃げるための 船だ。</String>
+    <String>非武装だが快速で、 ほぼ探検専用。 戦闘よりも走り回るのに 向いた艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -229,7 +229,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarDefender_Class_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
  
   <StringTable>
@@ -249,7 +249,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIDefenseXendarDefender_Class_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
  
   <StringTable>
@@ -259,7 +259,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarDefenderL_Class_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
  
   <StringTable>
@@ -269,7 +269,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIXendarDefenderL_Class_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
  
   <StringTable>
@@ -284,7 +284,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -294,7 +294,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtoTypeXendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -314,7 +314,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIDefenseXendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -464,7 +464,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -474,7 +474,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtoTypeXendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -504,7 +504,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AIDefenseXendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -534,7 +534,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
  
   <StringTable>
@@ -544,7 +544,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtoTypeXendarCruiser_Dec</Label>
-    <String>大型の ビーム戦闘 プラットフォーム。 宇宙空間を 死をもたらすきらめく色で 満たす。</String>
+    <String>大型のビーム戦闘艦。 きらめく光で宇宙を彩り、 その光を浴びた敵に 死をもたらす。</String>
   </StringTable>
  
   <StringTable>
@@ -634,7 +634,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
  
   <StringTable>
@@ -644,7 +644,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtoTypeXendarBattleship_Dec</Label>
-    <String>大型キネティック戦闘 プラット[BR]フォーム。 嫌いな対象に大量の [BR]キネティックを与える。</String>
+    <String>大型キネティック戦闘艦。 [BR]気に入らない相手には 膨大な[BR]運動エネルギーを 叩き込む。</String>
   </StringTable>
  
   <StringTable>
@@ -704,7 +704,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
  
   <StringTable>
@@ -714,7 +714,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>ProtoTypeXendarAvatar_Dec</Label>
-    <String>ビーム戦闘設計の 巨大艦艇。 他の艦と相性が悪い。</String>
+    <String>ビーム戦闘用に設計された 巨大艦艇。 相手が誰だろうと 手加減しない。</String>
   </StringTable>
  
   <StringTable>
@@ -874,7 +874,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
  
   <StringTable>
@@ -899,12 +899,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarEarthUnitTransport_Class_Name</Label>
-    <String>ユニット輸送船</String>
+    <String>ユニット輸送艦</String>
   </StringTable>
  
   <StringTable>
     <Label>XendarEarthUnitTransport_Dec</Label>
-    <String>重要な市民を惑星間で 輸送するために [BR]使用する、 非武装の輸送船。</String>
+    <String>重要な市民を惑星間で 運ぶための、 [BR]非武装の輸送艦。</String>
   </StringTable>
  
   <StringTable>
@@ -914,7 +914,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
  
   <StringTable>
@@ -934,7 +934,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarDroneCarrier_Dec</Label>
-    <String>敵の支援艇を探し出して 破壊する、 高速で 強力なドローン迎撃機を 搭載する。</String>
+    <String>敵の支援艦を探し出して 破壊する、 高速で 強力な迎撃ドローンを 搭載する。</String>
   </StringTable>
  
   <StringTable>
@@ -1004,7 +1004,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarStartingColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
  
   <StringTable>
@@ -1029,7 +1029,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarDefender_Class_Name</Label>
-    <String>防衛</String>
+    <String>防衛艦</String>
   </StringTable>
  
   <StringTable>
@@ -1044,7 +1044,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -1084,7 +1084,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarColony_Dec</Label>
-    <String>離れた惑星に 植民するための装備の、 大型だが脆弱な船。</String>
+    <String>遠方の惑星を コロニー化する装備を 備えた、 大型だが脆い艦船。</String>
   </StringTable>
  
   <StringTable>
@@ -1114,12 +1114,12 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>AwardXendarTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
  
   <StringTable>
     <Label>XendarCampaignXendarGuardian_Class_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
  
   <StringTable>
@@ -1129,7 +1129,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignAIDefenseXendarGuardian_Class_Name</Label>
-    <String>守護</String>
+    <String>ガーディアン</String>
   </StringTable>
  
   <StringTable>
@@ -1144,7 +1144,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignXendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -1154,7 +1154,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignAIDefenseXendarGunboat_Dec</Label>
-    <String>キネティック兵器と装甲で 固めた中距離の撃ち手。 実に凶悪な艦だ。</String>
+    <String>キネティック兵器と装甲で 固めた中距離砲艦。 実に凶悪な艦だ。</String>
   </StringTable>
  
   <StringTable>
@@ -1164,7 +1164,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignXendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -1174,7 +1174,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignAIDefenseXendarFrigate_Dec</Label>
-    <String>中型キネティック戦艦。 [BR]スラッグスローワーが 大型化すれば、 スラッグも大型化する。</String>
+    <String>キネティック兵器を備えた 中型艦。 [BR]砲が大きければ、 弾も大きくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -1184,7 +1184,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>XendarCampaignTransport_Dec</Label>
-    <String>非友好的な惑星への 侵攻のための[BR]兵士と 車両を満載した、 大型だが脆弱な船。</String>
+    <String>兵士と車両を満載した、 大型だが脆い艦船。 [BR]敵対する惑星への 侵攻用に建造された。</String>
   </StringTable>
  
 </StringTableList>

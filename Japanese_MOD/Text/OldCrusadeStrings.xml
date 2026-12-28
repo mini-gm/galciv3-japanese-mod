@@ -39,7 +39,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterIndustrialSpecialization2_Dec</Label>
-    <String>微小重力下での計算に 抵抗のない候補者を 見つけるよう採用活動を 改めれば、 より速く、 より有能なエンジニアが 得られるはずだ。</String>
+    <String>微小重力下でも 問題なく計算できる人材を 採用すれば、 より有能で仕事の 速いエンジニアを 確保できるはずだ。</String>
   </StringTable>
   
   <StringTable>
@@ -232,7 +232,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterPlanetarySpecialization2_ShortDec</Label>
-    <String>人口の成長を高める。</String>
+    <String>人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>MasterPlanetarySpecialization2_Dec</Label>
@@ -263,7 +263,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterFarmingFocus1_Dec</Label>
-    <String>異星の土壌に 含まれる微生物は、 我々の慣れ 親しんだものとは 異なる反応を栄養素に 示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
+    <String>異星の土壌に 含まれる微生物は、 栄養素に対して我々が 見慣れた微生物とは 異なる反応を示す。 自分たちの作物を 育てるための施肥技術を 調整するのには 時間がかかったが、 それが済んだ今、 食料生産のさらなる増加が 見込める。</String>
   </StringTable>
  
   <StringTable>
@@ -276,7 +276,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterFarmingFocus_Dec</Label>
-    <String>我々が農業技術の 改良にこれほど 注目することを、 農家は時に 居心地悪く感じるーー 彼らは自分のやり方に 固執しがちなのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
+    <String>我々が農業技術の改良に 熱を入れると、 農家は時に 落ち着かなくなる。 慣れたやり方を 変えたがらないのだ。 だが食料生産能力の 向上は、 無視するにはあまりに 大きい。</String>
   </StringTable>
  
   <StringTable>
@@ -329,7 +329,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterAgriculturalMastery_Dec</Label>
-    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が 自ら収穫される光景を 初めて目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
+    <String>我々の農場はいまや、 ほぼ無尽蔵の 恵みをもたらし、 きつい作業の大半は 食料自身がこなしてくれる。 確かに、 動植物が自らを 収穫する光景を初めて 目にすると 少々ぞっとするし、 学校の 社会科見学はずいぶんやりにくくなった。</String>
   </StringTable>
  
   <StringTable>
@@ -338,7 +338,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterAgriculturalMastery2_ShortDec</Label>
-    <String>農場が人口の成長を 高める。</String>
+    <String>農場が人口増加を促す。</String>
   </StringTable>
   <StringTable>
     <Label>MasterAgriculturalMastery2_Dec</Label>
@@ -377,7 +377,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterInterstellarSpecialization2_ShortDec</Label>
-    <String>植民モジュールと 建設船モジュールの質量を 減らす。</String>
+    <String>コロニー船用モジュールと 建設船用モジュールの 質量を減らす。</String>
   </StringTable>
   <StringTable>
     <Label>MasterInterstellarSpecialization2_Dec</Label>
@@ -452,7 +452,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterIonOptimization3_Dec</Label>
-    <String>ハイパードライブは 年々効率的に、 小さくなっている。 エンジンの場所が減れば、 ほかのすべてに 使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
+    <String>ハイパードライブは 年々小型化し、 効率も上がっている。 エンジンに必要な場所が 減れば、 ほかに使える場所が増え、 考えうるあらゆる種類の 艦船に恩恵がある。</String>
   </StringTable>
  
  <StringTable>
@@ -505,7 +505,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterWarpFieldFocus3_Dec</Label>
-    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さな フィールドジェネレーターでも、 かさばる旧型と同じ効果を 得られる。</String>
+    <String>積み重ねた ハイパーフィールドの 効果を扱う経験を少し 積んだところ、 我々の積み重ね方が 非効率だったと判明した。 より小さなフィールド 発生装置でも、 かさばる旧型と同じ効果を 得られる。</String>
   </StringTable>
  
   <StringTable>
@@ -611,7 +611,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEnergyFieldFocus1_Dec</Label>
-    <String>技術者たちが、 つまみの一つを上げると センサーシステムが少し 遠くまで見通せることを 発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
+    <String>技術者たちは、 つまみを一つ回して出力を 上げると、 センサーが少し遠くまで 届くことを発見した。 今まで気づかなかったのが 少し恥ずかしい。</String>
   </StringTable>
  
   <StringTable>
@@ -692,7 +692,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterSensorMastery_Dec</Label>
-    <String>センサーの視界範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
+    <String>センサーの探知範囲がこれ 以上広がることはないだろう。 この宇宙を出て別の宇宙に 行くまでは。 だが、 効率を少し 高めることなら 確実にできる。</String>
   </StringTable>
  
   <StringTable>
@@ -759,7 +759,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterLifeSupportOptimization_Dec</Label>
-    <String>海軍の誰もが、 生命維持装置の最適化の 取り組みに大いに 興奮している。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
+    <String>宇宙艦隊の乗員はみな、 生命維持装置の最適化の 取り組みに大いに 沸いている。 空気を 節約していなければ、 きっと歓声を 上げていたことだろう。</String>
   </StringTable>
  
   <StringTable>
@@ -772,7 +772,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterLifeSupportOptimization2_Dec</Label>
-    <String>生命維持装置の 建造コストの削減は、 しばしば 必要になるものの、 あまり 大っぴらにはしたくないことの一つだ。 ただでさえ海軍の 新兵集めには 苦労しているのだから。</String>
+    <String>生命維持装置の 製造コストはしばしば 削らざるを得ないが、 あまり 大っぴらにはしたくない。 ただでさえ宇宙艦隊の 新兵集めには 苦労しているのだから。</String>
   </StringTable>
  
  
@@ -791,7 +791,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
  <StringTable>
     <Label>MasterPromethionSupportSystems_Name</Label>
-    <String>プロメシオン支援システム</String>
+    <String>プロメシオン生命維持 システム</String>
   </StringTable>
   <StringTable>
     <Label>MasterPromethionSupportSystems_ShortDec</Label>
@@ -823,7 +823,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization1_ShortDec</Label>
-    <String>造船所の製造を増やす。</String>
+    <String>造船所の製造能力を 高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization1_Dec</Label>
@@ -836,11 +836,11 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization_Dec</Label>
-    <String>建設プロジェクトがいくつか誤って自壊するのを目の当たりにしたいま、 軌道建設技術に 施せる改良点がいくつも 見つかった。</String>
+    <String>建造中の 構造物がいくつか事故で 崩れるのを目の 当たりにして、 軌道上での建造技術に 施せる改良点がいくつも 見つかった。</String>
   </StringTable>
  
   <StringTable>
@@ -849,7 +849,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization3_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterOrbitalSpecialization3_Dec</Label>
@@ -986,7 +986,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterHullMastery2_Dec</Label>
-    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 それをこれほど経済的に 成し遂げていることだ。 敵がこれほど倹約的に 脅かされたことはない。</String>
+    <String>銀河最高の艦船を 造っていることは 疑いようがない。 だが本当に見事なのは、 その費用の安さだ。 我々ほど安上がりに敵を 脅かした者はいない。</String>
   </StringTable>
  
   <StringTable>
@@ -999,12 +999,12 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterHullMastery_Dec</Label>
-    <String>我々の造船所はすでに 文明化された銀河の羨望の 的だが、 いまなお改良の余地が 見つかっている。 未開の 銀河ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
+    <String>我々の造船所はすでに 銀河の文明圏の羨望の 的だが、 いまなお改良の余地が 見つかっている。 文明圏の 外ではそれほど 羨ましがられていないが、 あの連中とはどのみち 一度もうまくいったためしがない。</String>
   </StringTable>
  
   <StringTable>
     <Label>MasterHullMastery1_Name</Label>
-    <String>船体の最大化</String>
+    <String>船体容量の最大化</String>
   </StringTable>
   <StringTable>
     <Label>MasterHullMastery1_ShortDec</Label>
@@ -1034,7 +1034,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterLogisticalOptimization1_ShortDec</Label>
-    <String>兵站を増やす。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterLogisticalOptimization1_Dec</Label>
@@ -1047,7 +1047,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterLogisticalOptimization_ShortDec</Label>
-    <String>兵站を改良する。</String>
+    <String>兵站能力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterLogisticalOptimization_Dec</Label>
@@ -1064,7 +1064,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterLogisticalOptimization2_Dec</Label>
-    <String>小惑星の採掘作業は、 掘削機、 鉱石運搬船、 修理ドローンが 小惑星のまわりを群れ 飛ぶ、 活動のバレエだ。 これらを動かし続けるのは 難しく、 組織化を改善すれば確実に 産出量が上がる。</String>
+    <String>小惑星の採掘作業では、 掘削機、 鉱石運搬船、 修理ドローンが バレエのように小惑星の 周りを飛び交う。 すべてを動かし続けるのは 難しいが、 作業の連携を改善すれば 確実に産出量が上がる。</String>
   </StringTable>
  
  
@@ -1315,7 +1315,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterPayloadMastery2_Dec</Label>
-    <String>力場を使って最終段階の 機動を行う、 新しい場誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
+    <String>着弾直前の進路調整を 力場で行う、 新しい誘導 システムができた。 これでミサイルシステムの 重量をさらに少し 減らせるはずだ。</String>
   </StringTable>
   
   <StringTable>
@@ -1368,7 +1368,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterKineticAccelerationFocus3_Dec</Label>
-    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 何に詰め込むのであれ、 遠慮なく詰め 込めるようになった。</String>
+    <String>新しい超低抵抗電磁石は 重量あたりの 推力がはるかに大きく、 加速器を軽量化できる。 どこに積むにせよ、 今までよりたくさん積み 込める。</String>
   </StringTable>
  
   <StringTable>
@@ -1381,7 +1381,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterKineticMastery1_Dec</Label>
-    <String>「キネティック兵器をより 速く」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 公平を期すなら、 実際に彼らは 今やかなり速く安く 作っている。</String>
+    <String>「キネティック 兵器をもっと 速く作る」はおそらく 史上もっとも 間抜けなスローガンだが、 工場の労働者たちはとても 誇りにしているようなので、 誰も本当のことを 言えなかった。 実際、 今ではかなり速く安く 作っている。</String>
   </StringTable>
  
   <StringTable>
@@ -1429,7 +1429,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus1_ShortDec</Label>
-    <String>すべてのコロニーが 惑星爆撃を受けなくなる。</String>
+    <String>すべてのコロニーが 惑星爆撃の影響を 受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus1_Dec</Label>
@@ -1442,7 +1442,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus_ShortDec</Label>
-    <String>高度な侵攻防御を アンロックする。</String>
+    <String>高度な侵攻対策を アンロックする。</String>
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus_Dec</Label>
@@ -1459,7 +1459,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus2_Dec</Label>
-    <String>防衛専門家たちが、 地上の 指揮統制 システムにいくつかの 脆弱性を特定し、 早急に 強化するよう 勧告している。</String>
+    <String>防衛の専門家たちが地上の 指揮統制 システムにいくつか弱点を 見つけ、 早急な強化を 勧告している。</String>
   </StringTable>
  
  
@@ -1469,7 +1469,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus3_ShortDec</Label>
-    <String>すべてのコロニーが 生物兵器耐性を得る。</String>
+    <String>全コロニーが生物戦の 影響を受けなくなる。</String>
   </StringTable>
   <StringTable>
     <Label>MasterDefensiveFocus3_Dec</Label>
@@ -1546,7 +1546,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterBarrierSystemFocus_Name</Label>
-    <String>障壁システム重視</String>
+    <String>バリアフィールド重視</String>
   </StringTable>
   <StringTable>
     <Label>MasterBarrierSystemFocus_ShortDec</Label>
@@ -1581,7 +1581,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterBarrierSystemFocus3_Dec</Label>
-    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールドジェネレーターの 重量を大幅に 削ることができた。</String>
+    <String>最新世代の 超伝導体のおかげで、 冷却設備が少なくて 済むようになり、 シールド発生装置の重量を 大幅に削ることができた。</String>
   </StringTable>
   
    <StringTable>
@@ -1629,7 +1629,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCounterMeasureFocus1_ShortDec</Label>
-    <String>ポイントディフェンスの 強度を上げる。</String>
+    <String>ポイントディフェンスの 防御力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>MasterCounterMeasureFocus1_Dec</Label>
@@ -1646,7 +1646,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCounterMeasureFocus_Dec</Label>
-    <String>ECMスイートの 性能について実地の データが得られたので、 そのシステムの設計と 建造を 改善する方法をいくつも 特定できた。</String>
+    <String>ECM装置の実地での 性能データが 得られたので、 その設計と製造を 改善する方法をいくつも 特定できた。</String>
   </StringTable>
  
   <StringTable>
@@ -1659,7 +1659,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCounterMeasureFocus2_Dec</Label>
-    <String>初期のECMスイートは 細かく調整できる反面、 性能を引き出すには 手作業での調整が大量に 必要だった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
+    <String>初期のECM装置は 細かく調整できる反面、 性能を引き出すには何度も 手作業で 調整する必要があった。 何が有効か分かった今、 製造と取り付けの工程の 多くを自動化できる。</String>
   </StringTable>
  
  
@@ -1673,7 +1673,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCounterMeasureFocus3_Dec</Label>
-    <String>初期のECMスイートは、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
+    <String>初期のECM装置は、 6種類ほどの プロセッサーと送信機を 寄せ集めたものだった。 その後これを一つの ユニットに統合し、 はるかに軽くなった。</String>
   </StringTable>
  
  <StringTable>
@@ -1699,7 +1699,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDroneSystemMastery_Dec</Label>
-    <String>ドローンシステムは我々の ポイントディフェンス 能力の総量を劇的に 増やした。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
+    <String>ドローンシステムの導入で ポイントディフェンス 能力が飛躍的に向上した。 そのため、 設計をわずかに 改良するだけでも、 コストや重量を大幅に 削減できるはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -1712,7 +1712,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDroneSystemMastery2_Dec</Label>
-    <String>ポイントディフェンス・ドローンには個人的な空間があまり必要ないと気づいてから、 ずっと密に 詰め込めるようになった。</String>
+    <String>ポイントディフェンス・ドローンは互いにさほど間隔を空けなくていいと分かり、 ずっと密に 配置できるようになった。</String>
   </StringTable>
  
   <StringTable>
@@ -1910,7 +1910,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterPoliticalSpecialization3_Dec</Label>
-    <String>ユニバーサリスト政府は、 すべての 人々にとってのすべてであろうとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
+    <String>ユニバーサリスト政府は、 あらゆる人々の要望に 応えようとする。 人々の数は膨大で、 何ひとつ意見が 一致しそうにないが、 こうしたバランス重視の 姿勢なら、 少なくとも政府に 弱点はなくなる。</String>
   </StringTable>
  
   <StringTable>
@@ -2015,7 +2015,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterDiplomaticOptimization1_Dec</Label>
-    <String>経済条約は、 関税をはじめとする 商取引の妨げを 引き下げる。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
+    <String>経済条約は、 関税を引き下げ、 商取引を妨げるほかの 障壁も緩和する。 うまく設計すれば、 双方の財産が 増えるはずだ。</String>
   </StringTable>
  
   <StringTable>
@@ -2094,7 +2094,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterAllianceFocus2_Dec</Label>
-    <String>技術同盟を結べば、 同盟相手との 研究共有プログラムが 飛躍的に拡大する。 これは貴重な情報なので、 このような協定を 結ぶ前に、 相手の友情を 確かめておかなければならない。</String>
+    <String>技術同盟を結べば、 同盟相手との研究成果の 共有を飛躍的に 拡大できる。 貴重な情報を 渡すことになるので、 協定を結ぶ前に、 相手が信頼できることを 確かめておかなければならない。</String>
   </StringTable>
  
  
@@ -2108,7 +2108,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterAllianceFocus3_Dec</Label>
-    <String>正式な文化同盟を結べば、 隣人との境界を越える人や 思想の往来を 妨げる 障壁はほぼすべてなくなる。 互いの距離が 縮まるだけでなく、 隣人の 文化により大きな影響を 与えられると期待できる。</String>
+    <String>正式な文化同盟を結べば、 近隣文明との境界を 越える人の移動や思想の 交流を 妨げる 障壁はほぼすべてなくなる。 互いの距離が縮まり、 近隣文明の 文化により大きな影響を 与えられると期待できる。</String>
   </StringTable>
   
   <StringTable>
@@ -2134,7 +2134,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageSpecialization_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
  
   <StringTable>
@@ -2143,7 +2143,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageSpecialization2_ShortDec</Label>
-    <String>全惑星の索敵範囲を 広げる。</String>
+    <String>全惑星のセンサー範囲を 広げる。</String>
   </StringTable>
   <StringTable>
     <Label>MasterEspionageSpecialization2_Dec</Label>
@@ -2188,7 +2188,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageOptimization_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
  
   <StringTable>
@@ -2197,7 +2197,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageOptimization2_ShortDec</Label>
-    <String>全宇宙基地の索敵範囲を 広げる。</String>
+    <String>全宇宙基地の センサー範囲を広げる。</String>
   </StringTable>
   <StringTable>
     <Label>MasterEspionageOptimization2_Dec</Label>
@@ -2242,7 +2242,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageFocus_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
  
   <StringTable>
@@ -2251,7 +2251,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEspionageFocus2_ShortDec</Label>
-    <String>全コロニーと宇宙基地の 索敵範囲をさらに広げる。</String>
+    <String>全コロニーと宇宙基地の センサー範囲をさらに 広げる。</String>
   </StringTable>
   <StringTable>
     <Label>MasterEspionageFocus2_Dec</Label>
@@ -2274,7 +2274,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   
    <StringTable>
     <Label>MasterCommerceSpecialization1_Name</Label>
-    <String>裕福な人口</String>
+    <String>裕福な住民</String>
   </StringTable>
   <StringTable>
     <Label>MasterCommerceSpecialization1_ShortDec</Label>
@@ -2282,7 +2282,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCommerceSpecialization1_Dec</Label>
-    <String>税率を的を絞って 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
+    <String>政策に合わせて税率を 設定すれば、 経済のさまざまな分野を 後押しできる。 たとえば、 企業と投資を 優遇する税制は、 最終的に 経済をより 豊かにするはずだ。 企業や投資家が我々に 嘘をついていなければの 話だが。</String>
   </StringTable>
  
   <StringTable>
@@ -2300,7 +2300,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterCommerceSpecialization2_Name</Label>
-    <String>協力的な人口</String>
+    <String>協力的な住民</String>
   </StringTable>
   <StringTable>
     <Label>MasterCommerceSpecialization2_ShortDec</Label>
@@ -2318,7 +2318,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCommerceSpecialization3_ShortDec</Label>
-    <String>貿易ルート+1。</String>
+    <String>+1 貿易ルート</String>
   </StringTable>
   <StringTable>
     <Label>MasterCommerceSpecialization3_Dec</Label>
@@ -2348,7 +2348,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterCulturalOptimization_Dec</Label>
-    <String>我々の文化を届ける媒体を 担う芸術家たちは、 我々が注ぎ込む追加の 資金を喜んではいるが、 もっと 効率よくやれるはずだという指摘をありがたがる者はほとんどいない。 だが、 実際にやれるのだ。 それも、 大いに。</String>
+    <String>我々の文化を広める作品を 手掛ける芸術家たちは、 追加資金を喜ぶ。 だが、 仕事をもっと 効率よく 進められるはずだと 指摘されて 喜ぶ者はほとんどいない。 それでも、 効率を上げる余地はある。 大いにある。</String>
   </StringTable>
  
   <StringTable>
@@ -2367,7 +2367,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterCulturalOptimization3_Name</Label>
-    <String>自立した代表権</String>
+    <String>自立した代表活動</String>
   </StringTable>
   <StringTable>
     <Label>MasterCulturalOptimization3_ShortDec</Label>
@@ -2420,7 +2420,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterCulturalFocus3_Name</Label>
-    <String>富重視の文化</String>
+    <String>財産重視の文化</String>
   </StringTable>
   <StringTable>
     <Label>MasterCulturalFocus3_ShortDec</Label>
@@ -2433,7 +2433,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterPrecursorRelicFocus1_Name</Label>
-    <String>プリカーサー技術者</String>
+    <String>プリカーサー技術研究</String>
   </StringTable>
   <StringTable>
     <Label>MasterPrecursorRelicFocus1_ShortDec</Label>
@@ -2473,7 +2473,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterPrecursorRelicFocus3_Name</Label>
-    <String>プリカーサーの商業化</String>
+    <String>プリカーサー遺物の 商業利用</String>
   </StringTable>
   <StringTable>
     <Label>MasterPrecursorRelicFocus3_ShortDec</Label>
@@ -2517,7 +2517,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEconomicFocus2_ShortDec</Label>
-    <String>外交による貿易収入が 増加する</String>
+    <String>外交取引の収入が増加する</String>
   </StringTable>
   <StringTable>
     <Label>MasterEconomicFocus2_Dec</Label>
@@ -2535,12 +2535,12 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterEconomicFocus3_Dec</Label>
-    <String>異文明の観光客が 我々のもとを 訪れようとする際の障害を 減らせば、 もっと多くの観光客を 呼び込み、 もっと多くの 彼らのお金をここに 落とさせることができる。</String>
+    <String>異文明の観光客が 訪れる際の障壁を 減らせば、 より多くの客が訪れ、 こちらで使うお金も 増えるだろう。</String>
   </StringTable>
   
    <StringTable>
     <Label>MasterTradeOptimization1_Name</Label>
-    <String>交易ルートの最適化</String>
+    <String>貿易ルートの最適化</String>
   </StringTable>
   <StringTable>
     <Label>MasterTradeOptimization1_ShortDec</Label>
@@ -2553,7 +2553,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterTradeOptimization_Name</Label>
-    <String>取引最適化</String>
+    <String>貿易の最適化</String>
   </StringTable>
   <StringTable>
     <Label>MasterTradeOptimization_ShortDec</Label>
@@ -2574,12 +2574,12 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>MasterTradeOptimization2_Dec</Label>
-    <String>交易収入を増やす最善の 方法は、 交易ルートを 増やすことだと我々は 考えている。 少し努力して 資源をやりくりした結果、 もう1本確立できるようになった。</String>
+    <String>貿易収入を増やす最善の 方法は、 貿易ルートを 増やすことだと我々は 考えている。 資源をやりくりして、 もう1本開設できるようになった。</String>
   </StringTable>
   
   <StringTable>
     <Label>MasterPopulationDiversion_Name</Label>
-    <String>人口の気晴らし</String>
+    <String>住民の気晴らし</String>
   </StringTable>
   <StringTable>
     <Label>MasterPopulationDiversion_ShortDec</Label>
@@ -2633,7 +2633,7 @@ xsi:noNamespaceSchemaLocation="../Schema/Lib/StringTable.xsd">
  
   <StringTable>
     <Label>MasterApprovalFocus3_Name</Label>
-    <String>喜ばせ上手</String>
+    <String>喜ばせたがる民</String>
   </StringTable>
   <StringTable>
     <Label>MasterApprovalFocus3_ShortDec</Label>

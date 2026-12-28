@@ -22,12 +22,12 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
   
   <StringTable>
     <Label>UNIT_ASSIGNED_ON</Label>
-    <String>%s に割り当て中</String>
+    <String>%sに配属済み</String>
   </StringTable>
 
   <StringTable>
     <Label>UNIT_SPYING_ON</Label>
-    <String>%s を諜報中</String>
+    <String>%sで諜報活動中</String>
   </StringTable>
   
   <StringTable>
@@ -37,12 +37,12 @@ xsi:noNamespaceSchemaLocation="../../../../../Game/Data/Schema/Lib/StringTable.x
 
   <StringTable>
     <Label>UNIT_IN_SHIP_RESERVE</Label>
-    <String>艦船を待機中</String>
+    <String>艦船の到着待ち</String>
   </StringTable>
 
   <StringTable>
     <Label>STATIONED_GENERAL</Label>
-    <String>駐屯地の将官</String>
+    <String>駐留中の将軍</String>
   </StringTable>
   
 </StringTableList>

@@ -40,7 +40,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_KrynnJihadTech_ShortDec</Label>
-    <String>聖戦を許可する。</String>
+    <String>聖戦を開始できる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_KrynnJihadFocus1_Name</Label>
@@ -72,7 +72,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_KrynnDevineFleets_ShortDec</Label>
-    <String>神殿モジュールが [BR]構築できるようになる。</String>
+    <String>神聖神殿支援モジュールを [BR]製造できるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_KrynnUndauntedCrews_Name</Label>
@@ -156,7 +156,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_KrynnTheCallingOptimization3_ShortDec</Label>
-    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+    <String>クリニアック施設の 維持費と建設コストを 下げる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_KrynnTheOrderTech_Name</Label>
@@ -188,7 +188,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_KrynnTheOrderFocus3_ShortDec</Label>
-    <String>クリニアック施設の 維持費と製造コストを 下げる。</String>
+    <String>クリニアック施設の 維持費と建設コストを 下げる。</String>
   </StringTable>
   <StringTable>
     <Label>Return_KrynnTheWayTech_Name</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>Return_KrynnShadowTrade_ShortDec</Label>
-    <String>疑わしい商品の取引を 許可し、 [BR]貿易ルートの収入が 増加する。</String>
+    <String>いかがわしい商品の取引を 認めることで、 [BR]貿易ルートの収入が 増加する。</String>
   </StringTable>
   <StringTable>
     <Label>Return_KrynnKrynnTourismTech_Name</Label>

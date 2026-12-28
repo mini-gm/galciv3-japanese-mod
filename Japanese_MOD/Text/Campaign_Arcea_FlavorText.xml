@@ -167,7 +167,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Arcea_ResearchHelp_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>ごきげんよう、 司令官。 ポケット宇宙で使っていた テクノロジーの一部は、 ここでは 頼りにできないようだ。 とにかく、 ここでは機能しないのだ。 とはいえ、 我々は無力ではない。 まだ機能するものを土台に 積み上げていける。</Text>
+      <Text>ごきげんよう、 司令官。 ポケット宇宙で使っていた テクノロジーの一部は、 ここでは 頼りにできないようだ。 そもそも、 ここでは機能しないのだ。 とはいえ、 我々は無力ではない。 まだ機能する技術を土台に 研究を進められる。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -245,7 +245,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Arcea_CongratulationsArcea_Response1_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>艦船の損失など、 命の損失に比べれば 何でもありません。 彼らは英雄として 記憶されるでしょう。</Text>
+      <Text>人命を失ったことに 比べれば、 艦船の 損失など 大したことではありません。 彼らは英雄として 記憶されるでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>
@@ -333,7 +333,7 @@ xsi:noNamespaceSchemaLocation="../../../data/Schema/FlavorText.xsd">
   <FlavorTextDef>
     <InternalName>Campaign_Arcea_ColonizeFarsight_FlavorText</InternalName>
     <FlavorTextOption>
-      <Text>この惑星は決して 一級品ではありませんでしたが、 資源の 豊富な地域にあります。 有効に 活用できるでしょう。</Text>
+      <Text>この惑星自体は特に 恵まれた 環境ではありませんが、 資源の 豊富な地域にあります。 有効に 活用できるでしょう。</Text>
     </FlavorTextOption>
   </FlavorTextDef>
   <FlavorTextDef>

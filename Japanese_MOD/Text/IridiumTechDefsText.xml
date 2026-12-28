@@ -32,7 +32,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumXenoIndustrializationTech_Dec</Label>
-    <String>我々の企業帝国は、 強固な土台の上に 築かねばならない。 初期のコロニー施設は、 できる限り有能で耐久性の 高いものにすべきだ。</String>
+    <String>我々の企業帝国は、 強固な土台の上に 築かねばならない。 初期のコロニー施設は、 できる限り高性能で 耐久性の 高いものにすべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIndustrialSpecialization1_Dec</Label>
@@ -76,11 +76,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumManufacturingFocus2_Dec</Label>
-    <String>絶え間ない成長を 続けることこそ、 依然として我が社の 最優先目標だ。 民生用の装備や建造物を 建てる速度を上げれば、 成長率を大幅に 高められるはずだ。</String>
+    <String>絶え間ない成長を 続けることこそ、 依然として我が社の 最優先目標だ。 民生用の装備の製造や 施設の建設を早めれば、 成長率は大幅に 高まるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumManufacturingFocus3_Dec</Label>
-    <String>装備や建造物を 安く建てるためにできることは何であれ、 取締役会に大いに 評価されるだろう。 こうした節約策の 一つ一つが、 着実に積み重なっていく。</String>
+    <String>装備の製造や施設の 建設にかかる費用を 抑える工夫なら、 どれも取締役会から大いに 評価されるだろう。 こうした節約策の 一つ一つが、 着実に積み重なっていく。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIndustrialExpertise_Dec</Label>
@@ -92,7 +92,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumIndustrialMastery2_Dec</Label>
-    <String>拡大計画がこれほど進んだ 段階でも、 成長率にはまだ改善の 余地がある。 進歩は誰も 待ってはくれない。 社会・経済の建造物を 建てる速度を 上げられれば、 我々のあらゆる事業が 恩恵を受ける。</String>
+    <String>拡大計画がこれほど進んだ 段階でも、 成長率にはまだ改善の 余地がある。 進歩は誰も 待ってはくれない。 社会施設や 経済施設をより早く 建設できれば、 我々のあらゆる事業が 恩恵を受ける。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPracticalFusion_Dec</Label>
@@ -128,7 +128,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumResearchCenters_Dec</Label>
-    <String>シンクタンクは、 単なる 基礎研究施設をはるかに 超えたものになることを 目指している。 最も優秀な思想家たちが、 自らの才能を補う技能を 持つ人々と働ける、 安全な安息所となるのだ。</String>
+    <String>シンクタンクは、 一般的な研究施設の枠を 超えることを 目指している。 最も優秀な知識人が、 自分の才能を補う技能を 持つ人々と安心して 働ける場となるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIntegratedResearch_Dec</Label>
@@ -176,7 +176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPlanetarySpecialization2_Dec</Label>
-    <String>事業の成長を 最大化しようというのなら、 そのための 根本的な要件について 遠慮するのはやめよう。 人口の成長が増えれば、 労働者も消費者も、 ほかのあらゆるものも 増えるのだ。</String>
+    <String>事業を最大限に 成長させるなら、 そのために 何より必要なことを率直に 認めよう。 人口増加が加速すれば、 労働者も消費者も、 ほかのあらゆるものも 増えるのだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPlanetarySpecialization3_Dec</Label>
@@ -188,11 +188,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAgriculturalOptimization1_Dec</Label>
-    <String>農場は貴重な土地を 占有するが、 その土地はほかの、 もっと役に立つ建造物に 使えるはずだ。 食料供給の契約は、 単位面積あたりの 食料をできるだけ多く生み 出せる業者に優先的に 与えるべきだ。</String>
+    <String>農場には貴重な土地が 必要だが、 その土地はもっと役に 立つ施設にも使える。 食料供給の契約は、 同じ面積でより多くの 食料を生産できる業者と 優先的に結ぶべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAgriculturalOptimization2_Dec</Label>
-    <String>食料供給業者に 標準化された機器と プレハブ構造の使用を 義務づければ、 新しい農場を 可能な限り費用対効果よく 建設できるはずだ。</String>
+    <String>食料供給業者に 規格化された機器と プレハブ構造の使用を 義務づければ、 新しい農場の 建設コストをできる限り 抑えられるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAgriculturalOptimization3_Dec</Label>
@@ -204,11 +204,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumIntensiveFarming_Dec</Label>
-    <String>人口上限と土地の比率を 最大化したいのなら ーーコロニー化担当の 管理者たちは 間違いなくそうだと 断言しているーー可能な 限り効率的で高収量の 農場を 開発する必要がある。</String>
+    <String>土地あたりの人口上限を 最大限に高めたいのなら、 そしてコロニー化の 責任者たちはそれを 強く望んでいるが、 できる限り効率がよく 収量の多い農場を 開発する必要がある。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumFarmingFocus1_Dec</Label>
-    <String>土壌に直接埋め込まれた 知的肥料散布 フィールドは、 作物の健康状態と成長率を 監視し、 最適な割合で栄養素を 送り込めるため、 作物の収量が 大きく増える。</String>
+    <String>土壌に 直接組み込んだ自動施肥 フィールドが、 作物の健康状態と生育の 速さを監視し、 最適なペースで栄養素を 供給する。 これにより、 作物の収量が 大きく増える。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumFarmingFocus2_Dec</Label>
@@ -216,7 +216,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumFarmingFocus3_Dec</Label>
-    <String>作物の選択を最も単純で 手間のかからないものに 絞ることで、 業者はすべての農場の 運営経費を削減できた。</String>
+    <String>栽培する作物を、 育てやすく 手間のかからないものに 絞った結果、 すべての農場で 供給業者から我々に 転嫁される運営費が 減った。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumLosslessFarming_Dec</Label>
@@ -236,7 +236,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumXenoIrrigation_Dec</Label>
-    <String>灌漑事業を一元化すれば、 このシステムが 意味する多額の 投資をより良く共有し、 より効率的に活用できる。 その結果、 惑星全体の食料生産が 増えるはずだ。</String>
+    <String>灌漑事業を一元化すれば、 多額の資金を投じた設備を 共同で使い、 より効率よく運用できる。 その結果、 惑星全体の食料生産が 増えるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumBiomassResequencing_Dec</Label>
@@ -248,7 +248,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumBioReplication_Dec</Label>
-    <String>生殖はわが社の事業の 成功にとってあまりに 重要であり、 従業員の手に 委ねてはおけない。 ついにそれに 対処する技術を手に 入れた今、 人口成長曲線は劇的に 加速すると見込まれる。</String>
+    <String>生殖はわが社の事業の 成功にとってあまりに 重要であり、 従業員の手に 委ねてはおけない。 ついにそれに 対処する技術を手に 入れた今、 人口増加が劇的に 加速すると見込まれる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumEnvironmentalEngineering_Name</Label>
@@ -260,11 +260,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumExtremeWorldColonization_Dec</Label>
-    <String>過酷な惑星がもたらす 機会を 見過ごすわけにはいかない。 建設し成長できる空いた 土地は、 そこに配属される従業員の 生活が厳しくなろうとも、 非常に価値がある。</String>
+    <String>過酷な惑星がもたらす 機会を 見過ごすわけにはいかない。 そこに配属される従業員の 生活が厳しくとも、 施設を建てて事業を 広げられる空き地には 大きな価値がある。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumColonizationFocus1_Dec</Label>
-    <String>改良された 浮遊式・潜水式の 構造物は、 水惑星の 生産ポテンシャルを高め、 わが社の 他のあらゆる拠点とほぼ 同等の 生産性をもたらすはずだ。</String>
+    <String>改良された 浮体式・潜水式の 構造物は、 海洋惑星の 潜在的な生産能力を高め、 わが社のほかの 拠点とほぼ同等の 生産性をもたらすはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumColonizationFocus2_Dec</Label>
@@ -316,7 +316,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumInterstellarSpecialization3_Dec</Label>
-    <String>改良された 生命維持循環システムは、 貴重な乗員の安全を 確保するだけでなく、 艦船の航続距離を延ばし、 潜在的な成長機会の リストを広げる。</String>
+    <String>改良された生命維持用の 再循環システムは、 貴重な乗員の安全を 確保し、 艦船の航続距離を延ばす。 これにより事業を 成長させる機会が増える。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIonDriveTech_Dec</Label>
@@ -324,7 +324,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumIonOptimization1_Dec</Label>
-    <String>磁気エンベロープを 調整すれば、 イオンドライブの イオン捕獲技術が向上し、 より多くの質量を 捕獲して、 より高速を 出せるようになるはずだ。</String>
+    <String>磁場の分布を調整すれば、 イオンドライブがより 多くのイオンを 捕らえられるようになり、 艦船はさらに高速で 航行できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIonOptimization2_Dec</Label>
@@ -408,11 +408,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumEnergyFieldFocus2_Dec</Label>
-    <String>センサーベイの配置を 見直し、 市場に出回る最新世代の センサーシステムで規格を 統一すれば、 新しい センサーパッケージの 設置コストを大幅に 削減できるはずだ。</String>
+    <String>センサー格納部の配置を 見直し、 市場に出回る最新世代の センサーシステムに規格を 合わせれば、 新型センサー一式の 取り付け費用を大幅に 削減できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumEnergyFieldFocus3_Dec</Label>
-    <String>場検知アレイを 高密度モデルに 切り替えれば、 センサーはより コンパクトになるはずだ。 重要とはいえ、 センサーが艦船の 最重要装備であることはまれであり、 ここで浮いた重量はほかで 有効に使える。</String>
+    <String>フィールド探知アレイを 高密度型に替えれば、 センサーを 小型化できるはずだ。 重要とはいえ、 センサーが艦船の 最重要装備であることはまれだ。 軽くなった分は、 ほかの装備の搭載に 回せる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumSubspaceSensors_Dec</Label>
@@ -420,7 +420,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSensorMastery1_Dec</Label>
-    <String>我々のセンサーシステムは 今や非常に複雑になり、 その製造工程を 精査できるのは最も 有能な 内部監査人だけになった。 だが彼らが精査を 終えたおかげで、 絞り出せるコスト削減の 余地がさらにいくつか 見つかった。</String>
+    <String>我々のセンサーシステムは 今や非常に複雑になり、 その製造工程を 精査できるのは最も 有能な 内部監査人だけになった。 彼らが精査を 終えたおかげで、 さらにいくつかの コスト削減策が 見つかった。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumSensorMastery2_Dec</Label>
@@ -432,7 +432,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumTargetingSupport_Dec</Label>
-    <String>戦術センサー強化 モジュールと 回避モジュールは、 艦隊全体を 支援できるようになる。 これにより、 艦隊マネージャーは 高リスクの警備状況に 対処する際、 重要な安全性を 確保できる。</String>
+    <String>戦術センサー強化 モジュールと 回避モジュールは、 艦隊全体を 支援できるようになる。 これにより、 艦隊の責任者は 危険な警備任務でも安全を 確保しやすくなる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumXenoArcheology_Dec</Label>
@@ -500,7 +500,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSupportFieldFocus1_Dec</Label>
-    <String>さらに栄養を濃縮した スラッジを空気で 膨らませて乗組員への 供給量を増やすことで、 艦船はより遠くまで 航行できるようになる。 これまで手を焼いてきた 散らかりの問題も、 ある程度抑えられる。</String>
+    <String>さらに栄養を濃縮した スラッジに空気を含ませ、 乗組員に 届ける食事のかさを 増やせば、 艦船はより遠くまで 航行できる。 これまで手を焼いてきた 飛び散りの問題も、 ある程度抑えられる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumSupportFieldFocus2_Dec</Label>
@@ -532,7 +532,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSupportFieldMastery_Dec</Label>
-    <String>栄養ブロックの 規格化により、 生命維持の負担を 艦隊内のほかの艦船に 移したり、 適切な設備を備えた 宇宙港で 補ったりできるようになる。 これで、 艦隊の編成をはるかに 柔軟に組めるようになる。</String>
+    <String>栄養ブロックを 規格化すれば、 生命維持に必要な物資を 艦隊の別の艦船に 積んだり、 設備のある宇宙港から 補給したりできる。 艦隊編成の自由度は大幅に 高まる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumExplorationExtention_Dec</Label>
@@ -552,7 +552,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumOrbitalSpecialization2_Dec</Label>
-    <String>艦船の船体に積める装備が 多いほど、 生み出せる収益も増える。 警備部隊の場合なら、 積める収益保護装備が 増える。</String>
+    <String>艦内に装備を 多く積むほど、 より多くの収益を 生み出せる。 警備部隊なら、 事業を守るための 装備をより多く積める。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumZeroGravityConstruction_Dec</Label>
@@ -568,7 +568,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumZeroGravityOptimization2_Dec</Label>
-    <String>請負業者たちが、 中空の構造材の中に 三次的な艦内システムを 埋め込む巧妙な方法を 見つけた。 浮いた空間は、 収益を生む装備や 防護装備に使える。</String>
+    <String>請負業者が、 優先度の 低い艦内システムを中空の 構造材に組み込む方法を 見つけた。 空いた場所は収益を 生む装備や防護装備に 使える。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumLargeScaleConstruction_Dec</Label>
@@ -600,7 +600,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumHullStrengthening_Dec</Label>
-    <String>艦船の構造内に 強化フィールドを 組み込めば、 艦船の耐久力が上がり、 艦船という多額の投資を 守ることができる。 ついでに乗員も 安全になる。</String>
+    <String>艦船の構造内に 強化フィールドを 組み込めば、 耐久力が上がり、 艦船に投じた多額の資金を 無駄にせずに済む。 ついでに乗員も 安全になる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumHullRepairSystems_Dec</Label>
@@ -612,7 +612,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumCarrierTech_Dec</Label>
-    <String>セキュリティ上の 事態では、 圧倒的な戦力があるほど 損失が少なく済むことが 多い。 空母搭載の セキュリティ 戦闘機があれば、 高リスクの脅威に多数の 兵器を向け、 こちらを効果的に 攻撃する能力を 圧倒できる。</String>
+    <String>警備の現場では、 圧倒的な戦力で 臨んだほうが損失を 抑えられることが多い。 空母搭載の警備戦闘機で 危険な相手に火力を 集中すれば、 こちらへの攻撃を 封じ込められる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumHighCapacityCarriers_Dec</Label>
@@ -624,7 +624,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumLogisticalOptimization1_Dec</Label>
-    <String>相対論的な移動は 記録管理システムに 大混乱をもたらしていたが、 それに対応する方法を 見つけたことで、 社内の 業務効率指標はすべて 大きく改善した。 その結果、 艦隊の兵站支援も 向上するはずだ。</String>
+    <String>相対論的な航行では 記録管理システムが 大混乱を起こしていたが、 対処法が見つかり、 社内の 業務効率指標はすべて 大きく改善した。 その結果、 艦隊の兵站支援も 向上するはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumLogisticalOptimization2_Dec</Label>
@@ -704,11 +704,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumHighEnergyFocus3_Dec</Label>
-    <String>ビーム兵器の 冷却システムを本当に 必要な場所へ移すことで、 これらの兵器の 悪名高い過剰な配管を 減らせる。 ビーム 兵器はかつてないほど 軽くなるはずだ。</String>
+    <String>ビーム兵器の冷却装置を 本当に必要な場所に 移せば、 悪名高い配管の多さを 解消できる。 ビーム 兵器はかつてないほど 軽くなるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPlasmaProjection_Dec</Label>
-    <String>次世代ビーム兵器を市場に 求めたところ、 提案依頼(RFP)を 勝ち取ったのは、 平行化プラズマを 使う新型兵器の案だった。 従来のシステムをはるかに 上回る破壊力を 生み出せるという。</String>
+    <String>次世代のビーム兵器を 提案公募(RFP)で 調達することにした。 採用されたのはプラズマを 平行ビームにする 新型兵器の案だった。 従来のシステムをはるかに 上回る破壊力を 生み出せるという。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumBeamWeaponMastery1_Dec</Label>
@@ -716,7 +716,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumBeamWeaponMastery2_Dec</Label>
-    <String>直近の軽量化の取り組みを 経て、 請負業者たちによれば、 エネルギー密度の点でこの 宇宙が許す限界に 突き当たったとのことだ。 もはや ホワイトボードでいくら 頭脳研鑽しても、 これを 回避することはできない。</String>
+    <String>直近の軽量化を経て、 請負業者は エネルギー密度がこの 宇宙の物理的な限界に 達したと報告している。 いくらホワイトボードを 囲んで知恵を絞っても、 今度ばかりはどうにもならない。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumEnergyPhasing_Dec</Label>
@@ -728,7 +728,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumBeamWeaponAugmentation_Dec</Label>
-    <String>ビーム増強システムは 外部のフィールドを使い、 ビーム兵器の エネルギー貯蔵容量と ダメージ出力を高める。 この装置を備えた セキュリティ艦隊は、 脅威への対処能力が 大きく向上するはずだ。</String>
+    <String>ビーム増強システムは 外部のフィールドを使い、 ビーム兵器の エネルギー貯蔵容量と 威力を高める。 この装置を備えた 警備艦隊は、 脅威に対してはるかに 効果的に 対処できるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumHighEnergyTransfer_Dec</Label>
@@ -744,7 +744,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumMissileOptimization1_Dec</Label>
-    <String>ミサイルランチャーの 発射速度を 上げるというのは、 単純で、 子供でも 思いつきそうな アイデアだ。 だからこそ、 今では12人ほどの 管理者が自分の手柄だと 主張している。 実際に実現するのはずっと 大変だったが、 いつだってそういうものではないだろうか?</String>
+    <String>ミサイルランチャーの 連射速度を 上げるというのは、 単純で、 子供でも 思いつきそうな アイデアだ。 だからこそ、 今では12人ほどの 管理者が自分の手柄だと 主張している。 実際に実現するのはずっと 大変だったが、 いつだってそういうものではないだろうか?</String>
   </StringTable>
   <StringTable>
     <Label>IridiumMissileOptimization2_Dec</Label>
@@ -756,7 +756,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumHarpoonTech_Dec</Label>
-    <String>最新の 自律誘導型抑止ベクトル、 ハープーンミサイルは、 速度、 射程、 破壊力のすべてにおいて 従来の世代を 大きく上回る。</String>
+    <String>最新の 自律誘導式抑止兵器、 ハープーンミサイルは、 速度、 射程、 破壊力のすべてにおいて 従来型を大きく上回る。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumWarheadFocus1_Dec</Label>
@@ -784,7 +784,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPhotonTorpedos_Dec</Label>
-    <String>仕様書は期待できそうだ。 広範囲・高精細の 光子式貫通システムに、 最新の次世代反物質弾頭を 組み合わせたものだという。 それが何を 意味するにせよ、 この新しい光子ミサイルは 警備部隊の抑止力の需要を 満たしてくれるはずだ。</String>
+    <String>仕様書によれば、 高精細な広帯域光子貫通 システムに次世代の 反物質弾頭を組み合わせた 有望な製品だという。 細かい意味はともかく、 警備部隊が 求める抑止力は、 この新型光子ミサイルで 確保できそうだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumNightmareTorpedoTech_Dec</Label>
@@ -796,11 +796,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAdvancedMissileGuidance_Dec</Label>
-    <String>ポイントディフェンスで ミサイルを失うことを、 もはや防衛事業の 必要経費と 考える必要はない。 最新の ミサイル支援システムは、 敵のポイントディフェンスを打ち破る対・対抗手段を提供し、 ミサイルの損耗を減らして 収益を押し上げる。</String>
+    <String>ポイントディフェンスで ミサイルを失うことを、 防衛事業の必要経費と 考える必要はなくなった。 最新の ミサイル支援システムは、 敵の迎撃を妨げて ミサイルの損耗を減らし、 収益を押し上げる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumIntelligentWarheads_Dec</Label>
-    <String>最新の 知的クラスター弾頭は敵の ポイントディフェンスシステムを標的にでき、 後続の斉射を妨害されずに 通せる。 さらにR&amp;D部門は ミサイル支援 アクセサリーをさらに 改良する方法を見つけ、 命中率と射程が向上した。</String>
+    <String>最新の 誘導式クラスター弾頭は 敵のポイントディフェンスを狙い、 後続のミサイルが 迎撃されずに 通過できるようにする。 R&amp;D部門は ミサイル支援装置をさらに 改良する方法も見つけ、 命中率と射程が向上した。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumKineticWeapons_Dec</Label>
@@ -832,11 +832,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumKineticAccelerationFocus3_Dec</Label>
-    <String>市場に出た最新の 超伝導体は冷却の 要求がずっと緩く、 キネティック 兵器をはるかに 軽く持ち 運べるようになる。</String>
+    <String>市場に出た最新の 超伝導体は 大がかりな冷却設備を 必要としないため、 キネティック兵器を 載せる際の重量を大幅に 減らせる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumGravitonThrower_Dec</Label>
-    <String>R&amp;D部門がグラビトンを 合成する方法を見つけた。 これを粒子砲に使えば、 高リスクの セキュリティ上の脅威の 船体に甚大な損害を 与えられる。</String>
+    <String>R&amp;D部門がグラビトンを 合成する方法を見つけた。 これを粒子砲に使えば、 警備上の 大きな脅威となる敵艦の 船体に甚大な損害を 与えられる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumKineticMastery1_Dec</Label>
@@ -852,7 +852,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSingularityDrivers_Dec</Label>
-    <String>シンギュラリティ・ドライバーはキネティック技術の頂点だ。 マイクロ特異点は、 イリジウムの成長の 可能性を 脅かそうとする高リスクの セキュリティ上の脅威の 艦船を、 ことごとく破壊できる。</String>
+    <String>シンギュラリティ・ドライバーはキネティック技術の頂点だ。 撃ち出す微小特異点は、 イリジウムの成長を 脅かそうとする相手の 艦船に甚大な損害を 与えられる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumKineticAugmentation_Dec</Label>
@@ -864,7 +864,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumInertialMagnification_Dec</Label>
-    <String>弾体が敵の 装甲板そのものを攻撃し、 着弾時に 破砕できるようになった。 さらに、 艦隊全体の 慣性変更システムの 最新版は、 従来モデルよりもさらに 素早い脅威の 無力化をうたっている。</String>
+    <String>弾体が敵の装甲板に 直接作用し、 着弾時に装甲を 砕けるようになった。 さらに艦隊全体に 作用する最新型の 慣性制御システムは、 従来型より短時間で脅威を 無力化できるとうたっている。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionTech_Name</Label>
@@ -872,11 +872,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionTech_ShortDec</Label>
-    <String>軍の効率を高める。</String>
+    <String>軍の戦力を高める。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionTech_Dec</Label>
-    <String>我々のビジネスは 成長しなければならない。 [BR]そして銀河が我々に 成長のための空っぽの [BR]惑星を 提供してくれなくなったら、 他から[BR]それを 獲得しなければならないかも[BR]しれない。 そのためのツールと技術を [BR]今のうちに 開発しておくことは 賢明な選択と [BR]言えるだろう。</String>
+    <String>我々の事業は 成長しなければならない。 [BR]そして事業を 広げられる無人の惑星が [BR]銀河に 残っていなければ、 ほかの勢力から[BR]惑星を 取得しなければならないかも[BR]しれない。 そのための装備と技術を [BR]今のうちに 開発しておくのは 賢明な判断だと [BR]言えるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization1_Name</Label>
@@ -892,7 +892,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization2_Name</Label>
-    <String>防衛の品質</String>
+    <String>防衛システムの品質</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization2_ShortDec</Label>
@@ -944,11 +944,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumGravitationalFocus2_Dec</Label>
-    <String>強力なグラビトンビームで 大規模な火山活動を 誘発するのは、 敵対的な取引相手の 士気をくじく効果的な 方法だ。 相手を丸ごと 取り除くことにならなければ、 だが。</String>
+    <String>強力なグラビトンビームで 大規模な火山活動を 誘発すれば、 敵対する相手の 士気をくじける。 それどころか、 相手を完全に 排除できるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDroneSoldiers_Dec</Label>
-    <String>ドローンは従来の旧世代の 兵士よりはるかに 大きなセキュリティ上の 潜在力を持ち、 地上での警備活動の 効果をそれだけ高める。</String>
+    <String>ドローンは従来の 兵士よりも 警備能力がはるかに高く、 地上での警備活動の 効果をいっそう高める。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDefenseSystemTech_Dec</Label>
@@ -960,7 +960,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumDefensiveSpecialization2_Dec</Label>
-    <String>ポイントディフェンスシステムの給弾機構を製造している供給業者が、 処理能力を高めた 新バージョンを納入した。 発射速度が上がり、 ポイントディフェンスの 効果がわずかに 高まるはずだ。</String>
+    <String>ポイントディフェンスシステムの給弾機構を製造している供給業者が、 給弾能力を高めた新型を 納入した。 連射速度が上がり、 ポイントディフェンスの 効果がわずかに 高まるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDefensiveSpecialization3_Dec</Label>
@@ -976,11 +976,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumShieldOptimization2_Dec</Label>
-    <String>シールドはかなり高価で、 少なくともいくつかの 表計算は、 代わりに艦船の損失率の 上昇を受け入れることを 検討すべきだと 示唆している。 シールドのコストを 下げれば、 その主張を退けられる。 警備部門の士気も保てる。</String>
+    <String>シールドはかなり高価で、 試算の中には、 むしろ艦船が 多く失われることを 受け入れるべきだと 示すものもあった。 シールドのコストを 下げれば、 その主張を退けられる。 警備部門の士気も保てる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumShieldOptimization3_Dec</Label>
-    <String>供給業者が、 シールドシステムの フィールド・エミッターの 質量を減らす方法を 見つけた。 空いた余地には、 エミッターを 増やすことも、 ほかの 収益保護・収益創出用の 装備を積むこともできる。</String>
+    <String>供給業者が、 シールドシステムの フィールド放射器を 軽量化する方法を 見つけた。 軽くなった分、 放射器を増やしたり、 収益を生み出す装備や 事業を守る装備を 積んだりできる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumBarrierFieldGeneration_Dec</Label>
@@ -996,7 +996,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumBarrierSystemFocus3_Dec</Label>
-    <String>どうやら前の請負業者は、 後で簡単に削って 性能目標を 達成できるよう、 シールドジェネレーターをわざと非効率に設計していたらしい。 この欠陥はすでに 修正され、 すべての シールドシステムの質量が 減った。</String>
+    <String>どうやら前の請負業者は、 後から簡単に軽量化して 性能目標を 達成できるよう、 シールド発生装置をわざと 非効率に 設計していたらしい。 この欠陥はすでに 修正され、 すべての シールドシステムの質量が 減った。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumForceFieldTech_Dec</Label>
@@ -1004,7 +1004,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumShieldMastery1_Dec</Label>
-    <String>供給業者はいつでも 値下げに追い込める。 自殺的な安値で 入札する者は 必ずいるものだ。 ただ、 シールドでそれをやっていることが知れ渡らなければいいのだが。 社員たちは、 我々がシールドに 大金をかけていると 思いたがっているのだから。</String>
+    <String>どんな供給業者にも、 それを下回る価格を 出す競合がいる。 無謀な安値で入札する者は 必ずいるものだ。 ただ、 シールドをそうやって 仕入れていると知れ 渡らなければいいのだが。 社員たちは、 我々がシールドに 大金をかけていると 思いたがっているのだから。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumShieldMastery2_Dec</Label>
@@ -1040,7 +1040,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPointDefenseOptimization3_Dec</Label>
-    <String>ポイントディフェンス・システムが使う弾薬は繊細なものではなく、 初期型では過剰に 梱包されていた。 よりスリムで コンパクトな弾薬格納 モジュールを使えば、 システム全体の 軽量化につながるはずだ。</String>
+    <String>ポイントディフェンスの 弾薬は衝撃に 弱いものではないのに、 初期型では厳重に 収納されていた。 小型の 弾薬格納モジュールに 替えれば、 装置全体が 軽くなるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumCounterMeasures_Dec</Label>
@@ -1084,7 +1084,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPointDefenseManipulation_Dec</Label>
-    <String>艦隊規模の ドローン・システムで、 防衛線をさらに 広げられる。 さらに最新の ポイントディフェンス・ディスラプターにより、 我々のミサイル攻撃が 危険度の高い脅威の ポイントディフェンスを 突破しやすくなる。</String>
+    <String>艦隊全体に 展開する ドローンシステムで、 防衛範囲をさらに 広げられる。 最新の ポイントディフェンス 妨害装置があれば、 強敵の迎撃網もこちらの ミサイルで 突破しやすくなる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumArmorSystems_Dec</Label>
@@ -1092,11 +1092,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumArmorOptimization1_Dec</Label>
-    <String>新しい製造工程を 持つ供給業者が、 より高密度で 回復力のある装甲パネルを 納入できると 約束している。 危険度の高い脅威を 撃退する警備艦の能力が 少し高まるはずだ。</String>
+    <String>新しい製造工程を 持つ供給業者が、 より高密度で損傷に 強い装甲板を納入できると 約束している。 危険な敵を 撃退する警備艦の能力が 少し高まるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumArmorOptimization2_Dec</Label>
-    <String>新しい供給業者が、 装甲パネルを割安で 納入できると 約束している。 どうやら前の業者は、 労働者のための 不要な健康&amp;安全手順に 金をかけすぎていたらしい。 それが消費者に 転嫁されるのは 残念なことだ。</String>
+    <String>新しい供給業者が、 装甲板を割安で 納入できると 約束している。 どうやら前の業者は、 作業員の 衛生&amp;安全のための 不要な対策に 金をかけすぎたらしい。 それが消費者に 転嫁されるのは 残念なことだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumArmorOptimization3_Dec</Label>
@@ -1108,7 +1108,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumArmorFocus1_Dec</Label>
-    <String>デュランティウム 複合材には、 寿命末期の通常の負荷で 真っ二つに 割れてしまうという珍しい 問題がある。 新しい アフターマーケットの 積層処理がこれに 対処するとうたっており、 我々の艦船を 少しだけ 頑丈にしてくれる。</String>
+    <String>デュランティウム 複合材には、 耐用期間の末期になると 通常の負荷でも真っ二つに 割れるという珍しい 問題がある。 既存の装甲に 施せる新しい 積層処理でこれを 改善できれば、 艦船を少し頑丈にできる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumArmorFocus2_Dec</Label>
@@ -1160,7 +1160,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticSpecialization1_Dec</Label>
-    <String>それが何なのかを 突き止めたいま、 外交官たちは、 さまざまな種族の 受けがよい手振りや喉を 鳴らす癖を 使いこなせるはずだ。</String>
+    <String>どんな手振りや喉の音が 種族ごとに好意的に 受け取られるか 分かったので、 外交官たちもそれらを 使い分けられるようになるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumInterstellarGovernance_Dec</Label>
@@ -1168,7 +1168,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalSpecialization1_Dec</Label>
-    <String>現地の経営陣に権限を 与えると、 企業全体の結束は 弱まりかねない。 だが、 現地の 管理者にしかできない 情報に基づく判断は、 地域経済を押し 上げるはずだ。</String>
+    <String>現地の経営陣に権限を 委ねると、 企業全体の結束は 弱まりかねない。 だが、 現地の事情を 知る管理者だからこそできる判断は、 地域経済の 後押しになるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalSpecialization2_Dec</Label>
@@ -1176,7 +1176,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalSpecialization3_Dec</Label>
-    <String>統治において中道を 選ぶことは、 何ら恥ずべきことではない。 目の前に広がる市場の 多様さを考えれば、 すべての 人々にとってのすべてであろうとすることで、 莫大な利益が 得られるだろう。</String>
+    <String>統治において中道を 選ぶことは、 何ら恥ずべきことではない。 目の前に広がる市場の 多様さを考えれば、 あらゆる顧客の要望に 応えようとすることで、 莫大な利益が 得られるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumGalacticGovernance_Dec</Label>
@@ -1196,7 +1196,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumInterstellarDemocracyTech_Dec</Label>
-    <String>従業員持株制度により、 労働者は利益の分配を 受けるだけでなく、 組織の経営陣に対して 直接発言できるようになる。 支持率と生産性は大幅に 向上すると見込まれる。</String>
+    <String>従業員持株制度によって、 労働者は利益の分配を 受け、 組織の経営にも 直接関与できるようになる。 支持率と生産性は大幅に 向上すると見込まれる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalMastery1_Dec</Label>
@@ -1204,7 +1204,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalMastery2_Dec</Label>
-    <String>閉ざされた考えに成長の 見通しを阻まれない、 開かれた 市場のある環境では、 平和的な経営理念こそが、 我々の企業イメージを 最大限に 広く称賛されるものにする。</String>
+    <String>市場が開かれ、 狭い考えに成長の可能性を 阻まれない環境では、 平和的な経営理念によって 企業イメージを 広く高められる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumStarFederationTech_Dec</Label>
@@ -1216,7 +1216,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomacyTech_Dec</Label>
-    <String>近隣文明と正式な条約を 結べば、 境界と市場の両方が我々に 開かれたままとなり、 苦痛のない成長への道が 開ける。</String>
+    <String>近隣文明と正式な条約を 結べば、 境界を越えた往来や 市場での取引を続けられ、 無理なく成長できる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticOptimization1_Name</Label>
@@ -1232,7 +1232,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticOptimization2_Dec</Label>
-    <String>文化条約は、 近隣文明に対する我々の 影響力を高める。 トレーダーをはじめとする 企業の大使たちが、 市場への自由なアクセスに 身を捧げる文明の 素晴らしさに、 彼らの目を 開かせるだろう。</String>
+    <String>文化条約は、 近隣文明に対する我々の 影響力を高める。 トレーダーをはじめとする 企業の大使たちが、 市場への自由な参入を 重んじる文明の 素晴らしさを彼らに 教えてくれるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticOptimization3_Name</Label>
@@ -1256,7 +1256,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAllianceFocus1_Dec</Label>
-    <String>正式な軍事同盟は、 危機の際に我々の 治安部隊へ 貴重な 追加支援をもたらす。 ただし、 事業にほとんど利益のない 紛争に 引きずり込まれる 危険もある。</String>
+    <String>正式な軍事同盟は、 危機の際に我々の 警備部隊へ 貴重な 追加支援をもたらす。 ただし、 事業にほとんど利益のない 紛争に 引きずり込まれる 危険もある。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAllianceFocus2_Name</Label>
@@ -1296,7 +1296,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumUnitedPlanetsClout_Dec</Label>
-    <String>惑星連合の議案で 同盟相手を我々と同じ側に 投票させるのは、 難しくなかった。 我々の長期成長計画が 互いに 利益をもたらすことは、 彼らにさえ明らかなのだ。</String>
+    <String>惑星連合の議案で我々と 同じ票を 投じるよう同盟相手を 説得するのは、 難しくなかった。 我々の長期成長計画が 互いに 利益をもたらすことは、 彼らにさえ明らかなのだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumMarketingTech_Name</Label>
@@ -1352,7 +1352,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumXenoCommerce_Name</Label>
-    <String>顧客関係</String>
+    <String>顧客との関係</String>
   </StringTable>
   <StringTable>
     <Label>IridiumXenoCommerce_Dec</Label>
@@ -1384,7 +1384,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumInterstellarCommerce_Dec</Label>
-    <String>最新の製品とサービスを 最高の形で披露するには、 新世代の小売拠点が 必要だ。 イリジウム・センターは、 建設されたすべての惑星の 経済出力を高める。</String>
+    <String>最新の製品とサービスを 最も魅力的に見せるには、 新世代の小売拠点が 必要だ。 イリジウム・センターを 建設すれば、 その惑星の経済活動が 活発になる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumInterstellarBanking_Name</Label>
@@ -1420,11 +1420,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumMarketingMasters_Dec</Label>
-    <String>銀河全域で、 知的生命体は イリジウム 惑星[BR]複合施設に 存在する驚異について 語り[BR]合っている。 究極の消費体験を 提供する[BR]イリジウム 惑星は、 他の建造物にはない[BR]ほど、 ホスト惑星の経済を 活性化させる。</String>
+    <String>銀河じゅうの 知的生命体が、 イリジウム・ワールドの [BR]複合施設の素晴らしさを 語り合っている。 [BR]究極の買い物体験を 提供する[BR]イリジウム・ワールドは、 ほかのどの施設にも 劣らないほど[BR]建設先の 惑星の経済を 活性化させる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumFinancialSectorsTech_Dec</Label>
-    <String>現代のビジネスに 欠かせない高速の データ網と交通網を備えた 専用の 金融セクターがあれば、 我々の最も優秀な金融と 経営の頭脳に、 最高の仕事をするために 必要なあらゆる道具を 提供できる。</String>
+    <String>現代のビジネスに 欠かせない高速通信網と 交通網を備えた 金融専用地区を設ければ、 金融や経営の 優秀な人材が、 最善の仕事をするために 必要な手段を 使えるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumGalacticStockMarket_Dec</Label>
@@ -1440,7 +1440,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumGalacticFacilitation_Dec</Label>
-    <String>貿易収益を 最大化するには、 改良された マテリアルハンドリング 機器と ジャストインタイムの 物流能力が必要であり、 それを行う新たな施設も 必要になる。</String>
+    <String>貿易収益を 最大化するには、 改良型の荷役設備と、 必要な時に必要な量を 届ける物流体制が要る。 その両方を 運用する新たな施設も 必要になる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumTradeMasters_Dec</Label>
@@ -1456,7 +1456,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPopulationDiversion_Dec</Label>
-    <String>イリジウムの労働者は次の 流行を消費するのが 大好きであり、 我々の市場調査によれば、 既存の娯楽複合施設は 刷新が必要だ。 より大きく、 より良い娯楽は、 士気と生産性を 高く保つうえで大いに 役立つだろう。</String>
+    <String>イリジウムの労働者は 新しい流行に飛びつくのが 大好きだ。 市場調査によれば、 既存の娯楽複合施設には 刷新が必要だという。 もっと大規模で 魅力的な娯楽は、 士気と生産性を 高く保つうえで大いに 役立つだろう。</String>
   </StringTable>
  
 <!-- Specialization Names and Descriptions -->
@@ -1478,7 +1478,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumResearchOptimization_Dec</Label>
-    <String>R&amp;Dには常に厳しく目を 光らせておかなければならない。 優秀だがうっかり者の 研究者たちが、 道を外れずに研究目標を 達成するだけでなく、 その間コストも 抑えるようにするためだ。</String>
+    <String>R&amp;D部門には常に 厳しく目を 光らせておかなければならない。 優秀だがうっかり者の 研究者たちが、 計画どおりに研究目標を 達成し、 その間の費用も 抑えるようにするためだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumTechnologicalFocus_Dec</Label>
@@ -1526,15 +1526,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSensorOptimization_Dec</Label>
-    <String>我々の供給業者の ネットワークは、 センサーシステムの改善に 役立つ可能性が高い。 適切な アフターマーケットの アップグレードや アクセサリーがあれば、 センサーシステムをより 効果的に、 少なくともより 効率的にできるだろう。</String>
+    <String>供給業者のネットワークを 活用すれば、 センサーシステムを 改良できそうだ。 既存の装置に 合う改造部品や 追加装備があれば、 性能を高めるか、 少なくとも効率を 改善できるだろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumEnergyFieldFocus_Dec</Label>
-    <String>センサー担当の管理者は、 仕事をより効果的に 行う方法を見つければ ボーナスを得られる。 この慣行のおかげで、 最近いくつもの優れた アイデアが指揮系統を 上がってきている。</String>
+    <String>センサー担当の管理者は、 作業の効率を高める方法を 見つければ報奨金を 得られる。 この制度のおかげで、 最近いくつもの優れた案が 上層部に届いている。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumSensorMastery_Dec</Label>
-    <String>R&amp;Dは、 この宇宙の 避けられない制約のため、 これ以上センサー範囲を 伸ばすことはできないとほぼ確信しているようだ。 だが、 センサーをより軽く、 より安くしようとしてはいけない理由はない。</String>
+    <String>R&amp;D部門は、 この宇宙の 物理的な制約から、 これ以上センサー範囲は 伸ばせないとほぼ 確信しているようだ。 それでも、 センサーをより軽く、 より安くすることはできるかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPrecursorRelicFocus_Dec</Label>
@@ -1546,7 +1546,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumSupportFieldFocus_Dec</Label>
-    <String>フィールド式の 生命維持装置を納入した 請負業者は、 初期のシステムが多くの 不始末を残したために 解雇された。 現在は社内のR&amp;Dが、 このシステムを 改善する方法を 探している。</String>
+    <String>フィールド式の 生命維持装置を納入した 請負業者は、 初期型で問題が 続出したため契約を 打ち切られた。 現在は社内の R&amp;D部門が、 このシステムの改善方法を 探している。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumLifeSupportMastery_Dec</Label>
@@ -1554,11 +1554,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumOrbitalSpecialization_Dec</Label>
-    <String>定例会議で集まった際、 軌道建設の管理者たちは、 軌道建設の実務を改善し 始めるための 方法をいくつも 考え出した。</String>
+    <String>軌道上での建造を 担当する管理者たちが、 定例会議で作業を 改善する方法をいくつも 考え出した。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumZeroGravityOptimization_Dec</Label>
-    <String>我々の契約管理者は 建設請負業者の業績を 監視しており、 その業績にいくつもの 不備を見つけた。 改善を 義務づける 該当条項はすでに 発動済みである。</String>
+    <String>契約担当者は建造を 請け負う業者の作業を 監督し、 いくつもの不備を 見つけた。 改善を 義務づける 契約条項はすでに 発動されている。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumOrbitalConstructionFocus_Dec</Label>
@@ -1618,7 +1618,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization_Name</Label>
-    <String>調達の特化</String>
+    <String>買収特化</String>
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization_ShortDec</Label>
@@ -1626,15 +1626,15 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAcquisitionSpecialization_Dec</Label>
-    <String>保安部隊が使う道具が 最高のものであれば、 他の資産の買収ははるかに 容易になる。</String>
+    <String>警備部隊に最良の装備を 持たせれば、 他社の資産をはるかに 容易に買収できる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumInvasionOptimization_Dec</Label>
-    <String>惑星の買収の中には、 他より 難航するものもある。 そうした場合に備え、 保安部隊が職務を 果たすのに 必要な高度な戦術と装備を 確実に 持たせておくべきだ。</String>
+    <String>惑星の買収の中には、 ほかより 難航するものもある。 そうした場合に備え、 警備部隊に 必要な高度な戦術を教え、 装備を確実に 持たせておくべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumGravitationalFocus_Dec</Label>
-    <String>最近、 我々はグラビトンを完全に 制御できるようになった。 これにより保安部隊は、 買収工程の初期段階で特に 手ごわい取引相手に 対処する際、 より柔軟に 動けるようになる。</String>
+    <String>最近、 我々はグラビトンを完全に 制御できるようになった。 これにより警備部隊は、 買収の初期段階で特に 手ごわい取引相手に 対処する際、 より柔軟に 動けるようになる。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDefensiveSpecialization_Dec</Label>
@@ -1658,7 +1658,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumCounterMeasureFocus_Dec</Label>
-    <String>我々はすべての新技術と 同様に、 ECMスイートの契約にも アップグレード規定を 確実に盛り込んだ。 業者はすでに、 次回のアップデートで 期待できる有望な 内容をいくつかほのめかしている。</String>
+    <String>我々はすべての新技術と 同様に、 ECM装置の契約にも アップグレード規定を 確実に盛り込んだ。 業者はすでに、 次回のアップデートで 期待できる有望な 内容をいくつかほのめかしている。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDroneSystemMastery_Dec</Label>
@@ -1674,7 +1674,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumArmorMastery_Dec</Label>
-    <String>イリジウムの 警備艦はすでに銀河屈指の 耐久力を誇る。 だが、 彼らが 立ち向かう高リスクの 脅威は、 そのリスクを絶えず 高めている。 先を行くため、 装甲システムを継続的に 革新しなければならない。</String>
+    <String>イリジウムの 警備艦はすでに銀河屈指の 耐久力を誇る。 だが、 立ち向かう相手はますます 手ごわくなっている。 優位を保つため、 装甲システムを改良し 続けなければならない。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticSpecialization_Dec</Label>
@@ -1686,11 +1686,11 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalFocus_Dec</Label>
-    <String>中核となる 経営方針でさえ、 継続的改善の 工程にかけなければならない。 近年、 新たな経営理念がいくつも 生まれており、 慎重に検討するのが 賢明だろう。</String>
+    <String>中核となる経営方針も、 継続して 見直さなければならない。 近年、 新たな経営理念がいくつも 生まれており、 慎重に検討するのが 賢明だろう。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumPoliticalMastery_Dec</Label>
-    <String>最先端の経営手法の 中には、 従業員の全面的な賛同を 必要とするものもある。 こうした手法の一部を 検討することすら、 新世代の潜在意識への 意欲向上脳波を導入して 初めて可能になった。</String>
+    <String>最先端の経営手法の 中には、 従業員の全面的な賛同が 必要なものもある。 潜在意識に働きかけて 意欲を高める新世代の 脳波技術を導入し、 ようやくそうした手法を 検討できるようになった。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumDiplomaticOptimization_Name</Label>
@@ -1706,7 +1706,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumAllianceFocus_Dec</Label>
-    <String>我々の交渉人はこの銀河で 並ぶ者がなく、 同盟をどんな方向にでも 傾けることができる。 そうした交渉に臨む前に、 事業上の必要を慎重に 検討すべきだ。</String>
+    <String>我々の交渉人は銀河で 並ぶ者がなく、 望む方針に 沿ってどんな同盟でも 結べる。 交渉に臨む前に、 事業に何が必要か慎重に 検討すべきだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumMarketingSpecialization_Name</Label>
@@ -1730,7 +1730,7 @@ xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
   </StringTable>
   <StringTable>
     <Label>IridiumTradeOptimization_Dec</Label>
-    <String>顧客が何を 必要としているかを 理解することは、 あらゆる事業の鍵であり、 対外貿易も例外ではない。 特定の種類の顧客に貿易を 集中させれば、 取り組みからより大きな 利益を得られるはずだ。</String>
+    <String>顧客が求めるものを 理解することは、 どの事業でも重要で、 対外貿易も例外ではない。 特定の顧客層に的を絞って 取引すれば、 さらに大きな利益を 得られるはずだ。</String>
   </StringTable>
   <StringTable>
     <Label>IridiumTradeFocus_Dec</Label>
